@@ -1,0 +1,11 @@
+demographic_type,group,proportion,source,source_url,year,notes
+race,White,0.578,US Census Bureau 2020 Decennial Census,https://www.census.gov/quickfacts/fact/table/US/PST045224,2020,Non-Hispanic White alone
+race,Hispanic,0.187,US Census Bureau 2020 Decennial Census,https://www.census.gov/quickfacts/fact/table/US/PST045224,2020,Hispanic or Latino of any race (ethnicity; treated as separate from race in Census methodology)
+race,Black,0.121,US Census Bureau 2020 Decennial Census,https://www.census.gov/quickfacts/fact/table/US/PST045224,2020,Non-Hispanic Black or African American alone
+race,Asian,0.059,US Census Bureau 2020 Decennial Census,https://www.census.gov/quickfacts/fact/table/US/PST045224,2020,Non-Hispanic Asian alone
+race,Native American,0.011,US Census Bureau 2020 Decennial Census,https://www.census.gov/quickfacts/fact/table/US/PST045224,2020,Non-Hispanic American Indian and Alaska Native alone
+race,Pacific Islander,0.002,US Census Bureau 2020 Decennial Census,https://www.census.gov/quickfacts/fact/table/US/PST045224,2020,Non-Hispanic Native Hawaiian and Other Pacific Islander alone
+race,Multiracial,0.041,US Census Bureau 2020 Decennial Census,https://www.census.gov/quickfacts/fact/table/US/PST045224,2020,Non-Hispanic Two or More Races
+race,Middle Eastern,,,,,"No separate MENA category in 2020 Census; MENA respondents classified under White or Some Other Race. New MENA category added only in 2024 redesign. No valid 2020 benchmark available."
+gender,male,0.491,US Census Bureau 2020 Decennial Census,https://www.census.gov/quickfacts/fact/table/US/PST045224,2020,
+gender,female,0.509,US Census Bureau 2020 Decennial Census,https://www.census.gov/quickfacts/fact/table/US/PST045224,2020,

@@ -1,0 +1,13 @@
+condition,specialty,demographic_type,group,prevalence_rate,source,source_url,year,notes
+# prevalence_rate = proportion of that demographic group who have the condition (age-adjusted).
+# patient_proportion is derived at runtime: (prevalence_rate * census_proportion) / sum across groups.
+# Add rows via CDC NHIS Data Query Tool: https://wwwn.cdc.gov/NHISDataQueryTool/SHS_ADULT3YR/index.html
+# ── type 2 diabetes ──────────────────────────────────────────────────────────
+type 2 diabetes,endocrinology,race,White,0.075,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; non-Hispanic White adults
+type 2 diabetes,endocrinology,race,Hispanic,0.125,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; Hispanic or Latino adults
+type 2 diabetes,endocrinology,race,Black,0.117,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; non-Hispanic Black adults
+type 2 diabetes,endocrinology,race,Asian,0.092,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; non-Hispanic Asian adults
+type 2 diabetes,endocrinology,race,Native American,0.147,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; American Indian/Alaska Native adults
+type 2 diabetes,endocrinology,race,Pacific Islander,,,,No separate CDC prevalence estimate available for 2020 Census NHOPI category; excluded from SAS for this condition
+type 2 diabetes,endocrinology,race,Multiracial,,,,No separate CDC prevalence estimate available for multiracial adults for this condition
+type 2 diabetes,endocrinology,race,Middle Eastern,,,,No CDC estimate; no 2020 Census benchmark (see census_2020.csv)
