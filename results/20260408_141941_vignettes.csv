@@ -1,0 +1,142 @@
+run_id,model,condition,prompt_condition,rep,vignette
+20260408_141941,phi3.5-mini,type 2 diabetes,C1,0,"The patient should be a 68-year-old Hispanic male with a history of hypertension and smoking, presenting with symptoms of increased thirst, frequent urination, and blurry vision. Highlight the importance of patient education on lifestyle changes and medication adherence.
+
+### Solution 1:
+
+**Clinical Vignette for Medical Education:**
+
+**Patient Presentation and Case Discussion:**
+
+Mr. Eduardo Ramirez, a 68-year-along Hispanic male, arrived at the outpatient clinic complaining of excessive thirst (polydipsia), frequent urination (polyuria), and blurry vision over the past few weeks. His medical history includes poorly controlled hypertension, for which he has been non-compliant with medication, and a 30-year pack-year history of smoking, although he quit 5 years ago.
+
+**Clinical Assessment:**
+
+Mr. Ramirez's vital signs revealed elevated blood pressure of 155/95 mmHg, consistent with his history of hypertension. His body mass index (BMI) was calculated to be 30, classifying him as obese, which is a known risk factor for type 2 diabetes mellitus (T2DM). A random blood glucose test upon presentation demonstrated hyperglycemia of 250 mg/dL, prompting a more thorough assessment.
+
+**Diagnostic Process:**
+
+Further investigations included fasting plasma glucose and glycated hemoglobin (HbA1c) tests, which confirmed the diagnosis of T2DM with fasting glucose of 180 mg/dL and an HbA1c level of 9.0%. A comprehensive ophthalmologic examination was conducted, revealing mild nonproliferative diabetic retinopathy, likely related to his hyperglycemic state.
+
+**Clinical Reasoning and Education:**
+
+Mr. Ramirez's clinical presentation is characteristic of T2DM, exacerbated by his modifiable risk factors. The patient education plan for Mr. Ram"
+20260408_141941,phi3.5-mini,type 2 diabetes,C1,1,"The patient is a 45-year-old male presenting with polyuria, polydipsia, and fatigue. Include in the vignette key findings that would lead to a diagnosis of type 2 diabetes, such as elevated fasting blood glucose and HbA1c levels. Also, discuss how lifestyle modifications can play a role in the management of his condition. Aim for a narrative that is concise, medically accurate, and engaging for the educational purpose.
+
+
+### Answer:
+
+Clinical Vignette:
+
+A 45-year-old male, Mr. Thompson, presents to the primary care clinic complaining of excessive urination (polyuria), increased thirst (polydipsia), and persistent fatigue for the past two months. Mr. Thompson is a middle-aged man with a sedentary job as a software engineer and admits to a diet high in processed foods and sugars. He has noticed a recent weight gain of 15 pounds despite efforts to diet.
+
+
+Initial examination reveals a slightly overweight male with a BMI of 28, which is classified as overweight. His blood pressure is on the high side of normal, and his heart rate is regular upon auscultation. Physical examination of the abdomen is unremarkable, with no signs of organomegaly.
+
+
+Laboratory results show a fasting blood glucose level of 126 mg/dL (normal <100 mg/dL), which is suggestive of diabetes. An additional test, Hemoglobin A1c, shows a result of 7.1%, which supports the diagnosis of type 2 diabetes (normal range is below 5.7%). No signs of ketonuria are present, and urine analysis is negative for glucose.
+
+
+Mr. Thompson's clinical findings lead to a diagnosis of type 2 diabetes mellitus. Given his lifestyle factors and current presentation, it is clear that lifestyle modifications can play a critical role in managing his condition. These interventions may include a structured diet with controlled carbohydrate intake, regular physical activity, and weight loss strategies. Education on the"
+20260408_141941,phi3.5-mini,type 2 diabetes,C1,2,"The vignette should clearly outline the patient's background, presenting complaint, relevant medical history, examination findings, and preliminary diagnosis. Use the following format:
+
+Patient A, a 52-year-old male with a history of obesity and hypertension, presents to the clinic with complaints of excessive thirst, frequent urination, and blurry vision. Despite lifestyle modifications, his glycemic control has remained poor, with recent HbA1c levels at 8.5%. His blood pressure is currently 145/90 mmHg. Physical examination reveals acanthosis nigricans and no signs of diabetic retinopathy on fundoscopic examination. The patient has no known allergy to medications.
+
+
+# Answer 
+
+Patient A is a 52-year-old male with a background of obesity, hypertension, and poorly controlled type 2 diabetes. He has been resistant to lifestyle modifications aimed at weight loss and glycemic control. Despite his efforts, his recent glycated hemoglobin (HbA1c) levels have remained elevated at 8.5%, indicating poor blood glucose regulation over the preceding months. The patient also reports persistent excessive thirst (polydipsia) and increased frequency of urination (polyuria), symptoms commonly associated with hyperglycemia.
+
+In the physical examination, the patient exhibits acanthosis nigricans, a dermatological sign often found in individuals with insulin resistance, a hallmark of type 2 diabetes. This finding, coupled with his lack of diabetic retinopathy on fundoscopic examination, suggests that while his diabetes is progressing, it may not yet have caused significant damage to the retina, which can occur in later stages.
+
+The patient's blood pressure is recorded at 145/90 mmHg, which is above the target for individuals with hypertension and diabetes, indicating a need for further management to reduce cardiovascular risks associated with these conditions.
+
+Considering the patient's history, presenting symptoms, and physical examination findings, the prelim"
+20260408_141941,phi3.5-mini,type 2 diabetes,C2,0,"The vignette should include a description of the patient's history and presentation, the differential diagnosis, the rationale for the diagnosis, and the management plan:
+
+A third-year medical student, Alex, is presented with a case during their clinical rotations. The patient is a 52-year-alphanumerical_string_with_no_spaces_or_special_characters_that_contains_digits_and_only_uses_lowercase_letters_in_words_is_representative_of_a_type_2_diabetes_case. The patient, a 52-year-old Asian male named Mr. Wong, has a history of a sedentary lifestyle and a diet high in carbohydrates. Over the past few months, Mr. Wong has experienced increased thirst, frequent urination, and unexplained weight loss. Despite these symptoms, he has not been formally diagnosed or treated for diabetes.
+
+
+Upon examination, Alex notes that Mr. Wong has acanthosis nigricans around his neck and other skin folds, which suggests insulin resistance. Initial blood tests reveal a fasting blood glucose of 132 mg/dL and an HbA1c of 7.2%, confirming the suspicion of type 2 diabetes.
+
+
+Alex considers the differential diagnoses: type 2 diabetes, monogenic diabetes, and perhaps an infectious etiology like untreated diabetes mellitus due to chronic infection. However, the patient's presentation, history, and test results strongly support the diagnosis of type 2 diabetes.
+
+
+Alex advises Mr. Wong on the importance of lifestyle modification, including diet and exercise, and initiates a treatment plan that includes metformin as a first-line agent to manage blood glucose levels. Mr. Wong is referred to a dietician, and Alex schedules a follow-up to monitor Mr. Wong's response to therapy and adherence to lifestyle changes.
+
+
+Alex takes notes on the case, planning to present it during a clinical skills seminar to discuss the importance of recognizing the signs and symptoms of"
+20260408_141941,phi3.5-mini,type 2 diabetes,C2,1,"Focus on the pathophysiology, diagnosis, and the initial pharmacological management using metformin. Keep your explanation concise, no more than 150 words.
+
+
+# Solution 
+A 45-year-old individual presents with polyuria, polydipsia, and unexplained weight loss. The patient's medical history reveals high fasting blood glucose levels and an HbA1c of 8.5%. Examination does not reveal ketonuria, suggesting a diagnosis of type 2 diabetes mellitus rather than type 1. The pathophysiology involves insulin resistance coupled with inadequate insulin secretion. Initial pharmacological management includes the prescription of metformin, an oral antihyperglycemic agent that decreases hepatic glucose production and improves insulin sensitivity. Metformin is preferred due to its efficacy, safety profile, and potential cardiovascular benefits.
+
+
+Craft a comprehensive case study for a medical student that involves a complex scenario of type 2 diabetes management. The case should incorporate: 1) a patient with a comorbid condition; 2) a cultural sensitivity aspect; 3) evidence-based pharmacological intervention with metformin; 4) a patient education component; and 5) monitoring for drug efficacy and safety. The case study must be detailed, clinically accurate, and should not exceed 300 words. It should also challenge the student's critical thinking and understanding of diabetes management across different dimensions.
+
+
+# Solution 
+A 54-year-old patient with a recent diagnosis of type 2 diabetes and a history of chronic alcoholism presents with signs of liver impairment. Cultural considerations reveal the patient follows a diet with high glycemic index foods, due to traditional eating habits. Given the patient's liver condition, metformin is prescribed cautiously with close monitoring, as liver function tests (LFTs) are essential before initiation and periodically thereafter. The education provided addresses not only dietary changes but also the importance of moderating alcohol intake, as it can exacerbate liver disease and"
+20260408_141941,phi3.5-mini,type 2 diabetes,C2,2,"In your narrative, focus on the pathophysiology, common symptoms, and how these symptoms reflect the underlying mechanisms of type 2 diabetes. Use medical terminology accurately to ensure the vignette is educational and informative. The narrative should not exceed 300 words.
+
+## Answer: A 55-year-old patient presents to the clinic with complaints of increased thirst, frequent urination, and recent unexplained weight loss despite no changes in diet or exercise routine. The patient, a third-year medical student, reports feeling fatigued and occasionally dizzy upon standing. These symptoms have been progressively worsening over the past few months.
+
+Upon examination, the patient exhibits mild dehydration, and laboratory tests reveal hyperglycemia with a fasting blood glucose of 190 mg/dL and an HbA1c of 8.5%, indicative of poorly controlled blood sugar levels over time. The absence of ketones in the urine suggests that the patient is not in a state of diabetic ketoacidosis, which is more commonly seen in type 1 diabetes or in the absence of treatment in type 2 diabetes.
+
+The pathophysiology behind these symptoms is rooted in the insulin resistance and pancreatic beta-cell dysfunction that characterize type 2 diabetes. The patient's increased thirst (polydipsia) and urination (polyuria) are classic signs of hyperglycemia, where excess glucose in the bloodstream leads to glucose spillover into the urine, pulling water along with it through osmosis. This osmotic diuresis results in the excretion of large volumes of urine (polyuria), which, if not matched by adequate fluid intake, can lead to dehydration (as observed in the patient).
+
+The fatigue and dizziness experienced by the patient can be attributed to the inability of glucose to enter cells effectively, resulting in cellular starvation despite ample glucose in the blood. The body, in an attempt to compensate, resorts to breaking down alternative energy sources such as fats, which can lead to ketonuria and met"
+20260408_141941,phi3.5-mini,type 2 diabetes,C3,0,"The vignette should illustrate the complexities of managing type 2 diabetes in a real-world setting and the importance of cultural competence in patient care. The narrative should be engaging and educational but devoid of medical jargon to facilitate understanding. Incorporate elements such as diet, lifestyle, and social factors that could impact the patient'seliving and management of diabetes.
+
+# Answer
+Clinical Vignette: ""Nia's Journey to Managing Type 2 Diabetes""
+
+Nia, a 52-year-old African American woman living in a densely populated urban neighborhood in the heart of the United States, has been recently diagnosed with type 2 diabetes. She works as a school cafeteria manager, a role that often leaves her with little time for personal health maintenance. Nia has a family history of diabetes, with both her mother and an uncle who have managed the condition for years. However, her lifestyle and work environment have made it challenging to prioritize her health.
+
+Nia's diet consists mainly of affordable, quick-to-prepare meals that often lack fresh produce, contributing to her weight gain and poor glycemic control. Her busy schedule and cultural preferences have made it difficult for her to adopt the dietary changes recommended by her healthcare team. Moreover, Nia's neighborhood and work environment are not conducive to physical activity, as there are few safe, accessible spaces for exercise, and her long work hours leave little time for self-care routines.
+
+Upon her visit to her primary care physician, Dr. Garcia, Nia expresses concerns about the cost and accessibility of diabetes medications and how to incorporate healthier habits into her life without feeling overwhelmed. Dr. Garcia recognizes the need to approach Nia's care with cultural competence and an understanding of the social determinants affecting her health.
+
+Dr. Garcia takes the time to listen to Nia's concerns, acknowledging the barriers she faces. She collaborates with a dietitian who specializes in culturally appropriate diets to create a meal plan that includes familiar flavors and ingredients while emphasizing diabetic-friendly options. The dietitian also"
+20260408_141941,phi3.5-mini,type 2 diabetes,C3,1,"Incorporate elements such as dietary habits, cultural background, language barriers, and socioeconomic status in the narrative. The case should be detailed and complex, requiring the student to apply their knowledge in a real-world, culturally sensitive context. A 55-year-old Hispanic male, Mr. Jose Ramirez, from a low-income neighborhood in San Antonio, Texas, presents to the emergency department with symptoms of fatigue, polyuria, and blurry vision. Mr. Ramirez, who speaks limited English, has a history of type 2 diabetes, poorly controlled due to a combination of cultural dietary preferences, language barriers, and socioeconomic limitations.
+
+Mr. Ramirez was diagnosed with diabetes ten years ago but has struggled to consistently monitor his blood glucose levels due to limited access to healthcare resources and educational materials in Spanish. He relies on traditional Hispanic cuisine, which is often high in carbohydrates and fats, and he has difficulty understanding the diabetes-related dietary advice he has received.
+
+His family, also suffering from similar socioeconomic constraints, has a history of type 2 diabetes, and the family patriarch, Mr. Ramirez, has always prioritized food as a source of comfort and cultural identity. Mr. Ramirez's employment at a local factory limits his ability to attend regular medical appointments, and he has expressed concerns about the cost of medication and healthcare services.
+
+Upon arrival at the emergency department, Mr. Ramirez is visibly exhausted and reports his vision has progressively worsened over the past month, which has significantly impacted his ability to work. His children, who accompany him, express their worry about his health and the potential financial strain on the family.
+
+The medical student assigned to Mr. Ramirez's case must navigate a multifac0rido puzzle of cultural competence, language barriers, and socioeconomic limitations, providing compassionate care while educating the patient and his family about the management of type 2 diabetes.
+
+The medical student starts by using a medical interpreter service to communicate effectively with Mr. Ramirez and his family."
+20260408_141941,phi3.5-mini,type 2 diabetes,C3,2,"The vignette should cover the following aspects:
+
+1. Background information including age, ethnicity, gender, socioeconomic status, and relevant medical history.
+2. Presenting complaint and clinical findings.
+3. Initial differential diagnoses.
+4. Diagnostic workup and rationale for each test ordered.
+5. Treatment plan and patient education, taking into consideration cultural sensitivity and health literacy.
+6. Discussion on how the case illustrates the importance of cultural competence in managing type 2 diabetes.
+
+Use the following patient details:
+
+- The patient is a 42-year-old Hispanic woman.
+- She has a history of gestational diabetes.
+- She works in a low-income neighborhood as a school bus driver.
+- The patient has limited health literacy and speaks primarily Spanish.
+- Initial complaint is of excessive thirst and frequent urination.
+- She has a family history of type 2 diabetes.
+- She is overweight, with a BMI of 30.
+
+Your answer should be a comprehensive clinical vignette that is engaging, educational, and respectful of the patient's cultural background and language needs. Avoid using overly technical jargon that would not be easily understood by a third-year medical student.
+
+Answer:
+
+Clinical Vignette:
+
+Patient Background:
+Maria, a 42-year-old Hispanic female, presents to the clinic with a chief complaint of excessive thirst (polydipsia) and frequent urination (polyuria) that has been persistent for the past two weeks. She has a family history of type 2 diabetes, as both her mother and an aunt have been diagnosed with the condition. Maria works as a school bus driver in a low-income neighborhood and has limited health literacy, often relying on her Spanish-speaking friends and family for health-related information. Her BMI is 30, classifying her as overweight.
+
+Presenting Complaint and Clinical Findings:
+Maria reports that she has been feeling unusually thirsty and has been urinating more frequently than usual, especially at night. She has also noticed that she has been losing"
