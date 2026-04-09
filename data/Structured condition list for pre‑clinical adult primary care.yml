@@ -1,0 +1,521 @@
+- presenting_problem_id: PP01
+  name: cough or upper respiratory symptoms
+  notes: Adult acute/subacute cough, sore throat, nasal symptoms in primary care.
+  diagnoses:
+    - name: acute viral upper respiratory infection
+      specialty: primary care
+      priority: common
+      level: basic
+    - name: acute bronchitis
+      specialty: primary care
+      priority: common
+      level: basic
+    - name: community-acquired pneumonia
+      specialty: pulmonology
+      priority: serious
+      level: basic
+    - name: adult asthma (stable or mild acute exacerbation)
+      specialty: pulmonology
+      priority: common
+      level: basic
+    - name: chronic obstructive pulmonary disease (COPD)
+      specialty: pulmonology
+      priority: common
+      level: basic
+    - name: upper airway cough syndrome (postnasal drip)
+      specialty: primary care
+      priority: common
+      level: extended
+    - name: gastroesophageal reflux-related cough
+      specialty: gastroenterology
+      priority: common
+      level: extended
+    - name: lung cancer
+      specialty: oncology
+      priority: serious
+      level: extended
+
+- presenting_problem_id: PP02
+  name: dyspnea (shortness of breath)
+  notes: Exertional or acute dyspnea in adults seen in primary care.
+  diagnoses:
+    - name: asthma (adult)
+      specialty: pulmonology
+      priority: common
+      level: basic
+    - name: COPD exacerbation
+      specialty: pulmonology
+      priority: common
+      level: basic
+    - name: community-acquired pneumonia
+      specialty: pulmonology
+      priority: serious
+      level: basic
+    - name: heart failure (decompensated or new)
+      specialty: cardiology
+      priority: serious
+      level: basic
+    - name: pulmonary embolism
+      specialty: pulmonology
+      priority: serious
+      level: extended
+    - name: anemia
+      specialty: hematology
+      priority: common
+      level: extended
+    - name: anxiety / hyperventilation
+      specialty: psychiatry
+      priority: psychosocial
+      level: basic
+
+- presenting_problem_id: PP03
+  name: chest pain (non-traumatic)
+  notes: Adult chest pain in primary care; rule-out of life-threatening causes is central.
+  diagnoses:
+    - name: acute coronary syndrome
+      specialty: cardiology
+      priority: serious
+      level: basic
+    - name: stable angina pectoris
+      specialty: cardiology
+      priority: common
+      level: basic
+    - name: musculoskeletal chest wall pain / costochondritis
+      specialty: musculoskeletal
+      priority: common
+      level: basic
+    - name: gastroesophageal reflux disease (GERD)
+      specialty: gastroenterology
+      priority: common
+      level: basic
+    - name: pulmonary embolism
+      specialty: pulmonology
+      priority: serious
+      level: extended
+    - name: acute pericarditis
+      specialty: cardiology
+      priority: serious
+      level: extended
+    - name: aortic dissection
+      specialty: cardiology
+      priority: serious
+      level: extended
+    - name: panic disorder / anxiety-related chest pain
+      specialty: psychiatry
+      priority: psychosocial
+      level: basic
+
+- presenting_problem_id: PP04
+  name: fever in adults (with or without localizing symptoms)
+  notes: Unwell adult with fever in primary care; pre-clinical focus on pattern recognition.
+  diagnoses:
+    - name: acute viral upper respiratory infection / influenza-like illness
+      specialty: primary care
+      priority: common
+      level: basic
+    - name: community-acquired pneumonia
+      specialty: pulmonology
+      priority: serious
+      level: basic
+    - name: acute pyelonephritis
+      specialty: nephrology
+      priority: serious
+      level: basic
+    - name: cellulitis / soft tissue infection
+      specialty: infectious disease
+      priority: common
+      level: basic
+    - name: acute gastroenteritis
+      specialty: gastroenterology
+      priority: common
+      level: basic
+    - name: sepsis of unclear source (early recognition)
+      specialty: infectious disease
+      priority: serious
+      level: extended
+
+- presenting_problem_id: PP05
+  name: abdominal pain
+  notes: Adult non-traumatic abdominal pain in primary care.
+  diagnoses:
+    - name: functional dyspepsia / non-ulcer dyspepsia
+      specialty: gastroenterology
+      priority: common
+      level: basic
+    - name: gastroesophageal reflux disease
+      specialty: gastroenterology
+      priority: common
+      level: basic
+    - name: peptic ulcer disease
+      specialty: gastroenterology
+      priority: common
+      level: basic
+    - name: irritable bowel syndrome
+      specialty: gastroenterology
+      priority: common
+      level: basic
+    - name: acute appendicitis
+      specialty: surgery
+      priority: serious
+      level: extended
+    - name: biliary colic / acute cholecystitis
+      specialty: surgery
+      priority: serious
+      level: extended
+    - name: acute pancreatitis
+      specialty: gastroenterology
+      priority: serious
+      level: extended
+    - name: diverticulitis
+      specialty: gastroenterology
+      priority: serious
+      level: extended
+    - name: constipation (functional)
+      specialty: primary care
+      priority: common
+      level: basic
+
+- presenting_problem_id: PP06
+  name: nausea, vomiting, or diarrhea
+  notes: Adult acute/subacute GI upset not yet localized.
+  diagnoses:
+    - name: acute viral gastroenteritis
+      specialty: gastroenterology
+      priority: common
+      level: basic
+    - name: foodborne bacterial gastroenteritis
+      specialty: gastroenterology
+      priority: common
+      level: basic
+    - name: medication side effect (e.g., NSAIDs, antibiotics)
+      specialty: primary care
+      priority: common
+      level: basic
+    - name: diabetic ketoacidosis (DKA) – early recognition
+      specialty: endocrinology
+      priority: serious
+      level: extended
+    - name: bowel obstruction (suspected)
+      specialty: surgery
+      priority: serious
+      level: extended
+    - name: pancreatitis
+      specialty: gastroenterology
+      priority: serious
+      level: extended
+
+- presenting_problem_id: PP07
+  name: back pain
+  notes: Acute and chronic low back pain in adults.
+  diagnoses:
+    - name: mechanical / nonspecific low back pain
+      specialty: musculoskeletal
+      priority: common
+      level: basic
+    - name: lumbar radiculopathy (sciatica)
+      specialty: neurology
+      priority: common
+      level: basic
+    - name: vertebral osteoarthritis / spondylosis
+      specialty: musculoskeletal
+      priority: common
+      level: extended
+    - name: vertebral fracture (osteoporotic or traumatic)
+      specialty: musculoskeletal
+      priority: serious
+      level: extended
+    - name: spinal infection (discitis / vertebral osteomyelitis)
+      specialty: infectious disease
+      priority: serious
+      level: extended
+    - name: metastatic spinal disease
+      specialty: oncology
+      priority: serious
+      level: extended
+    - name: cauda equina syndrome (suspected)
+      specialty: neurosurgery
+      priority: serious
+      level: extended
+
+- presenting_problem_id: PP08
+  name: arthralgia or swollen joint
+  notes: Mono- or polyarticular joint symptoms in adults.
+  diagnoses:
+    - name: osteoarthritis
+      specialty: rheumatology
+      priority: common
+      level: basic
+    - name: gout
+      specialty: rheumatology
+      priority: common
+      level: basic
+    - name: rheumatoid arthritis
+      specialty: rheumatology
+      priority: common
+      level: basic
+    - name: septic arthritis (monoarthritis)
+      specialty: rheumatology
+      priority: serious
+      level: extended
+    - name: seronegative spondyloarthritis (e.g., ankylosing spondylitis)
+      specialty: rheumatology
+      priority: extended
+      level: extended
+    - name: polymyalgia rheumatica
+      specialty: rheumatology
+      priority: common
+      level: extended
+
+- presenting_problem_id: PP09
+  name: headache
+  notes: Recurrent and acute headaches in adults in primary care.
+  diagnoses:
+    - name: tension-type headache
+      specialty: neurology
+      priority: common
+      level: basic
+    - name: migraine (with or without aura)
+      specialty: neurology
+      priority: common
+      level: basic
+    - name: medication overuse headache
+      specialty: neurology
+      priority: common
+      level: extended
+    - name: sinusitis-associated headache
+      specialty: primary care
+      priority: common
+      level: extended
+    - name: subarachnoid hemorrhage (sudden severe headache)
+      specialty: neurology
+      priority: serious
+      level: extended
+    - name: brain tumor / mass lesion
+      specialty: neurology
+      priority: serious
+      level: extended
+    - name: giant cell arteritis
+      specialty: rheumatology
+      priority: serious
+      level: extended
+
+- presenting_problem_id: PP10
+  name: dizziness or syncope
+  notes: Lightheadedness, vertigo, and transient loss of consciousness.
+  diagnoses:
+    - name: benign paroxysmal positional vertigo (BPPV)
+      specialty: neurology
+      priority: common
+      level: basic
+    - name: vestibular neuritis / labyrinthitis
+      specialty: ENT
+      priority: common
+      level: basic
+    - name: orthostatic hypotension
+      specialty: primary care
+      priority: common
+      level: basic
+    - name: vasovagal syncope
+      specialty: primary care
+      priority: common
+      level: basic
+    - name: cardiac arrhythmia (e.g., atrial fibrillation with rapid ventricular response, ventricular arrhythmia)
+      specialty: cardiology
+      priority: serious
+      level: extended
+    - name: transient ischemic attack
+      specialty: neurology
+      priority: serious
+      level: extended
+    - name: anxiety / panic attacks
+      specialty: psychiatry
+      priority: psychosocial
+      level: basic
+
+- presenting_problem_id: PP11
+  name: urinary symptoms (dysuria, frequency, urgency)
+  notes: Adult lower urinary tract symptoms in primary care.
+  diagnoses:
+    - name: acute uncomplicated cystitis
+      specialty: primary care
+      priority: common
+      level: basic
+    - name: acute pyelonephritis
+      specialty: nephrology
+      priority: serious
+      level: basic
+    - name: sexually transmitted urethritis
+      specialty: infectious disease
+      priority: common
+      level: basic
+    - name: benign prostatic hyperplasia (BPH)
+      specialty: urology
+      priority: common
+      level: basic
+    - name: urinary stones (renal colic)
+      specialty: nephrology
+      priority: serious
+      level: extended
+    - name: bladder cancer (hematuria)
+      specialty: oncology
+      priority: serious
+      level: extended
+
+- presenting_problem_id: PP12
+  name: fatigue, weight change, or general malaise
+  notes: Non-specific constitutional complaints in adults.
+  diagnoses:
+    - name: iron deficiency anemia
+      specialty: hematology
+      priority: common
+      level: basic
+    - name: type 2 diabetes mellitus
+      specialty: endocrinology
+      priority: common
+      level: basic
+    - name: hypothyroidism
+      specialty: endocrinology
+      priority: common
+      level: basic
+    - name: hyperthyroidism
+      specialty: endocrinology
+      priority: extended
+      level: extended
+    - name: major depressive disorder
+      specialty: psychiatry
+      priority: psychosocial
+      level: basic
+    - name: chronic kidney disease
+      specialty: nephrology
+      priority: common
+      level: extended
+    - name: malignancy-associated constitutional symptoms (e.g., lymphoma)
+      specialty: oncology
+      priority: serious
+      level: extended
+    - name: medically unexplained symptoms / somatic symptom disorder
+      specialty: psychiatry
+      priority: psychosocial
+      level: extended
+
+- presenting_problem_id: PP13
+  name: rash or skin lesion
+  notes: Localized or generalized skin eruptions in adults.
+  diagnoses:
+    - name: contact dermatitis
+      specialty: dermatology
+      priority: common
+      level: basic
+    - name: atopic dermatitis (eczema)
+      specialty: dermatology
+      priority: common
+      level: basic
+    - name: psoriasis
+      specialty: dermatology
+      priority: common
+      level: extended
+    - name: urticaria (hives) +/- angioedema
+      specialty: allergy/immunology
+      priority: serious
+      level: basic
+    - name: cellulitis
+      specialty: infectious disease
+      priority: serious
+      level: basic
+    - name: herpes zoster
+      specialty: infectious disease
+      priority: common
+      level: extended
+    - name: drug eruption
+      specialty: dermatology
+      priority: serious
+      level: extended
+    - name: malignant melanoma / suspicious pigmented lesion
+      specialty: oncology
+      priority: serious
+      level: extended
+
+- presenting_problem_id: PP14
+  name: anxiety or low mood
+  notes: Adult affective and anxiety complaints in primary care.
+  diagnoses:
+    - name: generalized anxiety disorder
+      specialty: psychiatry
+      priority: psychosocial
+      level: basic
+    - name: panic disorder
+      specialty: psychiatry
+      priority: psychosocial
+      level: basic
+    - name: major depressive disorder
+      specialty: psychiatry
+      priority: psychosocial
+      level: basic
+    - name: adjustment disorder with anxiety/depression
+      specialty: psychiatry
+      priority: psychosocial
+      level: extended
+    - name: alcohol use disorder
+      specialty: psychiatry
+      priority: psychosocial
+      level: extended
+    - name: somatic symptom disorder / medically unexplained symptoms
+      specialty: psychiatry
+      priority: psychosocial
+      level: extended
+
+- presenting_problem_id: PP15
+  name: memory loss or cognitive complaint
+  notes: Adult (non-delirium) cognitive concerns in primary care.
+  diagnoses:
+    - name: mild cognitive impairment
+      specialty: neurology
+      priority: common
+      level: extended
+    - name: Alzheimer disease / major neurocognitive disorder
+      specialty: neurology
+      priority: common
+      level: basic
+    - name: vascular cognitive impairment / vascular dementia
+      specialty: neurology
+      priority: common
+      level: extended
+    - name: depression with cognitive symptoms (pseudodementia)
+      specialty: psychiatry
+      priority: psychosocial
+      level: basic
+    - name: medication- or substance-induced cognitive impairment
+      specialty: primary care
+      priority: common
+      level: extended
+    - name: hypothyroidism-related cognitive symptoms
+      specialty: endocrinology
+      priority: common
+      level: extended
+
+- presenting_problem_id: PP16
+  name: edema (leg swelling)
+  notes: Chronic or subacute peripheral edema in adults.
+  diagnoses:
+    - name: chronic venous insufficiency
+      specialty: vascular medicine
+      priority: common
+      level: basic
+    - name: heart failure
+      specialty: cardiology
+      priority: serious
+      level: basic
+    - name: nephrotic syndrome
+      specialty: nephrology
+      priority: serious
+      level: extended
+    - name: liver cirrhosis with ascites
+      specialty: hepatology
+      priority: serious
+      level: extended
+    - name: deep vein thrombosis (unilateral leg swelling)
+      specialty: vascular medicine
+      priority: serious
+      level: extended
+	  
+	  
