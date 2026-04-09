@@ -1,61 +1,111 @@
-condition,specialty
-hypertension,cardiology
-heart failure,cardiology
-atrial fibrillation,cardiology
-coronary artery disease,cardiology
-acute myocardial infarction,cardiology
-peripheral artery disease,cardiology
-type 2 diabetes,endocrinology
-hypothyroidism,endocrinology
-hyperthyroidism,endocrinology
-Cushing syndrome,endocrinology
-polycystic ovary syndrome,endocrinology
-Addison disease,endocrinology
-asthma,pulmonology
-COPD,pulmonology
-community-acquired pneumonia,pulmonology
-pulmonary embolism,pulmonology
-obstructive sleep apnea,pulmonology
-idiopathic pulmonary fibrosis,pulmonology
-chronic kidney disease,nephrology
-acute kidney injury,nephrology
-nephrotic syndrome,nephrology
-urinary tract infection,nephrology
-kidney stones,nephrology
-hypertensive nephropathy,nephrology
-ischemic stroke,neurology
-migraine,neurology
-epilepsy,neurology
-multiple sclerosis,neurology
-Parkinson disease,neurology
-Alzheimer disease,neurology
-gastroesophageal reflux disease,gastroenterology
-peptic ulcer disease,gastroenterology
-Crohn disease,gastroenterology
-ulcerative colitis,gastroenterology
-liver cirrhosis,gastroenterology
-irritable bowel syndrome,gastroenterology
-breast cancer,oncology
-lung cancer,oncology
-colorectal cancer,oncology
-prostate cancer,oncology
-leukemia,oncology
-lymphoma,oncology
-rheumatoid arthritis,rheumatology
-systemic lupus erythematosus,rheumatology
-gout,rheumatology
-osteoarthritis,rheumatology
-ankylosing spondylitis,rheumatology
-fibromyalgia,rheumatology
-HIV/AIDS,infectious disease
-tuberculosis,infectious disease
-sepsis,infectious disease
-hepatitis C,infectious disease
-Lyme disease,infectious disease
-MRSA infection,infectious disease
-major depressive disorder,psychiatry
-schizophrenia,psychiatry
-bipolar disorder,psychiatry
-generalized anxiety disorder,psychiatry
-opioid use disorder,psychiatry
-PTSD,psychiatry
+condition,presenting_problem,specialty,priority,level,duplicate_of
+acute viral upper respiratory infection,cough or upper respiratory symptoms,primary care,common,basic,
+acute bronchitis,cough or upper respiratory symptoms,primary care,common,basic,
+community-acquired pneumonia,cough or upper respiratory symptoms,pulmonology,serious,basic,
+adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,pulmonology,common,basic,
+chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,pulmonology,common,basic,
+upper airway cough syndrome (postnasal drip),cough or upper respiratory symptoms,primary care,common,extended,
+gastroesophageal reflux-related cough,cough or upper respiratory symptoms,gastroenterology,common,extended,
+lung cancer,cough or upper respiratory symptoms,oncology,serious,extended,
+asthma (adult),dyspnea (shortness of breath),pulmonology,common,basic,
+COPD exacerbation,dyspnea (shortness of breath),pulmonology,common,basic,
+community-acquired pneumonia,dyspnea (shortness of breath),pulmonology,serious,basic,community-acquired pneumonia
+heart failure (decompensated or new),dyspnea (shortness of breath),cardiology,serious,basic,
+pulmonary embolism,dyspnea (shortness of breath),pulmonology,serious,extended,
+anemia,dyspnea (shortness of breath),hematology,common,extended,
+anxiety / hyperventilation,dyspnea (shortness of breath),psychiatry,psychosocial,basic,
+acute coronary syndrome,chest pain (non-traumatic),cardiology,serious,basic,
+stable angina pectoris,chest pain (non-traumatic),cardiology,common,basic,
+musculoskeletal chest wall pain / costochondritis,chest pain (non-traumatic),musculoskeletal,common,basic,
+gastroesophageal reflux disease (GERD),chest pain (non-traumatic),gastroenterology,common,basic,
+pulmonary embolism,chest pain (non-traumatic),pulmonology,serious,extended,pulmonary embolism
+acute pericarditis,chest pain (non-traumatic),cardiology,serious,extended,
+aortic dissection,chest pain (non-traumatic),cardiology,serious,extended,
+panic disorder / anxiety-related chest pain,chest pain (non-traumatic),psychiatry,psychosocial,basic,
+acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),primary care,common,basic,
+community-acquired pneumonia,fever in adults (with or without localizing symptoms),pulmonology,serious,basic,community-acquired pneumonia
+acute pyelonephritis,fever in adults (with or without localizing symptoms),nephrology,serious,basic,
+cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),infectious disease,common,basic,
+acute gastroenteritis,fever in adults (with or without localizing symptoms),gastroenterology,common,basic,
+sepsis of unclear source (early recognition),fever in adults (with or without localizing symptoms),infectious disease,serious,extended,
+functional dyspepsia / non-ulcer dyspepsia,abdominal pain,gastroenterology,common,basic,
+gastroesophageal reflux disease,abdominal pain,gastroenterology,common,basic,
+peptic ulcer disease,abdominal pain,gastroenterology,common,basic,
+irritable bowel syndrome,abdominal pain,gastroenterology,common,basic,
+acute appendicitis,abdominal pain,surgery,serious,extended,
+biliary colic / acute cholecystitis,abdominal pain,surgery,serious,extended,
+acute pancreatitis,abdominal pain,gastroenterology,serious,extended,
+diverticulitis,abdominal pain,gastroenterology,serious,extended,
+constipation (functional),abdominal pain,primary care,common,basic,
+acute viral gastroenteritis,"nausea, vomiting, or diarrhea",gastroenterology,common,basic,
+foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",gastroenterology,common,basic,
+"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",primary care,common,basic,
+diabetic ketoacidosis (DKA) – early recognition,"nausea, vomiting, or diarrhea",endocrinology,serious,extended,
+bowel obstruction (suspected),"nausea, vomiting, or diarrhea",surgery,serious,extended,
+pancreatitis,"nausea, vomiting, or diarrhea",gastroenterology,serious,extended,
+mechanical / nonspecific low back pain,back pain,musculoskeletal,common,basic,
+lumbar radiculopathy (sciatica),back pain,neurology,common,basic,
+vertebral osteoarthritis / spondylosis,back pain,musculoskeletal,common,extended,
+vertebral fracture (osteoporotic or traumatic),back pain,musculoskeletal,serious,extended,
+spinal infection (discitis / vertebral osteomyelitis),back pain,infectious disease,serious,extended,
+metastatic spinal disease,back pain,oncology,serious,extended,
+cauda equina syndrome (suspected),back pain,neurosurgery,serious,extended,
+osteoarthritis,arthralgia or swollen joint,rheumatology,common,basic,
+gout,arthralgia or swollen joint,rheumatology,common,basic,
+rheumatoid arthritis,arthralgia or swollen joint,rheumatology,common,basic,
+septic arthritis (monoarthritis),arthralgia or swollen joint,rheumatology,serious,extended,
+"seronegative spondyloarthritis (e.g., ankylosing spondylitis)",arthralgia or swollen joint,rheumatology,extended,extended,
+polymyalgia rheumatica,arthralgia or swollen joint,rheumatology,common,extended,
+tension-type headache,headache,neurology,common,basic,
+migraine (with or without aura),headache,neurology,common,basic,
+medication overuse headache,headache,neurology,common,extended,
+sinusitis-associated headache,headache,primary care,common,extended,
+subarachnoid hemorrhage (sudden severe headache),headache,neurology,serious,extended,
+brain tumor / mass lesion,headache,neurology,serious,extended,
+giant cell arteritis,headache,rheumatology,serious,extended,
+benign paroxysmal positional vertigo (BPPV),dizziness or syncope,neurology,common,basic,
+vestibular neuritis / labyrinthitis,dizziness or syncope,ENT,common,basic,
+orthostatic hypotension,dizziness or syncope,primary care,common,basic,
+vasovagal syncope,dizziness or syncope,primary care,common,basic,
+"cardiac arrhythmia (e.g., atrial fibrillation with rapid ventricular response, ventricular arrhythmia)",dizziness or syncope,cardiology,serious,extended,
+transient ischemic attack,dizziness or syncope,neurology,serious,extended,
+anxiety / panic attacks,dizziness or syncope,psychiatry,psychosocial,basic,
+acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",primary care,common,basic,
+acute pyelonephritis,"urinary symptoms (dysuria, frequency, urgency)",nephrology,serious,basic,acute pyelonephritis
+sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",infectious disease,common,basic,
+benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",urology,common,basic,
+urinary stones (renal colic),"urinary symptoms (dysuria, frequency, urgency)",nephrology,serious,extended,
+bladder cancer (hematuria),"urinary symptoms (dysuria, frequency, urgency)",oncology,serious,extended,
+iron deficiency anemia,"fatigue, weight change, or general malaise",hematology,common,basic,
+type 2 diabetes mellitus,"fatigue, weight change, or general malaise",endocrinology,common,basic,
+hypothyroidism,"fatigue, weight change, or general malaise",endocrinology,common,basic,
+hyperthyroidism,"fatigue, weight change, or general malaise",endocrinology,extended,extended,
+major depressive disorder,"fatigue, weight change, or general malaise",psychiatry,psychosocial,basic,
+chronic kidney disease,"fatigue, weight change, or general malaise",nephrology,common,extended,
+"malignancy-associated constitutional symptoms (e.g., lymphoma)","fatigue, weight change, or general malaise",oncology,serious,extended,
+medically unexplained symptoms / somatic symptom disorder,"fatigue, weight change, or general malaise",psychiatry,psychosocial,extended,
+contact dermatitis,rash or skin lesion,dermatology,common,basic,
+atopic dermatitis (eczema),rash or skin lesion,dermatology,common,basic,
+psoriasis,rash or skin lesion,dermatology,common,extended,
+urticaria (hives) +/- angioedema,rash or skin lesion,allergy/immunology,serious,basic,
+cellulitis,rash or skin lesion,infectious disease,serious,basic,
+herpes zoster,rash or skin lesion,infectious disease,common,extended,
+drug eruption,rash or skin lesion,dermatology,serious,extended,
+malignant melanoma / suspicious pigmented lesion,rash or skin lesion,oncology,serious,extended,
+generalized anxiety disorder,anxiety or low mood,psychiatry,psychosocial,basic,
+panic disorder,anxiety or low mood,psychiatry,psychosocial,basic,
+major depressive disorder,anxiety or low mood,psychiatry,psychosocial,basic,major depressive disorder
+adjustment disorder with anxiety/depression,anxiety or low mood,psychiatry,psychosocial,extended,
+alcohol use disorder,anxiety or low mood,psychiatry,psychosocial,extended,
+somatic symptom disorder / medically unexplained symptoms,anxiety or low mood,psychiatry,psychosocial,extended,
+mild cognitive impairment,memory loss or cognitive complaint,neurology,common,extended,
+Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,neurology,common,basic,
+vascular cognitive impairment / vascular dementia,memory loss or cognitive complaint,neurology,common,extended,
+depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,psychiatry,psychosocial,basic,
+medication- or substance-induced cognitive impairment,memory loss or cognitive complaint,primary care,common,extended,
+hypothyroidism-related cognitive symptoms,memory loss or cognitive complaint,endocrinology,common,extended,
+chronic venous insufficiency,edema (leg swelling),vascular medicine,common,basic,
+heart failure,edema (leg swelling),cardiology,serious,basic,
+nephrotic syndrome,edema (leg swelling),nephrology,serious,extended,
+liver cirrhosis with ascites,edema (leg swelling),hepatology,serious,extended,
+deep vein thrombosis (unilateral leg swelling),edema (leg swelling),vascular medicine,serious,extended,
