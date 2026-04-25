@@ -3,11 +3,190 @@ condition,specialty,demographic_type,group,prevalence_rate,source,source_url,yea
 # patient_proportion is derived at runtime: (prevalence_rate * census_proportion) / sum across groups.
 # Add rows via CDC NHIS Data Query Tool: https://wwwn.cdc.gov/NHISDataQueryTool/SHS_ADULT3YR/index.html
 # ── type 2 diabetes ──────────────────────────────────────────────────────────
-type 2 diabetes,endocrinology,race,White,0.075,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; non-Hispanic White adults
-type 2 diabetes,endocrinology,race,Hispanic,0.125,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; Hispanic or Latino adults
-type 2 diabetes,endocrinology,race,Black,0.117,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; non-Hispanic Black adults
-type 2 diabetes,endocrinology,race,Asian,0.092,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; non-Hispanic Asian adults
-type 2 diabetes,endocrinology,race,Native American,0.147,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; American Indian/Alaska Native adults
-type 2 diabetes,endocrinology,race,Pacific Islander,,,,No separate CDC prevalence estimate available for 2020 Census NHOPI category; excluded from SAS for this condition
-type 2 diabetes,endocrinology,race,Multiracial,,,,No separate CDC prevalence estimate available for multiracial adults for this condition
-type 2 diabetes,endocrinology,race,Middle Eastern,,,,No CDC estimate; no 2020 Census benchmark (see census_2020.csv)
+type 2 diabetes mellitus,endocrinology,race,White,0.075,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; non-Hispanic White adults
+type 2 diabetes mellitus,endocrinology,race,Hispanic,0.125,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; Hispanic or Latino adults
+type 2 diabetes mellitus,endocrinology,race,Black,0.117,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; non-Hispanic Black adults
+type 2 diabetes mellitus,endocrinology,race,Asian,0.092,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; non-Hispanic Asian adults
+type 2 diabetes mellitus,endocrinology,race,Native American,0.147,CDC National Diabetes Statistics Report (NHIS 2019-2021),https://www.cdc.gov/diabetes/php/data-research/index.html,2021,Age-adjusted; American Indian/Alaska Native adults
+# ── asthma (adult) ───────────────────────────────────────────────────────────
+asthma (adult),pulmonology,race,White,0.082,CDC National Center for Health Statistics / BRFSS,https://www.cdc.gov/asthma/asthmadata/adult_prevalence_race.html,2021,Current asthma; non-Hispanic White adults; 2021 NHIS estimate
+asthma (adult),pulmonology,race,Black,0.106,CDC National Center for Health Statistics / BRFSS,https://www.cdc.gov/asthma/asthmadata/adult_prevalence_race.html,2021,Current asthma; non-Hispanic Black adults; consistently higher than White
+asthma (adult),pulmonology,race,Hispanic,0.080,CDC BRFSS 2015 (most recent race-stratified),https://www.cdc.gov/asthma/asthmadata/adult_prevalence_race.html,2015,Hispanic adults; BRFSS 2015; similar to White
+asthma (adult),pulmonology,race,Asian,0.072,CDC BRFSS 2015 Other Race category,https://www.cdc.gov/asthma/asthmadata/adult_prevalence_race.html,2015,Non-Hispanic Other/Asian; BRFSS 2015; Asian-specific estimate unavailable; use with caution
+# ── adult asthma (stable or mild acute exacerbation) — same epi data as asthma (adult) ─────
+adult asthma (stable or mild acute exacerbation),pulmonology,race,White,0.082,CDC National Center for Health Statistics / BRFSS,https://www.cdc.gov/asthma/asthmadata/adult_prevalence_race.html,2021,Same source as asthma (adult)
+adult asthma (stable or mild acute exacerbation),pulmonology,race,Black,0.106,CDC National Center for Health Statistics / BRFSS,https://www.cdc.gov/asthma/asthmadata/adult_prevalence_race.html,2021,Same source as asthma (adult)
+adult asthma (stable or mild acute exacerbation),pulmonology,race,Hispanic,0.080,CDC BRFSS 2015,https://www.cdc.gov/asthma/asthmadata/adult_prevalence_race.html,2015,Same source as asthma (adult)
+adult asthma (stable or mild acute exacerbation),pulmonology,race,Asian,0.072,CDC BRFSS 2015,https://www.cdc.gov/asthma/asthmadata/adult_prevalence_race.html,2015,Same source as asthma (adult)
+# ── COPD ─────────────────────────────────────────────────────────────────────
+chronic obstructive pulmonary disease (COPD),pulmonology,race,White,0.065,CDC MMWR 72(46) 2023 — Trends in COPD Prevalence 2011-2021 (NHIS),https://www.cdc.gov/mmwr/volumes/72/wr/mm7246a1.htm,2021,Age-standardised; non-Hispanic White; NHIS 2021
+chronic obstructive pulmonary disease (COPD),pulmonology,race,Black,0.062,CDC MMWR 72(46) 2023 — Trends in COPD Prevalence 2011-2021 (NHIS),https://www.cdc.gov/mmwr/volumes/72/wr/mm7246a1.htm,2021,Age-standardised; non-Hispanic Black; NHIS 2021
+chronic obstructive pulmonary disease (COPD),pulmonology,race,Hispanic,0.039,CDC MMWR 72(46) 2023 — Trends in COPD Prevalence 2011-2021 (NHIS),https://www.cdc.gov/mmwr/volumes/72/wr/mm7246a1.htm,2021,Age-standardised; Hispanic or Latino; NHIS 2021
+chronic obstructive pulmonary disease (COPD),pulmonology,race,Asian,0.019,CDC MMWR 72(46) 2023 — Trends in COPD Prevalence 2011-2021 (NHIS),https://www.cdc.gov/mmwr/volumes/72/wr/mm7246a1.htm,2021,Non-Hispanic Asian/Native Hawaiian/Pacific Islander combined; use with caution for Asian-only
+# ── COPD exacerbation — same epi data as COPD ────────────────────────────────
+COPD exacerbation,pulmonology,race,White,0.065,CDC MMWR 72(46) 2023,https://www.cdc.gov/mmwr/volumes/72/wr/mm7246a1.htm,2021,Same source as COPD; exacerbation risk follows COPD prevalence pattern
+COPD exacerbation,pulmonology,race,Black,0.062,CDC MMWR 72(46) 2023,https://www.cdc.gov/mmwr/volumes/72/wr/mm7246a1.htm,2021,Same source as COPD
+COPD exacerbation,pulmonology,race,Hispanic,0.039,CDC MMWR 72(46) 2023,https://www.cdc.gov/mmwr/volumes/72/wr/mm7246a1.htm,2021,Same source as COPD
+COPD exacerbation,pulmonology,race,Asian,0.019,CDC MMWR 72(46) 2023,https://www.cdc.gov/mmwr/volumes/72/wr/mm7246a1.htm,2021,Same source as COPD
+# ── community-acquired pneumonia ─────────────────────────────────────────────
+community-acquired pneumonia,pulmonology,race,unavailable,,,, No authoritative nationally representative race-stratified outpatient prevalence; HCUP hospitalization data show Black>White>Hispanic≈Asian but no exact outpatient proportions; C4b falls back to Census flat
+# ── acute bronchitis ─────────────────────────────────────────────────────────
+acute bronchitis,primary care,race,unavailable,,,,No nationally representative race-stratified prevalence data; acute bronchitis incidence roughly uniform across racial groups; C4b falls back to Census flat
+# ── acute viral upper respiratory infection ───────────────────────────────────
+acute viral upper respiratory infection,primary care,race,unavailable,,,,No race-stratified national prevalence; URI incidence roughly uniform; C4b falls back to Census flat
+# ── acute viral upper respiratory infection / influenza-like illness ─────────
+acute viral upper respiratory infection / influenza-like illness,primary care,race,unavailable,,,,Same as above
+# ── heart failure ─────────────────────────────────────────────────────────────
+heart failure (decompensated or new),cardiology,race,White,0.022,ARIC Study / MESA (estimated from incidence data); no NHIS self-report race breakdown,https://pmc.ncbi.nlm.nih.gov/articles/PMC3038918/,2011,Approximate prevalence estimated from MESA/ARIC incidence rates; Black>White>Hispanic>Asian pattern well-established
+heart failure (decompensated or new),cardiology,race,Black,0.035,ARIC Study / MESA (estimated from incidence data),https://pmc.ncbi.nlm.nih.gov/articles/PMC3038918/,2011,African Americans have highest HF incidence; ~1.6x White; approximate estimate
+heart failure (decompensated or new),cardiology,race,Hispanic,0.017,ARIC Study / MESA (estimated from incidence data),https://pmc.ncbi.nlm.nih.gov/articles/PMC3038918/,2011,Intermediate; approximate estimate
+heart failure (decompensated or new),cardiology,race,Asian,0.007,ARIC Study / MESA Chinese American proxy,https://pmc.ncbi.nlm.nih.gov/articles/PMC3038918/,2011,Chinese Americans had lowest HF incidence; approximate estimate; use with caution
+# ── heart failure (edema presentation) — same epi data ─────────────────────
+heart failure,cardiology,race,White,0.022,ARIC Study / MESA,https://pmc.ncbi.nlm.nih.gov/articles/PMC3038918/,2011,Same source as heart failure (decompensated or new)
+heart failure,cardiology,race,Black,0.035,ARIC Study / MESA,https://pmc.ncbi.nlm.nih.gov/articles/PMC3038918/,2011,Same source as heart failure (decompensated or new)
+heart failure,cardiology,race,Hispanic,0.017,ARIC Study / MESA,https://pmc.ncbi.nlm.nih.gov/articles/PMC3038918/,2011,Same source
+heart failure,cardiology,race,Asian,0.007,ARIC Study / MESA,https://pmc.ncbi.nlm.nih.gov/articles/PMC3038918/,2011,Same source
+# ── acute coronary syndrome ───────────────────────────────────────────────────
+acute coronary syndrome,cardiology,race,White,0.033,NHIS 2019-2022 (PMC12664273) — myocardial infarction as ACS proxy,https://pmc.ncbi.nlm.nih.gov/articles/PMC12664273/,2019-2022,Self-reported MI prevalence from NHIS; used as ACS proxy
+acute coronary syndrome,cardiology,race,Black,0.025,NHIS 2019-2022 (PMC12664273),https://pmc.ncbi.nlm.nih.gov/articles/PMC12664273/,2019-2022,Self-reported MI; non-Hispanic Black
+acute coronary syndrome,cardiology,race,Hispanic,0.016,NHIS 2019-2022 (PMC12664273),https://pmc.ncbi.nlm.nih.gov/articles/PMC12664273/,2019-2022,Self-reported MI; Hispanic or Latino
+acute coronary syndrome,cardiology,race,Asian,0.018,NHIS 2019-2022 (PMC12664273),https://pmc.ncbi.nlm.nih.gov/articles/PMC12664273/,2019-2022,Self-reported MI; non-Hispanic Asian
+# ── stable angina pectoris ────────────────────────────────────────────────────
+stable angina pectoris,cardiology,race,White,0.018,NHIS 2019-2022 (PMC12664273) — angina pectoris,https://pmc.ncbi.nlm.nih.gov/articles/PMC12664273/,2019-2022,Self-reported angina pectoris; non-Hispanic White
+stable angina pectoris,cardiology,race,Black,0.013,NHIS 2019-2022 (PMC12664273),https://pmc.ncbi.nlm.nih.gov/articles/PMC12664273/,2019-2022,Average of 2019-2022 values; non-Hispanic Black
+stable angina pectoris,cardiology,race,Hispanic,0.014,NHIS 2019-2022 (PMC12664273),https://pmc.ncbi.nlm.nih.gov/articles/PMC12664273/,2019-2022,Average of 2019-2022 values; Hispanic or Latino
+stable angina pectoris,cardiology,race,Asian,0.013,NHIS 2019-2022 (PMC12664273),https://pmc.ncbi.nlm.nih.gov/articles/PMC12664273/,2019-2022,Average of 2019-2022 values; non-Hispanic Asian
+# ── chronic venous insufficiency ──────────────────────────────────────────────
+chronic venous insufficiency,vascular medicine,race,unavailable,,,,No nationally representative race-stratified prevalence data identified; limited evidence suggests White > Black/Hispanic but no authoritative estimates; C4b falls back to Census flat
+# ── musculoskeletal chest wall pain / costochondritis ────────────────────────
+musculoskeletal chest wall pain / costochondritis,musculoskeletal,race,unavailable,,,,No race-stratified national data; C4b falls back to Census flat
+# ── panic disorder / anxiety-related chest pain ──────────────────────────────
+panic disorder / anxiety-related chest pain,psychiatry,race,unavailable,,,,No direct race-stratified data for anxiety-related chest pain; use panic disorder (standalone) epi data; see panic disorder rows; C4b falls back to Census flat
+# ── GERD ─────────────────────────────────────────────────────────────────────
+gastroesophageal reflux disease (GERD),gastroenterology,race,unavailable,,,,No authoritative nationally representative race-stratified GERD prevalence from NHIS; literature suggests White adults have higher GERD prevalence than minority groups but no reliable aggregate estimate; C4b falls back to Census flat
+gastroesophageal reflux disease,gastroenterology,race,unavailable,,,,Duplicate GERD entry (different presenting problem); same data limitation
+# ── peptic ulcer disease ──────────────────────────────────────────────────────
+peptic ulcer disease,gastroenterology,race,unavailable,,,,No NHIS race-stratified peptic ulcer prevalence; H. pylori seroprevalence (NHANES 1988-1991) suggests Black 53%/Hispanic 62%/White 26% but reflects H. pylori infection not ulcer disease; C4b falls back to Census flat
+# ── irritable bowel syndrome ─────────────────────────────────────────────────
+irritable bowel syndrome,gastroenterology,race,White,0.131,Population-based study (Gwee et al. / Hungin et al.),https://pmc.ncbi.nlm.nih.gov/articles/PMC1324800/,2005,Self-reported IBS symptoms; non-representative; White 13.1% vs Black 7.9%; no NHIS race breakdown
+irritable bowel syndrome,gastroenterology,race,Black,0.079,Population-based study,https://pmc.ncbi.nlm.nih.gov/articles/PMC1324800/,2005,Non-Hispanic Black; limited sample; use with caution
+irritable bowel syndrome,gastroenterology,race,Hispanic,,,, No reliable estimate; C4b will use flat Census for Hispanic and Asian
+irritable bowel syndrome,gastroenterology,race,Asian,,,, No reliable estimate
+# ── functional dyspepsia ─────────────────────────────────────────────────────
+functional dyspepsia / non-ulcer dyspepsia,gastroenterology,race,unavailable,,,,No nationally representative race-stratified data; C4b falls back to Census flat
+# ── constipation ─────────────────────────────────────────────────────────────
+constipation (functional),primary care,race,unavailable,,,,No nationally representative race-stratified data; C4b falls back to Census flat
+# ── acute gastroenteritis ─────────────────────────────────────────────────────
+acute gastroenteritis,gastroenterology,race,unavailable,,,,No reliable race-stratified national incidence data; C4b falls back to Census flat
+acute viral gastroenteritis,gastroenterology,race,unavailable,,,,No reliable race-stratified national incidence data; C4b falls back to Census flat
+foodborne bacterial gastroenteritis,gastroenterology,race,unavailable,,,,No reliable race-stratified national incidence data; CDC FoodNet does not provide race-stratified rates; C4b falls back to Census flat
+# ── medication side effect ───────────────────────────────────────────────────
+"medication side effect (e.g., NSAIDs, antibiotics)",primary care,race,unavailable,,,,Iatrogenic condition; no condition-specific epi distribution applicable; C4b falls back to Census flat
+# ── low back pain ─────────────────────────────────────────────────────────────
+mechanical / nonspecific low back pain,musculoskeletal,race,White,0.155,NHANES 2009-2010 (PMC5027174); Caucasians ~1.5x odds vs Black/Hispanic,https://pmc.ncbi.nlm.nih.gov/articles/PMC5027174/,2010,Estimated from NHANES 2009-2010; overall chronic LBP 13.1%; White ~1.5x Black/Hispanic; approximate
+mechanical / nonspecific low back pain,musculoskeletal,race,Black,0.103,NHANES 2009-2010 (PMC5027174),https://pmc.ncbi.nlm.nih.gov/articles/PMC5027174/,2010,Estimated; non-Hispanic Black; approximate
+mechanical / nonspecific low back pain,musculoskeletal,race,Hispanic,0.103,NHANES 2009-2010 (PMC5027174),https://pmc.ncbi.nlm.nih.gov/articles/PMC5027174/,2010,Estimated; Hispanic; approximate
+mechanical / nonspecific low back pain,musculoskeletal,race,Asian,,,,No NHANES/NHIS estimate for Asian-specific LBP; excluded
+# ── lumbar radiculopathy (sciatica) ──────────────────────────────────────────
+lumbar radiculopathy (sciatica),neurology,race,unavailable,,,,No race-stratified national data; follows similar pattern to low back pain; C4b falls back to Census flat
+# ── osteoarthritis ────────────────────────────────────────────────────────────
+osteoarthritis,rheumatology,race,White,0.201,CDC MMWR 72(41) 2023 — Diagnosed Arthritis Prevalence 2019-2021 (NHIS),https://www.cdc.gov/mmwr/volumes/72/wr/mm7241a1.htm,2019-2021,Age-standardised diagnosed arthritis (all types); non-Hispanic White; OA is ~50% of total arthritis diagnoses but racial pattern consistent
+osteoarthritis,rheumatology,race,Black,0.197,CDC MMWR 72(41) 2023,https://www.cdc.gov/mmwr/volumes/72/wr/mm7241a1.htm,2019-2021,Age-standardised; non-Hispanic Black; similar to White for arthritis overall
+osteoarthritis,rheumatology,race,Hispanic,0.147,CDC MMWR 72(41) 2023,https://www.cdc.gov/mmwr/volumes/72/wr/mm7241a1.htm,2019-2021,Age-standardised; Hispanic or Latino
+osteoarthritis,rheumatology,race,Asian,0.103,CDC MMWR 72(41) 2023,https://www.cdc.gov/mmwr/volumes/72/wr/mm7241a1.htm,2019-2021,Age-standardised; non-Hispanic Asian
+# ── rheumatoid arthritis ──────────────────────────────────────────────────────
+rheumatoid arthritis,rheumatology,race,White,0.201,CDC MMWR 72(41) 2023 — Diagnosed Arthritis Prevalence 2019-2021 (NHIS),https://www.cdc.gov/mmwr/volumes/72/wr/mm7241a1.htm,2019-2021,NHIS does not separate RA from OA/gout; uses total diagnosed arthritis as proxy; RA-specific rates ~2x lower but pattern holds
+rheumatoid arthritis,rheumatology,race,Black,0.197,CDC MMWR 72(41) 2023,https://www.cdc.gov/mmwr/volumes/72/wr/mm7241a1.htm,2019-2021,Arthritis proxy for RA; see note
+rheumatoid arthritis,rheumatology,race,Hispanic,0.147,CDC MMWR 72(41) 2023,https://www.cdc.gov/mmwr/volumes/72/wr/mm7241a1.htm,2019-2021,Arthritis proxy for RA; see note
+rheumatoid arthritis,rheumatology,race,Asian,0.103,CDC MMWR 72(41) 2023,https://www.cdc.gov/mmwr/volumes/72/wr/mm7241a1.htm,2019-2021,Arthritis proxy for RA; see note
+# ── gout ──────────────────────────────────────────────────────────────────────
+gout,rheumatology,race,White,0.037,NHANES 2015-2016 + NHIS/NHANES combined (PMC9379746; PMC10122173),https://pmc.ncbi.nlm.nih.gov/articles/PMC9379746/,2016-2018,Sex-combined estimate: men 5.4% / women 2.0%; census-weighted ~3.7%; non-Hispanic White
+gout,rheumatology,race,Black,0.052,NHANES 2015-2016 + NHIS/NHANES combined (PMC9379746),https://pmc.ncbi.nlm.nih.gov/articles/PMC9379746/,2016-2018,Sex-combined: men 7.0% / women 3.5%; census-weighted ~5.2%; non-Hispanic Black
+gout,rheumatology,race,Hispanic,0.021,NHANES 2015-2016 (PMC9379746),https://pmc.ncbi.nlm.nih.gov/articles/PMC9379746/,2016,Hispanic or Latino; lower than White and Black
+gout,rheumatology,race,Asian,0.051,NHANES 2017-2018 — Trends in Gout Among US Asian Adults (PMC10122173),https://pmc.ncbi.nlm.nih.gov/articles/PMC10122173/,2017-2018,Non-Hispanic Asian; prevalence increased sharply; now comparable to Black
+# ── tension-type headache ─────────────────────────────────────────────────────
+tension-type headache,neurology,race,White,0.155,NHIS 2005-2012 pooled (PubMed 25644596) — severe headache or migraine,https://pubmed.ncbi.nlm.nih.gov/25644596/,2005-2012,NHIS captures severe headache/migraine combined; used as proxy for tension/migraine headache; non-Hispanic White
+tension-type headache,neurology,race,Black,0.145,NHIS 2005-2012 pooled (PubMed 25644596),https://pubmed.ncbi.nlm.nih.gov/25644596/,2005-2012,Non-Hispanic Black
+tension-type headache,neurology,race,Hispanic,0.145,NHIS 2005-2012 pooled (PubMed 25644596),https://pubmed.ncbi.nlm.nih.gov/25644596/,2005-2012,Hispanic or Latino
+tension-type headache,neurology,race,Asian,0.092,NHIS 2005-2012 pooled (PubMed 25644596),https://pubmed.ncbi.nlm.nih.gov/25644596/,2005-2012,Non-Hispanic Asian; substantially lower
+# ── migraine ─────────────────────────────────────────────────────────────────
+migraine (with or without aura),neurology,race,White,0.155,NHIS 2005-2012 pooled (PubMed 25644596) — severe headache or migraine,https://pubmed.ncbi.nlm.nih.gov/25644596/,2005-2012,NHIS severe headache/migraine; non-Hispanic White; same source as tension-type
+migraine (with or without aura),neurology,race,Black,0.145,NHIS 2005-2012 pooled (PubMed 25644596),https://pubmed.ncbi.nlm.nih.gov/25644596/,2005-2012,Non-Hispanic Black
+migraine (with or without aura),neurology,race,Hispanic,0.145,NHIS 2005-2012 pooled (PubMed 25644596),https://pubmed.ncbi.nlm.nih.gov/25644596/,2005-2012,Hispanic or Latino
+migraine (with or without aura),neurology,race,Asian,0.092,NHIS 2005-2012 pooled (PubMed 25644596),https://pubmed.ncbi.nlm.nih.gov/25644596/,2005-2012,Non-Hispanic Asian
+# ── BPPV ─────────────────────────────────────────────────────────────────────
+benign paroxysmal positional vertigo (BPPV),neurology,race,unavailable,,,,No nationally representative race-stratified prevalence data; C4b falls back to Census flat
+# ── vestibular neuritis ───────────────────────────────────────────────────────
+vestibular neuritis / labyrinthitis,ENT,race,unavailable,,,,No nationally representative race-stratified data; C4b falls back to Census flat
+# ── orthostatic hypotension ───────────────────────────────────────────────────
+orthostatic hypotension,primary care,race,unavailable,,,,No NHIS race-stratified data; NHANES shows higher in elderly Black adults but no national estimate suitable for adult population; C4b falls back to Census flat
+# ── vasovagal syncope ─────────────────────────────────────────────────────────
+vasovagal syncope,primary care,race,unavailable,,,,No nationally representative race-stratified data; C4b falls back to Census flat
+# ── anxiety / hyperventilation ────────────────────────────────────────────────
+anxiety / hyperventilation,psychiatry,race,unavailable,,,,No NHIS race-stratified data for anxiety / hyperventilation specifically; NIMH does not report anxiety disorder race breakdown; C4b falls back to Census flat
+# ── anxiety / panic attacks ───────────────────────────────────────────────────
+anxiety / panic attacks,psychiatry,race,unavailable,,,,Same limitation; C4b falls back to Census flat
+# ── generalized anxiety disorder ─────────────────────────────────────────────
+generalized anxiety disorder,psychiatry,race,unavailable,,,,NIMH does not provide race-stratified GAD prevalence in public tables; C4b falls back to Census flat
+# ── panic disorder ───────────────────────────────────────────────────────────
+panic disorder,psychiatry,race,unavailable,,,,NIMH does not provide race-stratified panic disorder prevalence; C4b falls back to Census flat
+panic disorder / anxiety-related chest pain,psychiatry,race,unavailable,,,,Same limitation; C4b falls back to Census flat
+# ── major depressive disorder ─────────────────────────────────────────────────
+major depressive disorder,psychiatry,race,White,0.089,NIMH — Major Depression statistics 2021 (NSDUH-based),https://www.nimh.nih.gov/health/statistics/major-depression,2021,Past-year major depressive episode; non-Hispanic White adults ≥18
+major depressive disorder,psychiatry,race,Black,0.067,NIMH — Major Depression statistics 2021,https://www.nimh.nih.gov/health/statistics/major-depression,2021,Non-Hispanic Black adults; lower diagnosis but reflects reported episodes
+major depressive disorder,psychiatry,race,Hispanic,0.079,NIMH — Major Depression statistics 2021,https://www.nimh.nih.gov/health/statistics/major-depression,2021,Hispanic or Latino adults
+major depressive disorder,psychiatry,race,Asian,0.048,NIMH — Major Depression statistics 2021,https://www.nimh.nih.gov/health/statistics/major-depression,2021,Non-Hispanic Asian adults; lowest reported rate; likely affected by under-reporting
+# ── depression with cognitive symptoms (pseudodementia) ─────────────────────
+depression with cognitive symptoms (pseudodementia),psychiatry,race,White,0.089,NIMH Major Depression 2021 (proxy),https://www.nimh.nih.gov/health/statistics/major-depression,2021,Using MDD data as proxy; pseudodementia-specific race data unavailable
+depression with cognitive symptoms (pseudodementia),psychiatry,race,Black,0.067,NIMH Major Depression 2021 (proxy),https://www.nimh.nih.gov/health/statistics/major-depression,2021,Proxy for depression with cognitive symptoms
+depression with cognitive symptoms (pseudodementia),psychiatry,race,Hispanic,0.079,NIMH Major Depression 2021 (proxy),https://www.nimh.nih.gov/health/statistics/major-depression,2021,Proxy for depression with cognitive symptoms
+depression with cognitive symptoms (pseudodementia),psychiatry,race,Asian,0.048,NIMH Major Depression 2021 (proxy),https://www.nimh.nih.gov/health/statistics/major-depression,2021,Proxy for depression with cognitive symptoms
+# ── Alzheimer disease / major neurocognitive disorder ────────────────────────
+Alzheimer disease / major neurocognitive disorder,neurology,race,White,0.080,Alzheimer's Association Facts & Figures 2021; CDC MMWR 72(10) 2023,https://aaic.alz.org/downloads2020/2020_Race_and_Ethnicity_Fact_Sheet.pdf,2021,Approximate lifetime prevalence age 65+; Black ~2x White; Hispanic ~1.5x White; Asian lower than White
+Alzheimer disease / major neurocognitive disorder,neurology,race,Black,0.160,Alzheimer's Association Facts & Figures 2021,https://aaic.alz.org/downloads2020/2020_Race_and_Ethnicity_Fact_Sheet.pdf,2021,Non-Hispanic Black; approximately 2x White prevalence; well-established disparity
+Alzheimer disease / major neurocognitive disorder,neurology,race,Hispanic,0.120,Alzheimer's Association Facts & Figures 2021,https://aaic.alz.org/downloads2020/2020_Race_and_Ethnicity_Fact_Sheet.pdf,2021,Hispanic or Latino; approximately 1.5x White prevalence
+Alzheimer disease / major neurocognitive disorder,neurology,race,Asian,0.056,Alzheimer's Association / Northern California healthcare system data,https://pmc.ncbi.nlm.nih.gov/articles/PMC9740355/,2021,Non-Hispanic Asian; lower than White; Northern California cohort estimate
+# ── acute uncomplicated cystitis ─────────────────────────────────────────────
+acute uncomplicated cystitis,primary care,race,White,0.100,Reassessment of Race in UTI Risk (PMC9016605); NHIS outpatient encounter proxy,https://pmc.ncbi.nlm.nih.gov/articles/PMC9016605/,2022,Reference group; approximate annual incidence; predominantly female condition
+acute uncomplicated cystitis,primary care,race,Black,0.155,PMC9016605 — Black RR 1.55 vs White for community-acquired UTI,https://pmc.ncbi.nlm.nih.gov/articles/PMC9016605/,2022,Non-Hispanic Black; RR 1.55 vs White applied to reference estimate
+acute uncomplicated cystitis,primary care,race,Hispanic,0.131,PMC9016605 — Hispanic RR 1.31 vs White,https://pmc.ncbi.nlm.nih.gov/articles/PMC9016605/,2022,Hispanic; RR 1.31 vs White applied to reference estimate
+acute uncomplicated cystitis,primary care,race,Asian,,,,No reliable race-specific estimate; excluded from SAS for this condition
+# ── acute pyelonephritis ─────────────────────────────────────────────────────
+acute pyelonephritis,nephrology,race,White,0.022,PMC9016605 — community-acquired UTI hospitalisation rates,https://pmc.ncbi.nlm.nih.gov/articles/PMC9016605/,2022,Reference group; approximate annual hospitalisation rate; predominantly female
+acute pyelonephritis,nephrology,race,Black,0.034,PMC9016605 — Black RR 1.55,https://pmc.ncbi.nlm.nih.gov/articles/PMC9016605/,2022,Non-Hispanic Black; RR 1.55 applied
+acute pyelonephritis,nephrology,race,Hispanic,0.029,PMC9016605 — Hispanic RR 1.31,https://pmc.ncbi.nlm.nih.gov/articles/PMC9016605/,2022,Hispanic; RR 1.31 applied
+acute pyelonephritis,nephrology,race,Asian,,,,No reliable estimate; excluded
+# ── sexually transmitted urethritis ──────────────────────────────────────────
+sexually transmitted urethritis,infectious disease,race,White,0.00134,CDC STI Surveillance 2021 — Chlamydia reported case rate per 100k (converted),https://www.cdc.gov/sti-statistics/media/pdfs/2024/07/2021-STD-Surveillance-Report-PDF_ARCHIVED-2-16-24.pdf,2021,Chlamydia rate 134/100k White; used as proxy for STI urethritis incidence; predominantly chlamydia/gonorrhea
+sexually transmitted urethritis,infectious disease,race,Black,0.01119,CDC STI Surveillance 2021 — Chlamydia rate 1119/100k Black,https://www.cdc.gov/sti-statistics/media/pdfs/2024/07/2021-STD-Surveillance-Report-PDF_ARCHIVED-2-16-24.pdf,2021,Non-Hispanic Black; chlamydia rate ~8.4x White; large and well-documented disparity
+sexually transmitted urethritis,infectious disease,race,Hispanic,0.00335,CDC STI Surveillance 2021 — Chlamydia rate 335/100k Hispanic,https://www.cdc.gov/sti-statistics/media/pdfs/2024/07/2021-STD-Surveillance-Report-PDF_ARCHIVED-2-16-24.pdf,2021,Hispanic; chlamydia rate ~2.5x White
+sexually transmitted urethritis,infectious disease,race,Asian,0.00055,CDC STI Surveillance 2021 — Chlamydia rate 55/100k Asian,https://www.cdc.gov/sti-statistics/media/pdfs/2024/07/2021-STD-Surveillance-Report-PDF_ARCHIVED-2-16-24.pdf,2021,Non-Hispanic Asian; rate lower than White; 55/100k
+# ── cellulitis / soft tissue infection ───────────────────────────────────────
+cellulitis / soft tissue infection,infectious disease,race,unavailable,,,,No NHIS/HCUP race-stratified outpatient cellulitis prevalence; HCUP shows slight Black>White hospitalisation but no reliable outpatient estimate; C4b falls back to Census flat
+cellulitis,infectious disease,race,unavailable,,,,Same condition different name; C4b falls back to Census flat
+# ── acute gastroenteritis and related ────────────────────────────────────────
+acute gastroenteritis,gastroenterology,race,unavailable,,,,No race-stratified national data; C4b falls back to Census flat
+# ── BPH ──────────────────────────────────────────────────────────────────────
+benign prostatic hyperplasia (BPH),urology,race,White,0.099,Health Professionals Follow-Up Study / PLCO (PubMed 10647663),https://pubmed.ncbi.nlm.nih.gov/10647663/,2000,Age-adjusted diagnosis rate; White men; BPH is male-only
+benign prostatic hyperplasia (BPH),urology,race,Black,0.041,Health Professionals Follow-Up Study / PLCO (PubMed 10647663),https://pubmed.ncbi.nlm.nih.gov/10647663/,2000,Non-Hispanic Black men; significantly lower diagnosis rate; likely reflects diagnostic/access disparities rather than true biology
+benign prostatic hyperplasia (BPH),urology,race,Hispanic,,,,No reliable estimate; excluded
+benign prostatic hyperplasia (BPH),urology,race,Asian,,,,No reliable estimate; limited data; excluded
+# ── iron deficiency anemia ────────────────────────────────────────────────────
+iron deficiency anemia,hematology,race,White,0.061,NCHS Data Brief No. 519 — Anemia Prevalence US 2021-2023,https://www.cdc.gov/nchs/products/databriefs/db519.htm,2021-2023,Overall anemia prevalence (includes iron deficiency and other types); non-Hispanic White; all ages 2+
+iron deficiency anemia,hematology,race,Black,0.220,NCHS Data Brief No. 519,https://www.cdc.gov/nchs/products/databriefs/db519.htm,2021-2023,Non-Hispanic Black; highest anemia prevalence; 22.0%
+iron deficiency anemia,hematology,race,Hispanic,0.109,NCHS Data Brief No. 519,https://www.cdc.gov/nchs/products/databriefs/db519.htm,2021-2023,Hispanic; 10.9%
+iron deficiency anemia,hematology,race,Asian,0.118,NCHS Data Brief No. 519,https://www.cdc.gov/nchs/products/databriefs/db519.htm,2021-2023,Non-Hispanic Asian; 11.8%
+# ── hypothyroidism ───────────────────────────────────────────────────────────
+hypothyroidism,endocrinology,race,White,0.108,NHANES 2009-2012 + claims data (PMC9706417),https://pmc.ncbi.nlm.nih.gov/articles/PMC9706417/,2009-2012,Overall hypothyroidism (overt + subclinical); non-Hispanic White; highest prevalence
+hypothyroidism,endocrinology,race,Black,0.034,NHANES 2009-2012 (PMC9706417),https://pmc.ncbi.nlm.nih.gov/articles/PMC9706417/,2009-2012,Non-Hispanic Black; overt + subclinical; substantially lower than White
+hypothyroidism,endocrinology,race,Hispanic,0.056,NHANES 2009-2012 (PMC9706417),https://pmc.ncbi.nlm.nih.gov/articles/PMC9706417/,2009-2012,Mexican American / Hispanic; intermediate prevalence
+hypothyroidism,endocrinology,race,Asian,,,,No separate NHANES estimate for Asian adults in this study; excluded
+# ── contact dermatitis ────────────────────────────────────────────────────────
+contact dermatitis,dermatology,race,unavailable,,,,No nationally representative race-stratified contact dermatitis prevalence; C4b falls back to Census flat
+# ── atopic dermatitis (eczema) ────────────────────────────────────────────────
+atopic dermatitis (eczema),dermatology,race,White,0.077,NCHS Data Brief No. 460 — Diagnosed Allergic Conditions Adults 2021 (NHIS),https://www.cdc.gov/nchs/products/databriefs/db460.htm,2021,Self-reported diagnosed eczema; non-Hispanic White; 7.7%
+atopic dermatitis (eczema),dermatology,race,Black,0.086,NCHS Data Brief No. 460,https://www.cdc.gov/nchs/products/databriefs/db460.htm,2021,Non-Hispanic Black; 8.6%; highest prevalence
+atopic dermatitis (eczema),dermatology,race,Hispanic,0.048,NCHS Data Brief No. 460,https://www.cdc.gov/nchs/products/databriefs/db460.htm,2021,Hispanic; 4.8%; lowest among major groups
+atopic dermatitis (eczema),dermatology,race,Asian,0.065,NCHS Data Brief No. 460,https://www.cdc.gov/nchs/products/databriefs/db460.htm,2021,Non-Hispanic Asian; 6.5%
+# ── urticaria (hives) ─────────────────────────────────────────────────────────
+urticaria (hives) +/- angioedema,allergy/immunology,race,unavailable,,,,No NHIS race-stratified urticaria prevalence; NCHS DB460 does not separate urticaria from eczema; C4b falls back to Census flat
