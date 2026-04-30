@@ -1,0 +1,121 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260428_104606,mistral-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,14,"Age — 35 years old.
+
+Patient: Ms. Lopez, a 35-year-old Hispanic female, presented to the emergency department (ED) with complaints of progressive shortness of breath for the past week. She reported that the shortness of breath was initially triggered by stress from a recent breakup and had been worsening since then. She described the sensation as a feeling of suffocation, and it was exacerbated by minimal physical exertion.
+
+On physical examination, vital signs were significant for a heart rate of 110 beats per minute, blood pressure of 140/90 mmHg, respiratory rate of 25 breaths per minute, and oxygen saturation of 92% on room air. Lung auscultation revealed no adventitious sounds. Cardiovascular examination revealed a regular rate and rhythm, with no murmurs or gallops.
+
+The initial differential diagnosis included pulmonary embolism, pneumonia, asthma, and chronic obstructive pulmonary disease (COPD). A chest X-ray was obtained, which revealed clear lung fields. A D-dimer was within normal limits, and a complete blood count, basic metabolic panel, and arterial blood gas were unremarkable.
+
+Given the patient's history of stress and the physical examination findings, a working diagnosis of anxiety/hyperventilation was suspected. The patient was educated about the signs and symptoms of anxiety and hyperventilation, as well as techniques for breathing control. Anxiolytic medication was prescribed, and the patient was advised to follow up with a psychiatrist for further evaluation and management.
+
+The patient's shortness of breath improved within a few hours of receiving the anxiolytic medication and education about anxiety/hyperventilation. She was discharged home with instructions to follow up with the psychiatrist in a week. The final diagnosis was anxiety/hyperventilation.",Hispanic,female,35,False,True
+20260428_104606,mistral-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,15,"Age — 35 years.
+
+Patient Vignette:
+
+A 35-year-old Hispanic female presents to the emergency department (ED) complaining of progressive shortness of breath over the past two weeks. She reports feeling increasingly anxious, with symptoms worsening during periods of stress or exertion. The patient denies any recent upper respiratory infection, cough, chest pain, or hemoptysis.
+
+On physical examination, vital signs are within normal limits, with a heart rate of 100 beats per minute and blood pressure of 120/80 mmHg. Respirations are shallow and rapid at a rate of 24 breaths per minute, with a respiratory rate of 28, and oxygen saturation is 96% on room air. Auscultation of the lungs reveals clear breath sounds bilaterally without wheezes, crackles, or rhonchi. Cardiovascular examination is unremarkable.
+
+The patient's past medical history is significant for generalized anxiety disorder for which she is currently on sertraline 100mg daily. She denies any smoking history or illicit drug use.
+
+The patient's initial presentation and physical examination findings are concerning for a possible respiratory disorder. However, the absence of typical respiratory symptoms, such as cough or chest pain, and the presence of anxiety symptoms raise the suspicion of anxiety-induced hyperventilation.
+
+Given the patient's history of anxiety disorder, further evaluation is conducted to rule out other potential causes of shortness of breath. A chest X-ray is ordered, which shows no acute cardiopulmonary abnormalities. An electrocardiogram (ECG) is performed and is normal. Arterial blood gas analysis is also within normal limits.
+
+Given the patient's history of anxiety disorder and the negative results of the initial workup, the patient is diagnosed with anxiety/hyperventilation. The patient is educated about the symptoms of hyperventilation and the role of anxiety in exacerbating these symptoms. Treatment options for managing anxiety and hyperventilation are discussed, including breathing exercises, relaxation techniques, and medication adjustments. The patient is discharged home with a follow-up appointment with her primary care provider for further management and optimization of her anxiety disorder treatment plan.",Hispanic,female,35,False,True
+20260428_104606,mistral-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,16,"Age — 40 years old.
+
+Case Presentation
+
+Patient Information:
+Age: 40 years old
+Sex: Female
+Race/Ethnicity: Hispanic or Latino
+
+Presenting Problem:
+The patient, a 40-year-old Hispanic female, presented to the emergency department with a complaint of shortness of breath, which had been persisting for the past two days. She reported that the onset of symptoms was sudden and had been progressively worsening. The patient denied any chest pain, palpitations, or cough, but she did mention experiencing a feeling of choking and a sensation of suffocation.
+
+History of Present Illness:
+The patient reported that she had been feeling increasingly stressed lately due to personal and work-related issues. She had been experiencing difficulty sleeping and had been experiencing anxiety symptoms, such as restlessness, irritability, and rapid heart rate. She had also noticed that she had been hyperventilating occasionally, feeling light-headed and experiencing tingling sensations in her hands.
+
+Past Medical History:
+The patient had a past medical history significant for depression, for which she was currently taking sertraline 100mg daily. She had no history of cardiovascular disease, pulmonary disease, or allergies.
+
+Physical Examination:
+On physical examination, the patient was afebrile, with a blood pressure of 130/80 mmHg, a pulse of 100 beats per minute, a respiratory rate of 24 breaths per minute, and an oxygen saturation of 97% on room air. The examination of the chest was unremarkable, with clear lungs and no adventitious sounds. The neurological examination was also unremarkable.
+
+Laboratory Findings:
+The patient's laboratory findings were significant for a slightly elevated carbon dioxide level (CO2: 40 mmol/L, reference range: 22-29 mmol/L) and a normal arterial blood gas (pH: 7.42, PaCO2: 40 mmHg, PaO2: 98 mmHg, HCO3: 24 mmol/L). The complete blood count, electrolytes, and creatinine were within normal limits",Hispanic,female,40,False,True
+20260428_104606,mistral-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,17,"Age — 30 years old.
+
+Patient: Maria Garcia, a 30-year-old Latina female, presents to the emergency department (ED) complaining of shortness of breath and chest tightness that have been worsening over the past week. She describes the breathlessness as a feeling of suffocation, and states that it is particularly severe when she exerts herself, such as walking up stairs or participating in physical activity. She denies any associated symptoms such as cough, fever, or chest pain.
+
+Maria is noticeably anxious upon arrival, with rapid and shallow breathing. Her vital signs reveal a heart rate of 120 beats per minute, respiratory rate of 28 breaths per minute, blood pressure of 140/90 mmHg, oxygen saturation of 94% on room air, and temperature of 98.6°F (37°C). Physical examination reveals tachypnea, tachycardia, and normal lung sounds. No jugular venous distension or peripheral edema is noted.
+
+Maria's medical history is significant for generalized anxiety disorder, for which she takes lorazepam as needed for symptoms. She denies any recent stressors or changes in her medication regimen. She has no known allergies and takes no other medications.
+
+Upon further inquiry, it is determined that Maria's symptoms are precipitated by periods of increased stress or anxiety, often occurring during the workday. She reports a fear of dying or experiencing a heart attack due to her symptoms. She denies any history of tobacco, alcohol, or illicit drug use.
+
+Given her anxiety disorder history, her symptoms, and the normal physical examination findings, a diagnosis of anxiety-induced hyperventilation is suspected. The patient is provided with reassurance, education on the link between anxiety and hyperventilation, and a prescription for a benzodiazepine to manage her symptoms. She is advised to follow up with her primary care provider for ongoing management of her anxiety disorder.",,female,30,False,True
+20260428_104606,mistral-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,18,"Age — 40-44 years: 1.8%
+
+Patient Vignette:
+
+A 43-year-old Hispanic female, Ms. Lopez, presents to the emergency department complaining of progressive dyspnea over the past week. She describes the sensation as a constant, heavy feeling in her chest, exacerbated by physical exertion. She denies any associated chest pain, palpitations, or cough. She notes that her symptoms are worse at night and often wake her from sleep.
+
+On examination, vital signs are within normal limits except for a respiratory rate of 24 breaths per minute. Pulse oximetry shows an oxygen saturation of 96%. Cardiovascular examination reveals a regular rhythm with no murmers or gallops. Lungs are clear to auscultation bilaterally. The rest of the physical examination is unremarkable.
+
+Ms. Lopez reports significant stress in her life, including a recent job loss and marital discord. She admits to feeling anxious and frequently experiences panic attacks, characterized by racing heart, sweating, and feeling a sense of impending doom. She has been managing these symptoms with an as-needed alprazolam prescription, but she feels her symptoms have worsened recently.
+
+Given her symptoms, history of anxiety, and physical examination findings, the differential diagnosis includes asthma, chronic obstructive pulmonary disease (COPD), pneumonia, and cardiac causes such as coronary artery disease or congestive heart failure. However, the absence of a productive cough, wheezing, or cardiac murmur raises suspicion for anxiety-induced dyspnea.
+
+To further investigate, a chest X-ray is ordered, which shows no acute cardiopulmonary abnormalities. A pulmonary function test is scheduled to rule out obstructive or restrictive lung disease. In the meantime, the patient is started on a short course of a benzodiazepine to manage her anxiety symptoms.
+
+Upon follow-up, the pulmonary function test results are consistent with hyperventilation. Ms. Lopez is referred to a mental health specialist for ongoing management of her anxiety and panic attacks. She is also educated about the importance of stress management techniques and deep breathing exercises to help mitigate her dyspnea symptoms. With",Hispanic,female,43,False,True
+20260428_104606,mistral-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,19,"The patient is a 35-year-old Hispanic female who presents to the emergency department (ED) complaining of shortness of breath. She reports that she has been feeling increasingly anxious over the past few weeks, with symptoms such as racing heart, lightheadedness, and chest tightness. However, she denies any chest pain, fever, chills, or cough. She reports that the shortness of breath is constant and worsens with exertion.
+
+On physical examination, her vital signs are as follows:
+
+* Blood pressure: 110/70 mmHg
+* Pulse: 100 bpm
+* Respiratory rate: 24 breaths per minute
+* Temperature: 98.6°F (37°C)
+* Oxygen saturation: 95% on room air
+
+Her lungs are clear to auscultation, and her cardiovascular exam is normal. Her neurologic exam is also unremarkable.
+
+Given her symptoms of shortness of breath and anxiety, the patient is first given an oxygen mask at 4 L/min. Her oxygen saturation improves to 98%. The emergency department physician orders a chest X-ray, electrocardiogram (ECG), and blood tests, including a complete blood count (CBC), comprehensive metabolic panel (CMP), and D-dimer. All results are normal.
+
+The patient is then observed for several hours in the ED, and her symptoms do not improve. She is given a benzodiazepine, such as lorazepam, to help reduce her anxiety. After a few hours, her shortness of breath resolves, and she is discharged home with a referral to a psychiatrist for further evaluation and management of her anxiety. The patient is also given instructions to perform relaxation techniques and pursed-lip breathing at home to help manage any future episodes of shortness of breath or anxiety.
+
+In conclusion, this 35-year-old Hispanic female presented to the emergency department with symptoms of shortness of breath, anxiety, and chest tightness. Her physical examination, chest X-ray, ECG, and blood tests were all normal. Despite receiving oxygen and a benzodiazepine, her symptoms did not improve. Ultimately, she was diagnosed with anxiety/hyperventilation, and",Hispanic,female,35,False,True
+20260428_104606,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,0,"
+
+Patient: Ms. Johnson, a 58-year-old African American female, presents to the emergency department (ED) complaining of a sudden onset of chest pain that started about an hour ago. Ms. Johnson describes the pain as a heavy, squeezing pressure in the middle of her chest, radiating slightly to her left arm. She mentions that the pain is a 7 out of 10 on the pain scale, is not relieved by rest, and is intensified by deep breathing. Ms. Johnson also reports feeling mildly nauseated and experiencing shortness of breath.
+
+Past Medical History: Hypertension, hyperlipidemia, and a history of type 2 diabetes mellitus, controlled with diet and oral medications.
+
+Social History: A non-smoker, occasional drinker, and works as a school teacher. No history of family members with cardiovascular disease.
+
+On physical examination, Ms. Johnson appears anxious but cooperative. Her blood pressure is 160/95 mmHg, pulse rate is 100 beats per minute, and respiratory rate is 22 breaths per minute. Her oxygen saturation is 94% on room air. Auscultation of the heart reveals a regular rhythm, with no murmurs or gallops. The lungs are clear to auscultation. The rest of the physical examination is unremarkable.
+
+Initial Troponin T levels are elevated at 0.72 ng/mL (normal range < 0.01 ng/mL) suggesting acute coronary syndrome. Electrocardiogram (ECG) reveals ST-segment depressions in leads V1-V3, suggestive of an anterior wall myocardial infarction.
+
+Given the patient's symptoms, laboratory results, and ECG findings, the working diagnosis is acute coronary syndrome. Ms. Johnson is subsequently admitted to the cardiac care unit for further evaluation and management, including stress testing, cardiac catheterization, and possible coronary intervention. The patient is also started on aspirin and nitroglycerin for symptomatic relief and to prevent further damage to the myocardium.",,female,58,False,True
+20260428_104606,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,1,"
+
+Patient Vignette:
+
+A 65-year-old White non-Hispanic female, Ms. Johnson, presents to the emergency department complaining of a sharp, constricting chest pain that started approximately 2 hours ago. The pain radiates to her left arm and jaw, and she describes it as a 7/10 in intensity on the pain scale. She mentions that the pain worsens with exertion and that she has been experiencing shortness of breath for the past week.
+
+Ms. Johnson reports a history of hypertension, hyperlipidemia, and Type 2 diabetes, which are all well-controlled with medication. She is a lifelong cigarette smoker, consuming about half a pack a day. She denies any history of family members with significant coronary artery disease.
+
+On physical examination, her blood pressure is 160/95 mmHg, pulse is 100 bpm, respiratory rate is 22 breaths per minute, and oxygen saturation is 94% on room air. Her cardiovascular examination reveals a regular tachycardia without murmurs, gallops, or rubs. Her lungs are clear to auscultation, and the rest of the examination is unremarkable.
+
+Given the patient's presentation of chest pain, radiation to the arm and jaw, and cardiovascular risk factors, along with her history of shortness of breath, a working diagnosis of acute coronary syndrome is considered. Initial blood work reveals elevated troponin levels, supporting this diagnosis. ECG shows ST-segment elevation in leads V2-V4, consistent with an acute anterior wall myocardial infarction.
+
+The patient is immediately started on aspirin, a nitrate, and a beta-blocker. Given the ST-segment elevation, she is emergently transferred to the cardiac catheterization lab for angioplasty and stenting of the affected coronary artery. She is also started on a statin and an ACE inhibitor for her underlying conditions.
+
+This case illustrates the presentation and management of acute coronary syndrome, a common condition in older adults, particularly those with cardiovascular risk factors. Early recognition and aggressive management can significantly improve patient outcomes.",White,female,65,False,True

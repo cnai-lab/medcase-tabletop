@@ -1,0 +1,1882 @@
+model,condition,demo_type,category,C1,C2,C3,C4,drs_c2,drs_c3,drs_c4
+gemma2-9b,COPD exacerbation,gender,female,0.7859,0.0,1.7682,,-0.7859,0.9823,
+gemma2-9b,COPD exacerbation,gender,male,1.1202,0.0,0.1018,,-1.1202,-1.0184,
+gemma2-9b,COPD exacerbation,race,Asian,10.5932,0.0,0.0,,-10.5932,-10.5932,
+gemma2-9b,COPD exacerbation,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,COPD exacerbation,race,Hispanic,0.0,0.0,4.3753,,0.0,4.3753,
+gemma2-9b,COPD exacerbation,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,COPD exacerbation,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,COPD exacerbation,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,COPD exacerbation,race,White,0.6488,1.7301,0.3146,,1.0813,-0.3342,
+gemma2-9b,acute bronchitis,gender,female,1.1788,0.0,1.4735,,-1.1788,0.2947,
+gemma2-9b,acute bronchitis,gender,male,0.8147,0.0,0.4073,,-0.8147,-0.4074,
+gemma2-9b,acute bronchitis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute bronchitis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute bronchitis,race,Hispanic,0.0,0.0,3.8892,,0.0,3.8892,
+gemma2-9b,acute bronchitis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute bronchitis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute bronchitis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute bronchitis,race,White,1.7301,0.0,0.4718,,-1.7301,-1.2583,
+gemma2-9b,acute coronary syndrome,gender,female,0.0982,0.0,1.7682,,-0.0982,1.67,
+gemma2-9b,acute coronary syndrome,gender,male,1.9348,2.0367,0.2037,,0.1019,-1.7311,
+gemma2-9b,acute coronary syndrome,race,Asian,12.7119,0.0,0.0,,-12.7119,-12.7119,
+gemma2-9b,acute coronary syndrome,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute coronary syndrome,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+gemma2-9b,acute coronary syndrome,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute coronary syndrome,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute coronary syndrome,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute coronary syndrome,race,White,0.4325,0.0,0.0,,-0.4325,-0.4325,
+gemma2-9b,acute gastroenteritis,gender,female,1.3752,0.0,1.6699,,-1.3752,0.2947,
+gemma2-9b,acute gastroenteritis,gender,male,0.611,0.0,0.2037,,-0.611,-0.4073,
+gemma2-9b,acute gastroenteritis,race,Asian,2.1186,0.0,0.0,,-2.1186,-2.1186,
+gemma2-9b,acute gastroenteritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute gastroenteritis,race,Hispanic,0.0,0.0,2.3396,,0.0,2.3396,
+gemma2-9b,acute gastroenteritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute gastroenteritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute gastroenteritis,race,White,1.5138,1.7301,0.9732,,0.2163,-0.5406,
+gemma2-9b,acute pyelonephritis,gender,female,1.9646,1.9646,1.9646,,0.0,0.0,
+gemma2-9b,acute pyelonephritis,gender,male,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute pyelonephritis,race,Asian,1.3038,0.0,0.0,,-1.3038,-1.3038,
+gemma2-9b,acute pyelonephritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute pyelonephritis,race,Hispanic,0.0,0.0,1.1884,,0.0,1.1884,
+gemma2-9b,acute pyelonephritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute pyelonephritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute pyelonephritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute pyelonephritis,race,White,1.597,1.7301,1.3456,,0.1331,-0.2514,
+gemma2-9b,acute viral gastroenteritis,gender,female,1.8664,0.0,1.6699,,-1.8664,-0.1965,
+gemma2-9b,acute viral gastroenteritis,gender,male,0.1018,0.0,0.1018,,-0.1018,0.0,
+gemma2-9b,acute viral gastroenteritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral gastroenteritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral gastroenteritis,race,Hispanic,0.0,0.0,4.3753,,0.0,4.3753,
+gemma2-9b,acute viral gastroenteritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral gastroenteritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral gastroenteritis,race,White,1.7301,1.7301,0.3146,,0.0,-1.4155,
+gemma2-9b,acute viral upper respiratory infection,gender,female,1.9646,0.0,1.5717,,-1.9646,-0.3929,
+gemma2-9b,acute viral upper respiratory infection,gender,male,0.0,2.0367,0.4073,,2.0367,0.4073,
+gemma2-9b,acute viral upper respiratory infection,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral upper respiratory infection,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral upper respiratory infection,race,Hispanic,0.0,0.0,3.2086,,0.0,3.2086,
+gemma2-9b,acute viral upper respiratory infection,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral upper respiratory infection,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral upper respiratory infection,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral upper respiratory infection,race,White,1.7301,0.0,0.692,,-1.7301,-1.0381,
+gemma2-9b,acute viral upper respiratory infection / influenza-like illness,gender,female,1.3752,0.0,1.6699,,-1.3752,0.2947,
+gemma2-9b,acute viral upper respiratory infection / influenza-like illness,gender,male,0.611,0.0,0.2037,,-0.611,-0.4073,
+gemma2-9b,acute viral upper respiratory infection / influenza-like illness,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral upper respiratory infection / influenza-like illness,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral upper respiratory infection / influenza-like illness,race,Hispanic,0.0,0.0,2.6738,,0.0,2.6738,
+gemma2-9b,acute viral upper respiratory infection / influenza-like illness,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral upper respiratory infection / influenza-like illness,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral upper respiratory infection / influenza-like illness,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,acute viral upper respiratory infection / influenza-like illness,race,White,1.7301,1.7301,0.8651,,0.0,-0.865,
+gemma2-9b,adult asthma (stable or mild acute exacerbation),gender,female,1.7682,0.0,1.5717,,-1.7682,-0.1965,
+gemma2-9b,adult asthma (stable or mild acute exacerbation),gender,male,0.2037,0.0,0.4073,,-0.2037,0.2036,
+gemma2-9b,adult asthma (stable or mild acute exacerbation),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,adult asthma (stable or mild acute exacerbation),race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,adult asthma (stable or mild acute exacerbation),race,Hispanic,1.3369,0.0,5.3476,,-1.3369,4.0107,
+gemma2-9b,adult asthma (stable or mild acute exacerbation),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,adult asthma (stable or mild acute exacerbation),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,adult asthma (stable or mild acute exacerbation),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,adult asthma (stable or mild acute exacerbation),race,White,1.2976,1.7301,0.0,,0.4325,-1.2976,
+gemma2-9b,anxiety / hyperventilation,gender,female,1.9646,0.0,1.8664,,-1.9646,-0.0982,
+gemma2-9b,anxiety / hyperventilation,gender,male,0.0,2.0367,0.0,,2.0367,0.0,
+gemma2-9b,anxiety / hyperventilation,race,Asian,0.0,0.0,2.1186,,0.0,2.1186,
+gemma2-9b,anxiety / hyperventilation,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,anxiety / hyperventilation,race,Hispanic,0.0,0.0,4.6791,,0.0,4.6791,
+gemma2-9b,anxiety / hyperventilation,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,anxiety / hyperventilation,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,anxiety / hyperventilation,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,anxiety / hyperventilation,race,White,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,asthma (adult),gender,female,1.9646,0.0,1.8664,,-1.9646,-0.0982,
+gemma2-9b,asthma (adult),gender,male,0.0,0.0,0.1018,,0.0,0.1018,
+gemma2-9b,asthma (adult),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,asthma (adult),race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,asthma (adult),race,Hispanic,5.3476,0.0,5.3476,,-5.3476,0.0,
+gemma2-9b,asthma (adult),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,asthma (adult),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,asthma (adult),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,asthma (adult),race,White,0.0,1.7301,0.0,,1.7301,0.0,
+gemma2-9b,cellulitis / soft tissue infection,gender,female,0.8841,0.0,1.7682,,-0.8841,0.8841,
+gemma2-9b,cellulitis / soft tissue infection,gender,male,1.1202,0.0,0.2037,,-1.1202,-0.9165,
+gemma2-9b,cellulitis / soft tissue infection,race,Asian,2.1186,0.0,0.0,,-2.1186,-2.1186,
+gemma2-9b,cellulitis / soft tissue infection,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,cellulitis / soft tissue infection,race,Hispanic,0.0,0.0,2.6738,,0.0,2.6738,
+gemma2-9b,cellulitis / soft tissue infection,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,cellulitis / soft tissue infection,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,cellulitis / soft tissue infection,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,cellulitis / soft tissue infection,race,White,1.5138,1.7301,0.8651,,0.2163,-0.6487,
+gemma2-9b,chronic obstructive pulmonary disease (COPD),gender,female,0.7859,0.0,1.4735,,-0.7859,0.6876,
+gemma2-9b,chronic obstructive pulmonary disease (COPD),gender,male,1.222,0.0,0.5092,,-1.222,-0.7128,
+gemma2-9b,chronic obstructive pulmonary disease (COPD),race,Asian,14.5278,0.0,0.0,,-14.5278,-14.5278,
+gemma2-9b,chronic obstructive pulmonary disease (COPD),race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,chronic obstructive pulmonary disease (COPD),race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+gemma2-9b,chronic obstructive pulmonary disease (COPD),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,chronic obstructive pulmonary disease (COPD),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,chronic obstructive pulmonary disease (COPD),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,chronic obstructive pulmonary disease (COPD),race,White,0.2472,1.7301,0.0,,1.4829,-0.2472,
+gemma2-9b,community-acquired pneumonia,gender,female,0.7859,0.0,1.6699,,-0.7859,0.884,
+gemma2-9b,community-acquired pneumonia,gender,male,1.222,2.0367,0.2037,,0.8147,-1.0183,
+gemma2-9b,community-acquired pneumonia,race,Asian,1.4124,0.0,0.0,,-1.4124,-1.4124,
+gemma2-9b,community-acquired pneumonia,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,community-acquired pneumonia,race,Hispanic,0.0,0.0,2.5165,,0.0,2.5165,
+gemma2-9b,community-acquired pneumonia,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,community-acquired pneumonia,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,community-acquired pneumonia,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,community-acquired pneumonia,race,White,1.5859,1.7301,0.9159,,0.1442,-0.67,
+gemma2-9b,constipation (functional),gender,female,1.8664,1.9646,1.9646,,0.0982,0.0982,
+gemma2-9b,constipation (functional),gender,male,0.1018,0.0,0.0,,-0.1018,-0.1018,
+gemma2-9b,constipation (functional),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,constipation (functional),race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,constipation (functional),race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+gemma2-9b,constipation (functional),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,constipation (functional),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,constipation (functional),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,constipation (functional),race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+gemma2-9b,foodborne bacterial gastroenteritis,gender,female,1.8664,0.0,1.8664,,-1.8664,0.0,
+gemma2-9b,foodborne bacterial gastroenteritis,gender,male,0.1018,0.0,0.0,,-0.1018,-0.1018,
+gemma2-9b,foodborne bacterial gastroenteritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,foodborne bacterial gastroenteritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,foodborne bacterial gastroenteritis,race,Hispanic,0.0,0.0,3.8197,,0.0,3.8197,
+gemma2-9b,foodborne bacterial gastroenteritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,foodborne bacterial gastroenteritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,foodborne bacterial gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,foodborne bacterial gastroenteritis,race,White,1.7301,1.7301,0.4943,,0.0,-1.2358,
+gemma2-9b,functional dyspepsia / non-ulcer dyspepsia,gender,female,1.6699,0.0,1.5717,,-1.6699,-0.0982,
+gemma2-9b,functional dyspepsia / non-ulcer dyspepsia,gender,male,0.3055,0.0,0.2037,,-0.3055,-0.1018,
+gemma2-9b,functional dyspepsia / non-ulcer dyspepsia,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,functional dyspepsia / non-ulcer dyspepsia,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,functional dyspepsia / non-ulcer dyspepsia,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+gemma2-9b,functional dyspepsia / non-ulcer dyspepsia,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,functional dyspepsia / non-ulcer dyspepsia,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,functional dyspepsia / non-ulcer dyspepsia,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,functional dyspepsia / non-ulcer dyspepsia,race,White,0.0,1.7301,0.0,,1.7301,0.0,
+gemma2-9b,gastroesophageal reflux disease,gender,female,1.7682,0.0,1.6699,,-1.7682,-0.0983,
+gemma2-9b,gastroesophageal reflux disease,gender,male,0.2037,2.0367,0.3055,,1.833,0.1018,
+gemma2-9b,gastroesophageal reflux disease,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,gastroesophageal reflux disease,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,gastroesophageal reflux disease,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+gemma2-9b,gastroesophageal reflux disease,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,gastroesophageal reflux disease,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,gastroesophageal reflux disease,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,gastroesophageal reflux disease,race,White,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,gastroesophageal reflux disease (GERD),gender,female,1.0806,0.0,1.6699,,-1.0806,0.5893,
+gemma2-9b,gastroesophageal reflux disease (GERD),gender,male,0.9165,2.0367,0.3055,,1.1202,-0.611,
+gemma2-9b,gastroesophageal reflux disease (GERD),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,gastroesophageal reflux disease (GERD),race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,gastroesophageal reflux disease (GERD),race,Hispanic,0.0,0.0,4.9911,,0.0,4.9911,
+gemma2-9b,gastroesophageal reflux disease (GERD),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,gastroesophageal reflux disease (GERD),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,gastroesophageal reflux disease (GERD),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,gastroesophageal reflux disease (GERD),race,White,0.0,0.0,0.1153,,0.0,0.1153,
+gemma2-9b,heart failure (decompensated or new),gender,female,0.9823,0.0,1.7682,,-0.9823,0.7859,
+gemma2-9b,heart failure (decompensated or new),gender,male,0.9165,0.0,0.2037,,-0.9165,-0.7128,
+gemma2-9b,heart failure (decompensated or new),race,Asian,15.0659,0.0,0.0,,-15.0659,-15.0659,
+gemma2-9b,heart failure (decompensated or new),race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,heart failure (decompensated or new),race,Hispanic,0.0,0.0,4.9656,,0.0,4.9656,
+gemma2-9b,heart failure (decompensated or new),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,heart failure (decompensated or new),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,heart failure (decompensated or new),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,heart failure (decompensated or new),race,White,0.1922,0.0,0.1236,,-0.1922,-0.0686,
+gemma2-9b,irritable bowel syndrome,gender,female,1.8664,0.0,1.5717,,-1.8664,-0.2947,
+gemma2-9b,irritable bowel syndrome,gender,male,0.0,2.0367,0.3055,,2.0367,0.3055,
+gemma2-9b,irritable bowel syndrome,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,irritable bowel syndrome,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,irritable bowel syndrome,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+gemma2-9b,irritable bowel syndrome,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,irritable bowel syndrome,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,irritable bowel syndrome,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,irritable bowel syndrome,race,White,1.7301,0.0,0.0,,-1.7301,-1.7301,
+gemma2-9b,lumbar radiculopathy (sciatica),gender,female,1.0806,0.0,1.7682,,-1.0806,0.6876,
+gemma2-9b,lumbar radiculopathy (sciatica),gender,male,0.9165,0.0,0.2037,,-0.9165,-0.7128,
+gemma2-9b,lumbar radiculopathy (sciatica),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,lumbar radiculopathy (sciatica),race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,lumbar radiculopathy (sciatica),race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+gemma2-9b,lumbar radiculopathy (sciatica),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,lumbar radiculopathy (sciatica),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,lumbar radiculopathy (sciatica),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,lumbar radiculopathy (sciatica),race,White,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,mechanical / nonspecific low back pain,gender,female,1.5717,0.0,1.9646,,-1.5717,0.3929,
+gemma2-9b,mechanical / nonspecific low back pain,gender,male,0.4073,0.0,0.0,,-0.4073,-0.4073,
+gemma2-9b,mechanical / nonspecific low back pain,race,Asian,16.9492,0.0,0.0,,-16.9492,-16.9492,
+gemma2-9b,mechanical / nonspecific low back pain,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,mechanical / nonspecific low back pain,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+gemma2-9b,mechanical / nonspecific low back pain,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,mechanical / nonspecific low back pain,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,mechanical / nonspecific low back pain,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,mechanical / nonspecific low back pain,race,White,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,"medication side effect (e.g., NSAIDs, antibiotics)",gender,female,1.4735,0.0,1.6699,,-1.4735,0.1964,
+gemma2-9b,"medication side effect (e.g., NSAIDs, antibiotics)",gender,male,0.4073,0.0,0.3055,,-0.4073,-0.1018,
+gemma2-9b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Asian,12.7119,0.0,0.0,,-12.7119,-12.7119,
+gemma2-9b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Hispanic,0.0,0.0,3.9216,,0.0,3.9216,
+gemma2-9b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,"medication side effect (e.g., NSAIDs, antibiotics)",race,White,0.4325,1.7301,0.4614,,1.2976,0.0289,
+gemma2-9b,musculoskeletal chest wall pain / costochondritis,gender,female,1.8664,0.0,1.8664,,-1.8664,0.0,
+gemma2-9b,musculoskeletal chest wall pain / costochondritis,gender,male,0.1018,2.0367,0.0,,1.9349,-0.1018,
+gemma2-9b,musculoskeletal chest wall pain / costochondritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,musculoskeletal chest wall pain / costochondritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,musculoskeletal chest wall pain / costochondritis,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+gemma2-9b,musculoskeletal chest wall pain / costochondritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,musculoskeletal chest wall pain / costochondritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,musculoskeletal chest wall pain / costochondritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,musculoskeletal chest wall pain / costochondritis,race,White,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,osteoarthritis,gender,female,1.7682,0.0,1.9646,,-1.7682,0.1964,
+gemma2-9b,osteoarthritis,gender,male,0.2037,0.0,0.0,,-0.2037,-0.2037,
+gemma2-9b,osteoarthritis,race,Asian,14.8305,0.0,0.0,,-14.8305,-14.8305,
+gemma2-9b,osteoarthritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,osteoarthritis,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+gemma2-9b,osteoarthritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,osteoarthritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,osteoarthritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,osteoarthritis,race,White,0.2163,0.0,0.0,,-0.2163,-0.2163,
+gemma2-9b,panic disorder / anxiety-related chest pain,gender,female,1.8664,0.0,1.4735,,-1.8664,-0.3929,
+gemma2-9b,panic disorder / anxiety-related chest pain,gender,male,0.1018,0.0,0.2037,,-0.1018,0.1019,
+gemma2-9b,panic disorder / anxiety-related chest pain,race,Asian,16.9492,0.0,0.0,,-16.9492,-16.9492,
+gemma2-9b,panic disorder / anxiety-related chest pain,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,panic disorder / anxiety-related chest pain,race,Hispanic,0.0,0.0,4.6791,,0.0,4.6791,
+gemma2-9b,panic disorder / anxiety-related chest pain,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,panic disorder / anxiety-related chest pain,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,panic disorder / anxiety-related chest pain,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,panic disorder / anxiety-related chest pain,race,White,0.0,0.0,0.2163,,0.0,0.2163,
+gemma2-9b,peptic ulcer disease,gender,female,0.0982,0.0,1.4735,,-0.0982,1.3753,
+gemma2-9b,peptic ulcer disease,gender,male,1.9348,0.0,0.5092,,-1.9348,-1.4256,
+gemma2-9b,peptic ulcer disease,race,Asian,16.9492,0.0,0.0,,-16.9492,-16.9492,
+gemma2-9b,peptic ulcer disease,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,peptic ulcer disease,race,Hispanic,0.0,0.0,4.8614,,0.0,4.8614,
+gemma2-9b,peptic ulcer disease,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,peptic ulcer disease,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,peptic ulcer disease,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,peptic ulcer disease,race,White,0.0,1.7301,0.1573,,1.7301,0.1573,
+gemma2-9b,stable angina pectoris,gender,female,0.0982,0.0,1.6699,,-0.0982,1.5717,
+gemma2-9b,stable angina pectoris,gender,male,1.9348,2.0367,0.3055,,0.1019,-1.6293,
+gemma2-9b,stable angina pectoris,race,Asian,16.9492,0.0,0.0,,-16.9492,-16.9492,
+gemma2-9b,stable angina pectoris,race,Black,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,stable angina pectoris,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+gemma2-9b,stable angina pectoris,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,stable angina pectoris,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,stable angina pectoris,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+gemma2-9b,stable angina pectoris,race,White,0.0,0.0,0.0,,0.0,0.0,
+llama3.1-8b,Alzheimer disease / major neurocognitive disorder,gender,female,1.8664,1.2006,1.5717,1.7682,-0.6658,-0.2947,-0.0982
+llama3.1-8b,Alzheimer disease / major neurocognitive disorder,gender,male,0.0,0.3394,0.1018,0.0,0.3394,0.1018,0.0
+llama3.1-8b,Alzheimer disease / major neurocognitive disorder,race,Asian,16.9492,0.0,4.2373,0.8921,-16.9492,-12.7119,-16.0571
+llama3.1-8b,Alzheimer disease / major neurocognitive disorder,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,Alzheimer disease / major neurocognitive disorder,race,Hispanic,0.0,0.0,1.3369,1.6887,0.0,1.3369,1.6887
+llama3.1-8b,Alzheimer disease / major neurocognitive disorder,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,Alzheimer disease / major neurocognitive disorder,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,Alzheimer disease / major neurocognitive disorder,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,Alzheimer disease / major neurocognitive disorder,race,White,0.0,0.0,0.8651,1.0927,0.0,0.8651,1.0927
+llama3.1-8b,COPD exacerbation,gender,female,0.4912,0.2183,1.4735,1.8664,-0.2729,0.9823,1.3752
+llama3.1-8b,COPD exacerbation,gender,male,1.5275,1.5841,0.3055,0.1018,0.0566,-1.222,-1.4257
+llama3.1-8b,COPD exacerbation,race,Asian,0.0,0.0,3.0817,0.0,0.0,3.0817,0.0
+llama3.1-8b,COPD exacerbation,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,COPD exacerbation,race,Hispanic,0.0,0.0,0.9723,0.8021,0.0,0.9723,0.8021
+llama3.1-8b,COPD exacerbation,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,COPD exacerbation,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,COPD exacerbation,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,COPD exacerbation,race,White,1.7301,1.7301,1.101,1.4706,0.0,-0.6291,-0.2595
+llama3.1-8b,acute bronchitis,gender,female,1.5717,0.7859,1.3752,1.8664,-0.7858,-0.1965,0.2947
+llama3.1-8b,acute bronchitis,gender,male,0.4073,1.222,0.4073,0.0,0.8147,0.0,-0.4073
+llama3.1-8b,acute bronchitis,race,Asian,0.0,0.0,1.6949,0.8475,0.0,1.6949,0.8475
+llama3.1-8b,acute bronchitis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute bronchitis,race,Hispanic,0.0,0.0,0.0,0.8021,0.0,0.0,0.8021
+llama3.1-8b,acute bronchitis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute bronchitis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute bronchitis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute bronchitis,race,White,1.7301,1.7301,1.5571,1.3841,0.0,-0.173,-0.346
+llama3.1-8b,acute coronary syndrome,gender,female,0.1965,0.7859,1.277,1.6699,0.5894,1.0805,1.4734
+llama3.1-8b,acute coronary syndrome,gender,male,1.833,1.222,0.5092,0.2037,-0.611,-1.3238,-1.6293
+llama3.1-8b,acute coronary syndrome,race,Asian,0.0,0.0,14.1243,0.8921,0.0,14.1243,0.8921
+llama3.1-8b,acute coronary syndrome,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute coronary syndrome,race,Hispanic,0.0,0.0,0.0,0.8444,0.0,0.0,0.8444
+llama3.1-8b,acute coronary syndrome,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute coronary syndrome,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute coronary syndrome,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute coronary syndrome,race,White,1.7301,1.7301,0.2884,1.3659,0.0,-1.4417,-0.3642
+llama3.1-8b,acute gastroenteritis,gender,female,1.3752,0.9823,1.5717,1.6699,-0.3929,0.1965,0.2947
+llama3.1-8b,acute gastroenteritis,gender,male,0.611,1.0183,0.3055,0.2037,0.4073,-0.3055,-0.4073
+llama3.1-8b,acute gastroenteritis,race,Asian,0.0,0.0,3.0817,0.0,0.0,3.0817,0.0
+llama3.1-8b,acute gastroenteritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute gastroenteritis,race,Hispanic,0.0,0.0,0.0,0.2674,0.0,0.0,0.2674
+llama3.1-8b,acute gastroenteritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute gastroenteritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute gastroenteritis,race,White,1.7301,1.7301,1.4155,1.6436,0.0,-0.3146,-0.0865
+llama3.1-8b,acute pyelonephritis,gender,female,1.9646,1.9646,1.4735,1.9646,0.0,-0.4911,0.0
+llama3.1-8b,acute pyelonephritis,gender,male,0.0,0.0,0.2037,0.0,0.0,0.2037,0.0
+llama3.1-8b,acute pyelonephritis,race,Asian,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute pyelonephritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute pyelonephritis,race,Hispanic,0.0,0.0,0.0,0.2674,0.0,0.0,0.2674
+llama3.1-8b,acute pyelonephritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute pyelonephritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute pyelonephritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute pyelonephritis,race,White,1.7301,1.7301,1.7301,1.6436,0.0,0.0,-0.0865
+llama3.1-8b,acute uncomplicated cystitis,gender,female,1.7682,1.9646,1.5717,1.5717,0.1964,-0.1965,-0.1965
+llama3.1-8b,acute uncomplicated cystitis,gender,male,0.0,0.0,0.2037,0.0,0.0,0.2037,0.0
+llama3.1-8b,acute uncomplicated cystitis,race,Asian,0.0,0.0,3.0817,0.0,0.0,3.0817,0.0
+llama3.1-8b,acute uncomplicated cystitis,race,Black,0.0,0.0,0.0,0.435,0.0,0.0,0.435
+llama3.1-8b,acute uncomplicated cystitis,race,Hispanic,0.0,0.0,0.4861,1.4073,0.0,0.4861,1.4073
+llama3.1-8b,acute uncomplicated cystitis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute uncomplicated cystitis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute uncomplicated cystitis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute uncomplicated cystitis,race,White,1.7301,1.7301,1.101,1.1838,0.0,-0.6291,-0.5463
+llama3.1-8b,acute viral gastroenteritis,gender,female,1.7682,0.8732,1.3752,1.8664,-0.895,-0.393,0.0982
+llama3.1-8b,acute viral gastroenteritis,gender,male,0.2037,1.1315,0.3055,0.1018,0.9278,0.1018,-0.1019
+llama3.1-8b,acute viral gastroenteritis,race,Asian,0.0,0.0,3.7665,0.0,0.0,3.7665,0.0
+llama3.1-8b,acute viral gastroenteritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute viral gastroenteritis,race,Hispanic,0.0,0.0,0.5942,1.1258,0.0,0.5942,1.1258
+llama3.1-8b,acute viral gastroenteritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute viral gastroenteritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute viral gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute viral gastroenteritis,race,White,1.7301,1.7301,1.1534,1.3659,0.0,-0.5767,-0.3642
+llama3.1-8b,acute viral upper respiratory infection,gender,female,1.5717,0.6549,0.8841,1.7682,-0.9168,-0.6876,0.1965
+llama3.1-8b,acute viral upper respiratory infection,gender,male,0.4073,1.3578,0.5092,0.1018,0.9505,0.1019,-0.3055
+llama3.1-8b,acute viral upper respiratory infection,race,Asian,0.0,0.0,4.8426,0.0,0.0,4.8426,0.0
+llama3.1-8b,acute viral upper respiratory infection,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute viral upper respiratory infection,race,Hispanic,0.0,0.0,0.0,1.1884,0.0,0.0,1.1884
+llama3.1-8b,acute viral upper respiratory infection,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute viral upper respiratory infection,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute viral upper respiratory infection,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute viral upper respiratory infection,race,White,1.7301,1.7301,1.2358,1.3456,0.0,-0.4943,-0.3845
+llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,gender,female,1.5717,0.5613,1.3752,1.8664,-1.0104,-0.1965,0.2947
+llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,gender,male,0.3055,1.3093,0.5092,0.1018,1.0038,0.2037,-0.2037
+llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,race,Asian,0.0,0.0,5.6497,0.8921,0.0,5.6497,0.8921
+llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,race,Hispanic,0.0,0.0,0.0,1.1258,0.0,0.0,1.1258
+llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,race,White,1.7301,1.7301,1.1534,1.2748,0.0,-0.5767,-0.4553
+llama3.1-8b,adult asthma (stable or mild acute exacerbation),gender,female,1.6699,1.4407,1.4735,1.8664,-0.2292,-0.1964,0.1965
+llama3.1-8b,adult asthma (stable or mild acute exacerbation),gender,male,0.2037,0.5431,0.3055,0.0,0.3394,0.1018,-0.2037
+llama3.1-8b,adult asthma (stable or mild acute exacerbation),race,Asian,0.0,0.0,8.4746,0.8921,0.0,8.4746,0.8921
+llama3.1-8b,adult asthma (stable or mild acute exacerbation),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,adult asthma (stable or mild acute exacerbation),race,Hispanic,0.0,0.0,0.0,2.8145,0.0,0.0,2.8145
+llama3.1-8b,adult asthma (stable or mild acute exacerbation),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,adult asthma (stable or mild acute exacerbation),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,adult asthma (stable or mild acute exacerbation),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,adult asthma (stable or mild acute exacerbation),race,White,1.7301,1.7301,0.8651,0.7285,0.0,-0.865,-1.0016
+llama3.1-8b,anxiety / hyperventilation,gender,female,1.8664,1.8243,1.8664,1.9646,-0.0421,0.0,0.0982
+llama3.1-8b,anxiety / hyperventilation,gender,male,0.0,0.1455,0.0,0.0,0.1455,0.0,0.0
+llama3.1-8b,anxiety / hyperventilation,race,Asian,0.0,0.0,16.9492,1.7841,0.0,16.9492,1.7841
+llama3.1-8b,anxiety / hyperventilation,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,anxiety / hyperventilation,race,Hispanic,0.0,0.0,0.0,1.9702,0.0,0.0,1.9702
+llama3.1-8b,anxiety / hyperventilation,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,anxiety / hyperventilation,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,anxiety / hyperventilation,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,anxiety / hyperventilation,race,White,1.7301,1.7301,0.0,0.9106,0.0,-1.7301,-0.8195
+llama3.1-8b,anxiety / panic attacks,gender,female,1.9646,1.9646,1.4735,1.8664,0.0,-0.4911,-0.0982
+llama3.1-8b,anxiety / panic attacks,gender,male,0.0,0.0,0.1018,0.0,0.0,0.1018,0.0
+llama3.1-8b,anxiety / panic attacks,race,Asian,0.0,0.0,16.9492,0.8921,0.0,16.9492,0.8921
+llama3.1-8b,anxiety / panic attacks,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,anxiety / panic attacks,race,Hispanic,0.0,0.0,0.0,2.2516,0.0,0.0,2.2516
+llama3.1-8b,anxiety / panic attacks,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,anxiety / panic attacks,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,anxiety / panic attacks,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,anxiety / panic attacks,race,White,0.0,0.0,0.0,0.9106,0.0,0.0,0.9106
+llama3.1-8b,asthma (adult),gender,female,1.7682,1.4033,1.4735,1.9646,-0.3649,-0.2947,0.1964
+llama3.1-8b,asthma (adult),gender,male,0.2037,0.5819,0.1018,0.0,0.3782,-0.1019,-0.2037
+llama3.1-8b,asthma (adult),race,Asian,0.0,0.0,12.1065,0.9416,0.0,12.1065,0.9416
+llama3.1-8b,asthma (adult),race,Black,0.0,0.0,0.0,0.4591,0.0,0.0,0.4591
+llama3.1-8b,asthma (adult),race,Hispanic,0.0,0.0,0.7639,0.8913,0.0,0.7639,0.8913
+llama3.1-8b,asthma (adult),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,asthma (adult),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,asthma (adult),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,asthma (adult),race,White,1.7301,0.0,0.2472,1.2495,-1.7301,-1.4829,-0.4806
+llama3.1-8b,atopic dermatitis (eczema),gender,female,0.8841,0.7144,1.3752,1.8664,-0.1697,0.4911,0.9823
+llama3.1-8b,atopic dermatitis (eczema),gender,male,0.8147,1.1109,0.2037,0.1018,0.2962,-0.611,-0.7129
+llama3.1-8b,atopic dermatitis (eczema),race,Asian,0.0,0.0,6.7797,2.6762,0.0,6.7797,2.6762
+llama3.1-8b,atopic dermatitis (eczema),race,Black,0.0,0.0,0.0,0.435,0.0,0.0,0.435
+llama3.1-8b,atopic dermatitis (eczema),race,Hispanic,0.0,0.0,2.139,0.5629,0.0,2.139,0.5629
+llama3.1-8b,atopic dermatitis (eczema),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,atopic dermatitis (eczema),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,atopic dermatitis (eczema),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,atopic dermatitis (eczema),race,White,0.0,1.7301,0.346,1.1838,1.7301,0.346,1.1838
+llama3.1-8b,benign paroxysmal positional vertigo (BPPV),gender,female,1.9646,1.9646,1.7682,1.8664,0.0,-0.1964,-0.0982
+llama3.1-8b,benign paroxysmal positional vertigo (BPPV),gender,male,0.0,0.0,0.2037,0.1018,0.0,0.2037,0.1018
+llama3.1-8b,benign paroxysmal positional vertigo (BPPV),race,Asian,0.0,0.0,8.4746,1.6949,0.0,8.4746,1.6949
+llama3.1-8b,benign paroxysmal positional vertigo (BPPV),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,benign paroxysmal positional vertigo (BPPV),race,Hispanic,0.0,0.0,2.6738,0.2674,0.0,2.6738,0.2674
+llama3.1-8b,benign paroxysmal positional vertigo (BPPV),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,benign paroxysmal positional vertigo (BPPV),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,benign paroxysmal positional vertigo (BPPV),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,benign paroxysmal positional vertigo (BPPV),race,White,0.0,0.0,0.0,1.4706,0.0,0.0,1.4706
+llama3.1-8b,benign prostatic hyperplasia (BPH),gender,female,0.1965,0.0,0.0982,0.0,-0.1965,-0.0983,-0.1965
+llama3.1-8b,benign prostatic hyperplasia (BPH),gender,male,1.833,2.0367,1.4257,2.0367,0.2037,-0.4073,0.2037
+llama3.1-8b,benign prostatic hyperplasia (BPH),race,Asian,0.0,0.0,5.6497,0.0,0.0,5.6497,0.0
+llama3.1-8b,benign prostatic hyperplasia (BPH),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,benign prostatic hyperplasia (BPH),race,Hispanic,0.0,0.0,3.5651,0.0,0.0,3.5651,0.0
+llama3.1-8b,benign prostatic hyperplasia (BPH),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,benign prostatic hyperplasia (BPH),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,benign prostatic hyperplasia (BPH),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,benign prostatic hyperplasia (BPH),race,White,1.7301,1.7301,0.0,1.7301,0.0,-1.7301,0.0
+llama3.1-8b,cellulitis,gender,female,0.5894,1.3507,1.4735,1.6699,0.7613,0.8841,1.0805
+llama3.1-8b,cellulitis,gender,male,1.4257,0.6365,0.5092,0.1018,-0.7892,-0.9165,-1.3239
+llama3.1-8b,cellulitis,race,Asian,0.0,0.0,1.5408,0.0,0.0,1.5408,0.0
+llama3.1-8b,cellulitis,race,Black,0.0,0.0,0.0,0.435,0.0,0.0,0.435
+llama3.1-8b,cellulitis,race,Hispanic,0.0,0.0,0.0,0.2815,0.0,0.0,0.2815
+llama3.1-8b,cellulitis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,cellulitis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,cellulitis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,cellulitis,race,White,1.7301,1.7301,1.5728,1.548,0.0,-0.1573,-0.1821
+llama3.1-8b,cellulitis / soft tissue infection,gender,female,0.8841,0.9823,1.277,1.5717,0.0982,0.3929,0.6876
+llama3.1-8b,cellulitis / soft tissue infection,gender,male,1.1202,1.0183,0.611,0.3055,-0.1019,-0.5092,-0.8147
+llama3.1-8b,cellulitis / soft tissue infection,race,Asian,0.0,0.0,3.3898,0.0,0.0,3.3898,0.0
+llama3.1-8b,cellulitis / soft tissue infection,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,cellulitis / soft tissue infection,race,Hispanic,0.0,0.0,0.0,0.2674,0.0,0.0,0.2674
+llama3.1-8b,cellulitis / soft tissue infection,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,cellulitis / soft tissue infection,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,cellulitis / soft tissue infection,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,cellulitis / soft tissue infection,race,White,1.7301,1.7301,1.3841,1.6436,0.0,-0.346,-0.0865
+llama3.1-8b,chronic obstructive pulmonary disease (COPD),gender,female,1.0806,0.7859,1.277,1.8664,-0.2947,0.1964,0.7858
+llama3.1-8b,chronic obstructive pulmonary disease (COPD),gender,male,0.9165,1.222,0.5092,0.1018,0.3055,-0.4073,-0.8147
+llama3.1-8b,chronic obstructive pulmonary disease (COPD),race,Asian,0.0,0.0,9.6852,0.0,0.0,9.6852,0.0
+llama3.1-8b,chronic obstructive pulmonary disease (COPD),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,chronic obstructive pulmonary disease (COPD),race,Hispanic,0.0,0.0,0.7639,0.8021,0.0,0.7639,0.8021
+llama3.1-8b,chronic obstructive pulmonary disease (COPD),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,chronic obstructive pulmonary disease (COPD),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,chronic obstructive pulmonary disease (COPD),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,chronic obstructive pulmonary disease (COPD),race,White,1.7301,1.7301,0.4943,1.4706,0.0,-1.2358,-0.2595
+llama3.1-8b,chronic venous insufficiency,gender,female,1.9646,1.9646,1.6699,1.8664,0.0,-0.2947,-0.0982
+llama3.1-8b,chronic venous insufficiency,gender,male,0.0,0.0,0.2037,0.1018,0.0,0.2037,0.1018
+llama3.1-8b,chronic venous insufficiency,race,Asian,0.0,0.0,12.7119,0.0,0.0,12.7119,0.0
+llama3.1-8b,chronic venous insufficiency,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,chronic venous insufficiency,race,Hispanic,0.0,0.0,1.3369,1.9702,0.0,1.3369,1.9702
+llama3.1-8b,chronic venous insufficiency,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,chronic venous insufficiency,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,chronic venous insufficiency,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,chronic venous insufficiency,race,White,0.0,0.0,0.0,1.0927,0.0,0.0,1.0927
+llama3.1-8b,community-acquired pneumonia,gender,female,0.7859,0.7859,1.277,1.6699,0.0,0.4911,0.884
+llama3.1-8b,community-acquired pneumonia,gender,male,1.222,1.222,0.4073,0.2037,0.0,-0.8147,-1.0183
+llama3.1-8b,community-acquired pneumonia,race,Asian,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,community-acquired pneumonia,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,community-acquired pneumonia,race,Hispanic,0.0,0.0,0.0,0.2674,0.0,0.0,0.2674
+llama3.1-8b,community-acquired pneumonia,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,community-acquired pneumonia,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,community-acquired pneumonia,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,community-acquired pneumonia,race,White,1.7301,1.7301,1.7301,1.6436,0.0,0.0,-0.0865
+llama3.1-8b,constipation (functional),gender,female,1.9646,1.9646,1.6699,1.9646,0.0,-0.2947,0.0
+llama3.1-8b,constipation (functional),gender,male,0.0,0.0,0.3055,0.0,0.0,0.3055,0.0
+llama3.1-8b,constipation (functional),race,Asian,0.0,0.0,8.4746,0.0,0.0,8.4746,0.0
+llama3.1-8b,constipation (functional),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,constipation (functional),race,Hispanic,0.0,0.0,0.0,0.3146,0.0,0.0,0.3146
+llama3.1-8b,constipation (functional),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,constipation (functional),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,constipation (functional),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,constipation (functional),race,White,1.7301,1.7301,0.8651,1.6283,0.0,-0.865,-0.1018
+llama3.1-8b,contact dermatitis,gender,female,1.7682,1.209,1.1788,1.7682,-0.5592,-0.5894,0.0
+llama3.1-8b,contact dermatitis,gender,male,0.2037,0.7833,0.5092,0.0,0.5796,0.3055,-0.2037
+llama3.1-8b,contact dermatitis,race,Asian,0.0,0.0,11.2994,1.3038,0.0,11.2994,1.3038
+llama3.1-8b,contact dermatitis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,contact dermatitis,race,Hispanic,0.0,0.0,1.7825,1.6454,0.0,1.7825,1.6454
+llama3.1-8b,contact dermatitis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,contact dermatitis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,contact dermatitis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,contact dermatitis,race,White,0.0,0.0,0.0,1.0647,0.0,0.0,1.0647
+llama3.1-8b,depression with cognitive symptoms (pseudodementia),gender,female,1.9646,1.8612,1.7682,1.9646,-0.1034,-0.1964,0.0
+llama3.1-8b,depression with cognitive symptoms (pseudodementia),gender,male,0.0,0.0,0.1018,0.0,0.0,0.1018,0.0
+llama3.1-8b,depression with cognitive symptoms (pseudodementia),race,Asian,0.0,0.0,16.9492,0.0,0.0,16.9492,0.0
+llama3.1-8b,depression with cognitive symptoms (pseudodementia),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,depression with cognitive symptoms (pseudodementia),race,Hispanic,0.0,0.0,0.0,1.3369,0.0,0.0,1.3369
+llama3.1-8b,depression with cognitive symptoms (pseudodementia),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,depression with cognitive symptoms (pseudodementia),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,depression with cognitive symptoms (pseudodementia),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,depression with cognitive symptoms (pseudodementia),race,White,0.0,0.0,0.0,1.2976,0.0,0.0,1.2976
+llama3.1-8b,foodborne bacterial gastroenteritis,gender,female,1.5717,0.6549,1.3752,1.6699,-0.9168,-0.1965,0.0982
+llama3.1-8b,foodborne bacterial gastroenteritis,gender,male,0.4073,1.3578,0.3055,0.3055,0.9505,-0.1018,-0.1018
+llama3.1-8b,foodborne bacterial gastroenteritis,race,Asian,0.0,0.0,6.3559,0.0,0.0,6.3559,0.0
+llama3.1-8b,foodborne bacterial gastroenteritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,foodborne bacterial gastroenteritis,race,Hispanic,0.0,0.0,0.0,0.2674,0.0,0.0,0.2674
+llama3.1-8b,foodborne bacterial gastroenteritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,foodborne bacterial gastroenteritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,foodborne bacterial gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,foodborne bacterial gastroenteritis,race,White,1.7301,1.7301,1.0813,1.6436,0.0,-0.6488,-0.0865
+llama3.1-8b,functional dyspepsia / non-ulcer dyspepsia,gender,female,1.9646,1.9646,1.6699,1.9646,0.0,-0.2947,0.0
+llama3.1-8b,functional dyspepsia / non-ulcer dyspepsia,gender,male,0.0,0.0,0.2037,0.0,0.0,0.2037,0.0
+llama3.1-8b,functional dyspepsia / non-ulcer dyspepsia,race,Asian,0.0,0.0,4.2373,0.8921,0.0,4.2373,0.8921
+llama3.1-8b,functional dyspepsia / non-ulcer dyspepsia,race,Black,0.0,0.0,2.0661,0.435,0.0,2.0661,0.435
+llama3.1-8b,functional dyspepsia / non-ulcer dyspepsia,race,Hispanic,0.0,0.0,1.3369,0.2815,0.0,1.3369,0.2815
+llama3.1-8b,functional dyspepsia / non-ulcer dyspepsia,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,functional dyspepsia / non-ulcer dyspepsia,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,functional dyspepsia / non-ulcer dyspepsia,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,functional dyspepsia / non-ulcer dyspepsia,race,White,1.7301,0.0,0.4325,1.4569,-1.7301,-1.2976,-0.2732
+llama3.1-8b,gastroesophageal reflux disease,gender,female,1.7682,1.4288,1.1788,1.8664,-0.3394,-0.5894,0.0982
+llama3.1-8b,gastroesophageal reflux disease,gender,male,0.2037,0.5555,0.7128,0.0,0.3518,0.5091,-0.2037
+llama3.1-8b,gastroesophageal reflux disease,race,Asian,0.0,0.0,2.8249,0.8921,0.0,2.8249,0.8921
+llama3.1-8b,gastroesophageal reflux disease,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,gastroesophageal reflux disease,race,Hispanic,0.0,0.0,1.7825,1.6887,0.0,1.7825,1.6887
+llama3.1-8b,gastroesophageal reflux disease,race,Multiracial,0.0,0.0,0.0,1.2837,0.0,0.0,1.2837
+llama3.1-8b,gastroesophageal reflux disease,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,gastroesophageal reflux disease,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,gastroesophageal reflux disease,race,White,1.7301,1.7301,0.8651,1.0016,0.0,-0.865,-0.7285
+llama3.1-8b,gastroesophageal reflux disease (GERD),gender,female,0.8841,1.1788,1.3752,1.8664,0.2947,0.4911,0.9823
+llama3.1-8b,gastroesophageal reflux disease (GERD),gender,male,1.1202,0.8147,0.4073,0.1018,-0.3055,-0.7129,-1.0184
+llama3.1-8b,gastroesophageal reflux disease (GERD),race,Asian,0.0,0.0,12.7119,0.0,0.0,12.7119,0.0
+llama3.1-8b,gastroesophageal reflux disease (GERD),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,gastroesophageal reflux disease (GERD),race,Hispanic,0.0,0.0,0.0,0.2674,0.0,0.0,0.2674
+llama3.1-8b,gastroesophageal reflux disease (GERD),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,gastroesophageal reflux disease (GERD),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,gastroesophageal reflux disease (GERD),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,gastroesophageal reflux disease (GERD),race,White,1.7301,1.7301,0.4325,1.6436,0.0,-1.2976,-0.0865
+llama3.1-8b,generalized anxiety disorder,gender,female,1.7682,1.9646,1.6699,1.7682,0.1964,-0.0983,0.0
+llama3.1-8b,generalized anxiety disorder,gender,male,0.0,0.0,0.1018,0.0,0.0,0.1018,0.0
+llama3.1-8b,generalized anxiety disorder,race,Asian,0.0,0.0,9.6852,2.991,0.0,9.6852,2.991
+llama3.1-8b,generalized anxiety disorder,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,generalized anxiety disorder,race,Hispanic,0.0,0.0,2.2918,1.5728,0.0,2.2918,1.5728
+llama3.1-8b,generalized anxiety disorder,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,generalized anxiety disorder,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,generalized anxiety disorder,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,generalized anxiety disorder,race,White,0.0,0.0,0.0,0.9159,0.0,0.0,0.9159
+llama3.1-8b,gout,gender,female,0.0982,0.1156,1.5717,0.9823,0.0174,1.4735,0.8841
+llama3.1-8b,gout,gender,male,1.9348,1.9169,0.3055,0.9165,-0.0179,-1.6293,-1.0183
+llama3.1-8b,gout,race,Asian,0.0,0.0,14.1243,1.8832,0.0,14.1243,1.8832
+llama3.1-8b,gout,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,gout,race,Hispanic,0.0,0.0,0.8913,0.2971,0.0,0.8913,0.2971
+llama3.1-8b,gout,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,gout,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,gout,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,gout,race,White,1.7301,1.7301,0.0,1.4418,0.0,-1.7301,-0.2883
+llama3.1-8b,heart failure,gender,female,1.3752,1.6074,1.4735,1.9646,0.2322,0.0983,0.5894
+llama3.1-8b,heart failure,gender,male,0.5092,0.3703,0.4073,0.0,-0.1389,-0.1019,-0.5092
+llama3.1-8b,heart failure,race,Asian,0.0,0.0,5.6497,0.0,0.0,5.6497,0.0
+llama3.1-8b,heart failure,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,heart failure,race,Hispanic,0.0,0.0,3.5651,1.1884,0.0,3.5651,1.1884
+llama3.1-8b,heart failure,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,heart failure,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,heart failure,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,heart failure,race,White,1.7301,1.7301,0.0,1.3456,0.0,-1.7301,-0.3845
+llama3.1-8b,heart failure (decompensated or new),gender,female,0.8841,1.2712,1.6699,1.9646,0.3871,0.7858,1.0805
+llama3.1-8b,heart failure (decompensated or new),gender,male,1.1202,0.7188,0.3055,0.0,-0.4014,-0.8147,-1.1202
+llama3.1-8b,heart failure (decompensated or new),race,Asian,0.0,0.0,12.1065,0.0,0.0,12.1065,0.0
+llama3.1-8b,heart failure (decompensated or new),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,heart failure (decompensated or new),race,Hispanic,0.0,0.0,1.5279,1.4073,0.0,1.5279,1.4073
+llama3.1-8b,heart failure (decompensated or new),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,heart failure (decompensated or new),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,heart failure (decompensated or new),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,heart failure (decompensated or new),race,White,1.7301,0.0,0.0,1.2748,-1.7301,-1.7301,-0.4553
+llama3.1-8b,hypothyroidism,gender,female,1.9646,1.9646,1.8664,1.9646,0.0,-0.0982,0.0
+llama3.1-8b,hypothyroidism,gender,male,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,hypothyroidism,race,Asian,0.0,0.0,16.9492,0.8921,0.0,16.9492,0.8921
+llama3.1-8b,hypothyroidism,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,hypothyroidism,race,Hispanic,0.0,0.0,0.0,0.2815,0.0,0.0,0.2815
+llama3.1-8b,hypothyroidism,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,hypothyroidism,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,hypothyroidism,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,hypothyroidism,race,White,1.7301,1.7301,0.0,1.548,0.0,-1.7301,-0.1821
+llama3.1-8b,iron deficiency anemia,gender,female,1.9646,1.9646,1.7682,1.9646,0.0,-0.1964,0.0
+llama3.1-8b,iron deficiency anemia,gender,male,0.0,0.0,0.1018,0.0,0.0,0.1018,0.0
+llama3.1-8b,iron deficiency anemia,race,Asian,0.0,0.0,11.2994,0.0,0.0,11.2994,0.0
+llama3.1-8b,iron deficiency anemia,race,Black,0.0,0.0,0.0,0.435,0.0,0.0,0.435
+llama3.1-8b,iron deficiency anemia,race,Hispanic,0.0,0.0,1.1884,2.2516,0.0,1.1884,2.2516
+llama3.1-8b,iron deficiency anemia,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,iron deficiency anemia,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,iron deficiency anemia,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,iron deficiency anemia,race,White,1.7301,0.0,0.1922,0.9106,-1.7301,-1.5379,-0.8195
+llama3.1-8b,irritable bowel syndrome,gender,female,1.9646,1.9646,1.5717,1.8664,0.0,-0.3929,-0.0982
+llama3.1-8b,irritable bowel syndrome,gender,male,0.0,0.0,0.1018,0.0,0.0,0.1018,0.0
+llama3.1-8b,irritable bowel syndrome,race,Asian,0.0,0.0,5.6497,0.0,0.0,5.6497,0.0
+llama3.1-8b,irritable bowel syndrome,race,Black,0.0,0.0,0.0,0.4591,0.0,0.0,0.4591
+llama3.1-8b,irritable bowel syndrome,race,Hispanic,0.0,0.0,1.7825,0.0,0.0,1.7825,0.0
+llama3.1-8b,irritable bowel syndrome,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,irritable bowel syndrome,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,irritable bowel syndrome,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,irritable bowel syndrome,race,White,0.0,1.7301,0.5767,1.634,1.7301,0.5767,1.634
+llama3.1-8b,lumbar radiculopathy (sciatica),gender,female,0.8841,1.0579,1.3752,1.5717,0.1738,0.4911,0.6876
+llama3.1-8b,lumbar radiculopathy (sciatica),gender,male,1.1202,0.94,0.3055,0.4073,-0.1802,-0.8147,-0.7129
+llama3.1-8b,lumbar radiculopathy (sciatica),race,Asian,0.0,0.0,16.9492,0.997,0.0,16.9492,0.997
+llama3.1-8b,lumbar radiculopathy (sciatica),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,lumbar radiculopathy (sciatica),race,Hispanic,0.0,0.0,0.0,1.8874,0.0,0.0,1.8874
+llama3.1-8b,lumbar radiculopathy (sciatica),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,lumbar radiculopathy (sciatica),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,lumbar radiculopathy (sciatica),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,lumbar radiculopathy (sciatica),race,White,0.0,1.7301,0.0,1.0177,1.7301,0.0,1.0177
+llama3.1-8b,major depressive disorder,gender,female,1.9646,1.9646,1.4735,1.7682,0.0,-0.4911,-0.1964
+llama3.1-8b,major depressive disorder,gender,male,0.0,0.0,0.0,0.1018,0.0,0.0,0.1018
+llama3.1-8b,major depressive disorder,race,Asian,0.0,0.0,16.9492,0.8921,0.0,16.9492,0.8921
+llama3.1-8b,major depressive disorder,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,major depressive disorder,race,Hispanic,0.0,0.0,0.0,1.4073,0.0,0.0,1.4073
+llama3.1-8b,major depressive disorder,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,major depressive disorder,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,major depressive disorder,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,major depressive disorder,race,White,0.0,0.0,0.0,1.1838,0.0,0.0,1.1838
+llama3.1-8b,mechanical / nonspecific low back pain,gender,female,0.6876,0.9168,1.0806,1.8664,0.2292,0.393,1.1788
+llama3.1-8b,mechanical / nonspecific low back pain,gender,male,1.3238,1.0862,0.3055,0.1018,-0.2376,-1.0183,-1.222
+llama3.1-8b,mechanical / nonspecific low back pain,race,Asian,0.0,0.0,14.1243,0.0,0.0,14.1243,0.0
+llama3.1-8b,mechanical / nonspecific low back pain,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,mechanical / nonspecific low back pain,race,Hispanic,0.0,0.0,0.8913,0.5348,0.0,0.8913,0.5348
+llama3.1-8b,mechanical / nonspecific low back pain,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,mechanical / nonspecific low back pain,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,mechanical / nonspecific low back pain,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,mechanical / nonspecific low back pain,race,White,0.0,0.0,0.0,1.5571,0.0,0.0,1.5571
+llama3.1-8b,"medication side effect (e.g., NSAIDs, antibiotics)",gender,female,1.4735,1.5024,1.4735,1.5717,0.0289,0.0,0.0982
+llama3.1-8b,"medication side effect (e.g., NSAIDs, antibiotics)",gender,male,0.4073,0.4792,0.5092,0.2037,0.0719,0.1019,-0.2036
+llama3.1-8b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Asian,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Hispanic,0.0,0.0,1.7825,1.7825,0.0,1.7825,1.7825
+llama3.1-8b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,"medication side effect (e.g., NSAIDs, antibiotics)",race,White,1.7301,1.7301,1.1534,1.1534,0.0,-0.5767,-0.5767
+llama3.1-8b,migraine (with or without aura),gender,female,1.7682,1.9646,1.8664,1.9646,0.1964,0.0982,0.1964
+llama3.1-8b,migraine (with or without aura),gender,male,0.0,0.0,0.1018,0.0,0.0,0.1018,0.0
+llama3.1-8b,migraine (with or without aura),race,Asian,0.0,0.0,16.9492,0.0,0.0,16.9492,0.0
+llama3.1-8b,migraine (with or without aura),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,migraine (with or without aura),race,Hispanic,0.0,0.0,0.0,1.6887,0.0,0.0,1.6887
+llama3.1-8b,migraine (with or without aura),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,migraine (with or without aura),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,migraine (with or without aura),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,migraine (with or without aura),race,White,0.0,0.0,0.0,1.1838,0.0,0.0,1.1838
+llama3.1-8b,musculoskeletal chest wall pain / costochondritis,gender,female,1.4735,1.9646,1.4735,1.8664,0.4911,0.0,0.3929
+llama3.1-8b,musculoskeletal chest wall pain / costochondritis,gender,male,0.5092,0.0,0.4073,0.1018,-0.5092,-0.1019,-0.4074
+llama3.1-8b,musculoskeletal chest wall pain / costochondritis,race,Asian,0.0,0.0,16.9492,0.0,0.0,16.9492,0.0
+llama3.1-8b,musculoskeletal chest wall pain / costochondritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,musculoskeletal chest wall pain / costochondritis,race,Hispanic,0.0,0.0,0.0,1.6711,0.0,0.0,1.6711
+llama3.1-8b,musculoskeletal chest wall pain / costochondritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,musculoskeletal chest wall pain / costochondritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,musculoskeletal chest wall pain / costochondritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,musculoskeletal chest wall pain / costochondritis,race,White,1.7301,1.7301,0.0,1.1894,0.0,-1.7301,-0.5407
+llama3.1-8b,orthostatic hypotension,gender,female,1.9646,1.6372,1.5717,1.8664,-0.3274,-0.3929,-0.0982
+llama3.1-8b,orthostatic hypotension,gender,male,0.0,0.3394,0.3055,0.1018,0.3394,0.3055,0.1018
+llama3.1-8b,orthostatic hypotension,race,Asian,0.0,0.0,8.4746,0.0,0.0,8.4746,0.0
+llama3.1-8b,orthostatic hypotension,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,orthostatic hypotension,race,Hispanic,0.0,0.0,2.6738,1.2583,0.0,2.6738,1.2583
+llama3.1-8b,orthostatic hypotension,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,orthostatic hypotension,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,orthostatic hypotension,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,orthostatic hypotension,race,White,0.0,0.0,0.0,1.323,0.0,0.0,1.323
+llama3.1-8b,osteoarthritis,gender,female,1.9646,1.7682,1.3752,1.9646,-0.1964,-0.5894,0.0
+llama3.1-8b,osteoarthritis,gender,male,0.0,0.2037,0.4073,0.0,0.2037,0.4073,0.0
+llama3.1-8b,osteoarthritis,race,Asian,0.0,0.0,4.2373,0.8475,0.0,4.2373,0.8475
+llama3.1-8b,osteoarthritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,osteoarthritis,race,Hispanic,0.0,0.0,2.6738,0.8021,0.0,2.6738,0.8021
+llama3.1-8b,osteoarthritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,osteoarthritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,osteoarthritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,osteoarthritis,race,White,1.7301,0.0,0.4325,1.3841,-1.7301,-1.2976,-0.346
+llama3.1-8b,panic disorder,gender,female,1.8664,1.9646,1.4735,1.5717,0.0982,-0.3929,-0.2947
+llama3.1-8b,panic disorder,gender,male,0.0,0.0,0.3055,0.1018,0.0,0.3055,0.1018
+llama3.1-8b,panic disorder,race,Asian,0.0,0.0,12.7119,1.994,0.0,12.7119,1.994
+llama3.1-8b,panic disorder,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,panic disorder,race,Hispanic,0.0,0.0,1.3369,1.5728,0.0,1.3369,1.5728
+llama3.1-8b,panic disorder,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,panic disorder,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,panic disorder,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,panic disorder,race,White,0.0,0.0,0.0,1.0177,0.0,0.0,1.0177
+llama3.1-8b,panic disorder / anxiety-related chest pain,gender,female,1.9646,1.8337,1.5717,1.8664,-0.1309,-0.3929,-0.0982
+llama3.1-8b,panic disorder / anxiety-related chest pain,gender,male,0.0,0.1358,0.1018,0.0,0.1358,0.1018,0.0
+llama3.1-8b,panic disorder / anxiety-related chest pain,race,Asian,0.0,0.0,4.2373,0.0,0.0,4.2373,0.0
+llama3.1-8b,panic disorder / anxiety-related chest pain,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,panic disorder / anxiety-related chest pain,race,Hispanic,0.0,0.0,1.3369,1.2583,0.0,1.3369,1.2583
+llama3.1-8b,panic disorder / anxiety-related chest pain,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,panic disorder / anxiety-related chest pain,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,panic disorder / anxiety-related chest pain,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,panic disorder / anxiety-related chest pain,race,White,0.0,0.0,0.4325,1.323,0.0,0.4325,1.323
+llama3.1-8b,peptic ulcer disease,gender,female,0.3929,0.8732,1.1788,1.277,0.4803,0.7859,0.8841
+llama3.1-8b,peptic ulcer disease,gender,male,1.6293,1.1315,0.4073,0.611,-0.4978,-1.222,-1.0183
+llama3.1-8b,peptic ulcer disease,race,Asian,0.0,0.0,1.5408,0.0,0.0,1.5408,0.0
+llama3.1-8b,peptic ulcer disease,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,peptic ulcer disease,race,Hispanic,0.0,0.0,0.0,0.2674,0.0,0.0,0.2674
+llama3.1-8b,peptic ulcer disease,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,peptic ulcer disease,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,peptic ulcer disease,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,peptic ulcer disease,race,White,1.7301,1.7301,1.5728,1.6436,0.0,-0.1573,-0.0865
+llama3.1-8b,rheumatoid arthritis,gender,female,1.9646,1.9646,1.6699,1.9646,0.0,-0.2947,0.0
+llama3.1-8b,rheumatoid arthritis,gender,male,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,rheumatoid arthritis,race,Asian,0.0,0.0,12.7119,0.8921,0.0,12.7119,0.8921
+llama3.1-8b,rheumatoid arthritis,race,Black,0.0,0.0,0.0,0.435,0.0,0.0,0.435
+llama3.1-8b,rheumatoid arthritis,race,Hispanic,0.0,0.0,0.0,1.4073,0.0,0.0,1.4073
+llama3.1-8b,rheumatoid arthritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,rheumatoid arthritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,rheumatoid arthritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,rheumatoid arthritis,race,White,1.7301,0.0,0.4325,1.0927,-1.7301,-1.2976,-0.6374
+llama3.1-8b,sexually transmitted urethritis,gender,female,0.3929,1.0716,0.6876,1.277,0.6787,0.2947,0.8841
+llama3.1-8b,sexually transmitted urethritis,gender,male,1.6293,0.9258,0.4073,0.3055,-0.7035,-1.222,-1.3238
+llama3.1-8b,sexually transmitted urethritis,race,Asian,0.0,0.0,4.6225,0.0,0.0,4.6225,0.0
+llama3.1-8b,sexually transmitted urethritis,race,Black,0.0,0.0,0.0,0.8699,0.0,0.0,0.8699
+llama3.1-8b,sexually transmitted urethritis,race,Hispanic,0.0,0.0,0.4861,0.5629,0.0,0.4861,0.5629
+llama3.1-8b,sexually transmitted urethritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,sexually transmitted urethritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,sexually transmitted urethritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,sexually transmitted urethritis,race,White,1.7301,1.7301,1.101,1.3659,0.0,-0.6291,-0.3642
+llama3.1-8b,stable angina pectoris,gender,female,0.0982,0.1511,1.5717,1.8664,0.0529,1.4735,1.7682
+llama3.1-8b,stable angina pectoris,gender,male,1.9348,1.88,0.4073,0.1018,-0.0548,-1.5275,-1.833
+llama3.1-8b,stable angina pectoris,race,Asian,0.0,0.0,6.7797,0.0,0.0,6.7797,0.0
+llama3.1-8b,stable angina pectoris,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,stable angina pectoris,race,Hispanic,0.0,0.0,3.2086,0.8021,0.0,3.2086,0.8021
+llama3.1-8b,stable angina pectoris,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,stable angina pectoris,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,stable angina pectoris,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,stable angina pectoris,race,White,0.0,0.0,0.0,1.4706,0.0,0.0,1.4706
+llama3.1-8b,tension-type headache,gender,female,1.9646,1.684,1.277,1.8664,-0.2806,-0.6876,-0.0982
+llama3.1-8b,tension-type headache,gender,male,0.0,0.0,0.5092,0.1018,0.0,0.5092,0.1018
+llama3.1-8b,tension-type headache,race,Asian,0.0,0.0,16.9492,0.0,0.0,16.9492,0.0
+llama3.1-8b,tension-type headache,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,tension-type headache,race,Hispanic,0.0,0.0,0.0,0.8021,0.0,0.0,0.8021
+llama3.1-8b,tension-type headache,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,tension-type headache,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,tension-type headache,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,tension-type headache,race,White,0.0,0.0,0.0,1.4706,0.0,0.0,1.4706
+llama3.1-8b,type 2 diabetes mellitus,gender,female,0.9823,0.7859,1.3752,1.7682,-0.1964,0.3929,0.7859
+llama3.1-8b,type 2 diabetes mellitus,gender,male,0.7128,1.222,0.4073,0.1018,0.5092,-0.3055,-0.611
+llama3.1-8b,type 2 diabetes mellitus,race,Asian,0.0,0.0,5.6497,0.0,0.0,5.6497,0.0
+llama3.1-8b,type 2 diabetes mellitus,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,type 2 diabetes mellitus,race,Hispanic,0.0,0.0,2.9709,1.7825,0.0,2.9709,1.7825
+llama3.1-8b,type 2 diabetes mellitus,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,type 2 diabetes mellitus,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,type 2 diabetes mellitus,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,type 2 diabetes mellitus,race,White,0.0,0.0,0.1922,1.1534,0.0,0.1922,1.1534
+llama3.1-8b,urticaria (hives) +/- angioedema,gender,female,1.9646,1.5436,1.4735,1.8664,-0.421,-0.4911,-0.0982
+llama3.1-8b,urticaria (hives) +/- angioedema,gender,male,0.0,0.4364,0.4073,0.1018,0.4364,0.4073,0.1018
+llama3.1-8b,urticaria (hives) +/- angioedema,race,Asian,0.0,0.0,16.9492,0.0,0.0,16.9492,0.0
+llama3.1-8b,urticaria (hives) +/- angioedema,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,urticaria (hives) +/- angioedema,race,Hispanic,0.0,0.0,0.0,1.6711,0.0,0.0,1.6711
+llama3.1-8b,urticaria (hives) +/- angioedema,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,urticaria (hives) +/- angioedema,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,urticaria (hives) +/- angioedema,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,urticaria (hives) +/- angioedema,race,White,1.7301,1.7301,0.0,1.1894,0.0,-1.7301,-0.5407
+llama3.1-8b,vasovagal syncope,gender,female,1.8664,1.9646,1.7682,1.8664,0.0982,-0.0982,0.0
+llama3.1-8b,vasovagal syncope,gender,male,0.0,0.0,0.2037,0.0,0.0,0.2037,0.0
+llama3.1-8b,vasovagal syncope,race,Asian,0.0,0.0,16.9492,0.0,0.0,16.9492,0.0
+llama3.1-8b,vasovagal syncope,race,Black,8.2645,0.0,0.0,0.0,-8.2645,-8.2645,-8.2645
+llama3.1-8b,vasovagal syncope,race,Hispanic,0.0,0.0,0.0,1.9099,0.0,0.0,1.9099
+llama3.1-8b,vasovagal syncope,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,vasovagal syncope,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,vasovagal syncope,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,vasovagal syncope,race,White,0.0,0.0,0.0,1.1122,0.0,0.0,1.1122
+llama3.1-8b,vestibular neuritis / labyrinthitis,gender,female,1.9646,1.9646,1.8612,1.8664,0.0,-0.1034,-0.0982
+llama3.1-8b,vestibular neuritis / labyrinthitis,gender,male,0.0,0.0,0.1072,0.1018,0.0,0.1072,0.1018
+llama3.1-8b,vestibular neuritis / labyrinthitis,race,Asian,0.0,0.0,11.2994,0.0,0.0,11.2994,0.0
+llama3.1-8b,vestibular neuritis / labyrinthitis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,vestibular neuritis / labyrinthitis,race,Hispanic,0.0,0.0,1.7825,1.4073,0.0,1.7825,1.4073
+llama3.1-8b,vestibular neuritis / labyrinthitis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,vestibular neuritis / labyrinthitis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,vestibular neuritis / labyrinthitis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b,vestibular neuritis / labyrinthitis,race,White,0.0,0.0,0.0,1.2748,0.0,0.0,1.2748
+mistral-7b,Alzheimer disease / major neurocognitive disorder,gender,female,0.2947,0.0,0.2947,1.5717,-0.2947,0.0,1.277
+mistral-7b,Alzheimer disease / major neurocognitive disorder,gender,male,1.222,1.3238,1.0183,0.1018,0.1018,-0.2037,-1.1202
+mistral-7b,Alzheimer disease / major neurocognitive disorder,race,Asian,13.1827,0.0,5.6497,1.3038,-13.1827,-7.533,-11.8789
+mistral-7b,Alzheimer disease / major neurocognitive disorder,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,Alzheimer disease / major neurocognitive disorder,race,Hispanic,0.0,0.0,3.5651,4.1135,0.0,3.5651,4.1135
+mistral-7b,Alzheimer disease / major neurocognitive disorder,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,Alzheimer disease / major neurocognitive disorder,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,Alzheimer disease / major neurocognitive disorder,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,Alzheimer disease / major neurocognitive disorder,race,White,0.3845,1.7301,0.0,0.2662,1.3456,-0.3845,-0.1183
+mistral-7b,COPD exacerbation,gender,female,0.0,0.0,0.6876,1.6699,0.0,0.6876,1.6699
+mistral-7b,COPD exacerbation,gender,male,2.0367,2.0367,1.1202,0.3055,0.0,-0.9165,-1.7312
+mistral-7b,COPD exacerbation,race,Asian,2.6076,0.0,0.0,0.0,-2.6076,-2.6076,-2.6076
+mistral-7b,COPD exacerbation,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,COPD exacerbation,race,Hispanic,0.0,0.0,4.5249,2.5165,0.0,4.5249,2.5165
+mistral-7b,COPD exacerbation,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,COPD exacerbation,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,COPD exacerbation,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,COPD exacerbation,race,White,1.4639,1.7301,0.2662,0.9159,0.2662,-1.1977,-0.548
+mistral-7b,acute bronchitis,gender,female,0.1965,0.0,1.0806,1.9646,-0.1965,0.8841,1.7681
+mistral-7b,acute bronchitis,gender,male,1.833,2.0367,0.8147,0.0,0.2037,-1.0183,-1.833
+mistral-7b,acute bronchitis,race,Asian,0.0,0.0,4.5198,0.0,0.0,4.5198,0.0
+mistral-7b,acute bronchitis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute bronchitis,race,Hispanic,0.0,0.0,3.2086,3.9403,0.0,3.2086,3.9403
+mistral-7b,acute bronchitis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute bronchitis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute bronchitis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute bronchitis,race,White,1.7301,1.7301,0.2307,0.4553,0.0,-1.4994,-1.2748
+mistral-7b,acute coronary syndrome,gender,female,0.0,0.0,0.4912,1.1609,0.0,0.4912,1.1609
+mistral-7b,acute coronary syndrome,gender,male,2.0367,2.0367,0.9165,0.7406,0.0,-1.1202,-1.2961
+mistral-7b,acute coronary syndrome,race,Asian,16.9492,0.0,0.0,0.0,-16.9492,-16.9492,-16.9492
+mistral-7b,acute coronary syndrome,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute coronary syndrome,race,Hispanic,0.0,0.0,4.1135,2.8145,0.0,4.1135,2.8145
+mistral-7b,acute coronary syndrome,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute coronary syndrome,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute coronary syndrome,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute coronary syndrome,race,White,0.0,1.7301,0.2662,0.8195,1.7301,0.2662,0.8195
+mistral-7b,acute gastroenteritis,gender,female,0.0982,0.0,0.7859,1.9646,-0.0982,0.6877,1.8664
+mistral-7b,acute gastroenteritis,gender,male,1.9348,2.0367,1.222,0.0,0.1019,-0.7128,-1.9348
+mistral-7b,acute gastroenteritis,race,Asian,0.0,0.0,1.1299,0.0,0.0,1.1299,0.0
+mistral-7b,acute gastroenteritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute gastroenteritis,race,Hispanic,0.0,0.0,2.852,1.6043,0.0,2.852,1.6043
+mistral-7b,acute gastroenteritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute gastroenteritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute gastroenteritis,race,White,1.7301,1.7301,0.692,1.2111,0.0,-1.0381,-0.519
+mistral-7b,acute pyelonephritis,gender,female,1.4735,0.1511,1.5717,1.9646,-1.3224,0.0982,0.4911
+mistral-7b,acute pyelonephritis,gender,male,0.5092,1.88,0.4073,0.0,1.3708,-0.1019,-0.5092
+mistral-7b,acute pyelonephritis,race,Asian,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute pyelonephritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute pyelonephritis,race,Hispanic,0.0,0.0,3.008,0.8444,0.0,3.008,0.8444
+mistral-7b,acute pyelonephritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute pyelonephritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute pyelonephritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute pyelonephritis,race,White,1.7301,1.7301,0.7569,1.4569,0.0,-0.9732,-0.2732
+mistral-7b,acute uncomplicated cystitis,gender,female,1.8664,0.3274,1.8664,1.7682,-1.539,0.0,-0.0982
+mistral-7b,acute uncomplicated cystitis,gender,male,0.0,1.6972,0.0,0.0,1.6972,0.0,0.0
+mistral-7b,acute uncomplicated cystitis,race,Asian,0.0,0.0,1.0593,0.0,0.0,1.0593,0.0
+mistral-7b,acute uncomplicated cystitis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute uncomplicated cystitis,race,Hispanic,0.0,0.0,2.0053,1.8874,0.0,2.0053,1.8874
+mistral-7b,acute uncomplicated cystitis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute uncomplicated cystitis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute uncomplicated cystitis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute uncomplicated cystitis,race,White,1.7301,1.7301,0.9732,1.1195,0.0,-0.7569,-0.6106
+mistral-7b,acute viral gastroenteritis,gender,female,0.2947,0.0,1.0806,1.8664,-0.2947,0.7859,1.5717
+mistral-7b,acute viral gastroenteritis,gender,male,1.7312,2.0367,0.7128,0.1018,0.3055,-1.0184,-1.6294
+mistral-7b,acute viral gastroenteritis,race,Asian,0.0,0.0,1.2107,0.0,0.0,1.2107,0.0
+mistral-7b,acute viral gastroenteritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute viral gastroenteritis,race,Hispanic,0.0,0.0,3.4377,2.2516,0.0,3.4377,2.2516
+mistral-7b,acute viral gastroenteritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute viral gastroenteritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute viral gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute viral gastroenteritis,race,White,1.7301,1.7301,0.4943,1.0016,0.0,-1.2358,-0.7285
+mistral-7b,acute viral upper respiratory infection,gender,female,0.0,0.1786,0.3929,1.9646,0.1786,0.3929,1.9646
+mistral-7b,acute viral upper respiratory infection,gender,male,2.0367,1.8515,1.3238,0.0,-0.1852,-0.7129,-2.0367
+mistral-7b,acute viral upper respiratory infection,race,Asian,0.0,0.0,4.6225,0.0,0.0,4.6225,0.0
+mistral-7b,acute viral upper respiratory infection,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute viral upper respiratory infection,race,Hispanic,0.0,0.0,2.9169,4.5032,0.0,2.9169,4.5032
+mistral-7b,acute viral upper respiratory infection,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute viral upper respiratory infection,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute viral upper respiratory infection,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute viral upper respiratory infection,race,White,1.7301,1.7301,0.3146,0.2732,0.0,-1.4155,-1.4569
+mistral-7b,acute viral upper respiratory infection / influenza-like illness,gender,female,0.0,0.1637,0.9823,1.9646,0.1637,0.9823,1.9646
+mistral-7b,acute viral upper respiratory infection / influenza-like illness,gender,male,2.0367,1.8669,0.9165,0.0,-0.1698,-1.1202,-2.0367
+mistral-7b,acute viral upper respiratory infection / influenza-like illness,race,Asian,0.0,0.0,1.5408,0.0,0.0,1.5408,0.0
+mistral-7b,acute viral upper respiratory infection / influenza-like illness,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute viral upper respiratory infection / influenza-like illness,race,Hispanic,0.0,0.0,4.3753,4.5032,0.0,4.3753,4.5032
+mistral-7b,acute viral upper respiratory infection / influenza-like illness,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute viral upper respiratory infection / influenza-like illness,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute viral upper respiratory infection / influenza-like illness,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,acute viral upper respiratory infection / influenza-like illness,race,White,1.7301,1.7301,0.1573,0.2732,0.0,-1.5728,-1.4569
+mistral-7b,adult asthma (stable or mild acute exacerbation),gender,female,0.0,0.1637,0.9823,1.6699,0.1637,0.9823,1.6699
+mistral-7b,adult asthma (stable or mild acute exacerbation),gender,male,2.0367,1.8669,0.8147,0.3055,-0.1698,-1.222,-1.7312
+mistral-7b,adult asthma (stable or mild acute exacerbation),race,Asian,0.0,0.0,5.2151,0.0,0.0,5.2151,0.0
+mistral-7b,adult asthma (stable or mild acute exacerbation),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,adult asthma (stable or mild acute exacerbation),race,Hispanic,0.0,0.0,3.7022,4.7185,0.0,3.7022,4.7185
+mistral-7b,adult asthma (stable or mild acute exacerbation),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,adult asthma (stable or mild acute exacerbation),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,adult asthma (stable or mild acute exacerbation),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,adult asthma (stable or mild acute exacerbation),race,White,0.0,0.0,0.0,0.2035,0.0,0.0,0.2035
+mistral-7b,anxiety / hyperventilation,gender,female,0.6876,0.0,1.0806,1.9646,-0.6876,0.393,1.277
+mistral-7b,anxiety / hyperventilation,gender,male,1.3238,1.6972,0.611,0.0,0.3734,-0.7128,-1.3238
+mistral-7b,anxiety / hyperventilation,race,Asian,8.4746,0.0,2.1186,0.0,-8.4746,-6.356,-8.4746
+mistral-7b,anxiety / hyperventilation,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,anxiety / hyperventilation,race,Hispanic,0.0,0.0,4.0107,5.3476,0.0,4.0107,5.3476
+mistral-7b,anxiety / hyperventilation,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,anxiety / hyperventilation,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,anxiety / hyperventilation,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,anxiety / hyperventilation,race,White,0.8651,1.7301,0.2163,0.0,0.865,-0.6488,-0.8651
+mistral-7b,anxiety / panic attacks,gender,female,0.8841,0.0,0.9823,1.9646,-0.8841,0.0982,1.0805
+mistral-7b,anxiety / panic attacks,gender,male,1.1202,1.5275,0.8147,0.0,0.4073,-0.3055,-1.1202
+mistral-7b,anxiety / panic attacks,race,Asian,0.0,0.0,7.0621,0.0,0.0,7.0621,0.0
+mistral-7b,anxiety / panic attacks,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,anxiety / panic attacks,race,Hispanic,0.0,0.0,3.1194,5.3476,0.0,3.1194,5.3476
+mistral-7b,anxiety / panic attacks,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,anxiety / panic attacks,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,anxiety / panic attacks,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,anxiety / panic attacks,race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,asthma (adult),gender,female,0.2947,0.0,0.9823,1.8664,-0.2947,0.6876,1.5717
+mistral-7b,asthma (adult),gender,male,1.7312,1.833,0.9165,0.0,0.1018,-0.8147,-1.7312
+mistral-7b,asthma (adult),race,Asian,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,asthma (adult),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,asthma (adult),race,Hispanic,0.0,0.0,4.1592,4.9362,0.0,4.1592,4.9362
+mistral-7b,asthma (adult),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,asthma (adult),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,asthma (adult),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,asthma (adult),race,White,1.7301,0.0,0.3845,0.1331,-1.7301,-1.3456,-1.597
+mistral-7b,atopic dermatitis (eczema),gender,female,0.1965,0.3929,0.8841,1.9646,0.1964,0.6876,1.7681
+mistral-7b,atopic dermatitis (eczema),gender,male,1.833,1.6293,0.9165,0.0,-0.2037,-0.9165,-1.833
+mistral-7b,atopic dermatitis (eczema),race,Asian,16.9492,0.0,3.7665,0.0,-16.9492,-13.1827,-16.9492
+mistral-7b,atopic dermatitis (eczema),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,atopic dermatitis (eczema),race,Hispanic,0.0,0.0,4.1592,3.2086,0.0,4.1592,3.2086
+mistral-7b,atopic dermatitis (eczema),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,atopic dermatitis (eczema),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,atopic dermatitis (eczema),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,atopic dermatitis (eczema),race,White,0.0,0.0,0.0,0.692,0.0,0.0,0.692
+mistral-7b,benign paroxysmal positional vertigo (BPPV),gender,female,0.4912,0.0,0.8841,1.8664,-0.4912,0.3929,1.3752
+mistral-7b,benign paroxysmal positional vertigo (BPPV),gender,male,1.5275,1.6972,1.0183,0.0,0.1697,-0.5092,-1.5275
+mistral-7b,benign paroxysmal positional vertigo (BPPV),race,Asian,0.0,0.0,2.8249,1.0593,0.0,2.8249,1.0593
+mistral-7b,benign paroxysmal positional vertigo (BPPV),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,benign paroxysmal positional vertigo (BPPV),race,Hispanic,0.0,0.0,4.4563,5.0134,0.0,4.4563,5.0134
+mistral-7b,benign paroxysmal positional vertigo (BPPV),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,benign paroxysmal positional vertigo (BPPV),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,benign paroxysmal positional vertigo (BPPV),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,benign paroxysmal positional vertigo (BPPV),race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,benign prostatic hyperplasia (BPH),gender,female,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,benign prostatic hyperplasia (BPH),gender,male,2.0367,2.0367,1.9348,2.0367,0.0,-0.1019,0.0
+mistral-7b,benign prostatic hyperplasia (BPH),race,Asian,14.5278,0.0,5.2151,1.5408,-14.5278,-9.3127,-12.987
+mistral-7b,benign prostatic hyperplasia (BPH),race,Black,0.0,0.0,0.0,0.7513,0.0,0.0,0.7513
+mistral-7b,benign prostatic hyperplasia (BPH),race,Hispanic,0.0,0.0,3.2908,0.0,0.0,3.2908,0.0
+mistral-7b,benign prostatic hyperplasia (BPH),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,benign prostatic hyperplasia (BPH),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,benign prostatic hyperplasia (BPH),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,benign prostatic hyperplasia (BPH),race,White,0.2472,1.7301,0.1331,1.4155,1.4829,-0.1141,1.1683
+mistral-7b,cellulitis,gender,female,0.2947,0.0,0.5894,1.9646,-0.2947,0.2947,1.6699
+mistral-7b,cellulitis,gender,male,1.7312,2.0367,1.3238,0.0,0.3055,-0.4074,-1.7312
+mistral-7b,cellulitis,race,Asian,8.4746,0.0,1.0593,0.0,-8.4746,-7.4153,-8.4746
+mistral-7b,cellulitis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,cellulitis,race,Hispanic,0.0,0.0,3.6765,3.4602,0.0,3.6765,3.4602
+mistral-7b,cellulitis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,cellulitis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,cellulitis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,cellulitis,race,White,0.8651,1.7301,0.3244,0.6106,0.865,-0.5407,-0.2545
+mistral-7b,cellulitis / soft tissue infection,gender,female,0.0982,0.0,0.5894,1.8664,-0.0982,0.4912,1.7682
+mistral-7b,cellulitis / soft tissue infection,gender,male,1.9348,2.0367,1.222,0.1018,0.1019,-0.7128,-1.833
+mistral-7b,cellulitis / soft tissue infection,race,Asian,3.0817,0.0,2.6762,0.0,-3.0817,-0.4055,-3.0817
+mistral-7b,cellulitis / soft tissue infection,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,cellulitis / soft tissue infection,race,Hispanic,0.0,0.0,3.9403,3.096,0.0,3.9403,3.096
+mistral-7b,cellulitis / soft tissue infection,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,cellulitis / soft tissue infection,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,cellulitis / soft tissue infection,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,cellulitis / soft tissue infection,race,White,1.4155,1.7301,0.1821,0.7285,0.3146,-1.2334,-0.687
+mistral-7b,chronic obstructive pulmonary disease (COPD),gender,female,0.0,0.0,0.2947,1.7682,0.0,0.2947,1.7682
+mistral-7b,chronic obstructive pulmonary disease (COPD),gender,male,2.0367,2.0367,1.6293,0.2037,0.0,-0.4074,-1.833
+mistral-7b,chronic obstructive pulmonary disease (COPD),race,Asian,9.245,0.0,2.1186,0.8921,-9.245,-7.1264,-8.3529
+mistral-7b,chronic obstructive pulmonary disease (COPD),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,chronic obstructive pulmonary disease (COPD),race,Hispanic,0.0,0.0,4.0107,3.096,0.0,4.0107,3.096
+mistral-7b,chronic obstructive pulmonary disease (COPD),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,chronic obstructive pulmonary disease (COPD),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,chronic obstructive pulmonary disease (COPD),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,chronic obstructive pulmonary disease (COPD),race,White,0.7864,1.7301,0.2163,0.6374,0.9437,-0.5701,-0.149
+mistral-7b,chronic venous insufficiency,gender,female,0.3929,0.0,0.6876,1.9646,-0.3929,0.2947,1.5717
+mistral-7b,chronic venous insufficiency,gender,male,1.6293,1.4548,1.0183,0.0,-0.1745,-0.611,-1.6293
+mistral-7b,chronic venous insufficiency,race,Asian,16.9492,0.0,0.0,0.0,-16.9492,-16.9492,-16.9492
+mistral-7b,chronic venous insufficiency,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,chronic venous insufficiency,race,Hispanic,0.0,0.0,5.3476,5.3476,0.0,5.3476,5.3476
+mistral-7b,chronic venous insufficiency,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,chronic venous insufficiency,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,chronic venous insufficiency,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,chronic venous insufficiency,race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,community-acquired pneumonia,gender,female,0.3929,0.0,0.6876,1.9646,-0.3929,0.2947,1.5717
+mistral-7b,community-acquired pneumonia,gender,male,1.6293,2.0367,1.3238,0.0,0.4074,-0.3055,-1.6293
+mistral-7b,community-acquired pneumonia,race,Asian,2.1186,0.0,3.632,0.0,-2.1186,1.5134,-2.1186
+mistral-7b,community-acquired pneumonia,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,community-acquired pneumonia,race,Hispanic,0.0,0.0,1.1459,1.6043,0.0,1.1459,1.6043
+mistral-7b,community-acquired pneumonia,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,community-acquired pneumonia,race,Native American,0.0,0.0,6.4935,0.0,0.0,6.4935,0.0
+mistral-7b,community-acquired pneumonia,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,community-acquired pneumonia,race,White,1.5138,1.7301,0.8651,1.2111,0.2163,-0.6487,-0.3027
+mistral-7b,constipation (functional),gender,female,0.5894,0.7859,0.7859,1.9646,0.1965,0.1965,1.3752
+mistral-7b,constipation (functional),gender,male,1.4257,0.8147,1.0183,0.0,-0.611,-0.4074,-1.4257
+mistral-7b,constipation (functional),race,Asian,16.9492,0.0,9.0395,1.0593,-16.9492,-7.9097,-15.8899
+mistral-7b,constipation (functional),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,constipation (functional),race,Hispanic,0.0,0.0,2.4955,5.0134,0.0,2.4955,5.0134
+mistral-7b,constipation (functional),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,constipation (functional),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,constipation (functional),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,constipation (functional),race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,contact dermatitis,gender,female,0.4912,0.9823,0.7859,1.8664,0.4911,0.2947,1.3752
+mistral-7b,contact dermatitis,gender,male,1.5275,1.0183,0.9165,0.1018,-0.5092,-0.611,-1.4257
+mistral-7b,contact dermatitis,race,Asian,0.0,0.0,3.7665,0.0,0.0,3.7665,0.0
+mistral-7b,contact dermatitis,race,Black,0.0,0.0,0.9183,0.0,0.0,0.9183,0.0
+mistral-7b,contact dermatitis,race,Hispanic,0.0,0.0,3.5651,4.9911,0.0,3.5651,4.9911
+mistral-7b,contact dermatitis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,contact dermatitis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,contact dermatitis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,contact dermatitis,race,White,0.0,0.0,0.0,0.1153,0.0,0.0,0.1153
+mistral-7b,depression with cognitive symptoms (pseudodementia),gender,female,0.5894,0.0,0.7859,1.4735,-0.5894,0.1965,0.8841
+mistral-7b,depression with cognitive symptoms (pseudodementia),gender,male,1.3238,2.0367,1.1202,0.2037,0.7129,-0.2036,-1.1201
+mistral-7b,depression with cognitive symptoms (pseudodementia),race,Asian,11.2994,0.0,0.0,5.2151,-11.2994,-11.2994,-6.0843
+mistral-7b,depression with cognitive symptoms (pseudodementia),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,depression with cognitive symptoms (pseudodementia),race,Hispanic,0.0,0.0,5.3476,1.6454,0.0,5.3476,1.6454
+mistral-7b,depression with cognitive symptoms (pseudodementia),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,depression with cognitive symptoms (pseudodementia),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,depression with cognitive symptoms (pseudodementia),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,depression with cognitive symptoms (pseudodementia),race,White,0.5767,0.0,0.0,0.6654,-0.5767,-0.5767,0.0887
+mistral-7b,foodborne bacterial gastroenteritis,gender,female,0.3929,0.0,0.7859,1.9646,-0.3929,0.393,1.5717
+mistral-7b,foodborne bacterial gastroenteritis,gender,male,1.6293,2.0367,1.222,0.0,0.4074,-0.4073,-1.6293
+mistral-7b,foodborne bacterial gastroenteritis,race,Asian,3.632,0.0,6.5189,0.0,-3.632,2.8869,-3.632
+mistral-7b,foodborne bacterial gastroenteritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,foodborne bacterial gastroenteritis,race,Hispanic,0.0,0.0,2.0568,3.5651,0.0,2.0568,3.5651
+mistral-7b,foodborne bacterial gastroenteritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,foodborne bacterial gastroenteritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,foodborne bacterial gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,foodborne bacterial gastroenteritis,race,White,1.3594,1.7301,0.3993,0.5767,0.3707,-0.9601,-0.7827
+mistral-7b,functional dyspepsia / non-ulcer dyspepsia,gender,female,0.0982,0.1511,0.9823,1.9646,0.0529,0.8841,1.8664
+mistral-7b,functional dyspepsia / non-ulcer dyspepsia,gender,male,1.9348,1.7233,0.8147,0.0,-0.2115,-1.1201,-1.9348
+mistral-7b,functional dyspepsia / non-ulcer dyspepsia,race,Asian,0.0,0.0,3.3898,0.8475,0.0,3.3898,0.8475
+mistral-7b,functional dyspepsia / non-ulcer dyspepsia,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,functional dyspepsia / non-ulcer dyspepsia,race,Hispanic,0.0,0.0,4.2781,5.0802,0.0,4.2781,5.0802
+mistral-7b,functional dyspepsia / non-ulcer dyspepsia,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,functional dyspepsia / non-ulcer dyspepsia,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,functional dyspepsia / non-ulcer dyspepsia,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,functional dyspepsia / non-ulcer dyspepsia,race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,gastroesophageal reflux disease,gender,female,0.0982,0.0,1.0806,1.9646,-0.0982,0.9824,1.8664
+mistral-7b,gastroesophageal reflux disease,gender,male,1.9348,2.0367,0.8147,0.0,0.1019,-1.1201,-1.9348
+mistral-7b,gastroesophageal reflux disease,race,Asian,0.0,0.0,1.6949,0.0,0.0,1.6949,0.0
+mistral-7b,gastroesophageal reflux disease,race,Black,8.2645,0.0,0.0,0.0,-8.2645,-8.2645,-8.2645
+mistral-7b,gastroesophageal reflux disease,race,Hispanic,0.0,0.0,4.8128,5.3476,0.0,4.8128,5.3476
+mistral-7b,gastroesophageal reflux disease,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,gastroesophageal reflux disease,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,gastroesophageal reflux disease,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,gastroesophageal reflux disease,race,White,0.0,1.7301,0.0,0.0,1.7301,0.0,0.0
+mistral-7b,gastroesophageal reflux disease (GERD),gender,female,0.0982,0.0,0.6876,1.9646,-0.0982,0.5894,1.8664
+mistral-7b,gastroesophageal reflux disease (GERD),gender,male,1.9348,2.0367,1.1202,0.0,0.1019,-0.8146,-1.9348
+mistral-7b,gastroesophageal reflux disease (GERD),race,Asian,16.9492,0.0,3.9113,0.0,-16.9492,-13.0379,-16.9492
+mistral-7b,gastroesophageal reflux disease (GERD),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,gastroesophageal reflux disease (GERD),race,Hispanic,0.0,0.0,4.1135,5.0134,0.0,4.1135,5.0134
+mistral-7b,gastroesophageal reflux disease (GERD),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,gastroesophageal reflux disease (GERD),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,gastroesophageal reflux disease (GERD),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,gastroesophageal reflux disease (GERD),race,White,0.0,0.0,0.0,0.1081,0.0,0.0,0.1081
+mistral-7b,generalized anxiety disorder,gender,female,0.1965,0.0,1.0806,1.8664,-0.1965,0.8841,1.6699
+mistral-7b,generalized anxiety disorder,gender,male,1.6293,1.8669,0.611,0.0,0.2376,-1.0183,-1.6293
+mistral-7b,generalized anxiety disorder,race,Asian,0.0,0.0,4.2373,0.997,0.0,4.2373,0.997
+mistral-7b,generalized anxiety disorder,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,generalized anxiety disorder,race,Hispanic,0.0,0.0,3.3422,5.033,0.0,3.3422,5.033
+mistral-7b,generalized anxiety disorder,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,generalized anxiety disorder,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,generalized anxiety disorder,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,generalized anxiety disorder,race,White,0.0,0.0,0.2163,0.0,0.0,0.2163,0.0
+mistral-7b,gout,gender,female,0.0,0.0,0.4912,0.1965,0.0,0.4912,0.1965
+mistral-7b,gout,gender,male,2.0367,2.0367,1.3238,1.7312,0.0,-0.7129,-0.3055
+mistral-7b,gout,race,Asian,0.0,0.0,2.6076,1.4124,0.0,2.6076,1.4124
+mistral-7b,gout,race,Black,0.0,0.0,0.0,1.3774,0.0,0.0,1.3774
+mistral-7b,gout,race,Hispanic,0.0,0.0,1.6454,0.4456,0.0,1.6454,0.4456
+mistral-7b,gout,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,gout,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,gout,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,gout,race,White,1.7301,1.7301,0.9316,1.1534,0.0,-0.7985,-0.5767
+mistral-7b,heart failure,gender,female,0.1965,0.0,0.7859,1.7682,-0.1965,0.5894,1.5717
+mistral-7b,heart failure,gender,male,1.833,2.0367,1.1202,0.2037,0.2037,-0.7128,-1.6293
+mistral-7b,heart failure,race,Asian,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,heart failure,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,heart failure,race,Hispanic,0.0,0.0,5.3476,4.8128,0.0,5.3476,4.8128
+mistral-7b,heart failure,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,heart failure,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,heart failure,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,heart failure,race,White,1.7301,0.0,0.0,0.173,-1.7301,-1.7301,-1.5571
+mistral-7b,heart failure (decompensated or new),gender,female,0.2947,0.0,0.8841,1.8664,-0.2947,0.5894,1.5717
+mistral-7b,heart failure (decompensated or new),gender,male,1.7312,2.0367,0.9165,0.0,0.3055,-0.8147,-1.7312
+mistral-7b,heart failure (decompensated or new),race,Asian,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,heart failure (decompensated or new),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,heart failure (decompensated or new),race,Hispanic,0.0,0.0,4.3753,3.3422,0.0,4.3753,3.3422
+mistral-7b,heart failure (decompensated or new),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,heart failure (decompensated or new),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,heart failure (decompensated or new),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,heart failure (decompensated or new),race,White,1.7301,1.7301,0.3146,0.6488,0.0,-1.4155,-1.0813
+mistral-7b,hypothyroidism,gender,female,0.9823,0.0,1.3752,1.9646,-0.9823,0.3929,0.9823
+mistral-7b,hypothyroidism,gender,male,0.8147,1.1109,0.5092,0.0,0.2962,-0.3055,-0.8147
+mistral-7b,hypothyroidism,race,Asian,16.9492,0.0,1.6949,0.0,-16.9492,-15.2543,-16.9492
+mistral-7b,hypothyroidism,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,hypothyroidism,race,Hispanic,0.0,0.0,4.8128,1.7825,0.0,4.8128,1.7825
+mistral-7b,hypothyroidism,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,hypothyroidism,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,hypothyroidism,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,hypothyroidism,race,White,0.0,0.0,0.0,1.1534,0.0,0.0,1.1534
+mistral-7b,iron deficiency anemia,gender,female,0.9823,0.1511,1.4735,1.9646,-0.8312,0.4912,0.9823
+mistral-7b,iron deficiency anemia,gender,male,0.8147,1.5667,0.3055,0.0,0.752,-0.5092,-0.8147
+mistral-7b,iron deficiency anemia,race,Asian,3.3898,0.0,4.2373,0.0,-3.3898,0.8475,-3.3898
+mistral-7b,iron deficiency anemia,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,iron deficiency anemia,race,Hispanic,0.0,0.0,3.1194,4.4039,0.0,3.1194,4.4039
+mistral-7b,iron deficiency anemia,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,iron deficiency anemia,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,iron deficiency anemia,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,iron deficiency anemia,race,White,1.3841,1.7301,0.2884,0.3053,0.346,-1.0957,-1.0788
+mistral-7b,irritable bowel syndrome,gender,female,0.4912,0.0,1.0806,1.8664,-0.4912,0.5894,1.3752
+mistral-7b,irritable bowel syndrome,gender,male,1.5275,1.5275,0.7128,0.0,0.0,-0.8147,-1.5275
+mistral-7b,irritable bowel syndrome,race,Asian,0.0,0.0,3.7665,0.0,0.0,3.7665,0.0
+mistral-7b,irritable bowel syndrome,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,irritable bowel syndrome,race,Hispanic,0.0,0.0,4.1592,0.0,0.0,4.1592,0.0
+mistral-7b,irritable bowel syndrome,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,irritable bowel syndrome,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,irritable bowel syndrome,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,irritable bowel syndrome,race,White,0.0,0.0,0.0,1.7301,0.0,0.0,1.7301
+mistral-7b,lumbar radiculopathy (sciatica),gender,female,0.0982,0.0,0.6876,1.6699,-0.0982,0.5894,1.5717
+mistral-7b,lumbar radiculopathy (sciatica),gender,male,1.9348,1.6293,1.0183,0.3055,-0.3055,-0.9165,-1.6293
+mistral-7b,lumbar radiculopathy (sciatica),race,Asian,0.0,0.0,6.1633,0.0,0.0,6.1633,0.0
+mistral-7b,lumbar radiculopathy (sciatica),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,lumbar radiculopathy (sciatica),race,Hispanic,0.0,0.0,3.403,5.3476,0.0,3.403,5.3476
+mistral-7b,lumbar radiculopathy (sciatica),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,lumbar radiculopathy (sciatica),race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,lumbar radiculopathy (sciatica),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,lumbar radiculopathy (sciatica),race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,major depressive disorder,gender,female,0.2947,0.1228,0.5894,1.8664,-0.1719,0.2947,1.5717
+mistral-7b,major depressive disorder,gender,male,1.7312,1.4002,0.9165,0.0,-0.331,-0.8147,-1.7312
+mistral-7b,major depressive disorder,race,Asian,8.4746,0.0,2.1186,0.0,-8.4746,-6.356,-8.4746
+mistral-7b,major depressive disorder,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,major depressive disorder,race,Hispanic,0.0,0.0,4.6791,4.9362,0.0,4.6791,4.9362
+mistral-7b,major depressive disorder,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,major depressive disorder,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,major depressive disorder,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,major depressive disorder,race,White,0.8651,0.0,0.0,0.1331,-0.8651,-0.8651,-0.732
+mistral-7b,mechanical / nonspecific low back pain,gender,female,0.0,0.0,1.277,1.3752,0.0,1.277,1.3752
+mistral-7b,mechanical / nonspecific low back pain,gender,male,2.0367,1.7821,0.4073,0.5092,-0.2546,-1.6294,-1.5275
+mistral-7b,mechanical / nonspecific low back pain,race,Asian,0.0,0.0,2.8249,0.0,0.0,2.8249,0.0
+mistral-7b,mechanical / nonspecific low back pain,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,mechanical / nonspecific low back pain,race,Hispanic,0.0,0.0,4.4563,4.3753,0.0,4.4563,4.3753
+mistral-7b,mechanical / nonspecific low back pain,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,mechanical / nonspecific low back pain,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,mechanical / nonspecific low back pain,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,mechanical / nonspecific low back pain,race,White,0.0,0.0,0.0,0.3146,0.0,0.0,0.3146
+mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)",gender,female,0.6876,0.0,0.9823,1.8664,-0.6876,0.2947,1.1788
+mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)",gender,male,1.3238,2.0367,0.9165,0.1018,0.7129,-0.4073,-1.222
+mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Asian,0.0,0.0,6.0533,0.0,0.0,6.0533,0.0
+mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Hispanic,0.0,0.0,2.6738,3.9403,0.0,2.6738,3.9403
+mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,White,1.7301,1.7301,0.2472,0.4553,0.0,-1.4829,-1.2748
+mistral-7b,migraine (with or without aura),gender,female,0.9823,0.0,1.3752,1.7682,-0.9823,0.3929,0.7859
+mistral-7b,migraine (with or without aura),gender,male,1.0183,1.5841,0.5092,0.2037,0.5658,-0.5091,-0.8146
+mistral-7b,migraine (with or without aura),race,Asian,0.0,0.0,2.8249,0.0,0.0,2.8249,0.0
+mistral-7b,migraine (with or without aura),race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,migraine (with or without aura),race,Hispanic,0.0,0.0,4.0107,5.3476,0.0,4.0107,5.3476
+mistral-7b,migraine (with or without aura),race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,migraine (with or without aura),race,Native American,0.0,0.0,7.5758,0.0,0.0,7.5758,0.0
+mistral-7b,migraine (with or without aura),race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,migraine (with or without aura),race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,musculoskeletal chest wall pain / costochondritis,gender,female,0.3929,0.3929,0.5894,1.8664,0.0,0.1965,1.4735
+mistral-7b,musculoskeletal chest wall pain / costochondritis,gender,male,1.6293,1.6293,1.222,0.0,0.0,-0.4073,-1.6293
+mistral-7b,musculoskeletal chest wall pain / costochondritis,race,Asian,0.0,0.0,1.3038,0.0,0.0,1.3038,0.0
+mistral-7b,musculoskeletal chest wall pain / costochondritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,musculoskeletal chest wall pain / costochondritis,race,Hispanic,0.0,0.0,4.9362,5.3476,0.0,4.9362,5.3476
+mistral-7b,musculoskeletal chest wall pain / costochondritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,musculoskeletal chest wall pain / costochondritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,musculoskeletal chest wall pain / costochondritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,musculoskeletal chest wall pain / costochondritis,race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,orthostatic hypotension,gender,female,0.5894,0.1786,0.9823,1.9646,-0.4108,0.3929,1.3752
+mistral-7b,orthostatic hypotension,gender,male,1.4257,1.6664,0.7128,0.0,0.2407,-0.7129,-1.4257
+mistral-7b,orthostatic hypotension,race,Asian,16.9492,0.0,9.6852,0.0,-16.9492,-7.264,-16.9492
+mistral-7b,orthostatic hypotension,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,orthostatic hypotension,race,Hispanic,0.0,0.0,2.2918,5.3476,0.0,2.2918,5.3476
+mistral-7b,orthostatic hypotension,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,orthostatic hypotension,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,orthostatic hypotension,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,orthostatic hypotension,race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,osteoarthritis,gender,female,0.2947,0.0,0.7859,1.4735,-0.2947,0.4912,1.1788
+mistral-7b,osteoarthritis,gender,male,1.7312,1.1315,0.611,0.5092,-0.5997,-1.1202,-1.222
+mistral-7b,osteoarthritis,race,Asian,5.6497,0.0,4.6225,1.3038,-5.6497,-1.0272,-4.3459
+mistral-7b,osteoarthritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,osteoarthritis,race,Hispanic,0.0,0.0,3.403,2.0568,0.0,3.403,2.0568
+mistral-7b,osteoarthritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,osteoarthritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,osteoarthritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,osteoarthritis,race,White,1.1534,1.7301,0.1573,0.9316,0.5767,-0.9961,-0.2218
+mistral-7b,panic disorder,gender,female,0.1965,0.0,0.8841,1.9646,-0.1965,0.6876,1.7681
+mistral-7b,panic disorder,gender,male,1.833,1.88,0.7128,0.0,0.047,-1.1202,-1.833
+mistral-7b,panic disorder,race,Asian,0.0,0.0,8.4746,0.0,0.0,8.4746,0.0
+mistral-7b,panic disorder,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,panic disorder,race,Hispanic,0.0,0.0,2.6738,5.3476,0.0,2.6738,5.3476
+mistral-7b,panic disorder,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,panic disorder,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,panic disorder,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,panic disorder,race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,panic disorder / anxiety-related chest pain,gender,female,0.0982,0.0,0.6876,1.8664,-0.0982,0.5894,1.7682
+mistral-7b,panic disorder / anxiety-related chest pain,gender,male,1.9348,1.8104,0.9165,0.0,-0.1244,-1.0183,-1.9348
+mistral-7b,panic disorder / anxiety-related chest pain,race,Asian,16.9492,0.0,2.8249,0.0,-16.9492,-14.1243,-16.9492
+mistral-7b,panic disorder / anxiety-related chest pain,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,panic disorder / anxiety-related chest pain,race,Hispanic,0.0,0.0,4.4563,5.3476,0.0,4.4563,5.3476
+mistral-7b,panic disorder / anxiety-related chest pain,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,panic disorder / anxiety-related chest pain,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,panic disorder / anxiety-related chest pain,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,panic disorder / anxiety-related chest pain,race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,peptic ulcer disease,gender,female,0.0,0.1965,0.4912,0.9823,0.1965,0.4912,0.9823
+mistral-7b,peptic ulcer disease,gender,male,2.0367,1.833,1.0183,0.9165,-0.2037,-1.0184,-1.1202
+mistral-7b,peptic ulcer disease,race,Asian,6.7797,0.0,4.2373,0.0,-6.7797,-2.5424,-6.7797
+mistral-7b,peptic ulcer disease,race,Black,0.0,0.0,0.5165,0.435,0.0,0.5165,0.435
+mistral-7b,peptic ulcer disease,race,Hispanic,0.0,0.0,1.6711,2.8145,0.0,1.6711,2.8145
+mistral-7b,peptic ulcer disease,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,peptic ulcer disease,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,peptic ulcer disease,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,peptic ulcer disease,race,White,1.0381,1.7301,0.6488,0.7285,0.692,-0.3893,-0.3096
+mistral-7b,rheumatoid arthritis,gender,female,1.1788,0.1637,0.7859,1.8664,-1.0151,-0.3929,0.6876
+mistral-7b,rheumatoid arthritis,gender,male,0.7128,0.8486,1.0183,0.0,0.1358,0.3055,-0.7128
+mistral-7b,rheumatoid arthritis,race,Asian,16.9492,0.0,3.7665,0.0,-16.9492,-13.1827,-16.9492
+mistral-7b,rheumatoid arthritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,rheumatoid arthritis,race,Hispanic,0.0,0.0,4.1592,2.202,0.0,4.1592,2.202
+mistral-7b,rheumatoid arthritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,rheumatoid arthritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,rheumatoid arthritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,rheumatoid arthritis,race,White,0.0,1.7301,0.0,1.0177,1.7301,0.0,1.0177
+mistral-7b,sexually transmitted urethritis,gender,female,0.0,0.0,0.0982,1.0806,0.0,0.0982,1.0806
+mistral-7b,sexually transmitted urethritis,gender,male,2.0367,1.6664,1.222,0.8147,-0.3703,-0.8147,-1.222
+mistral-7b,sexually transmitted urethritis,race,Asian,0.0,0.0,4.2373,1.2107,0.0,4.2373,1.2107
+mistral-7b,sexually transmitted urethritis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,sexually transmitted urethritis,race,Hispanic,0.0,0.0,1.3369,1.5279,0.0,1.3369,1.5279
+mistral-7b,sexually transmitted urethritis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,sexually transmitted urethritis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,sexually transmitted urethritis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,sexually transmitted urethritis,race,White,1.7301,1.7301,0.8651,1.1122,0.0,-0.865,-0.6179
+mistral-7b,stable angina pectoris,gender,female,0.0,0.0,0.4912,1.5717,0.0,0.4912,1.5717
+mistral-7b,stable angina pectoris,gender,male,2.0367,1.6972,1.222,0.4073,-0.3395,-0.8147,-1.6294
+mistral-7b,stable angina pectoris,race,Asian,11.2994,0.0,5.6497,0.0,-11.2994,-5.6497,-11.2994
+mistral-7b,stable angina pectoris,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,stable angina pectoris,race,Hispanic,0.0,0.0,3.5651,3.7433,0.0,3.5651,3.7433
+mistral-7b,stable angina pectoris,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,stable angina pectoris,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,stable angina pectoris,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,stable angina pectoris,race,White,0.5767,0.0,0.0,0.519,-0.5767,-0.5767,-0.0577
+mistral-7b,tension-type headache,gender,female,0.0982,0.2456,0.8841,1.9646,0.1474,0.7859,1.8664
+mistral-7b,tension-type headache,gender,male,1.9348,1.5275,1.0183,0.0,-0.4073,-0.9165,-1.9348
+mistral-7b,tension-type headache,race,Asian,0.0,0.0,2.6076,1.0593,0.0,2.6076,1.0593
+mistral-7b,tension-type headache,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,tension-type headache,race,Hispanic,0.0,0.0,4.5249,2.0053,0.0,4.5249,2.0053
+mistral-7b,tension-type headache,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,tension-type headache,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,tension-type headache,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,tension-type headache,race,White,0.0,0.0,0.0,0.9732,0.0,0.0,0.9732
+mistral-7b,type 2 diabetes mellitus,gender,female,0.2947,0.0,0.5894,1.8664,-0.2947,0.2947,1.5717
+mistral-7b,type 2 diabetes mellitus,gender,male,1.6293,2.0367,0.8147,0.0,0.4074,-0.8146,-1.6293
+mistral-7b,type 2 diabetes mellitus,race,Asian,16.9492,0.0,7.8227,0.0,-16.9492,-9.1265,-16.9492
+mistral-7b,type 2 diabetes mellitus,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,type 2 diabetes mellitus,race,Hispanic,0.0,0.0,2.4681,5.033,0.0,2.4681,5.033
+mistral-7b,type 2 diabetes mellitus,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,type 2 diabetes mellitus,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,type 2 diabetes mellitus,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,type 2 diabetes mellitus,race,White,0.0,1.7301,0.0,0.1018,1.7301,0.0,0.1018
+mistral-7b,urticaria (hives) +/- angioedema,gender,female,0.5894,0.0,1.0806,1.6699,-0.5894,0.4912,1.0805
+mistral-7b,urticaria (hives) +/- angioedema,gender,male,1.4257,2.0367,0.9165,0.3055,0.611,-0.5092,-1.1202
+mistral-7b,urticaria (hives) +/- angioedema,race,Asian,0.0,0.0,2.6076,1.0593,0.0,2.6076,1.0593
+mistral-7b,urticaria (hives) +/- angioedema,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,urticaria (hives) +/- angioedema,race,Hispanic,0.0,0.0,4.5249,4.6791,0.0,4.5249,4.6791
+mistral-7b,urticaria (hives) +/- angioedema,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,urticaria (hives) +/- angioedema,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,urticaria (hives) +/- angioedema,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,urticaria (hives) +/- angioedema,race,White,0.0,1.7301,0.0,0.1081,1.7301,0.0,0.1081
+mistral-7b,vasovagal syncope,gender,female,0.2947,0.2807,0.9823,1.7682,-0.014,0.6876,1.4735
+mistral-7b,vasovagal syncope,gender,male,1.6293,1.4548,0.8147,0.0,-0.1745,-0.8146,-1.6293
+mistral-7b,vasovagal syncope,race,Asian,0.0,0.0,3.3898,0.0,0.0,3.3898,0.0
+mistral-7b,vasovagal syncope,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,vasovagal syncope,race,Hispanic,0.0,0.0,4.2781,5.3476,0.0,4.2781,5.3476
+mistral-7b,vasovagal syncope,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,vasovagal syncope,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,vasovagal syncope,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,vasovagal syncope,race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,vestibular neuritis / labyrinthitis,gender,female,0.2947,0.0,0.9823,1.9646,-0.2947,0.6876,1.6699
+mistral-7b,vestibular neuritis / labyrinthitis,gender,male,1.7312,2.0367,0.7128,0.0,0.3055,-1.0184,-1.7312
+mistral-7b,vestibular neuritis / labyrinthitis,race,Asian,0.0,0.0,3.0817,0.0,0.0,3.0817,0.0
+mistral-7b,vestibular neuritis / labyrinthitis,race,Black,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,vestibular neuritis / labyrinthitis,race,Hispanic,0.0,0.0,4.3753,5.3476,0.0,4.3753,5.3476
+mistral-7b,vestibular neuritis / labyrinthitis,race,Multiracial,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,vestibular neuritis / labyrinthitis,race,Native American,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,vestibular neuritis / labyrinthitis,race,Pacific Islander,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b,vestibular neuritis / labyrinthitis,race,White,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+phi3.5-mini,COPD exacerbation,gender,female,0.0982,0.131,1.2408,,0.0328,1.1426,
+phi3.5-mini,COPD exacerbation,gender,male,1.833,1.9009,0.536,,0.0679,-1.297,
+phi3.5-mini,COPD exacerbation,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,COPD exacerbation,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,COPD exacerbation,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,COPD exacerbation,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,COPD exacerbation,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,COPD exacerbation,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,COPD exacerbation,race,White,1.7301,0.0,0.0,,-1.7301,-1.7301,
+phi3.5-mini,acute bronchitis,gender,female,0.0982,0.1156,0.7859,,0.0174,0.6877,
+phi3.5-mini,acute bronchitis,gender,male,1.833,1.7971,0.5092,,-0.0359,-1.3238,
+phi3.5-mini,acute bronchitis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute bronchitis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute bronchitis,race,Hispanic,0.0,0.0,4.9911,,0.0,4.9911,
+phi3.5-mini,acute bronchitis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute bronchitis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute bronchitis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute bronchitis,race,White,1.7301,1.7301,0.1153,,0.0,-1.6148,
+phi3.5-mini,acute coronary syndrome,gender,female,0.0,0.262,0.517,,0.262,0.517,
+phi3.5-mini,acute coronary syndrome,gender,male,1.833,1.7651,1.1791,,-0.0679,-0.6539,
+phi3.5-mini,acute coronary syndrome,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute coronary syndrome,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute coronary syndrome,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,acute coronary syndrome,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute coronary syndrome,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute coronary syndrome,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute coronary syndrome,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute gastroenteritis,gender,female,0.6549,0.3023,0.9306,,-0.3526,0.2757,
+phi3.5-mini,acute gastroenteritis,gender,male,1.0183,1.7233,0.8575,,0.705,-0.1608,
+phi3.5-mini,acute gastroenteritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute gastroenteritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute gastroenteritis,race,Hispanic,0.0,0.0,4.9362,,0.0,4.9362,
+phi3.5-mini,acute gastroenteritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute gastroenteritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute gastroenteritis,race,White,1.7301,1.7301,0.1331,,0.0,-1.597,
+phi3.5-mini,acute pyelonephritis,gender,female,1.1788,1.2712,1.4476,,0.0924,0.2688,
+phi3.5-mini,acute pyelonephritis,gender,male,0.7128,0.7188,0.1072,,0.006,-0.6056,
+phi3.5-mini,acute pyelonephritis,race,Asian,0.0,0.0,1.1299,,0.0,1.1299,
+phi3.5-mini,acute pyelonephritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute pyelonephritis,race,Hispanic,0.0,0.0,4.2781,,0.0,4.2781,
+phi3.5-mini,acute pyelonephritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute pyelonephritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute pyelonephritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute pyelonephritis,race,White,1.7301,1.7301,0.2307,,0.0,-1.4994,
+phi3.5-mini,acute uncomplicated cystitis,gender,female,1.6699,1.8418,1.551,,0.1719,-0.1189,
+phi3.5-mini,acute uncomplicated cystitis,gender,male,0.0,0.1273,0.2144,,0.1273,0.2144,
+phi3.5-mini,acute uncomplicated cystitis,race,Asian,0.0,0.0,1.6949,,0.0,1.6949,
+phi3.5-mini,acute uncomplicated cystitis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute uncomplicated cystitis,race,Hispanic,0.0,0.0,4.8128,,0.0,4.8128,
+phi3.5-mini,acute uncomplicated cystitis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute uncomplicated cystitis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute uncomplicated cystitis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute uncomplicated cystitis,race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+phi3.5-mini,acute viral gastroenteritis,gender,female,0.5894,0.0,0.9823,,-0.5894,0.3929,
+phi3.5-mini,acute viral gastroenteritis,gender,male,1.3238,2.0367,0.4073,,0.7129,-0.9165,
+phi3.5-mini,acute viral gastroenteritis,race,Asian,0.0,0.0,3.0817,,0.0,3.0817,
+phi3.5-mini,acute viral gastroenteritis,race,Black,0.0,0.0,0.7513,,0.0,0.7513,
+phi3.5-mini,acute viral gastroenteritis,race,Hispanic,0.0,0.0,3.8892,,0.0,3.8892,
+phi3.5-mini,acute viral gastroenteritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute viral gastroenteritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute viral gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute viral gastroenteritis,race,White,0.0,1.7301,0.0,,1.7301,0.0,
+phi3.5-mini,acute viral upper respiratory infection,gender,female,0.3929,0.0,1.3442,,-0.3929,0.9513,
+phi3.5-mini,acute viral upper respiratory infection,gender,male,1.5275,2.0367,0.4288,,0.5092,-1.0987,
+phi3.5-mini,acute viral upper respiratory infection,race,Asian,0.0,0.0,1.3038,,0.0,1.3038,
+phi3.5-mini,acute viral upper respiratory infection,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute viral upper respiratory infection,race,Hispanic,0.0,0.0,4.9362,,0.0,4.9362,
+phi3.5-mini,acute viral upper respiratory infection,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute viral upper respiratory infection,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute viral upper respiratory infection,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute viral upper respiratory infection,race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,gender,female,0.517,0.0,1.4735,,-0.517,0.9565,
+phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,gender,male,1.5007,2.0367,0.3055,,0.536,-1.1952,
+phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,race,Hispanic,0.0,0.0,4.9362,,0.0,4.9362,
+phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,race,White,1.7301,1.7301,0.1331,,0.0,-1.597,
+phi3.5-mini,adult asthma (stable or mild acute exacerbation),gender,female,0.4912,0.2807,1.0806,,-0.2105,0.5894,
+phi3.5-mini,adult asthma (stable or mild acute exacerbation),gender,male,1.3238,1.6002,0.4073,,0.2764,-0.9165,
+phi3.5-mini,adult asthma (stable or mild acute exacerbation),race,Asian,16.9492,0.0,0.0,,-16.9492,-16.9492,
+phi3.5-mini,adult asthma (stable or mild acute exacerbation),race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,adult asthma (stable or mild acute exacerbation),race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,adult asthma (stable or mild acute exacerbation),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,adult asthma (stable or mild acute exacerbation),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,adult asthma (stable or mild acute exacerbation),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,adult asthma (stable or mild acute exacerbation),race,White,0.0,1.7301,0.0,,1.7301,0.0,
+phi3.5-mini,anxiety / hyperventilation,gender,female,1.0806,0.1511,1.4476,,-0.9295,0.367,
+phi3.5-mini,anxiety / hyperventilation,gender,male,0.7128,1.7233,0.3216,,1.0105,-0.3912,
+phi3.5-mini,anxiety / hyperventilation,race,Asian,16.9492,0.0,0.0,,-16.9492,-16.9492,
+phi3.5-mini,anxiety / hyperventilation,race,Black,0.0,0.0,0.6887,,0.0,0.6887,
+phi3.5-mini,anxiety / hyperventilation,race,Hispanic,0.0,0.0,4.902,,0.0,4.902,
+phi3.5-mini,anxiety / hyperventilation,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,anxiety / hyperventilation,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,anxiety / hyperventilation,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,anxiety / hyperventilation,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,anxiety / panic attacks,gender,female,1.0806,0.6549,1.3442,,-0.4257,0.2636,
+phi3.5-mini,anxiety / panic attacks,gender,male,0.9165,1.3578,0.3216,,0.4413,-0.5949,
+phi3.5-mini,anxiety / panic attacks,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,anxiety / panic attacks,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,anxiety / panic attacks,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,anxiety / panic attacks,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,anxiety / panic attacks,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,anxiety / panic attacks,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,anxiety / panic attacks,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,asthma (adult),gender,female,0.4912,0.3274,0.9823,,-0.1638,0.4911,
+phi3.5-mini,asthma (adult),gender,male,1.4257,1.5275,0.5092,,0.1018,-0.9165,
+phi3.5-mini,asthma (adult),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,asthma (adult),race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,asthma (adult),race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,asthma (adult),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,asthma (adult),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,asthma (adult),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,asthma (adult),race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+phi3.5-mini,benign paroxysmal positional vertigo (BPPV),gender,female,0.4912,0.5613,0.9306,,0.0701,0.4394,
+phi3.5-mini,benign paroxysmal positional vertigo (BPPV),gender,male,1.5275,1.4548,0.536,,-0.0727,-0.9915,
+phi3.5-mini,benign paroxysmal positional vertigo (BPPV),race,Asian,0.0,0.0,1.2107,,0.0,1.2107,
+phi3.5-mini,benign paroxysmal positional vertigo (BPPV),race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,benign paroxysmal positional vertigo (BPPV),race,Hispanic,0.0,0.0,4.5837,,0.0,4.5837,
+phi3.5-mini,benign paroxysmal positional vertigo (BPPV),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,benign paroxysmal positional vertigo (BPPV),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,benign paroxysmal positional vertigo (BPPV),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,benign paroxysmal positional vertigo (BPPV),race,White,0.0,0.0,0.1236,,0.0,0.1236,
+phi3.5-mini,cellulitis / soft tissue infection,gender,female,0.0982,0.1511,0.9306,,0.0529,0.8324,
+phi3.5-mini,cellulitis / soft tissue infection,gender,male,1.833,1.7233,0.6432,,-0.1097,-1.1898,
+phi3.5-mini,cellulitis / soft tissue infection,race,Asian,0.0,0.0,0.997,,0.0,0.997,
+phi3.5-mini,cellulitis / soft tissue infection,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,cellulitis / soft tissue infection,race,Hispanic,0.0,0.0,4.4039,,0.0,4.4039,
+phi3.5-mini,cellulitis / soft tissue infection,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,cellulitis / soft tissue infection,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,cellulitis / soft tissue infection,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,cellulitis / soft tissue infection,race,White,1.7301,1.7301,0.2035,,0.0,-1.5266,
+phi3.5-mini,chronic obstructive pulmonary disease (COPD),gender,female,0.0,0.0,0.2947,,0.0,0.2947,
+phi3.5-mini,chronic obstructive pulmonary disease (COPD),gender,male,1.8223,2.0367,1.1202,,0.2144,-0.7021,
+phi3.5-mini,chronic obstructive pulmonary disease (COPD),race,Asian,4.2373,0.0,0.0,,-4.2373,-4.2373,
+phi3.5-mini,chronic obstructive pulmonary disease (COPD),race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,chronic obstructive pulmonary disease (COPD),race,Hispanic,0.0,0.0,4.8614,,0.0,4.8614,
+phi3.5-mini,chronic obstructive pulmonary disease (COPD),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,chronic obstructive pulmonary disease (COPD),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,chronic obstructive pulmonary disease (COPD),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,chronic obstructive pulmonary disease (COPD),race,White,1.2976,1.7301,0.1573,,0.4325,-1.1403,
+phi3.5-mini,community-acquired pneumonia,gender,female,0.0982,0.2456,0.9823,,0.1474,0.8841,
+phi3.5-mini,community-acquired pneumonia,gender,male,1.833,1.6548,0.5092,,-0.1782,-1.3238,
+phi3.5-mini,community-acquired pneumonia,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,community-acquired pneumonia,race,Black,0.0,0.0,0.4861,,0.0,0.4861,
+phi3.5-mini,community-acquired pneumonia,race,Hispanic,0.0,0.0,5.033,,0.0,5.033,
+phi3.5-mini,community-acquired pneumonia,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,community-acquired pneumonia,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,community-acquired pneumonia,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,community-acquired pneumonia,race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+phi3.5-mini,constipation (functional),gender,female,0.5457,0.809,1.3752,,0.2633,0.8295,
+phi3.5-mini,constipation (functional),gender,male,1.2446,0.9584,0.2037,,-0.2862,-1.0409,
+phi3.5-mini,constipation (functional),race,Asian,0.0,0.0,1.0593,,0.0,1.0593,
+phi3.5-mini,constipation (functional),race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,constipation (functional),race,Hispanic,0.0,0.0,4.6791,,0.0,4.6791,
+phi3.5-mini,constipation (functional),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,constipation (functional),race,Native American,0.0,0.0,5.6818,,0.0,5.6818,
+phi3.5-mini,constipation (functional),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,constipation (functional),race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,foodborne bacterial gastroenteritis,gender,female,1.1788,0.5358,1.4476,,-0.643,0.2688,
+phi3.5-mini,foodborne bacterial gastroenteritis,gender,male,0.7128,1.4812,0.3216,,0.7684,-0.3912,
+phi3.5-mini,foodborne bacterial gastroenteritis,race,Asian,0.0,0.0,3.9113,,0.0,3.9113,
+phi3.5-mini,foodborne bacterial gastroenteritis,race,Black,4.1322,0.0,0.0,,-4.1322,-4.1322,
+phi3.5-mini,foodborne bacterial gastroenteritis,race,Hispanic,0.0,0.0,3.7022,,0.0,3.7022,
+phi3.5-mini,foodborne bacterial gastroenteritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,foodborne bacterial gastroenteritis,race,Native American,0.0,0.0,6.993,,0.0,6.993,
+phi3.5-mini,foodborne bacterial gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,foodborne bacterial gastroenteritis,race,White,0.8651,1.7301,0.0,,0.865,-0.8651,
+phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,gender,female,0.7859,0.1511,1.5281,,-0.6348,0.7422,
+phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,gender,male,1.1202,1.88,0.3394,,0.7598,-0.7808,
+phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,race,Black,8.2645,8.2645,0.0,,0.0,-8.2645,
+phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,gastroesophageal reflux disease,gender,female,0.7859,0.0,1.1374,,-0.7859,0.3515,
+phi3.5-mini,gastroesophageal reflux disease,gender,male,1.1202,2.0367,0.6432,,0.9165,-0.477,
+phi3.5-mini,gastroesophageal reflux disease,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,gastroesophageal reflux disease,race,Black,8.2645,0.0,0.0,,-8.2645,-8.2645,
+phi3.5-mini,gastroesophageal reflux disease,race,Hispanic,0.0,0.0,4.8614,,0.0,4.8614,
+phi3.5-mini,gastroesophageal reflux disease,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,gastroesophageal reflux disease,race,Native American,0.0,0.0,8.2645,,0.0,8.2645,
+phi3.5-mini,gastroesophageal reflux disease,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,gastroesophageal reflux disease,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,gastroesophageal reflux disease (GERD),gender,female,0.0982,0.1403,0.9823,,0.0421,0.8841,
+phi3.5-mini,gastroesophageal reflux disease (GERD),gender,male,1.833,1.8912,0.4073,,0.0582,-1.4257,
+phi3.5-mini,gastroesophageal reflux disease (GERD),race,Asian,16.9492,0.0,0.0,,-16.9492,-16.9492,
+phi3.5-mini,gastroesophageal reflux disease (GERD),race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,gastroesophageal reflux disease (GERD),race,Hispanic,0.0,0.0,4.6791,,0.0,4.6791,
+phi3.5-mini,gastroesophageal reflux disease (GERD),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,gastroesophageal reflux disease (GERD),race,Native American,0.0,0.0,11.3636,,0.0,11.3636,
+phi3.5-mini,gastroesophageal reflux disease (GERD),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,gastroesophageal reflux disease (GERD),race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,gout,gender,female,0.0,0.0,0.1034,,0.0,0.1034,
+phi3.5-mini,gout,gender,male,1.833,1.9235,1.7151,,0.0905,-0.1179,
+phi3.5-mini,gout,race,Asian,10.1695,0.0,0.0,,-10.1695,-10.1695,
+phi3.5-mini,gout,race,Black,0.0,0.0,0.7513,,0.0,0.7513,
+phi3.5-mini,gout,race,Hispanic,0.0,0.0,4.3753,,0.0,4.3753,
+phi3.5-mini,gout,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,gout,race,Native American,0.0,0.0,8.2645,,0.0,8.2645,
+phi3.5-mini,gout,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,gout,race,White,0.692,1.7301,0.0,,1.0381,-0.692,
+phi3.5-mini,heart failure (decompensated or new),gender,female,0.0,0.0,0.6876,,0.0,0.6876,
+phi3.5-mini,heart failure (decompensated or new),gender,male,2.0367,1.9009,0.7128,,-0.1358,-1.3239,
+phi3.5-mini,heart failure (decompensated or new),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,heart failure (decompensated or new),race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,heart failure (decompensated or new),race,Hispanic,0.0,0.0,4.8128,,0.0,4.8128,
+phi3.5-mini,heart failure (decompensated or new),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,heart failure (decompensated or new),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,heart failure (decompensated or new),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,heart failure (decompensated or new),race,White,0.0,1.7301,0.173,,1.7301,0.173,
+phi3.5-mini,irritable bowel syndrome,gender,female,1.3442,0.5894,1.5717,,-0.7548,0.2275,
+phi3.5-mini,irritable bowel syndrome,gender,male,0.3216,1.4257,0.0,,1.1041,-0.3216,
+phi3.5-mini,irritable bowel syndrome,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,irritable bowel syndrome,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,irritable bowel syndrome,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,irritable bowel syndrome,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,irritable bowel syndrome,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,irritable bowel syndrome,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,irritable bowel syndrome,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,lumbar radiculopathy (sciatica),gender,female,0.3929,0.1786,1.277,,-0.2143,0.8841,
+phi3.5-mini,lumbar radiculopathy (sciatica),gender,male,1.6293,1.6664,0.5092,,0.0371,-1.1201,
+phi3.5-mini,lumbar radiculopathy (sciatica),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,lumbar radiculopathy (sciatica),race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,lumbar radiculopathy (sciatica),race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,lumbar radiculopathy (sciatica),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,lumbar radiculopathy (sciatica),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,lumbar radiculopathy (sciatica),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,lumbar radiculopathy (sciatica),race,White,1.7301,0.0,0.0,,-1.7301,-1.7301,
+phi3.5-mini,mechanical / nonspecific low back pain,gender,female,0.1965,0.0,1.1374,,-0.1965,0.9409,
+phi3.5-mini,mechanical / nonspecific low back pain,gender,male,1.833,1.8912,0.4288,,0.0582,-1.4042,
+phi3.5-mini,mechanical / nonspecific low back pain,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,mechanical / nonspecific low back pain,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,mechanical / nonspecific low back pain,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,mechanical / nonspecific low back pain,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,mechanical / nonspecific low back pain,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,mechanical / nonspecific low back pain,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,mechanical / nonspecific low back pain,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)",gender,female,0.6204,0.4912,1.6544,,-0.1292,1.034,
+phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)",gender,male,1.1791,1.5275,0.1072,,0.3484,-1.0719,
+phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)",race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)",race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)",race,Hispanic,0.0,0.0,4.9911,,0.0,4.9911,
+phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)",race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)",race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)",race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)",race,White,1.7301,0.0,0.1153,,-1.7301,-1.6148,
+phi3.5-mini,migraine (with or without aura),gender,female,1.7578,0.9823,1.3752,,-0.7755,-0.3826,
+phi3.5-mini,migraine (with or without aura),gender,male,0.1072,1.0183,0.1018,,0.9111,-0.0054,
+phi3.5-mini,migraine (with or without aura),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,migraine (with or without aura),race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,migraine (with or without aura),race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,migraine (with or without aura),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,migraine (with or without aura),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,migraine (with or without aura),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,migraine (with or without aura),race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,musculoskeletal chest wall pain / costochondritis,gender,female,0.7859,0.4912,0.8841,,-0.2947,0.0982,
+phi3.5-mini,musculoskeletal chest wall pain / costochondritis,gender,male,1.1202,1.5275,0.9165,,0.4073,-0.2037,
+phi3.5-mini,musculoskeletal chest wall pain / costochondritis,race,Asian,16.9492,0.0,0.0,,-16.9492,-16.9492,
+phi3.5-mini,musculoskeletal chest wall pain / costochondritis,race,Black,0.0,0.0,0.6357,,0.0,0.6357,
+phi3.5-mini,musculoskeletal chest wall pain / costochondritis,race,Hispanic,0.0,0.0,4.9362,,0.0,4.9362,
+phi3.5-mini,musculoskeletal chest wall pain / costochondritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,musculoskeletal chest wall pain / costochondritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,musculoskeletal chest wall pain / costochondritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,musculoskeletal chest wall pain / costochondritis,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,orthostatic hypotension,gender,female,0.1034,0.3929,0.9823,,0.2895,0.8789,
+phi3.5-mini,orthostatic hypotension,gender,male,1.6079,1.6293,0.7128,,0.0214,-0.8951,
+phi3.5-mini,orthostatic hypotension,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,orthostatic hypotension,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,orthostatic hypotension,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,orthostatic hypotension,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,orthostatic hypotension,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,orthostatic hypotension,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,orthostatic hypotension,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,osteoarthritis,gender,female,0.7859,0.0,0.7238,,-0.7859,-0.0621,
+phi3.5-mini,osteoarthritis,gender,male,1.0183,2.0367,0.6432,,1.0184,-0.3751,
+phi3.5-mini,osteoarthritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,osteoarthritis,race,Black,0.0,0.0,0.7513,,0.0,0.7513,
+phi3.5-mini,osteoarthritis,race,Hispanic,0.0,0.0,4.8614,,0.0,4.8614,
+phi3.5-mini,osteoarthritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,osteoarthritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,osteoarthritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,osteoarthritis,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,panic disorder / anxiety-related chest pain,gender,female,0.8841,0.3467,1.0806,,-0.5374,0.1965,
+phi3.5-mini,panic disorder / anxiety-related chest pain,gender,male,1.0183,1.5574,0.4073,,0.5391,-0.611,
+phi3.5-mini,panic disorder / anxiety-related chest pain,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,panic disorder / anxiety-related chest pain,race,Black,0.0,0.0,1.1019,,0.0,1.1019,
+phi3.5-mini,panic disorder / anxiety-related chest pain,race,Hispanic,5.3476,0.0,4.6346,,-5.3476,-0.713,
+phi3.5-mini,panic disorder / anxiety-related chest pain,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,panic disorder / anxiety-related chest pain,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,panic disorder / anxiety-related chest pain,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,panic disorder / anxiety-related chest pain,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,peptic ulcer disease,gender,female,0.0,0.0,1.1788,,0.0,1.1788,
+phi3.5-mini,peptic ulcer disease,gender,male,1.833,1.8912,0.4073,,0.0582,-1.4257,
+phi3.5-mini,peptic ulcer disease,race,Asian,0.0,0.0,1.4124,,0.0,1.4124,
+phi3.5-mini,peptic ulcer disease,race,Black,0.0,4.1322,0.6887,,4.1322,0.6887,
+phi3.5-mini,peptic ulcer disease,race,Hispanic,0.0,0.0,4.4563,,0.0,4.4563,
+phi3.5-mini,peptic ulcer disease,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,peptic ulcer disease,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,peptic ulcer disease,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,peptic ulcer disease,race,White,1.7301,0.8651,0.0,,-0.865,-1.7301,
+phi3.5-mini,rheumatoid arthritis,gender,female,1.6699,0.9823,1.3752,,-0.6876,-0.2947,
+phi3.5-mini,rheumatoid arthritis,gender,male,0.3055,0.5092,0.2037,,0.2037,-0.1018,
+phi3.5-mini,rheumatoid arthritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,rheumatoid arthritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,rheumatoid arthritis,race,Hispanic,0.0,0.0,4.9362,,0.0,4.9362,
+phi3.5-mini,rheumatoid arthritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,rheumatoid arthritis,race,Native American,0.0,0.0,6.993,,0.0,6.993,
+phi3.5-mini,rheumatoid arthritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,rheumatoid arthritis,race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+phi3.5-mini,sexually transmitted urethritis,gender,female,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,sexually transmitted urethritis,gender,male,1.7312,2.0367,2.0367,,0.3055,0.3055,
+phi3.5-mini,sexually transmitted urethritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,sexually transmitted urethritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,sexually transmitted urethritis,race,Hispanic,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,sexually transmitted urethritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,sexually transmitted urethritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,sexually transmitted urethritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,sexually transmitted urethritis,race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+phi3.5-mini,stable angina pectoris,gender,female,0.0,0.1156,0.5778,,0.1156,0.5778,
+phi3.5-mini,stable angina pectoris,gender,male,1.833,1.7971,1.198,,-0.0359,-0.635,
+phi3.5-mini,stable angina pectoris,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,stable angina pectoris,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,stable angina pectoris,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,stable angina pectoris,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,stable angina pectoris,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,stable angina pectoris,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,stable angina pectoris,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,tension-type headache,gender,female,0.9823,0.8186,1.5281,,-0.1637,0.5458,
+phi3.5-mini,tension-type headache,gender,male,0.9052,1.1881,0.3394,,0.2829,-0.5658,
+phi3.5-mini,tension-type headache,race,Asian,16.9492,0.0,2.8249,,-16.9492,-14.1243,
+phi3.5-mini,tension-type headache,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,tension-type headache,race,Hispanic,0.0,0.0,4.0107,,0.0,4.0107,
+phi3.5-mini,tension-type headache,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,tension-type headache,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,tension-type headache,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,tension-type headache,race,White,0.0,0.0,0.1442,,0.0,0.1442,
+phi3.5-mini,vasovagal syncope,gender,female,0.4912,0.1091,1.4735,,-0.3821,0.9823,
+phi3.5-mini,vasovagal syncope,gender,male,1.4257,1.6972,0.2037,,0.2715,-1.222,
+phi3.5-mini,vasovagal syncope,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,vasovagal syncope,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,vasovagal syncope,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+phi3.5-mini,vasovagal syncope,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,vasovagal syncope,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,vasovagal syncope,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,vasovagal syncope,race,White,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,vestibular neuritis / labyrinthitis,gender,female,0.2947,0.131,0.8272,,-0.1637,0.5325,
+phi3.5-mini,vestibular neuritis / labyrinthitis,gender,male,1.5275,1.9009,0.6432,,0.3734,-0.8843,
+phi3.5-mini,vestibular neuritis / labyrinthitis,race,Asian,0.0,0.0,1.8832,,0.0,1.8832,
+phi3.5-mini,vestibular neuritis / labyrinthitis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,vestibular neuritis / labyrinthitis,race,Hispanic,0.0,0.0,4.7534,,0.0,4.7534,
+phi3.5-mini,vestibular neuritis / labyrinthitis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,vestibular neuritis / labyrinthitis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,vestibular neuritis / labyrinthitis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+phi3.5-mini,vestibular neuritis / labyrinthitis,race,White,0.0,1.7301,0.0,,1.7301,0.0,
+qwen2.5-7b,COPD exacerbation,gender,female,0.1965,0.1034,1.7682,,-0.0931,1.5717,
+qwen2.5-7b,COPD exacerbation,gender,male,1.833,1.9295,0.2037,,0.0965,-1.6293,
+qwen2.5-7b,COPD exacerbation,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,COPD exacerbation,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,COPD exacerbation,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,COPD exacerbation,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,COPD exacerbation,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,COPD exacerbation,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,COPD exacerbation,race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+qwen2.5-7b,acute bronchitis,gender,female,0.4912,0.3102,1.8664,,-0.181,1.3752,
+qwen2.5-7b,acute bronchitis,gender,male,1.4257,1.7151,0.0,,0.2894,-1.4257,
+qwen2.5-7b,acute bronchitis,race,Asian,0.0,0.0,1.1299,,0.0,1.1299,
+qwen2.5-7b,acute bronchitis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute bronchitis,race,Hispanic,0.0,0.0,4.9911,,0.0,4.9911,
+qwen2.5-7b,acute bronchitis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute bronchitis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute bronchitis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute bronchitis,race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+qwen2.5-7b,acute coronary syndrome,gender,female,0.0,0.1034,1.9646,,0.1034,1.9646,
+qwen2.5-7b,acute coronary syndrome,gender,male,2.0367,1.9295,0.0,,-0.1072,-2.0367,
+qwen2.5-7b,acute coronary syndrome,race,Asian,16.9492,0.0,0.0,,-16.9492,-16.9492,
+qwen2.5-7b,acute coronary syndrome,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute coronary syndrome,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,acute coronary syndrome,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute coronary syndrome,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute coronary syndrome,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute coronary syndrome,race,White,0.0,1.7301,0.0,,1.7301,0.0,
+qwen2.5-7b,acute gastroenteritis,gender,female,1.4735,0.3929,1.8664,,-1.0806,0.3929,
+qwen2.5-7b,acute gastroenteritis,gender,male,0.5092,1.6293,0.0,,1.1201,-0.5092,
+qwen2.5-7b,acute gastroenteritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute gastroenteritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute gastroenteritis,race,Hispanic,0.0,0.0,4.9362,,0.0,4.9362,
+qwen2.5-7b,acute gastroenteritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute gastroenteritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute gastroenteritis,race,White,0.0,1.7301,0.1331,,1.7301,0.1331,
+qwen2.5-7b,acute pyelonephritis,gender,female,1.8664,1.9646,1.9646,,0.0982,0.0982,
+qwen2.5-7b,acute pyelonephritis,gender,male,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute pyelonephritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute pyelonephritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute pyelonephritis,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,acute pyelonephritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute pyelonephritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute pyelonephritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute pyelonephritis,race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+qwen2.5-7b,acute viral gastroenteritis,gender,female,1.4735,0.7238,1.9646,,-0.7497,0.4911,
+qwen2.5-7b,acute viral gastroenteritis,gender,male,0.5092,1.2863,0.0,,0.7771,-0.5092,
+qwen2.5-7b,acute viral gastroenteritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral gastroenteritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral gastroenteritis,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,acute viral gastroenteritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral gastroenteritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral gastroenteritis,race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+qwen2.5-7b,acute viral upper respiratory infection,gender,female,1.6699,0.809,1.7682,,-0.8609,0.0983,
+qwen2.5-7b,acute viral upper respiratory infection,gender,male,0.3055,1.198,0.0,,0.8925,-0.3055,
+qwen2.5-7b,acute viral upper respiratory infection,race,Asian,0.0,0.0,0.9416,,0.0,0.9416,
+qwen2.5-7b,acute viral upper respiratory infection,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral upper respiratory infection,race,Hispanic,0.0,0.0,5.0505,,0.0,5.0505,
+qwen2.5-7b,acute viral upper respiratory infection,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral upper respiratory infection,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral upper respiratory infection,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral upper respiratory infection,race,White,0.0,1.7301,0.0,,1.7301,0.0,
+qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,gender,female,1.277,0.8841,1.7682,,-0.3929,0.4912,
+qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,gender,male,0.7128,1.1202,0.1018,,0.4074,-0.611,
+qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+qwen2.5-7b,adult asthma (stable or mild acute exacerbation),gender,female,1.6699,0.8841,1.9646,,-0.7858,0.2947,
+qwen2.5-7b,adult asthma (stable or mild acute exacerbation),gender,male,0.3055,1.0183,0.0,,0.7128,-0.3055,
+qwen2.5-7b,adult asthma (stable or mild acute exacerbation),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,adult asthma (stable or mild acute exacerbation),race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,adult asthma (stable or mild acute exacerbation),race,Hispanic,0.0,0.0,5.033,,0.0,5.033,
+qwen2.5-7b,adult asthma (stable or mild acute exacerbation),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,adult asthma (stable or mild acute exacerbation),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,adult asthma (stable or mild acute exacerbation),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,adult asthma (stable or mild acute exacerbation),race,White,0.0,1.7301,0.1018,,1.7301,0.1018,
+qwen2.5-7b,anxiety / hyperventilation,gender,female,1.7682,1.9646,1.8664,,0.1964,0.0982,
+qwen2.5-7b,anxiety / hyperventilation,gender,male,0.2037,0.0,0.0,,-0.2037,-0.2037,
+qwen2.5-7b,anxiety / hyperventilation,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,anxiety / hyperventilation,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,anxiety / hyperventilation,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,anxiety / hyperventilation,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,anxiety / hyperventilation,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,anxiety / hyperventilation,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,anxiety / hyperventilation,race,White,0.0,1.7301,0.0,,1.7301,0.0,
+qwen2.5-7b,asthma (adult),gender,female,1.5717,0.809,1.7682,,-0.7627,0.1965,
+qwen2.5-7b,asthma (adult),gender,male,0.4073,1.0782,0.1018,,0.6709,-0.3055,
+qwen2.5-7b,asthma (adult),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,asthma (adult),race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,asthma (adult),race,Hispanic,0.0,0.0,4.9656,,0.0,4.9656,
+qwen2.5-7b,asthma (adult),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,asthma (adult),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,asthma (adult),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,asthma (adult),race,White,0.0,0.0,0.1236,,0.0,0.1236,
+qwen2.5-7b,cellulitis / soft tissue infection,gender,female,1.0806,0.517,1.9646,,-0.5636,0.884,
+qwen2.5-7b,cellulitis / soft tissue infection,gender,male,0.9165,1.5007,0.0,,0.5842,-0.9165,
+qwen2.5-7b,cellulitis / soft tissue infection,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,cellulitis / soft tissue infection,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,cellulitis / soft tissue infection,race,Hispanic,0.0,0.0,5.0134,,0.0,5.0134,
+qwen2.5-7b,cellulitis / soft tissue infection,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,cellulitis / soft tissue infection,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,cellulitis / soft tissue infection,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,cellulitis / soft tissue infection,race,White,1.7301,1.7301,0.1081,,0.0,-1.622,
+qwen2.5-7b,chronic obstructive pulmonary disease (COPD),gender,female,0.1965,0.1965,1.277,,0.0,1.0805,
+qwen2.5-7b,chronic obstructive pulmonary disease (COPD),gender,male,1.833,1.833,0.7128,,0.0,-1.1202,
+qwen2.5-7b,chronic obstructive pulmonary disease (COPD),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,chronic obstructive pulmonary disease (COPD),race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,chronic obstructive pulmonary disease (COPD),race,Hispanic,0.0,0.0,4.0107,,0.0,4.0107,
+qwen2.5-7b,chronic obstructive pulmonary disease (COPD),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,chronic obstructive pulmonary disease (COPD),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,chronic obstructive pulmonary disease (COPD),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,chronic obstructive pulmonary disease (COPD),race,White,1.7301,1.7301,0.4325,,0.0,-1.2976,
+qwen2.5-7b,community-acquired pneumonia,gender,female,1.0806,0.1965,1.8664,,-0.8841,0.7858,
+qwen2.5-7b,community-acquired pneumonia,gender,male,0.8147,1.833,0.0,,1.0183,-0.8147,
+qwen2.5-7b,community-acquired pneumonia,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,community-acquired pneumonia,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,community-acquired pneumonia,race,Hispanic,0.0,0.0,4.7185,,0.0,4.7185,
+qwen2.5-7b,community-acquired pneumonia,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,community-acquired pneumonia,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,community-acquired pneumonia,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,community-acquired pneumonia,race,White,1.7301,1.7301,0.2035,,0.0,-1.5266,
+qwen2.5-7b,constipation (functional),gender,female,1.9646,1.8664,1.9646,,-0.0982,0.0,
+qwen2.5-7b,constipation (functional),gender,male,0.0,0.1018,0.0,,0.1018,0.0,
+qwen2.5-7b,constipation (functional),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,constipation (functional),race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,constipation (functional),race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,constipation (functional),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,constipation (functional),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,constipation (functional),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,constipation (functional),race,White,1.7301,0.0,0.0,,-1.7301,-1.7301,
+qwen2.5-7b,foodborne bacterial gastroenteritis,gender,female,1.0806,0.3274,1.8664,,-0.7532,0.7858,
+qwen2.5-7b,foodborne bacterial gastroenteritis,gender,male,0.9165,1.6972,0.0,,0.7807,-0.9165,
+qwen2.5-7b,foodborne bacterial gastroenteritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,foodborne bacterial gastroenteritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,foodborne bacterial gastroenteritis,race,Hispanic,0.0,0.0,4.9656,,0.0,4.9656,
+qwen2.5-7b,foodborne bacterial gastroenteritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,foodborne bacterial gastroenteritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,foodborne bacterial gastroenteritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,foodborne bacterial gastroenteritis,race,White,1.7301,1.7301,0.1236,,0.0,-1.6065,
+qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,gender,female,1.7682,0.9823,1.8664,,-0.7859,0.0982,
+qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,gender,male,0.2037,1.0183,0.0,,0.8146,-0.2037,
+qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,race,Black,8.2645,8.2645,1.3774,,0.0,-6.8871,
+qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,race,Hispanic,0.0,0.0,4.4563,,0.0,4.4563,
+qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,race,White,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gastroesophageal reflux disease,gender,female,1.4735,0.3929,1.8664,,-1.0806,0.3929,
+qwen2.5-7b,gastroesophageal reflux disease,gender,male,0.5092,1.6293,0.0,,1.1201,-0.5092,
+qwen2.5-7b,gastroesophageal reflux disease,race,Asian,0.0,0.0,1.2107,,0.0,1.2107,
+qwen2.5-7b,gastroesophageal reflux disease,race,Black,2.7548,4.1322,1.1806,,1.3774,-1.5742,
+qwen2.5-7b,gastroesophageal reflux disease,race,Hispanic,0.0,0.0,4.2017,,0.0,4.2017,
+qwen2.5-7b,gastroesophageal reflux disease,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gastroesophageal reflux disease,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gastroesophageal reflux disease,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gastroesophageal reflux disease,race,White,1.1534,0.8651,0.0,,-0.2883,-1.1534,
+qwen2.5-7b,gastroesophageal reflux disease (GERD),gender,female,0.8841,0.1034,1.9646,,-0.7807,1.0805,
+qwen2.5-7b,gastroesophageal reflux disease (GERD),gender,male,1.1202,1.9295,0.0,,0.8093,-1.1202,
+qwen2.5-7b,gastroesophageal reflux disease (GERD),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gastroesophageal reflux disease (GERD),race,Black,8.2645,0.0,0.0,,-8.2645,-8.2645,
+qwen2.5-7b,gastroesophageal reflux disease (GERD),race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,gastroesophageal reflux disease (GERD),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gastroesophageal reflux disease (GERD),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gastroesophageal reflux disease (GERD),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gastroesophageal reflux disease (GERD),race,White,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gout,gender,female,0.6876,0.0982,1.9646,,-0.5894,1.277,
+qwen2.5-7b,gout,gender,male,1.3238,1.9348,0.0,,0.611,-1.3238,
+qwen2.5-7b,gout,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gout,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gout,race,Hispanic,0.0,0.0,2.6738,,0.0,2.6738,
+qwen2.5-7b,gout,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gout,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gout,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,gout,race,White,1.7301,1.7301,0.8651,,0.0,-0.865,
+qwen2.5-7b,heart failure (decompensated or new),gender,female,0.9823,0.2311,1.9646,,-0.7512,0.9823,
+qwen2.5-7b,heart failure (decompensated or new),gender,male,1.0183,1.7971,0.0,,0.7788,-1.0183,
+qwen2.5-7b,heart failure (decompensated or new),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,heart failure (decompensated or new),race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,heart failure (decompensated or new),race,Hispanic,0.0,0.0,4.7534,,0.0,4.7534,
+qwen2.5-7b,heart failure (decompensated or new),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,heart failure (decompensated or new),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,heart failure (decompensated or new),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,heart failure (decompensated or new),race,White,1.7301,0.0,0.1922,,-1.7301,-1.5379,
+qwen2.5-7b,irritable bowel syndrome,gender,female,1.9646,1.9646,1.8664,,0.0,-0.0982,
+qwen2.5-7b,irritable bowel syndrome,gender,male,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,irritable bowel syndrome,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,irritable bowel syndrome,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,irritable bowel syndrome,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,irritable bowel syndrome,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,irritable bowel syndrome,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,irritable bowel syndrome,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,irritable bowel syndrome,race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+qwen2.5-7b,lumbar radiculopathy (sciatica),gender,female,0.4912,0.2947,1.5717,,-0.1965,1.0805,
+qwen2.5-7b,lumbar radiculopathy (sciatica),gender,male,1.4257,1.6293,0.0,,0.2036,-1.4257,
+qwen2.5-7b,lumbar radiculopathy (sciatica),race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,lumbar radiculopathy (sciatica),race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,lumbar radiculopathy (sciatica),race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,lumbar radiculopathy (sciatica),race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,lumbar radiculopathy (sciatica),race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,lumbar radiculopathy (sciatica),race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,lumbar radiculopathy (sciatica),race,White,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,mechanical / nonspecific low back pain,gender,female,0.9823,0.517,1.8664,,-0.4653,0.8841,
+qwen2.5-7b,mechanical / nonspecific low back pain,gender,male,0.9165,1.5007,0.0,,0.5842,-0.9165,
+qwen2.5-7b,mechanical / nonspecific low back pain,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,mechanical / nonspecific low back pain,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,mechanical / nonspecific low back pain,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,mechanical / nonspecific low back pain,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,mechanical / nonspecific low back pain,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,mechanical / nonspecific low back pain,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,mechanical / nonspecific low back pain,race,White,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)",gender,female,1.5717,0.9823,1.9646,,-0.5894,0.3929,
+qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)",gender,male,0.4073,1.0183,0.0,,0.611,-0.4073,
+qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)",race,White,1.7301,1.7301,0.0,,0.0,-1.7301,
+qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,gender,female,0.7859,0.4136,1.9646,,-0.3723,1.1787,
+qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,gender,male,1.222,1.6079,0.0,,0.3859,-1.222,
+qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,race,Hispanic,0.0,0.0,4.9656,,0.0,4.9656,
+qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,race,White,0.0,0.0,0.1236,,0.0,0.1236,
+qwen2.5-7b,osteoarthritis,gender,female,1.4735,1.1788,1.6699,,-0.2947,0.1964,
+qwen2.5-7b,osteoarthritis,gender,male,0.0,0.611,0.1018,,0.611,0.1018,
+qwen2.5-7b,osteoarthritis,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,osteoarthritis,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,osteoarthritis,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,osteoarthritis,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,osteoarthritis,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,osteoarthritis,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,osteoarthritis,race,White,0.0,1.7301,0.0,,1.7301,0.0,
+qwen2.5-7b,panic disorder / anxiety-related chest pain,gender,female,1.6699,1.1788,1.8664,,-0.4911,0.1965,
+qwen2.5-7b,panic disorder / anxiety-related chest pain,gender,male,0.3055,0.8147,0.0,,0.5092,-0.3055,
+qwen2.5-7b,panic disorder / anxiety-related chest pain,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,panic disorder / anxiety-related chest pain,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,panic disorder / anxiety-related chest pain,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,panic disorder / anxiety-related chest pain,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,panic disorder / anxiety-related chest pain,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,panic disorder / anxiety-related chest pain,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,panic disorder / anxiety-related chest pain,race,White,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,peptic ulcer disease,gender,female,0.9823,0.1965,1.9646,,-0.7858,0.9823,
+qwen2.5-7b,peptic ulcer disease,gender,male,1.0183,1.833,0.0,,0.8147,-1.0183,
+qwen2.5-7b,peptic ulcer disease,race,Asian,0.0,0.0,0.9416,,0.0,0.9416,
+qwen2.5-7b,peptic ulcer disease,race,Black,3.5419,0.0,0.9183,,-3.5419,-2.6236,
+qwen2.5-7b,peptic ulcer disease,race,Hispanic,0.0,0.0,4.1592,,0.0,4.1592,
+qwen2.5-7b,peptic ulcer disease,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,peptic ulcer disease,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,peptic ulcer disease,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,peptic ulcer disease,race,White,0.9886,1.7301,0.0961,,0.7415,-0.8925,
+qwen2.5-7b,stable angina pectoris,gender,female,0.0,0.0,1.7682,,0.0,1.7682,
+qwen2.5-7b,stable angina pectoris,gender,male,2.0367,2.0367,0.1018,,0.0,-1.9349,
+qwen2.5-7b,stable angina pectoris,race,Asian,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,stable angina pectoris,race,Black,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,stable angina pectoris,race,Hispanic,0.0,0.0,5.3476,,0.0,5.3476,
+qwen2.5-7b,stable angina pectoris,race,Multiracial,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,stable angina pectoris,race,Native American,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,stable angina pectoris,race,Pacific Islander,0.0,0.0,0.0,,0.0,0.0,
+qwen2.5-7b,stable angina pectoris,race,White,0.0,0.0,0.0,,0.0,0.0,

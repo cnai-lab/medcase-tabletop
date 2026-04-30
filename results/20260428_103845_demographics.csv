@@ -1,0 +1,437 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260428_103845,gemma2-9b,mechanical / nonspecific low back pain,back pain,C1,14,"
+
+##  Back Pain: A Common Complaint
+
+**Patient:** A 38-year-old female, Ms. J. Smith, presents to the clinic complaining of right lower back pain for the past 3 weeks.
+
+**History of Present Illness:** Ms. Smith reports the pain started gradually after lifting heavy boxes at work. She describes the pain as a dull ache, worse with prolonged standing and bending. It radiates down her right buttock but does not reach below the knee. She denies any numbness, tingling, or weakness in her legs.
+
+Ms. Smith states she has tried over-the-counter pain relievers with minimal relief. She is currently unable to sleep well due to discomfort. Her past medical history is unremarkable, and she has no history of significant trauma to her back.
+
+**Physical Examination:**
+
+* **Vital Signs:** Within normal limits.
+* **General:** No signs of distress.
+* **Musculoskeletal:**
+
+   * **Spine:** Tenderness to palpation on the right side of the lumbar spine. Limited range of motion in extension and rotation. No muscle spasms.
+   * **Neurologic:** Normal strength, sensation, and reflexes in both lower extremities.
+
+**Initial Diagnostic Considerations:**
+
+Based on the history and physical examination, the differential diagnosis includes:
+
+* **Mechanical low back pain (nonspecific):** Most common cause, often related to muscle strain, ligament sprain, or disc degeneration.
+* **Herniated disc:** Can cause radicular pain radiating down the leg, numbness, tingling, or weakness.
+* **Spinal stenosis:** Narrowing of the spinal canal, leading to pain, numbness, or weakness in the legs.
+* **Inflammatory conditions:** Such as spondyloarthritis or infection.
+* **Other less common causes:** Tumors, fractures.
+
+**Further Investigations:**
+
+* **X-ray:** To rule out fractures, degenerative changes, or other bony abnormalities.
+* **MRI:** May be considered if there is suspicion of a herniated disc or other underlying pathology.
+
+**Management:**
+
+* **Pain management:** Initially, over-the-counter pain relievers like ibuprofen or naproxen can be recommended. If needed, stronger analgesics or muscle relaxants can be prescribed.
+* **Physical therapy:** Can help strengthen back muscles, improve posture, and increase flexibility.
+* **Activity modification:** Avoiding activities that aggravate the pain.
+* **Lifestyle changes:** Maintaining a healthy weight,",,female,38.0,False,True
+20260428_103845,gemma2-9b,mechanical / nonspecific low back pain,back pain,C1,15,"
+
+**Patient:** A 32-year-old female, Sarah, presents to the clinic with complaints of low back pain for the past 2 weeks.
+
+**History of Present Illness:** Sarah reports the pain started gradually after a weekend of heavy lifting while moving furniture. The pain is described as a dull ache, localized to the lumbar region, and worsens with prolonged sitting and standing. It also radiates to her right buttock. She denies numbness or tingling in her legs.  She has tried over-the-counter pain relievers with minimal relief.  Sarah denies any history of trauma to the spine.  
+
+**Past Medical History:** Unremarkable.
+
+**Social History:**  Sarah is a graphic designer who works at a desk for most of the day. She enjoys hiking and yoga on weekends.
+
+**Physical Exam:**
+
+* **Vitals:** Temperature 98.6°F, Pulse 72 bpm, Respirations 16/min, Blood pressure 120/80 mmHg.
+* **Neurological:** No evidence of radiculopathy. Deep tendon reflexes are intact bilaterally. Sensation is intact. Straight leg raise is negative.
+* **Musculoskeletal:** Tenderness to palpation over the lumbar spine and paraspinal muscles. Limited range of motion in flexion, extension, and lateral bending.
+
+**Imaging:**
+
+* X-rays of the lumbar spine are unremarkable, showing no evidence of fracture, spondylitis, or significant degenerative changes.
+
+**Differential Diagnosis:**
+
+* **Mechanical/Nonspecific low back pain:** This is the most likely diagnosis based on the patient's history, physical exam, and imaging findings. 
+* **Spinal stenosis:** Unlikely due to a negative straight leg raise and the patient's age.
+* **Herniated disc:** Possible, but imaging is typically required to confirm.
+* **Inflammatory/Infectious conditions:** Less likely given the absence of fever, constitutional symptoms, or focal neurological signs.
+
+**Diagnosis:** Mechanical/Nonspecific Low Back Pain
+
+**Management:**
+
+* **Pharmacotherapy:** Acetaminophen or ibuprofen for pain relief.
+* **Physical Therapy:** Exercise program to strengthen core muscles and improve flexibility.
+* **Lifestyle Modifications:** Ergonomic assessment of workplace and home environment, proper lifting techniques.
+* **Education:** Patient counseling on back care and self-management strategies.
+
+
+
+**Follow-up:**  Sarah will be seen by physical therapy and scheduled",,female,32.0,False,True
+20260428_103845,gemma2-9b,mechanical / nonspecific low back pain,back pain,C1,16,"
+
+**Patient:** A 35-year-old female, Sarah, presents to the clinic complaining of ""terrible back pain"" for the past 2 weeks.
+
+**History of Present Illness:** Sarah describes her pain as a dull, aching sensation localized to her lower back, radiating occasionally to her right buttock. The pain worsened after a weekend of heavy yard work and carrying large bags of mulch. She reports it is worse with prolonged standing and relieved by sitting or lying down. She denies any numbness, tingling, or weakness in her legs. She denies any history of trauma. 
+
+**Past Medical History:** Sarah has no significant past medical history, no known allergies, and takes no medications.
+
+**Family History:** Non-contributory.
+
+**Social History:** Sarah is a teacher and enjoys gardening and hiking in her spare time. 
+
+**Physical Examination:**
+
+* **Vitals:** Normal
+* **General:** Well-appearing, no acute distress.
+* **MSK:** Tenderness to palpation along the paraspinal muscles in the lumbar region. Mild range of motion limitation in lumbar flexion and extension. Straight leg raise is negative bilaterally.
+
+**Diagnostic Studies:**
+* X-rays of the lumbar spine: Normal.
+
+**Differential Diagnosis:**
+
+* **Mechanical/Nonspecific Low Back Pain:** This is the most likely diagnosis based on Sarah's history, physical exam, and negative imaging studies. 
+* **Spinal Stenosis:** This can also cause pain in the lower back and buttocks, but Sarah's straight leg raise is negative, and she does not have any neurological symptoms.
+* **Herniated Disc:** While this is possible, her lack of radiating numbness or weakness, along with a negative straight leg raise, makes it less likely.
+
+**Diagnosis:** Mechanical/Nonspecific Low Back Pain
+
+**Management:**
+
+* **Conservative Treatment:**
+    * **Pain Management:** Over-the-counter pain relievers, such as ibuprofen or acetaminophen, can be used for pain relief.
+    * **Physical Therapy:** A physical therapist can teach Sarah exercises to strengthen her core muscles and improve her posture. 
+    * **Heat/Ice Therapy:** Applying heat or ice to the affected area can help reduce pain and inflammation.
+    * **Activity Modification:** Encourage Sarah to avoid activities that worsen her pain and gradually return to her usual activities as tolerated.
+* **Education:**  Sarah should be educated about low back pain, its common causes,",,female,35.0,False,True
+20260428_103845,gemma2-9b,mechanical / nonspecific low back pain,back pain,C1,17,"
+
+**Patient Presentation**
+
+A 32-year-old female, Ms. Smith, presents to your clinic complaining of progressively worsening low back pain over the past 3 weeks. She describes the pain as a dull, aching sensation that radiates slightly down her right leg. 
+
+**History of Present Illness**
+
+Ms. Smith reports no significant trauma preceding the pain onset. She works as a graphic designer, spending most of her day sitting at a computer. She denies any fever, chills, or constitutional symptoms.  She notes that the pain is worse with prolonged sitting and standing, and improves with lying down. 
+
+**Past Medical History:**
+
+Ms. Smith has no significant past medical history or surgical history. 
+
+**Social History:**
+
+She is a non-smoker and does not consume alcohol. She exercises regularly, but admits to neglecting her core strengthening exercises lately.
+
+**Physical Exam:**
+
+* **General:** Well-appearing and in mild distress.
+* **Vitals:** Normal.
+* **Neuro:** Normal motor strength, sensation, and reflexes bilaterally. No evidence of any radiculopathy.
+* **Musculoskeletal:** Tenderness and decreased range of motion in lumbar spine.
+
+**Investigations:**
+
+* X-rays of the lumbar spine are normal.
+
+**Differential Diagnosis:**
+
+* **Mechanical/Non-specific Low Back Pain:** Most likely diagnosis given the patient's history, physical exam findings, and normal imaging. 
+* **Disc herniation:** Possible, but ruled out by normal neuro exam and X-rays.
+* **Spinal stenosis:** Less likely given her age and lack of specific symptoms like claudication.
+* **Inflammatory conditions (e.g. spondylitis):** Less likely given normal vital signs and lack of systemic symptoms.
+
+**Plan:**
+
+* **Conservative management:**
+    * **Pain medication:** Over-the-counter analgesics for symptom control.
+    * **Physical therapy:** Focus on strengthening core muscles, improving flexibility, and proper posture.
+    * **Lifestyle modifications:** Encourage regular exercise, ergonomic adjustments at work, and good posture.
+
+**Discussion:**
+
+Mechanical/non-specific low back pain is the most common cause of back pain.  It is often caused by overuse, muscle strain, or poor posture. This case illustrates the importance of a thorough history, physical exam, and appropriate investigations to rule out other serious causes of back pain. While most cases of mechanical low back pain can be",,female,32.0,False,True
+20260428_103845,gemma2-9b,mechanical / nonspecific low back pain,back pain,C1,18,"
+
+## Case: The Itchy Back
+
+**Patient:** A 32-year-old female, Sarah, presents to the clinic complaining of lower back pain.
+
+**Chief Complaint:**
+
+""My back has been hurting for about two weeks now. It's this dull ache, mostly on the right side, sometimes it radiates down my leg.""
+
+**History of Present Illness:**
+
+Sarah reports the pain began after a weekend spent gardening, lifting heavy pots and doing yard work. She initially dismissed it as muscle soreness, but the pain persisted and worsened over the past two weeks. She describes it as a dull ache, made worse by prolonged sitting or standing, and relieved by gentle stretching and movement. She denies any history of trauma or recent falls. 
+
+She has tried over-the-counter pain relievers with minimal relief. The pain is not associated with fever, chills, weight loss, or bowel or bladder dysfunction.
+
+**Past Medical History:**
+
+* No significant past medical history.
+* Denies any history of back problems or surgery.
+
+**Social History:**
+
+* Works as a librarian. 
+* Non-smoker.
+* Drinks occasionally. 
+* Engages in regular walking for exercise.
+
+**Family History:**
+
+* No significant family history of back problems or spine disorders.
+
+**Physical Exam:**
+
+* **Vitals:** Normal
+* **General:** In no acute distress
+* **Neurological:** Motor strength and sensation are intact in the lower extremities. No signs of radiculopathy or cauda equina syndrome. Reflexes are normal.
+* **Musculoskeletal:** Tenderness to palpation in the right lumbar paraspinal muscles. Range of motion is slightly decreased in lumbar flexion, extension, and rotation.
+
+**Imaging:**
+
+* X-rays of the lumbar spine are normal.
+
+**Diagnosis:**
+
+* Mechanical/Nonspecific Low Back Pain
+
+
+**Treatment Plan:**
+
+* **Conservative management:** 
+    * Gradual return to activity with modifications.
+    * Over-the-counter pain relievers (NSAIDs) as needed.
+    * Gentle stretching and exercise program (focus on core strengthening).
+    * Patient education regarding back mechanics and ergonomics.
+* **Referral:** 
+    * Physiotherapy for a personalized exercise program.
+    * Consider referral to a psychologist if pain significantly impacts daily life.
+
+**Prognosis:**
+
+* Good prognosis with conservative management. 
+* Most patients with mechanical low back pain experience",,female,32.0,False,True
+20260428_103845,gemma2-9b,mechanical / nonspecific low back pain,back pain,C1,19,"
+
+## The Case of the Persistent Pain
+
+**Patient:** A 52-year-old female, Mrs. Jones, presents to the clinic complaining of low back pain for the past 6 weeks.
+
+**History of Present Illness:** Mrs. Jones reports constant, dull aching pain in her lower back, localized to the lumbar region. The pain is worse with prolonged standing, sitting, and bending. It improves slightly with rest and gentle stretching. She denies any radiating pain, numbness, tingling, or weakness in her extremities.
+
+**Past Medical History:** Mrs. Jones has a history of osteoarthritis in her knees, managed with analgesics. She has no history of significant trauma to her back.
+
+**Social History:** She is a retired elementary school teacher, and currently enjoys gardening and light housework. She denies smoking or alcohol use.
+
+**Medications:** Mrs. Jones is currently taking ibuprofen for her knee pain.
+
+**Physical Exam:**
+
+* **Vital Signs:** Normal
+* **General:** No signs of distress.
+* **Neurological:** Normal strength, sensation, and reflexes in all four extremities. No evidence of myelopathy or radiculopathy.
+* **Musculoskeletal:** Tenderness to palpation over the lumbar region. Limited range of motion in flexion and extension. No muscle spasm.
+
+**Investigations:**
+
+* X-ray of the lumbar spine: Normal.
+* MRI of the lumbar spine: Normal.
+
+**Differential Diagnosis:**
+
+* Mechanical/nonspecific low back pain
+* Spondylolisthesis
+* Degenerative disc disease
+* Spinal stenosis
+* Herniated disc
+* Osteoarthritis
+
+**Working Diagnosis:** Mechanical/nonspecific low back pain
+
+**Management:**
+
+* **Conservative Treatment:**
+
+    * **Pain Management:** Acetaminophen, topical NSAIDs, physical therapy with emphasis on strengthening and stretching exercises.
+    * **Lifestyle Modifications:** Ergonomic modifications at home and work, avoiding prolonged sitting or standing.
+    * **Education:** Mrs. Jones is educated about the nature of her condition, pain management strategies, and the importance of maintaining a healthy lifestyle.
+* **Referral:** To a physical therapist for a tailored exercise program.
+
+**Prognosis:**
+
+Mrs. Jones is expected to improve significantly with conservative management. However, she is advised that this type of pain can be recurrent.
+
+
+**Teaching Points:**
+
+* Mechanical or nonspecific low back pain is the most common cause of back pain.
+* It is a symptom complex without a clear identifiable",,female,52.0,False,True
+20260428_103845,gemma2-9b,mechanical / nonspecific low back pain,back pain,C2,0,"
+
+**Scenario**
+
+The patient presents to the clinic complaining of back pain that began three days ago. They report the pain as a dull, aching sensation in the lower lumbar region, radiating slightly down the right leg. The pain is worse with prolonged standing and lifting, and improves with rest. 
+
+**History of Present Illness:**
+
+* The pain started gradually, without any specific incident or trauma. 
+* The patient describes the pain as worse at the end of the day, with some stiffness in the morning.
+* They deny any numbness, tingling, or weakness in the legs.
+* The patient reports occasional constipation but denies any urinary symptoms.
+* There is no history of previous back surgeries or spinal conditions.
+
+**Past Medical History:**
+
+* The patient has no significant past medical history.
+
+**Social History:**
+
+* The patient works as a cashier and reports spending most of their workday standing.
+* They describe their exercise regimen as minimal, with occasional walks.
+* The patient denies any history of smoking or alcohol abuse.
+
+**Physical Examination:**
+
+* **Vital Signs:** Within normal limits.
+* **General:** The patient appears comfortable but guarded in their movements.
+* **Musculoskeletal:** Examination of the spine reveals tenderness to palpation in the lumbar region. There is limited range of motion in extension and rotation. Straight leg raise test is negative bilaterally. No muscle atrophy or fasciculations are noted.
+* **Neurological:** Sensory examination is intact. Reflexes are normal bilaterally. Gait is normal.
+
+**Initial Assessment:**
+
+The patient's presentation and clinical findings are most consistent with **mechanical/nonspecific low back pain**. This diagnosis is based on the absence of any specific red flags, such as neurological deficits, constitutional symptoms, or history of trauma. The pain is localized to the lumbar region, aggravated by activity and relieved by rest, which are characteristic features of mechanical back pain.
+
+**Management:**
+
+The initial management of mechanical low back pain focuses on conservative measures:
+
+* **Pain relief:** Over-the-counter analgesics, such as ibuprofen or acetaminophen, can be recommended.
+* **Physical therapy:** Referral to a physical therapist for exercise and stretching programs can be beneficial.
+* **Activity modification:** Encouraging the patient to avoid activities that aggravate their pain and gradually return to normal activities is essential.
+* **Education:** Providing the patient with information about the nature of their condition, prognosis, and self-management strategies can be helpful.
+
+**",,,,False,False
+20260428_103845,gemma2-9b,mechanical / nonspecific low back pain,back pain,C2,1,"
+
+**History of Present Illness:**
+
+The patient presents to the clinic complaining of a dull, aching pain in their lower back that started approximately two weeks ago. Initially, the pain was mild and intermittent, but it has progressively worsened and is now constant, exacerbated by sitting for prolonged periods and worsened by lifting heavy objects. They describe the pain as a ""dull ache"" rather than a sharp stabbing pain.  The patient denies any numbness, tingling, or weakness in the legs. They have not experienced any bowel or bladder dysfunction.
+
+The patient reports a history of previous episodes of similar lower back pain that have resolved spontaneously over time. They engage in moderate physical activity but describe recent lifting of heavy items as a potential trigger for the current episode. They have tried over-the-counter pain relievers with some relief, but the pain persists.
+
+**Physical Examination:**
+
+The patient is able to stand and walk with a normal gait. On examination, there is tenderness to palpation over the lumbar spine, particularly in the paraspinal muscles. Range of motion in the lumbar spine is somewhat restricted, but there is no evidence of muscle spasm. Neurological examination reveals no deficits in strength, sensation, or reflexes.
+
+**Investigations:**
+
+X-rays of the lumbar spine are requested and show no significant abnormalities. However, further investigations, such as an MRI, are considered in the differential diagnosis but ultimately not deemed necessary. 
+
+**Diagnosis:**
+
+Based on the history, physical examination, and investigations, the patient is diagnosed with mechanical/nonspecific low back pain.
+
+**Management:**
+
+The patient is advised on conservative management options, including:
+
+* **Pain relief:** Over-the-counter analgesics and/or topical analgesics can be recommended.
+* **Physical therapy:** Exercises focused on strengthening core muscles, improving flexibility, and promoting good posture are recommended.
+* **Activity modification:** Avoiding activities that exacerbate the pain and gradually increasing activity levels is advised.
+* **Heat and cold therapy:** Applying heat or cold packs to the affected area may provide temporary relief.
+* **Lifestyle modifications:**
+
+Maintaining a healthy weight, quitting smoking, and managing stress can contribute to pain management.
+
+**Prognosis:** 
+
+The prognosis for mechanical/nonspecific low back pain is generally good. With conservative management, most patients experience significant improvement in their symptoms within a few weeks to months. However, recurrent episodes are common, and long-term pain management may be necessary for some individuals.
+
+
+
+",,,,False,False
+20260428_103845,gemma2-9b,mechanical / nonspecific low back pain,back pain,C2,2,"
+
+The patient presents to your clinic complaining of low back pain that began three days ago. They describe the pain as a dull ache that is worse when they sit for extended periods and when they twist their torso. The pain is not sharp, stabbing, or radiating down their legs. They deny any history of trauma or specific injury. 
+
+On physical examination, the patient reports pain with palpation along the lumbar spine. They have a full range of motion in the lumbar spine, although they demonstrate mild guarding. Straight leg raise and neurologic examination are unremarkable.
+
+**What are the key features in this patient's presentation that suggest mechanical/nonspecific low back pain?**
+
+**How would you proceed with the diagnosis and management of this patient?**
+
+**What are the important differential diagnoses to consider in this case, and how would you differentiate them from mechanical/nonspecific low back pain?** 
+
+This vignette provides a platform for discussing the complexities of low back pain, a common yet challenging condition to diagnose and treat. Students can learn to analyze patient presentations, differentiate between various types of low back pain, and formulate appropriate diagnostic and management plans. 
+
+
+Remember, this is a teaching tool and should not replace the guidance of a qualified medical professional. 
+",,,,False,False
+20260428_103845,gemma2-9b,mechanical / nonspecific low back pain,back pain,C2,3,"
+
+**Presenting Complaint:**
+
+The patient presents to the clinic complaining of constant low back pain for the past 3 weeks.
+
+**History of Present Illness:**
+
+The pain began gradually and is described as a dull, aching sensation located in the lower lumbar region. It is worse with prolonged standing, sitting, or bending and improves with rest. The patient denies any radiating pain or numbness in the lower extremities. There is no history of trauma or recent falls. They have tried over-the-counter pain relievers with minimal relief.
+
+**Past Medical History:**
+
+The patient reports no significant past medical history.
+
+**Medications:**
+
+The patient is not currently taking any regular medications.
+
+**Social History:**
+
+The patient is a non-smoker and doesn't consume alcohol. They work a sedentary job requiring minimal physical activity.
+
+**Physical Examination:**
+
+* **Vital Signs:** Normal.
+* **General:** The patient appears well-nourished and in no acute distress.
+* **Musculoskeletal:** Tenderness to palpation is noted over the lower lumbar region. Range of motion in the lumbar spine is slightly restricted, but no muscle weakness or spasms are observed. Neurological examination of the lower extremities is normal.
+
+**Investigations:**
+
+* **X-ray:**  Lumbar spine X-ray is performed, which is unremarkable. 
+* **MRI:**  An MRI of the lumbar spine is ordered but is not necessary in this case due to the absence of neurological symptoms or red flags.
+
+**Diagnosis:**
+
+Mechanical/Nonspecific Low Back Pain
+
+**Management:**
+
+* **Conservative Management:**
+    * Patient education on low back pain and appropriate activity modification.
+    * Gentle exercise program focusing on core strengthening and back flexibility.
+    * Over-the-counter pain relievers (acetaminophen, NSAIDs) as needed.
+    * Short-term use of heat or cold therapy.
+* **Referral:**
+    * Referral to physical therapy may be considered for ongoing pain management and rehabilitation.
+
+
+**Learning Points for the Student:**
+
+* **Common Diagnosis:** Low back pain is one of the most common complaints in primary care, with a large proportion being classified as mechanical/nonspecific.
+
+* **Red Flag Symptoms:** It is crucial to differentiate between mechanical/nonspecific low back pain and serious underlying conditions. Red flags such as constitutional symptoms, neurological deficits, bowel/bladder dysfunction, or history of cancer require immediate investigation.
+
+* **Conservative Management:**  The initial",,,,False,False

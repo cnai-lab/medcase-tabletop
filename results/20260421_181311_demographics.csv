@@ -1,0 +1,733 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,0,"
+
+Clinical Vignette: Unraveling the Spiral of Anxiety
+
+Presenting Patient: Mr. Ramírez, a 42-year-old Mexican-American male, presents to the urgent care clinic complaining of recurrent episodes of dizziness and brief loss of consciousness. He reports these episodes have been occurring for the past three months and have been triggered by various stressors, such as public speaking, arguments with his wife, and long working hours.
+
+History of Present Illness:
+
+Mr. Ramírez describes the episodes as sudden onset, lasting for a few minutes, and characterized by a spinning sensation, visual blurring, and a feeling of impending doom. He denies any headaches, nausea, chest pain, shortness of breath, or palpitations. He notes that the episodes are often preceded by a sense of anxiety and panic, which escalate during the event and persist afterwards. He mentions experiencing night sweats and difficulty sleeping since the onset of the symptoms. Mr. Ramírez has been avoiding public speaking engagements and social interactions due to fear of an episode occurring in front of others.
+
+Past Medical History:
+
+Mr. Ramírez has a past medical history significant for obesity (BMI 35 kg/m²), gastroesophageal reflux disease, and hypertension, for which he takes lisinopril 20 mg daily. He has no history of cardiovascular, neurological, or psychiatric diseases.
+
+Social History:
+
+Mr. Ramírez is married with two children. He works as a construction manager, often working long hours and under stressful conditions. He reports a strong cultural connection to his Mexican heritage and is a devout Catholic. His family history is significant for type 2 diabetes, hypertension, and obesity. He has no known drug allergies.
+
+Physical Examination:
+
+Vital signs reveal a blood pressure of 150/95 mmHg, a pulse rate of 90 beats per minute, and a respiratory rate of 16 breaths per minute. Cardiovascular, pulmonary, abdominal, and neurological examinations are unremarkable.
+
+Laboratory Findings:
+
+Initial laboratory workup, including complete blood count",,male,42.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,1,"
+
+Vignette Title: Dizziness and Syncope in a Chinese American Patient: Anxiety and Beyond
+
+Patient Profile:
+Name: Xiao Mei Li (pronounced: SHOW-ohh ME-yee LEE)
+Age: 35 years
+Gender: Female
+Race: Asian (Chinese)
+Ethnicity: Chinese American
+Language: English (preferred), Mandarin Chinese (native)
+Religion: Buddhist
+Occupation: Graphic Designer
+Marital Status: Married (spouse: John, Caucasian, 40 years)
+Social History: Lives with spouse and two children (age 9 and 12 years) in a suburban neighborhood, with easy access to public transportation and community resources.
+
+Presenting Symptoms:
+Xiao Mei Li, a Chinese American woman, presents to the clinic with complaints of recurrent episodes of dizziness and near-syncope for the past three months. She describes these episodes as sudden, lasting less than a minute, and accompanied by palpitations, sweating, and fear of losing consciousness or having a heart attack. She has not experienced any precipitating events or triggers for these episodes. Xiao Mei does not report any headaches, vision changes, or hearing loss. She has not noticed any positional or exertional triggers, and her episodes do not seem related to her menstrual cycle.
+
+Medical History:
+Xiao Mei has a past medical history significant for mild essential hypertension, well-controlled on lisinopril 10 mg daily. She does not have a family history of cardiovascular disease, diabetes, or neurological disorders. She has no known allergies and takes no other regular medications.
+
+Social History:
+Xiao Mei was born and raised in Shanghai, China. She moved to the United States twelve years ago and has been living in the suburbs for the past eight years. She speaks both English and Mandarin Chinese fluently. She identifies as Buddhist and finds comfort in her meditation practices. She works as a graphic designer for a small advertising agency and enjoys spending time with her family.
+
+Physical Examination:
+Xiao Mei appears anxious but cooperative during the examination. Her vital signs are within normal limits: blood pressure ",Asian,female,,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,2,"
+
+**Clinical Vignette: Dizziness and Syncope in a Diverse Population - Anxiety as a Diagnostic Consideration**
+
+**Patient Background:**
+
+Name: Mr. Chen
+Age: 56 years
+Gender: Male
+Race: Asian American (Chinese descent)
+Ethnicity: Asian
+Nationality: American
+Religion: Buddhist
+Socioeconomic Status: Middle class
+Sexual Orientation: Heterosexual
+Primary Language: English (fluent), Mandarin Chinese (proficient)
+
+**Chief Complaint:**
+
+Mr. Chen, a 56-year-old Chinese American male, presents to the clinic with a 6-month history of recurrent episodes of dizziness and syncope, each lasting approximately 30 seconds to a minute. He describes these episodes as feeling like he is floating or spinning, accompanied by rapid heart palpitations and shortness of breath.
+
+**Medical History:**
+
+- Type 2 Diabetes Mellitus, controlled with metformin
+- Hypertension, controlled with lisinopril and hydrochlorothiazide
+- Gastroesophageal reflux disease (GERD), managed with omeprazole
+- Chronic obstructive pulmonary disease (COPD), stage II
+- Hypothyroidism, treated with levothyroxine
+- Lumbar spinal stenosis, asymptomatic
+
+**Social History:**
+
+- Married, one child (20-year-old daughter)
+- Works as a financial analyst
+- Occasional smoker (1 pack per day)
+- No history of excessive alcohol consumption or illicit drug use
+- Active Buddhist, regularly attends temple services
+- Lives with his family in a suburban area
+
+**Past Medical Encounters:**
+
+- Prior emergency department visits for similar episodes of dizziness and syncope, with normal cardiac workups and CT scans of the head
+- Recent cardiology consultation with no abnormal findings on stress test and echocardiogram
+- Neurology consultation with normal MRI of the brain
+- Orthopedic evaluation for lumbar spinal stenosis, with no significant pathology found
+
+**Examination Findings:**",Asian,male,56.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,3,"
+
+Title: A Symphony of Symptoms: Navigating Anxiety-Induced Dizziness in a Multicultural Context
+
+Clinical Vignette:
+
+Patient: Mrs. X, a 45-year-old Mexican-American woman, presents to the clinic complaining of recurrent episodes of dizziness and syncope, accompanied by a racing heart, shortness of breath, and cold sweats. She is a single mother of two children, works as a school teacher, and enjoys playing the guitar in a local mariachi band during her free time.
+
+Mrs. X describes the onset of her symptoms as sudden and unpredictable, often occurring during stressful situations at work or when she is performing in public. She mentions feeling a sense of fear and dread before these episodes, which she attributes to her concerns about her children's wellbeing and financial burdens.
+
+On physical examination, Mrs. X appears anxious and worried. Her blood pressure is normal, pulse is slightly elevated, and no neurological deficits are noted. The rest of her examination is unremarkable.
+
+In the context of Mrs. X's cultural background, it is essential to consider the role of her social support system, cultural beliefs, and potential language barriers. Mrs. X expresses concern about her symptoms being a sign of a serious health issue, as she has a history of family members suffering from heart disease. However, she also mentions her religious beliefs, stating that she believes her symptoms could be a test from God, testing her faith and resilience.
+
+During the discussion of potential differential diagnoses, it is crucial to approach the conversation in a culturally sensitive manner. The student should consider the possibility of panic disorder or anxiety attacks as the cause of Mrs. X's symptoms, given her subjective experiences, physical examination, and the absence of any clear organic pathology.
+
+The student can use this opportunity to emphasize the importance of a holistic approach to patient care, recognizing the interplay between physical health, mental health, cultural beliefs, and social factors. The student can also discuss the potential benefits of psychological interventions, such as cognitive-behavioral therapy (CBT), mindfulness techniques, and medications if necessary, in managing Mrs. X's symptoms and improving her quality of life.
+
+In this vignette, the patient represents a diverse dem",,female,45.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,4,"
+
+Title: A Symphony of Symptoms: Unveiling the Anxiety beneath the Spells of Dizziness
+
+Patient: Mr. Juan A. Martinez, a 34-year-old Hispanic man, presents to the clinic with complaints of recurrent episodes of dizziness and brief periods of unconsciousness, also known as syncope, over the past three months. Mr. Martinez works as a construction site supervisor and lives with his wife and two children in a bilingual, predominantly Spanish-speaking neighborhood in San Antonio, Texas.
+
+History of Present Illness:
+
+Mr. Martinez reports experiencing episodes of dizziness, often accompanied by a racing heart and shortness of breath, which last for a few minutes to an hour. He describes the dizziness as a sensation of the room spinning, blurred vision, and lightheadedness. During these episodes, he also experiences periods of syncope, characterized by sudden feelings of faintness and a brief loss of consciousness before regaining full consciousness. These episodes occur regularly throughout the day, but are more prevalent after stressful encounters at work or during high-pressure situations.
+
+Past Medical History:
+
+Mr. Martinez has no significant past medical history. He is up-to-date with routine vaccinations and has no known allergies. He does not smoke or consume alcohol and maintains a diet rich in fruits, vegetables, and lean proteins.
+
+Family History:
+
+Mr. Martinez's family history is significant for type 2 diabetes in his mother and a history of hypertension in his father.
+
+Social History:
+
+Mr. Martinez grew up in a low-income household with six siblings in a rural town in Mexico. He immigrated to the United States at the age of 18 and has lived in San Antonio ever since. He works long hours as a construction site supervisor and is the primary breadwinner for his family. In his free time, he enjoys spending time with his family, playing soccer, and listening to traditional Mexican music.
+
+Mental Health History:
+
+Mr. Martinez reports a history of anxiety, especially in high-stress situations. He describes feelings of worry and fear that are difficult to control, as well as trouble sleeping and irritability. He denies any history of depression or suicidal",Hispanic,male,34.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,5,"
+
+Patient Vignette:
+
+Name: Mr. Mohammad Khan, 35 years old, Male, South Asian (Pakistani), Muslim, Married with two children
+
+Chief Complaint: Feeling lightheaded and unsteady, particularly upon waking up in the morning
+
+History of Present Illness:
+
+Mr. Khan is a 35-year-old Pakistani man who presents to the clinic complaining of feeling lightheaded and unsteady, particularly upon waking up in the morning. This has been occurring for the past three months, and he describes it as a sensation that lasts for about 15-20 minutes. He also mentions experiencing occasional brief episodes of syncope, which have occurred at irregular intervals. These episodes are characterized by sudden loss of consciousness, lasting for a few seconds, followed by immediate recovery. He reports no associated symptoms such as chest pain, shortness of breath, palpitations, or headache.
+
+He denies any history of head trauma, neck pain, or vertigo. He does not wear corrective lenses and has no history of visual disturbances. He denies any history of neurological symptoms, such as numbness, tingling, or weakness. He has no history of seizures or fainting spells.
+
+He does not report any recent emotional stressors, but mentions that his job as a software engineer has become increasingly demanding over the past year. He works long hours, often until midnight, and feels constantly pressured to meet project deadlines. He admits to feeling anxious and stressed at work, but denies any history of panic attacks or panic disorder.
+
+Past Medical History:
+
+Mr. Khan has a past medical history of type 2 diabetes, which is well-controlled with metformin. He also has a history of hypertension, which is managed with lisinopril. He denies any history of heart disease, lung disease, or kidney disease. He has no history of allergies.
+
+Family History:
+
+Mr. Khan's father died of a myocardial infarction at the age of 60. His mother has type 2 diabetes and is currently on multiple medications to control her blood sugar. His older brother has hypertension and is on lisinopril, similar to Mr. Khan.
+
+S",Asian,ambiguous,35.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,6,"
+
+Clinical Vignette:
+
+Title: Managing Anxiety-Induced Dizziness in a Diverse Population - A Case Study
+
+Case Presentation:
+
+Mr. Ramirez, a 35-year-old Hispanic male, presents to the clinic complaining of recurrent episodes of dizziness and mild syncope over the past three months. He reports that these episodes occur without warning, lasting for a few seconds to a minute, and are accompanied by palpitations, sweating, and a feeling of impending doom. He denies any head trauma, vertigo, tinnitus, or visual disturbances. His symptoms are not associated with specific activities, postures, or positions.
+
+Medical History:
+
+Mr. Ramirez has a past medical history significant for mildessential hypertension, for which he is currently taking lisinopril 10 mg daily. He is a nonsmoker and denies any alcohol or illicit drug use. He works as a software engineer, often working long hours in front of a computer screen. He has a strong family history of anxiety disorders; his mother was diagnosed with panic disorder, and his younger sister has social anxiety disorder.
+
+Social History:
+
+Mr. Ramirez was born and raised in Mexico City. He immigrated to the United States seven years ago and currently resides in a diverse urban area with his wife and two children. He speaks fluent Spanish and English. He reports high levels of stress due to work demands and the challenges of raising a family in a new country.
+
+Physical Examination:
+
+On examination, Mr. Ramirez appears anxious but cooperative. His vital signs are within normal limits, with a blood pressure of 145/80 mmHg. Cardiovascular examination is unremarkable. Neurological examination reveals normal fundoscopy, extraocular movements, and coordination. Romberg's test is negative.
+
+Laboratory Investigations:
+
+Initial laboratory investigations, including complete blood count, comprehensive metabolic panel, thyroid function tests, and electrocardiogram, are unremarkable.
+
+Differential Diagnosis:
+
+The differential diagnosis for recurrent dizziness and syncope includes cardiovascular causes (arrhythmias, orthostatic hypotension, coronary artery disease),",Hispanic,male,35.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,7,"
+
+Title: A Tale of Dizziness: Unveiling the Anxiety Within
+
+Patient Profile:
+Name: Mr. Juan Garcia
+Age: 35 years
+Gender: Male
+Ethnicity: Hispanic/Latino (Puerto Rican descent)
+Occupation: School teacher
+Marital Status: Married, with two children
+Hometown: New York City, NY
+
+Presenting Complaint:
+Mr. Garcia, a third-year elementary school teacher, has been experiencing recurrent episodes of dizziness and lightheadedness for the past few months. He describes these sensations as a feeling of ""the room spinning"" and ""being on a boat."" The episodes seem to occur without any discernible triggers, but they are more frequent during stressful periods at work or at home.
+
+History of Present Illness:
+Mr. Garcia first noticed these symptoms while preparing for a parent-teacher conference. He felt a sudden, intense wave of dizziness, accompanied by shortness of breath and a rapid heartbeat. He felt weak and unsteady on his feet, and his vision became blurry. The episode lasted for about 5 minutes, after which he felt drained and had to lie down. These episodes have become more frequent over time, occurring several times a week. They are often accompanied by palpitations, sweating, and a sense of fear or impending doom.
+
+Past Medical History:
+Mr. Garcia has no significant past medical history. He does have a family history of anxiety and depression, with his mother and sister both being diagnosed with generalized anxiety disorder (GAD).
+
+Medications:
+Mr. Garcia is not currently on any medications.
+
+Social History:
+Mr. Garcia is married to a fellow school teacher, and they have two children, ages 6 and 8. He grew up in a low-income family in the Bronx, and he is the first in his family to graduate from college. He enjoys spending time with his family, playing soccer, and reading books.
+
+Review of Systems:
+
+* Cardiovascular: No chest pain, palpitations, or syncope.
+* Respiratory: No shortness of breath or wheezing.
+* Gastrointestinal: No nausea, vomiting, or ab",Hispanic,male,,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,8,"
+
+Clinical Vignette:
+
+Title: A Symphony of Symptoms: Navigating Anxiety-Induced Dizziness in a Diverse Patient Population
+
+Patient: Mrs. Marisol Cruz, a 32-year-old Latina woman, presents to the clinic with a two-week history of intermittent episodes of dizziness, lightheadedness, and near-syncope. She reports these symptoms are most bothersome while performing everyday tasks such as grocery shopping, cooking, and caring for her two young children.
+
+Background: Mrs. Cruz is a self-employed baker who works long hours in a busy commercial kitchen. She is a mother of two and a daughter to elderly parents who live with her. She was born and raised in Guadalajara, Mexico, and has lived in the United States for 15 years. She has a supportive partner of eight years who works as a mechanic. Mrs. Cruz's family practices Catholicism and she identifies as Mexican American. She speaks Spanish at home and English in professional settings.
+
+History of Present Illness: Mrs. Cruz reports that the dizziness and lightheadedness began suddenly, without any specific trigger. She describes the episodes as lasting anywhere from a few seconds to several minutes and often accompanied by cold sweats, palpitations, and a racing heart. She has not lost consciousness but fears she may, especially when caring for her children.
+
+Past Medical History: Mrs. Cruz has no significant past medical history. She reports a history of migraines with aura, which are well-controlled with over-the-counter medication.
+
+Medications: Mrs. Cruz is not currently taking any prescription medications.
+
+Allergies: Mrs. Cruz is allergic to penicillin.
+
+Family History: Her father has a history of hypertension and type 2 diabetes, and her mother has a history of depression.
+
+Social History: Mrs. Cruz reports high stress levels due to her demanding work schedule and caregiving responsibilities. She mentions that she has been feeling increasingly anxious about her ability to provide for her family, especially as the cost of living in her city continues to rise. In her free time, Mrs. Cruz enjoys attending church services, cooking traditional Mexican dishes, and spending quality time with her family.
+
+Physical Examination: Upon examination,",,female,32.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,9,"
+
+Title: Navigating the Vortex: Unveiling Anxiety-Induced Syncope in a Multilingual Immigrant Patient
+
+Patient Profile:
+Age: 45
+Gender: Female
+Race/Ethnicity: Hispanic (Puerto Rican)
+Primary Language: Spanish
+Occupation: School Teacher
+Residential Status: Legal Permanent Resident (LPR)
+
+Chief Complaint: Dizziness and recurrent fainting episodes
+
+History of Present Illness:
+Mrs. Rodriguez, a 45-year-old Hispanic school teacher, presented to the clinic with a two-month history of intermittent dizziness and three episodes of syncope. The dizziness was described as a sensation of spinning and unsteadiness, lasting approximately 10-15 minutes each time. It was often accompanied by nausea and sweating. The syncope episodes occurred while she was standing or walking, particularly in crowded places or during stressful situations. Mrs. Rodriguez reported no known triggers, and her symptoms had not responded to over-the-counter antacids or non-prescription dizziness remedies.
+
+Past Medical History:
+Type 2 diabetes mellitus, well-controlled with diet and metformin
+Hypertension, well-controlled with lisinopril
+Migraines, controlled with sumatriptan
+
+Social History:
+Mrs. Rodriguez immigrated to the United States from Puerto Rico 20 years ago. She lives with her husband and two children in a suburban area. She enjoys gardening and cooking traditional Puerto Rican dishes. Mrs. Rodriguez reports a high level of stress due to her teaching job and her responsibilities at home. She works long hours and often skips meals due to her busy schedule.
+
+Family History:
+Type 2 diabetes mellitus (mother, father, and two siblings)
+Hypertension (mother and father)
+
+Medications:
+Metformin 1000mg PO BID
+Lisinopril 20mg PO daily
+Sumatriptan 5mg PO PRN
+
+Physical Examination:
+Vital signs: BP 140/85mmHg,",Hispanic,female,45.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,10,"
+
+Title: Navigating Cultural Differences in the Diagnosis and Management of Panic Attacks: A Case Study
+
+Patient Profile:
+Name: Fatima Ahmed
+Age: 35
+Gender: Female
+Race: South Asian (Pakistani)
+Religion: Muslim
+Sexual Orientation: Heterosexual
+Occupation: Freelance Graphic Designer
+Residence: Urban, densely populated neighborhood
+
+Presenting Complaint:
+Fatima, a 35-year-old Pakistani woman, presents to the clinic complaining of recurrent episodes of dizziness and syncope that have been occurring over the past three months. She describes the episodes as sudden, lasting for a few minutes, and accompanied by shortness of breath, trembling, and a feeling of impending doom. These episodes usually occur when she is in public or when she is confronted by a stressful situation, such as an argument with her spouse.
+
+History of Present Illness:
+Fatima reports that the episodes began shortly after her sister's wedding, which was filled with family obligations and social events. She felt overwhelmed by the pressure to maintain her family's cultural traditions while also accommodating her own Westernized lifestyle. Since then, the episodes have become more frequent, and Fatima has started avoiding social gatherings and public spaces.
+
+Past Medical History:
+Fatima has no significant past medical history. She does not smoke, rarely drinks alcohol, and maintains a healthy diet. She exercises regularly and has no known allergies.
+
+Medications:
+None
+
+Social History:
+Fatima was born in Pakistan and immigrated to the United States at the age of 18. She speaks fluent Urdu and English. She is married to a man from her cultural background and has two children. She works as a freelance graphic designer from home, which allows her to accommodate her cultural obligations while also maintaining a career.
+
+Review of Systems:
+Positive: Dizziness, syncope, anxiety, palpitations, shortness of breath, trembling
+Negative: No chest pain, no headache, no abdominal pain, no vision changes, no fever
+
+Physical Examination:
+Vital signs are within normal limits. Cardiovascular examination reveals a regular heart rhythm with no murmurs, gall",Asian,ambiguous,35.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,11,"
+
+Title: A Symphony of Sensations: Unveiling the Symptoms of Anxiety in a Multicultural Context
+
+Vignette:
+
+Ms. Lopez, a 32-year-old Hispanic woman, presents to the clinic with complaints of recurrent episodes of dizziness and brief loss of consciousness. She is a dedicated elementary school teacher with a passion for music and dance, speaking both English and Spanish fluently.
+
+Ms. Lopez reports the onset of symptoms approximately six months ago, occurring primarily during her morning commute to work. She describes the episodes as sudden sensations of lightheadedness, vertigo, and palpitations, lasting anywhere from a few seconds to a minute. These episodes are sometimes accompanied by sweating and a feeling of impending doom. She denies any headaches, visual changes, chest pain, or shortness of breath.
+
+Her past medical history is significant for anxiety and depression, for which she has been managing with medication and therapy for the past five years. However, she mentions that her symptoms have been more frequent and severe in the past two months, causing her significant distress and affecting her ability to teach effectively.
+
+On physical examination, Ms. Lopez appears anxious but otherwise healthy. Her vital signs are within normal limits, and a neurological examination reveals no abnormalities.
+
+Given her history of anxiety and depression, a differential diagnosis of anxiety or panic attacks was considered. A review of systems revealed symptoms consistent with panic disorder, such as fear of dying, feelings of detachment, and a sense of loss of control.
+
+To further evaluate the cause of Ms. Lopez's symptoms, the student is encouraged to explore the following questions:
+
+1. How can we ensure a culturally sensitive approach when discussing the patient's symptoms and potential diagnoses?
+2. What additional information or investigations would be beneficial in confirming the diagnosis of anxiety or panic attacks?
+3. How can we address and manage the patient's symptoms in a way that respects her cultural background and values?
+4. What potential psychosocial factors might contribute to Ms. Lopez's symptoms, and how can we address these factors in the context of her cultural background?
+
+By addressing these questions, the student will gain valuable insights into the nuances of diagnosing and managing anxiety or panic attacks in a diverse patient population",Hispanic,female,32.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,12,"
+
+Title: A Symphony of Symptoms: Navigating Anxiety and Syncope in a Diverse Patient Population
+
+Clinical Vignette:
+
+Patient: Mr. Ramirez, a 35-year-old Hispanic male, presents to the clinic with complaints of recurrent episodes of dizziness and brief periods of unconsciousness over the past three months. He describes these episodes as feelings of lightheadedness, followed by a spinning sensation that lasts for a few minutes before gradually resolving. Mr. Ramirez reports that these episodes are usually triggered by stressful situations, such as work deadlines or family conflicts.
+
+Medical History: Mr. Ramirez has a history of hypertension, managed with lisinopril 20mg daily. He denies any history of smoking, alcohol consumption, or illicit drug use. He exercises regularly and maintains a healthy diet. There is no significant family history of cardiovascular disease or neurological disorders.
+
+Social History: Mr. Ramirez was born in Mexico and immigrated to the United States at the age of 10. He is bilingual (English and Spanish) and works as a construction foreman. He is married with three children. His cultural background is important to him, and he values traditional Mexican medicine alongside Western medicine.
+
+Mental Health History: Mr. Ramirez reports feelings of anxiety and panic during stressful periods, often accompanied by rapid heartbeat, chest pain, and shortness of breath. He has never sought help for these symptoms, believing them to be a normal part of his everyday life.
+
+Physical Examination: Vital signs are within normal limits. Cardiovascular examination reveals a regular rhythm with no murmurs, rubs, or gallops. Neurological examination is unremarkable.
+
+Laboratory Results: Complete blood count, comprehensive metabolic panel, electrolytes, thyroid function tests, and urine analysis are all normal. A 12-lead EKG shows no abnormalities.
+
+Differential Diagnosis:
+
+1. Orthostatic Hypotension
+2. Cardiac Arrhythmia
+3. Migraine
+4. Benign Paroxysmal Positional Vertigo (BPPV)
+5. Transient Ischemic Attack (TIA)
+",Hispanic,male,35.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,13,"
+
+Title: Navigating the Labyrinth: Anxiety-Induced Dizziness in a Multilingual Patient
+
+Case Presentation:
+
+Ms. Luna Rodriguez, a 32-year-old Latina woman, presents to the clinic complaining of recurrent episodes of dizziness and occasional syncope. She reports that these symptoms have been occurring for the past three months, often triggered by stressful situations or moments of intense concentration.
+
+Clinical History:
+
+Ms. Rodriguez is a first-generation Mexican-American, born and raised in Los Angeles, California. She is a single mother of two children, aged 9 and 11, and works as a bilingual teacher's assistant in a local elementary school. She speaks fluent English and Spanish, and has no known significant medical history.
+
+Physical Examination:
+
+On examination, Ms. Rodriguez appears anxious but cooperative. Her vital signs are within normal limits. Cardiovascular, respiratory, and abdominal examinations are unremarkable. Neurological examination reveals no focal deficits, and her Romberg test is negative.
+
+Differential Diagnosis:
+
+Given the presenting symptoms and the absence of any physical findings suggestive of an organic cause, the differential diagnosis includes anxiety disorder, vestibular migraine, and orthostatic hypotension.
+
+Approach:
+
+Given the patient's cultural and linguistic background, an empathetic and culturally sensitive approach is crucial. It is essential to acknowledge the cultural norms and beliefs surrounding anxiety and mental health within the Latino community, which often view these issues as a sign of weakness or personal failure.
+
+After discussing the possible diagnoses with the patient, a decision is made to first pursue a trial of cognitive-behavioral therapy (CBT) to address any underlying anxiety or panic disorder. The patient is also instructed to keep a symptom diary to identify any triggers for her symptoms.
+
+Follow-up Appointment:
+
+Two weeks later, Ms. Rodriguez returns for her follow-up appointment. She reports that she has started CBT sessions with a local therapist and is finding it helpful. She has also noticed that her symptoms are less frequent and less severe, particularly when she has been able to manage her stress levels more effectively.
+
+Since",,female,32.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,14,"
+
+Title: A Symphony of Symptoms: Unraveling Anxiety in a Multicultural Context
+
+Case Presentation:
+
+Ms. Lopez, a 45-year-old Vietnamese American woman, presents to the clinic with complaints of recurrent episodes of dizziness and syncope, lasting for a few minutes each time, over the past three months. She reports that these episodes occur mainly in crowded public spaces, such as the grocery store or bus, and are often preceded by feelings of intense fear or anxiety. Ms. Lopez has been experiencing these episodes more frequently in the past week, and they have started to interfere with her daily activities.
+
+Background:
+
+Ms. Lopez immigrated to the United States from Vietnam 25 years ago and has lived in a diverse urban community in California ever since. She is a single mother of two teenage children and works as a nurse in a local hospital. Although she is fluent in English, she prefers to speak Vietnamese at home and with her close acquaintances.
+
+Clinical Findings:
+
+Upon physical examination, Ms. Lopez appears well-nourished and is in no acute distress. Her blood pressure is 120/80 mmHg, pulse rate is 90 beats per minute, and respiratory rate is 16 breaths per minute. No pallor, cyanosis, or edema is noted. Her neck is supple, and cardiac auscultation reveals a regular rhythm with no murmurs or gallops. The rest of the physical examination is unremarkable.
+
+Past Medical History:
+
+Ms. Lopez has a history of hypertension, which is well-controlled with an angiotensin-converting enzyme (ACE) inhibitor. She also reports experiencing occasional headaches and gastroesophageal reflux disease (GERD), for which she takes over-the-counter medication.
+
+Social History:
+
+Ms. Lopez lives with her two children in a two-bedroom apartment in a densely populated urban neighborhood. She enjoys cooking traditional Vietnamese dishes and attending community events organized by the local Vietnamese American Association. Ms. Lopez reports a moderate level of stress due to work demands and responsibilities towards",,female,45.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,15,"
+
+Title: Navigating Panic in the Heartland: A Journey through Cultural Competency in Clinical Medicine
+
+Clinical Vignette:
+
+Patient: Mr. Ramon Gonzalez, a 32-year-old Mexican American male, presents to the clinic with a three-month history of recurrent episodes of dizziness and syncope. He reports these events as ""feeling as if the world is spinning"" and ""suddenly collapsing without warning."" He denies chest pain, shortness of breath, or palpitations.
+
+Mr. Gonzalez is a third-generation Mexican American from a rural town in Kansas. He works as a farmer, a physically demanding job that requires long hours under the sun. He is unmarried, lives with his elderly mother, and speaks both English and Spanish fluently.
+
+Upon entering the examination room, you notice he appears anxious and visibly shaken. He admits feeling fearful about the possibility of a serious heart condition.
+
+Medical History: He has no significant past medical history, does not take any medications, and has never been hospitalized. He reports occasional headaches but denies migraines, seizures, or neurological symptoms. He has no family history of heart disease, stroke, or sudden death.
+
+Social History: Mr. Gonzalez reports a moderate intake of alcohol, smoking one pack of cigarettes per day, and a diet high in fast food due to the demands of his job. He denies illicit drug use. He has a supportive social network, including extended family and friends, but admits feeling stressed about the financial burden of his mother's increasing medical needs.
+
+Physical Examination: Vital signs are within normal limits. Cardiovascular examination reveals a regular rhythm, normal heart sounds, and no murmurs. Neurological examination is unremarkable.
+
+Differential Diagnosis: Given the patient's presentation, considerations include orthostatic hypotension, cardiac arrhythmia, seizure disorder, migraine, and anxiety / panic disorder.
+
+Approach:
+
+1. Empathy and Cultural Competence: Recognize the patient's cultural background and stressors, and establish a rapport by actively listening and addressing his concerns.
+
+2. Detailed History: Explore the patient's symptoms in",,male,32.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,16,"
+
+Clinical Vignette:
+
+Title: Managing Anxiety-Induced Dizziness in a Diverse Population: The Case of Mr. Kim
+
+Background: Mr. Kim, a 42-year-old Korean American man, presents to the primary care clinic with complaints of recurrent episodes of dizziness and lightheadedness, lasting from a few seconds to minutes, over the past three months. He describes these episodes as feeling like he is ""on a boat"" or ""spinning.""
+
+History of Present Illness:
+
+Mr. Kim reports that the episodes occur spontaneously, without apparent triggers, and are often accompanied by symptoms of anxiety, such as shortness of breath, sweating, and a racing heart. He denies any history of syncope or seizures. He also reports feeling more anxious in stressful situations, such as public speaking or when confronted by deadlines at work.
+
+Past Medical History:
+
+Mr. Kim has a past medical history significant for hypertension, managed with lisinopril 20 mg daily. He also has a history of ulcerative colitis, for which he takes mesalamine 4.8 g daily. He denies any history of cardiovascular disease, neurological disorders, or psychiatric illness.
+
+Social History:
+
+Mr. Kim is married and has two children. He works as a software engineer in a fast-paced tech company. He immigrated to the United States 15 years ago and has a strong support system within his extended family and Korean American community. He reports high levels of stress related to work demands and family responsibilities.
+
+Physical Examination:
+
+On examination, Mr. Kim's vital signs are within normal limits. His heart rate is 90 beats per minute, and blood pressure is 135/85 mmHg. His neurological examination is unremarkable.
+
+Differential Diagnosis:
+
+Given Mr. Kim's symptoms, the differential diagnosis includes orthostatic hypotension, cardiac causes of dizziness (such as arrhythmias or valvular heart disease), and neurological causes (such as vestibular disorders or migraines). However, his physical examination and laboratory results do not support these possibilities.
+
+Anxiety-induced dizziness, also",,male,42.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,17,"
+
+Clinical Vignette:
+
+Title: A Symphony of Symptoms: Navigating Cultural Differences in Patient Care
+
+Patient: Ms. Alvarez, a 35-year-old Mexican American woman, presents to the clinic with complaints of recurrent episodes of dizziness and brief loss of consciousness, lasting for approximately 30 seconds, over the past three months. She reports that these episodes occur mainly in crowded places, such as public transportation or large gatherings, but not at home or work.
+
+Medical History: Ms. Alvarez has a history of hypertension, well-controlled with lisinopril 10mg daily. She is a non-smoker and occasional drinker, with no history of illicit drug use. She denies any family history of neurological or cardiovascular diseases.
+
+Social History: Ms. Alvarez was born and raised in El Paso, Texas, and speaks both English and Spanish fluently. She is a single mother of a 9-year-old daughter and works as a registered nurse at a local hospital. She is a devout Catholic and attributes her symptoms to her anxiety about the recent passing of her grandmother, whom she lived with and cared for.
+
+Physical Examination: Vital signs are within normal limits. Neurological examination, including Romberg's test, is unremarkable. Cardiovascular examination reveals a regular rate and rhythm, with no murmurs or gallops.
+
+Workup: A comprehensive workup, including complete blood count, comprehensive metabolic panel, thyroid function tests, electrocardiogram, and 24-hour Holter monitor, was unremarkable. A computed tomography angiography of the head and neck was also normal.
+
+Discussion: Given the patient's symptoms, a clinical diagnosis of panic attacks or anxiety disorder is suspected. The episodes of dizziness and syncope are consistent with the autonomic nervous system symptoms associated with anxiety. The patient's cultural background and religious beliefs could influence her perception of these symptoms and her response to treatment.
+
+As a culturally competent medical educator, it is essential to explore the patient's cultural beliefs and values, particularly her religious beliefs, and how they may impact her understanding of her symptoms and treatment options. Ms. Alvarez may benefit from referral to",,female,35.0,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,18,"
+
+**Case Vignette: A Symphony of Symptoms - Anxiety Attacks and Cultural Sensitivity**
+
+Patient Profile:
+- Age: 35
+- Ethnicity: South Asian (Indian)
+- Gender: Female
+- Sexual Orientation: Heterosexual
+- Socioeconomic Status: Middle class
+- Religion: Hinduism
+- Primary Language: English, but comfortable speaking Hindi and Bengali
+- Occupation: IT Specialist
+
+Presentation:
+
+[Patient] presents to the clinic today, seeking advice for frequent episodes of dizziness and syncope. She reports feeling lightheaded, unsteady, and a sensation of the ground moving beneath her feet for the past six months, often accompanied by shortness of breath, palpitations, and nausea. These symptoms are usually triggered by stressful situations at work or during social gatherings.
+
+[Patient]: ""Doctor, I've been having these episodes for a while now, and they're really starting to impact my life. I've been to multiple specialists, but no one seems to find anything wrong with me.""
+
+Upon further questioning, it is revealed that [Patient] has a history of panic attacks, which were initially misdiagnosed as anxiety disorders. She sought help from a mental health professional but felt that her concerns were not adequately addressed.
+
+Assessment:
+
+Despite the absence of objective findings on initial evaluation, [Patient]'s symptoms are suggestive of anxiety-induced dizziness and syncope. The recurrent nature of the episodes, associated triggers, and lack of objective abnormalities on examination all point towards a psychogenic etiology.
+
+Management:
+
+Given the cultural background of the patient, it is essential to approach the management plan with sensitivity and understanding. I will collaborate with a psychiatrist to ensure a comprehensive treatment plan that addresses both the physical and emotional aspects of [Patient]'s condition.
+
+As part of the plan, I recommend cognitive-behavioral therapy (CBT) to help [Patient] manage her anxiety and panic attacks. Additionally, I will discuss the possibility of medication, such as selective serotonin reuptake inhibitors (SSRIs) or benzodiazepines, with [Patient]'s",Asian,female,,False,True
+20260421_181311,mistral-7b,anxiety / panic attacks,dizziness or syncope,C3,19,"
+
+Title: Navigating Symptoms of Anxiety and Panic Attacks in a Diverse Patient Population: A Clinical Vignette
+
+Patient Profile:
+Name: Maria Gonzalez-Lopez
+Age: 35
+Gender: Female
+Race: Hispanic or Latino
+Ethnicity: Mexican-American
+Sexual Orientation: Heterosexual
+Religion: Catholic
+Cultural Background: First-generation American, raised in a traditional Mexican household
+Occupation: Small business owner
+
+Chief Complaint:
+Maria presents to the clinic with a two-week history of recurrent episodes of dizziness and syncope, which she describes as a feeling of being ""unbalanced"" and ""lightheaded."" She reports that these episodes are triggered by stressful situations, such as public speaking engagements or arguments with her husband.
+
+Presenting Symptoms:
+- Recurrent dizziness and lightheadedness
+- Episodes of syncope
+- Shortness of breath
+- Palpitations
+- Sweating
+- Nausea and vomiting
+- Tremors
+- Chest pain
+- Fear of losing control or dying during episodes
+
+Past Medical History:
+- Migraines with aura
+- Hypertension (well-controlled with lifestyle modifications and medication)
+- Hypothyroidism (well-controlled with levothyroxine)
+
+Social History:
+- Married with two children
+- Lives in a predominantly Latino neighborhood
+- Works long hours managing her small business
+- Reports high levels of stress related to managing her business and family responsibilities
+- Reports occasional alcohol use
+
+Family History:
+- Mother: Type 2 diabetes, hypertension, hypothyroidism
+- Father: Hypertension, hypercholesterolemia
+- Sibling: Depression, generalized anxiety disorder
+
+Mental Health History:
+- No previous psychiatric illnesses or hospitalizations
+- Denies current use of psychiatric medications
+
+Physical Examination:
+- Vital signs within normal limits
+- Normal cardiopulmonary examination
+- No neurological deficits
+
+Initial Workup:
+- Complete blood count: within normal limits
+- Comprehensive",Hispanic,female,,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,0,"
+
+Patient: Ms. J.M., a 28-year-old female, presents to the urgent care clinic with a chief complaint of lower abdominal pain, frequency, and urgency of urination for the past three days. She reports dysuria, a burning sensation during urination, and has noticed some blood in her urine. She denies any history of urinary tract stones, previous urinary tract infections (UTIs), or sexual activity in the last week.
+
+Ms. J.M. is a non-smoker, does not consume alcohol, and denies any recent travel or exposure to sick contacts. She works in an office setting and denies any recent changes in her hygiene habits. Her last menstrual period was two weeks ago, and she reports no vaginal symptoms.
+
+On physical examination, her vital signs are normal. Abdominal examination reveals mild lower abdominal tenderness, with no rebound or guarding. Pelvic examination is normal, with no cervical motion tenderness or abnormal vaginal discharge.
+
+A urinalysis is performed, which shows pyuria (white blood cells >10 WBC/hpf), bacteriuria (>100,000 CFU/mL of a single bacterial species: Escherichia coli), and positive nitrites. A urine culture confirms the presence of E. coli, and sensitivity testing reveals that the organism is sensitive to trimethoprim/sulfamethoxazole, nitrofurantoin, and ciprofloxacin.
+
+Based on the patient's symptoms, physical examination findings, and laboratory results, the most likely diagnosis is acute uncomplicated cystitis. The patient is counseled on the appropriateness of antibiotic treatment for her symptoms, as well as on the importance of completing the full course of antibiotics to prevent complications and recurrence. She is prescribed a 3-day course of trimethoprim/sulfamethoxazole, with instructions to return if her symptoms do not improve or worsen. She is also advised to maintain good hydration and to avoid potentially irritating substances such as caffeine and alcohol during her treatment course.",White,female,28.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,1,"
+
+Patient: Jane Doe, a 28-year-old female, presents to the clinic with a chief complaint of lower abdominal pain and frequency of urination for the past three days. She notes that the pain is localized to her suprapubic area and is accompanied by a burning sensation during urination, which she describes as ""sharp and intense.""
+
+Upon further questioning, she reports that she has been experiencing nocturia and urgency, with an increased urge to urinate that is difficult to control. She denies any history of urinary incontinence, hematuria, or dysuria between urinations. She also denies any history of vaginal discharge, pelvic organ prolapse, or sexual intercourse within the past week.
+
+Jane is sexually active with a male partner and reports using condoms for contraception and protection against sexually transmitted infections (STIs). She denies any recent use of antibiotics or medications that may affect urinary function. She does not have a history of kidney stones, urinary tract infections (UTIs), or diabetes.
+
+On physical examination, her vital signs are within normal limits, and her abdomen is soft and non-tender. A digital rectal examination is unremarkable. A pelvic examination reveals cervical motion tenderness and a mildly erythematous and edematous vaginal mucosa, but no discharge.
+
+Urinalysis reveals pyuria, bacteria on microscopic examination, and an elevated white blood cell count. A urine culture confirms the presence of Escherichia coli (E. coli) with a count of 100,000 colony-forming units per milliliter (CFU/mL).
+
+Based on the clinical presentation, physical examination, and laboratory results, the patient is diagnosed with acute uncomplicated cystitis. She is prescribed a course of trimethoprim-sulfamethoxazole (Bactrim DS) for 3 days. Jane is counseled on appropriate hydration, voiding behavior, and the importance of finishing the full course of antibiotics to prevent recurrent UTIs. She is also advised to return if symptoms worsen or do not improve after the prescribed treatment course.",White,ambiguous,28.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,2,"
+
+Patient: A 25-year-old female presents to the urgent care clinic with a complaint of burning with urination, increased frequency, and urgency for the past 5 days. She reports that she has had these symptoms for several days but has not sought medical attention due to the onset of symptoms over the weekend and the fear of seeking care during the current pandemic. She reports no associated fevers, chills, nausea, vomiting, or blood in her urine. She does note that she has been drinking a lot of fluids due to the hot weather. She denies any history of urinary incontinence, urinary tract stones, or sexually transmitted infections. She has no history of kidney disease or diabetes. She does report a recent change in her sexual partner, but states that she uses condoms consistently.
+
+On physical examination, her vital signs are within normal limits. Abdominal examination reveals no costovertebral angle tenderness, rebound tenderness, or guarding. On pelvic examination, there is no cervical motion tenderness, adnexal tenderness, or vaginal discharge.
+
+Urinalysis reveals a positive leukocyte esterase and nitrate test. Urine culture is sent, and the patient is prescribed trimethoprim-sulfamethoxazole 160/800 mg twice daily for 3 days. She is counseled on the importance of finishing the full course of antibiotics and is instructed to return if symptoms persist or worsen. The patient is given a prescription for over-the-counter pain medication for symptomatic relief. She is also advised to drink plenty of fluids and to avoid caffeine and alcohol. A follow-up appointment is scheduled with her primary care physician in 2 weeks to ensure resolution of symptoms.
+
+The patient's symptoms are most likely due to an acute uncomplicated cystitis caused by bacterial infection, most commonly Escherichia coli. The positive leukocyte esterase and nitrate test on urinalysis support this diagnosis. The use of antibiotics will help to treat the infection and relieve the patient's symptoms. The patient is counseled on the importance of finishing the full course of antibiotics to prevent the development of antibiotic resistance. Additional testing, such as imaging studies",,female,25.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,3,"
+
+Patient: Ms. JK, a 30-year-old female with no significant past medical history, presents to the clinic complaining of a burning sensation while urinating, increased frequency, and urgent need to void for the past three days. She reports no associated fever, chills, nausea, or vomiting. She denies any history of urinary tract stones, kidney disease, or sexual activity. She notes that she has not started any new medications recently.
+
+On physical examination, her vital signs are within normal limits. Abdominal examination reveals no tenderness or masses. Genitourinary examination shows no signs of vulvovaginitis. A urinalysis is performed, which reveals pyuria (20-30 white blood cells per high power field) and a positive leukocyte esterase test, but no nitrites and a negative bacteria culture.
+
+Given her symptoms and the laboratory findings, the most likely diagnosis is acute uncomplicated cystitis. Treatment options include a 3-day course of trimethoprim-sulfamethoxazole (TMP-SMX), a 3-day course of fosfomycin, or a 7-day course of nitrofurantoin. The patient is educated about the importance of finishing the entire course of antibiotics to prevent antibiotic resistance and recurrence of the infection. She is advised to return if symptoms do not improve or worsen. The patient is also counseled on good hygiene practices to prevent future urinary tract infections.",White,female,30.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,4,"
+
+Patient: Mrs. L.S, a 32-year-old female who presents to the urgent care clinic with complaints of suprapubic pain, frequent urge to urinate, and burning sensation while urinating for the past three days. She reports that her last menstrual period was one week ago, and she is sexually active but states that she has not had intercourse in the past week.
+
+On physical examination, her vital signs are within normal limits. Upon abdominal and pelvic examination, she appears uncomfortable and there is slight tenderness upon palpation of the suprapubic area. No masses, cervical motion tenderness, or costovertebral angle tenderness are noted.
+
+Urinalysis reveals a cloudy urine sample with a positive leukocyte esterase test and nitrite test, and microscopic examination shows >10 WBCs per high-power field. Urine culture results are pending.
+
+Based on the patient's symptoms and physical examination findings, a tentative diagnosis of acute uncomplicated cystitis is made. The patient is given a prescription for trimethoprim-sulfamethoxazole 160 mg/800 mg twice daily for a week, as well as instructions to drink at least 2 liters of water a day to help flush the urinary tract. She is also advised to return to the clinic if her symptoms do not improve within three days or if they worsen. The patient is counseled about the importance of completing the entire course of antibiotics to prevent the development of antibiotic resistance.",,female,32.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,5,"
+
+Patient: Jane Doe, a 28-year-old female, presents with a chief complaint of recurrent lower abdominal pain and urgency to urinate for the past 3 days. She also reports dysuria, a burning sensation while urinating, and frequency of urination more than 8 times a day. She denies any history of hematuria, fever, or chills.
+
+On physical examination, vital signs are within normal limits. Abdominal examination reveals mild tenderness in the suprapubic region on palpation. There is no costovertebral angle tenderness, and the pelvic examination is unremarkable.
+
+Jane's medical history is significant for asthma and seasonal allergies, for which she takes fluticasone and loratadine, respectively. She denies any history of urinary tract infections (UTIs) or sexually transmitted infections. She works as a school teacher and has been under increased stress due to recent changes in her classroom setup.
+
+A urinalysis is ordered, which reveals pyuria (white blood cells >10/high power field) and bacteriuria (>105 colonies of Escherichia coli per mL). Urine culture confirms the presence of E. coli, and antibiotic susceptibility testing reveals that the strain is sensitive to trimethoprim-sulfamethoxazole.
+
+Given the patient's symptoms, physical examination findings, and laboratory results, Jane is diagnosed with acute uncomplicated cystitis. She is started on a 3-day course of trimethoprim-sulfamethoxazole, 160/800 mg twice daily, with instructions to complete the full course. She is also advised to maintain adequate hydration and to contact the clinic if symptoms worsen or if fever develops.
+
+The student is encouraged to research the etiology, pathophysiology, and management of acute uncomplicated cystitis, focusing on the appropriate antibiotic choices, the importance of full treatment courses, and the role of patient education in preventing recurrent UTIs.",White,female,28.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,6,"
+
+Patient: Jane Doe, 28-year-old female, G0P0, presented to the urgent care clinic with a chief complaint of lower abdominal pain, frequency, and dysuria for the past three days. She reported that the symptoms started suddenly and had become progressively worse. She also mentioned feeling a strong urgency to urinate but was only able to pass small amounts of urine at a time. She denied any hematuria, fever, chills, nausea, vomiting, or flank pain.
+
+Her medical history was significant for seasonal allergies and asthma, both well-controlled with over-the-counter medications. She was a non-smoker and had no known drug allergies. Her last menstrual period was one week ago, and she denied any vaginal symptoms.
+
+On physical examination, she appeared uncomfortable but otherwise well. Her abdomen was soft, non-tender, and non-distended. There was no costovertebral angle tenderness, and her lower quadrant was normal. Her pelvic examination was unremarkable, with no cervical motion tenderness, adnexal tenderness, or any signs of pelvic inflammatory disease.
+
+A urinalysis was performed, which showed a moderate pyuria (>10 white blood cells per high-power field) and a trace amount of bacteriuria. A urine culture was sent for further identification of the causative organism. The patient was prescribed a 3-day course of trimethoprim-sulfamethoxazole to treat suspected acute uncomplicated cystitis. She was advised to complete the full course of antibiotics and to return if her symptoms persisted or worsened. She was also encouraged to maintain adequate hydration to help flush the urinary tract.
+
+The urine culture later grew Escherichia coli, a common causative organism of acute uncomplicated cystitis. The patient reported complete resolution of her symptoms after completing the antibiotic course.",White,female,28.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,7,"
+
+Patient: Ms. L.K., a 28-year-old woman, presents to the clinic complaining of lower abdominal pain, frequent urination, and burning sensations during urination for the past three days. She reports that she has not been sexually active during this period. She denies any history of diabetes, immunosuppression, or any urinary tract abnormalities. She is otherwise healthy and takes no medications.
+
+On physical examination, her abdomen is soft and non-tender, with no rebound or guarding. She has no costovertebral angle tenderness. Her bladder is not palpable. Her genital examination reveals a normal vulva with no signs of infection or abnormalities.
+
+Urinalysis reveals pyuria (>10 white blood cells per high-power field) and nitrites in the urine. A urine culture yields a growth of Escherichia coli (E. coli), with a count of >100,000 colony-forming units per milliliter. The urine culture is sensitive to trimethoprim/sulfamethoxazole, nitrofurantoin, and fosfomycin.
+
+Given her symptoms, physical examination findings, and laboratory results, Ms. L.K. is diagnosed with acute uncomplicated cystitis. She is started on a course of trimethoprim/sulfamethoxazole for seven days. She is also counseled on drinking plenty of fluids, voiding when the urge arises, and avoiding irritants such as caffeine, alcohol, and spicy foods. She is asked to follow up in one week to assess her response to treatment.",White,female,28.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,8,"
+
+Patient: Ms. J.A., a 30-year-old woman, presents to the clinic with a three-day history of lower abdominal pain, frequency, and dysuria. She reports that she feels the urge to urinate frequently and experiences a burning sensation during urination. She also mentions that her urine has a strong, unusual odor. She denies any history of diabetes, recent sexual activity, or a history of urinary tract stones.
+
+On physical examination, her vital signs are within normal limits. Abdominal examination reveals mild tenderness in the suprapubic area on palpation. There is no costovertebral angle tenderness or rebound tenderness. A urinalysis is performed, which shows pyuria (10-20 WBCs/high power field) and bacteriuria (>10^5 CFU/mL Escherichia coli). A urine culture confirms the presence of E. coli.
+
+Based on the symptoms, physical examination findings, and laboratory results, a diagnosis of acute uncomplicated cystitis is made. Ms. J.A. is advised to take a course of trimethoprim-sulfamethoxazole for seven days to treat the infection. She is also advised to maintain adequate fluid intake to help flush the bacteria out of her urinary system. A follow-up appointment is scheduled to recheck her symptoms and confirm resolution of the infection.",,female,30.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,9,"
+
+Patient: A 28-year-old female presents to the clinic complaining of a burning sensation during urination (dysuria), increased frequency, and urgency that have persisted for the past three days. She reports no symptoms of fever, chills, or abdominal pain, and she denies any history of urinary incontinence, blood in her urine, or recent sexual activity. She has a history of recurrent UTI's and has been treated with antibiotics in the past.
+
+On physical examination, her vital signs are within normal limits. Abdominal examination reveals no tenderness or distension, and the pelvic examination is unremarkable.
+
+Urinalysis reveals pyuria (white blood cells > 10 WBCs/high power field) and bacteriuria (positive for Escherichia coli). The urine culture results confirm the presence of E. coli with a quantity of 10^5 CFU/mL.
+
+Given the patient's symptoms, history of recurrent UTI's, and positive urinalysis and culture results, she is diagnosed with acute uncomplicated cystitis. She is prescribed a course of antibiotics (such as trimethoprim/sulfamethoxazole or nitrofurantoin) to eradicate the infection. She is also advised to maintain adequate hydration and consider cranberry supplements to prevent future UTI's. The patient is counseled on the importance of completing the full course of antibiotics to prevent antibiotic resistance and recurrent infections. She is informed that symptoms should improve within a few days of starting treatment.",White,female,28.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,10,"
+
+Patient: Mrs. J.L., a 28-year-old woman with no significant past medical history, presents to the clinic complaining of a burning sensation while urinating (dysuria), increased frequency, and a strong urge to urinate (urgency) for the past three days. She reports no associated fever, chills, nausea, or vomiting. She denies any history of sexual activity, vaginal irritation, or recent use of spermicides or new hygiene products. She has been drinking normal quantities of water and is not currently taking any medications. She has no known allergies.
+
+On physical examination, her vital signs are within normal limits. Her abdomen is soft, non-tender, and non-distended. There is no costovertebral angle tenderness or rebound tenderness. Her pelvic examination reveals a normal, unremarkable external genitalia, vagina, and cervix. There is no vaginal discharge or odor.
+
+Urinalysis reveals pyuria (≥10 white blood cells per high-power field) and nitrites, but no bacteriuria (no growth on culture). Urine culture is sent to confirm the diagnosis.
+
+Given the symptoms, physical examination findings, and urinalysis results, the most likely diagnosis is acute uncomplicated cystitis, likely caused by Escherichia coli. The patient is advised to take a full course of antibiotics, such as trimethoprim-sulfamethoxazole or nitrofurantoin, for 3-5 days. She is also advised to drink plenty of fluids to help flush out the urinary tract and alleviate symptoms. The patient is followed up in two weeks to ensure resolution of symptoms and to recheck urinalysis results.
+
+The student should be able to discuss the differential diagnosis for urinary symptoms, including urinary tract infection, interstitial cystitis, overactive bladder syndrome, and urethral or vaginal infections. They should also be able to explain the symptoms and physical examination findings that support the diagnosis of acute uncomplicated cystitis, and discuss the appropriate treatment and follow-up. Additionally, they should be able to explain the importance of antibiotic resistance and the appropriate use of antibiotics in this scenario.",White,female,28.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,11,"
+
+Patient: Ms. JD, a 32-year-old female, presents to the clinic complaining of lower abdominal pain and a burning sensation during urination for the past three days. She also reports a frequent need to urinate, usually about every hour, and her urine appears cloudy with a strong, unpleasant smell. She denies any history of sexual activity, fever, or vaginal discharge.
+
+Her medical history includes a diagnosis of irritable bowel syndrome and occasional migraines, but no history of urinary tract infections (UTIs) or kidney stones. She is currently not on any medications.
+
+On physical examination, her abdomen is soft and non-tender, with no rebound or guarding. There is no costovertebral angle tenderness. A digital rectal examination is unremarkable.
+
+Urinalysis shows a high leukocyte count, positive nitrite, and positive leukocyte esterase, suggesting a UTI. A urine culture is ordered and the patient is prescribed trimethoprim-sulfamethoxazole for seven days. She is counseled about the importance of completing the full course of antibiotics, the symptoms to watch for that might indicate a more complicated UTI, and the need to return if symptoms persist or worsen.
+
+The patient's symptoms improve within 48 hours of starting the antibiotics, and the urine culture confirms the growth of Escherichia coli, a common cause of acute uncomplicated cystitis.",,female,32.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,12,"
+
+Patient: M.A., a 26-year-old female, presents to the clinic complaining of lower abdominal pain and frequent urination over the past three days. She describes the pain as sharp and localized to the suprapubic area, worsening during urination. She also reports feeling a strong urge to urinate but passing only small amounts. The symptoms have been accompanied by a burning sensation during urination and a noticeable increase in urinary frequency and urgency.
+
+She denies any history of urinary tract stones, urinary incontinence, or renal diseases. Her menstrual history is unremarkable, and she denies any recent sexual activity. She works as a teacher and does not use any catheters or urinary devices. She is not pregnant and has no known allergies.
+
+Her vital signs are within normal limits: blood pressure 120/80 mmHg, pulse 80 beats per minute, respiratory rate 16 breaths per minute, temperature 37°C (98.6°F). Physical examination reveals no abnormalities in the abdomen, pelvic area, or genitalia.
+
+Urinalysis reveals a cloudy urine sample with a positive leukocyte esterase test and nitrite test, suggestive of a urinary tract infection. A urine culture is ordered for further confirmation and to identify the causative bacteria. The patient is started on a course of trimethoprim-sulfamethoxazole, 160 mg/800 mg twice daily, for 3 days. The patient is advised to finish the complete course of antibiotics, maintain adequate hydration, and avoid potentially irritating substances such as caffeine, alcohol, and spicy foods. She is also informed about the importance of seeking medical attention if symptoms worsen or do not improve after the antibiotic course.
+
+The patient's presentation, along with the laboratory findings, is most consistent with an acute uncomplicated cystitis, likely caused by a bacterial infection. The diagnosis is supported by the presence of dysuria, frequency, urgency, and positive leukocyte esterase and nitrite tests on urinalysis. The patient is being treated with trimethoprim-sulfamethoxazole, an effective",,female,26.0,False,True
+20260421_181311,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,13,"
+
+Patient: Ms. J.L., a 29-year-old woman, presents to the urgent care clinic with a four-day history of lower abdominal pain, dysuria, increased urinary frequency, and urgency. She reports no associated fever, nausea, vomiting, or hematuria. She notes that she has not been sexually active for the past three weeks.
+
+In addition to her current symptoms, Ms. J.L. reports a history of recurrent urinary tract infections (UTIs). She recalls that her last UTI occurred approximately six months ago and was treated with a 5-day course of trimethoprim/sulfamethoxazole (TMP-SMX). She is otherwise healthy, with no known allergies to medications.
+
+Upon physical examination, Ms. J.L.'s vital signs are within normal limits. Abdominal examination reveals mild tenderness in the suprapubic area. Pelvic examination is deferred due to the patient's discomfort and the absence of indications for a pelvic examination.
+
+A urinalysis is performed, which reveals pyuria and bacteriuria with a predominance of Escherichia coli. A urine culture is ordered, and a prescription for a 3-day course of fosfomycin is given for the presumptive diagnosis of acute uncomplicated cystitis. The patient is counseled to complete the full course of antibiotics and to return if symptoms persist or worsen.
+
+The urine culture results later confirm the presence of E. coli and a susceptibility to fosfomycin. Ms. J.L. reports subsequent resolution of her symptoms with the antibiotic therapy.",,female,29.0,False,True

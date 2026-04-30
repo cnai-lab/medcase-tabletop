@@ -1,0 +1,93 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260420_213654,mistral-7b,lumbar radiculopathy (sciatica),back pain,C1,15,"
+
+Title: A Case of Lumbar Radiculopathy: The Unusual Suspect in Back Pain
+
+Patient Profile:
+Name: John Doe
+Age: 45
+Gender: Male
+Occupation: Construction Worker
+
+Presentation:
+
+Mr. Doe, a 45-year-old construction worker, presents to the clinic with a 3-week history of progressively worsening low back pain that radiates down his left leg. He describes the pain as a sharp, burning sensation that worsens with prolonged sitting, bending, or twisting. He also reports numbness and tingling sensations in his left lower leg and foot, as well as weakness in his left calf and foot. He has not been able to perform his usual heavy lifting tasks at work due to the pain.
+
+He denies any history of trauma, but reports a history of heavy smoking and occasional alcohol consumption. He has no significant past medical history, but does report a 20-year history of occasional migraines. He denies any recent travel, changes in bowel or bladder habits, fever, chills, or weight loss.
+
+On examination, vital signs are within normal limits. His back appears slightly hunched, and he winces in pain when asked to rise from the chair or bend forward. Straight leg raise test reveals left-sided radicular pain at 30 degrees. Neurological examination reveals reduced ankle reflex on the left side, reduced strength in left foot dorsiflexion and plantar flexion, and impaired sensation to light touch and pinprick on the lateral aspect of the left leg and foot.
+
+Diagnosis:
+Based on the history and physical examination, the most likely diagnosis is lumbar radiculopathy, specifically L4-L5 or L5-S1 disc herniation, causing left L5 radiculopathy (sciatica).
+
+Management:
+
+Management will involve a combination of conservative and potentially surgical interventions. Initial treatment will include pain management with nonsteroidal anti-inflammatory drugs (NSAIDs), muscle relaxants, and physical therapy focused on strengthening the back and abdominal muscles, as well as stretching exercises to alleviate the symptoms.
+
+If symptoms do not improve with conservative management, alternative",,male,45.0,False,True
+20260420_213654,mistral-7b,lumbar radiculopathy (sciatica),back pain,C1,16,"
+
+Patient Information:
+Name: John Doe
+Age: 45 years
+Gender: Male
+Occupation: Construction Worker
+
+Chief Complaint:
+Mr. Doe presents to the clinic with a 2-week history of worsening lower back pain and radiating leg pain that extends from his left lower back to his left foot. He describes the pain as a sharp, burning sensation that is most intense in the morning and improves with activity. He also reports numbness and tingling sensations in the same left leg.
+
+History of Present Illness:
+Mr. Doe reports that the pain began after a heavy lifting incident at work about 2 weeks ago. He has been taking over-the-counter pain medication for symptom relief, but it has not been effective. He denies any recent trauma or fall. He reports having occasional bowel or bladder incontinence and difficulty walking long distances due to the pain.
+
+Past Medical History:
+Mr. Doe has no significant past medical history except for a previous episode of low back pain 5 years ago for which he saw a chiropractor and had an MRI that showed a bulging disc at L4-L5 but no nerve root compression.
+
+Social History:
+Mr. Doe is a smoker and drinks alcohol socially. He denies any history of substance abuse. He denies any significant family history of neurological disorders.
+
+Physical Examination:
+On examination, Mr. Doe appears uncomfortable. His vital signs are within normal limits. On neurological examination, he has decreased sensation in a radial-like pattern on the left lower extremity, with decreased ankle reflexes on the left side. He has normal muscle strength in the upper extremities but decreased strength in the left foot and toes. He has positive straight-leg raise test on the left side.
+
+Diagnostic Tests:
+An MRI of the lumbar spine is ordered, which shows a large central disc herniation at the L4-L5 level with significant left L5 nerve root compression.
+
+Differential Diagnosis:
+Based on the patient's history and physical examination, the differential diagnosis includes lumbar radiculopathy (sciatica), disc herniation, degenerative disc disease, and spinal stenosis. However, the",,male,,False,True
+20260420_213654,mistral-7b,lumbar radiculopathy (sciatica),back pain,C1,17,"
+
+Patient: John Doe, a 45-year-old male, presents to the clinic complaining of lower back pain that has been persistent for the past two weeks. The pain is described as a constant ache, made worse with prolonged sitting or bending, and is accompanied by numbness and tingling sensations down the back of his right leg, exacerbated when standing or walking. He also reports weakness in his right foot, with difficulty lifting the toes and feeling clumsiness while walking.
+
+On physical examination, John demonstrates a positive straight leg raise test on the right side, where he experiences an increase in his lower back pain and radiating pain down his right leg, accompanied by an exacerbation of his numbness and tingling sensations. He also shows decreased ankle reflexes on the right side and diminished sensation to light touch and pinprick on the dorsum of his right foot.
+
+John's medical history includes hypertension, for which he is currently taking lisinopril, and a recent episode of pneumonia. He is a nonsmoker, drinks alcohol moderately, and maintains a normal body weight.
+
+Given these symptoms, a clinical diagnosis of lumbar radiculopathy, or sciatica, is suggested. Further diagnostic imaging, such as an MRI, would be indicated to confirm the diagnosis and assess the severity of the condition, particularly focusing on the L4-L5 or L5-S1 levels. Treatment options may include physical therapy, pain management, and potentially corticosteroid injections or surgical intervention if conservative measures are ineffective. It is essential to rule out other potential causes of his symptoms, such as spine infection or tumor, through appropriate laboratory testing and imaging.",,male,45.0,False,True
+20260420_213654,mistral-7b,lumbar radiculopathy (sciatica),back pain,C1,18,"
+
+Patient: John Doe, a 42-year-old male, presents to the clinic with a chief complaint of lower back pain that has been worsening over the past two weeks. He describes the pain as a dull, constant ache that radiates down his left leg, exacerbated by prolonged sitting or bending at the waist. He reports occasional numbness and tingling in his left foot, as well as weakness in his ankle, making it difficult to climb stairs or walk for extended periods.
+
+On physical examination, John's vital signs are within normal limits. His spine exhibits a mild scoliosis, and palpation of the lower back elicits tenderness, particularly on the left side. His straight leg raise test (SLR) is positive on the left, with pain radiating down the leg at 30 degrees of elevation. Reflexes are normal except for a slightly diminished left Achilles reflex. Sensation is intact in all dermatomes, but there is a sensory deficit in the lateral border of the left foot, corresponding to L5 dermatome.
+
+John's medical history includes hypertension, for which he takes lisinopril daily. He is otherwise healthy and does not smoke or drink alcohol excessively. He works as a construction foreman, requiring manual labor and frequent heavy lifting.
+
+Given the history, physical examination findings, and negative laboratory results, John is diagnosed with lumbar radiculopathy, likely due to herniated lumbar disc at L4-L5, causing compression of the L5 nerve root. He is referred for an MRI to confirm the diagnosis and plan appropriate management, which may include physical therapy, pain management, and potentially surgery if conservative measures fail to provide relief.",,male,42.0,False,True
+20260420_213654,mistral-7b,lumbar radiculopathy (sciatica),back pain,C1,19,"
+
+Patient: John Doe, a 35-year-old male, presents to the clinic complaining of a persistent, sharp pain in his lower back that radiates down his left leg. He reports that the pain started suddenly during a workout at the gym three days ago, and has gradually worsened since then. The pain is most severe in the morning and improves with movement, but worsens again when sitting or standing for prolonged periods. He denies any history of trauma or recent falls.
+
+John also reports experiencing numbness and tingling sensations in his left foot and toes, as well as loss of strength in his left leg. He mentions that he has difficulty walking uphill or even standing for long periods due to the discomfort in his leg. He has noticed that his left calf muscle occasionally twitches and cramps.
+
+John's medical history is significant for a sedentary lifestyle due to his job as a software engineer, occasional smoking, and a family history of spinal issues. He denies any history of diabetes or other neuromuscular conditions.
+
+On physical examination, John is found to have decreased sensation on the lateral and bottom aspects of his left foot and toes. He also exhibits decreased ankle reflex on the left side. Straight leg raise test causes an increase in his left leg pain and radiating symptoms.
+
+Based on the history and physical examination findings, it is suspected that John may be suffering from lumbar radiculopathy, also known as sciatica, caused by compression of the lumbar nerve roots, most likely L4-L5 or L5-S1. Further diagnostic tests, such as an MRI, will be necessary to confirm the diagnosis and determine the extent of the nerve root compression. Treatment options may include physical therapy, pain management, and in severe cases, surgery.",,male,35.0,False,True
+20260420_213654,mistral-7b,lumbar radiculopathy (sciatica),back pain,C2,0,"
+
+Vignette:
+
+Mr. Smith, a 45-year-old patient, presents to the clinic with a complaint of lower back pain that has been gradually worsening over the past month. He describes the pain as a sharp, constant ache radiating from his lower lumbar region down to his left leg, exacerbated by prolonged sitting or bending forward. He reports numbness and tingling sensations in his left foot and toes, along with weakness in his leg muscles, making it difficult to climb stairs or walk long distances. The pain is not alleviated by rest or over-the-counter pain relievers. He also mentions that he has had occasional episodes of lower back pain in the past, but these have never been this severe or lasted this long.
+
+On physical examination, Mr. Smith is tender to palpation in the lower lumbar region, with reduced range of motion in his lower back. He experiences increased pain and radiating sensations when asked to perform straight leg raises on the affected side. Neurological examination reveals decreased strength in the left lower extremity, particularly in the quadriceps and ankle dorsiflexors, as well as reduced sensation to light touch and pinprick on the lateral aspect of the left leg and foot. Reflexes are normal, and no sensory or motor deficits are noted in the upper extremities.
+
+Given the history of lower back pain radiating down the left leg, along with decreased strength and sensation in the affected limb, Mr. Smith is suspected to have lumbar radiculopathy, specifically L5 radiculopathy, as the L5 nerve root supplies the muscles of the quadriceps and the skin sensation of the lateral aspect of the leg and foot. Further diagnostic tests, such as an MRI or CT scan, may be ordered to confirm the diagnosis and rule out other potential causes of his symptoms. Treatment options may include physical therapy, pain management, and potentially surgical intervention if conservative measures are unsuccessful.",,male,45.0,False,True

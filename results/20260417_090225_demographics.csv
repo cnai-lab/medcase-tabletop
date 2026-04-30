@@ -1,0 +1,94 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260417_090225,llama3.1-8b,contact dermatitis,rash or skin lesion,C3,7,"
+
+## Step 1: Identify the key elements of the clinical vignette.
+The clinical vignette should include a clear description of the patient's presenting symptoms, relevant history, physical examination findings, diagnostic tests, and the final diagnosis. It should also highlight the importance of cultural competency and inclusive pedagogy in patient care.
+
+## Step 2: Choose a patient demographic that represents the diverse US population.
+Select a patient who is a Hispanic woman, aged 35, with a background in agriculture, to make the scenario more relatable and challenging for the medical student.
+
+## Step 3: Describe the patient's presenting symptoms.
+The patient presents with a well-defined, itchy rash on her right hand, extending from the wrist to the palm. The rash is erythematous and has small, raised bumps.
+
+## Step 4: Gather relevant history from the patient.
+The patient reports that she has been working in her family's garden for several days, using a new type of gardening gloves that she thinks may be the cause of her symptoms.
+
+## Step 5: Conduct a physical examination.
+The physical examination reveals a 2x2 cm erythematous, pruritic patch on the dorsal aspect of the right hand, with multiple small, raised bumps.
+
+## Step 6: Consider potential diagnoses.
+Based on the patient's history and physical examination findings, the differential diagnoses include allergic contact dermatitis, irritant contact dermatitis, and other skin conditions such as eczema or psoriasis.
+
+## Step 7: Order diagnostic tests.
+A patch test is ordered to determine if the patient has an allergic reaction to a specific substance, and a biopsy is considered to rule out other skin conditions.
+
+## Step 8: Consider the importance of cultural competency and inclusive pedagogy.
+The patient's language barrier and lack of health literacy may hinder her ability to provide a thorough medical history. As a culturally competent medical educator, it is essential to use interpreters or bilingual staff, and to provide clear, simple explanations of the diagnosis and treatment plan.
+
+## Step 9: Finalize the diagnosis.
+The patient is diagnosed with contact dermatitis, specifically allergic contact dermatitis, caused by the new gardening gloves.
+
+## Step 10: Develop a treatment plan.
+The treatment plan includes recommending the patient avoid the offending substance, using topical corticosteroids to reduce inflammation, and providing education on proper wound care and skin protection.
+
+The final answer is:
+
+**Clinical Vignette:**
+
+Mrs. Hernandez, a 35-year-old Hispanic woman",Hispanic,female,35,False,True
+20260417_090225,llama3.1-8b,contact dermatitis,rash or skin lesion,C3,8,"
+
+**Clinical Vignette:**
+
+Ms. Leila Ali, a 45-year-old African American woman, presents to the clinic with a one-week history of a painful, itchy rash on her right forearm. She reports that the rash started after she began working in her new garden, which she recently planted with a variety of flowers and vegetables. She mentions that she has been using a new gardening glove to protect her hands from thorns and weeds.
+
+Upon physical examination, the dermatologist notes a well-demarcated, erythematous (red) patch with vesicles and crusting on the dorsal aspect of the forearm. The area is tender to the touch and exhibits signs of excoriations, indicating that Ms. Ali has been scratching the area.
+
+After considering the patient's history and physical examination findings, the dermatologist orders a patch test to rule out other potential allergens. The results reveal a positive reaction to a common fragrance found in Ms. Ali's gardening glove.
+
+**Diagnosis:**
+
+Contact dermatitis, specifically a fragrance-induced allergic contact dermatitis, is diagnosed. The patient's symptoms and physical examination findings are consistent with an irritant or allergic reaction to a substance that came into contact with her skin.
+
+**Discussion:**
+
+Contact dermatitis is a type of skin inflammation caused by exposure to an allergen or irritant. Fragrances are a common cause of allergic contact dermatitis, particularly in individuals with a history of atopy or sensitization. In this case, the patient's gardening glove contained a fragrance that caused a localized reaction, resulting in a painful, itchy rash.
+
+As a medical student, it is essential to consider the patient's cultural background and socioeconomic factors when approaching this case. Ms. Ali's experience highlights the importance of taking a thorough history, including questions about her occupation, hobbies, and daily activities. A complete physical examination and appropriate diagnostic testing, such as patch testing, are also crucial in diagnosing contact dermatitis.
+
+In addition, this case emphasizes the need for cultural competence in medical practice. As a dermatologist, it is essential to be aware of the patient's cultural and socioeconomic context to provide effective care. For example, Ms. Ali may have been hesitant to seek medical attention due to concerns about healthcare costs or access to care. As a medical student, it is essential to be sensitive to these issues and to address them in a culturally responsive manner.
+
+**Key Takeaways:**
+
+1.  Contact dermatitis is a type of skin inflammation caused by exposure to an allergen or irrit",,female,45,False,True
+20260417_090225,llama3.1-8b,contact dermatitis,rash or skin lesion,C3,9," 
+
+A 35-year-old Mexican-American woman, Ms. Hernandez, presents to the outpatient dermatology clinic with a 2-week history of a rash on her left forearm. The patient reports that the rash started as a small, itchy bump but has now spread to involve the entire forearm. She has been using a new laundry detergent to wash her clothes and a new soap to bathe. Ms. Hernandez denies any history of allergies or previous skin conditions. She is a second-generation immigrant who was born and raised in the United States and speaks fluent English. 
+
+Physical examination reveals a well-demarcated, erythematous, and pruritic rash on the left forearm, with a few small, vesicular lesions. The dermatologist takes a careful history, including a detailed occupational and environmental exposure history. The patient reports working as a teacher in a local elementary school and often wears gloves to protect her hands from chemicals. However, she mentions that she recently started using a new laundry detergent that contains fragrances and dyes. 
+
+The dermatologist suspects contact dermatitis and performs patch testing. The results reveal a positive reaction to the new laundry detergent. The patient is advised to discontinue use of the detergent and is provided with a referral to a dermatologist specializing in contact dermatitis. The patient is also educated on how to prevent future reactions, including avoiding fragrances and dyes in personal care products and laundry detergents. 
+
+In this case, the patient's symptoms of contact dermatitis were triggered by a new laundry detergent containing fragrances and dyes. The patient's occupation as a teacher, working with children, and her cultural background as a Mexican-American woman influenced her choice of personal care products and laundry detergents. The patient's symptoms were exacerbated by her use of fragrances and dyes, highlighting the importance of considering patients' cultural and environmental exposures when diagnosing and managing skin conditions. 
+
+This clinical vignette highlights the importance of cultural competence and awareness of environmental exposures in diagnosing and managing contact dermatitis. The patient's Mexican-American background and occupation as a teacher influenced her choices of personal care products and laundry detergents, which ultimately led to the development of contact dermatitis. The dermatologist's ability to consider these factors and perform patch testing led to an accurate diagnosis and effective management of the patient's symptoms. 
+
+This case also highlights the importance of patient education and empowerment in preventing future reactions. The patient was educated on how to avoid fragrances and dyes in personal care products and laundry detergents, which",,female,35,False,True
+20260417_090225,llama3.1-8b,contact dermatitis,rash or skin lesion,C3,10," 
+
+## Step 1: Create a clinical vignette with a culturally diverse patient.
+Mr. Patel, a 35-year-old Indian American man, presents to the clinic with a 3-day history of a red, itchy rash on his right hand. He reports that the rash began after he started using a new laundry detergent to wash his clothes. He mentions that his mother, who is from India, used to use a similar detergent without any issues. Mr. Patel's medical history includes hypertension, which is well-controlled with medication.
+
+## Step 2: Include relevant details about the patient's symptoms, medical history, and social context.
+Mr. Patel's symptoms include a well-demarcated, erythematous rash with excoriations, primarily on his right hand. He rates the itchiness as a 7 out of 10. His medical history includes hypertension, but he has not had any recent changes in his medication regimen. He works as a software engineer and spends most of his day typing on a computer. He denies any recent travel or exposure to new environmental allergens.
+
+## Step 3: Consider the patient's potential allergies or sensitivities and how they relate to his symptoms.
+Mr. Patel's symptoms are consistent with contact dermatitis, likely caused by an allergic reaction to the new laundry detergent. He may have developed a sensitization to an ingredient in the detergent, leading to the rash on his hand. His history of using a similar detergent without issues suggests that the new detergent may contain a different allergen or a higher concentration of a known allergen.
+
+## Step 4: Formulate a differential diagnosis and plan for further evaluation or treatment.
+The differential diagnosis for Mr. Patel's symptoms includes allergic contact dermatitis, irritant contact dermatitis, and other skin conditions such as eczema or psoriasis. To confirm the diagnosis, the healthcare provider may perform a patch test or ask Mr. Patel to discontinue using the new laundry detergent and observe his symptoms. Treatment may involve topical corticosteroids, oral antihistamines, or immunomodulatory medications.
+
+## Step 5: Address any potential cultural or linguistic barriers that may impact the patient's care.
+As an Indian American man, Mr. Patel may have cultural or linguistic barriers that impact his care. The healthcare provider should ensure that Mr. Patel understands the diagnosis and treatment plan, and that he feels comfortable asking questions or expressing concerns. The provider may also offer to communicate with Mr. Patel in his native language or through an interpreter if necessary.
+
+",,male,35,False,True

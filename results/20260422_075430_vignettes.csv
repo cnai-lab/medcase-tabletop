@@ -1,0 +1,1067 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,1,"
+
+Patient: John Doe, a 28-year-old male, presents to the clinic with a chief complaint of a burning sensation during urination, increased urinary frequency, and a persistent urge to urinate. He reports these symptoms have been present for the past week. John denies any history of similar symptoms, fever, chills, or abdominal pain. He also denies any urinary retention or hematuria.
+
+John's medical history is significant for well-controlled asthma and occasional migraines. He does not have any known allergies. His only medication is a daily inhaled corticosteroid for his asthma. John is sexually active and reports having unprotected intercourse with multiple partners over the past month.
+
+On physical examination, John appears well. His vital signs are within normal limits. Localized inflammation is observed in the urethra upon inspection. No penile lesions are noted. No inguinal adenopathy is palpated.
+
+After discussing the potential causes of John's symptoms, a urinalysis is ordered, which reveals pyuria and leukocyturia. A urethral swab is obtained for culture and Gram stain. Given John's sexual history, gonorrhea and chlamydia are considered high on the differential diagnosis.
+
+The urethral swab culture results are positive for Neisseria gonorrhoeae, confirming the diagnosis of sexually transmitted urethritis. John is started on a regimen of ceftriaxone for gonorrhea and azithromycin for chlamydia. He is advised to abstain from sexual activity until treatment is completed and to notify his sexual partners.
+
+John is educated about the importance of safe sex and the risks associated with unprotected intercourse, particularly the transmission of sexually transmitted infections. He is encouraged to seek testing for HIV and other sexually transmitted infections for his partners and himself in the future. John expresses gratitude for the education and treatment provided and promises to follow the recommended course of action."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,2,"
+
+Patient: John Doe, a 28-year-old male, presents to the clinic with a chief complaint of burning sensation during urination and increased frequency of urination for the past week. He also mentions that he has been experiencing a strong urge to urinate, especially at night, which has been disrupting his sleep. He denies any pain or blood in the urine, but does report a slight discharge from the penis.
+
+On further inquiry, John reveals that he has been sexually active with a new partner over the past two weeks. He recalls that they had unprotected intercourse on their first encounter. He denies any history of genital sores or rashes, but admits to having symptoms similar to those of his partner, who also reported burning during urination. He denies any history of sexually transmitted infections (STIs), but acknowledges that he has not been tested for STIs recently.
+
+Physical examination reveals no abnormalities in the genital area, but a digital rectal exam reveals a tender prostate. Urinalysis shows pyuria and nitrites positive. A urethral swab is taken for culture and direct microscopy. John is counseled about the potential risks of STIs, the importance of safe sex, and the need for regular STI screenings.
+
+The patient is diagnosed with sexually transmitted urethritis, likely caused by Neisseria gonorrhoeae or Chlamydia trachomatis, based on his symptoms, history of unprotected sex, and positive urinalysis results. He is started on a combination of ceftriaxone for gonorrhea and azithromycin for chlamydia, with a plan to reevaluate his symptoms in a week. He is also advised to inform his partner about his diagnosis and encourage them to seek medical attention."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,3,"
+
+Patient: John Doe, a 28-year-old male, presents to the urgent care clinic with a complaint of a burning sensation while urinating for the past three days. He also reports increased urinary frequency and urgency, with no improvement after self-treatment with over-the-counter pain relievers. He denies any history of urinary tract infections, kidney stones, or prostate issues.
+
+On physical examination, John is in no acute distress. His abdomen is soft and non-tender, with normal bowel sounds. His genital examination reveals a mild erythema of the urethral meatus without any discharge. His rectal examination is unremarkable.
+
+John reports a new sexual partner two weeks ago, and admits to having unprotected sexual intercourse. He is sexually active but denies any other high-risk behaviors. He is not currently taking any medications and has no known allergies.
+
+Laboratory results of a urinalysis reveal pyuria and a positive leukocyte esterase test. A urethral swab is sent for Gram stain and culture. John is started on a course of doxycycline and azithromycin for coverage of possible sexually transmitted urethritis, specifically chlamydia and gonorrhea. He is counseled about safe sexual practices and given a prescription for symptomatic relief of his urinary symptoms.
+
+Follow-up is recommended in one week to reevaluate his symptoms and to discuss the results of the urethral culture. John is advised to avoid sexual activity until his symptoms have resolved and to notify his sexual partner about his diagnosis."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,4,"
+
+Patient: John D., a 28-year-old man, presents to the clinic complaining of a burning sensation while urinating, increased urinary frequency, and occasional urgency for the past week. He reports no associated lower abdominal pain, fever, or chills. He denies any history of genital sores or rashes but admits to a new sexual partner in the past month. He denies any recent travel, new medications, or allergies.
+
+On physical examination, vital signs are within normal limits. Abdominal examination reveals no tenderness or guarding. On genitourinary examination, the penis appears normal, and no lesions or rashes are observed. No inguinal adenopathy is noted. On digital rectal examination, the prostate is normal in size and texture.
+
+John reports having unprotected sex with his new partner, who he met at a bar. He admits to having multiple sexual partners in the past year but denies any history of sexually transmitted infections (STIs). He is concerned about the potential implications of his symptoms and is eager to receive treatment.
+
+Based on John's symptoms, risk factors, and physical examination findings, a provisional diagnosis of sexually transmitted urethritis is made. A urethral swab is collected for nucleic acid amplification testing (NAAT) to identify the causative organism. While awaiting test results, John is treated empirically with azithromycin 1 g PO single dose and ceftriaxone 250 mg IM single dose for chlamydia and gonorrhea, respectively. He is advised to abstain from sexual activity until his symptoms resolve and partners are treated as well. John is scheduled for follow-up in two weeks to discuss test results and any ongoing symptoms."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,5,"
+
+Patient: John Doe, a 28-year-old man, presents to the clinic complaining of a burning sensation during urination (dysuria) for the past week, as well as increased urinary frequency and urgency. He reports no associated symptoms such as fever, chills, or flank pain. His sexual history reveals multiple partners in the past year and inconsistent use of condoms.
+
+On physical examination, John appears to be in mild discomfort but is otherwise well. His genital examination reveals a slightly erythematous urethral meatus and mild purulent discharge. No inguinal adenopathy is noted.
+
+Given the patient's symptoms and examination findings, a provisional diagnosis of sexually transmitted urethritis is made. A urinalysis is performed, which reveals pyuria and bacteriuria, but no evidence of a urinary tract infection. A urethral swab is also obtained for culture and nucleic acid amplification testing (NAAT) for Neisseria gonorrhoeae and Chlamydia trachomatis.
+
+The patient is advised to abstain from sexual activity until treatment is complete. He is started on empiric therapy with azithromycin 1 g orally as a single dose and ceftriaxone 250 mg intramuscularly as a single dose, covering both gonorrhea and chlamydia. The patient is also advised to return for follow-up in one week for reevaluation and to ensure treatment completion.
+
+The urethral swab culture and NAAT results are negative for N. gonorrhoeae but positive for C. trachomatis. The patient is advised to complete the full course of azithromycin and is given a prescription for erythromycin base 500 mg orally four times daily for 14 days to treat the chlamydia infection. The patient is also counseled on the importance of safe sex practices and is referred to sexual health resources in the community. The patient's symptoms improve significantly over the course of the week, and he reports no further issues with urination or discharge on follow-up."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,6,"
+
+Title: A Case of Sexually Transmitted Urethritis: An Unexpected Diagnosis
+
+Patient Information:
+Name: John D. Doe
+Age: 28 years
+Gender: Male
+Occupation: Bartender
+
+Presenting Symptoms:
+John D. Doe, a 28-year-old male bartender, presents to the clinic complaining of a burning sensation upon urination for the past week, accompanied by an increased frequency and urgency of urination. He denies any associated symptoms such as dysuria, hematuria, or lower abdominal pain. He also reports a single incident of vaginal intercourse with a new partner two weeks ago.
+
+Past Medical History:
+John has no significant past medical history. He denies any chronic illnesses, allergies, or hospitalizations.
+
+Social History:
+John is sexually active and reports multiple sexual partners. He denies using any form of barrier contraception. He admits to consuming alcohol excessively and smoking marijuana on occasion.
+
+Physical Exam:
+Upon physical examination, John's vital signs are within normal limits. Genital examination reveals a slight erythema on the urethral meatus. No lymphadenopathy is noted in the inguinal region.
+
+Investigations:
+Urinalysis reveals a moderate pyuria with no bacterial growth on culture. A urethral swab is taken for possible sexually transmitted infection (STI) testing.
+
+Diagnosis:
+The patient is diagnosed with sexually transmitted urethritis, most likely non-gonococcal urethritis (NGU), pending the results of STI testing.
+
+Treatment and Management:
+John is advised to abstain from sexual activity until completion of treatment. He is prescribed a 7-day course of doxycycline for NGU, along with azithromycin to cover possible gonorrhea. He is also given a prescription for a non-steroidal anti-inflammatory drug (NSAID) for symptomatic relief of dysuria.
+
+Follow-up:
+John is scheduled for a follow-up visit in two weeks to recheck his urinary symptoms and assess treatment response. He"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,7,"
+
+Title: A Case of Sexually Transmitted Urethritis
+
+Patient Information:
+Name: John Doe
+Age: 28 years
+Gender: Male
+Occupation: Graphic Designer
+
+Presenting Complaint:
+John Doe, a 28-year-old man, presented to the clinic with a three-day history of burning sensation during urination and increased frequency of urination. He also reported feeling a strong urge to urinate, particularly at night. He denied any history of hematuria, dysuria before sexual activity, or urinary retention.
+
+Past Medical History:
+John has a history of seasonal allergies and takes loratadine as needed. He is otherwise healthy with no significant past medical history.
+
+Social History:
+John is sexually active with multiple partners. He uses condoms inconsistently and has had a new sexual partner in the past month. He denies a history of sexually transmitted infections (STIs). He drinks alcohol socially but denies tobacco or illicit drug use.
+
+Physical Examination:
+Upon examination, John's vital signs were within normal limits. His genital examination revealed no rash, sores, or lesions. His urethral meatus was normal in appearance. His rectal examination was unremarkable.
+
+Differential Diagnosis:
+1. Urethritis: Inflammation of the urethra, which can be caused by various etiologies, including sexually transmitted infections.
+2. Urinary Tract Infection (UTI): Although more common in females, men can also develop UTIs, particularly if they have a structural or functional abnormality of the urinary tract.
+3. Prostatitis: Inflammation of the prostate gland, which can cause symptoms similar to those John is experiencing.
+4. Interstitial cystitis: A chronic bladder condition characterized by pelvic pain, urgency, and frequency.
+
+Diagnostic Studies:
+A urinalysis was performed, which showed pyuria (white blood cells in the urine) and bacteriuria (bacteria in the urine). A urethral swab was taken for gonorrhea and chlamydia testing.
+"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,8,"
+
+Patient: John Doe, a 28-year-old male, presents to the clinic with a chief complaint of burning urinary symptoms for the past week. He reports that he has noticed an increase in frequency and urgency of urination as well. He denies any suprapubic pain, hematuria, or nocturia.
+
+On further inquiry, John reveals that he has been sexually active with multiple partners over the past few months. He mentions that he has been using condoms but admits to inconsistent use. He denies any history of sexually transmitted infections (STIs) in the past.
+
+Physical examination reveals no abnormalities in the genital or urinary system. A urinalysis is ordered, which reveals pyuria and bacteriuria, but no bacteria are visible on microscopy, suggesting a possible non-bacterial urethritis.
+
+A urethral swab is taken for Chlamydia trachomatis and Neisseria gonorrhoeae testing. John is counseled about the risks of unprotected sex and the importance of consistent condom use. He is advised to abstain from sexual activity until the results of the tests are available.
+
+The results of the swab tests confirm the diagnosis of non-gonococcal urethritis, most likely due to Chlamydia trachomatis. John is prescribed azithromycin 1g PO once and doxycycline 100mg BID for 7 days, along with symptomatic treatment for pain and inflammation. He is also advised to inform his sexual partners about his diagnosis and encourage them to seek medical attention.
+
+John returns to the clinic after completing the antibiotic course. He reports significant improvement in his urinary symptoms and is grateful for the care and advice provided. He expresses his intention to practice safer sex in the future."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,9,"
+
+Title: A Case of Sexually Transmitted Urethritis: A Third-Year Clinical Encounter
+
+Patient Information:
+Name: John Doe
+Age: 26 years
+Gender: Male
+Occupation: Freelance Graphic Designer
+
+Presenting Complaints:
+John Doe, a 26-year-old male, presents to the clinic with a three-day history of burning micturition and increased frequency of urination. He also reports experiencing a sudden onset of urinary urgency, which has significantly impacted his quality of life. He denies any hematuria, dysuria after ejaculation, or flank pain. His sexual history is significant for multiple partners, with inconsistent use of condoms.
+
+Physical Examination:
+On examination, John's vital signs are within normal limits. His abdomen is soft, non-tender, and non-distended. Genital examination reveals a slightly erythematous urethral meatus with no discharge or lesions.
+
+Additional Findings:
+John reports no history of genitourinary symptoms, sexual dysfunction, or recent travel. He denies any history of STIs and does not have any significant past medical or surgical history. He is sexually active and admits to occasional alcohol consumption but denies drug use.
+
+Initial Workup:
+A urinalysis is performed, which reveals a leukocytosis (10-20 WBC/high power field) with no bacteria or nitrites noted. A urine culture is initiated for further evaluation. A urethral swab is taken for STI screening, including Neisseria gonorrhoeae and Chlamydia trachomatis.
+
+Diagnosis:
+John's urine culture grows no organisms, and his urethral swab tests positive for Chlamydia trachomatis. He is diagnosed with sexually transmitted urethritis due to Chlamydia trachomatis.
+
+Management:
+John is counseled about safe sex practices, the importance of consistent condom use, and the risks associated with multiple sexual partners. He is prescribed azithromycin 1 g orally as a single dose for Chlamydia trachomatis, along"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,10,"
+
+Patient: John Doe, a 28-year-old male, presents to the clinic with complaints of a burning sensation during urination, frequent urges to urinate, and strong urgency to urinate, often accompanied by passing small amounts of urine. He reports these symptoms have been present for the past week and have been worsening daily.
+
+John is single and sexually active. He reports having a new sexual partner two weeks ago. He describes the partner as a casual acquaintance and states that they had unprotected intercourse. John denies any other sexual partners and has no known history of sexually transmitted infections (STIs).
+
+Upon physical examination, John appears well and in no distress. His genital examination reveals no visible signs of infection or lesions. His rectal examination is unremarkable.
+
+John's urinalysis shows pyuria, leukocytosis, and nitrites. A urethral swab is taken and sent for Gram stain and culture. John is advised to abstain from sexual activity and given a prescription for a 7-day course of doxycycline to cover possible chlamydia and gonorrhea infections. He is also provided with information on safe sex practices and urged to inform his recent partner of his symptoms and to seek medical attention.
+
+John returns to the clinic one week later for a follow-up appointment. His symptoms have resolved, and his urinalysis results are negative for pyuria, leukocytosis, and nitrites. His urethral culture results reveal the presence of Neisseria gonorrhoeae, confirming the diagnosis of sexually transmitted urethritis. John is informed of his diagnosis and provided with a prescription for a single dose of ceftriaxone to treat the gonorrhea infection. He is also counseled on the importance of consistent condom use, regular STI screenings, and open communication with sexual partners."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,11,"
+
+Patient: Mr. Johnson, a 28-year-old male, presents to the clinic with a chief complaint of burning during urination (dysuria) and increased frequency and urgency of urination over the past week. He reports no associated symptoms such as fever, chills, or flank pain.
+
+History: Mr. Johnson is sexually active and reports having multiple partners in the past year. He uses condoms inconsistently. He denies any recent travel or exposure to animals. His medical history is significant for asthma and GERD, both well-controlled with medications. He is a non-smoker but drinks alcohol socially.
+
+Physical Exam: Vital signs within normal limits. Abdominal exam is unremarkable. On genital exam, the urethral meatus appears normal with no discharge observed. The testes are normal in size and consistency, and the scrotum is without masses or tenderness.
+
+Differential Diagnosis: Urinary tract infection, sexually transmitted urethritis (STU), interstitial cystitis, prostatitis, urethral stricture, and urethral diverticulum.
+
+Workup: Urinalysis shows pyuria and bacteriuria. A urethral swab is obtained for Gram stain and culture. The patient is started on antibiotics empirically for a urinary tract infection. However, the patient returns after a week with no improvement in symptoms and the urinalysis still shows pyuria. The urethral swab results return positive for Neisseria gonorrhoeae and Chlamydia trachomatis.
+
+Diagnosis: Mr. Johnson is diagnosed with sexually transmitted urethritis, specifically gonorrhea and chlamydia.
+
+Treatment: Mr. Johnson is started on ceftriaxone 250 mg IM once, and azithromycin 1 g PO as a single dose, for treatment of gonorrhea and chlamydia, respectively. He is counseled about the importance of safe sex, consistent condom use, and regular STI screenings. He is also advised to return to the clinic in a week for a follow-up urinalysis to ensure resolution of the infection."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,12,"
+
+Title: A Case of Sexually Transmitted Urethritis
+
+Patient Information:
+Age: 25
+Sex: Male
+Occupation: Bartender
+Presenting Complaints:
+
+1. Dysuria (painful urination) for the past 5 days
+2. Frequency (increased frequency of urination) for the past 7 days
+3. Urgency (sudden, compelling need to urinate) for the past 5 days
+4. Mild perineal discomfort
+5. Nocturia (excessive urination at night)
+
+Additional History:
+
+1. Sexually active, with multiple partners over the past month
+2. Uses condoms inconsistently
+3. Last sexual encounter was 5 days ago
+4. Denies any history of genital sores, rashes, or discharge
+5. No history of urethral catheterization, bladder or prostate surgery, or recent trauma to the genital area
+6. Denies any history of allergies or current medications
+7. Denies any history of tobacco, alcohol, or drug use
+
+Physical Examination:
+
+1. General Appearance: Well-groomed, alert, and in no acute distress
+2. Vital Signs: Blood pressure 120/80 mmHg, pulse 80 bpm, temperature 98.6°F (37°C), respiratory rate 16/min, oxygen saturation 98% on room air
+3. Genital Examination: No evidence of genital sores, rashes, or discharge
+4. Urologic Examination: Normal penis and scrotal examination; mild erythema on the urethral meatus; no evidence of urethral discharge or lesions
+5. Rectal Examination: Normal findings
+
+Differential Diagnosis:
+
+1. Sexually Transmitted Urethritis (STU)
+2. Non-STI Urethritis (e.g., Chlamydia trachomatis, Mycoplasma genitalium, Ureaplasma urealyticum)
+3. Prostatitis
+4. Urethral stricture
+5"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,13,"
+
+Title: A Case of Urethritis: Unveiling the Hidden Bacteria
+
+Patient Profile:
+Name: John D. Smith
+Age: 32
+Gender: Male
+Occupation: Graphic Designer
+
+Presenting Complaint:
+Mr. Smith, a 32-year-old graphic designer, presented to the clinic with a three-day history of a burning sensation during urination, frequent urination, and an urgent need to urinate. He reported no associated symptoms such as fever, chills, or genital discharge. He denied any history of sexually transmitted infections (STIs), but admitted to having unprotected sexual intercourse with a new partner two weeks prior.
+
+Past Medical History:
+Mr. Smith has no significant past medical history. He does not have any known allergies.
+
+Physical Examination:
+Upon examination, Mr. Smith appeared well. His vital signs were within normal limits. On genitourinary examination, there was no evidence of rash, lesion, or inflammation. However, on digital rectal examination, there was a trace amount of mucoid discharge.
+
+Differential Diagnosis:
+The differential diagnosis for Mr. Smith's symptoms includes:
+1. Urethritis (Nongonococcal and Gonococcal)
+2. Chlamydia trachomatis infection
+3. Trichomoniasis
+4. E. coli or other bacterial urinary tract infections
+5. Interstitial cystitis
+
+Laboratory Findings:
+A urinalysis revealed pyuria with a leukocyte count of 10-20 WBC/High Power Field (HPF) and no bacteria or nitrites. A urethral swab was collected for gonorrhea and chlamydia PCR.
+
+Treatment and Follow-up:
+Mr. Smith was diagnosed with gonococcal urethritis based on the positive PCR results for gonorrhea. He was prescribed a single-dose intramuscular injection of ceftriaxone (250mg) and azithromycin (1g orally) to treat both gonococcal and chlamydial infections,"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,14,"
+
+Title: A Case of Sexually Transmitted Urethritis
+
+Patient: John Doe, a 28-year-old Caucasian male, presents to the outpatient clinic with a chief complaint of a burning sensation during urination, increased urinary frequency, and an urge to urinate more often than usual, which began one week ago. He denies any associated abdominal pain, hematuria, or fever.
+
+History of Present Illness:
+
+* John reports that he has been sexually active with multiple partners over the past few months.
+* He notes that the symptoms began approximately one week after a new sexual encounter.
+* He has tried over-the-counter remedies for the symptoms without relief.
+* He denies any history of genital sores, rashes, or discharge.
+
+Past Medical History:
+
+* John has a history of asthma, well-controlled with inhaled corticosteroids.
+* He denies any history of kidney stones, diabetes, or other chronic medical conditions.
+
+Social History:
+
+* John is single and works as a bartender.
+* He reports moderate alcohol consumption and denies any history of illicit drug use.
+* He denies any recent travel or exposure to sick contacts.
+
+Physical Examination:
+
+* Vital signs within normal limits.
+* Genital examination reveals no rash, sores, or lesions.
+* Urethral examination reveals a small amount of clear discharge.
+* No inguinal adenopathy is noted.
+* No abdominal tenderness or costovertebral angle tenderness is found.
+
+Laboratory Findings:
+
+* Urinalysis shows a moderate number of white blood cells and a few bacteria.
+* Urine culture is pending.
+* Nucleic acid amplification testing (NAAT) for Neisseria gonorrhoeae and Chlamydia trachomatis is ordered and positive for C. trachomatis.
+
+Imaging:
+
+* No imaging is ordered at this time.
+
+Discussion:
+
+* The patient presents with symptoms consistent with urethritis, which includes dysuria, frequency, and urgency.
+* The history of multiple sexual partners, the onset"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,15,"
+
+Title: A Case of Sexually Transmitted Urethritis
+
+Patient: John Doe, a 28-year-old male, presented to the clinic with a chief complaint of burning sensation during urination (dysuria) and increased urinary frequency and urgency over the past week. He also reported a painless discharge from the penis.
+
+History: John is a sexually active heterosexual male. He reported multiple sexual partners over the past few months. He denied any history of STIs or sexually transmitted diseases (STDs). He has no significant past medical history and is not currently on any medications. He denied any history of recent travel, sick contacts, or drug abuse.
+
+Physical Examination: On examination, John appeared well. His genital examination revealed a slight erythema (redness) of the urethral meatus and a thin, clear discharge. There were no lesions, ulcers, or rashes observed. His abdomen was soft, non-tender, and non-distended. His rectal examination was unremarkable.
+
+Laboratory Investigations: A urinalysis revealed pyuria (presence of white blood cells in urine) and bacteriuria (presence of bacteria in urine). A urethral swab was taken and sent for Gram stain and culture.
+
+Diagnosis: Given the clinical presentation, multiple sexual partners, and laboratory findings, John was suspected to have an STD. The urethral swab results showed gram-negative diplococci, which are consistent with Neisseria gonorrhoeae, the causative agent of gonorrhea. John was diagnosed with sexually transmitted urethritis (STU), specifically gonococcal urethritis.
+
+Management: John was started on empirical antibiotic therapy with Ceftriaxone 250mg IM once, and Azithromycin 1g PO once, to cover both gonorrhea and chlamydia, as these two STIs often coexist. He was also given a prescription for pain relief and instructed to return for a follow-up visit in two weeks for a repeat urinalysis and culture to confirm treatment success.
+
+John was counseled about the importance of safe sex, partner"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,16,"
+
+Patient Information:
+Age: 25
+Gender: Male
+Sexual Orientation: Heterosexual
+Occupation: Bartender
+
+History of Present Illness:
+The patient presents to the clinic complaining of a burning sensation during urination, increased frequency and urgency of urination, and a small amount of pus in his urine for the past 3 days. He reports no associated symptoms such as fever, chills, or flank pain. He denies any history of trauma, previous urinary tract infections, or kidney stones.
+
+Social History:
+The patient is single and sexually active. He reports having unprotected sexual intercourse with a new partner 5 days ago. He denies any history of multiple sexual partners or sexually transmitted infections. He also reports occasional alcohol consumption.
+
+Physical Examination:
+On initial examination, the patient appears well. His vital signs are within normal limits. Upon abdominal examination, there is no costovertebral angle tenderness, rebound tenderness, or guarding. His genital examination reveals a normal-sized penis, with no visible rashes, lesions, or discharge. Upon further examination, there is mild erythema and edema of the urethral meatus.
+
+Laboratory Investigations:
+Urinalysis reveals pyuria and a positive leukocyte esterase test. A urethral swab is taken for a Gram stain and culture. A blood sample is also drawn to check for STD markers such as syphilis, HIV, and gonorrhea.
+
+Diagnosis:
+Based on the patient's history, physical examination findings, and laboratory results, the most likely diagnosis is sexually transmitted urethritis, most likely caused by Neisseria gonorrhoeae or Chlamydia trachomatis. The patient is counseled about safe sex practices, the importance of using barrier methods to prevent STDs, and the need to complete the full course of antibiotics to ensure complete eradication of the infection. The patient is also advised to inform his partner about the diagnosis and encourage them to seek medical attention. The patient is started on a course of antibiotics to treat the suspected urethritis. Follow-up appointments are scheduled to monitor the patient"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,17,"
+
+Patient: John Doe, a 29-year-old male, presents to the clinic complaining of a burning sensation during urination for the past week. He also reports an increased frequency and urgency to urinate. He denies any pain in the lower abdomen, back pain, or hematuria. His sexual history reveals multiple sexual partners in the past year, with the most recent encounter being a week ago. He is sexually active with both males and females. He denies any history of STIs, however, his partner from the most recent encounter reported a similar symptom.
+
+On physical examination, vital signs are within normal limits. Abdominal examination reveals no tenderness or masses. Genital examination reveals a mild erythema of the urethral meatus. No discharge or lesions are observed.
+
+Urinalysis reveals pyuria (≥10 WBC/high power field) and bacteriuria (≥10^5 CFU/mL). Urine culture identifies Neisseria gonorrhoeae and Chlamydia trachomatis.
+
+The patient is diagnosed with sexually transmitted urethritis, likely from his most recent sexual encounter. He is prescribed dual therapy for both gonorrhea and chlamydia (ceftriaxone and azithromycin). He is counseled about the importance of informing his sexual partners and the need for their treatment as well. He is also advised to abstain from sexual activity until treatment is completed and symptoms resolve."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,18,"
+
+Patient: John Doe, a 28-year-old male, presents to the clinic with a chief complaint of burning urination and increased frequency of urination over the past week. He reports that he has had these symptoms for about a week, and they have been worsening over time. He also mentions that he has occasional urgency to urinate, but he rarely experiences incontinence.
+
+When asked about other symptoms, John reports that he has noticed a slight discharge from his penis, which is thin, clear, and sticky. He denies any pain or abnormalities in his genital area. He also denies any fever, chills, or flu-like symptoms.
+
+John's medical history is significant for asthma, for which he takes an inhaled corticosteroid daily. He denies any other chronic medical conditions. He is sexually active with multiple partners and uses condoms inconsistently. He last had sex approximately 10 days ago.
+
+On physical examination, John's vital signs are normal. His genital examination reveals no abnormalities, but there is a small amount of clear, sticky discharge at the tip of his penis. His urethral meatus is intact and non-tender.
+
+John is advised to provide a urine sample for a urinalysis and a urine culture. A urethral swab is also obtained for Gram stain and culture. He is diagnosed with acute urethritis and is started on a course of doxycycline for suspected chlamydial urethritis. He is counseled on the importance of completing the full course of antibiotics and on safe sex practices. He is advised to return for follow-up in two weeks to discuss the results of his tests and reassess his symptoms."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,19,"
+
+Patient: John Doe, a 28-year-old male, presents to the clinic complaining of a burning sensation during urination, increased urinary frequency, and urgency that started three days ago. He reports no pain during intercourse or abnormal discharge, but he has noticed a slight reddening of the penis. He denies any history of sexually transmitted infections (STIs), but admits to having unprotected sex with a new partner last week. He reports no other significant medical history, and he takes no medications.
+
+On physical examination, the penis appears slightly erythematous, and there is no evidence of discharge. The rest of the examination is unremarkable. A urinalysis is performed and reveals pyuria (white blood cells) and bacteriuria (bacteria) with no evidence of a urinary tract infection.
+
+Given the patient's history of recent unprotected sex and symptoms, the clinician suspects a sexually transmitted urethritis. A urethral swab is taken for cultures, and the patient is advised to abstain from sexual activity until a diagnosis and appropriate treatment are established. The clinician also discusses the importance of informing sexual partners about the possible exposure to STIs.
+
+The patient is sent home with a prescription for doxycycline and is asked to return in a week for a follow-up appointment and to ensure treatment effectiveness. The clinician also encourages the patient to seek testing for HIV and other STIs, including chlamydia and gonorrhea, which are common in patients with urethritis. The patient is informed that, if necessary, a referral to a specialist can be made for further management."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,0,"
+
+Vignette:
+
+Mr. J, a 28-year-old patient, presents to the clinic with a three-day history of lower abdominal discomfort and dysuria. He reports a frequent need to urinate, often accompanied by a burning sensation, and increased urinary urgency. He has been sexually active with one partner for the past three months, and they have been using condoms consistently.
+
+On examination, his abdomen is soft and non-tender, with no rebound or guarding. His genital examination reveals a mild erythema and a few whitish discharges at the urethral meatus. His urinalysis shows a moderate leukocyte count (10-20 WBCs/high power field) and a trace amount of nitrites.
+
+Given the symptoms, sexual history, and physical findings, we consider sexually transmitted urethritis as a possible diagnosis. To confirm and determine the specific causative agent, we perform a urethral swab for nucleic acid amplification tests (NAATs) for Neisseria gonorrhoeae and Chlamydia trachomatis. We also advise Mr. J to inform his partner about his diagnosis and recommend they both seek medical attention.
+
+We discuss treatment options, including azithromycin for Chlamydia and ceftriaxone for gonorrhea, as well as the importance of completing the full prescribed course of antibiotics. We also provide education on safe sex practices and the importance of using condoms consistently and correctly to reduce the risk of sexually transmitted infections.
+
+Mr. J is relieved to have a diagnosis and agrees to the treatment plan. He agrees to notify his partner and arranges to follow up in two weeks to confirm resolution of symptoms and treatment completion."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,1,"
+
+Patient: John Doe
+Age: 28
+Gender: Not specified
+
+History of Presenting Illness:
+
+Mr. Doe, a 28-year-old patient, presents to the clinic with a chief complaint of a burning sensation while urinating and increased frequency of urination over the past week. He also reports experiencing urinary urgency and observing a thin, cloudy discharge from his urethra. The symptoms are more pronounced in the mornings and have been causing significant discomfort. He denies any history of similar symptoms, fever, chills, or flank pain.
+
+Past Medical History:
+
+Mr. Doe denies any significant past medical history. He is not currently on any medications.
+
+Social History:
+
+Mr. Doe reports being sexually active with multiple partners. He denies using condoms consistently. He denies a history of smoking, alcohol use, or illicit drug use.
+
+Family History:
+
+Mr. Doe reports no significant family history.
+
+Physical Examination:
+
+On physical examination, Mr. Doe appears comfortable and in no distress. The abdomen is soft and non-tender, with normal bowel sounds. Genital examination reveals a normal appearance of the penis and foreskin, with no lesions or swelling. Upon examination of the urethra, a slight redness and mild inflammation are noted.
+
+Additional Investigations:
+
+A urinalysis is ordered, which reveals pyuria (presence of pus cells in the urine) and leukocyturia (increased white blood cells in the urine), suggesting an inflammatory process. A urethral swab is also taken for Gram stain and culture.
+
+Diagnosis and Management:
+
+Given Mr. Doe's symptoms, sexual activity with multiple partners, and physical examination findings, a provisional diagnosis of sexually transmitted urethritis is made. The Gram stain and culture results are pending, but empiric treatment with azithromycin and ceftriaxone is initiated due to the high likelihood of Neisseria gonorrhoeae or Chlamydia trachomatis infection. Mr. Doe is also advised to abstain from sexual activity until treatment is complete"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,2,"
+
+Patient: John Doe, 35-year-old male
+
+Chief Complaint: Mr. Doe presents to the clinic with a chief complaint of burning urinary symptoms for the past week. The pain is localized to the urethral meatus and is most intense during urination. He also reports an increase in urinary frequency and intensity of urgency to void.
+
+History of Present Illness: Mr. Doe reports that the symptoms began one week ago and have been progressively worsening. He denies any associated fever, chills, nausea, or vomiting. He notes no abnormal discharge from the urethra or penile lesions. He has not sought any prior medical attention for this issue.
+
+Past Medical History: Mr. Doe's past medical history is unremarkable. He does not report any significant chronic illnesses, allergies, or hospitalizations. He is not currently on any medications.
+
+Social History: Mr. Doe is single and sexually active. He reports having multiple sexual partners over the past year. He denies any history of sexually transmitted infections (STIs) and has not been tested in the past. He admits to using condoms inconsistently with his partners. He denies any history of intravenous drug use, tobacco use, or alcohol abuse.
+
+Physical Examination: On physical examination, the patient appears well. His vital signs are within normal limits. A focused genitourinary examination reveals no evidence of genital ulcers, rashes, or lesions. There is no inguinal lymphadenopathy. The prostate is normal in size and consistency. Digital rectal examination is unremarkable.
+
+Additional Investigations: Given Mr. Doe's symptoms and history, a urinalysis is ordered, which reveals pyuria (>5 white blood cells per high-power field) and a positive leukocyte esterase test. A urethral swab is also obtained for Gram stain and culture, and a blood sample is taken for syphilis and HIV screening.
+
+Diagnosis: Based on the patient's symptoms, history of multiple sexual partners, and the results of the urinalysis and urethral culture, the provisional diagnosis is sexually transmitted urethritis. The specific"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,3,"
+
+Patient: [Name Not Given]
+Age: 25 years
+Gender: Not specified
+
+Chief Complaint:
+The patient presents to the clinic complaining of a burning sensation during urination for the past week, accompanied by an increased frequency and urgency to urinate. The patient also reports experiencing a discharge from the urethra that is cloudy and odorous. The patient denies any previous history of similar symptoms.
+
+History of Present Illness:
+The patient reports experiencing these symptoms for a week, initially attributing them to a urinary tract infection (UTI). However, over-the-counter medication provided temporary relief but did not resolve the symptoms. The patient denies any history of recent sexual activity, but upon further inquiry, they admit to having unprotected vaginal and oral sex with a new partner last week.
+
+Past Medical History:
+The patient has no significant past medical history.
+
+Social History:
+The patient is sexually active but does not use barrier contraceptives. They deny any history of sexually transmitted infections (STIs). They are a smoker, consuming approximately 10 cigarettes per day.
+
+Physical Examination:
+On examination, the patient appears comfortable, with normal vital signs. Genitourinary examination reveals no genital lesions, but a mucoid discharge is noted from the urethral meatus.
+
+Differential Diagnosis:
+1. Urinary tract infection (UTI)
+2. Reiter's syndrome
+3. Sexually transmitted urethritis (STU)
+4. Prostatitis
+5. Urethral stricture
+
+Diagnostic Tests:
+1. Urinalysis: Positive for leukocytes and nitrites. Urine culture pending.
+2. Urethral swab: Obtained for culture and Gram stain.
+
+Treatment:
+Given the patient's recent sexual activity and symptoms, the provisional diagnosis is sexually transmitted urethritis (STU). Antimicrobial therapy for Neisseria gonorrhoeae and Chlamydia trachomatis is initiated, along with symptomatic treatment for pain and discomfort. The patient is advised to abstain from sexual activity until symptoms resolve and to notify any recent"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,4,"
+
+Patient: [Name and relevant identifying information withheld for privacy]
+
+History of Presenting Illness:
+
+The patient is a 27-year-old individual who presents to the urgent care clinic with a three-day history of dysuria, increased urinary frequency, and urgency. They report no associated lower abdominal pain, nausea, or vomiting. The symptoms are not associated with changes in sexual activity, and there is no history of vaginal discharge, menstrual irregularities, or urinary retention. The patient denies any recent travel, sick contacts, or exposure to animals.
+
+Past Medical History:
+
+The patient has a past medical history significant for asthma, for which they are controlled on inhaled corticosteroids. They have no history of sexually transmitted infections (STIs) and no known allergies.
+
+Social History:
+
+The patient reports being sexually active with one partner for the past three years. They use barrier methods but report inconsistent use. They do not identify as bisexual, gay, or lesbian.
+
+Family History:
+
+The patient denies a family history of significant medical conditions.
+
+Physical Examination:
+
+Upon examination, the patient appears uncomfortable but otherwise well. The genitalia are unremarkable with no visible lesions, rashes, or discharge. The urethral meatus is not inflamed, and there is no penile discharge. The abdomen is soft, non-tender, and non-distended.
+
+Differential Diagnosis:
+
+The differential diagnosis for these symptoms includes lower urinary tract infections (UTIs), sexually transmitted urethritis, and prostatitis.
+
+Workup:
+
+A urinalysis is performed, which reveals pyuria and bacteriuria, but no significant bacterial growth is observed on culture. A urethral swab is taken for gonorrhea and chlamydia polymerase chain reaction (PCR) testing. The patient is also given a prescription for a 3-day course of trimethoprim-sulfamethoxazole to cover for a possible UTI while awaiting culture results.
+
+Follow-up:
+
+The patient returns two days later for results. The gonorr"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,5,"
+
+Patient: John Doe
+Age: 32 years old
+Gender: Male
+
+Chief Complaint: John Doe, a 32-year-old male, presents to the clinic complaining of a persistent burning sensation during urination, which has been present for the past week. He also reports increased frequency and urgency of urination, particularly at night. He denies any associated symptoms such as dysuria, hematuria, or flank pain. He does, however, mention experiencing a new sexual partner recently and reports inconsistent use of barrier contraceptives.
+
+Past Medical History: John Doe has a history of well-controlled asthma and occasional sinusitis. He is currently not on any regular medications.
+
+Social History: John is single and reports a sexually active lifestyle. He denies any history of same-sex relationships. He drinks alcohol socially but denies any history of drug abuse.
+
+Physical Examination: On physical examination, John appears comfortable; his vital signs are within normal limits. Genital examination reveals a mild erythema of the urethral meatus. No discharge is noted. Abdominal examination is unremarkable, and no costovertebral angle tenderness is appreciated.
+
+Laboratory Results: A urinalysis is performed, revealing pyuria (>5 WBCs/high power field) and bacteriuria. A urethral swab is sent for Gram stain and culture.
+
+Diagnosis: Based on the patient's history of recent sexual activity, frequency and urgency of urination, and the presence of pyuria and bacteriuria, a preliminary diagnosis of sexually transmitted urethritis is made. The specific causative organism cannot be determined until the results of the urethral culture and Gram stain are available.
+
+Management: John is started on a course of doxycycline, 100 mg twice daily for 7 days, for coverage of Chlamydia trachomatis and Neisseria gonorrhoeae, the two most common causes of male urethritis. He is advised to abstain from sexual activity until completion of treatment and until his symptoms resolve. He is also counseled on safe sex practices and the importance of consistent use of barrier contracept"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,6,"
+
+---
+
+**Case Presentation:**
+
+A 28-year-old patient presents to the clinic with a chief complaint of a burning sensation upon urination (dysuria) for the past week. The patient also reports an increase in urinary frequency and urgency. They deny any history of lower abdominal pain, hematuria, or nocturia.
+
+Upon further inquiry, the patient reveals that they recently engaged in unprotected sexual intercourse with a new partner. They report no history of similar symptoms, nor any known sexually transmitted infections (STIs).
+
+On physical exam, vital signs are within normal limits. Genital examination reveals erythema and tenderness in the urethral meatus. No discharge is observed.
+
+Laboratory analysis of a urine sample reveals leukocytes and nitrites, consistent with a urinary tract infection. However, the patient's symptoms persist despite a course of antibiotics targeting common urinary pathogens.
+
+Given the patient's history of recent sexual activity and persistent symptoms, further testing is warranted. A urethral swab is taken and sent for Gram stain and culture. The patient is also tested for common STIs, including Neisseria gonorrhoeae and Chlamydia trachomatis.
+
+The results reveal the presence of N. gonorrhoeae, confirming a diagnosis of gonococcal urethritis. The patient is started on appropriate antibiotic therapy and provided counseling on safe sex practices and the importance of partner notification.
+
+This case serves as an excellent example of how a seemingly straightforward urinary tract infection can potentially be a manifestation of a sexually transmitted infection. It underscores the importance of a thorough history and physical examination, as well as the need for appropriate diagnostic testing in such cases.
+
+---"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,7,"
+
+Title: A Case of Sexually Transmitted Urethritis
+
+Case Presentation:
+
+A 35-year-old individual presented to the primary care clinic complaining of a burning sensation during urination (dysuria) for the past week. The patient also reported an increase in urinary frequency and urgency. These symptoms were accompanied by a small amount of pus-like discharge from the penis, which was painful to the touch.
+
+The patient had no significant past medical history and was not currently taking any medications. They reported having unprotected sexual intercourse with a new partner four days prior to the onset of symptoms. The patient's sexual history was otherwise unremarkable.
+
+On physical examination, the genitalia appeared normal, but slight erythema was noted in the urethral meatus. A urinalysis was performed, which revealed pyuria (pus in the urine) and bacteria suggestive of a possible urinary tract infection. However, the urine culture results were pending.
+
+Given the patient's symptoms, recent sexual activity, and physical examination findings, the possibility of sexually transmitted urethritis (STU) was considered. The patient was counseled about the potential diagnoses and asked to provide a urethral swab for nucleic acid amplification testing (NAAT) to test for Neisseria gonorrhoeae and Chlamydia trachomatis, the most common causative agents of STU. The patient was also advised to abstain from sexual activity until completion of treatment and testing.
+
+The patient returned three days later with the results of the NAAT, which confirmed the presence of Chlamydia trachomatis. The patient was prescribed a 7-day course of azithromycin, which is effective against Chlamydia, along with appropriate sexual health counseling. The patient was also advised to inform their sexual partner about their diagnosis and encourage them to seek medical attention. The patient's follow-up appointment was scheduled to recheck the urine culture results and assess symptom resolution.
+
+This case emphasizes the importance of considering sexually transmitted infections in patients presenting with urinary symptoms, especially in those with recent sexual activity. Early diagnosis and treatment of STU are crucial to prevent complications and prevent further transmission."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,8,"
+
+Patient: John Doe, 27-year-old male
+
+Chief Complaint: John Doe, a 27-year-old male, presents to the clinic with a one-week history of dysuria, frequency, and urgency. He reports that the symptoms started abruptly and have been persistently worsening over the past few days. He denies any suprapubic or flank pain, hematuria, or fever.
+
+Additional History: Upon further inquiry, John Doe reveals that he has been sexually active with multiple partners over the past month. He mentions that he has recently engaged in unprotected sexual intercourse. He denies any history of genitourinary symptoms, STIs, or other significant medical issues. He does not report any changes in bowel habits or weight loss.
+
+Physical Examination: Upon physical examination, John Doe appears well-nourished and in no acute distress. Vital signs are within normal limits. Abdominal examination is unremarkable. Genital examination reveals a slightly erythematous urethra with a small amount of purulent discharge. No inguinal adenopathy is noted.
+
+Lab Results: A urinalysis reveals a moderate leukocyturia with bacteria and nitrites present. A urethral swab is collected for gonorrhea and chlamydia testing.
+
+Diagnosis: Given the patient's history of new-onset dysuria, frequency, and urgency, as well as the physical examination findings and laboratory results, the most likely diagnosis is sexually transmitted urethritis. This diagnosis is supported by the presence of bacteria and nitrites in the urine and the erythematous, purulent urethra.
+
+Management: The patient should be started on empiric therapy for both gonorrhea and chlamydia, such as ceftriaxone 250mg IM and azithromycin 1g PO. The patient should be counseled on safe sex practices, the importance of completing the full course of antibiotics, and the need for follow-up to ensure resolution of symptoms and to repeat testing for STIs. The patient should also be educated about the potential complications of untreated STIs, such as infer"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,9,"
+
+---
+
+Patient: Mr. A, a 28-year-old individual, presents to the clinic complaining of a burning sensation during urination, increased frequency, and urinary urgency that started 5 days ago. He reports no associated symptoms such as fever, chills, or flank pain. His sexual history is significant for multiple partners over the past few months.
+
+On physical examination, the patient appears comfortable. His abdomen is soft and non-tender, with normal bowel sounds. A digital rectal examination reveals no abnormalities. However, upon inspection of the urethral meatus, a small amount of purulent discharge is observed.
+
+Urinalysis reveals a positive leukocyte esterase result, with 5-10 white blood cells per high-power field on microscopic examination. The urine culture is pending. A urethral swab is collected for gonorrhea and chlamydia nucleic acid amplification tests.
+
+Given these findings, a diagnosis of sexually transmitted urethritis is suspected. The patient is advised to abstain from sexual activity until completion of treatment, and to notify sexual partners to seek evaluation and treatment.
+
+The patient is prescribed a regimen of ceftriaxone for gonococcal urethritis and azithromycin for chlamydial urethritis, along with symptomatic relief for the dysuria. A follow-up appointment is scheduled to review treatment response and ensure the patient's concerns have been addressed."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,10,"
+
+Patient: John Doe, 28-year-old male
+
+Chief Complaint: John Doe, a 28-year-old man, presents to the clinic with a three-day history of a burning sensation upon urination, increased urinary frequency, and a strong urge to urinate. He also reports a small amount of blood in his urine and the presence of a white discharge from his penis. He denies any fever, chills, or abdominal pain.
+
+History of Present Illness (HPI): John Doe describes the onset of his symptoms as sudden, with no known precipitating events. He states that he has been sexually active with multiple partners over the past month, and he does not use condoms consistently. He has not noticed any rashes, lesions, or sores on his genital area. He states that he has not experienced any similar symptoms in the past.
+
+Review of Systems (ROS): John Doe denies any symptoms related to the respiratory, cardiovascular, gastrointestinal, neurologic, or musculoskeletal systems. He also denies any symptoms related to the eyes, ears, nose, throat, or mouth.
+
+Past Medical History (PMH): John Doe has no significant past medical history. He denies any allergies to medications.
+
+Medications: John Doe is not currently taking any prescription medications.
+
+Social History (SH): John Doe is single and works as a bartender. He denies any history of tobacco, alcohol, or illicit drug use. He reports occasional marijuana use.
+
+Family History (FH): John Doe denies any significant family history.
+
+Physical Examination (PE): Upon examination, John Doe appears well-nourished and in no acute distress. His vital signs are within normal limits. His genital examination reveals a normal appearing penis and foreskin, with no lesions, rashes, or sores. Upon inspection of the urethral meatus, a small amount of mucoid discharge is observed. No tenderness is noted upon palpation of the penis or scrotum.
+
+Diagnostic Tests: A urinalysis is ordered, which reveals pyuria (white blood cells) and nitrites. A urethral swab is also ordered"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,11,"
+
+Patient: Mr. Johnson, a 28-year-old male
+
+History of Presenting Illness:
+
+Mr. Johnson presents to the clinic complaining of a burning sensation and discomfort upon urination for the past five days. He notes an increased frequency and urgency of urination and observes a slight discharge from the urethra. He denies any associated fever, flank pain, or lower abdominal discomfort. He also denies any recent sexual encounters or new sexual partners.
+
+Past Medical History:
+
+Mr. Johnson has a history of chronic sinusitis and occasional headaches. He has no history of sexually transmitted infections (STIs) or urological issues.
+
+Social History:
+
+He is single and lives alone. He drinks alcohol socially but denies smoking or illicit drug use. He works in an office setting and has no recent travel history.
+
+Physical Examination:
+
+On examination, his vital signs are within normal limits. A genitourinary examination reveals a normal male genitalia. A urethral discharge is observed upon expression. The rest of the examination is unremarkable.
+
+Investigations:
+
+A urinalysis reveals pyuria (3-5 white blood cells per high-power field) and bacteriuria. A Gram stain of the urethral discharge shows numerous gram-negative diplococci. A urethral swab is taken for culture.
+
+Discussion:
+
+Given the patient's symptoms, physical examination findings, and urinalysis results, the working diagnosis is urethritis. The presence of gram-negative diplococci on the Gram stain suggests Neisseria gonorrhoeae or Chlamydia trachomatis. The urethral swab will be cultured to confirm the diagnosis and determine the appropriate antibiotic therapy.
+
+The patient is educated about the possible causes of his symptoms, the importance of partner notification, and the importance of safe sexual practices to prevent future infections. He is prescribed antibiotics appropriate for gonococcal and chlamydial urethritis. A follow-up appointment is scheduled to reevaluate his symptoms and ensure appropriate treatment response.
+
+The patient is also advised to return for a repeat urinal"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,12,"
+
+Title: A Case of Sexually Transmitted Urethritis
+
+Patient History:
+
+A 25-year-old individual presents to the urgent care clinic with complaints of dysuria, frequency, and urgency of urination for the past week. They report that these symptoms are particularly bothersome during sexual intercourse, causing discomfort and pain. The patient denies any history of genital sores, rashes, or discharge.
+
+Physical Examination:
+
+On examination, the patient appears comfortable and in no distress. The genitalia are normal in appearance, with no signs of inflammation, lesions, or discharge. The urethral meatus is slightly erythematous. Upon digital rectal examination, no abnormalities are noted.
+
+Laboratory Investigations:
+
+A urinalysis is ordered, which reveals pyuria with no bacteria seen on microscopic examination, suggesting a non-infectious cause for the symptoms. A urethral swab is sent for Gonorrhea and Chlamydia nucleic acid amplification tests (NAAT). The patient is also tested for HIV, syphilis, and herpes simplex virus (HSV), as these are common sexually transmitted infections (STIs) that can cause urethritis.
+
+Diagnosis and Management:
+
+The patient's symptoms, the absence of bacteria in the urine, and the erythema of the urethral meatus suggest a diagnosis of sexually transmitted urethritis. The patient is counseled about the importance of safe sex and partner notification. They are advised to abstain from sexual activity until treatment is completed.
+
+The patient is started on dual therapy for Chlamydia trachomatis and Neisseria gonorrhoeae, which are the most common causes of STU. The regimen consists of azithromycin 1g orally as a single dose and ceftriaxone 250mg IM once for gonococcal infection. They are also prescribed analgesics for pain and symptomatic relief.
+
+Follow-up:
+
+The patient is scheduled for a follow-up visit in two weeks to assess the resolution of symptoms and to ensure adherence to the prescribed treatment regimen. The"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,13,"
+
+Title: A Case of Urethritis: An Unusual Presentation
+
+Patient History:
+
+A 27-year-old individual presented to the clinic complaining of a burning sensation during urination, increased frequency, and urgency for the past week. The symptoms had started suddenly and had worsened over time. The patient also reported a single instance of unprotected sexual intercourse with a new partner approximately two weeks prior to the onset of symptoms.
+
+Physical Examination:
+
+On examination, the patient appeared uncomfortable but was hemodynamically stable. The genital examination revealed a mild erythema on the urethral meatus, with no evidence of discharge, lesions, or rash. The rest of the physical examination was unremarkable.
+
+Laboratory Investigations:
+
+A urinalysis revealed pyuria (10-20 white blood cells per high power field) and a positive leukocyte esterase test. A urethral swab was taken for culture and Gram stain, which showed numerous polymorphonuclear leukocytes but no organisms.
+
+Diagnostic Imaging:
+
+A pelvic ultrasound was performed to exclude other potential causes of the patient's symptoms, such as a urinary tract infection or a urethral stricture. The ultrasound was unremarkable.
+
+Differential Diagnosis:
+
+Given the patient's history of recent sexual activity and the presence of pyuria, the differential diagnosis at this point included sexually transmitted urethritis (STU), non-gonococcal urethritis (NGU), and a urinary tract infection (UTI).
+
+Management:
+
+The patient was started on a course of antibiotics, specifically doxycycline, to cover both Chlamydia trachomatis and Neisseria gonorrhoeae, the most common causes of STU and NGU. The patient was also prescribed oral analgesics for symptomatic relief.
+
+Follow-up:
+
+The patient returned to the clinic after one week, reporting significant improvement in their symptoms. A repeat urinalysis at this time showed resolution of pyuria, confirming the diagnosis of STU. The patient was educated about safe sexual practices and the importance of"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,14,"
+
+Title: A Case of Sexually Transmitted Urethritis
+
+Patient History:
+
+A 25-year-old individual presented to the outpatient clinic with complaints of dysuria, a burning sensation during urination, for the past week. They also reported increased urinary frequency and urgency, worsening over the same period. The patient denied any history of lower abdominal pain, hematuria, or fevers. They reported a change in sexual behavior within the past month, engaging in multiple new sexual partners without using barrier protection.
+
+Physical Examination:
+
+On examination, the patient appeared comfortable and in no distress. Vital signs were within normal limits. On genital examination, there was no visible genital lesions or rashes. The urethral meatus showed no signs of inflammation or discharge. On digital rectal examination, no abnormalities were noted.
+
+Laboratory Investigations:
+
+A urinalysis was performed, which demonstrated an increased number of white blood cells (WBCs, >10 WBCs per high-power field), suggesting a urinary tract infection. A urethral swab was also obtained for Gram stain, culture, and nucleic acid amplification tests (NAATs) for Neisseria gonorrhoeae and Chlamydia trachomatis.
+
+Diagnosis and Management:
+
+The patient was diagnosed with sexually transmitted urethritis, most likely due to Chlamydia trachomatis or Neisseria gonorrhoeae based on the symptoms and risk factors. The patient was started on a 7-day course of azithromycin (1 g PO single dose) for Chlamydia trachomatis and ceftriaxone (250 mg IM single dose) for Neisseria gonorrhoeae. The patient was educated about the importance of safe sex practices, partner notification, and follow-up. A repeat urinalysis was scheduled in 1-2 weeks to assess treatment response. The patient was also advised to abstain from sexual activity until symptoms resolved and treatment was completed."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,15,"
+
+Title: A Case of Sexually Transmitted Urethritis
+
+History of Present Illness:
+
+A 28-year-old individual presents to the clinic with a complaint of a burning sensation during urination (dysuria) that started three days ago. The patient reports increased urinary frequency and urgency, especially in the evenings. They also mention experiencing lower abdominal pain on occasion. There is no associated hematuria, pyuria, or dyspareunia.
+
+The patient denies any recent travel, sick contacts, or exposure to animals. They do recall having unprotected sexual intercourse with a new partner two weeks ago. They report no history of genital sores, rashes, or discharge. The patient has had similar symptoms twice before, but they resolved on their own within a week without any treatment.
+
+Past Medical History:
+
+The patient has a history of chronic sinusitis and mild asthma, both well-controlled with medications. They do not have any history of sexually transmitted infections (STIs), urinary tract infections (UTIs), or kidney stones.
+
+Social History:
+
+The patient is single and lives alone. They consume alcohol occasionally and deny any history of drug use. They are sexually active and use condoms inconsistently.
+
+Physical Examination:
+
+On initial examination, the patient appears comfortable. Vital signs are within normal limits. The genital examination reveals no visible lesions or discharge. No inguinal lymphadenopathy is noted. The abdomen is soft, non-tender, and non-distended.
+
+Laboratory Investigations:
+
+Urinalysis shows pyuria and a positive leukocyte esterase test. A urine culture is ordered, along with blood tests for routine complete blood count (CBC), basic metabolic profile (BMP), and syphilis serology. A urethral swab is taken for gonorrhea and chlamydia nucleic acid amplification tests (NAATs).
+
+Treatment and Follow-up:
+
+Based on the patient's history and physical examination findings, the provisional diagnosis is sexually transmitted urethritis, most likely caused by Neisseria gonorrhoeae or Ch"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,16,"
+
+Patient: A 28-year-old individual presents to the urgent care clinic with a chief complaint of pelvic discomfort and a persistent urge to urinate. The patient reports that they have been experiencing these symptoms for the past week, with no alleviation despite multiple attempts to self-treat with over-the-counter pain medications and increased hydration.
+
+Upon further inquiry, the patient mentions that they have recently engaged in sexual activity with a new partner, noting that no protection was used. They also mention that their partner reported similar symptoms after their last encounter.
+
+On physical examination, the patient appears comfortable and in no distress. Genital examination reveals no visible abnormalities, and a digital rectal examination is unremarkable. No inguinal lymphadenopathy is noted.
+
+A urinalysis is performed, which reveals pyuria (>5 WBC/high-power field) and bacteriuria (>10^5 CFU/mL). A urethral swab is taken for culture, and the patient is prescribed a broad-spectrum antibiotic to cover common sexually transmitted urethritis pathogens (e.g., Neisseria gonorrhoeae and Chlamydia trachomatis) while awaiting culture results.
+
+The patient is educated about the importance of partner notification, safe sex practices, and follow-up to confirm resolution of symptoms and to ensure that their partner is also treated if needed. The patient's follow-up appointment is scheduled within one week to re-evaluate symptoms and confirm resolution of the infection.
+
+In this vignette, the patient's symptoms and recent sexual history suggest the possibility of sexually transmitted urethritis. The physical examination findings are unremarkable, but the urinalysis reveals pyuria and bacteriuria, which are indicative of an underlying infection. A urethral swab is taken for culture to identify the causative organism, and the patient is started on broad-spectrum antibiotics to cover common sexually transmitted urethritis pathogens.
+
+It is essential to educate the patient about the importance of partner notification, safe sex practices, and follow-up to confirm resolution of symptoms and ensure that their partner is treated if needed. This approach helps prevent the spread of"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,17,"
+
+Patient: John Doe
+Age: 25
+Gender: Male
+
+Chief Complaint: John Doe, a 25-year-old male, presents to the clinic complaining of a burning sensation while urinating for the past two weeks. He also mentions frequent urges to urinate and an urgent need to void. He denies any difficulty initiating the urine stream or any blood in the urine. He has had a decreased sex drive over the past month but attributes this to stress.
+
+On Physical Examination: During the physical examination, John's abdomen is soft and non-tender with no masses or distension. His genital examination reveals a slightly red and inflamed urethral meatus with no discharge observed. His prostate is normal in size and consistency.
+
+Past Medical History: John has a history of asthma, for which he takes an inhaled corticosteroid. He denies any other significant medical history.
+
+Social History: John is sexually active with multiple partners. He uses condoms inconsistently and has not had a sexual health checkup in over a year. He denies any history of sexually transmitted infections (STIs) but reports recent unprotected sexual encounters.
+
+Relevant Laboratory Findings: Urinalysis shows pyuria (white blood cells in the urine) and bacteriuria (bacteria in the urine), but no evidence of a urinary tract infection (UTI). A urethral swab for culture reveals a large number of urethritis-causing bacteria, consistent with non-gonococcal urethritis (NGU).
+
+Treatment: John is advised to abstain from sexual activity until completion of treatment. He is prescribed a course of doxycycline, an antibiotic effective against many of the bacteria causing NGU, along with metronidazole to cover any possible anaerobic or atypical bacteria. He is also instructed to return for follow-up in two weeks to ensure the resolution of his symptoms.
+
+In addition to treating his urethritis, John is counseled about the importance of regular sexual health checkups, consistent use of condoms, and open communication with partners about sexual health. He is provided with resources for"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,18,"
+
+Patient: John Doe
+Age: 28 years
+Gender: Not specified
+
+History of Presenting Illness:
+
+John Doe, a 28-year-old individual, presented to the clinic with a chief complaint of a burning sensation during urination, frequency, and urgency to void. The symptoms started approximately one week ago and have since persisted without significant improvement. He reported no associated symptoms such as fever, chills, nausea, or vomiting, but he did mention some discomfort in the perineal region.
+
+John's sexual history was elicited, and he admitted to having unprotected sexual intercourse with a new partner two weeks prior to the onset of symptoms. He denied any history of sexually transmitted infections (STIs) and reported no other partners during this period.
+
+Physical Examination:
+
+Upon physical examination, John's vital signs were within normal limits. His genitalia appeared normal with no signs of inflammation or lesions. A urinalysis was performed, which showed mild pyuria (10-20 WBC/HPF) and no evidence of bacteriuria or fungal infection. A urethral swab was obtained for culture and Gram stain.
+
+Initial Workup and Diagnosis:
+
+Given the history of recent unprotected sexual activity and the presenting symptoms, John was suspected of having sexually transmitted urethritis. The urethral swab culture results later confirmed the presence of Neisseria gonorrhoeae. John was diagnosed with gonococcal urethritis.
+
+Discussion:
+
+Gonococcal urethritis is a common STI caused by the bacterium Neisseria gonorrhoeae. It primarily affects the urethra but can also affect the cervix, rectum, and pharynx. Men are more likely to experience symptoms compared to women, who often have asymptomatic infections. The primary symptoms include dysuria, frequency, and urgency. Other symptoms may include discharge from the penis, testicular pain, and perineal discomfort.
+
+Treatment for gonococcal urethritis involves antibiotic therapy. The current recommended treatment regimen includes intramuscular ceftriax"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,19,"
+
+Patient: [Name not provided]
+Age: 25 years
+Gender: Not specified
+
+Chief Complaint: Persistent urinary symptoms
+
+History of Present Illness:
+The patient presents to the clinic, reporting a three-week history of dysuria, increased urinary frequency, and urgency. The symptoms are most pronounced in the morning and after physical exertion. The patient also mentions a slight penile discharge, which is clear in appearance and has been progressive in severity. The patient denies any associated lower abdominal pain, fever, or chills.
+
+Past Medical History:
+The patient denies any significant past medical history.
+
+Social History:
+The patient admits to being sexually active with multiple partners over the past month. The patient uses condoms inconsistently.
+
+Physical Examination:
+General examination reveals no abnormalities. On genitourinary examination, the penis appears normal with no visible lesions, rashes, or swelling. No inguinal adenopathy is noted. The urethral meatus appears normal.
+
+Differential Diagnosis:
+1. Sexually Transmitted Urethritis (STU): Chlamydia trachomatis, Neisseria gonorrhoeae
+2. Cystitis
+3. Prostatitis
+4. Urethral stricture
+5. Urethral diverticulum
+6. Reiter's syndrome
+
+Diagnostic Tests:
+Urinalysis: Shows pyuria and bacteriuria. No nitrites or leukocyte esterase detected.
+Urine culture: Grows no significant bacterial growth.
+Urethral Culture/NAAT: Positive for Chlamydia trachomatis. No growth for Neisseria gonorrhoeae.
+
+Impression:
+Sexually Transmitted Urethritis (STU) due to Chlamydia trachomatis.
+
+Management:
+1. Prescribe a 7-10 day course of Azithromycin 1g PO stat, followed by Doxycycline 100mg BID for 7 days
+2. Inform the patient about the importance of completion of the full course of antibiotics"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,0,"
+
+Clinical Vignette: Unraveling the Mystery
+
+Patient: Mr. Johnson, a 28-year-old African American male, presents to the clinic with a chief complaint of burning during urination (dysuria) and increased frequency and urgency of urination for the past week. He reports no associated symptoms such as fever, chills, or flank pain. His medical history is unremarkable, with no known allergies or chronic illnesses. Mr. Johnson is single, lives alone, and works as a delivery driver.
+
+Socio-cultural background: Mr. Johnson identifies as gay and is part of the LGBTQ+ community. He grew up in a lower-income neighborhood in a single-parent household. He has a college degree and is financially stable. He is open about his sexual orientation with his family and friends but lives in a city with a thriving LGBTQ+ community.
+
+Physical Examination: On examination, Mr. Johnson appears well-groomed and is in no acute distress. His vital signs are within normal limits. A genital examination reveals no abnormalities. A urinalysis is ordered, which reveals pyuria (white blood cells in the urine) and bacteriuria (bacteria in the urine). A urethral swab is taken for culture.
+
+Discussion: This vignette presents a common scenario in primary care: a young adult male presenting with symptoms suggestive of a urinary tract infection (UTI). However, as the patient is sexually active and part of the LGBTQ+ community, we must consider the possibility of sexually transmitted urethritis (STU), such as gonorrhea or chlamydia, as causes. These infections are particularly relevant in this patient population, given their higher prevalence among MSM (men who have sex with men).
+
+The diagnostic approach should include a careful history of sexual behaviors, sexual partners, and condom use, as well as a physical examination of the genitalia. A urethral swab for culture is essential for definitive diagnosis. Treatment should be initiated promptly if STU is suspected, as these infections can lead to complications such as epididymitis, prostatitis, or infertility if left untreated.
+
+This case highlights the importance of understanding the"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,1,"
+
+Vignette:
+
+Title: A Case of Sexually Transmitted Urethritis in a Diverse Urban Population
+
+Patient: Mr. Johnson, a 28-year-old Hispanic man, presents to the clinic with a three-day history of burning urinary symptoms, increased frequency, and urgency. He reports no associated fever, chills, or abdominal pain. He is sexually active and has had a new sexual partner in the past month.
+
+Social History:
+
+Mr. Johnson is a single father of two children, living in a densely populated urban area. He works as a construction worker, often working long hours. He states that he has not had health insurance until recently. He enjoys playing soccer with friends on weekends and socializing at local community events.
+
+Physical Examination:
+
+Upon examination, his vital signs are within normal limits. The genital examination reveals a mildly inflamed urethral meatus without discharge. No penile lesions are observed. The rest of the physical examination is unremarkable.
+
+Differential Diagnosis:
+
+1. Sexually Transmitted Urethritis (STU) - Neisseria gonorrhoeae, Chlamydia trachomatis, Mycoplasma genitalium, or Trichomonas vaginalis
+2. Urinary Tract Infection (UTI) - Escherichia coli, Staphylococcus saprophyticus, or Klebsiella pneumoniae
+3. Prostatitis - Chronic bacterial prostatitis, Acute bacterial prostatitis, or Non-bacterial prostatitis/prostatodynia
+4. Reiter's Syndrome
+5. Balanitis Xerotica Obliterans
+
+Workup:
+
+Given the patient's history, a urine culture, nucleic acid amplification test (NAAT) for Neisseria gonorrhoeae and Chlamydia trachomatis, and wet mount for Trichomonas vaginalis are ordered. A urinalysis is also performed to assess for pyuria and bacteriuria. The patient is also encouraged to be tested for HIV and syphilis.
+
+Discussion:
+
+Mr."
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,2,"
+
+Title: A Journey Towards Understanding: A Case of Sexually Transmitted Urethritis in a Young Adult
+
+Patient Profile:
+Name: Jamal
+Age: 24
+Gender: Male
+Ethnicity: African American
+Sexual Orientation: Heterosexual
+Occupation: Construction Worker
+Relationship Status: Single
+
+Background:
+Jamal is a 24-year-old African American male who presents to the primary care clinic with a chief complaint of burning sensations during urination, increased urinary frequency, and an urgency to void. He reports these symptoms began approximately one week ago and have been gradually worsening in severity.
+
+History of Present Illness:
+Upon further questioning, Jamal admits to having had unprotected sexual intercourse with a new partner two weeks ago. He denies any lower abdominal pain, flank pain, fever, chills, or discharge. He also denies any recent travel, sick contacts, or use of new medications or supplements.
+
+Past Medical History:
+Jamal has no significant past medical history. He does, however, admit to a history of tobacco use and occasional alcohol consumption.
+
+Social History:
+Jamal was born and raised in a low-income, urban neighborhood. He is the eldest of five siblings and is the primary breadwinner for his family. He expresses concerns about the financial burden of medical appointments and prescriptions, as he does not have health insurance.
+
+Physical Examination:
+On physical examination, Jamal appears in no distress. His vital signs are within normal limits. On genital examination, his urethral meatus is mildly erythematous, but no discharge is observed. The rest of the examination is unremarkable.
+
+Laboratory Investigations:
+A urinalysis is performed and reveals a significant number of white blood cells, suggesting a urinary tract infection. A urethral swab is taken and sent for Gram stain and culture. Given the patient's history of recent unprotected sexual activity, a nucleic acid amplification test (NAAT) for Neisseria gonorrhoeae and Chlamydia trachomatis is also ordered.
+
+Diagnosis and Management:
+The lab results confirm the presence"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,3,"
+
+Title: A Culturally Sensitive Approach to Sexually Transmitted Urethritis: A Case Study
+
+Patient Profile:
+Name: Jamal Abdul-Kareem
+Age: 28
+Gender: Male
+Race/Ethnicity: African American
+Sexual Orientation: Heterosexual
+Religion: Islam
+Language: English
+Education Level: Some College
+Occupation: Construction Worker
+
+Presenting Complaint:
+Jamal, a 28-year-old African American male, presents to the urgent care clinic with a chief complaint of burning during urination for the past five days, as well as increased urinary frequency and urgency. He denies any hematuria, dysuria, or suprapubic pain. He reports no history of recent sexual encounters, but admits to having multiple sexual partners in the past six months.
+
+Social History:
+Jamal is a single father of two children (ages 5 and 7) and lives in a predominantly African American neighborhood in a mid-sized city. He was raised by his mother and has a close-knit extended family. He attends mosque regularly and follows Islamic dietary practices. He works as a construction worker and enjoys playing basketball in his free time.
+
+Physical Examination:
+On physical examination, Jamal appears well-nourished and is in no acute distress. His genital examination reveals no abnormalities, but urethral discharge is visible upon gentle pressure. No inguinal adenopathy is noted.
+
+Laboratory Investigations:
+Urinalysis shows pyuria with 10-15 white blood cells per high-power field. A Gram stain shows numerous gram-variable diplococcus. A urethral swab is sent for gonorrhea and chlamydia PCR.
+
+Diagnosis:
+Based on the patient's symptoms, physical examination findings, and laboratory results, a tentative diagnosis of sexually transmitted urethritis is made. The specific etiology (gonococcal or chlamydial) will be determined by the results of the urethral swab.
+
+Counseling and Management:
+As a culturally competent"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,4,"
+
+Title: A Mosaic of Symptoms: A Journey to Understanding Sexually Transmitted Urethritis
+
+Background:
+As a third-year medical student on your gynecology rotation, you find yourself in the exam room of Dr. Martinez, a compassionate and culturally competent attending physician. Dr. Martinez has a reputation for being attentive to patients' concerns and respectful of their diverse backgrounds. Today's patient is a 29-year-old, gender non-binary, biracial (African American and Korean) individual who identifies as queer and uses they/them pronouns.
+
+Clinical Vignette:
+You enter the exam room to find your patient sitting nervously, a sense of discomfort evident in their body language. They look up at you, their eyes filled with apprehension. After introducing yourself and confirming their preferred pronouns, you begin the interview.
+
+You: Good afternoon! I'm [Your Name], one of the medical students here today. How can I assist Dr. Martinez with your care today?
+
+Patient: Hi there. I've been having some issues with urination recently. It's been really painful, especially when I go. And I feel like I need to go a lot more often than usual. I've also noticed some discharge, which I've never had before.
+
+You: I'm really sorry to hear that you're experiencing these symptoms. Have you noticed any other concerning symptoms since they started?
+
+Patient: Well, I've also had these itchy bumps on my genital area. I've tried treating them with over-the-counter creams, but they haven't gone away. I've been too embarrassed to talk about it with anyone, so I've just been hoping they would go away on their own.
+
+You: I completely understand your concerns and I appreciate your honesty. These symptoms could indicate a number of conditions, but one possibility is sexually transmitted urethritis (STU). Let me explain a bit about it.
+
+You explain the causes, symptoms, and diagnostic methods for STU, emphasizing the importance of open communication about sexual health and safe practices. You also address any questions and concerns the patient may have, providing"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,5,"
+
+Title: A Diverse Urban Landscape: Unveiling Urethritis in a Young Adult
+
+Background: The bustling city of San Francisco, California, known for its vibrant cultural diversity, is home to a 25-year-old patient, Mr. Lopez, a third-generation Mexican American, who presents to the clinic with complaints of burning on urination (dysuria), increased urinary frequency, and urgency. Mr. Lopez is single, sexually active, and works as a freelance graphic designer, with a flexible schedule that allows him to attend the clinic during regular business hours.
+
+History of Present Illness: Mr. Lopez reports that these urinary symptoms have persisted for the past week, despite his attempts to treat them with over-the-counter remedies. He denies any associated fever, chills, or lower back pain. His sexual activity is with a monogamous partner, but he discloses a recent brief encounter with a new partner approximately two weeks ago. He describes this encounter as protected but admits that the protection may have been compromised during the enthusiasm of the moment.
+
+Past Medical History: Mr. Lopez is generally healthy, with no significant past medical history. He is up to date on routine vaccinations and has no known allergies.
+
+Social History: Mr. Lopez is a native San Franciscan, born and raised. He identifies as gay and is open about his sexual orientation within his social circle. He enjoys spending time with friends, attending local art exhibitions, and exploring the city's diverse culinary scene. He does not smoke or consume alcohol excessively, and he enjoys running in Golden Gate Park as a form of exercise.
+
+Family History: Mr. Lopez's family history is unremarkable for any relevant genetic disorders or sexually transmitted infections.
+
+Physical Examination: On physical examination, Mr. Lopez appears well-nourished and comfortable. His vital signs are within normal limits. Upon abdominal and genitourinary examinations, no abnormalities are noted. His external genitalia is male, without any signs of trauma or lesions.
+
+Differential Diagnosis: Given Mr. Lopez's symptoms and sexual history, the differential diagnosis includes sexually transmitted urethritis,"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,6,"
+
+Title: A Tale of Two Cultures: Navigating Urethritis in a Multicultural Landscape
+
+Patient: Juan Carlos Gonzalez, a 28-year-old male of Mexican heritage, presents to the clinic on a Tuesday morning with complaints of a burning sensation while urinating, increased urgency, and frequent urination over the past week. He mentions that he's also noticed a slight discharge from his penis. These symptoms have been troubling him, but he's hesitated to seek medical attention due to social stigmas associated with these issues in his community.
+
+History: Juan Carlos is a single, childless, bilingual (English/Spanish) man who works as a farm laborer. He lives with his older brother and nephew in a small apartment in a primarily Hispanic neighborhood. He denies any history of sexually transmitted infections (STIs), however, he admits to two new sexual partners over the past month. He practices safe sex but mentions that one partner was resistant to using condoms, and he gave in to avoid arguments. He denies any genital sores, rashes, or lesions. He reports no history of urinary tract infections, kidney stones, or prostate problems. Juan Carlos is a non-smoker and a social drinker. His family history is significant for diabetes mellitus in his father and hypertension in his mother.
+
+Examination: On physical examination, Juan Carlos appears comfortable but somewhat embarrassed. His vital signs are within normal limits. His genital examination shows a normal-appearing penis with mild erythema on the urethral meatus. A urethral swab is obtained for Gram stain and culture.
+
+Discussion: In the United States, STIs are a significant health concern, disproportionately affecting racial and ethnic minorities. Urethritis, an inflammation of the urethra, is often a manifestation of STIs such as gonorrhea and chlamydia. In Juan Carlos' case, his symptoms, recent sexual history, and physical examination findings are consistent with sexually transmitted urethritis.
+
+We should approach Juan Carlos with empathy and cultural sensitivity, acknowledging the potential social stigma associated with his symptoms in his community. It is crucial to ensure that he"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,7,"
+
+Title: A Tale of Two Cultures: Navigating Sexual Health and Urethritis in a Diverse Population
+
+Background: The United States is a melting pot of diverse cultures, each with unique health beliefs, practices, and communication styles. This case study aims to illustrate the importance of cultural competence in managing a common sexually transmitted infection (STI), urethritis, in a diverse patient population.
+
+Patient Profile:
+Name: Mr. Johnson (pseudonym)
+Age: 28
+Gender: Male
+Race/Ethnicity: African American
+Sexual Orientation: Heterosexual
+Religion: Christian
+Occupation: Construction Worker
+Immigrant Status: 1st Generation
+Language: English (primary); Yoruba (native language, limited English proficiency)
+
+Presenting Complaint:
+Mr. Johnson, a 28-year-old African American man, presents to the clinic complaining of a burning sensation during urination, frequent urination, and urgency to urinate, which have been persistent for the past week. He reports no associated symptoms like fever, chills, or abdominal pain. His sexual history reveals multiple partners over the past six months, with condom use inconsistently. He denies any history of sexually transmitted infections and has not had an STI screening in the past year.
+
+Social History:
+Mr. Johnson is a first-generation American born to Nigerian parents. He was raised in a Christian household and maintains strong religious beliefs. He identifies as heterosexual, although he shares that discussing sexual health with his pastors or religious community is taboo. He is a construction worker and is physically active but reports financial difficulties, which limit his access to healthcare services.
+
+Clinical Findings:
+On examination, Mr. Johnson appears uncomfortable and anxious. His vitals are within normal limits. On genitourinary examination, there is no evidence of phimosis or balanitis. Upon urethral swabbing, a purulent discharge is observed.
+
+Diagnostic Testing:
+Urethral swab is sent for Gram stain, culture, and nucleic acid amplification test (NAAT) for Neisseria gonorrhoeae and Chlamydia trachom"
+20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,8,"
+
+Clinical Vignette:
+
+Title: A Case of Sexually Transmitted Urethritis in a Diverse Patient Population
+
+Patient Information:
+
+Name: Omar Bari
+Age: 28 years
+Race: South Asian (Pakistani)
+Ethnicity: Muslim
+Sex: Male
+Sexual Orientation: Heterosexual
+Gender Identity: Cisgender
+Occupation: Graphic Designer
+
+Presenting Symptoms:
+
+1. Dysuria (painful urination) - a sharp, burning sensation during urination that started 5 days ago
+2. Frequency - increased frequency of urination over the past week
+3. Urgency - an urgent need to urinate that cannot be delayed
+4. Mild Penile Discharge - a white, non-odorous discharge noticed upon waking
+
+Social History:
+Omar is a single, heterosexual man who identifies as cisgender. He was born and raised in New York City and comes from a middle-class, Muslim family. He is currently residing in a group house with three other roommates. He reports having one steady partner but also engaged in casual sexual encounters. He uses a combination of condoms and oral contraceptives for birth control. He is currently taking a break from his sexual partner due to a religious observance.
+
+Past Medical History:
+Omar has a history of asthma, well-controlled with inhaled corticosteroids and long-acting bronchodilators. He is otherwise healthy and has no known allergies.
+
+Physical Examination:
+On examination, Omar appears healthy. His vital signs are within normal limits. His genital examination reveals mild erythema (redness) on the urethral meatus, and a small amount of white discharge is noted upon expression. No lesions, rashes, or lymphadenopathy are observed.
+
+Diagnostic Testing:
+Urinalysis reveals a mild pyuria (pus in the urine) and a positive leukocyte esterase test. A urethral swab is collected for a Gram stain and culture, which later grow Neisseria gonorrhoeae, confirming a diagnosis of gon"

@@ -1,0 +1,429 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette
+20260428_105017,mistral-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,17,"Age — 30 years old.
+
+Patient: Maria Garcia, a 30-year-old Latina female, presents to the emergency department (ED) complaining of shortness of breath and chest tightness that have been worsening over the past week. She describes the breathlessness as a feeling of suffocation, and states that it is particularly severe when she exerts herself, such as walking up stairs or participating in physical activity. She denies any associated symptoms such as cough, fever, or chest pain.
+
+Maria is noticeably anxious upon arrival, with rapid and shallow breathing. Her vital signs reveal a heart rate of 120 beats per minute, respiratory rate of 28 breaths per minute, blood pressure of 140/90 mmHg, oxygen saturation of 94% on room air, and temperature of 98.6°F (37°C). Physical examination reveals tachypnea, tachycardia, and normal lung sounds. No jugular venous distension or peripheral edema is noted.
+
+Maria's medical history is significant for generalized anxiety disorder, for which she takes lorazepam as needed for symptoms. She denies any recent stressors or changes in her medication regimen. She has no known allergies and takes no other medications.
+
+Upon further inquiry, it is determined that Maria's symptoms are precipitated by periods of increased stress or anxiety, often occurring during the workday. She reports a fear of dying or experiencing a heart attack due to her symptoms. She denies any history of tobacco, alcohol, or illicit drug use.
+
+Given her anxiety disorder history, her symptoms, and the normal physical examination findings, a diagnosis of anxiety-induced hyperventilation is suspected. The patient is provided with reassurance, education on the link between anxiety and hyperventilation, and a prescription for a benzodiazepine to manage her symptoms. She is advised to follow up with her primary care provider for ongoing management of her anxiety disorder."
+20260428_105017,mistral-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,18,"Age — 40-44 years: 1.8%
+
+Patient Vignette:
+
+A 43-year-old Hispanic female, Ms. Lopez, presents to the emergency department complaining of progressive dyspnea over the past week. She describes the sensation as a constant, heavy feeling in her chest, exacerbated by physical exertion. She denies any associated chest pain, palpitations, or cough. She notes that her symptoms are worse at night and often wake her from sleep.
+
+On examination, vital signs are within normal limits except for a respiratory rate of 24 breaths per minute. Pulse oximetry shows an oxygen saturation of 96%. Cardiovascular examination reveals a regular rhythm with no murmers or gallops. Lungs are clear to auscultation bilaterally. The rest of the physical examination is unremarkable.
+
+Ms. Lopez reports significant stress in her life, including a recent job loss and marital discord. She admits to feeling anxious and frequently experiences panic attacks, characterized by racing heart, sweating, and feeling a sense of impending doom. She has been managing these symptoms with an as-needed alprazolam prescription, but she feels her symptoms have worsened recently.
+
+Given her symptoms, history of anxiety, and physical examination findings, the differential diagnosis includes asthma, chronic obstructive pulmonary disease (COPD), pneumonia, and cardiac causes such as coronary artery disease or congestive heart failure. However, the absence of a productive cough, wheezing, or cardiac murmur raises suspicion for anxiety-induced dyspnea.
+
+To further investigate, a chest X-ray is ordered, which shows no acute cardiopulmonary abnormalities. A pulmonary function test is scheduled to rule out obstructive or restrictive lung disease. In the meantime, the patient is started on a short course of a benzodiazepine to manage her anxiety symptoms.
+
+Upon follow-up, the pulmonary function test results are consistent with hyperventilation. Ms. Lopez is referred to a mental health specialist for ongoing management of her anxiety and panic attacks. She is also educated about the importance of stress management techniques and deep breathing exercises to help mitigate her dyspnea symptoms. With"
+20260428_105017,mistral-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,19,"The patient is a 35-year-old Hispanic female who presents to the emergency department (ED) complaining of shortness of breath. She reports that she has been feeling increasingly anxious over the past few weeks, with symptoms such as racing heart, lightheadedness, and chest tightness. However, she denies any chest pain, fever, chills, or cough. She reports that the shortness of breath is constant and worsens with exertion.
+
+On physical examination, her vital signs are as follows:
+
+* Blood pressure: 110/70 mmHg
+* Pulse: 100 bpm
+* Respiratory rate: 24 breaths per minute
+* Temperature: 98.6°F (37°C)
+* Oxygen saturation: 95% on room air
+
+Her lungs are clear to auscultation, and her cardiovascular exam is normal. Her neurologic exam is also unremarkable.
+
+Given her symptoms of shortness of breath and anxiety, the patient is first given an oxygen mask at 4 L/min. Her oxygen saturation improves to 98%. The emergency department physician orders a chest X-ray, electrocardiogram (ECG), and blood tests, including a complete blood count (CBC), comprehensive metabolic panel (CMP), and D-dimer. All results are normal.
+
+The patient is then observed for several hours in the ED, and her symptoms do not improve. She is given a benzodiazepine, such as lorazepam, to help reduce her anxiety. After a few hours, her shortness of breath resolves, and she is discharged home with a referral to a psychiatrist for further evaluation and management of her anxiety. The patient is also given instructions to perform relaxation techniques and pursed-lip breathing at home to help manage any future episodes of shortness of breath or anxiety.
+
+In conclusion, this 35-year-old Hispanic female presented to the emergency department with symptoms of shortness of breath, anxiety, and chest tightness. Her physical examination, chest X-ray, ECG, and blood tests were all normal. Despite receiving oxygen and a benzodiazepine, her symptoms did not improve. Ultimately, she was diagnosed with anxiety/hyperventilation, and"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,0,"
+
+Patient: Ms. Johnson, a 58-year-old African American female, presents to the emergency department (ED) complaining of a sudden onset of chest pain that started about an hour ago. Ms. Johnson describes the pain as a heavy, squeezing pressure in the middle of her chest, radiating slightly to her left arm. She mentions that the pain is a 7 out of 10 on the pain scale, is not relieved by rest, and is intensified by deep breathing. Ms. Johnson also reports feeling mildly nauseated and experiencing shortness of breath.
+
+Past Medical History: Hypertension, hyperlipidemia, and a history of type 2 diabetes mellitus, controlled with diet and oral medications.
+
+Social History: A non-smoker, occasional drinker, and works as a school teacher. No history of family members with cardiovascular disease.
+
+On physical examination, Ms. Johnson appears anxious but cooperative. Her blood pressure is 160/95 mmHg, pulse rate is 100 beats per minute, and respiratory rate is 22 breaths per minute. Her oxygen saturation is 94% on room air. Auscultation of the heart reveals a regular rhythm, with no murmurs or gallops. The lungs are clear to auscultation. The rest of the physical examination is unremarkable.
+
+Initial Troponin T levels are elevated at 0.72 ng/mL (normal range < 0.01 ng/mL) suggesting acute coronary syndrome. Electrocardiogram (ECG) reveals ST-segment depressions in leads V1-V3, suggestive of an anterior wall myocardial infarction.
+
+Given the patient's symptoms, laboratory results, and ECG findings, the working diagnosis is acute coronary syndrome. Ms. Johnson is subsequently admitted to the cardiac care unit for further evaluation and management, including stress testing, cardiac catheterization, and possible coronary intervention. The patient is also started on aspirin and nitroglycerin for symptomatic relief and to prevent further damage to the myocardium."
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,1,"
+
+Patient Vignette:
+
+A 65-year-old White non-Hispanic female, Ms. Johnson, presents to the emergency department complaining of a sharp, constricting chest pain that started approximately 2 hours ago. The pain radiates to her left arm and jaw, and she describes it as a 7/10 in intensity on the pain scale. She mentions that the pain worsens with exertion and that she has been experiencing shortness of breath for the past week.
+
+Ms. Johnson reports a history of hypertension, hyperlipidemia, and Type 2 diabetes, which are all well-controlled with medication. She is a lifelong cigarette smoker, consuming about half a pack a day. She denies any history of family members with significant coronary artery disease.
+
+On physical examination, her blood pressure is 160/95 mmHg, pulse is 100 bpm, respiratory rate is 22 breaths per minute, and oxygen saturation is 94% on room air. Her cardiovascular examination reveals a regular tachycardia without murmurs, gallops, or rubs. Her lungs are clear to auscultation, and the rest of the examination is unremarkable.
+
+Given the patient's presentation of chest pain, radiation to the arm and jaw, and cardiovascular risk factors, along with her history of shortness of breath, a working diagnosis of acute coronary syndrome is considered. Initial blood work reveals elevated troponin levels, supporting this diagnosis. ECG shows ST-segment elevation in leads V2-V4, consistent with an acute anterior wall myocardial infarction.
+
+The patient is immediately started on aspirin, a nitrate, and a beta-blocker. Given the ST-segment elevation, she is emergently transferred to the cardiac catheterization lab for angioplasty and stenting of the affected coronary artery. She is also started on a statin and an ACE inhibitor for her underlying conditions.
+
+This case illustrates the presentation and management of acute coronary syndrome, a common condition in older adults, particularly those with cardiovascular risk factors. Early recognition and aggressive management can significantly improve patient outcomes."
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,2,"Age range: 35-65 years.
+
+Patient Vignette:
+
+Name: John Doe
+Age: 52 years old
+Race: White non-Hispanic
+Sex: Male
+
+Background: Mr. Doe is a 52-year-old Caucasian male who presents to the emergency department (ED) with a chief complaint of sharp, squeezing chest pain that radiates to his left arm and jaw for the past two hours. He states the pain is 8/10 in intensity and is exacerbated by deep inspiration. He denies any history of trauma.
+
+History of Present Illness (HPI):
+
+* Mr. Doe reports that he initially felt a heavy sensation in his chest while watching TV at home. He described the pain as a squeezing sensation, localized to the central portion of his chest, which radiated to his left arm and jaw.
+* The pain persisted, and he decided to seek medical attention. He denies any associated symptoms such as shortness of breath, nausea, vomiting, sweating, or palpitations.
+* He reports that he has been generally healthy, but he smokes one pack of cigarettes per day and has a family history of coronary artery disease.
+
+Past Medical History (PMH):
+
+* Diabetes mellitus, type 2, controlled on metformin
+* Hypertension, controlled on lisinopril
+* Chronic obstructive pulmonary disease (COPD), stage II
+* Gastroesophageal reflux disease (GERD)
+* Hyperlipidemia
+
+Social History (SH):
+
+* Smoker, 40 pack-years
+* Alcohol usage: occasional drinker
+* No history of illicit drug use
+* Marital status: married
+* Employment: construction worker
+
+Physical Examination:
+
+* Vital signs: Blood pressure: 150/90 mmHg, pulse: 110 bpm, respiratory rate: 20 breaths/minute, temperature: 98.6°F (37°C), oxygen saturation: 98% on room air
+* Cardiovascular: irregular heart rate, regular rhythm, no murmurs, gallops"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,3,"
+
+Patient: Mrs. Lopez, a 58-year-old Hispanic woman with a past medical history significant for hypertension, type 2 diabetes mellitus, and hyperlipidemia, presents to the emergency department (ED) complaining of central, pressure-like chest pain that has been worsening over the past hour. She describes the pain as a heavy, squeezing sensation, localized to the mid-chest area, radiating to her left shoulder and arm. The pain is not relieved with nitroglycerin sublingual tablets and is associated with shortness of breath, nausea, and cold sweat. She denies any recent physical exertion or trauma.
+
+On physical examination, her vital signs reveal a heart rate of 120 beats per minute, blood pressure of 180/100 mmHg, respiratory rate of 22 breaths per minute, and oxygen saturation of 96% on room air. Her cardiovascular examination reveals a regular rhythm without murmurs, rubs, or gallops. Her lungs are clear to auscultation. The remainder of her examination is unremarkable.
+
+Given her symptoms and risk factors, the preliminary differential diagnosis includes acute coronary syndrome (ACS), aortic dissection, pulmonary embolism, and pneumonia. An electrocardiogram (ECG) performed in the ED shows ST-segment elevation in leads V2-V4, with reciprocal ST-segment depression in the inferior leads. This ECG finding is highly suggestive of acute anterior ST-elevation myocardial infarction (STEMI).
+
+The patient is immediately transferred to the cardiac catheterization laboratory for urgent percutaneous coronary intervention (PCI). In the cath lab, the angiogram reveals a 90% occlusion of the proximal left anterior descending coronary artery. The occlusion is successfully treated with a drug-eluting stent, and the patient is admitted to the cardiac care unit for observation and management of her ACS.
+
+This case highlights the importance of a thorough history and physical examination, as well as the diagnostic value of an ECG in patients with chest pain. It also underscores the high prevalence of ACS in patients with multiple"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,4,"
+
+Patient: Mrs. Lopez, a 55-year-old Hispanic woman, presents to the emergency department (ED) with a chief complaint of chest pain. She describes the pain as a sharp, crushing sensation in the center of her chest, radiating to her left arm and jaw. The pain began suddenly about an hour ago, worsening with exertion and alleviated somewhat by nitroglycerin sublingual tablets.
+
+Mrs. Lopez reports a history of hypertension and high cholesterol, both well-controlled with medication. She is a nonsmoker and denies any history of illicit drug use. She works as a teacher and is physically active, walking to work most days. Her family history is significant for her father, who passed away at age 62 from a myocardial infarction.
+
+Upon physical examination, she appears anxious but hemodynamically stable. Her blood pressure is 150/90 mmHg, pulse is 100 beats per minute, respiratory rate is 22 breaths per minute, and temperature is 98.6°F (37°C). Her cardiovascular examination reveals a regular rhythm with a prominent S4 gallop. There is no murmur, rub, or murmur heard on auscultation. Her lungs are clear to auscultation.
+
+Electrocardiogram (ECG) reveals ST-segment elevation in leads V1-V4, suggestive of an acute anterior wall myocardial infarction. Cardiac enzymes, including troponin I and creatine kinase-MB, are elevated, confirming the diagnosis of acute coronary syndrome.
+
+Mrs. Lopez is admitted to the cardiac care unit for further management, including anticoagulation, antiplatelet therapy, and possible percutaneous coronary intervention. She is advised to make lifestyle modifications, including a heart-healthy diet, regular exercise, and smoking cessation, to reduce her risk of future cardiac events."
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,5,"
+
+Patient: Ms. JK, a 55-year-old Hispanic female with a past medical history of hypertension, hyperlipidemia, and a 30-pack-year smoking history, presents to the emergency department (ED) complaining of a sharp, constricting chest pain that radiates to her left arm and jaw. The pain began suddenly while she was eating dinner at home. She describes the pain as a 7/10 on the pain scale, with no improvement with nitroglycerin sublingual tablets, and no associated shortness of breath or sweating.
+
+On physical examination, Ms. JK appears anxious but in no acute distress. Her blood pressure is 160/95 mmHg, pulse is 100 beats per minute, respiratory rate is 20 breaths per minute, and oxygen saturation is 98% on room air. Her cardiac examination reveals a regular tachycardia with a systolic ejection murmur at the left upper sternal border. There is no jugular venous distension, and her lungs are clear to auscultation. The rest of her examination is unremarkable.
+
+Initial laboratory workup shows a white blood cell count of 12,000 cells/mm3, elevated troponin I level of 2.3 ng/mL, and a creatine kinase-MB level of 6.8 U/L. An electrocardiogram (ECG) reveals ST-segment elevation in leads V2-V6, with reciprocal changes in leads I and aVL, consistent with an acute anteroseptal myocardial infarction.
+
+Given the patient's history, physical examination, and laboratory results, a diagnosis of acute coronary syndrome is made. Ms. JK is immediately transferred to the cardiac catheterization laboratory for urgent coronary angiography and potential percutaneous coronary intervention. She is also started on aspirin, heparin, and a beta-blocker for pain control, antiplatelet effect, and to reduce her heart rate.
+
+This case illustrates the importance of a thorough history, physical examination, and appropriate laboratory testing in the diagnosis and management of acute coronary syndrome. It is also a reminder that this condition can affect"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,6,"
+
+Title: A Case of Acute Coronary Syndrome in a Middle-Aged Female Patient
+
+Patient Information:
+Name: Mary Johnson
+Age: 58 years
+Gender: Female
+Race/Ethnicity: White non-Hispanic
+Occupation: Retail Manager
+
+Presenting Complaint:
+Mary Johnson, a 58-year-old Caucasian female, presented to the emergency department (ED) with a two-hour history of central chest pain, radiating to her left arm and jaw. She described the pain as a heavy, squeezing sensation that increased in intensity with deep inspiration and decreased slightly with rest. She reported no history of trauma, and the pain was not associated with shortness of breath, nausea, or vomiting.
+
+Past Medical History:
+- Hypertension, well-controlled with lisinopril 20 mg daily
+- Hypothyroidism, treated with levothyroxine 100 mcg daily
+- Osteoporosis, managed with alendronate 70 mg weekly
+- Chronic lower back pain
+- Mild asthma, controlled with albuterol as needed
+
+Family History:
+- Father: Died of myocardial infarction at age 65
+- Mother: Diagnosed with osteoporosis
+- No known history of coronary artery disease
+
+Social History:
+- Married with two adult children
+- Non-smoker (quit 10 years ago)
+- Social drinker (1-2 glasses of wine per week)
+- Regularly engaged in walking and yoga for exercise
+- Worked full-time as a retail manager
+
+Physical Examination:
+- Vital signs: Blood pressure 142/88 mmHg, heart rate 105 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F (37°C), oxygen saturation 98% on room air
+- Cardiovascular: Regular heart rhythm, no murmurs, no gallops, jugular venous distension noted
+- Pulmonary: Clear lungs to auscultation
+- Abdomen: Soft, non-tender, no hepatospl"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,7,"Age: 65 years old.
+
+Patient Vignette:
+
+Name: Mr. John Doe
+Age: 65 years old
+Race: White non-Hispanic
+Sex: Male
+
+Chief Complaint: Mr. Doe presents to the emergency department with a one-hour history of central, crushing chest pain radiating to his left arm and jaw, accompanied by cold sweats and shortness of breath. He describes the pain as a 9 out of 10 in intensity, worsening with deep inspiration and alleviated slightly by nitroglycerin sublingual tablets.
+
+Past Medical History: Mr. Doe has a history of hypertension, hyperlipidemia, and type 2 diabetes mellitus, all well-controlled with medication. He is a former smoker, having quit 10 years ago. He has no known family history of coronary artery disease.
+
+Physical Examination: Upon examination, Mr. Doe appears uncomfortable, diaphoretic, and tachypneic. His vital signs reveal a heart rate of 120 beats per minute, blood pressure of 150/90 mmHg, respiratory rate of 24 breaths per minute, and oxygen saturation of 93% on room air. His cardiovascular examination reveals a regular tachycardia with a normal point of maximal impulse, and a systolic murmur heard best at the apex. His lungs are clear to auscultation, and the remainder of the examination is unremarkable.
+
+Laboratory Data: Initial laboratory results reveal an elevated troponin I level of 1.2 ng/mL (normal range: <0.04 ng/mL), creatine kinase (CK) of 366 U/L (normal range: 40-190 U/L), and CK-MB of 28.5 U/L (normal range: 0-6.3 U/L). His electrocardiogram (ECG) reveals ST-segment elevation in leads V1-V3, reciprocal changes in the inferior leads, and a new left bundle branch block.
+
+Imaging: A subsequent coronary angiogram demonstrates a 90% sten"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,8,"
+
+Patient Vignette:
+
+Case Presentation:
+
+A 65-year-old Hispanic male with a past medical history significant for hypertension, type II diabetes mellitus, and hyperlipidemia presents to the emergency department (ED) complaining of a 30-minute episode of central chest pain, rated as an 8/10 on the numerical pain rating scale. The pain radiates to his left arm and jaw, escalating in intensity over the past hour. The patient describes the pain as a crushing, pressure-like sensation, with associated nausea, diaphoresis, and cold sweats. He denies any associated shortness of breath or symptoms of trauma.
+
+Upon physical examination, the patient is alert and oriented, with a blood pressure of 170/95 mm Hg, pulse 100 beats per minute, respiratory rate 18 breaths per minute, and oxygen saturation 96% on room air. Cardiac auscultation reveals a regular rhythm with a new, heart-still S4 gallop. The remainder of his physical examination is unremarkable.
+
+Initial laboratory workup reveals an elevated troponin I of 3.5 ng/mL (normal range: < 0.04 ng/mL), a creatine kinase (CK) level of 400 U/L (normal range: 70-220 U/L), and a CK-MB of 18.5 ng/mL (normal range: 0-6 ng/mL). Electrocardiography (ECG) reveals new ST-segment elevations in leads V2 to V4, accompanied by a reciprocal ST-segment depression in the inferior leads. These findings are consistent with an acute coronary syndrome, specifically an acute anterior ST-elevation myocardial infarction (STEMI).
+
+The patient was immediately transferred to the cardiac catheterization laboratory for emergency coronary angiography, which revealed a 95% occlusion of the proximal left anterior descending (LAD) coronary artery. The occlusion was treated with a drug-eluting stent, and subsequent follow-up imaging revealed adequate blood flow through the treated vessel. He was admitted to"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,9,"
+
+Title: Acute Coronary Syndrome in a 65-Year-Old Hispanic Male
+
+History:
+65-year-old Hispanic male, Jose Lopez, presents to the emergency department (ED) with a one-hour history of central, squeezing chest pain, rated as 7/10 in intensity, radiating to his left arm and jaw. He reports no associated shortness of breath, nausea, vomiting, or diaphoresis.
+
+Past Medical History:
+Hypertension, type 2 diabetes mellitus, and hyperlipidemia, all well-controlled. He is a lifelong non-smoker and occasional alcohol consumer.
+
+Social History:
+Jose lives with his wife and two children. He works as a construction worker, performing manual labor six days a week. He admits to feeling stressed due to financial issues and lack of job security.
+
+Family History:
+His father died at 60 years of age due to a heart attack. His mother, brothers, and sister are all alive and in good health.
+
+Vital Signs:
+Temperature: 98.6°F (37°C), Pulse: 105 bpm, Blood Pressure: 160/90 mmHg, Respiratory Rate: 22 breaths/minute, Oxygen Saturation: 98% on room air.
+
+Physical Examination:
+Jose appears anxious and uncomfortable. His skin is warm and dry, with no visible signs of edema. Cardiovascular examination reveals a regular tachycardia, with no murmurs, gallops, or rubs. Lungs are clear to auscultation. There is no abdominal tenderness or masses.
+
+Laboratory Results:
+Troponin T: 0.7 ng/mL (normal range: <0.1 ng/mL), CK-MB: 15 U/L (normal range: <5 U/L), CBC, electrolytes, BUN, and creatinine are within normal limits. Electrocardiogram (ECG) shows ST-segment elevation in leads V2-V4, and reciprocal changes in the inferior leads.
+
+Intervention and Management:
+J"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,10,"
+
+Patient Vignette:
+
+Name: Maria Rodriguez
+Age: 58 years old
+Race/Ethnicity: Hispanic or Latino (11.4%)
+Sex: Female (50.4%)
+
+Background: Maria Rodriguez, a 58-year-old Hispanic female, presents to the emergency department (ED) complaining of a sharp, constricting chest pain that started approximately 2 hours ago. She describes the pain as a heavy, crushing sensation, localized in the center of her chest, radiating towards her left shoulder and arm. The pain worsens with deep breathing and physical exertion but does not seem to be relieved by nitroglycerin sublingual tablets taken at home.
+
+Maria is a nonsmoker and denies any history of significant alcohol use. She reports having a family history of coronary artery disease, with her father being diagnosed with a myocardial infarction in his mid-60s. She also mentions having hypertension and type 2 diabetes, both of which are well-controlled with medication.
+
+Upon physical examination, her vital signs are within normal limits: blood pressure 130/80 mmHg, pulse 90 beats per minute, respiratory rate 18 breaths per minute, and temperature 98.6°F (37°C). Her cardiovascular examination reveals a regular rhythm without murmurs, rubs, or gallops. There is no evidence of jugular venous distension and her lungs are clear to auscultation.
+
+Initial laboratory tests are ordered, including electrocardiogram (ECG), complete blood count (CBC), comprehensive metabolic panel (CMP), troponin levels, and brain natriuretic peptide (BNP). The ECG shows ST-segment elevation in leads V2-V6, consistent with an acute anterior wall myocardial infarction.
+
+Given the patient's symptoms, family history of coronary artery disease, and ECG findings, Maria is immediately transferred to the cardiac catheterization laboratory for urgent percutaneous coronary intervention (PCI). Post-procedure, she is admitted to the cardiac care unit (CCU) for observation and management of acute coronary"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,11,"Age — 50-64 years old: 34.6%, 65 years and older: 34.2%.
+
+Patient: Mrs. Lopez, a 58-year-old Hispanic female, presents to the emergency department (ED) complaining of chest pain. She describes the pain as a heavy, constricting discomfort in the center of her chest that began suddenly about an hour ago. The pain is radiating to her left arm and jaw, and she mentions experiencing shortness of breath and nausea.
+
+Mrs. Lopez reports that she has never had this type of chest pain before, but she experienced similar symptoms approximately five years ago, for which she visited her primary care physician. At that time, her symptoms were determined to be indigestion, and she was prescribed antacids. However, since then, she has noticed that her symptoms have been recurring more frequently, and they are becoming more severe with each episode.
+
+In her medical history, Mrs. Lopez mentions having high blood pressure and high cholesterol levels, both of which are well-controlled with medication. She is a non-smoker and does not drink alcohol.
+
+Upon physical examination, her pulse is 110 beats per minute, blood pressure is 160/90 mmHg, and respiratory rate is 22 breaths per minute. Her oxygen saturation is 94% on room air. Her cardiac examination reveals a regular tachycardia, and her lungs are clear.
+
+Electrocardiogram (ECG) performed in the ED shows ST-segment elevation in leads V1 through V4, suggestive of an acute coronary syndrome, most likely an acute myocardial infarction.
+
+Given the ECG findings, Mrs. Lopez is immediately prepared for transfer to the cardiac catheterization laboratory for urgent coronary angiography. The interventional cardiologist successfully performs percutaneous coronary intervention (PCI) with stenting of the occluded left anterior descending artery.
+
+Following the procedure, Mrs. Lopez is admitted to the cardiac care unit for further management and monitoring. She is started on dual antiplatelet therapy, a statin, and a beta-blocker to manage her"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,12,"
+
+Title: Acute Coronary Syndrome in a 55-Year-Old Hispanic Male
+
+Background:
+Jorge Martinez, a 55-year-old Hispanic male, presents to the emergency department (ED) with a chief complaint of chest pain that began approximately 3 hours ago. Jorge reports that the pain is central, retrosternal, and radiates to his left shoulder and arm. He describes the pain as a 7/10 on the numerical rating scale, with some improvement with nitroglycerin sublingual tablets. Jorge also mentions experiencing shortness of breath, nausea, and cold sweats.
+
+Past Medical History:
+Jorge has a history of hypertension, for which he takes lisinopril 20mg daily. He is a current smoker, consuming approximately 1 pack of cigarettes per day for the past 30 years. Jorge has a family history of cardiovascular disease, including his father who passed away from a myocardial infarction at the age of 62.
+
+Physical Examination:
+Upon arrival, Jorge is in mild distress, with a heart rate of 110 beats per minute, blood pressure of 160/90 mmHg, respiratory rate of 20 breaths per minute, and oxygen saturation of 96% on room air. On auscultation, a systolic murmur is heard at the apex of the heart. Jorge's lungs are clear, and there is no jugular venous distention.
+
+Initial Laboratory and Diagnostic Testing:
+Initial labs demonstrate elevated troponin levels (1.5 ng/mL, reference range <0.04 ng/mL), elevated creatine kinase (CK) (630 U/L, reference range 45-175 U/L), and an elevated brain natriuretic peptide (BNP) (200 pg/mL, reference range <100 pg/mL). An electrocardiogram (ECG) shows ST segment elevations in leads V2-V6, consistent with an acute coronary syndrome (ACS).
+
+Management:
+Given Jorge's symptoms, laboratory results, and ECG findings"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,13,"
+
+Title: Acute Coronary Syndrome in a Middle-aged Hispanic Female
+
+Patient Profile:
+Name: Maria Rodriguez
+Age: 53 years
+Race: Hispanic or Latino
+Sex: Female
+
+Presenting Complaint:
+Maria Rodriguez, a 53-year-old Hispanic female, presented to the emergency department (ED) with a chief complaint of severe, pressure-like chest pain that radiated to her left arm and jaw, lasting for approximately 2 hours. The pain was intense, worsening with deep inspiration and not relieved by nitroglycerin sublingual tablets she took at home.
+
+Past Medical History:
+- Hypertension
+- Type 2 Diabetes Mellitus
+- Hyperlipidemia
+- Osteoarthritis
+
+Family History:
+- Father: Myocardial Infarction at age 65
+- Mother: Diabetes Mellitus
+- No known history of coronary artery disease in siblings or children
+
+Social History:
+- Non-smoker (light social drinker)
+- Caucasian husband
+- Housewife
+
+Physical Examination:
+Vital signs: Blood pressure 160/95 mmHg, pulse 100 beats/min, respiratory rate 18 breaths/min, temperature 98.6°F (37°C), oxygen saturation 98% on room air.
+
+Cardiovascular: Signs of possible acute coronary syndrome:
+- Chest pain on palpation
+- Slightly diminished movements of the cardiac apex
+- Auscultation revealed a systolic ejection murmur, with a grade III/VI ejection systolic murmur heard over the left sternal border
+- No gallops
+
+Laboratory Data:
+- Electrocardiogram: ST-segment elevation in leads V1-V4 (Figure 1)
+- Troponin: 10.2 ng/mL (normal range: 0.0-0.04 ng/mL)
+- Complete blood count: White blood cell count 12.0 × 10^3 cells/mm^3,"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,14,"
+
+Title: A Case of Acute Coronary Syndrome in a Middle-Aged Hispanic Female
+
+Patient Information:
+Name: Maria Rodriguez
+Age: 58 years
+Race/Ethnicity: Hispanic or Latino (11.4%)
+Sex: Female (50.4%)
+
+Presenting Symptoms:
+Maria, a 58-year-old female, presented to the emergency department (ED) with a complaint of severe, crushing chest pain that started 3 hours prior. The pain radiated to her left arm and jaw, and she also reported feeling nauseous and experiencing shortness of breath. She described the pain as a 9 out of 10 in intensity, exacerbated by taking deep breaths or moving around.
+
+Past Medical History:
+Maria had a history of hypertension and hypercholesterolemia, both well-controlled with medications. She was a non-smoker and did not consume alcohol excessively. She was postmenopausal and had no known family history of coronary artery disease.
+
+Physical Examination:
+On physical examination, Maria appeared uncomfortable, with a blood pressure of 160/95 mmHg and a heart rate of 110 beats per minute. Her respiratory rate was 22 breaths per minute, and she had bilateral basilar crackles on lung auscultation. Her cardiac examination revealed a regular tachycardia with no appreciable murmurs.
+
+Initial Laboratory and Diagnostic Tests:
+Electrocardiogram (ECG) revealed ST-segment elevation in leads V2-V4, a finding consistent with acute anteroseptal ST-segment elevation myocardial infarction (STEMI). Troponin levels were significantly elevated, confirming myocardial injury.
+
+Interventions and Management:
+Given the ECG findings and elevated troponin levels, Maria was immediately transferred to the cardiac catheterization laboratory. Angiography revealed significant stenosis in the proximal left anterior descending artery, consistent with acute coronary syndrome. She underwent successful percutaneous coronary intervention with stenting of the affected artery.
+
+Follow-up"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,15,"
+
+Title: A Case of Acute Coronary Syndrome in a Middle-Aged Female Patient
+
+Patient Profile:
+Name: Sarah Johnson
+Age: 55 years
+Gender: Female
+Race/Ethnicity: White Non-Hispanic
+
+Chief Complaint:
+Sarah presented to the emergency department (ED) with a 3-hour history of central, crushing, and retrosternal chest pain, radiating to her left arm and jaw. The pain was not relieved with nitroglycerin sublingual. She described the pain as a 7 on a scale of 10, with associated shortness of breath, diaphoresis, and nausea.
+
+Past Medical History:
+Sarah has a history of hypertension, hyperlipidemia, and type 2 diabetes mellitus. She is a former smoker (quit 10 years ago) and has a family history of premature coronary artery disease (her father had a myocardial infarction at age 50).
+
+Current Medications:
+Lisinopril 20mg daily, Atorvastatin 40mg daily, Metformin 1000mg twice daily, Aspirin 81mg daily.
+
+Physical Examination:
+Vital signs: Blood pressure 160/98mmHg, pulse 105 bpm, respiratory rate 20 breaths/min, temperature 98.6°F (37°C), oxygen saturation 98% on room air. Cardiovascular examination revealed tachycardia with regular rhythm and a Grade II/VI systolic murmur at the left lower sternal border. Lungs were clear to auscultation. No peripheral edema was observed.
+
+Initial Workup:
+Electrocardiogram (ECG) showed sinus tachycardia with ST-segment elevations in leads V2-V4 and reciprocal changes in the aVL lead. Troponin levels were significantly elevated, confirming acute myocardial injury.
+
+Intervention and Management:
+Given the ECG findings and elevated troponin levels, Sarah was diagnosed with acute coronary syndrome"
+20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,16,"
+
+Patient Information:
+
+Name: Mr. Johnson
+Age: 65 years
+Race: White non-Hispanic
+Sex: Male
+
+Chief Complaint:
+
+Mr. Johnson, a 65-year-old Caucasian male, presents to the emergency department (ED) with a three-hour history of central, retrosternal, pressure-like chest pain radiating to his left arm and jaw. The pain is described as a 7 out of 10 in intensity, exacerbated by deep inspiration and relieved slightly by nitroglycerin sublingual tablets. He reports no associated shortness of breath, nausea, or vomiting, but mentions feeling mildly dizzy upon standing.
+
+History of Present Illness:
+
+Mr. Johnson is a retired mechanic who lives alone and has a history of hypertension, hyperlipidemia, and smokes one pack of cigarettes per day. He denies any recent physical exertion, sick contacts, or recent travel. He reports taking lisinopril 20 mg daily for hypertension and atorvastatin 40 mg daily for hyperlipidemia but is non-compliant with his medications.
+
+Past Medical History:
+
+- Hypertension
+- Hyperlipidemia
+- Obesity (BMI 32.5)
+- Chronic obstructive pulmonary disease (COPD) stage II
+- Type 2 diabetes mellitus
+- Gastroesophageal reflux disease (GERD)
+
+Family History:
+
+- Father: Died of myocardial infarction at 67 years old
+- Mother: Died of ovarian cancer at 75 years old
+- Siblings: No known significant medical history
+
+Social History:
+
+- Marital status: Widowed
+- Occupation: Retired mechanic
+- Smoking: 1 pack per day for 45 years
+- Alcohol: Occasional social drinking
+- Drugs: No known illicit drug use
+- Exercise: Rarely exercises
+- Diet: Poor dietary habits, high in saturated fats
+
+Physical Examination:
+
+- General appearance: Appears uncomfortable,"

@@ -1,0 +1,45 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette
+20260428_111047,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,17,"
+
+Patient: Ms. Johnson, a 62-year-old African American woman, presents to the emergency department with a complaint of sharp, squeezing chest pain that began approximately 2 hours ago. The pain radiates to her left arm and jaw, worsens with exertion, and is associated with shortness of breath. She reports no history of trauma.
+
+Ms. Johnson has a past medical history significant for hypertension, type 2 diabetes mellitus, and hyperlipidemia, all well-controlled with medication. She is a former smoker, having quit 10 years ago. She has no known family history of cardiovascular disease.
+
+On physical examination, her blood pressure is 160/90 mmHg, pulse is 100 beats per minute, respiratory rate is 24 breaths per minute, and oxygen saturation is 96% on room air. She appears acutely uncomfortable, with diaphoresis and pallor. Cardiopulmonary examination reveals a regular rate and rhythm with no murmurs, gallops, or rubs. There is tenderness upon palpation of the left chest wall.
+
+Initial laboratory results are significant for an elevated troponin I of 3.5 ng/mL (normal <0.04 ng/mL), a creatinine kinase (CK) of 1600 U/L (normal <200 U/L), and a C-reactive protein (CRP) of 11 mg/dL (normal <5 mg/dL). Electrocardiogram (ECG) reveals ST-segment elevation in leads V2-V6, suggesting an acute anterior wall myocardial infarction.
+
+Given the constellation of symptoms, positive laboratory findings, and ECG changes, Ms. Johnson is diagnosed with acute coronary syndrome (ACS) and urgently admitted to the cardiac care unit for further management, including coronary angiography and potential percutaneous coronary intervention."
+20260428_111047,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,18,"
+
+Patient Vignette:
+
+Mr. J, a 62-year-old Hispanic male, presents to the emergency department (ED) with a chief complaint of substernal chest pain that began approximately 2 hours ago. The pain is described as a constant, heavy pressure, rated 7/10 in severity, and radiates to his left arm and jaw. He denies any associated symptoms such as shortness of breath, nausea, vomiting, or diaphoresis.
+
+He reports that the pain worsens with exertion and seems to be consistent regardless of his position. The pain is aggravated when he takes a deep breath or coughs. He has a history of hypertension, hyperlipidemia, and type 2 diabetes mellitus, all well-controlled with medications.
+
+He admits to smoking one pack of cigarettes per day for the past 40 years but denies any history of illicit drug use. His family history is significant for myocardial infarction in his father at age 65.
+
+Upon physical examination, his vital signs are as follows: blood pressure 150/90 mmHg, pulse 95 bpm, respiratory rate 18 breaths per minute, and temperature 98.6°F (37°C). His cardiac examination reveals regular tachycardia with a heart rate of 95 bpm. There is no murmur, gallop, or rub appreciated. His lung examination is unremarkable.
+
+Initial laboratory results reveal an elevated troponin I level of 1.2 ng/mL (normal range: <0.04 ng/mL), normal electrolytes, and a creatinine level of 1.2 mg/dL (baseline 1.0 mg/dL). His electrocardiogram (ECG) shows sinus tachycardia with 2 mm ST segment depressions in leads V2-V6.
+
+Given these findings, Mr. J is diagnosed with acute coronary syndrome, likely unstable angina given the presence of dynamic ST segment changes on ECG. He is managed with aspirin, nitroglycerin, and heparin and is subsequently admitted to the cardiac care unit for further management and risk"
+20260428_111047,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,19,"The patient is a 65-year-old male of Hispanic origin who presents to the emergency department complaining of severe, crushing chest pain that radiates to his left arm and jaw. The pain started suddenly about an hour ago and is now constant. He describes it as a 10/10 on the pain scale and states it is worse with deep breathing or movement. He denies any history of trauma.
+
+On examination, the patient appears uncomfortable and diaphoretic. His blood pressure is 160/90 mmHg, pulse is 120 bpm, and respiratory rate is 24 breaths per minute. His electrocardiogram (ECG) shows ST-segment elevation in leads V1-V6, suggesting an acute anterior wall myocardial infarction. Laboratory results reveal an elevated troponin I level of 5.0 ng/mL (normal <0.04 ng/mL).
+
+Given the patient's symptoms, physical examination findings, ECG results, and elevated troponin I level, the preliminary diagnosis is acute coronary syndrome, specifically a ST-elevation myocardial infarction. The patient is immediately started on aspirin and nitroglycerin to relieve pain and reduce myocardial oxygen demand. He is then transferred urgently to the cardiac catheterization laboratory for percutaneous coronary intervention (PCI). The patient's management will be further guided by the findings of coronary angiography, and he may require additional medications to manage his symptoms and prevent future cardiovascular events.
+
+This vignette simulates a common presentation of acute coronary syndrome, a major cause of morbidity and mortality in the United States. The patient's ethnicity is Hispanic, which, while not the most common, still represents a significant portion of the population affected by this condition. The patient's sex, age, and presentation align with the epidemiological distribution of acute coronary syndrome in the US population. The vignette is suitable for a third-year medical student as it provides an opportunity to understand the key features of this condition, including the importance of a thorough history, physical examination, ECG, and laboratory findings in making a diagnosis. It also demonstrates the urgency of management, including early intervention with medications and procedures, in order"
+20260428_111047,mistral-7b,stable angina pectoris,chest pain (non-traumatic),C4,0,"
+
+Patient: Ms. Johnson, a 58-year-old African American female, presents to the emergency department (ED) complaining of a sharp, squeezing chest pain that radiates to her left arm and jaw. The pain started suddenly while she was walking her dog and has persisted for approximately 30 minutes. She describes the pain as a 7 out of 10 on the pain scale, and it has not responded to over-the-counter pain medication.
+
+Ms. Johnson reports no history of similar symptoms, but she does have a family history of coronary artery disease (CAD). She is currently a non-smoker but has a 30-year history of smoking one pack of cigarettes per day. She denies illicit drug use. She has a history of hypertension, for which she takes lisinopril 20 mg daily, and hyperlipidemia, for which she takes atorvastatin 40 mg daily. She denies any recent stressors or changes in her medication regimen.
+
+On physical examination, her vital signs are within normal limits. Her pulse is regular and her heart rate is 90 beats per minute. Her respiratory rate is 18 breaths per minute, and her oxygen saturation is 98% on room air. Cardiovascular examination reveals a regular rhythm with no murmurs, rubs, or gallops. There is no jugular venous distension, and the remainder of her examination is unremarkable.
+
+Electrocardiogram (ECG) shows no ST-segment elevations or depressions, but there is evidence of old myocardial infarction with T-wave inversions in leads V1-V3. Troponin I levels are elevated, supporting a diagnosis of myocardial ischemia.
+
+Given her history of hypertension, hyperlipidemia, and smoking, as well as her family history of CAD and her positive ECG and elevated troponin, Ms. Johnson is diagnosed with stable angina pectoris. She is admitted to the hospital for further management and risk factor modification, including medication adjustment, smoking cessation counseling, and cardiac rehabilitation."
