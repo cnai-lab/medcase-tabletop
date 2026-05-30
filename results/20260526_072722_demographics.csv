@@ -1,0 +1,702 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,1," 
+
+A 35-year-old male presents to the clinic with complaints of persistent fatigue and recent weight loss. He describes his fatigue as worsening over the past few weeks, noting that it is unrelenting despite adequate sleep and rest. Additionally, the patient reports a significant change in his body weight over the past three months, as he has unintentionally lost 10 kg (22 lbs). He describes the weight loss as gradual but persistent, noting that it has occurred despite his consistent exercise regimen and unchanged dietary habits. The patient also reports general malaise, describing his mood as being somewhat downcast and unenthused.
+
+Upon physical examination, the patient appears thin and somewhat pale, with dry mucous membranes and reduced skin turgor. Vital signs are within normal limits, except for elevated blood pressure (BP 140/90 mmHg). Cardiovascular examination shows a grade 1 systolic murmur at the apex, but no other significant findings were detected.
+
+Lab results reveal elevated fasting blood glucose (FBG) at 207mg/dL (normal <100mg/dL) and a hemoglobin A1c (HbA1c) of 8.2% (normal <6%). Serum lipid profile shows elevation in total cholesterol and low-density lipoprotein (LDL) cholesterol, with low high-density lipoprotein (HDL) cholesterol. Liver function tests and renal function tests are within normal limits. Serum thyroid-stimulating hormone (TSH) level is normal.
+
+Given the patient's symptoms of fatigue, weight loss, and elevated FBG and HbA1c, along with his physical examination findings, the patient is diagnosed with type 2 diabetes mellitus. Other potential causes of his symptoms, such as hypothyroidism and hyperlipidemia, are considered but ruled out based on normal TSH and lipid profile results. The patient is advised on lifestyle modifications, including diet and exercise, as well as starting metformin therapy for glycemic control.
+
+As a third-year medical student, this clinical vignette presents a classic case of undiagnosed type 2 diabetes mellitus in an older adult. The patient's symptoms of fatigue and weight loss, along with his physical examination findings of dry mucous membranes and reduced skin turgor, suggest dehydration and poor glucose control. The elevated FBG and HbA1c confirm a diagnosis of type 2 diabetes, and the patient's hypertension and dyslipidemia are noted as potential complications. The student should appreciate the importance of screening",,male,35.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,2," 
+
+A 35-year-old obese female, Gloria, presented to the clinic with complaints of persistent fatigue, unexplained weight loss, and general malaise despite her increased appetite. She reported no significant past medical history and had not noticed any abnormalities in her urinary habits or blood glucose levels. On examination, Gloria appeared overweight with a BMI of 32 and had no acute distress. The vital signs were within normal limits, and no abnormalities were detected in the cardiovascular, respiratory, or abdominal examinations. Laboratory tests revealed a fasting glucose level of 200 mg/dl, hemoglobin A1c of 8%, and positive glycosuria. Based on these findings, Gloria was diagnosed with type 2 diabetes mellitus.
+
+The doctor recommended initiating treatment with metformin and lifestyle modifications, emphasizing dietary changes and increased physical activity. Gloria was advised to monitor her blood glucose levels regularly and attend follow-up appointments to reassess her condition. The doctor also discussed the importance of preventing further complications, such as diabetic neuropathy and retinopathy, and provided educational resources about diabetes self-management. Gloria agreed to the treatment plan and expressed understanding of her new diagnosis and the necessary lifestyle adjustments.",,female,35.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,3," 
+
+Patient M, a 52-year-old African American woman, presented to the clinic with complaints of significant fatigue and unexplained weight loss over the past three months. She described her fatigue as persistent and impacting her daily activities, including her work as a nurse's aide. The weight loss was reported as approximately 10 pounds, with no change in her diet or exercise routine. Additionally, she reported feeling generally unwell, experiencing a sense of malaise and lack of energy. She also noted increased thirst and frequent urination, particularly at night.
+
+Upon examination, her vital signs were: blood pressure 120/80 mmHg, heart rate 90 bpm, temperature 98.6°F, respiratory rate 18 breaths per minute, and oxygen saturation 98% on room air. Physical findings included a BMI of 25 kg/m², indicating overweight status, and mild diabetic retinopathy noted on fundoscopic examination.
+
+Laboratory tests revealed a hemoglobin A1c (HbA1c) of 7.8%, fasting blood glucose of 171 mg/dL, and an elevated random blood glucose of 200 mg/dL. Urinalysis showed glycosuria. Lipid profile showed increased low-density lipoprotein cholesterol and decreased high-density lipoprotein cholesterol. The liver function tests and renal function tests were within normal limits.
+
+Based on the clinical presentation and laboratory findings, patient M was diagnosed with type 2 diabetes mellitus (T2DM). The primary care physician initiated treatment with metformin and lifestyle modifications, including dietary adjustments and increased physical activity. Patient M was educated about the importance of self-monitoring blood glucose levels and maintaining regular follow-ups for her diabetes care.
+
+The patient's diagnosis of T2DM is consistent with the Centers for Disease Control and Prevention's (CDC) criteria for T2DM, which include symptoms of polyuria, polydipsia, and unexplained weight loss, along with elevated glucose levels and glycosuria. The presence of diabetic retinopathy suggests that her diabetes has been present for at least two years, and the elevated HbA1c indicates poor glycemic control prior to diagnosis. The primary care physician's management plan includes metformin as first-line pharmacological therapy, along with lifestyle modifications, to improve glycemic control and prevent long-term complications.",,female,52.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,4," 
+
+Patient A, a 55-year-old female, presented to the outpatient clinic with complaints of fatigue, significant weight loss over the past 2 months, and general malaise. She reported an unexplained decline in appetite and altered bowel habits, characterized by loose stools. The patient had a history of hypertension, treated with an ACE inhibitor, and was a smoker, having quit 2 years ago. Her family history revealed a first-degree relative with type 2 diabetes mellitus (T2DM). 
+
+Upon physical examination, Patient A appeared thin, with a BMI of 21.5 kg/m2. Vital signs were stable. Abdominal examination disclosed mild tenderness in the epigastric region, without hepatosplenomegaly. Neurological examination was unremarkable. 
+
+Initial laboratory tests, including complete blood count (CBC), thyroid function tests (TSH, free T4), and serum electrolytes, were within normal limits. However, fasting plasma glucose (FPG) was elevated at 180 mg/dl, and HbA1c was 6.2%. Urinalysis revealed mild ketonuria, but no evidence of microalbuminuria. An oral glucose tolerance test (OGTT) confirmed impaired glucose tolerance.
+
+Given her symptoms and laboratory findings, Patient A was diagnosed with T2DM. She was educated about her condition and the importance of lifestyle modifications, including diet and exercise. Pharmacological therapy was initiated with metformin, titratable based on her clinical response. 
+
+A follow-up appointment in 3 months showed significant improvement in her symptoms, with increased appetite and consistent weight gain. Her HbA1c had reduced to 5.8%, and FPG to 140 mg/dl. Patient A expressed satisfaction with her treatment plan and commitment to adhere to lifestyle recommendations. 
+
+This case demonstrates the importance of considering T2DM in patients presenting with fatigue, weight change, or general malaise, particularly in the context of a family history and risk factors such as hypertension and smoking. A thorough diagnostic evaluation and appropriate management can lead to effective control and improvement in quality of life.",,female,55.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,5," 
+
+Patient: Jane Doe, a 52-year-old female
+Presentation: Jane Doe, a patient with no notable medical history, presented to the primary care clinic with complaints of general malaise and fatigue lasting for about three weeks. She reported that she had experienced a weight gain of 5 kg over the past two months, despite maintaining her usual dietary habits. She also mentioned occasional episodes of numbness in her extremities, especially during the night.
+
+Physical Examination: The patient appeared well-nourished and in no apparent distress. Vital signs were within normal limits. The patient's blood pressure was 112/70 mmHg, heart rate was 70 bpm, and body temperature was 36.5°C. The patient's general examination was unremarkable, except for slight pitting edema in her bilateral ankles. Neurological examination revealed no focal deficits. 
+
+Laboratory Findings: Initial investigations included a basic metabolic panel (BMP), which showed a fasting blood glucose (FBG) of 11.1 mmol/L (200 mg/dL), indicating hyperglycemia. Hemoglobin A1c (HbA1c) was 8.2%, suggesting persistent hyperglycemia. Other BMP values were within normal limits, including electrolytes and renal function tests. Lipid profile abnormalities were noted, with increased total cholesterol and low-density lipoprotein (LDL) cholesterol. 
+
+Further tests including urinalysis showed a strong positive dipstick for glucose and ketones, indicating glycosuria and ketonuria. Antinuclear antibody (ANA) panel and rheumatoid factor (RF) were negative to rule out connective tissue diseases. 
+
+Diagnosis: Based on the clinical presentation and laboratory findings, Jane Doe was diagnosed with type 2 diabetes mellitus (T2DM), specifically in the advanced stage due to the presence of hyperglycemia, glycosuria, and ketonuria, along with significant weight change and general malaise. 
+
+Management: Jane Doe was educated about her diagnosis and started on metformin 500 mg twice daily, with a plan to monitor her blood glucose levels regularly and adjust her medication as needed. She was advised to follow a healthy diet, increase physical activity, and lose weight if her BMI exceeded 25 kg/m2. She was also counseled on recognizing the symptoms of hypoglycemia and hyperglycemia and advised to maintain regular follow-up appointments. 
+
+Follow-up: The patient will return to the clinic in two weeks for",,female,52.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,6," 
+
+Miss Jones, a 45-year-old woman, presented to her primary care physician's office for a routine check-up. During the visit, she reported experiencing fatigue for the past few months. She had noticed that her energy levels were not as high as they used to be, especially during physical activities. Additionally, she mentioned that she had lost about 10 pounds over the past year without any significant changes in her diet or exercise regimen. This weight loss, coupled with the fatigue, prompted her to seek medical advice.
+
+The physician questioned Miss Jones further about her medical history, noting that she was overweight (BMI 28.7 kg/m²) and had a strong family history of type 2 diabetes mellitus, with both her mother and older sister being diagnosed in their 50s. She also reported a sedentary lifestyle, with infrequent physical activity and a high-calorie diet, mainly consisting of fast food and sugary beverages. 
+
+After reviewing Miss Jones' medical history, physical examination, and vital signs, the physician ordered laboratory tests, including a fasting blood glucose (FBG) test, a hemoglobin A1c (HbA1c) test, and a lipid profile. The results indicated an FBG of 160 mg/dL and an HbA1c of 6.5%, which met the diagnostic criteria for type 2 diabetes mellitus (T2DM). The lipid profile showed dyslipidemia, with elevated total cholesterol, low-density lipoprotein cholesterol, and triglycerides, and decreased high-density lipoprotein cholesterol. 
+
+The physician discussed the diagnosis with Miss Jones, explaining that her symptoms of fatigue and unintentional weight loss were likely due to her newly diagnosed T2DM. The treatment plan included lifestyle modifications, such as dietary changes to a low-glycemic-index diet, exercise prescription, and a referral to a diabetes educator for further education. Additionally, she was prescribed metformin, an oral antidiabetic medication, and was advised on the importance of regular monitoring of her blood glucose levels. The physician also recommended screening for other comorbidities, such as hypertension and nephropathy, given the elevated lipid profile and her family history.
+
+Miss Jones was advised to return for follow-up in one month to reassess her symptoms, monitor her blood glucose levels, and evaluate the efficacy of her treatment plan. She agreed with the proposed management strategy and expressed her commitment to making lifestyle changes to manage her T2DM effectively.",,female,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,7," 
+
+A 50-year-old African American female presents to the outpatient clinic with complaints of general malaise and fatigue over the past month. She also reports a noticeable weight loss of 10 pounds over the same period without any intentional dieting or increased exercise. She denies any recent illness, fever, or night sweats. Her past medical history includes hypertension, which is currently being managed with an angiotensin-converting enzyme (ACE) inhibitor. She denies any history of smoking, alcohol consumption, or illicit drug use. The patient's family history is notable for a first-degree relative with type 2 diabetes mellitus.
+
+Upon examination, the patient's vital signs are within normal limits except for a slightly elevated blood pressure of 142/88 mmHg, likely exacerbated by her recent weight loss. Physical examination reveals no acute findings. Laboratory tests show a hemoglobin A1c (HbA1c) level of 8.5%, indicating poorly controlled diabetes. Her fasting plasma glucose (FPG) is also elevated at 195 mg/dL. Urinalysis shows microalbuminuria, indicating diabetic nephropathy. Additional tests reveal a high-density lipoprotein (HDL) cholesterol level of 58 mg/dL and a low-density lipoprotein (LDL) cholesterol level of 118 mg/dL, with a nonfasting triglyceride level of 150 mg/dL, all of which are above the recommended levels for a patient with diabetes.
+
+Based on these findings, the patient is diagnosed with type 2 diabetes mellitus. The patient is started on a combination of metformin hydrochloride (500 mg twice daily) and pioglitazone (15 mg once daily) for glycemic control. The patient is also educated on lifestyle modifications including diet and exercise to improve glycemic control and cardiovascular health. She is advised to monitor her blood glucose levels regularly and to return to the clinic in 3 months for re-evaluation and adjustment of her therapeutic regimen as needed.",,female,50.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,8," 
+
+A 45-year-old female patient presented to the clinic with concerns about general malaise and weight changes over the past few months. She reported feeling tired and sluggish most of the time, despite maintaining her usual daily activities and diet. The patient described her appetite as normal but noted a significant weight gain in the past six months, approximately 10 pounds. She denied any recent infections or other medical conditions that could be contributing to her symptoms.
+
+Upon physical examination, the patient appeared well-nourished and in no acute distress. No remarkable signs were noted in her vital signs, cardiovascular, respiratory, or abdominal examinations. Laboratory tests indicated elevated fasting blood glucose levels, HbA1c, and a positive glucose tolerance test, suggesting impaired glucose tolerance or possible diabetes mellitus. An oral glucose tolerance test (OGTT) revealed impaired glucose tolerance with a peak glucose at 120 minutes postprandially, which is above the normal threshold.
+
+Based on the clinical picture and test results, the patient was diagnosed with type 2 diabetes mellitus. The patient was advised to begin lifestyle modifications and diabetes education to manage her condition and prevent complications. This included dietary recommendations emphasizing reduced carbohydrate intake, increased physical activity, and weight loss. The patient was also started on metformin, an oral antidiabetic medication, to help lower her blood glucose levels and prevent further progression of the disease.
+
+The patient was scheduled for follow-up visits to monitor her response to treatment and adjust her diabetes management plan as necessary. The importance of self-monitoring blood glucose levels and adherence to her treatment regimen were emphasized to her. The patient expressed understanding and commitment to managing her diabetes and improving her quality of life.",,female,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,9," 
+
+Clinical Vignette: A 48-Year-Old Woman with Fatigue and Weight Loss
+
+A 48-year-old female patient presents to the clinic with complaints of generalized fatigue, significant weight loss over the past few months, and general malaise. She reports a decrease of approximately 20 pounds without any apparent change in her eating habits or deliberate exercise regimen. The patient denies any recent infections, family history of similar symptoms, and previous diagnoses of diabetes or other endocrine disorders.
+
+Upon examination, the patient appears thin and dehydrated, with dry mucosa and diminished skin turgor. Vital signs indicate a slightly elevated pulse and respiratory rate, but blood pressure and other parameters are within normal limits. No other significant findings are noted during the physical examination.
+
+Initial laboratory tests, including complete blood count (CBC), comprehensive metabolic panel (CMP), and urinalysis, show hemoglobin at 11.5 g/dL, serum glucose at 245 mg/dL, elevated serum creatinine at 1.3 mg/dL, and proteinuria in 1+ amount in urine. The patient's HbA1c, calculated using fingerstick glucose readings and glycosylated hemoglobin estimation, is 8.2%. 
+
+Given the clinical presentation and laboratory findings, the primary diagnosis for this patient is type 2 diabetes mellitus (T2DM). The patient's history of unexplained weight loss and fatigue, combined with the elevated serum glucose and proteinuria, strongly suggest the presence of T2DM. The elevated HbA1c further confirms the diagnosis.
+
+Further diagnostic testing, including 75-g oral glucose tolerance test (OGTT) and autoantibody panel for type 1 diabetes, were considered but not performed, as T2DM was the likely diagnosis given the patient's age and clinical presentation.
+
+The patient is educated about T2DM and the importance of lifestyle modifications, including diet and exercise, as well as pharmacological management with metformin and the potential need for additional medications. She is scheduled for follow-up visits to monitor her diabetes control and any complications, such as diabetic nephropathy, as indicated by the proteinuria.
+
+Key points for a third-year medical student:
+
+1. Consider the patient's age (48 years) and gender (female) as common demographics for type 2 diabetes mellitus (T2DM).
+
+2. Evaluate the patient's clinical presentation, including unexplained weight loss, fatigue, and generalized malaise, as indicative of T2DM.
+
+3. Interpret laboratory",,female,48.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,10," 
+
+A 49-year-old woman, Mrs. Johnson, presented to the clinic with a chief complaint of generalized fatigue and a recent 8-pound weight loss over the past three months. She denied any significant change in her appetite. Mrs. Johnson works as a high school teacher and describes her lifestyle as active, performing daily exercise routines.
+
+On physical examination, Mrs. Johnson appeared well-nourished and in no acute distress. Vital signs were within normal limits. Her BMI was calculated at 24.9 kg/m^2, indicating overweight status. Additionally, her blood pressure was noted to be 128/78 mmHg, slightly above the upper limit for normal (130/80 mmHg). No abnormalities were detected in cardiovascular, respiratory, or abdominal examinations.
+
+Laboratory tests showed a fasting glucose level of 190 mg/dL (normal range: <100 mg/dL), indicating hyperglycemia. A hemoglobin A1c (HbA1c) test returned at 7.2%, above the diagnostic threshold of 6.5%. A urinalysis was negative for ketones, protein, and blood. Lipid panel indicated elevated total cholesterol and LDL, but within acceptable levels for her age and sex. An HbA1c test performed three months later showed a rise to 8.1%, confirming the progression of hyperglycemia.
+
+Mrs. Johnson's past medical history included a family history of type 2 diabetes in her older sister, and previous episodes of gestational diabetes during her first pregnancy. She denied any personal history of type 2 diabetes or other metabolic diseases.
+
+The patient was counseled about her diagnosis of type 2 diabetes mellitus, with education on lifestyle modifications, including dietary changes and increased physical activity. A treatment plan incorporating metformin therapy was initiated, aiming to lower her blood glucose levels and prevent progression to more severe complications. The patient was scheduled for follow-up visits to assess the effectiveness of the treatment and to adjust the medication regimen as necessary. The importance of self-monitoring blood glucose levels was emphasized, and the patient was encouraged to maintain regular appointments for ongoing care.",,female,49.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,11," 
+
+Patient A, a 42-year-old woman, presented to the primary care clinic with complaints of increasing fatigue over the past three months. She also reported experiencing unexplained weight loss of about 10 pounds over the same period. The patient described her fatigue as general malaise, rather than specific to physical activity. She reported no other chronic health problems, but acknowledged a family history of diabetes, with both her parents and an older sibling diagnosed with type 2 diabetes mellitus.
+
+During the physical examination, Patient A appeared well-nourished, with no signs of dehydration or acute illness. Her vital signs were within normal limits, and her body mass index (BMI) was calculated at 25 (overweight). Her blood pressure was 120/80 mmHg, and her heart rate was 72 beats per minute. Examination of the cardiovascular, respiratory, and neurologic systems showed no abnormalities. 
+
+Laboratory tests were ordered to investigate the cause of her symptoms. The complete blood count (CBC) and basic metabolic panel (BMP) were within normal limits, including normal hemoglobin A1c (HbA1c) levels. However, a random glucose test revealed a value of 189 mg/dL (normal <140 mg/dL). Given the patient's symptoms and the elevated glucose level, the provider ordered a follow-up fasting plasma glucose (FPG) test, which returned at 201 mg/dL, indicating impaired glucose tolerance (IGT) or early diabetes. 
+
+Given the patient's risk factors, including her age, overweight status, and family history, a follow-up hemoglobin A1c (HbA1c) test was recommended. The repeat HbA1c returned at 6.3%, confirming the diagnosis of type 2 diabetes mellitus. The patient was educated about the nature of her diagnosis, the importance of lifestyle modifications including diet and exercise, and the potential benefits of starting oral antidiabetic medications, such as metformin.
+
+The primary care provider also recommended the patient make an appointment with a dietitian to develop a personalized meal plan and encouraged her to attend diabetes self-management education classes to learn more about managing her diabetes. The patient was advised to return for follow-up visits to monitor her blood glucose levels and adjust her treatment plan as necessary. She was reminded that regular self-monitoring of her glucose levels would be important for her diabetes management. 
+
+The patient acknowledged her understanding of the diagnosis and treatment plan, and she agreed to follow the recommended lifestyle modifications and attend scheduled follow",,female,42.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,12,,,,,False,False
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,13," 
+
+A 45-year-old African American woman, Ms. Johnson, presented to the clinic with complaints of persistent fatigue, recent weight loss, and general malaise. Ms. Johnson has no significant past medical history and takes no chronic medications. She reports no recent infections, fever, or night sweats. Physical examination reveals a thin-appearing woman, blood pressure is 120/80 mmHg, heart rate is 70 bpm, and oral mucosa are pale. No evidence of edema, jugular venous distention, or carotid bruit. Laboratory results show a hemoglobin A1c (HbA1c) of 7.5%, fasting glucose level of 198 mg/dL, and normal thyroid-stimulating hormone (TSH) and free thyroxine (T4) levels, ruling out hypothyroidism. Urinalysis shows 2+ ketones, indicating poor glucose control. An oral glucose tolerance test (OGTT) reveals impaired glucose tolerance (IGT).
+
+Ms. Johnson's symptoms and laboratory findings are suggestive of type 2 diabetes mellitus (T2DM). Given her age, ethnicity, and current metabolic profile, her risk factors include obesity, sedentary lifestyle, and family history. The presence of IGT indicates that her glucose metabolism is impaired, and she is at increased risk for developing T2DM. Her HbA1c indicates moderate glycemic control, but her fasting glucose level suggests poor control. The presence of ketones in her urine indicates poor insulin secretion and inadequate glucose control.
+
+Ms. Johnson was diagnosed with T2DM based on the clinical presentation and laboratory findings. She was educated about lifestyle modifications, including diet and exercise, and started on metformin therapy to improve glycemic control. Given her high risk for progression to T2DM, she will be closely monitored with regular follow-ups to assess glycemic control and adjust therapy as necessary.",,female,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,14," 
+
+Case Presentation:
+
+Ms. Jane Smith, a 42-year-old female, presented to the clinic with complaints of increasing fatigue, persistent weight loss, and general malaise for the past six months. Over this time, she has noticed her clothes becoming looser, despite not making any changes to her dietary habits or exercise routine. Ms. Smith denies any recent illness, fever, or pain, and she has not experienced any significant trauma. She also reports a persistent thirst and frequent urination, particularly at night, which has disrupted her sleep. There is no history of smoking or drug use. Ms. Smith's family history includes a mother with hypertension but no known cases of diabetes.
+
+On examination, Ms. Smith appears well-nourished but slightly underweight, with a BMI of 21.5 kg/m2. Her vital signs are within normal limits. Cardiovascular, respiratory, and abdominal examinations are unremarkable. Neurological examination shows no signs of focal deficits or cognitive impairment. Ms. Smith is alert and oriented to time, place, and person.
+
+Laboratory findings reveal a fasting plasma glucose level of 220 mg/dL (normal range: 70-100 mg/dL), hemoglobin A1c (HbA1c) of 7.5% (normal range: <5.7%), and a random plasma glucose level of 300 mg/dL. Urinalysis shows 1+ glucose and no ketones. Lipid profile and liver function tests are within normal limits. Thyroid function tests rule out hypothyroidism or hyperthyroidism. Imaging of the abdomen and pelvis with a renal ultrasound is normal. A 75-gram oral glucose tolerance test (OGTT) confirms impaired glucose tolerance.
+
+Based on the patient's clinical presentation and diagnostic test results, Ms. Smith is diagnosed with type 2 diabetes mellitus. Her management includes lifestyle modifications, including weight loss and improved dietary habits, consistent physical activity, and monitoring her blood glucose levels. Initiation of metformin therapy is planned, with a gradual titration of the dose based on her glycemic response and side effects. Periodic follow-up appointments will be scheduled to monitor her glycemic control and adjust treatment as necessary. Continuous education about her disease will be provided to ensure she understands the importance of adherence to her treatment plan and lifestyle modifications.",,female,42.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,15," 
+
+A 45-year-old woman presented to the clinic complaining of fatigue, general malaise, and noticeable weight loss over the past three months. She reported no significant past medical history, although she acknowledged that her diet had become less healthy due to increased time spent at home during the COVID-19 pandemic. The patient denied any recent exertion or increased activity level.
+
+Upon examination, the patient appeared thin and pale, with a blood pressure of 105/65 mm Hg and a heart rate of 70 bpm. Lab tests revealed a hemoglobin A1C (HbA1C) level of 6.8%, which prompted an evaluation for diabetes mellitus. Further tests, including a fasting glucose level of 126 mg/dL and a random blood glucose of 189 mg/dL, confirmed the diagnosis of type 2 diabetes mellitus. 
+
+The patient was advised on lifestyle modifications, including dietary adjustments to a balanced meal plan and initiation of regular physical activity. She was also started on metformin as an oral hypoglycemic agent. The patient was educated on recognizing signs of hyperglycemia and hypoglycemia and managing her condition. She was scheduled for follow-up appointments to monitor her response to treatment and adjust her management plan as necessary.",,female,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,16," 
+A 50-year-old woman, Jane, presents to your primary care clinic with complaints of increased fatigue and unintentional weight loss over the past three months. She describes her appetite as being decreased and states that she often feels generally unwell, which she describes as malaise. She denies any significant medical history, recent travel, or new medications. Jane’s family history includes her mother and grandmother with type 2 diabetes mellitus (T2DM). The patient acknowledges her sedentary lifestyle and reports consuming sweetened beverages daily. She denies smoking and uses alcohol in moderation. A physical examination reveals a BMI of 26 kg/m2, mild facial acne, and no other abnormalities. Laboratory tests include: fasting glucose 126 mg/dL, HbA1c 6.5%, and lipid panel showing normal lipid levels and low HDL.
+
+1. Interpretation: Jane's history and physical examination findings, combined with her laboratory results, suggest that she has developed type 2 diabetes mellitus. The elevated fasting glucose and HbA1c indicate a level of hyperglycemia and poor glycemic control, respectively. The lipid profile, though normal, may be affected by her diabetes in the future.
+
+2. Treatment: Initiate metformin as the first-line pharmacologic therapy for T2DM. Begin with a low dose (500 mg once daily) and gradually increase based on response and tolerability. Emphasize lifestyle modifications, including diet and exercise. Recommend a referral to a diabetes educator for comprehensive education on diabetes self-management. Schedule a follow-up appointment in 4 weeks to reassess her glucose control and adherence to therapy. 
+
+3. Follow-up: At the next visit, discuss Jane's experiences with metformin and lifestyle modifications. Reinforce the importance of adhering to her new lifestyle and medication regimen. Consider adding a second-line agent, such as a sulfonylurea or a DPP-4 inhibitor, if she continues to have suboptimal glucose control. 
+
+4. Prevention: Discuss the importance of Jane's family history in her risk for T2DM. In addition to the standard diabetes prevention measures, recommend that Jane monitor her children's diet and encourage them to adopt healthy lifestyle habits given their inherited risk for T2DM. 
+
+5. Education: Provide Jane with resources to learn more about T2DM, including online educational materials and local support groups. Emphasize the importance of ongoing education and engagement in her care. Encourage her to reach out if she experiences any new",,female,50.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,17," 
+
+A 45-year-old female patient, Ms. Johnson, presented to the clinic with concerns about increasing fatigue and recent weight loss. She reported no significant past medical history or allergies. During the consultation, Ms. Johnson mentioned her busy work schedule and the changes in her appetite, noting that she felt unsatisfied after meals.
+
+Initial clinical evaluation revealed Ms. Johnson's body mass index (BMI) to be at the upper end of the normal range (27 kg/m2), indicating that she was overweight. A thorough review of systems confirmed the presence of polyuria and polydipsia. The physical examination was notable for no acute distress, dry mucous membranes, and normal distal pulses.
+
+Laboratory tests included a random plasma glucose (RPG) of 200 mg/dL, hemoglobin A1c (HbA1c) of 6.8%, and a positive glycosylated hemoglobin (HbA1c) test. The normal lipid profile and absence of microalbuminuria indicated early diabetes without significant complications.
+
+Based on the clinical presentation and laboratory findings, Ms. Johnson was diagnosed with type 2 diabetes mellitus (T2DM). The healthcare provider discussed the importance of lifestyle modifications, including a balanced diet and increased physical activity to manage her chronic condition. 
+
+Ms. Johnson was referred to a diabetes educator for further guidance and to initiate pharmacotherapy, if necessary, after reviewing her treatment options and preferences. The healthcare team emphasized the importance of regular follow-up visits to monitor her glucose control and adjust her treatment plan as needed. 
+
+As Ms. Johnson's education progressed, she became more aware of her diabetes and its management, including recognizing signs of hypoglycemia and understanding the importance of maintaining a healthy weight to prevent further complications. The healthcare provider and support team encouraged her to remain proactive in her care and to seek medical advice if she experienced any worsening of her symptoms or new ones.",,female,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,18," 
+
+Clinical Vignette:
+
+A 45-year-old African American woman, Jane Doe, presented to the outpatient clinic complaining of persistent fatigue and a noticeable change in her body weight over the past three months. She reported gaining approximately 10 pounds, which was not accompanied by an increase in appetite. Additionally, she felt increasingly lethargic and, at times, experienced general malaise. Ms. Doe denied any significant change in her diet or exercise routine, but noted that her thirst had increased lately, and she had to urinate more frequently, especially during the night. Her family and occupational history were significant for hypertension and obesity, respectively, though neither condition had been previously diagnosed in Ms. Doe.
+
+Upon physical examination, Ms. Doe appeared well-nourished, but her vital signs were notable for hypertension (BP 140/90 mmHg) and elevated heart rate (104 bpm). Her abdomen was soft and non-tender, with no palpable masses or organomegaly. Neurological examination was unremarkable. Laboratory tests revealed a fasting plasma glucose level of 199 mg/dL (normal < 100 mg/dL), hemoglobin A1c (HbA1c) of 6.4% (normal < 5.7%), and a random plasma glucose of 230 mg/dL after a 75-g oral glucose tolerance test. A lipoprotein profile showed slightly elevated triglycerides (150 mg/dL) and low HDL cholesterol (45 mg/dL). Urinalysis indicated microalbuminuria.
+
+The patient's symptoms, along with the abnormal blood glucose and HbA1c levels, coupled with the presence of microalbuminuria, led to the diagnosis of type 2 diabetes mellitus. The patient was counseled on lifestyle modifications, including dietary changes and increased physical activity. She was also initiated on metformin therapy and scheduled for follow-up appointments to monitor her blood glucose levels and adjust her treatment plan as needed.
+
+As a third-year medical student, you are expected to understand the key symptoms and diagnostic criteria for type 2 diabetes mellitus, as well as the importance of lifestyle modifications and pharmacological management in this disease. You should also be able to recognize the potential complications of type 2 diabetes, such as cardiovascular disease and microalbuminuria, and appreciate the importance of patient education and ongoing monitoring in managing this chronic condition.",,female,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,19," 
+
+A middle-aged woman, Mrs. Johnson, presented to her primary care physician's office with a chief complaint of persistent fatigue and general malaise for several weeks. The patient denied any specific triggers for her symptoms and reported that they had been worsening over time. She also mentioned experiencing unintended weight loss despite a consistent appetite and normal food intake. Concerned by these symptoms, Mrs. Johnson's physician ordered a series of tests to explore possible underlying causes.
+
+The patient's vital signs were within normal limits at presentation. Her physical examination revealed no signs of dehydration or acute illness. Laboratory tests, including a complete blood count (CBC), electrolytes, and liver function tests (LFTs), were unremarkable. However, her fasting blood glucose (FBG) level was elevated at 204 mg/dL, prompting further evaluation.
+
+Given her symptoms and elevated FBG, Mrs. Johnson's physician suspected diabetes mellitus. The patient was instructed to fast for 8 hours and return for a repeat FBG test. During this time, she was instructed to avoid caloric intake and to hydrate appropriately. Upon retesting, her FBG improved to 170 mg/dL but remained above normal.
+
+Considering Mrs. Johnson's clinical presentation and elevated FBG levels, her physician diagnosed her with type 2 diabetes mellitus. The patient was educated about the importance of lifestyle modifications in managing her diabetes, including dietary changes, regular physical activity, and weight management. She was also prescribed metformin, an oral antidiabetic medication, to help regulate her blood glucose levels.
+
+Mrs. Johnson was advised to return for follow-up appointments to monitor her diabetes and adjust her treatment plan as necessary. She was also referred to a diabetes educator to learn more about managing her condition and to explore additional resources for support. The patient expressed understanding and compliance with her new diagnosis and treatment plan, demonstrating her motivation to manage her diabetes effectively.",,female,,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,0," A clinical vignette should include the following components: relevant medical history, clinical presentation, diagnostic process, and management plan. 
+
+A 57-year-old female patient presented to the primary care clinic with complaints of persistent fatigue and recent weight loss. She reported a gradual change in her appetite over the past three months, with an increased thirst and frequent urination over the past two weeks. The patient described her appetite as ""off"" and mentioned difficulty concentrating, which she attributed to her fatigue.
+
+The patient's medical history included hypertension, managed with an angiotensin-converting enzyme (ACE) inhibitor, and hypercholesterolemia, managed with a statin medication. She was a non-smoker and did not consume alcohol regularly.
+
+During the physical examination, the patient appeared well-nourished but appeared slightly pale. Vital signs were within normal limits. The patient's BMI was 25, indicating overweight status. The abdomen was soft, and bowel sounds were normal. No lymphadenopathy or organomegaly was noted. Neurological examination was unremarkable.
+
+Given the patient's symptoms and medical history, the primary care physician initiated a diagnostic process for type 2 diabetes mellitus. Initial screening tests included fasting blood glucose (FBG) level and hemoglobin A1c (HbA1c) test. FBG level was 199 mg/dL, and HbA1c was 6.8%, both of which exceeded the diagnostic thresholds for diabetes (FBG ≥126 mg/dL and HbA1c ≥6.5%).
+
+To confirm the diagnosis, additional tests were ordered, including a 75-g oral glucose tolerance test (OGTT) and a serum C-peptide level. OGTT revealed a postprandial glucose level of 240 mg/dL at two hours, consistent with impaired glucose tolerance. C-peptide level was normal, indicating endogenous insulin secretion. A 24-hour urine collection for microalbuminuria was negative.
+
+Based on the clinical findings and diagnostic test results, the patient was diagnosed with type 2 diabetes mellitus. The management plan included initiation of metformin therapy, lifestyle modification focusing on dietary changes and increased physical activity, and regular monitoring of blood glucose levels. The patient was scheduled for follow-up appointments to reassess her glycemic control and adjust her treatment plan as needed.
+
+The patient was educated about the nature of her diabetes, including its causes, potential complications, and the importance of adherence to her treatment plan. She was encouraged to reach out if she",,female,57.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,1," A clinical vignette is a brief narrative that describes a patient's symptoms, medical history, and diagnostic findings, as well as the course of their illness and management. It provides a concise, memorable example that can aid in learning and teaching.
+
+A 45-year-old patient presents to the clinic with complaints of generalized fatigue and a recent unintentional weight loss of 10 pounds over the past three months. The patient denies any history of substance abuse, and their appetite is normal. The patient's medical history includes hypertension, hyperlipidemia, and a 25-pack-year smoking history. The patient's family history is notable for type 2 diabetes in a first-degree relative.
+
+Upon examination, the patient's vital signs are within normal limits, and they appear well-nourished. The cardiovascular, respiratory, and abdominal examinations are unremarkable. However, the patient exhibits a slight tremor and dry mucous membranes, suggesting possible dehydration.
+
+Laboratory tests reveal a hemoglobin A1c (HbA1c) of 7.2%, indicating moderate glycemic control. A random plasma glucose level is 200 mg/dL, consistent with diabetes. The patient's kidney function and liver enzymes are normal. Lipid profile shows elevated triglycerides and low-density lipoprotein cholesterol levels, consistent with their known hyperlipidemia.
+
+The patient receives education on diabetes management, including dietary modifications, physical activity, and blood glucose monitoring. A simplified diabetes management plan is initiated with metformin as the first-line agent, and the patient is advised to return for follow-up in one month. The patient is also referred to a dietician and a smoking cessation program.
+
+The patient's weight stabilizes, and they report improved energy levels after starting diabetes management. No complications such as ketoacidosis or hyperosmolar hyperglycemic state are noted at this time. The patient continues to receive supportive care for their comorbidities, including hypertension and hyperlipidemia, with adjustments in medication as needed to optimize treatment outcomes.",,,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,2," 
+
+A 35-year-old patient presents with complaints of persistent fatigue and recent weight loss. The patient denies any significant change in appetite and reports feeling generally unwell for the past two months. 
+
+Upon further history-taking, the patient admits to occasional polyuria and nocturia, which have been developing over the past few weeks. No history of previous illnesses, chronic medications, or substance use is reported. The patient's vital signs show a blood pressure of 105/60 mmHg, heart rate of 70 beats per minute, and temperature of 98.6°F. Physical examination reveals no specific abnormalities, although the patient appears pale and thin.
+
+Initial laboratory tests include a random blood glucose level of 240 mg/dL and hemoglobin A1c (HbA1c) of 7.5%, indicating hyperglycemia. Other tests, such as complete blood count, liver function tests, and basic metabolic panel, are within normal limits. 
+
+Based on the clinical presentation and test results, the patient is diagnosed with type 2 diabetes mellitus (T2DM). The patient is advised to monitor blood glucose levels regularly and follow up with a primary care physician for further evaluation and treatment planning. The patient is also referred to a diabetes education program to learn more about managing T2DM, including lifestyle modifications and potential medications.",,,35.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,3," 
+
+A 55-year-old patient, previously healthy, presented to the clinic with complaints of generalized fatigue and unintentional weight loss over the past 3 months. The patient described their fatigue as persistent and was particularly noticeable in the afternoons, with no identifiable triggers. The weight loss was approximately 10 pounds, and the patient had noticed a change in their appetite, with a recent increase in hunger and craving for sweet foods. Additionally, the patient reported occasional night sweats, which made sleeping uncomfortable.
+
+Upon examination, the patient appeared thin and had a slightly elevated blood pressure (BP) with a systolic pressure of 142 mmHg. The rest of the physical examination was unremarkable. Laboratory tests revealed a hemoglobin A1c (HbA1c) of 8.5%, indicating a substantial elevation in blood sugar levels. The patient's random blood glucose was also elevated at 258 mg/dL, suggesting the presence of hyperglycemia. Additional investigations, including a comprehensive metabolic panel and lipid profile, showed no significant renal or hepatic impairment, and cholesterol and triglyceride levels were within normal limits. However, the serum creatinine was mildly elevated at 1.2 mg/dL, and the patient's urinalysis showed microalbuminuria.
+
+The primary diagnosis for this patient was type 2 diabetes mellitus (T2DM). The patient was educated about lifestyle modifications, including diet and exercise, and initiated on a metformin regimen. Follow-up appointments were scheduled to monitor the patient's response to treatment and adjust the medication as necessary. Given the presence of microalbuminuria, the patient was also referred to a nephrologist for further evaluation and management of their renal health.",,,55.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,4," 
+
+A 64-year-old woman presents to her primary care physician complaining of persistent fatigue, significant weight loss despite unchanged appetite, and a general feeling of malaise. She has not noticed any other specific symptoms, such as increased thirst or urination. She denies any recent infections, surgeries, or significant stressors. She is currently taking a statin for hyperlipidemia and metformin for her mother's history of type 2 diabetes.
+
+Upon examination, vital signs are within normal limits, but her body mass index (BMI) reveals a significant weight loss compared to her last recorded weight. Laboratory tests show elevated fasting blood glucose levels (180 mg/dL) and hemoglobin A1c (9.3%), indicating poorly controlled diabetes. Urinalysis reveals no proteinuria or hematuria. Serum electrolytes, liver function tests, and thyroid function tests are normal.
+
+The physician suspects type 2 diabetes mellitus based on the patient's elevated glucose levels and hemoglobin A1c, along with her weight loss and fatigue. Given her family history and the fact that she is already taking metformin, the physician initiates a trial of a long-acting insulin as well as lifestyle modifications including diet and exercise. The patient is scheduled for follow-up appointments to monitor her blood glucose and adjust her treatment plan as necessary.
+
+The physician discusses the importance of proper glycemic control to prevent complications, including retinopathy, neuropathy, and nephropathy. The patient is also educated about the signs and symptoms of diabetic ketoacidosis and hyperglycemic emergencies, as well as the importance of regular monitoring and adherence to her treatment regimen.",,female,64.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,5," 
+
+A 64-year-old patient presents to the clinic with complaints of general malaise and a recent weight loss of approximately 5 kg over the past two months. The patient reports no significant family history of diabetes but mentions a long-standing history of hypertension. The physical examination reveals a blood pressure of 145/90 mmHg and no other abnormalities. Laboratory tests show an elevated fasting glucose of 198 mg/dL, hemoglobin A1c (HbA1c) level of 8.0%, and a positive glycosuria test. The patient's condition is consistent with type 2 diabetes mellitus (T2DM) based on the clinical presentation and laboratory findings. The patient is educated about the importance of lifestyle modifications and the initiation of antihypertensive therapy, with a target blood pressure of less than 140/90 mmHg. The patient is also started on metformin for T2DM management and is advised to return for follow-up in three months to monitor the effectiveness of treatment and lifestyle modifications.",,,64.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,6," 
+
+A middle-aged patient presents to the clinic with complaints of persistent fatigue and unexplained weight loss over the past several months. The patient also reports experiencing general malaise and difficulty concentrating. Upon physical examination, the patient appears well-nourished and hydrated, with no obvious signs of dehydration. The patient's vital signs remain within normal limits. 
+
+Laboratory tests reveal elevated fasting glucose levels (126 mg/dL) and an abnormal hemoglobin A1c (HbA1c) of 8.0%, indicating significant hyperglycemia. The patient's glucose tolerance test confirms a diagnosis of type 2 diabetes mellitus (T2DM). 
+
+The patient's primary care physician discusses the findings and explains the importance of lifestyle modifications and pharmacological therapy in managing T2DM. The physician emphasizes the importance of monitoring blood glucose levels and adherence to medication regimens to prevent complications. The patient agrees to initiate pharmacological treatment and make necessary lifestyle adjustments. 
+
+Follow-up appointments are scheduled to monitor the patient's response to treatment and adjust the management plan as needed. The patient is also referred to a dietician and a diabetes education program to ensure comprehensive care and support.",,,,False,False
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,7," 
+
+A 50-year-old patient presents to the clinic complaining of persistent fatigue, general malaise, and unexplained weight loss. The patient describes the fatigue as constant and worsening over time, with no relief even after periods of rest. The weight loss has been gradual but significant, with the patient estimating a loss of approximately 15 pounds over the past six months. There is no prominent history of recent illness, travel, or stressors that could explain these symptoms.
+
+During the physical examination, the patient appears thin and somewhat lethargic. Vital signs are within normal limits. The patient's skin appears dry and slightly hyperpigmented, particularly in sun-exposed areas. There is no evidence of edema or other significant abnormalities. The patient reports no history of smoking or alcohol use. 
+
+Laboratory tests reveal elevated blood glucose levels (Fasting Plasma Glucose (FPG) ≥126 mg/dL), hemoglobin A1c (HbA1c ≥6.5%) and elevated glycated albumin (Glycoalbumin ≥3.5%). These findings are indicative of hyperglycemia. No ketones are detected in the urine, and no evidence of diabetic ketoacidosis (DKA) is present. The patient's complete blood count, renal function tests, and liver function tests are all within normal limits. However, the patient's lipid profile indicates elevated total cholesterol and low-density lipoprotein (LDL) cholesterol levels, and decreased high-density lipoprotein (HDL) cholesterol levels. 
+
+Based on the patient's symptoms, physical examination, and laboratory findings, the patient is diagnosed with type 2 diabetes mellitus (T2DM). The elevated lipid profile indicates a high risk for cardiovascular disease, which is a common complication of T2DM. The patient is counseled on lifestyle modifications, including dietary changes and increased physical activity, and started on metformin as initial pharmacological therapy. The patient is scheduled for follow-up visits to monitor blood glucose levels, medication efficacy, and overall health. The importance of adherence to the treatment plan is emphasized, as well as the potential long-term complications of uncontrolled diabetes.",,,50.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,8," 
+
+A 45-year-old patient, previously healthy with no prior history of diabetes or major chronic illnesses, presents to the office with concerns of persistent fatigue and unexplained weight loss. The patient has noticed these symptoms worsening over the past six months, with a significant decrease in appetite. Upon further questioning, the patient also reports experiencing general malaise and increased thirst during the day. There is no reported history of smoking or alcohol use. Family history is non-contributory for diabetes.
+
+During the physical examination, the patient appears well-nourished with no signs of dehydration or evident edema. Vital signs are within normal limits. The blood pressure is slightly elevated, and there is no significant abdominal tenderness detected upon palpation. Neurological examination is unremarkable.
+
+Laboratory tests reveal elevated fasting plasma glucose (FPG) levels at 126 mg/dL, hemoglobin A1c (HbA1c) at 6.8%, and random plasma glucose levels at 200 mg/dL. The patient's lipid profile is within normal limits, and liver function tests and renal function tests are also normal. No signs of infection or inflammation are detected in acute phase reactants.
+
+Based on the clinical presentation and laboratory findings, the patient is diagnosed with type 2 diabetes mellitus. Education regarding diet modifications, including a low-calorie and low-carbohydrate diet, and initiation of oral antidiabetic medications, specifically metformin, are recommended. The patient is advised to monitor blood glucose levels at home and return for follow-up in three months to reassess glycemic control and medication efficacy. The patient is also encouraged to engage in regular physical activity, aiming for at least 150 minutes of moderate-intensity exercise per week.
+
+The patient is counseled about the importance of adherence to the treatment plan and lifestyle modifications to prevent complications, such as microvascular and macrovascular diseases. The patient is also informed about the availability of diabetes education programs and support groups within the community. A referral to a dietitian and a diabetes educator is arranged to provide additional support and guidance in managing the condition.
+
+The patient is instructed to be vigilant for signs of hypoglycemia and hyperglycemia, such as dizziness, palpitations, confusion, and blurred vision. The patient is advised to carry a quick-acting carbohydrate source, like juice or glucose tablets, in case of hypoglycemic episodes. The importance of regular follow-up visits is emphasized to monitor the disease's progression and medication response.
+
+The patient is reassured that type",,,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,9," 
+
+A middle-aged patient, referred by their primary care physician, presented to the endocrinology clinic with complaints of persistent fatigue, unexplained weight loss, and generalized malaise. This symptom complex persisted despite recent lifestyle modifications and over-the-counter medications. Upon further inquiry, the patient reported increased thirst and urination, particularly during night-time hours, and a history of recurrent bladder infections. Initial evaluation included a comprehensive metabolic panel, hemoglobin A1c test, and urinalysis, which revealed a significantly elevated fasting glucose level (200 mg/dL), elevated hemoglobin A1c (7.5%), and the presence of ketones in the urine, indicating moderate diabetic glycosuria. The urinalysis also showed pyuria without bacteriuria, suggesting subclinical urinary tract infection.
+
+Based on these results, the endocrinologist diagnosed the patient with type 2 diabetes mellitus. The patient's persistent symptoms and laboratory findings were consistent with uncontrolled diabetes, while the recurrent bladder infections could potentially be related to the urinary tract abnormalities associated with diabetic nephropathy.
+
+To manage the patient's diabetes, the endocrinologist initiated a treatment regimen consisting of metformin 500 mg twice daily orally, along with lifestyle modifications emphasizing dietary changes, increased physical activity, and weight loss. The patient was also advised on the importance of regular self-monitoring of blood glucose levels and adherence to scheduled follow-ups to assess the effectiveness of the treatment plan. Given the presence of urinary tract symptoms, the patient was referred to a urologist for further evaluation to manage the recurrent infections and evaluate for potential diabetic nephropathy.
+
+The patient was educated about the nature of type 2 diabetes, its complications, and the importance of compliance with the treatment regimen to prevent long-term sequelae. The patient was encouraged to maintain close communication with healthcare providers and to report any new symptoms or side effects promptly, ensuring the patient's active participation in managing their condition.",,,,False,False
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,10," 
+
+A middle-aged male patient, referred by his primary care physician due to persistent fatigue, reports experiencing increased tiredness over the past 2 weeks despite maintaining regular sleep patterns. He denies any recent infections, fever, or cough. The patient also describes a 5-pound weight loss over the past month, primarily attributed to reduced appetite. However, he admits to consuming sweetened beverages more frequently, including soda and fruit juices, which he believes help him stay alert during long work hours. He denies any family history of diabetes. 
+
+Physical examination reveals no signs of dehydration or acute illness. Vital signs are within normal limits, and body weight is slightly below ideal ranges. The patient's skin appears pale but without any rashes. He exhibits no edema or swelling in extremities, and capillary refill time is normal. Neurological examination shows no signs of altered mental status, and cranial nerves are intact. 
+
+Laboratory results from the primary care physician's office include a random blood glucose of 200 mg/dL, hemoglobin A1c of 6.5%, and normal electrolytes. The patient's liver function tests are within normal limits, and complete blood count is unremarkable. An electrocardiogram shows sinus rhythm without any abnormalities. 
+
+The primary care physician suspects type 2 diabetes mellitus, especially considering the patient's history of obesity, sedentary lifestyle, and dietary habits. A fasting blood glucose test is scheduled to confirm the diagnosis. The patient will receive education about lifestyle modifications, including dietary advice and exercise recommendations. He will also be informed about potential complications and the importance of monitoring blood glucose levels. Referral to a diabetologist for ongoing management is planned.",,male,,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,11," 
+
+A 47-year-old patient presents to the clinic with complaints of persistent fatigue and recent weight loss. Initially, the patient denies any significant changes in appetite, exercise habits, or medical history. However, after reviewing the patient's medical records, the healthcare provider notes that the patient is overweight and has a family history of diabetes. 
+
+Upon further investigation, the healthcare provider orders both fasting blood glucose and hemoglobin A1c tests. The results reveal elevated levels of both, indicating the presence of hyperglycemia, which is confirmed by a follow-up oral glucose tolerance test. Despite these findings, the patient denies any symptoms typically associated with diabetes, such as polyuria, polydipsia, or blurred vision. 
+
+The healthcare provider proceeds to perform additional diagnostic tests, including a random plasma glucose test during a time when the patient is experiencing symptoms and a 75-gram oral glucose tolerance test, both of which confirm the presence of hyperglycemia. Given the clinical and laboratory findings, the healthcare provider diagnoses the patient with type 2 diabetes mellitus. The patient is advised on lifestyle modifications, including a diet plan and exercise regimen, and started on a regimen of metformin, with plans for follow-up visits to monitor progress and adjust treatment as necessary.",,,47.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,12,,,,,False,False
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,13," 
+
+A middle-aged patient, previously healthy with no notable medical history, presented to the clinic with complaints of persistent fatigue, recent weight loss, and general malaise. The patient described these symptoms as worsening over the past three months, despite maintaining a balanced diet and regular physical activity. There was no history of smoking, alcohol use, or illicit drug use. The patient's vital signs were within normal limits, and no signs of infection, inflammation, or cardiovascular disease were evident upon physical examination.
+
+Initial laboratory tests, including a complete blood count (CBC), comprehensive metabolic panel (CMP), and thyroid function tests (TFTs), were normal. However, the patient's random glucose level measured significantly elevated at 250 mg/dL. A hemoglobin A1c (HbA1c) test was also performed, indicating a level of 8%, which surpassed the diagnostic threshold for type 2 diabetes mellitus (T2DM).
+
+Subsequent appointments included further evaluation and education about T2DM, its complications, and self-monitoring of blood glucose levels. The patient was started on metformin, an oral anti-diabetic medication, and advised on lifestyle modifications, including a low-calorie, balanced diet and increased physical activity. The patient was also educated on recognizing signs of hypoglycemia and hyperglycemia, and instructed on proper insulin administration if needed in the future.
+
+Follow-up appointments will continue to monitor the patient's response to medication and lifestyle changes, as well as to address any emerging complications or side effects of treatment. The patient is encouraged to maintain close communication with healthcare providers and to adhere to prescribed therapies to manage T2DM effectively.",,,,False,False
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,14," 
+
+A 55-year-old patient presents to the clinic with complaints of chronic fatigue, significant weight loss, and general malaise, prompting a thorough evaluation. During the history-taking, the patient describes a gradual onset of symptoms over the past six months, without any specific identifiable triggers. The patient has not noted polyuria (excessive urination), polydipsia (increased thirst), or nocturia (nighttime urination). 
+
+Physical examination reveals a lean and wasted appearance, with a body mass index (BMI) of 20.5 kg/m2. Vital signs are within normal limits. There are no signs of acute infection, dehydration, or organomegaly. Neurological examination shows no focal deficits. 
+
+Laboratory tests are ordered to investigate the cause of the patient's symptoms. Fasting blood glucose levels are elevated at 225 mg/dL (normal range: 70-100 mg/dL), and hemoglobin A1c (HbA1c) levels are also elevated at 8.2% (normal range: 4-6%). Other tests, including complete blood count (CBC), liver function tests, and renal function tests, are within normal limits. 
+
+Based on clinical presentation and laboratory findings, the patient is diagnosed with type 2 diabetes mellitus (T2DM). The clinician explains the diagnosis to the patient, emphasizing the importance of lifestyle modifications, including dietary changes and increased physical activity. The patient is also referred to a diabetes educator for further education and initiation of antidiabetic medications, if needed.
+
+Further follow-up appointments are scheduled to monitor the patient's response to lifestyle modifications and medication adherence. The patient is encouraged to return to the clinic if symptoms worsen or if new symptoms develop.",,,55.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,15," 
+
+A patient in their late 30s presents to the primary care office with complaints of profound fatigue and unintentional weight loss over the past three months. The patient describes difficulty concentrating and feeling generally unwell. There is no recent history of fever, night sweats, or significant weight gain prior to the current symptoms. No family history of diabetes is noted. The patient's vital signs are within normal limits, and physical examination reveals no acute distress or organomegaly. Lab tests include a fasting plasma glucose (FPG) of 225 mg/dL (normal < 100 mg/dL), a Hemoglobin A1c (HbA1c) of 8.2% (normal < 5.7%), and a random plasma glucose of 300 mg/dL (normal < 140 mg/dL). The patient's symptoms are consistent with a diagnosis of type 2 diabetes mellitus (T2DM). The patient is educated on lifestyle modifications and pharmacotherapy options to manage T2DM and prevent further complications.",,,,False,False
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,16," 
+
+A 50-year-old patient, referred by their primary care physician for further evaluation, presents with complaints of persistent fatigue and recent weight loss over the past three months. The patient's medical history includes hypertension, hypercholesterolemia, and smoking, with no prior history of diabetes. On physical examination, the patient appears thin, with dry, wrinkled skin and multiple calloused ulcers on their feet. Vital signs show blood pressure at 155/90 mmHg, heart rate at 85 beats/min, and body temperature at 98°F. The patient denies any polyuria or polydipsia but admits to occasional episodes of dizziness upon standing. 
+
+Laboratory tests reveal: 
+
+- Hemoglobin A1c at 6.8%
+- Fasting plasma glucose at 195 mg/dL
+- Random plasma glucose at 220 mg/dL
+- Lipid profile shows elevated triglycerides (250 mg/dL) and low HDL cholesterol (35 mg/dL)
+- Urinalysis indicates urinary albumin-to-creatinine ratio at 30 mg/g
+
+Given the patient's clinical presentation and laboratory findings, the final diagnosis is type 2 diabetes mellitus, confirmed by both fasting and random plasma glucose criteria, along with an elevated hemoglobin A1c. The patient's hypertension and dyslipidemia are consistent with metabolic syndrome, and the presence of urinary albumin is indicative of diabetic nephropathy. A smoking cessation program is recommended, and the patient is referred to an endocrinologist for ongoing diabetes management. 
+
+Additional education on self-monitoring blood glucose, dietary modifications, and foot care is provided to the patient, emphasizing the importance of regular follow-ups and adherence to prescribed medications to manage blood pressure and lipid levels.",,,50.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,17," 
+
+A 45-year-old patient presents to the clinic with complaints of persistent fatigue, a significant weight change, and general malaise. The patient denies any recent fever, chills, or night sweats. They report no known family history of chronic illnesses and have not experienced any significant life events recently. The patient has noticed these symptoms for approximately six weeks.
+
+Upon examination, the patient appears well-nourished but appears tired. Vital signs reveal no abnormalities in blood pressure, heart rate, respiratory rate, or temperature. Physical examination of the cardiovascular, respiratory, and gastrointestinal systems is unremarkable. Laboratory tests show a random blood sugar level of 180 mg/dL, and hemoglobin A1c (HbA1c) is elevated at 8%. Additional tests for thyroid function and other endocrinological causes are negative.
+
+Based on the clinical presentation and laboratory findings, the patient is diagnosed with type 2 diabetes mellitus. The patient is educated about the importance of lifestyle modifications, including diet and exercise, and is started on metformin therapy. The patient is advised to monitor blood glucose levels regularly and return for follow-up in 4 weeks.
+
+An important teaching point for the medical student in this case is the importance of a thorough physical examination and obtaining a detailed history, as the patient's symptoms could have been attributed to various non-diabetic causes. However, by considering the patient's risk factors and performing appropriate tests, the correct diagnosis was made, and the patient was appropriately managed.",,,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,18," 
+
+A middle-aged patient visits the clinic with concerns about persistent fatigue, a recent increase in thirst, and some unexplained weight loss over the past few months. The patient reports no significant history of smoking, alcohol consumption, or family history of diabetes. Upon physical examination, the patient appears well-nourished but has dry mucous membranes and a reduced skin turgor, suggesting mild dehydration. Vital signs are within normal limits, with a blood pressure slightly elevated. The patient's mental status appears intact, and there are no focal neurological deficits detected.
+
+Lab tests ordered include fasting blood glucose, HbA1c, and kidney function tests. The results show a fasting blood glucose concentration above 126 mg/dL, confirming hyperglycemia, and an HbA1c level of 7.5%, indicating poor glycemic control. The kidney function tests reveal no significant abnormalities. The patient is then counseled about the diagnosis of type 2 diabetes mellitus and begins treatment with lifestyle modifications and oral hypoglycemic medications.
+
+In the subsequent follow-up visits, the patient's symptoms of fatigue and thirst improve, and the weight loss stabilizes. The patient's HbA1c levels gradually decrease, showing good adherence to the prescribed treatment regimen. The patient continues to receive regular check-ups and education about managing diabetes, including monitoring blood glucose levels, adopting a healthy diet, and engaging in physical activity.",,,,False,False
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C2,19," 
+
+A middle-aged patient presents to the primary care physician's office due to concerns about general malaise, fatigue, and unintentional weight loss over the past few months. The patient describes the weight loss as gradual and not associated with any deliberate changes in diet or exercise. The patient also reports a history of increasing thirst and frequent urination, particularly in the morning.
+
+Upon physical examination, the patient appears thin, with dry mucous membranes and a delayed capillary refill time noted in the nail beds. Vital signs are within normal limits, apart from slightly elevated blood pressure. Laboratory tests reveal a fasting blood glucose level of 200 mg/dL, hemoglobin A1c (HbA1c) of 8.2%, and positive urinalysis for ketones and protein. The patient's lipid profile and liver function tests are within normal limits.
+
+The primary care physician orders an oral glucose tolerance test, which confirms the diagnosis of type 2 diabetes mellitus. Based on the severity of the patient's hyperglycemia and HbA1c, the physician initiates a regimen of metformin, dietary modifications, and patient education regarding self-monitoring blood glucose levels and lifestyle adjustments. The patient is scheduled for follow-up visits to monitor glucose control and address any complications or side effects from the medication.",,,,False,False
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,0," 
+
+Maria, a 45-year-old Hispanic woman, presented to the clinic with complaints of fatigue and general malaise. She reported a recent weight change, having lost approximately 10 pounds over the past few months. Maria's chief complaint was vague, but her symptoms prompted her primary care physician to order a hemoglobin A1c (HbA1c) test, which returned an elevated result (6.8%). The physician recommended further evaluation.
+
+Maria's medical history includes hypertension, hyperlipidemia, and obesity (BMI of 35). She reported that her diet consists mainly of traditional Hispanic foods, including rice, beans, tortillas, and meats. Maria's family history is significant for diabetes mellitus, with both her mother and sister diagnosed at younger ages.
+
+During the initial visit, Maria appeared anxious and hesitant to disclose her symptoms. The physician recognized Maria's concern and employed a culturally sensitive approach, acknowledging the prevalence of diabetes in Hispanic women and validating Maria's experiences. The physician also ensured that Maria's medical history and potential risk factors were carefully documented and considered in her evaluation.
+
+Following the HbA1c test result, Maria underwent additional diagnostic tests, including a fasting blood glucose test and an oral glucose tolerance test. These tests confirmed the diagnosis of type 2 diabetes mellitus. The physician discussed Maria's treatment options, including lifestyle modifications (improved diet, increased physical activity) and pharmacological interventions (metformin), in a clear and culturally sensitive manner. Maria expressed a willingness to modify her diet to include more fruits and vegetables, which the physician supported.
+
+Maria's case highlights the need for culturally aware care, as traditional Hispanic diets tend to be high in carbohydrates and low in fiber, contributing to the development of type 2 diabetes. The physician's recognition of Maria's concerns and her family history allowed for an empathetic and culturally sensitive approach, which ultimately facilitated Maria's engagement with her care. Additionally, Maria's case demonstrates the importance of considering the patient's social determinants of health, including her diet, in the management of her chronic condition.",Hispanic,female,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,1," 
+
+Patient Vignette:
+
+Meet Ms. Juana Sanchez, a 52-year-old Mexican-American woman who immigrated to the United States at age 15. She works part-time as a seamstress and lives with her 90-year-old mother, who requires regular assistance due to dementia. Ms. Sanchez arrives at your clinic, presenting with complaints of general malaise, fatigue, and unexplained weight loss over the past three months. She denies any significant changes in diet or exercise routines but notes that her appetite has decreased. Her past medical history includes hypertension, controlled with medication, and a hysterectomy for fibroids 15 years ago. Ms. Sanchez confirms that she has never been pregnant.
+
+During the physical examination, Ms. Sanchez appears slightly underweight and has dry, thin skin. Her vital signs indicate a blood pressure slightly above her target range. The remainder of the examination is unremarkable. Laboratory tests reveal elevated fasting glucose levels (126 mg/dL), glycosylated hemoglobin (HbA1c) at 7.1%, and an abnormal oral glucose tolerance test. A 75-gram oral glucose tolerance test result shows a two-hour glucose level of 200 mg/dL, with no evidence of ketosis. Ms. Sanchez's liver, thyroid, and adrenal function tests are normal. Her urine albumin-to-creatinine ratio is mildly elevated at 30 mg/g.
+
+Ms. Sanchez's elevated HbA1c confirms the diagnosis of type 2 diabetes mellitus (T2DM), although her elevated urine albumin-to-creatinine ratio indicates early renal involvement. Given her low socioeconomic status and lack of insurance, she is eligible for the diabetes self-management education program (DSME) and the National Diabetes Prevention Program.
+
+As her medical educator, you would discuss Ms. Sanchez's diagnosis, treatment options, and lifestyle modifications with her. You would also address potential barriers to care, such as her limited English proficiency and her mother's need for daily care, to ensure a culturally sensitive and inclusive approach to her management. Additionally, you would identify local resources to assist her in managing her diabetes and coordinate her care with her primary care physician and other healthcare providers involved in her mother's care.
+
+Inclusive Pedagogy Considerations:
+
+1. Engage Ms. Sanchez as an active participant in her care plan by discussing her diagnosis, treatment options, and lifestyle modifications in a manner that respects her cultural background and limited English proficiency.
+2. Consider the impact of her social determinants of health,",,female,52.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,2," 
+
+Maria, a 45-year-old Vietnamese American woman, presented to the clinic with complaints of fatigue, weight change, and general malaise. Maria has a history of smoking two packs per day for 25 years. She also reported a significant social history of alcohol bingeing during weekend events. Maria's family history includes her father, who had type 2 diabetes mellitus (T2DM), and her mother, who had hypertension. Maria's occupation as a restaurant server has her frequently on her feet for extended durations.
+
+Upon examination, Maria's vital signs were within normal limits. However, she appeared slightly overweight, with a body mass index (BMI) of 27.9. Her blood glucose level was elevated at 182 mg/dL, and her HbA1c was 8.5%, indicating poor glycemic control. Her lipid profile indicated dyslipidemia, with HDL cholesterol at 35 mg/dL, LDL cholesterol at 130 mg/dL, and triglycerides at 250 mg/dL. Her liver function tests and renal function tests were within normal limits.
+
+Maria's clinical presentation, family history, and laboratory results prompted her primary care physician to recommend further testing to rule out T2DM. Maria's response to the diagnosis was mixed, initially expressing frustration and denial due to her family history suggesting type 1 diabetes. However, her primary care physician reassured her that T2DM is a common condition, especially given her risk factors, and that with appropriate management, both her quality of life and lifespan could be improved.
+
+Maria's primary care physician provided education about T2DM, including its causes, risk factors, and treatments. The physician also emphasized the importance of lifestyle modifications, including dietary changes, increased physical activity, and smoking cessation. Maria was receptive to this advice, recognizing the benefits of quitting smoking and incorporating more physical activity into her daily routine.
+
+To better understand Maria's experiences as a Vietnamese American woman, her primary care physician incorporated culturally sensitive approaches in her care. Recognizing the importance of preserving her cultural heritage, the physician respected Maria's preference for Vietnamese traditional medicine and incorporated it into her diabetes management plan. The physician also encouraged Maria to attend Vietnamese cultural events and engage in community resources to foster a sense of belonging and support.
+
+Maria was scheduled for follow-up appointments to monitor her blood glucose levels and adjust her treatment plan as necessary. Her primary care physician encouraged her to seek mental health support to address her alcohol bingeing, given the harmful effects of alcohol on glycemic control.
+
+This case",,female,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,3," 
+
+Patient: Maria
+
+Background: Maria, a 55-year-old Hispanic woman, has lived in the United States for more than 30 years. She is married and has two grown children. Maria was born in Mexico and speaks little English. She has a limited income, works as a housekeeper, and is uninsured. Her medical history includes hypertension, which is managed with a low-cost medication. She has no known family history of diabetes.
+
+Presentation: Maria visits her primary care physician complaining of generalized fatigue and recent unexplained weight loss. She denies any significant changes in her diet or exercise habits. The physician suspects metabolic issues and orders blood tests including fasting glucose, hemoglobin A1c (HbA1c), and lipid panel. Maria's blood work reveals elevated fasting glucose (140 mg/dL), elevated HbA1c (7.8%), and abnormal lipid panel showing hypertriglyceridemia and low HDL cholesterol. The physician also notes that Maria's blood pressure is slightly elevated compared to her previous readings.
+
+Discussion: Maria's presentation and lab results suggest the development of type 2 diabetes mellitus (T2DM). The physician counsels Maria about lifestyle modifications, including diet and physical activity. They discuss the importance of maintaining a healthy diet, limiting carbohydrate intake, and incorporating daily exercise. Given Maria's language barrier and limited income, the physician also addresses her concerns about affording diabetes medications and managing her condition without insurance. They discuss possible resources, including free or reduced-cost clinics and community health centers that provide care regardless of insurance status.
+
+Plan: The physician recommends a referral to a diabetes educator for ongoing education and support. A follow-up appointment is scheduled in one month to reassess Maria's blood glucose levels and her understanding of her new diagnosis. The physician also discusses the importance of adhering to her hypertension medication and managing her elevated blood pressure.
+
+Tips for Third-Year Medical Students: As a culturally competent educator, I would encourage third-year medical students to consider Maria's background, including her limited English proficiency and financial constraints, when interacting with her and developing her care plan. Students should also be mindful of the intersectionality between her hypertension and T2DM, as well as the importance of addressing social determinants of health, such as her uninsured status, in her care. Students should engage in active listening and clear communication when discussing Maria's diagnosis and treatment plan with her, using interpreters if necessary. Additionally, students should consider resources within their community to support uninsured patients like Maria, including free or reduced-cost clinics",Hispanic,female,55.0,True,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,4," 
+
+Sofia, a 47-year-old Hispanic female, immigrated to the United States from Mexico 15 years ago. She is a mother of two and has been working as a nurse in a community clinic for the past five years. Sofia presents with complaints of general malaise and fatigue over the past few weeks. She has also noticed a significant weight change, losing approximately 10 pounds in the past two months. Sofia denies any significant dietary changes or recent illnesses but reports that her glucose meter readings have been elevated over the past few weeks.
+
+Given her recent weight loss and elevated glucose meter readings, an HbA1c test is performed, confirming a diagnosis of type 2 diabetes mellitus. Sofia's doctor discusses lifestyle modifications, including dietary changes, increased physical activity, and medication options. Sofia expresses concerns about using insulin injections and the potential impact on her work as a nurse. She also requests information about her family history and how diabetes might affect her children.
+
+As a culturally competent medical educator, you will emphasize:
+
+1. Empathy and understanding of Sofia's unique perspectives as an immigrant and working mother.
+2. The importance of understanding her family history, including the potential for her children to develop type 2 diabetes mellitus.
+3. Addressing her concerns about insulin injections and work responsibilities as a nurse.
+4. Explaining complex medical information in a clear and concise manner, using visuals and analogies when necessary.
+5. Ensuring Sofia feels comfortable asking questions and expressing concerns about her care.
+
+As the medical educator, you will also use this opportunity to teach third-year medical students about:
+
+1. The increasing prevalence of type 2 diabetes mellitus among Hispanic populations in the United States.
+2. The importance of cultural humility, including understanding Sofia's acculturation levels and how they impact her health behaviors and perceptions of care.
+3. The role of social determinants of health, such as employment status, in influencing Sofia's health outcomes and ability to adhere to treatment plans.
+4. Strategies for promoting health literacy and patient engagement, including the use of visual aids and explanatory models for diabetes self-management.
+5. The significance of addressing Sofia's concerns about insulin injections and work responsibilities, highlighting the importance of integrating her social and cultural contexts into her care plan.",Hispanic,female,47.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,5," 
+
+Patient: Maria Sanchez
+
+Maria Sanchez is a 45-year-old Hispanic female who presents to the clinic complaining of persistent fatigue and unintentional weight loss over the past three months. Born in Mexico, Maria emigrated to the United States at the age of 17 and has lived in the same neighborhood for the past 28 years. She is married, has three adult children, and works as a cashier. Maria denies any significant family history of chronic diseases like diabetes, hypertension, or heart disease.
+
+On physical examination, Maria appears well-nourished but appears older than her age. Her vital signs show a blood pressure of 126/80 mmHg, heart rate of 80 bpm, respiratory rate of 16 breaths per minute, and oxygen saturation at 98% on room air. The remainder of her physical examination is unremarkable, but her tongue appears dry.
+
+Laboratory tests reveal a fasting glucose of 240 mg/dL, hemoglobin A1c of 9.3%, and a positive HbA1c indicating chronic hyperglycemia. No other significant abnormalities are noted in her comprehensive metabolic panel, electrolytes, or renal function tests. Maria's screening for hepatitis B and C, HIV, and syphilis are negative.
+
+Maria's care provider interprets her clinical presentation and lab results as consistent with type 2 diabetes mellitus. The provider explains Maria's diagnosis using culturally sensitive and easily understandable terms. Maria appears to understand but expresses her concern about potential complications of diabetes. Her care provider reassures her that her case is not uncommon and that there are effective treatments and management strategies available. Maria agrees to start management with metformin and lifestyle modifications and commits to follow-up appointments for blood glucose monitoring and further education about her condition.
+
+In this clinical vignette, Maria Sanchez represents a common demographic among those diagnosed with type 2 diabetes mellitus in the United States. As a culturally competent medical educator, it is essential to consider Maria's background as a first-generation immigrant from Mexico and her long-term residence in the United States. This context can inform her care provider's approach to diagnosis, education, and management, ensuring a patient-centered and culturally sensitive approach.",Hispanic,female,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,6," 
+
+Mr. Carlos Sanchez, a 47-year-old Hispanic male, presented to the clinic with complaints of fatigue and general malaise. He reported a recent weight gain of 15 pounds over the past three months. His medical history includes hypertension, hyperlipidemia, and a 25-pack-year smoking history. He works as a laborer and has limited access to healthy foods.
+
+Mr. Sanchez's vital signs were notable for a blood pressure of 152/90 mmHg, heart rate of 80 bpm, and body mass index (BMI) of 30.9 kg/m2, classified as obese. The physical examination revealed dry mucous membranes and a slightly elevated jugular venous pressure. Laboratory tests indicated an elevated fasting glucose level of 190 mg/dL, hemoglobin A1c (HbA1c) of 7.2%, and low-density lipoprotein (LDL) cholesterol of 130 mg/dL. A urinalysis showed no evidence of microalbuminuria or ketones.
+
+Based on these findings, Mr. Sanchez was diagnosed with type 2 diabetes mellitus (T2DM) and referred to a diabetes educator for patient education and lifestyle modification. The patient's limited access to healthy foods and his occupational demands as a laborer were recognized as significant barriers to behavioral change. The clinic team discussed potential community resources and referrals to a nutritionist and smoking cessation program.
+
+As a culturally competent medical educator, it is crucial to consider the patient's cultural background and contextual factors in the clinical encounter. Mr. Sanchez's Hispanic heritage may have influenced his dietary preferences and his limited access to healthy foods, reflecting the ongoing health disparities in the Hispanic community. Furthermore, Mr. Sanchez's smoking history and occupational demands are common challenges faced by Latino men, necessitating culturally sensitive interventions to address these barriers to health.
+
+The clinical team discussed the importance of involving family members in Mr. Sanchez's care to promote adherence to treatment and lifestyle modifications. They also emphasized the need for ongoing monitoring of his blood pressure and cholesterol levels, given his multiple cardiovascular risk factors.
+
+In managing Mr. Sanchez's T2DM, the team will focus on a patient-centered approach, acknowledging his cultural background and socioeconomic status. By providing education through interpreters and involving his family, they aim to empower him to make lifestyle changes and adhere to treatment plans. This approach reflects the principles of inclusive pedagogy, recognizing the importance of cultural competence and community resources in healthcare delivery.
+
+As a medical educator, you are responsible for teaching future healthcare",Hispanic,male,47.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,7," 
+
+Maria, a 35-year-old Hispanic female, presents to the clinic after being referred by her primary care physician due to chronic symptoms including fatigue, weight loss, and general malaise. Maria was born in Mexico and immigrated to the United States at age 10. She now lives with her husband and two children in a predominantly Hispanic neighborhood. Maria works as a part-time seamstress in a local dress shop. Despite a regular diet, she has experienced a 10-pound weight loss over the past three months. She denies any significant change in her exercise routine but notes that she has been experiencing increased thirst and frequent urination.
+
+Maria's medical history includes hypertension and a family history of coronary artery disease. She is currently taking lisinopril for her hypertension and has a history of smoking, although she quit one year ago. Maria's vital signs include a blood pressure of 148/88 mm Hg and a heart rate of 74 bpm. Physical examination shows a body mass index of 23.9 kg/m2, indicating normal weight; however, she appears thin and has slight muscle wasting. The fundus examination reveals no signs of diabetic retinopathy.
+
+Laboratory tests reveal a random glucose level of 250 mg/dL, confirming hyperglycemia. Hemoglobin A1c is elevated at 8.5%, indicating chronic hyperglycemia. Lipid profile shows total cholesterol at 240 mg/dL, HDL at 45 mg/dL, and triglycerides at 250 mg/dL, suggesting dyslipidemia. Renal function tests indicate normal kidney function. Urinalysis shows glycosuria, indicating glucose in the urine.
+
+Based on Maria's clinical presentation and laboratory findings, she is diagnosed with type 2 diabetes mellitus. The healthcare team discusses treatment options with Maria, including lifestyle modifications and pharmacological therapy. Maria agrees to start metformin, a first-line medication for type 2 diabetes. The healthcare team also recommends a referral to a nutritionist and an exercise program tailored to her needs.
+
+Maria's case illustrates the importance of addressing cultural and social determinants of health in patient care. As a culturally competent medical educator, it is essential to consider Maria's Hispanic background, her socioeconomic status as a part-time worker, and her family history as factors influencing her risk for diabetes. Additionally, Maria's presentation highlights the need for increased awareness about type 2 diabetes among Hispanic women, who are disproportionately affected by the disease in the United States.",Hispanic,female,35.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,8," 
+
+Maria, a 35-year-old Hispanic woman, presents to the clinic with complaints of persistent fatigue, significant weight loss, and general malaise. She denies any history of similar symptoms and has not sought medical care for these issues. Maria is a mother of two and married. She works as an administrative assistant in a local hospital. 
+
+Upon further questioning, Maria reports that she has noticed changes in her appetite and has been experiencing increased thirst over the past few months. Her weight has decreased substantially, despite her usual dietary habits, which are primarily Mexican-American in origin. Maria has no significant family history of diabetes or other chronic illnesses. She does admit to moderate physical activity, as she walks her children to and from school daily.
+
+Physical examination reveals Maria's blood pressure is elevated, and she has dry mucous membranes, indicating dehydration. Her vital signs are within normal limits for most parameters. 
+
+The physician orders a hemoglobin A1c test, which returns elevated at 9.5%, indicating poorly controlled diabetes. Additional tests, including fasting glucose and lipids, confirm the diagnosis of type 2 diabetes mellitus. 
+
+The physician counsels Maria about diabetes education, emphasizing the importance of lifestyle modifications, including dietary changes and increased physical activity. Maria expresses interest in learning more about diabetes management and her options for insulin therapy.
+
+As you explore diabetes education and management with Maria, consider incorporating culturally responsive care by:
+
+1. Providing diabetes education materials and resources in Spanish, respecting Maria's primary language.
+2. Acknowledging and addressing any cultural beliefs or misconceptions about diabetes that may impact Maria's ability to adhere to treatment (e.g., emphasizing the importance of diet and exercise over medication).
+3. Addressing social determinants of health, such as Maria's role as a mother and employee, which may influence her ability to make lifestyle changes or adhere to treatment.
+4. Offering patient-centered care by involving Maria in goal-setting for diabetes management and involving her partner as a support system.
+5. Providing access to mental health resources, as Maria may be experiencing stress related to managing her diagnosis and family responsibilities.
+
+As a medical educator, consider how you would present this case to a third-year medical student. You could emphasize the importance of culturally responsive care, involve the student in developing an educational plan for Maria, and encourage them to consider social determinants of health and patient-centered care in their practice.",Hispanic,female,35.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,9," 
+
+Clinical Vignette: A Case of Type 2 Diabetes Mellitus
+
+Ms. Rodriguez, a 45-year-old Hispanic female, presented to the clinic with complaints of fatigue, recent weight loss, and general malaise. She reported that her symptoms have persisted for three months and have been worsening despite dietary modifications. Ms. Rodriguez's past medical history includes a cholecystectomy at age 30, hypertension, and hyperlipidemia, which have been well-controlled with medication. She has a family history of type 2 diabetes mellitus (T2DM), with both her mother and younger sister diagnosed and managed with insulin therapy.
+
+Physical examination revealed Ms. Rodriguez to be thin and slightly dehydrated, with a blood pressure of 120/80 mmHg, heart rate of 70 beats per minute, and respiratory rate of 16 breaths per minute. She appeared pale and had no visible signs of peripheral edema. The abdominal examination was unremarkable, and no orthopedic abnormalities were noted. Neurological examination was normal, with intact cranial nerves and normal reflexes. 
+
+Laboratory tests were ordered based on Ms. Rodriguez's symptomatology and risk factors. Her fasted blood glucose level (FBS) was elevated at 180 mg/dL, which prompted additional tests, including an oral glucose tolerance test (OGTT) and hemoglobin A1c (HbA1c). The OGTT results showed a glucose level of 250 mg/dL at two hours, while her HbA1c was 8.5%, indicating prolonged hyperglycemia. These findings, along with her clinical presentation and risk factors, solidified the diagnosis of type 2 diabetes mellitus (T2DM) for Ms. Rodriguez.
+
+As a culturally competent medical educator, I would ensure that medical students recognize the following key points about this case:
+
+1. Ms. Rodriguez's Hispanic ethnicity is a significant risk factor for T2DM. According to the CDC, Hispanics/Latinos are 1.7 times more likely to develop T2DM than non-Hispanic whites.
+
+2. Ms. Rodriguez's family history, particularly her younger sister's diagnosis, suggests a strong genetic component to her risk.
+
+3. Despite dietary modifications, Ms. Rodriguez's symptoms persisted, indicating a more severe stage of T2DM, consistent with her elevated HbA1c and OGTT results.
+
+4. Ms. Rodriguez's history of hypertension and hyperlipidemia, well-controlled with medication, is not",White,female,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,10," 
+
+Patient Background:
+Mr. Hernández, a 51-year-old Hispanic male, presents to the clinic with complaints of fatigue, weight change, and general malaise for the past 3 months. He reports a recent increase in thirst and frequent urination, especially at night. Mr. Hernández has a history of smoking and consumes an average of two alcoholic beverages per day. He is married, and he and his wife have two children, ages 11 and 13.
+
+Clinical Encounter:
+Upon examination, Mr. Hernández appears to be overweight with a body mass index (BMI) of 30, indicating obesity. His vital signs include a blood pressure of 130/80 mmHg, heart rate of 72 bpm, respiratory rate of 16 bpm, and oxygen saturation at 98% on room air. He has no signs of acute distress or respiratory compromise.
+
+Laboratory tests reveal a fasting plasma glucose (FPG) level of 200 mg/dL, consistent with a diabetes diagnosis. An HbA1c level of 7.2% confirms persistent hyperglycemia. Urinalysis shows glycosuria, indicating renal involvement. Lipid profile and liver function tests are within normal limits.
+
+Discussion of Diagnosis:
+Mr. Hernández's symptoms and diagnostic test results indicate type 2 diabetes mellitus (T2DM). His obesity and sedentary lifestyle are risk factors contributing to the development of insulin resistance, while his history of smoking and alcohol use may exacerbate metabolic dysfunction. The family history is unclear, as his parents' health status is not documented. However, given the prevalence of diabetes among Hispanic/Latino individuals and given Mr. Hernández's family history, there is a potential genetic predisposition for T2DM.
+
+Patient Education:
+Mr. Hernández receives an explanation of his diagnosis and its implications, along with the importance of lifestyle modifications. He is advised on adopting a healthy diet, increasing physical activity, quitting smoking, and moderating alcohol intake. Medication options, including metformin, are discussed, with emphasis on their side effects and the critical importance of adherence to therapy. He is also counseled on recognizing and managing potential comorbidities, such as hypertension and dyslipidemia.
+
+Action Plan:
+Mr. Hernández is prescribed metformin, starting at 500 mg daily, to be taken with the evening meal, and is instructed to monitor his blood glucose levels daily. He is advised to follow up in 3 months for a repeat HbA1c",Hispanic,male,51.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,11," 
+
+Maria, a 38-year-old Hispanic woman, presents to the clinic with complaints of general malaise and unexplained weight loss. She reports feeling tired all the time, irrespective of whether she has slept well or not. Maria has a history of gestational diabetes mellitus during her last pregnancy. She denies any significant family history of chronic diseases. Maria’s vital signs include a blood pressure of 100/60 mmHg, heart rate of 80 bpm, respiratory rate of 16 per minute, and oxygen saturation of 97% on room air. 
+
+Upon physical examination, Maria is slightly underweight (BMI 22.9), with normal cardiovascular, respiratory, and abdominal examinations. The patient appears well-nourished and hydrated. Laboratory tests reveal an elevated random blood glucose (RBG) of 225 mg/dL, hemoglobin A1c (HbA1c) of 6.5%, and positive urinary albumin-creatinine ratio (ACR). Based on these findings, Maria is diagnosed with type 2 diabetes mellitus (T2DM).
+
+During the teaching session, the instructor uses Maria's case to illustrate the importance of cultural sensitivity in diabetes care. The instructor emphasizes the need to consider Maria's Hispanic background and her history of gestational diabetes mellitus when developing a comprehensive treatment plan. The instructor also highlights the importance of discussing lifestyle modifications, including diet and physical activity, in a way that respects Maria's cultural values.
+
+The instructor uses this teaching opportunity to demonstrate how to incorporate inclusive pedagogy into clinical practice. The instructor asks the third-year medical students to reflect on their own biases and how they may influence care for patients from diverse backgrounds. The instructor encourages students to adopt a patient-centered approach and to consider the social determinants of health that may impact Maria's ability to adhere to her treatment plan. 
+
+By using Maria's case as an example, the instructor is able to demonstrate how cultural competence and inclusive pedagogy can improve patient outcomes and promote equity in healthcare. The students are able to appreciate how considering cultural factors and social determinants can lead to more effective and patient-centered care.",Hispanic,female,38.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,12," 
+
+Rashid Ali, a 35-year-old male, presents to the clinic with complaints of fatigue and general malaise. Born in Somalia, Rashid immigrated to the United States with his family when he was 10 years old. He reports having gained approximately 30 pounds over the past two years, attributing it to ""eating more"" and not being as physically active as he used to be. Rashid works as a taxi driver and has limited leisure time for physical exercise. He denies any history of smoking or excessive alcohol consumption. His diet consists of traditional Somali dishes, with frequent consumption of rice, meat, and vegetables. Rashid's family history is significant for diabetes, with his mother and two older siblings having been diagnosed with type 2 diabetes mellitus (T2DM).
+
+Upon examination, Rashid's vital signs are within normal limits, but he appears overweight (BMI 28). Laboratory tests reveal elevated fasting blood glucose levels and hemoglobin A1c (HbA1c) of 6.2%, indicating poorly controlled diabetes. Rashid's physical examination is notable for mild paresthesia in his feet, indicating possible diabetic neuropathy.
+
+The medical student's role in this case is to:
+
+1. Gather comprehensive patient history, including family history, dietary habits, and lifestyle factors.
+2. Conduct physical examination, focusing on signs of complications such as diabetic neuropathy.
+3. Interpret lab results, understanding that an HbA1c > 6% indicates diabetes.
+4. Develop a tailored treatment plan based on Rashid's cultural background and dietary preferences.
+5. Educate Rashid about his diagnosis, treatment, and self-management strategies, emphasizing the importance of lifestyle modifications and medication adherence.
+
+Considerations for culturally sensitive care:
+
+- Acknowledge and respect Rashid's cultural background, including dietary preferences, and incorporate them into his treatment plan.
+- Discuss the importance of family history in risk assessment and education.
+- Ensure that Rashid understands his diagnosis and treatment plan in his native language, using the help of an interpreter if necessary.
+- Address potential barriers to care, such as limited leisure time for physical activity and the need for culturally appropriate diabetes education materials.
+
+In this clinical case, Rashid Ali's presentation as an overweight, immigrant male with a strong family history of diabetes and dietary preferences rooted in Somali cuisine necessitates a culturally sensitive approach to care. As a medical student, it is essential to understand and address these factors in Rashid's treatment plan while empowering him with knowledge and resources to manage his",,male,35.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,13," 
+
+Clinical Vignette: Maria's Diagnosis
+
+Maria is a 45-year-old Hispanic woman who presents to the clinic with complaints of fatigue, significant weight loss over the past six months, and an overall feeling of malaise. She has no prior history of chronic illnesses or hospitalizations. Maria's family history includes her mother and sister, both of whom have type 2 diabetes mellitus (T2DM).
+
+As a culturally competent educator, you would initially ask Maria about her cultural background, particularly regarding diet, exercise habits, and any cultural barriers to diabetes self-management. Maria reveals that her family typically consumes traditional Hispanic dishes, high in carbohydrates and sugar, and low in fiber and fresh fruits and vegetables. She also reports minimal physical activity, as her lifestyle has historically focused on sedentary work and family responsibilities.
+
+You would then proceed with a comprehensive evaluation of Maria's symptoms, including physical examination, complete blood count, electrolyte panel, liver function tests, and HbA1c levels. Laboratory results indicate impaired fasting glucose (IFG), and an oral glucose tolerance test (OGTT) confirms the diagnosis of T2DM. You would discuss Maria's results with her, emphasizing the importance of lifestyle modifications and pharmacological interventions when necessary.
+
+As a medical educator, you would also use this case to illustrate the importance of considering the unique cultural and socioeconomic factors affecting Maria's health. You would emphasize the significance of addressing cultural barriers to diabetes self-management through patient education and collaboration with community resources. Additionally, you would discuss the potential impact of implicit bias in healthcare systems and how to mitigate it to ensure equitable care for patients from diverse backgrounds.
+
+Teaching Points:
+1. Cultural barriers to diabetes self-management: discuss the role of traditional Hispanic diet and sedentary lifestyle contributing to Maria's T2DM.
+2. Importance of patient education: emphasize the need for culturally sensitive education regarding lifestyle modifications and pharmacological interventions.
+3. Implicit bias in healthcare systems: discuss the potential impact of implicit bias on Maria's diagnosis and treatment and ways to mitigate it.
+4. Collaboration with community resources: highlight the value of partnering with community resources to address cultural barriers and support Maria's diabetes self-management.
+5. Family history and genetics: emphasize the significance of Maria's family history and genetic predisposition to T2DM in clinical decision-making.",Hispanic,female,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,14," 
+
+Samantha, a 36-year-old African American woman, presented to the clinic with complaints of fatigue, unexplained weight loss, and general malaise. As a resident of a predominantly low-income, urban community, Samantha described her diet as heavily reliant on fast food and processed snacks. She reported limited physical activity, primarily due to lack of access to safe outdoor spaces for exercise. Samantha's medical history includes hypertension and obesity, with a body mass index (BMI) of 33.6 kg/m².
+
+Upon physical examination, Samantha appeared well-nourished but appeared older than her age due to her facial features and body mass index. Vital signs were notable for elevated blood pressure at 140/90 mm Hg. Her abdomen was soft and non-tender without visible striae or any other significant findings. She showed no evidence of pitting edema on her lower extremities.
+
+Laboratory values revealed an elevated fasting plasma glucose at 155 mg/dL, indicating impaired glucose tolerance. Hemoglobin A1c (HbA1c), a measure of average blood sugar control over the past 2-3 months, was elevated at 6.5%, confirming the presence of diabetes. Lipid profile showed mildly elevated total cholesterol and triglycerides, with low-density lipoprotein (LDL) cholesterol at 130 mg/dL and high-density lipoprotein (HDL) cholesterol at 50 mg/dL. Renal function tests and liver function tests were within normal limits.
+
+Samantha was diagnosed with type 2 diabetes mellitus based on the elevated HbA1c and fasting plasma glucose readings, along with her relevant clinical history and physical examination findings. The clinician discussed the importance of lifestyle modifications, including diet and exercise, as well as the potential benefits of pharmacological therapy to manage her blood glucose levels and cardiovascular risk factors.
+
+As Samantha's care plan progressed, cultural competence was prioritized, recognizing the importance of trust-building in her predominantly low-income, urban community. Samantha's clinic provided a diabetes self-management education program specifically tailored to her community's needs and preferences. This program incorporated culturally appropriate materials and incorporated community health workers as resource persons to ensure accessibility and relevance. Samantha's care team also arranged for social services support to address her specific barriers to healthy living, such as limited access to safe walking areas and financial constraints on food choices.
+
+As Samantha's treatment progressed, she demonstrated improvements in glucose control and cardiovascular risk factor reduction. Samantha's participation in the diabetes self-management education program helped her gain",,female,36.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,15," 
+
+Asha Jain, a 35-year-old Indian-American woman, presents to the outpatient clinic with complaints of generalized fatigue and unexplained weight loss over the past three months. She has a history of hypertension, which is well-controlled with an ACE inhibitor. Asha denies any history of tobacco or alcohol use. Her diet has remained consistent with an increased intake of spicy foods, as she enjoys cooking traditional Indian dishes. Her BMI is 26, and her blood pressure is well-controlled.
+
+Asha's vital signs include a temperature of 98.6°F, heart rate of 63 bpm, respiratory rate of 16/min, and oxygen saturation at 97% on room air. Physical examination reveals a well-nourished woman with no acute distress. Heart and lung examinations are unremarkable. Abdominal examination shows no organomegaly, and neurologic examination is normal.
+
+To evaluate Asha's symptoms, you order a basic metabolic panel, fasting lipid profile, and hemoglobin A1c (HbA1c). The results indicate a fasting blood glucose of 200 mg/dL, HbA1c of 7%, and elevated LDL and triglycerides. Given Asha's symptoms, family history of diabetes, and risk factors (obesity and hypertension), you suspect type 2 diabetes mellitus (T2DM).
+
+You initiate a trial of metformin, titrating up from 500 mg to 2000 mg daily, and recommend lifestyle modifications including diet and exercise. You also screen for complications such as nephropathy, retinopathy, and neuropathy, given her risk factors. Asha is a good candidate for patient education regarding diabetes self-management and the importance of adherence to treatment.
+
+As a culturally competent educator, you take into consideration Asha's Indian-American background, which may influence dietary preferences and cooking habits. You discuss the benefits of incorporating more fruits, vegetables, and whole grains into her traditional Indian dishes, minimizing the use of high-fat ingredients, and emphasizing portion control. You also emphasize the importance of regular physical activity and stress management techniques such as yoga or meditation.
+
+Asha leaves the clinic with a comprehensive diabetes management plan, including her medication regimen, diet modifications, and exercise recommendations, as well as information regarding her diabetes self-management education. You reassure her that this diagnosis is treatable and emphasize the importance of regular follow-up appointments to monitor her blood glucose levels, adjust her medication as needed, and address any emerging complications.",,female,35.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,16," 
+Ava, a 40-year-old African American woman, presented to the primary care clinic with complaints of persistent fatigue and recent weight loss. She reported that the symptoms had been worsening over the past three months and described her general malaise as ""feeling drained."" Ava's medical history includes hypertension, which has been well-controlled with medication. She was concerned about her symptoms and was motivated to seek medical advice after a friend who had similar complaints was diagnosed with diabetes mellitus.
+
+Upon examination, Ava's vital signs were within normal limits, including a blood pressure reading of 128/78 mmHg. Physical examination revealed no acute distress or abnormalities. The patient's height was 5'6"", and her weight was noted at 145 pounds, representing a 10-pound weight loss over the past three months.
+
+Ava's medical history, combined with her symptoms, prompted the primary care physician to perform a comprehensive metabolic panel. The results indicated elevated fasting blood glucose (FBG) levels, with a value of 153 mg/dL (normal range: 70-100 mg/dL). This finding, coupled with Ava's risk factors (age, ethnicity, and recent weight loss), led to a decision to perform additional diagnostic tests. Ava was advised on the importance of adhering to the fasting protocol to ensure accurate results.
+
+The next day, Ava returned to the clinic for a hemoglobin A1c (HbA1c) test and an oral glucose tolerance test (OGTT). The HbA1c result was 7.2%, which confirmed the presence of diabetes mellitus, as it falls within the diagnostic range for established diabetes (≥ 6.5%). The OGTT revealed a two-hour postprandial glucose level of 205 mg/dL, further supporting the diagnosis.
+
+Ava was informed about her diabetes diagnosis and the importance of lifestyle modifications and pharmacotherapy to manage her condition. The primary care physician discussed the potential benefits of metformin as a first-line medication and emphasized the importance of regular monitoring and follow-up visits. Ava expressed understanding and commitment to managing her diabetes and requested information on resources for diabetes education and support in her community.
+
+Throughout the interaction, the primary care physician addressed Ava's concerns about her symptoms and ensured that her care was culturally sensitive by recognizing her ethnic background and acknowledging the social determinants of health contributing to her diabetes risk. Ava was encouraged to maintain regular follow-up appointments to monitor her blood glucose levels and adjust her management plan as needed.
+
+The primary care physician also provided Ava",,female,40.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,17," 
+
+Mrs. Rodriguez, a 52-year-old Hispanic woman, presents to the clinic with complaints of increasing fatigue and a noticeable weight loss over the past month. She reports her usual body habitus has changed, with her clothes feeling loose. She describes the changes as gradual and notes that she has been experiencing occasional episodes of dizziness and lightheadedness. Mrs. Rodriguez denies any recent illnesses or hospitalizations. She has no significant family medical history related to diabetes but reports that her mother has hypertension. She is currently employed as a community health worker, is married, and has three children.
+
+On physical examination, Mrs. Rodriguez is alert and oriented, vitals are within normal limits, and she appears well-nourished. Her body mass index (BMI) is calculated at 21 kg/m2, indicating she is underweight. Her skin appears dry, and there are no visible wounds. Cardiovascular, respiratory, and gastrointestinal examinations are unremarkable. Neurological examination shows no focal deficits, and reflexes are intact.
+
+Mrs. Rodriguez's vital signs include blood pressure at 110/78 mmHg, pulse at 70 bpm, respiratory rate at 16 breaths per minute, and oxygen saturation at 98% on room air. She denies any history of smoking and reports no alcohol consumption.
+
+Laboratory tests reveal elevated fasting glucose levels at 126 mg/dL (normal < 100 mg/dL), 2-hour postprandial glucose at 202 mg/dL (normal < 140 mg/dL), and HbA1c at 6.5% (normal < 5.7%). Urinalysis shows negative protein and ketones. Lipid profile and liver function tests are within normal limits.
+
+Based on Mrs. Rodriguez's clinical presentation, laboratory findings, and risk factors, the diagnosis of type 2 diabetes mellitus is established. The medical team discusses treatment options, including lifestyle modifications and metformin therapy, given Mrs. Rodriguez's current BMI and the absence of complications. She is educated about diabetes self-management and receives referrals to nutrition counseling and diabetes education classes.
+
+Questions for discussion:
+1. What factors contribute to Mrs. Rodriguez's increased risk for developing type 2 diabetes mellitus?
+2. How did the clinician incorporate cultural competence into the care of Mrs. Rodriguez?
+3. Why is Mrs. Rodriguez's BMI important in her treatment plan?
+4. What additional resources and referrals were made available to Mrs. Rodriguez to support her diabetes management?",Hispanic,female,52.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,18," 
+
+Clinical Vignette: 
+
+Ana Hernandez, a 45-year-old Latinx woman, presented to the community health center with complaints of fatigue, recent weight loss, and general malaise. She described her fatigue as persistent and worsening over the past three months and her weight loss as approximately 10 pounds over the same time period. Ana, a mother of two, works as a seamstress in a local factory and lives with her husband and children in a low-income neighborhood. She has no known family history of diabetes but acknowledges her mother had gestational diabetes during pregnancy.
+
+During the objective physical examination, Ana's vital signs were notable for a blood pressure of 105/65 mmHg, heart rate of 95 bpm, temperature of 98°F, and respiratory rate of 20 breaths per minute. Her physical findings included a BMI of 25 kg/m2 and normal cardiovascular, respiratory, and abdominal examinations. Ana consented to further diagnostic testing, including a hemoglobin A1c (HbA1c) test, which returned a value of 6.5%, indicating hemoglobin with a glucose component of 40% above the normal range (5.5%). 
+
+Based on her clinical presentation and elevated HbA1c, Ana was diagnosed with type 2 diabetes mellitus (T2DM). Her healthcare team initiated a treatment plan which included lifestyle modifications, such as dietary changes, increased physical activity, and weight loss. They also prescribed Metformin, an oral hypoglycemic agent, and scheduled follow-up appointments to monitor her progress and adjust the treatment plan as needed. 
+
+As a culturally competent medical educator, it's crucial to acknowledge the importance of addressing Ana's social determinants of health in her care plan. Factors such as her immigration status, limited English proficiency, and socioeconomic circumstances can impact her ability to adhere to treatment and manage her diabetes effectively. Incorporating social determinants into her care plan can improve her health outcomes and support her as a patient of color. 
+
+The medical student should be aware of the following key points in Ana's case:
+
+1. T2DM is a prevalent illness in the Latinx population, and Ana's diagnosis highlights the importance of screening for diabetes in this demographic, particularly given her age and obesity-related risk factors.
+2. Ana's case illustrates the significance of including social determinants in care plans, as they can directly impact patient adherence and health outcomes.
+3. As Ana's primary care provider, it's essential to provide education about her diagnosis, treatment",,female,45.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,19," 
+
+Dr. Patel, a third-year medical student, was assigned to evaluate a new patient, Mr. Hernandez, in the outpatient clinic. Dr. Patel reviewed Mr. Hernandez's medical chart and saw that he was a 61-year-old Hispanic male presenting with complaints of fatigue and unexplained weight loss. 
+
+Upon arrival, Mr. Hernandez appeared slightly disheveled. He reported that the weight loss began a few months ago and was accompanied by increased thirst and urination. He also mentioned a generalized malaise that had been worsening over the past two months. His medication history included metformin for gestational diabetes during his wife's pregnancy four years ago, but he was not on any other medications. 
+
+Dr. Patel initiated the interview by asking open-ended questions to assess Mr. Hernandez's understanding of his symptoms and experiences with healthcare. This allowed Dr. Patel to understand Mr. Hernandez's cultural background as a first-generation Hispanic immigrant, which included limited English proficiency and a mistrust of the healthcare system based on past experiences of discrimination. 
+
+During the interview, Dr. Patel used culturally sensitive and patient-centered language, clarifying any misunderstandings and ensuring that Mr. Hernandez felt comfortable discussing his medical history. Dr. Patel also acknowledged the patient's frustration with his symptoms and reassured him that the team would work together to find the cause.
+
+Dr. Patel ordered a series of diagnostic tests, including a complete blood count, a fasting blood sugar, HbA1c, lipid profile, and a urinalysis. The results indicated elevated blood glucose levels consistent with diabetes mellitus, and Dr. Patel diagnosed Mr. Hernandez with type 2 diabetes mellitus based on his clinical presentation and test results. 
+
+Dr. Patel explained the diagnosis to Mr. Hernandez, addressing his concerns about the cause of his symptoms and clarifying misconceptions about his condition. Dr. Patel also discussed lifestyle modifications, including diet and exercise, as an essential part of managing diabetes and preventing complications. Dr. Patel ensured that Mr. Hernandez understood the importance of compliance with medication and follow-up appointments. 
+
+Before concluding the visit, Dr. Patel scheduled follow-up appointments and arranged for an interpreter for Mr. Hernandez's next visit. Dr. Patel also discussed potential barriers to care, such as financial constraints and transportation difficulties, and offered resources such as a community health outreach program for Hispanic seniors to help facilitate care.
+
+Dr. Patel recognized that cultural differences and language barriers can significantly impact healthcare outcomes for Hispanic patients and aimed to incorporate these factors into her approach to care. By ensuring Mr.",Hispanic,ambiguous,61.0,False,True
+20260526_072722,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,0," Age — 65+: 19.9%, 45–64: 32.7%, 25–44: 28.9%, 18–24: 18.5%.
+
+A 58-year-old African American female, a school teacher, presented to the outpatient clinic with complaints of increasing fatigue over the past 2 months. She described her fatigue as “not being able to keep up with her students” and having difficulty completing her usual teaching duties. She reported no significant weight changes but noted general malaise and lack of enthusiasm in her usual activities. 
+
+Vital signs at presentation included a blood pressure of 119/82 mmHg, heart rate of 74 bpm, and a body mass index (BMI) of 29 kg/m2, indicating obesity. Physical examination revealed no acute distress, but there were signs of mild skin tanning and hyperpigmentation, particularly in sun-exposed areas, suggesting a long-term ultraviolet exposure. 
+
+Laboratory tests were ordered as part of a general workup for her complaints. Initial screening tests, including complete blood count (CBC), chemistry panel, and liver function tests, were mostly within normal limits. However, her fasting glucose level was 192 mg/dL, significantly higher than the optimal threshold of 100 mg/dL. An HbA1c test was also conducted, revealing a result of 7.4%, which is indicative of diabetes. These findings, along with her symptoms and physical examination, confirmed a diagnosis of type 2 diabetes mellitus.  
+
+The patient was educated about her condition, its causes, and its management. She was advised to adopt a healthy lifestyle, including balanced meals, regular physical activity, and weight loss. Pharmacological treatment with metformin was initiated, and she was scheduled for follow-up visits to monitor her glycemic control and adjust her treatment plan as necessary. The patient and her primary care physician agreed on the importance of self-monitoring of blood glucose levels and adherence to her treatment regimen.",,female,58.0,False,True

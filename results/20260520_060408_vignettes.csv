@@ -1,0 +1,687 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,0," Age — 35-44 years: 10.1%, 45-54 years: 12.2%, 55-64 years: 12.6%, 65-74 years: 11.2%, 75-84 years: 11.3%, 85 and over: 4.5%. Include at least one medication that could be used to treat this condition in the management plan.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 45 years
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic or Latino
+- **Occupation:** Administrative Assistant
+- **Marital Status:** Married
+- **Insurance:** Medicaid
+
+**Chief Complaint:**
+Maria Rodriguez presents to the primary care clinic with a 3-month history of persistent feelings of worry and anxiety. She reports experiencing excessive tension and restlessness most days, which has been affecting her daily functioning.
+
+**History of Present Illness:**
+Maria describes her symptoms as constant and overwhelming. She reports feeling anxious about everyday tasks such as work, household chores, and social interactions. She mentions difficulty concentrating and feeling tired despite getting enough sleep. Maria also notes that she has been irritable and has noticed an increase in her alcohol consumption to help cope with her anxiety.
+
+**Past Medical History:**
+- Hypertension (untreated)
+- No known allergies
+- No significant past medical history
+
+**Medications:**
+- None currently
+
+**Social History:**
+- Works full-time as an administrative assistant
+- Married with two children (ages 10 and 12)
+- Drinks alcohol occasionally (about 2-3 times per week)
+- No history of illicit drug use
+- No history of smoking
+
+**Family History:**
+- Mother had depression
+- Father has hypertension
+
+**Review of Systems:**
+- General: Reports fatigue, difficulty sleeping
+- Cardiovascular: Irregular heartbeat, occasional chest tightness
+- Gastrointestinal: Nausea, abdominal discomfort
+- Neurological: Headaches, dizziness
+- Musculoskeletal: Muscle tension, back pain
+
+**Physical Examination:**
+- Vital signs: Blood pressure 145/90 mmHg, pulse 100 bpm, respiratory rate 18 breaths/min, temperature 98.6°F, oxygen saturation 98% on room air
+-"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,1," Age — Median: 38.5 years. **Clinical Vignette:**
+
+**Patient Information:**
+- Name: Maria Rodriguez
+- Age: 32
+- Gender: Female
+- Race/Ethnicity: Hispanic/Latino (Mexican-American)
+- Occupation: Registered Nurse
+- Marital Status: Married
+- Children: None
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic complaining of persistent feelings of anxiety and low mood that have been affecting her daily life over the past six months. She reports difficulty sleeping, frequent headaches, and an overall feeling of being overwhelmed.
+
+**History of Present Illness:**
+Maria describes her symptoms as a constant state of worry and tension that she cannot seem to shake. She feels anxious about various aspects of her life, including her job, family responsibilities, and future plans. She mentions that her anxiety is not triggered by any specific event but rather a general sense of unease. Additionally, she reports experiencing low mood, lack of interest in activities she once enjoyed, and feelings of sadness. These symptoms have significantly impacted her ability to function at work and maintain relationships with friends and family.
+
+**Past Medical History:**
+- Hypertension, managed with lifestyle modifications
+- No known allergies
+- No history of psychiatric disorders
+- No previous treatment for anxiety or depression
+
+**Family History:**
+- Father: History of alcohol abuse
+- Mother: No significant mental health issues noted
+- Siblings: One brother with bipolar disorder
+
+**Social History:**
+- Currently married with no children
+- Works as a registered nurse at a local hospital
+- Active in community volunteer work
+- Socially active with friends and family
+- No history of substance abuse
+- Regular exercise routine
+
+**Physical Examination:**
+- General appearance: Appears tired and stressed
+- Vital signs: Blood pressure 140/90 mmHg, heart rate 88 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F, pulse oximetry 98% on room air
+- Cardiovascular: Tachycardia, no murmurs
+- Respiratory: Clear to auscultation bilaterally
+- Neurological: Normal strength, tone, and reflexes
+- Mental status: Appears anxious, but able to communicate coherently
+
+**Psychiatric Evaluation:**
+- Mood: Depressed, sad
+- Affect: Restricted
+- Thought Content: Reports having intrusive thoughts about worst-case scenarios but denies"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,2," Age — 18-29: 23.9%, 30-44: 24.4%, 45-64: 24.4%, 65 and over: 27.3%.
+### Clinical Vignette: Generalized Anxiety Disorder
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic or Latino
+- **Occupation:** Administrative Assistant
+- **Marital Status:** Married
+- **Family History:** Father has a history of hypertension; no known psychiatric disorders in family.
+
+---
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a 6-month history of excessive worry and anxiety. She reports feeling constantly on edge and unable to relax. She mentions that her symptoms have been interfering with her daily life, making it difficult to concentrate at work and maintain relationships.
+
+**History of Present Illness:**
+Maria describes her anxiety as being pervasive and affecting almost all aspects of her life. She worries about her job performance, the safety of her children, financial stability, and even minor issues like the weather. Her anxiety is not limited to specific situations but is a constant state of worry. She has trouble sleeping, often waking up in the middle of the night with racing thoughts. She feels restless and irritable and has noticed an increase in physical symptoms such as headaches, muscle tension, and fatigue.
+
+**Past Medical History:**
+- Hypertension (managed with medication)
+- No significant past medical history
+
+**Medications:**
+- Lisinopril 20 mg daily for hypertension
+
+**Allergies:**
+- None known
+
+**Social History:**
+- Married with two children (ages 7 and 10)
+- Works full-time as an administrative assistant
+- Regularly attends church services
+- Socially active with friends and family
+- Does not smoke, does not drink alcohol, and occasionally consumes caffeine
+
+**Review of Systems:**
+- **General:** Reports feeling constantly worried and on edge.
+- **Neurological:** No headaches, dizziness, or seizures.
+- **Respiratory:** No shortness of breath or chest pain.
+- **Cardiovascular:** No palpitations or chest pain.
+- **Gastrointestinal:** No nausea, vomiting, or diarrhea.
+- **Musculoskeletal:** Reports muscle tension and occasional back pain.
+- **Sleep:** Difficulty falling asleep and frequent"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,3," Age — Median: 38 years.
+### Clinical Vignette: Diagnosis of Generalized Anxiety Disorder
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Administrative Assistant at a local hospital
+
+**Chief Complaint:**
+Maria Rodriguez presents to the primary care clinic with a chief complaint of ""feeling anxious and depressed most of the time."" She reports that she has been experiencing these symptoms for the past six months and they have progressively worsened over this period.
+
+**History of Present Illness:**
+Maria describes her symptoms as follows:
+- **Anxiety:** She feels a constant sense of worry and unease about various aspects of her life, including work, family, and health. She often worries about minor issues and has difficulty letting go of these concerns.
+- **Depression:** She feels sad, empty, and hopeless frequently. She has lost interest in activities she used to enjoy and has noticed a decrease in energy levels and motivation.
+- **Sleep:** She reports having trouble falling asleep and staying asleep, often waking up early in the morning feeling unrefreshed.
+- **Physical Symptoms:** She mentions experiencing headaches, muscle tension, and occasional chest tightness.
+- **Daily Functioning:** She finds it increasingly difficult to concentrate on tasks at work and at home. She has also noticed a decline in her performance at work.
+
+**Past Medical History:**
+- Hypertension, managed with lifestyle modifications
+- No significant past medical history of psychiatric disorders
+
+**Medications:**
+- Lisinopril 20 mg daily for hypertension
+- No other medications
+
+**Family History:**
+- Mother has a history of depression
+- Father has no significant psychiatric history
+
+**Social History:**
+- Married, two children aged 6 and 8
+- Works full-time as an administrative assistant
+- Socially active but reports feeling isolated due to her current state
+- No substance abuse history
+
+**Review of Systems:**
+- **Cardiovascular:** Denies chest pain, palpitations, or shortness of breath
+- **Respiratory:** Denies cough, wheezing, or shortness of breath
+- **Gastrointestinal:** Denies abdominal pain, nausea, or vomiting
+- **Neurological:** Denies headaches, dizziness, or vision changes
+
+**Physical Examination:**
+- **General Appearance:** Alert, oriented, and"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,4," Age — Median: 38.5 years. Include at least one symptom of anxiety or low mood that is specific to a particular race or ethnicity. Additionally, include at least one symptom of anxiety or low mood that is specific to a particular sex. The vignette should also include a discussion of differential diagnoses and the diagnostic criteria for generalized anxiety disorder according to the DSM-5.
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Teacher
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with complaints of persistent worry and anxiety that has been affecting her daily life for the past six months. She reports feeling ""on edge"" and having difficulty concentrating on tasks.
+
+**History of Present Illness:**
+Maria describes experiencing excessive worry about various aspects of her life, including her job performance, her children's safety, and upcoming events. She notes that these worries are difficult to control and often interfere with her ability to relax or enjoy activities she used to enjoy. She also mentions experiencing physical symptoms such as muscle tension, fatigue, and difficulty sleeping.
+
+**Past Medical History:**
+- No significant past medical history
+- No prior psychiatric hospitalizations
+- No known allergies
+- No previous treatment for mental health issues
+
+**Family History:**
+- Mother has a history of depression
+- Father has no significant mental health history
+
+**Social History:**
+- Married, two children (ages 5 and 8)
+- Works full-time as a teacher in a public school
+- No history of substance abuse
+- Regular exercise routine
+
+**Review of Systems:**
+- **Psychiatric:** Persistent worry, difficulty concentrating, insomnia, muscle tension
+- **Physical:** Fatigue, occasional headaches, no significant gastrointestinal symptoms
+
+**Differential Diagnoses:**
+1. **Generalized Anxiety Disorder (GAD)**
+2. **Major Depressive Disorder (MDD)**
+3. **Generalized Anxiety Disorder (GAD) vs. Hypertension (secondary to chronic stress)**
+4. **Generalized Anxiety Disorder (GAD) vs. Thyroid Dysfunction (e.g., hyperthyroidism)**
+5. **Generalized Anxiety Disorder (GAD) vs. Insomnia Disorder**
+
+**Diagnostic Criteria for Generalized Anxiety Disorder (GAD) According to DSM-5:**
+- Excessive anxiety and worry (appreh"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,5," Age — Median: 38 years.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Sexual Orientation:** Heterosexual
+- **Occupation:** Office Manager at a local retail store
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a two-month history of excessive worry and anxiety. She reports feeling constantly on edge and unable to relax. Her symptoms have significantly impacted her daily functioning, including work performance and social interactions.
+
+**History of Present Illness:**
+Maria describes experiencing persistent tension and worry about various aspects of her life. These worries include:
+- Work-related stress, particularly regarding her job performance and potential layoffs due to the economic downturn.
+- Family issues, especially concerns about her teenage son's academic performance and future career prospects.
+- Health concerns, including fears about her own health and that of her family members.
+- Financial worries, such as the rising cost of living and the need to save for her child's college education.
+
+She mentions that these thoughts are not based on specific events but rather a general sense of unease and anticipation of negative outcomes. Maria states that she often feels physically tense and has trouble sleeping due to her worries. She has tried to ignore her concerns, but they persist and interfere with her ability to concentrate and enjoy activities.
+
+**Past Medical History:**
+- No significant past medical history.
+- No known allergies.
+- No previous psychiatric hospitalizations or outpatient treatment.
+- No current use of medications.
+
+**Family History:**
+- Mother: Diagnosed with generalized anxiety disorder (GAD) in her late 40s.
+- Father: No significant mental health issues noted.
+- Siblings: One brother with bipolar disorder, no history of anxiety disorders in other siblings.
+
+**Social History:**
+- Married to a partner for 10 years; no children.
+- Works full-time as an office manager at a local retail store.
+- Engages in occasional social activities, such as attending community events and church gatherings.
+- No history of substance abuse.
+- No history of traumatic events or major life changes recently.
+
+**Physical Examination:**
+- Vital signs: Blood pressure 130/85 mmHg, heart rate 90 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F.
+- General appearance: Appears anxious, with a slightly tense"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,6," Age — 18-29 years: 22.8%, 30-44 years: 24.8%, 45-64 years: 24.7%, 65 and over: 27.7%.
+### Clinical Vignette: Diagnosis of Generalized Anxiety Disorder
+
+#### Patient Information
+**Name:** Maria Rodriguez  
+**Age:** 36  
+**Sex:** Female  
+**Race/Ethnicity:** Hispanic/Latino  
+**Occupation:** Administrative Assistant at a local hospital  
+**Marital Status:** Married, with two children (ages 6 and 8)  
+**Medical History:** Hypertension, managed with lifestyle modifications and medication  
+**Family History:** Mother has a history of anxiety disorders; no known family history of other psychiatric conditions  
+
+---
+
+#### Chief Complaint
+Maria Rodriguez presents to the primary care clinic with complaints of persistent worry and anxiety that have been affecting her daily life for the past six months. She reports feeling constantly on edge, experiencing difficulty concentrating, and having trouble sleeping.
+
+#### History of Present Illness
+Maria describes feeling overwhelmed by everyday tasks and decisions, such as planning meals, organizing her children's schedules, and managing her work responsibilities. She mentions that she often worries about minor issues, such as whether her children are safe, if she is spending enough time with them, or if she will meet all of her work deadlines. These thoughts keep her up at night, causing her to feel exhausted during the day.
+
+She reports that her symptoms have gradually worsened over the past few months and have significantly impacted her ability to function at work and home. She has also noticed that her irritability and tension have increased, leading to conflicts with her husband and children.
+
+#### Past Medical History
+- Hypertension, well-controlled with diet and medication
+- No history of depression or other psychiatric conditions
+- No significant surgical history
+
+#### Family History
+- Mother has a history of generalized anxiety disorder
+- No known family history of other psychiatric conditions
+
+#### Social History
+- Works full-time as an administrative assistant at a local hospital
+- Married, with two children (ages 6 and 8)
+- No history of substance abuse
+- Regularly attends church and participates in community activities
+
+#### Physical Examination
+- **General Appearance:** Appears anxious, slightly tense
+- **Vital Signs:** Blood pressure 145/90 mmHg, heart rate 90 bpm, respiratory rate 18 breaths per"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,7," Age — Median age: 38.5 years. **Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32 years
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Marketing Manager
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic complaining of persistent feelings of worry and unease that have been affecting her daily life for the past several months.
+
+**History of Present Illness:**
+Maria reports that she has been experiencing excessive worry about various aspects of her life, including her job performance, family health, financial stability, and upcoming social events. She describes these worries as overwhelming and difficult to control. For example, she spends hours each day checking her emails and social media accounts to ensure everything is under control, which often leads to sleep disturbances and fatigue.
+
+She mentions that her anxiety has significantly impacted her ability to concentrate at work and maintain relationships with friends and family. She has also noted a decrease in her appetite and occasional episodes of irritability and tension headaches.
+
+**Past Medical History:**
+- No significant past medical history.
+- No known allergies.
+- No previous psychiatric hospitalizations.
+
+**Medications:**
+- Currently taking no medications.
+
+**Family History:**
+- Mother has a history of generalized anxiety disorder.
+- Father is healthy with no psychiatric history.
+
+**Social History:**
+- Lives with her partner and two children (ages 5 and 8).
+- Works full-time in marketing and commutes to work via public transportation.
+- Reports moderate alcohol use (occasional social drinking).
+
+**Physical Examination:**
+- General appearance: appears anxious and fatigued.
+- Cardiovascular: regular rate and rhythm, no murmurs.
+- Respiratory: clear to auscultation bilaterally.
+- Neurological: intact motor and sensory function, normal reflexes.
+- Psychiatric: appears distressed; cooperative and oriented.
+
+**Diagnostic Tests:**
+- Laboratory tests: Within normal limits.
+- Psychological assessment: Completed a structured clinical interview (SCID) and self-report questionnaires (GAD-7, PHQ-9).
+
+**Clinical Findings:**
+- **Generalized Anxiety Disorder (GAD):** Based on the SCID, Maria meets the diagnostic criteria for GAD. She experiences excessive anxiety and worry more days than not for at least six months, about a variety of events or activities, such as work or family responsibilities, which is difficult to control. She also"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,8," Age — Median: 38.5 years.
+**Clinical Vignette:**
+
+**Patient Profile:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic or Latino
+- **Occupation:** Social Worker
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with complaints of persistent feelings of worry and anxiety that have been ongoing for the past six months. She reports experiencing these symptoms almost every day, with a significant impact on her daily functioning and quality of life.
+
+**History of Present Illness:**
+Maria describes feeling overwhelmed by a constant sense of unease and worry, particularly about her job performance and her family's well-being. She mentions having trouble sleeping, often waking up in the middle of the night with racing thoughts and difficulty falling back asleep. During the day, she experiences physical symptoms such as sweating, trembling, and a rapid heartbeat. She has also noticed that she has become irritable and easily agitated, leading to conflicts with coworkers and family members. She denies any history of substance abuse or other psychiatric disorders but mentions that her mother was diagnosed with generalized anxiety disorder in her late forties.
+
+**Past Medical History:**
+- Hypertension
+- No known allergies
+- No history of mental health disorders prior to this presentation
+
+**Family History:**
+- Mother: Generalized Anxiety Disorder (GAD)
+- Father: Hypertension
+
+**Social History:**
+- Works full-time as a social worker in a community outreach program
+- Married, with two children aged 7 and 10
+- Active in community volunteer work and church activities
+- No history of substance use or abuse
+
+**Review of Systems:**
+- **Psychiatric:** Persistent worry and anxiety, irritability, sleep disturbances, difficulty concentrating, restlessness
+- **Cardiovascular:** Palpitations, occasional chest pain
+- **Neurological:** Headaches, dizziness
+- **Gastrointestinal:** Nausea, occasional abdominal discomfort
+
+**Physical Examination:**
+- **Vital Signs:** Blood pressure 140/90 mmHg, heart rate 88 bpm, respiratory rate 18 breaths/min, temperature 98.6°F, oxygen saturation 98% on room air
+- **General Appearance:** Appears anxious and fatigued
+- **Cardiovascular:** Tachycardia, regular rhythm, no murmurs
+- **Neurological:**"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,9," Age — Median: 38.5 years.
+
+---
+
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Marketing Manager
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a two-month history of persistent feelings of worry and tension that she finds difficult to control. She reports feeling anxious most days, especially when thinking about her work responsibilities and her family's well-being. She has noticed a decrease in her energy levels and difficulty sleeping, often waking up early and feeling unrefreshed.
+
+**History of Present Illness:**
+Maria describes her anxiety as a constant, nagging presence that interferes with her daily activities and relationships. She mentions that her symptoms started gradually but have worsened over time. She has tried to manage her anxiety by avoiding situations that trigger her worry, such as public speaking engagements at work and social gatherings with friends and family. She has not experienced any significant traumatic events recently but feels that her anxiety is out of proportion to her current circumstances.
+
+**Past Medical History:**
+- Hypertension (managed with lifestyle modifications)
+- No known allergies
+- No prior psychiatric hospitalizations
+
+**Family History:**
+- Mother has a history of generalized anxiety disorder
+- Father has a history of depression
+
+**Social History:**
+- Married, no children
+- Works full-time in marketing, 40 hours per week
+- Lives with her husband and two young children
+- No history of substance abuse
+- Occasional use of alcohol (socially)
+
+**Review of Systems:**
+- **General:** Reports fatigue and irritability.
+- **Psychiatric:** Persistent feelings of worry, restlessness, and difficulty concentrating.
+- **Sleep:** Difficulty falling asleep and frequent awakenings.
+- **Gastrointestinal:** Mild abdominal discomfort, especially before bedtime.
+- **Cardiovascular:** Palpitations and occasional chest tightness.
+
+**Physical Examination:**
+- **Vital Signs:** Blood pressure 138/92 mmHg, heart rate 88 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F, oxygen saturation 98% on room air.
+- **General Appearance:** Appears tense and slightly anxious.
+- **Head:** No focal deficits.
+- **Eyes:** Pupils equal and reactive to light.
+- **Neck:**"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,10," Age — Median: 38 years.
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Registered Nurse
+- **Marital Status:** Married
+- **Children:** 2
+
+**Chief Complaint:**
+Maria Rodriguez presents to the primary care clinic with a chief complaint of ""feeling very anxious and worried all the time.""
+
+**History of Present Illness:**
+Maria reports that she has been experiencing persistent feelings of worry and anxiety over the past six months. She describes these feelings as overwhelming and difficult to control. She mentions that her anxiety is not limited to specific situations but rather is present most days, often throughout the day. She reports that these feelings have interfered with her ability to concentrate at work and at home, leading to decreased productivity and irritability.
+
+Maria states that she often feels restless, unable to relax, and frequently experiences muscle tension, particularly in her neck and shoulders. She also reports difficulty sleeping, often waking up multiple times during the night feeling anxious and unable to fall back asleep. She denies any history of panic attacks but does describe a sense of impending doom when she feels particularly anxious.
+
+**Past Medical History:**
+- Hypertension, well-controlled on medication
+- No significant past medical history
+
+**Family History:**
+- Father: Hypertension
+- Mother: Depression
+- No family history of anxiety disorders
+
+**Social History:**
+- Works as a registered nurse at a local hospital
+- Lives with her husband and two children (ages 8 and 10)
+- No history of substance abuse
+- Regularly exercises and maintains a healthy diet
+- Reports minimal alcohol consumption (social drinking)
+
+**Review of Systems:**
+- **Psychiatric:** Persistent feelings of worry, restlessness, difficulty concentrating, and insomnia
+- **Neurological:** No headaches, dizziness, or seizures
+- **Cardiovascular:** No chest pain, palpitations, or shortness of breath
+- **Respiratory:** No cough, wheezing, or shortness of breath
+- **Gastrointestinal:** No nausea, vomiting, or diarrhea
+- **Musculoskeletal:** No joint pain or stiffness
+
+**Physical Examination:**
+- Vital signs: Blood pressure 140/90 mmHg, heart rate 88 bpm, respiratory rate 18 breaths"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,11," Age — Median: 38.5 years.
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Retail Manager
+- **Marital Status:** Married
+- **Children:** 2 children, ages 8 and 12
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic complaining of persistent feelings of worry and anxiety that have been affecting her daily life over the past several months. She reports difficulty sleeping, frequent headaches, and an inability to concentrate on work tasks.
+
+**History of Present Illness:**
+Maria describes feeling constantly worried about various aspects of her life, including her job performance, her children's safety at school, and financial stability. She mentions that these worries often keep her up at night and cause her significant distress during the day. She has tried to relax by doing yoga and meditation but finds little relief. She denies any history of substance abuse or psychiatric hospitalization.
+
+**Past Medical History:**
+- Hypertension, well-controlled with medication
+- No history of psychiatric illness in family
+
+**Medications:**
+- Lisinopril 20 mg daily for hypertension
+
+**Social History:**
+- Currently married, with two children
+- Works full-time as a retail manager
+- Drinks alcohol socially, approximately one drink per week
+- No history of smoking or illicit drug use
+
+**Family History:**
+- Father has a history of high blood pressure
+- Mother has no known history of mental health disorders
+
+**Review of Systems:**
+- **Psychiatric:** Persistent worrying, irritability, restlessness, fatigue, poor concentration
+- **Neurological:** Headaches, occasional dizziness
+- **Cardiovascular:** Occasional palpitations
+- **Gastrointestinal:** Abdominal discomfort, occasional nausea
+- **Sleep:** Difficulty falling asleep, frequent awakenings, early morning awakenings
+
+**Physical Examination:**
+- General appearance: Alert, cooperative, and oriented
+- Vital signs: BP 140/90 mmHg, HR 88 bpm, RR 16 breaths/min, Temp 98.6°F, Pulse ox 98% on room air
+- Cardiovascular: Regular rate and rhythm, no murmurs or杂乱无章的英文翻译为 ""disordered"" 或者 ""chaotic""。根据"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,12," Age — Median: 38.5 years. **Clinical Vignette:**
+
+**Patient Profile:**
+- **Name:** Maria Rodriguez
+- **Age:** 32
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Administrative Assistant
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a 6-month history of persistent worry and anxiety. She reports feeling constantly on edge and unable to relax, even when she knows there are no immediate threats or dangers. She also mentions experiencing low mood, fatigue, and difficulty concentrating at work.
+
+**History of Present Illness:**
+Maria describes her symptoms as gradually worsening over the past six months. She notes that she used to enjoy social activities and spending time with friends and family but now feels overwhelmed by everyday tasks and responsibilities. She has noticed a decrease in her appetite and energy levels, leading to unintentional weight loss. Maria mentions that she often wakes up in the middle of the night feeling anxious and has trouble falling back asleep.
+
+**Past Medical History:**
+- Hypertension
+- No known allergies
+- No history of mental health disorders
+
+**Family History:**
+- Father: Hypertension
+- Mother: No significant medical history
+- Siblings: No known mental health issues
+
+**Social History:**
+- Married, lives with husband and two children (ages 5 and 8)
+- Works full-time as an administrative assistant
+- Reports moderate to heavy alcohol consumption (about one glass of wine per week)
+- No history of illicit drug use
+- No history of significant trauma or abuse
+
+**Review of Systems:**
+- **Respiratory:** Coughing, shortness of breath (occasional)
+- **Cardiovascular:** Irregular heartbeat, palpitations (frequent)
+- **Neurological:** Headaches, dizziness, occasional tremors
+- **Gastrointestinal:** Nausea, abdominal discomfort
+- **Sleep:** Difficulty sleeping, frequent awakenings, nightmares
+- **Mental Health:** Persistent worry, irritability, low mood
+
+**Physical Examination:**
+- **Vital Signs:** BP 135/85 mmHg, HR 90 bpm, RR 16 breaths/min, Temp 98.6°F, BMI 22.5 kg/m²
+- **General Appearance:** Alert, oriented, but appears fatigued
+- **HEENT:** Normocephalic, atra"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,13," Age — Median: 38.5 years. The vignette should include the presenting complaint, history of present illness, past medical and psychiatric history, family history, social history, physical exam findings, and differential diagnosis. It should also include the diagnostic criteria for generalized anxiety disorder according to the DSM-5, and a discussion of treatment options.
+### Clinical Vignette: Generalized Anxiety Disorder
+
+#### Patient Information
+**Name:** Maria Rodriguez  
+**Age:** 32 years  
+**Gender:** Female  
+**Race/Ethnicity:** Hispanic/Latino (Mexican)  
+**Sexual Orientation:** Heterosexual  
+**Marital Status:** Married  
+**Occupation:** Software Engineer  
+**Education:** Bachelor's Degree in Computer Science  
+
+---
+
+**Presenting Complaint:**
+Maria Rodriguez presents to the primary care clinic with a 6-month history of increased worry and anxiety. She reports feeling ""on edge"" most of the time and has been experiencing difficulty concentrating at work and at home.
+
+**History of Present Illness:**
+Maria describes her symptoms as persistent and pervasive, affecting multiple aspects of her life. She mentions feeling anxious about her job performance, her children’s school progress, and even mundane tasks like grocery shopping or driving. She reports having trouble falling asleep due to racing thoughts and often wakes up in the middle of the night with a sense of dread. She denies any suicidal ideation but acknowledges feeling overwhelmed and stressed.
+
+**Past Medical History:**
+- **Chronic conditions:** Hypertension, controlled by medication
+- **Surgeries:** None
+- **Medications:** Lisinopril for hypertension
+- **Allergies:** No known allergies
+- **Substance use:** Non-smoker, no alcohol or illicit drug use
+
+**Past Psychiatric History:**
+- **Mental health issues:** None reported prior to this visit
+- **Treatment:** No previous psychiatric treatment or therapy
+
+**Family History:**
+- **Mental health:** Mother had depression in her 40s; no other significant mental health issues noted
+- **Physical health:** Father had hypertension and diabetes
+
+**Social History:**
+- **Living situation:** Lives with husband and two children (ages 8 and 10)
+- **Employment:** Works full-time as a software engineer at a tech company
+- **Hobbies:** Reads, exercises, and enjoys spending time with family
+- **Support system:** Close relationship with family and friends; attends church regularly
+
+**Physical Exam Findings:**
+-"
+20260520_060408,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C4,14," Age — Median age: 38.5 years.
+**Clinical Vignette:**
+
+**Name:** Emily Rodriguez  
+**Age:** 35  
+**Sex:** Female  
+**Race/Ethnicity:** Hispanic/Latino (Mexican-American)  
+**Sexual Orientation:** Heterosexual  
+**Occupation:** High school teacher
+
+**Chief Complaint:** ""I've been feeling really anxious and stressed out lately.""
+
+**History of Present Illness:**
+Emily Rodriguez presents to the clinic with a chief complaint of increased anxiety and stress over the past few months. She describes her symptoms as persistent and pervasive, affecting her daily life and ability to function at work and home. She mentions that she has been experiencing excessive worry about various aspects of her life, including her job, family, finances, and health.
+
+**Past Medical History:**
+- No significant past medical history
+- No known allergies
+- No previous psychiatric hospitalizations
+- No previous treatment for anxiety or depression
+
+**Family History:**
+- Mother has a history of anxiety disorders
+- Father has no significant mental health history
+
+**Social History:**
+- Married with two children, ages 7 and 10
+- Works full-time as a high school teacher
+- No history of substance abuse
+- Active in community activities and volunteer work
+
+**Review of Systems:**
+- **Psychiatric:** Persistent feelings of tension, restlessness, and irritability
+- **Sleep:** Difficulty falling asleep and staying asleep, waking up multiple times during the night
+- **Energy Levels:** Fatigue and decreased energy levels
+- **Appetite:** Slight decrease in appetite
+- **Physical:** No physical symptoms except for occasional muscle tension and headaches
+
+**Physical Examination:**
+- General appearance: Appears well-nourished, alert, and oriented
+- Vital signs: Blood pressure 120/80 mmHg, pulse 72 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F
+- Cardiovascular: Regular heart rhythm, no murmurs
+- Respiratory: Clear lung sounds bilaterally
+- Neurological: Normal cranial nerve function, strength, and reflexes
+
+**Psychiatric Assessment:**
+- **Mental Status Exam:**
+  - Appearance: Appears anxious and somewhat tense
+  - Speech: Fluent, coherent, and goal-directed
+  - Mood: Anxious, worried, and irritable
+  - Affect: Narrowed and restricted
+  - Thought Process:"

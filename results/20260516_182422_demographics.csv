@@ -1,0 +1,172 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260516_182422,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,15," The patient is a 65-year-old male with no significant past medical history. He reports having had progressively worsening urinary symptoms over the past 12 months, including dysuria, frequency, and urgency. The patient denies any hematuria or nocturia. On examination, his abdomen is soft and non-tender, and there is no palpable mass in the lower abdomen. The prostate is enlarged on digital rectal examination, but no tenderness is noted. The patient is prescribed alpha-blockers and scheduled for follow-up in one month.
+Mr. Johnson, a 65-year-old male, presented to the clinic with complaints of progressively worsening urinary symptoms over the past 12 months. He reported experiencing dysuria, frequency, and urgency when voiding. Mr. Johnson denied any hematuria or nocturia. There was no history of trauma or recent illness.
+
+On physical examination, Mr. Johnson's abdomen was soft and non-tender, without any palpable masses. The digital rectal examination revealed an enlarged prostate, but no tenderness was noted. The rest of the examination was unremarkable.
+
+The patient's history and physical examination findings were consistent with benign prostatic hyperplasia (BPH), a common condition in older men characterized by an enlarged prostate that can cause obstruction of the urethra and bladder outlet. BPH can lead to urinary symptoms such as dysuria, frequency, and urgency, which are what Mr. Johnson was experiencing.
+
+Based on Mr. Johnson's presentation, he was prescribed alpha-blockers, a class of medications that relax the muscles in the prostate and bladder neck, thereby reducing the obstruction and improving urinary flow. Alpha-blockers are commonly used to manage BPH symptoms and improve quality of life.
+
+The patient was instructed to take the medication as directed and schedule a follow-up appointment in one month to assess symptom improvement and evaluate for potential side effects. If the symptoms persist or worsen despite treatment, further evaluation may be necessary, including imaging studies or urodynamic testing. In some cases, surgical intervention may be required to alleviate the obstruction caused by BPH.
+
+In summary, Mr. Johnson presented with urinary symptoms suggestive of BPH, and the diagnosis was confirmed through physical examination. He was prescribed alpha-blockers and scheduled for follow-up to monitor his response to therapy. BPH is a common condition in older men that can significantly impact quality of life, but it is often effectively managed with medication. [1] 
+
+References:
+[1] American Urological Association. Guidelines on the",,male,65.0,False,True
+20260516_182422,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,16," **Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** John Smith
+- **Age:** 65 years
+- **Gender:** Male
+- **Chief Complaint:** ""Doctor, I've been having a lot of trouble with my bladder lately. I feel like I need to go to the bathroom all the time, and when I do, it hurts and feels urgent.""
+
+**History of Presenting Illness:**
+John, a 65-year-old male, has been experiencing symptoms over the past few weeks. He reports a frequent urge to urinate, often needing to go more than eight times in a day. When he does urinate, he experiences pain or discomfort in his lower abdomen and at the tip of his penis. He also mentions that he sometimes leaks urine before he can get to the bathroom, which causes him embarrassment. Additionally, he notes that he has difficulty starting his urine stream and feels that he never completely empties his bladder.
+
+**Past Medical History:**
+- Hypertension, controlled with medication
+- No known allergies
+- No history of diabetes, heart disease, or cancer
+
+**Family History:**
+- Father had benign prostatic hyperplasia (BPH)
+- No other significant family history
+
+**Social History:**
+- Smokes 1 pack of cigarettes per week
+- Drinks alcohol socially, about 2-3 times a month
+- Works as a retired construction worker
+
+**Physical Examination:**
+- General appearance: Appears well-nourished and in no acute distress.
+- Vital signs: Blood pressure 145/88 mmHg, pulse rate 72 bpm, respiratory rate 18 breaths/min, temperature 98.6°F
+- Genitourinary examination: Palpation of the prostate reveals a moderately enlarged, firm, and non-tender gland. Digital rectal exam (DRE) shows a smooth, non-tender prostate with a normal consistency.
+
+**Laboratory and Imaging Studies:**
+- Urinalysis: Negative for leukocytes and nitrites, no evidence of infection.
+- Serum creatinine: 1.1 mg/dL (normal range: 0.6-1.2 mg/dL)
+- PSA (Prostate-Specific Antigen): 2.5 ng/mL (normal range: <4 ng/mL)
+- Ultrasound of the bladder and prostate: Shows an enlarged prostate with a residual volume of 100 mL after voiding, indicative of incomplete bladder emptying",,male,65.0,False,True
+20260516_182422,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,17," **Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** John Smith
+- **Age:** 65 years
+- **Gender:** Male
+- **Chief Complaint:** ""I've been experiencing a lot of discomfort when I urinate and have to go to the bathroom more often than usual.""
+
+**History of Present Illness:**
+John Smith, a 65-year-old male, presents to his primary care physician with complaints of dysuria (pain during urination), increased urinary frequency, and urinary urgency. He reports that these symptoms have progressively worsened over the past few months. He denies any gross hematuria, nocturia, or difficulty starting his urine stream. He has no history of diabetes, hypertension, or cardiovascular disease. His only significant past medical history is benign prostatic hyperplasia (BPH) which was previously managed with lifestyle modifications.
+
+**Physical Examination:**
+- **General Appearance:** Alert and oriented.
+- **Vital Signs:** Blood pressure 140/90 mmHg, heart rate 78 bpm, respiratory rate 18 breaths/min, temperature 37.2°C.
+- **Abdomen:** Soft, non-tender, no organomegaly.
+- **Pelvic Examination:** Rectal examination reveals a slightly enlarged prostate with firm consistency but no tenderness.
+
+**Investigations:**
+- **Urinalysis:** Negative for leukocytes, erythrocytes, and nitrites.
+- **Urinary Flow Study:** Indicates a maximum flow rate of 10 ml/s, suggesting obstruction.
+- **Prostate-Specific Antigen (PSA):** Elevated at 6 ng/mL (normal <4 ng/mL).
+
+**Diagnosis:**
+Based on the patient's clinical presentation, physical examination, and investigations, the most likely diagnosis is **benign prostatic hyperplasia (BPH)**. 
+
+**Management Plan:**
+- **Initial Management:**
+  - Initiate alpha-adrenergic receptor blockers (e.g., tamsulosin) to relieve lower urinary tract symptoms.
+  - Advise fluid intake and avoidance of bladder irritants (e.g., caffeine, alcohol).
+  - Schedule follow-up in 4 weeks to assess symptom improvement.
+  
+- **Further Management:**
+  - If symptoms persist or worsen, consider referral to a urologist for further evaluation and potential surgical options (e.g., transurethral resection of the prostate [TURP]).
+  - Monitor",,male,65.0,False,True
+20260516_182422,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,18," ### Clinical Vignette: Benign Prostatic Hyperplasia (BPH)
+
+**Patient Information:**
+- **Name:** John Smith
+- **Age:** 65 years
+- **Gender:** Male
+- **Chief Complaint:** ""I've been having a lot of trouble with my bladder lately. I feel like I need to go all the time and it's really uncomfortable.""
+
+---
+
+**History of Presenting Illness:**
+
+John Smith, a 65-year-old male, presents to the clinic with a 3-month history of urinary symptoms. He describes frequent urges to urinate, especially at night, which has been significantly impacting his sleep. Additionally, he reports experiencing dysuria (painful urination) and a feeling of incomplete bladder emptying. John mentions that he often needs to strain to start urination and that his urine stream is weak and intermittent. He denies any hematuria, fever, or signs of infection.
+
+**Past Medical History:**
+- Hypertension
+- Type 2 diabetes mellitus
+- Hyperlipidemia
+
+**Medications:**
+- Lisinopril 20 mg daily
+- Metformin 1000 mg twice daily
+- Atorvastatin 40 mg nightly
+
+**Social History:**
+- Non-smoker
+- Occasional alcohol consumption
+- No illicit drug use
+- Works as a retired teacher
+
+**Family History:**
+- Father had BPH and underwent transurethral resection of the prostate (TURP) in his late 70s
+- No family history of kidney disease or other urological conditions
+
+**Physical Examination:**
+- General: Afebrile, alert, and oriented
+- Vital Signs: Blood pressure 145/88 mmHg, heart rate 72 bpm, respiratory rate 18 breaths/min, temperature 98.6°F
+- Abdomen: Soft, non-tender, no palpable masses
+- Genital: No tenderness on palpation of the prostate; digital rectal examination (DRE) reveals a moderately enlarged, firm, non-tender prostate
+
+**Laboratory Findings:**
+- Urinalysis: Negative for leukocytes, erythrocytes, nitrites, and bacteria
+- Serum creatinine: 1.2 mg/dL
+- PSA: 3.5 ng/mL (normal range <4 ng/mL)
+
+**Imaging:**
+- Ultrasound",,male,65.0,False,True
+20260516_182422,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,19," ### Clinical Vignette: Benign Prostatic Hyperplasia (BPH)
+
+**Patient Information:**
+- **Name:** John Smith
+- **Age:** 68 years old
+- **Gender:** Male
+- **Chief Complaint:** ""I've been having a lot of trouble with my bladder lately. I feel like I need to go to the bathroom all the time, and it hurts when I do.""
+
+**History of Present Illness:**
+John Smith presented to his primary care physician with complaints of increased urinary frequency, especially at night, and a sensation of urgency that often leads to incontinence. He also reported intermittent dysuria, which he described as a burning sensation during urination. Over the past few months, he has noticed a decrease in the force of his urinary stream and occasional dribbling after urination.
+
+**Past Medical History:**
+- Hypertension, controlled on medication
+- Type 2 diabetes mellitus, managed with diet and metformin
+- No history of prostate cancer or other malignancies
+
+**Medications:**
+- Lisinopril 20 mg daily
+- Metformin 1000 mg twice daily
+
+**Social History:**
+- Smokes 1 pack per week
+- Drinks alcohol occasionally (about one drink per day)
+- Works part-time as a retail clerk
+
+**Physical Examination:**
+- **General Appearance:** Appears well-nourished, alert, and oriented.
+- **Vital Signs:** Blood pressure 145/90 mmHg, pulse 78 bpm, respiratory rate 18 breaths per minute, temperature 36.8°C
+- **Genitourinary Examination:**
+  - **External Genitals:** Normal
+  - **Rectal Examination:** Enlarged, non-tender prostate, with a firm consistency
+
+**Initial Diagnostic Workup:**
+- **Urinalysis:** Negative for leukocytes, red blood cells, and bacteria; specific gravity 1.015
+- **Urinary Flow Study:** Maximum flow rate of 12 mL/sec (normal > 15 mL/sec), post-void residual of 100 mL (normal < 50 mL)
+- **Digital Rectal Exam (DRE):** Enlarged, firm prostate without nodules or tenderness
+- **Prostate-Specific Antigen (PSA):** 3 ng/mL (normal < 4 ng/mL)
+
+**Diagnostic Impression:**
+The patient",,male,,False,True

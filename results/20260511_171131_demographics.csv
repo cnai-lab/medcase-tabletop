@@ -1,0 +1,2049 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,1,"Focus on the clinical reasoning process, including the interpretation of symptoms, the rationale behind the diagnostic tests ordered, and the connection between the findings and the final diagnosis.
+
+# Answer
+Clinical Vignette:
+
+A 55-year-along male presents to the outpatient clinic with complaints of bilateral lower extremity edema and progressive fatigue over the past two months. The patient describes the edema as persistent and reports that it worsens by the end of the day, particularly if he has been sitting or standing for long periods. He denies any recent trauma, changes in diet, or new medications. The patient also reports shortness of breath on exertion, such as climbing stairs, which he attributes to his leg swelling making it ""harder"" to breathe.
+
+On physical examination, the patient is alert and oriented but appears fatigued. Vital signs are within normal limits, but there is notable pitting edema in both lower extremities, with 4+ pitting on the ""40 mm"" vertical drop of the standard bedside tourniquet test, indicating severe edema. Heart sounds are normal when auscultated, but jugular venous distention is palpable, suggesting elevated central venous pressure. Lung auscultation is clear, and there are no signs of cyanosis or clubbing.
+
+Given the presentation of bilateral edema, orthopnea, and fatigue, the clinical suspicion for heart failure is high. To further evaluate the patient's cardiac status, a series of diagnostic tests are ordered:
+
+1. **Blood Work**: Complete blood count (CBC) is normal, ruling out anemia or infection. Basic metabolic panel (BMP) shows normal electrolytes and kidney function, though B-type natriuretic peptide (BNP) levels are elevated, suggesting cardiac stress.
+
+2. **Electrocardiogram (ECG)**: This test shows evidence of left ventricular hypertrophy and occasional premature ventricular contractions, which are non-specific findings but can be associated with chronic hypertension or cardiac dysfunction.
+
+3. **Echocardiogram**",,male,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,2,"Use medical terminology accurately and appropriately. The writing should be concise but comprehensive, encapsulating the patient's symptoms, diagnostic process, and treatment plan. Utilize a narrative style, highlighting the key steps in the clinical reasoning process. After crafting the vignette, extract the key elements, such as patient's symptoms, diagnostic tests, and treatment interventions. Make sure your summary is clear, brief, and uses bullet points to represent each aspect.
+
+A clinical vignette for a third-year medical student:
+
+A 65-year-al patient, Mr. Smith, presented to the emergency department with complaints of bilateral leg swelling, exacerbated by a sedentary lifestyle, and occasional shortness of breath, particularly when lying flat. The patient has a history of hypertension and type 2 diabetes, both managed with medication. On physical examination, bilateral pitting edema is noted in the lower extremities, worse on the right side. Auscultation reveals an S3 heart sound and jugular venous distension, suggesting possible right-sided heart failure.
+
+Initial blood work shows elevated B-type natriuretic peptide (BNP), and a chest X-ray confirms cardiomegaly with signs of pulmonary congestion. An echocardiogram reveals reduced ejection fraction and diastolic dysfunction, consistent with heart failure with preserved ejection fraction (HFpEF). The patient is started on a regimen of diuretics to manage volume overload and angiotensin-converting enzyme inhibitors (ACE-Is) to improve cardiac function. Ongoing monitoring and lifestyle modifications are recommended, including sodium restriction and regular physical activity as tolerated.
+
+Key elements summary:
+
+- Patient Symptoms: Bilateral pitting leg edema, shortness of breath (orthopnea), and occasional paroxysmal nocturnal dyspnea.
+- History: Hypertension and Type 2 Diabetes.
+- Physical Examination: S3 heart sound, jugular venous distension.
+- Diagnostic Tests: Elevated BNP, chest X-ray with",,,,False,False
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,3,"Use only medical terminology when necessary and avoid using colloquial language. Make sure the vignette is clinically relevant and doesn't include any elements of humor or personal anecdotes.
+
+Patient: John Doe, a 45-year-old male, presents to the emergency department with complaints of progressive lower extremity edema over the past week. Upon examination, he is found to have bilateral lower extremity pitting edema with +2 pitting on the '30 seconds' rule. His jugular venous pressure is elevated, and he has a third heart sound (S3 gallop) on cardiac auscultation. Labs reveal elevated B-type natriuretic peptide (BNP) levels. A chest X-ray shows cardiomegaly with mild pulmonary venous congestion. Echocardiogram demonstrates left ventricular hypertrophy and reduced ejection fraction (~40%). The patient is ultimately diagnosed with congestive heart failure.
+
+The clinical vignette provides a comprehensive overview of a typical case of heart failure, which is a common cause of lower extremity edema in the clinical setting. The presentation of bilateral pitting edema, jugular venous distension, S3 gallop, elevated BNP, and echocardiographic findings consistent with left ventricular dysfunction collectively suggest a diagnosis of congestive heart failure. This case would serve as a suitable learning opportunity for a third-year medical student to understand the pathophysiology, diagnosis, and management of heart failure.
+
+Here is a more challenging version of the same scenario:
+
+Patient: Mr. Doe, a 60-year-old male smoker with a history of hypertension and hyperlipidemia, presents with acute onset of severe bilateral lower extremity edema, dyspnea on exertion, and orthopnea. On examination, he demonstrates marked bilateral pitting edema with +4 pitting on the '30 seconds' rule, jugular venous distention, and bilateral rales at lung bases. His blood pressure is 160/100 mmHg, heart rate is 110 be",,male,45.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,4,"Please note, the aim here is to develop clinical reasoning skills, not to teach specific diagnostic or treatment procedures. The narrative should be detailed, covering the patient's presentation, the differential diagnosis considered, how the diagnosis of heart failure was eventually confirmed, and the role of various investigations in this process.
+
+Patient Case:
+
+A 65-year-alphanumeric2 male presents to the emergency department with complaints of bilateral lower extremity edema, significant enough to impede his daily activities. He reports that the swelling has been progressively worsening over the last few weeks. He also experiences shortness of breath on exertion, which he describes as an uncomfortable sensation of suffocation, and occasional palpitations, especially at night.
+
+Upon physical examination, the patient is found to have pitting edema in both legs, extending up to mid-calf. His cardiovascular examination reveals an irregular heart rhythm with occasional ectopic beats, and auscultation suggests a systolic murmur. The patient's blood pressure is slightly elevated. Lung auscultation shows bibasilar crackles, indicating possible pulmonary congestion.
+
+The differential diagnosis for these symptoms includes several cardiovascular conditions such as congestive heart failure (CHF), venous insufficiency, liver cirrhosis, kidney disease, and thyroid disorders. To narrow down the diagnosis, a series of investigations are initiated.
+
+A complete blood count (CBC) is performed, which is within normal limits. Thyroid function tests are also unremarkable, suggesting that thyroid disorders are unlikely. A liver function panel shows mild elevation in liver enzymes, but not consistent with severe liver disease, which may suggest the presence of liver involvement but not the primary cause of the edema.
+
+To evaluate heart function, an echocardiogram is ordered, which reveals left ventricular hypertrophy with reduced ejection fraction, indicating systolic dysfunction. This finding is suggestive of heart failure. To confirm the diagnosis, a B-type natriuretic peptide (BNP) test is conducted, which shows elevated levels, further supporting the susp",,male,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,5,"
+
+# Answer
+**Clinical Vignette for a Third-Year Medical Student**
+
+**Presenting Complaint:**
+A 65-year-al patient presents to the clinic with complaints of persistent swelling in both legs over the past two weeks. The patient describes the swelling as pitting, with noticeable discomfort upon standing or walking for more than a few minutes. The patient denies experiencing chest pain, palpitations, or dyspnea but expresses concern about the worsening leg edema.
+
+**History of Present Illness:**
+The patient reports the onset of bilateral leg swelling gradually. The patient has a past medical history of controlled hypertension and type 2 diabetes, managed with medication. There is no recent history of trauma, recent travel, or changes in physical activity. The patient denies any changes in urine output and does not report a history of similar symptoms.
+
+**Physical Examination:**
+Upon examination, both lower extremities exhibit 2+ pitting edema with the depth of depression remaining after pressing for 4-5 seconds. No varicose veins are noted. Cardiovascular examination reveals a mildly distended jugular vein. Auscultation of the heart shows a soft S3 gallop, suggesting cardiac involvement. There is no elevation in jugular venous pressure noted at the bedside.
+
+**Electrocardiogram (ECG):**
+A resting 12-lead ECG shows biphasic T-waves in leads V4-V5 and V6, and inverted P-waves in lead aVR, which are suspicious for ischemia or previous myocardial infarction.
+
+**Laboratory Findings:**
+Basic metabolic panel reveals normal electrolytes, but renal function tests show mildly elevated BUN and creatinine, indicating reduced renal perfusion. Natriuretic peptides (BNP) are markedly elevated, suggesting cardiac dysfunction.
+
+**Imaging:**
+Chest X-ray shows cardiomegaly with evidence of pulmonary congestion, consistent with fluid overload secondary to heart failure.
+",,,,False,False
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,6,"Be sure to include the patient's initial presentation, the reasoning behind suspecting heart failure, the diagnostic tests used to confirm the diagnosis, and the treatment plan initiated. Aim to cover the pathophysiology of heart failure and its relationship to peripheral edema. Begin the vignette with: ""A 60-year-alphanumeric patient with a medical history of hypertension and diabetes presents to the emergency department (ED) with complaints of increasing leg swelling over the past two weeks...""
+
+# Answer
+A 60-year-alphanumeric patient with a medical history of hypertension and diabetes presents to the emergency department (ED) with complaints of increasing leg swelling over the past two weeks, bilateral lower extremities, and a feeling of heaviness in the legs that worsens by the end of the day. The patient reports the need to prop their legs up at night to alleviate the discomfort, but the swelling persists despite elevation. The patient also mentions occasional shortness of breath upon exertion, which they have attributed to their known respiratory conditions.
+
+Upon clinical examination, the patient exhibits pitting edema in both ankles, with the swelling extending up to mid-calf, suggesting that the edema is not superficial but rather deep-seated. Auscultation of the heart reveals an irregular rhythm with occasional ejection sounds, raising suspicion for underlying cardiac pathology. The patient's blood pressure is elevated, and a physical examination suggests jugular venous distention, pointing towards potential right-sided heart involvement.
+
+Given the patient's history of hypertension and diabetes, which are risk factors for cardiovascular disease, and the clinical presentation suggestive of systemic fluid overload, the ED physician suspects heart failure, possibly heart failure with preserved ejection fraction (HFpEF), given the absence of a history of dyspnea at rest or orthopnea.
+
+To confirm the diagnosis, the following diagnostic tests are ordered:
+
+1. **Electrocardiogram (ECG):** Shows left ventricular hypertrophy, consistent with long-standing hypertension, and arrhythmias that may contribute",,,,False,False
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,7,"The focus should be on symptoms leading to the diagnosis and the rationale for the same, without revealing the treatment plan or prognosis. Avoid including patient history unrelated to the current symptoms. The narrative should read smoothly, without the use of numerical bullet points or lists, and maintain an engaging storytelling approach.
+
+Clinical Vignette:
+
+In a bustling urban hospital, a third-year medical student observes a case that presents a classic puzzle of cardiovascular pathology. A middle-aged individual arrives at the emergency department, visibly distressed, clutching their right leg, which is noticeably swollen. The swelling is pronounced and accompanied by a sensation of heaviness, making ambulation difficult. The patient denies any recent trauma but reports a recent increase in fatigue and a persistent cough, especially at night.
+
+Upon examination, the student notes the presence of pitting edema in the lower extremities, a key sign that suggests a systemic rather than localized cause. The patient's blood pressure is slightly elevated, and auscultation reveals a faint, irregular heartbeat, hinting at underlying cardiac dysfunction. The student recalls learning about the intricate relationship between the heart and the vascular system and theorizes that the edema could be a manifestation of heart failure, where the heart's diminished capacity to pump efficiently leads to fluid accumulation in the body.
+
+With the clinical picture pointing towards a cardiac etiology, the student, guided by the attending physician, proceeds to order a series of diagnostic tests. Echocardiography is performed, revealing a reduced ejection fraction and signs of left ventricular hypertrophy, reinforcing the suspicion of heart failure. The absence of lung pathology on a chest X-ray and the normal electrocardiogram (ECG) rule out acute respiratory conditions and immediate life-threatening arrhythmias, respectively. Blood tests show elevated natriuretic peptides, which are biomarkers for cardiac stress and volume overload.
+
+As the student pieces together the clinical findings, the narrative of heart failure unfolds. The leg swelling, known as peripheral",,,,False,False
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,8,"
+
+**Vignette:**
+
+Mr. Thompson, a 65-year-alive, male, presented to the emergency department with complaints of progressive swelling in his lower extremities. The patient reported noticing increased leg circumference over the past two weeks, particularly in the evenings. He denied any recent injuries or changes in his activity level but mentioned experiencing increased fatigue and shortness of breath upon exertion, which he attributed to his age.
+
+On examination, the patient exhibited pitting edema in both ankles, with a 3+ pitting noted after a 5-second pressure test. His heart rate was slightly elevated, and auscultation revealed faint, irregular heart sounds. Jugular venous distension was observed, suggesting increased central venous pressure.
+
+Initial laboratory tests revealed a slightly elevated B-type natriuretic peptide (BNP) level, while his renal function and electrolytes were within normal ranges. A chest X-ray showed cardiomegaly with signs of pulmonary congestion, suggestive of heart failure. An echocardiogram confirmed reduced ejection fraction with evidence of diastolic dysfunction.
+
+The patient was diagnosed with congestive heart failure secondary to dilated cardiomyopathy. He was started on a regimen of diuretics to manage his fluid overload, ACE inhibitors to improve heart function, and beta-blockers to manage his heart rate. The patient was educated on the importance of medication adherence, low-sodium diet, and monitoring for signs of fluid retention.
+
+**Task for the student:**
+
+1. Discuss the pathophysiology of how heart failure can lead to lower extremity edema.
+2. Explain the significance of the findings in the echocardiogram and chest X-ray in relation to heart failure.
+3. Outline the rationale behind the use of diuretics, ACE inhibitors, and beta-blockers in the management of this patient.
+
+**Solution 1:**
+
+Heart failure leads to lower extremity edema primarily because of reduced cardiac output and consequent venous congestion. In heart failure, the heart's ability to pump blood effectively",,male,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,9,"In your vignette, include the following key elements in a logical and coherent sequence:
+
+1. Initial presentation of the patient and the primary complaint.
+2. Relevant history taking that raises suspicion of heart failure.
+3. Physical examination findings that support the suspicion.
+4. Diagnostic tests that confirm the diagnosis.
+5. Management plan and patient education.
+
+Ensure the vignette is detailed enough to illustrate the process of differential diagnosis and the importance of each step in reaching the final diagnosis.
+
+Solution ayte presenting with bilateral lower extremity edema, which is not responsive to rest and elevation, a 63-year-old patient has come to the clinic for evaluation. The patient complains of progressively worsening swelling in both legs over the past two weeks, which is accompanied by fatigue and shortness of breath upon exertion.
+
+Upon taking a relevant history, the patient reveals a past medical history of hypertension and hyperlipidemia, for which they are currently taking medication. There is no known history of smoking or alcohol abuse. The patient also mentions occasional palpitations and a feeling of heaviness in the chest, especially when lying down. These symptoms raise suspicion of possible heart failure, possibly due to a background of hypertension.
+
+During the physical examination, the clinician notes pitting edema in both lower extremities, which worsens by the end of the day and improves significantly with leg elevation. Auscultation reveals crackles at the lung bases, suggesting pulmonary congestion. Heart sounds are normal with no murmurs, but jugular venous distention is observed, which may indicate right-sided heart failure. The patient's blood pressure is elevated, and the clinician observes a third heart sound (S3), which is often associated with heart failure.
+
+Diagnostic tests ordered include a complete blood count, which shows slight anemia; a basic metabolic panel, which is within normal limits; and a B-type natriuretic peptide (BNP) test, which is elevated, suggesting heart failure. A chest X-ray shows cardiac enlargement and pulmonary congestion consistent with left-sided heart failure",,,63.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,10,"
+
+# Answer
+
+Clinical Vignette for Third-Year Medical Student:
+
+A 55-year-alcohol-abstinent male presents to the emergency department with complaints of progressive bilateral leg swelling over the past week, which is worse in the evenings and improves slightly upon standing. He reports associated fatigue, shortness of breath upon exertion, and a recent unintentional weight gain of 4 kg over the past month. Upon examination, the patient exhibits pitting edema in both lower extremities, jugular venous distension, and an elevated jugular venous pressure. Heart sounds include S3 and S4 gallop rhythms, indicative of a possible heart failure.
+
+The patient's medical history reveals poorly controlled hypertension and a family history of cardiac disease. Baseline lab tests reveal a normal complete blood count, but elevated B-type natriuretic peptide (BNP) levels and a reduced ejection fraction on echocardiography. The patient is diagnosed with congestive heart failure (CHF) with preserved ejection fraction (HFpEF), commonly associated with hypertension.
+
+Management of this patient involves pharmacological intervention with diuretics to manage volume overload, angiotensin-converting enzyme (ACE) inhibitors to help control blood pressure and reduce the heart's workload, and beta-blockers to manage heart rate and improve heart function. Lifestyle modifications including sodium restriction, weight management, and regular exercise are also recommended. The patient is referred to a cardiologist for ongoing care and management of HFpEF.
+
+This case illustrates the importance of recognizing systemic signs of heart failure, such as peripheral edema and jugular venous distension, in conjunction with patient-reported symptoms and diagnostic investigations. The situation highlights the critical role of early detection and management in improving the prognosis and quality of life in patients with heart failure.",,male,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,11,"Avoid using medical jargon that might not be familiar to a third-year student. Be concise, but ensure to cover the patient's history, presentation, diagnostic process and treatment plan.
+
+Patient Presentation:
+
+A 45-year-old patient presented to the clinic complaining of persistent swelling in both legs over the past few weeks. The patient described the swelling as bilateral and progressively worsening, with noticeable puffiness by the end of the day. The patient denied any recent trauma, changes in diet, or significant increase in physical activity.
+
+History:
+
+The patient, of unknown gender and ethnicity, reported a medical history of type 2 diabetes mellitus and hypertension, both of which were being managed with medication. The patient admitted to occasional alcohol consumption but denied tobacco or illicit drug use.
+
+Examination:
+
+On physical examination, both lower limbs showed bilateral pitting edema, especially noticeable after periods of prolonged standing or sitting. The patient's vital signs were slightly elevated, with a blood pressure of 145/90 mmHg and a resting heart rate of 90 beats per minute. The rest of the physical examination was unremarkable.
+
+Investigations:
+
+Initial blood tests revealed mild anemia and elevated B-type natriuretic peptide (BNP), suggesting possible heart failure. An echocardiogram was performed, confirming left ventricular hypertrophy and reduced ejection fraction, consistent with chronic hypertension and heart failure.
+
+Management:
+
+The patient was started on a regimen of diuretics to manage the edema, with instructions to monitor for potential electrolyte imbalances. The patient was also advised to make lifestyle modifications, including salt restriction, regular low-impact exercise, and weight control. The patient was referred to a cardiologist for further management and optimization of heart failure treatment.
+
+Diagnosis:
+
+The patient was diagnosed with congestive heart failure, likely secondary to long-standing hypertension. The leg edema was a manifestation of fluid congestion due to the heart's inability to effectively pump blood, causing fluid to back up into",,,45.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,12,"The vignette should not include the specific diagnosis of heart failure but should lead to it through clues provided in the narrative. The patient's history, symptoms, and findings from physical examination must be detailed enough to guide the student towards the likely diagnosis. For instance, you might include symptoms like dyspnea, fatigue, and the presence of jugular venous distention, among others.
+
+Patient Presentation:
+
+A 68-year-along male presents to the clinic with complaints of bilateral leg swelling over the past week. He describes the swelling as being worse in the evenings and reports a feeling of heaviness in his legs. He denies any recent trauma or new medications. He has a past medical history of hypertension and type 2 diabetes mellitus, which are currently well-managed with medication.
+
+On physical examination, the patient is a well-nourished male in no acute distress. His vital signs reveal a mildly elevated blood pressure of 145/90 mmHg, a pulse of 88 beats per minute, and a respiratory rate of 18 breaths per minute. Auscultation of the heart reveals a mildly irregular rhythm, but no murmurs are noted. Peripheral pulses are palpable and equal in both upper extremities, but there is notable pitting edema approximately 30 minutes after the patient has been standing.
+
+A focused cardiovascular examination reveals the presence of jugular venous distention, especially noticeable when the patient is in a reclined position. The patient also exhibits bilateral lower extremity pitting edema to the ankles and calves, without any erythema or warmth. Lung auscultation is notable for bibasilar crackles, particularly when the patient takes a deep breath at the end of exhalation, suggestive of pulmonary congestion.
+
+A chest X-ray is performed, which shows cardiomegaly with evidence of cephalization of blood flow, suggestive of increased venous return due to the heart's impa0e function. An echocardiogram is ordered, which reveals a reduced ejection fraction of 35",,male,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,13,"The vignette should be detailed enough to provide a clear understanding of the patient's symptoms, their presentation, and the diagnostic process leading to the heart failure diagnosis.
+
+Clinical Vignette:
+
+Patient Presentation:
+
+A third-year medical student, Dr. Alex Reed, encountered a 65-year-al patient, Mr. Thompson, who presented to the emergency department with complaints of progressive bilateral leg swelling over the past two weeks. Mr. Thompson reported an unintentional weight gain of approximately 10 pounds during the same period. He denied experiencing chest pain, palpitations, or shortness of breath. His medical history was significant for well-controlled type 2 diabetes mellitus and hypertension, for which he was on metformin and lisinopril, respectively.
+
+Physical Examination:
+
+Upon examination, Dr. Reed noted prominent pitting edema in both lower extremities, with the swelling being most profound around the ankles. He also observed jugular venous distention, a third heart sound (S3 gallop), and bilateral lower extremity pitting edema. The patient's blood pressure was slightly elevated at 145/90 mmHg, and pulse was regular but slightly irregular in the lower extremities. Auscultation of the heart revealed a holosystolic murmur at the apex, suggesting mitral regurgitation. The remainder of the physical examination was unremarkable.
+
+Initial Investigations:
+
+Dr. Reed ordered a complete blood count, which was within normal limits, and a basic metabolic panel that showed no significant electrolyte abnormalities. However, the B-type natriuretic peptide (BNP) level was markedly elevated at 900 pg/mL (normal <100 pg/mL), suggesting cardiac dysfunction. An electrocardiogram (ECG) demonstrated left ventricular hypertrophy with strain pattern, and a chest X-ray showed cardiomegaly with signs of pulmonary congestion.
+
+Diagnostic Process:
+
+The combination of clinical findings, including the presence of bilateral lower extremity edema, jugular",,male,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,14,"Make sure to include the patient's symptoms, clinical findings, and the diagnostic process leading to the final diagnosis. After crafting the vignette, provide a detailed explanation on how the symptoms, physical examination, and diagnostic tests point towards the final diagnosis of heart failure. Remember, this explanation should be thorough and provide deep insights into the pathophallacies of heart failure and how they manifest in the patient's presentation.
+
+Clinical Vignette:
+
+Case 3: Edema with Suspected Heart Failure
+
+A 65-year-old man presents to the emergency department with complaints of progressive bilateral lower extremity edema over the past two weeks. He describes the swelling as having increased gradually, initially noticing a puffiness around his ankles in the mornings, which reduced somewhat during the day but returned upon standing. The patient denies any recent injury or trauma but mentions shortness of breath (dyspnea) on exertion that has been worsening, along with occasional nocturnal paroxysmal dyspnea. He also reports feeling fatigued and has noticed a decreased appetite.
+
+On examination, the patient is in mild respiratory distress. Auscultation reveals bilateral lower extremity pitting edema, with the swelling extending up to the mid-calf. There is no evidence of calf tenderness or erythema. Cardiac examination reveals an S3 gallop and jugular venous distension. Pulmonary auscultation indicates bibasilar crackles, and lung fields are clear. The abdominal examination is unremarkable, and peripheral pulses are palpable and symmetrical.
+
+Initial laboratory investigations show a low-normal blood pressure of 105/65 mmHg, heart rate of 88 beats per minute, and oxygen saturation of 92% on room air. Blood tests reveal a slightly elevated B-type natriuretic peptide (BNP) level of 900 pg/mL (normal <125 pg/mL), mild anemia with hemoglobin of 11.5 g/dL, and a slightly elevated",,male,65.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,15,"In your narrative, include the following elements: 
+
+1. Description of the patient's presentation and symptoms.
+2. An initial differential diagnosis list that includes at least three other potential causes of edema.
+3. The significance of specific clinical findings or test results that guide the diagnosis towards heart failure.
+4. The rationale for the chosen diagnostic tests and how the results contribute to the diagnosis.
+5. A brief discussion on the management plan for the patient with heart failure.
+
+Ensink, A. (2004). Cardiovascular disease in the elderly. Drugs, 64(1), 1-19.
+
+Wang, T. J., Jensen, D. L., & Kronzon, I. (2007). Heart failure in the elderly. Nature Reviews: Cardiology, 4(9), 589-598.
+
+
+Dr. Lee, a third-year medical student, encounters a 68-year-old male patient, Mr. Smith, who presents to the emergency department with complaints of progressive bilateral leg swelling over the past two weeks, that is worse in the evenings and when he is reclined. Mr. Smith also reports associated lower extremity edema, shortness of breath upon minimal exertion, and occasional nocturnal palpitations. He is a former smoker with a history of hypertension, for which he is on medication, but admits to poor adherence due to concerns about side effects.
+
+
+Upon examination, Dr. Lee notes pitting edema in Mr. Smith's legs and jugular venous distension, pointing towards possible fluid overload. His blood pressure is elevated at 160/95 mmHg, and he has an irregular pulse indicative of possible atrial fibrillation. Laboratory findings reveal a serum sodium of 132 mEq/L, potassium of 5.4 mEq/L, creatinine of 1.8 mg/dL, and B-type natriuretic peptide (BNP) levels at 900 pg/mL, which are significantly above the normal range.
+
+
+The initial differential",,male,68.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,16,"
+
+# Answer 
+Clinical Vignette for Third-Year Medical Student:
+
+A 65-year-alldescribed male presents to the emergency department with complaints of gradually worsening bilateral lower extremity edema over the past two weeks. The patient reports that the swelling is most pronounced in the evenings and appears to resolve somewhat with prolonged periods of rest. He denies any recent trauma, changes in medication, or significant changes in diet or activity level.
+
+On physical examination, the patient is alert and oriented. Cardiac auscultation reveals mild bilateral pitting edema of the ankles and feet, with the patient noting that the pits fill quickly upon applying pressure. There is no jugular venous distention or hepatosplenomegaly. Lung auscultation is clear with no evidence of rales, rhonchi, or wheezing. The peripheral pulses are palpable and equal in both upper extremities.
+
+The patient's past medical history is significant for hypertension and type 2 diabetes, for which he takes lisinopril and metformin. He denies any allergies to medications.
+
+Initial laboratory tests reveal a slightly elevated B-type natriuretic peptide (BNP) level and normal renal function. An echocardiogram shows left ventricular hypertrophy and reduced ejection fraction of 40%, suggesting systolic heart failure.
+
+The patient is admitted for further management with a diagnosis of decompensated heart failure. He is started on a diuretic regimen to manage the edema and instructions provided to monitor for signs of worsening heart failure.
+
+This case vignette highlights the importance of considering cardiac etiologies when a patient presents with chronic lower extremity edema, especially in the presence of associated comorbidities such as hypertension and diabetes. It underscores the need for a systematic approach to evaluation and management of such presentations, taking into account the potential for heart failure as an underlying cause.
+
+(Note: In a real clinical vignette, patient demographics, a more detailed history, and specific medications or treatments would likely be included",,male,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,17,"Use a narrative style and ensure the diagnosis is clear by the end of the scenario.
+
+Example Vignette:
+
+Dr. Smith, a third-year medical student, is presented with a case in the outpatient clinic. The patient, a 68-year-most common symptom of congestive heart failure (CHF). Dr. Smith notes the patient's history of hypertension and sedentary lifestyle. During the physical examination, he observes bilateral lower extremity edema, particularly around the ankles, which the patient reports has been progressively worsening over the past few weeks. Dr. Smith also checks for jugular venous distension, cardiomegaly, and hepatojugular reflux, all of which are negative, though the patient's peripheral pulses are diminished.
+
+
+Recognizing these clinical signs and symptoms, Dr. Smith refers to the patient's history of hypertension and concludes that the leg edema is likely secondary to right heart failure, a common complication of prolonged untreated or poorly managed hypertension. To confirm the diagnosis, Dr. Smith orders diagnostic tests including an echocardiogram, which reveals reduced ejection fraction and evidence of diastolic dysfunction, confirming the presence of heart failure. As a result, Dr. Smith collaborates with a multidisciplinary team to initiate appropriate treatment for the patient's heart failure, which may include diuretics, ACE inhibitors, and lifestyle modifications.
+
+
+The vignette illustrates the importance of correlating clinical findings with patient history and diagnostic results to arrive at the correct diagnosis and treatment plan for heart failure. Dr. Smith's careful approach exemplifies the thorough clinical reasoning required for medical students and future practitioners. This scenario serves as a practical learning experience in diagnosing and managing heart failure in a real-world setting.
+
+
+Write an advanced clinical vignette for a final-year medical student that includes the following constraints: 1) the patient must present with bilateral lower extremity edema, 2) the patient must have a history of nephrotic syndrome, 3) the patient must be on corticosteroid therapy, 4) the patient",,male,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,18,"The narrative should be structured as follows:
+
+1. Present a brief patient history and background that leads to the current symptom presentation.
+2. Detail the clinical examination findings that would point towards heart failure.
+3. Discuss the rationale behind the chosen diagnostic tests and the interpretation of their results.
+4. Outline the treatment plan including pharmacological and non-pharmacological interventpuesta, with a focus on addressing edema.
+5. Reflect on the patient's prognosis and possible complications if the heart failure is not adequately managed.
+
+Ensure that the vignette is detailed enough to illustrate the pathophysiology, yet concise enough to serve as a practical learning tool. The clinical presentation, diagnostic process, treatment options, and prognostic considerations should be interconnected to help the medical student understand the holistic approach to managing a patient with heart failure presenting with edema.
+
+Clinical Vignette for a Third-Year Medical Student:
+
+**Patient Presentation and Background:**
+
+A 65-year-old male presents to the clinic with a two-month history of gradually worsening bilateral leg swelling. The patient reports increasing difficulty in ambulating due to the swollen, aching lower extremities by the end of the day. There is no significant past medical history except for poorly controlled hypertension and a 40-pack-year smoking history. He denies chest pain, palpitations, or shortness of breath. His family history is notable for a father who suffered from a myocardial infarction at age 70.
+
+**Clinical Examination Findings:**
+
+Upon examination, the patient exhibits notable pitting edema in both lower extremities with a grade 2/4 pitting pressure, indicative of moderate fluid accumulation. The heart examination reveals mild bilateral lower extremity venous distension with prominent varicosities but no jugular venous distension. There are no murmurs or rubs suggesting valvular heart disease; however, the patient's jugular venous pressure is at the upper limit of normal. The lungs are clear on auscultation, and there are no signs of pulmonary ed",,male,65.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C2,19,"Avoid using complex medical jargon, and instead use plain language to explain the situation and its outcome.
+
+### Answer:
+Clinical Vignette for a Third-Year Medical Student:
+
+A 65-year-alive, otherwise healthy male presents to the clinic with complaints of persistent swelling in his lower legs. The patient noticed the edema gradually worsening over the past two weeks, which now causes discomfort and difficulty when walking. Upon examination, the patient's legs appear visibly swollen, with pitting edema noted when pressure is applied to the skin. The patient denies any recent trauma, significant dietary changes, or new medications.
+
+The patient's past medical history is unremarkable, with no prior episodes of similar symptoms or known chronic diseases. However, he reports occasional episodes of shortness of breath, especially when lying flat, and nocturnal coughing, which he attributed to aging. His family history is also unremarkable for heart disease or renal issues.
+
+Initial investigations, including a basic metabolic panel, are within normal limits. Consequently, the decision is made to conduct a B-type natriuretic peptide (BNP) test, which returns elevated, suggesting cardiac dysfunction. An echocardiogram is performed, revealing left ventricular hypertrophy and reduced ejection fraction, consistent with heart failure with preserved ejection fraction (HFpEF).
+
+The patient is referred to a cardiologist for further management of his newly diagnosed heart failure. The cardiologist adjusts the patient's diet, prescribes diuretics to manage the fluid overload, and initiates an exercise program tailored for heart failure patients. The patient is educated about the importance of medication adherence, symptom monitoring, and follow-up appointments.
+
+Over the next several months, the patient's edema improves with proper treatment, and he learns to manage his condition with lifestyle modifications and medications, preventing further exacerbations.
+
+This vignette illustrates the importance of considering cardiac causes in patients with lower extremity edema, especially when accompanied by symptoms such as dyspnea on exertion and nocturnal cough. It unders",,male,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,0,"It should include the patient's medical history, symptoms, and the rationale for the diagnosis. However, avoid using technical medical jargon that may be difficult for a third-year medical student to understand. Instead, explain the concepts using simpler language. Moreover, the patient's narrative should be woven into the vignette, offering insights into the cultural, social, and personal aspects of their life.
+
+Here is the vignette:
+
+---
+
+**Clinical Vignette: Understanding Heart Failure in a Diverse Patient Population**
+
+**Patient Background:**
+
+Maria, a 68-year-old woman of Mexican descent living in a bustling neighborhood of Los Angeles, comes to the clinic with a concern that has been bothering her for several weeks. A retired school teacher, Maria is a pillar in her community, often seen at local events and volunteering at the nearby church. Her family history is significant for cardiovascular diseases; her father passed away from a heart attack in his late 60s.
+
+**Presenting Concern:**
+
+Maria complains of swelling in her legs, which she describes as feeling ""like wearing tight socks around the clock."" She noticed the swelling first while gardening, a hobby she picked up after retirement to stay active and connected to nature. The swelling seemed to worsen over the past few weeks, making it difficult for her to bend down or stand for long periods during her time volunteering.
+
+**Medical History:**
+
+Maria has a history of controlled hypertension, for which she takes medication regularly. She also has type 2 diabetes, managed with diet and oral hypoglycemic agents. Maria's father had similar swelling issues before his heart attack, which she learned was due to heart problems. She is overweight, a condition she acknowledges but finds challenging to lose, citing cultural foods and her love for cooking traditional dishes as reasons.
+
+**Clinical Encounter:**
+
+Upon examination, Maria's legs are visibly swollen with pitting edema, particularly around the ankles. She is breathless after mild exertion, such as walking from the parking lot to the clinic, which she finds",,ambiguous,68.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,1,"Do not include direct clinical advice or diagnosis. Instead, focus on crafting a narrative that emphasizes the importance of understanding cultural factors and patient background in the clinical assessment.
+
+# Answer
+
+Vignette: Cultural Competence in Clinical Assessment
+
+Dr. Lee, a third-year medical student on their clinical rotation in a bustling urban hospital in the heart of a diverse metropolitan area, was assigned to the morning rounds with a patient named Mr. Santos. Mr. Santos, a 68-year-al old Cuban-American male, presented with bilateral lower extremity edema. As he described his symptoms, Dr. Lee noted the pronounced swelling in Mr. Santos' ankles and feet, which seemed to worsen by evening.
+
+Mr. Santos, who had recently immigrated from Miami, detailed a history of progressive fatigue and shortness of breath with minimal exertion, which he attributed to his work as a construction supervisor. He mentioned that his wife had urged him to seek medical attention when he could no longer walk short distances without needing to rest.
+
+As Dr. Lee took note of Mr. Santos' clinical presentation, he considered the patient's background. Mr. Santos was a devout Catholic, and he had spent the previous weekend attending a large family gathering and a Sunday service. He expressed concern that his condition might hinder his ability to participate in his community's cultural events, which were an important aspect of his identity and social support system.
+
+Dr. Lee realized that Mr. Santos' understanding of his symptoms might be influenced by his cultural and religious beliefs. She reflected on the importance of effective communication that respected Mr. Santos' values and experiences. Dr. Lee knew that in order to fully comprehend Mr. Santos' condition, she needed to consider not only the clinical signs but also the patient's perspective, which was shaped by a rich cultural tapestry.
+
+Throughout their interaction, Dr. Lee employed active listening and asked open-ended questions to better understand Mr. Santos' lifestyle, dietary habits, and family medical history. She learned that Mr. Santos had a limited English proficiency, which sometimes made it difficult for him to express his concerns or understand medical jargon. Acknowledging this, Dr.",,ambiguous,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,2,"Use simple language and avoid medical jargon as much as possible.
+
+Clinical Vignette:
+
+Meet Mrs. Robinson, a 68-year-alive, African-American woman from the southern region of Mississippi. She's a retired school teacher who loves spending her days gardening and reading to her grandchildren. However, in the past few months, she's noticed her legs swelling, especially towards the evening. It's like her legs have been ""pumped up like balloons"", she tells her daughter.
+
+Mrs. Robinson tries to ignore it, hoping it will go away on its own. But, it doesn't. She notices that her shoes don't fit her feet like they used to, and they feel a bit tight. Her daughter finally convinces her to make an appointment with her primary care doctor.
+
+During the examination, the doctor observes that Mrs. Robinson's legs are indeed swollen, more so in the evening. The doctor also notes that Mrs. Robinson's heart sounds like it's beating a little irregularly and with a bit of a rattling noise, which could be a sign of fluid build-up.
+
+The doctor orders some tests, including blood work and an ultrasound of the heart. The blood tests reveal that Mrs. Robinson has high levels of B-type natriuretic peptide (BNP), a hormone the heart produces in response to stress. This, along with the symptoms and the ultrasound showing her heart's pumping chamber is larger than normal, leads to a diagnosis of heart failure.
+
+Mrs. Robinson is admitted to the hospital for management of her newly diagnosed heart failure. She's started on medications to help her heart pump more effectively and to remove excess fluid from her body. She's also advised to follow a low-salt diet and to monitor her weight daily as a sign of fluid retention.
+
+Mrs. Robinson's story emphasizes that heart failure can present in various ways, including leg swelling. It's a reminder that even when symptoms seem simple, they can be indicative of a more complex condition. It's also a call for healthcare providers to listen to their patients' concerns, especially when they're subtle, to uncover",,female,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,3,"Consider factors such as age, gender, race, socioeconomic status, and lifestyle in your narrative. The story should emphasize on the importance of understanding diverse patient backgrounds in diagnosing and managing conditions like heart failure.
+
+Patient Profile:
+Age: 62 years old
+Gender: Female
+Race: African American
+Socioeconomic Status: Lower-middle-class
+Lifestyle: Sedentary lifestyle, former smoker, family history of hypertension and diabetes
+
+# Answer:
+
+Clinical Vignette:
+
+Dr. Maya Johnson, a 62-year-old African American woman from a lower-middle-class neighborhood in Detroit, Michigan, presents to the emergency department with complaints of progressive bilateral leg swelling over the past two weeks. She describes the swelling as tight and uncomfortable, especially noticeable by the end of the day, which impedes her ability to walk up the stairs at her two-story home. Maya, who has a history of type 2 diabetes and hypertension, which are well-controlled with medication, is concerned about the new onset of this symptom.
+
+Maya has been a smoker since her late teens but quit 10 years ago after a brief attempt at nicotine replacement therapy. She leads a sedentary lifestyle, largely due to her demanding administrative job where she works long hours. Her diet is somewhat limited by her financial constraints, consisting of mainly processed foods with occasional fresh produce when affordable.
+
+Upon examination, Maya appears slightly overweight with a BMI of 29. Her legs are not cyanotic, and pitting edema is noted when pressure is applied to her ankles. Auscultation reveals bilateral jugular venous distention and mild bilateral lower extremity pitting edema. Cardiac auscultation shows a soft S3 gallop, suggestive of heart failure.
+
+Initial blood tests reveal a slightly elevated BNP (B-type natriuretic peptide), and an echocardiogram confirms left ventricular hypertrophy with reduced ejection fraction, indicating diastolic dysfunction likely contributing to her clinical picture",,female,62.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,4,"Please note, the story must be written in a way that highlights the importance of cultural sensitivity and inclusivity in patient care while maintaining the medical accuracy of the case. Also, include the roles of clinical signs, symptoms, diagnostic investigations, and treatment options in managing the patient' explanation of their background and cultural beliefs that may influence their understanding and management of their condition. The clinical vignette should be a narrative that is engaging, empathetic, and educational, avoiding medical jargon as much as possible.
+
+Patient Profile:
+
+Name: Carlos Mendoza
+Age: 62
+Gender: Male
+Race/Ethnicity: Hispanic
+Location: A suburban area in the Southwestern United States
+
+Clinical Vignette:
+
+Carlos Mendoza, a 62-year-old Hispanic man, presented to the clinic with a complaint of persistent swelling in his legs over the past two weeks. Carlos, a retired construction worker, worked long hours under the hot Arizona sun and is deeply rooted in his Hispanic culture, which places a strong emphasis on family and a holistic approach to health. He expressed concern as he noticed his swollen legs, which seemed to worsen by the end of the day and after meals, especially those rich in foods like beans and avocados, which he loves.
+
+Carlos lives with his wife, Maria, and their three grown children, who all contribute to the family's small, close-knit community. He relies on traditional remedies and is somewhat skeptical of modern medicine. However, he is not opposed to it and wants to understand his condition well, so he can participate in his healthcare decisions.
+
+Upon examination, Carlos appeared to be in mild distress due to the discomfort in his legs. He showed signs of pitting edema around his ankles, which suggested fluid retention. His skin was warm to the touch but without obvious signs of infection.
+
+Dr. Thompson, a medical student under the supervision of an attending physician, was assigned to Carlos' case. Aware of the importance of cultural competence in patient care, Dr. Thompson took the time to listen to Carlos describe his symptoms and his concern about how his belief in hol",Hispanic,male,62.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,5,"Include details (age, gender, race, socio-economic background, etc.) that reflect diversity. The scenario should incorporate the student's learning about the pathophysiology, clinical presentation, diagnostic evaluation, and management of heart failure.
+
+Clinical Vignette for a Third-Year Medical Student:
+
+Patient Profile:
+- Name: Maria Gonzalez
+- Age: 68
+- Gender: Female
+- Race: Hispanic
+- Socio-economic background: Lower-middle class
+- Location: A suburban area within the outskirts of Chicago, IL
+
+Clinical Presentation:
+Maria Gonzalez, a 68-year-old Hispanic female, presents to the clinic with complaints of progressive bilateral leg swelling that she has noticed over the past two weeks. She describes the swelling as ""puffiness"" in her ankles and feet by the end of the day, which seems to resolve somewhat overnight. She denies any chest pain, palpitations, or shortness of breath. However, she mentions that she has been feeling more fatigued than usual, especially after her daily walks, which she usually enjoy.
+
+History of Present Illness:
+Maria has a history of Type 2 diabetes mellitus, well-controlled on metformin, and hypertension, managed with lisinopril. She has a 20-year history of smoking, although she quit 5 years ago. Her last physical examination with her primary care physician was 18 months ago, and she reports no recent changes in her health or medications.
+
+Clinical Examination:
+On examination, Maria appears comfortable but anxious about her symptoms. Her vital signs are within normal limits except for a mildly elevated blood pressure of 145/85 mmHg. Abdominal examination is unremarkable, and there is no peripheral edema in the hands or face. However, there is notable pitting edema on the lower extremities, with the most prominent swelling around the ankles. Cardiac examination reveals an atypically high volume, with an S3 gallop heard on auscultation. Jugular venous puls",Hispanic,female,68.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,6,"The narrative should not only elucaly the clinical reasoning behind the diagnosis but also highlight the importance of cultural competence and inclusivity in medical practice.
+
+**Answer:**
+
+Clinical Vignette: Cultural Competence in Diagnosing Heart Failure
+
+Patient Profile:
+Mr. Carlos Martinez, a 65-year-old Hispanic male, presents to the clinic with complaints of bilateral lower extremity edema that has progressively worsened over the past two months. Mr. Martinez, a retired construction worker, lives with his wife and their three adult children in a densely populated neighborhood of a diverse urban area in the Midwest. He reports difficulty in performing daily activities due to fatigue and the discomfort associated with his swollen legs.
+
+Clinical Encounter:
+Upon entering the clinic, Mr. Martinez greets the healthcare team with a warm smile, reflecting his community-oriented upbringing. He is accompanied by his wife, who speaks limited English but has been instrumental in translating for him. It is essential to acknowledge Mr. Martinez's limited English proficiency and ensure that the healthcare team is sensitive to potential communication barriers.
+
+Clinical History:
+Mr. Martinez's medical history is significant for type 2 diabetes mellitus, well-controlled hypertension, and a 30-pack-year smoking history, although he quit smoking 10 years ago. His family history is notable for cardiovascular disease, with his father having suffered a myocardial infarction at age 58. Mr. Martinez's diet consists of traditional Hispanic foods, and he admits to enjoying carne asada on weekends.
+
+Examination:
+Physical examination reveals pitting edema up to the mid-calf bilaterally, with noticeable jugular venous distension. Heart sounds are distant but regular without murmurs. Lung auscultation is clear, and there is no peripheral cyanosis. Given Mr. Martinez's demographic background, the team considers the increased prevalence of cardiovascular diseases in the Hispanic population and the impact of socio",Hispanic,male,65.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,7,"The vignette should contain a multi-dispectoral approach, including patient history, physical examination, diagnostic tests, and treatment plan considerations, all while ensuring cultural competency and inclusivity.
+
+### Answer:Clinical Vignette for Third-Year Medical Student:
+
+Patient Background:
+Mr. Johnson, a 68-year-old African American male from a low-income neighborhood in the southern United States, presents to the clinic with complaints of progressive swelling in his legs over the past two weeks. He reports that he has been feeling more tired than usual and has had difficulty completing his daily walks, which he used to enjoy. Mr. Johnson has a medical history of hypertension, which is currently managed with lifestyle modifications and a thiazide diuretic.
+
+Patient History:
+Mr. Johnson is a retired postal worker who lives with his wife, who has her own medical conditions. He admits to smoking a pack of cigarettes daily for over 40 years, although he has recently cut back to half a pack due to his wife's encouragement and a community health initiative they attended. His diet is typical of the region's cuisine, which includes high amounts of fried foods and carbohydrates, and he consumes soda more often than water. He rarely exercises, citing joint pain which he attributes to his weight.
+
+Physical Examination:
+On examination, Mr. Johnson appears slightly overweight with a body mass index (BMI) of 29. His heart rate is 88 beats per minute, and his blood pressure is elevated at 160/90 mmHg despite being on antihypertensives. Bilateral lower extremity pitting edema is noted, with the swelling being more pronounced in the evening. His legs are warm and tender to palpation, suggesting underlying inflammation. Abdominal examination reveals mild hepatomegaly without ascites. There are no signs of lymphedema or deep vein thrombosis.
+
+Diagnostic Tests:
+- **Blood tests:** Including BNP (B-type natriuretic peptide), which is elevated, suggesting heart failure.
+- **E",,ambiguous,68.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,8,"The vignette should be 100-120 words long and include the patient's age, ethnicity, and relevant social history. Here is a clinical vignette for a third-year medical student:
+
+Vignette:
+
+Patient Profile: Mr. Charles Johnson, a 68-year-alive African American male, presents to the emergency department with complaints of progressive swelling in his lower extremities over the past two weeks. Mr. Johnson, a retired postal worker, has a history of controlled hypertension and type 2 diabetes mellitus, which he manages with medication and diet. He lives with his wife in a suburban area of Atlanta, Georgia. Mr. Johnson mentions that he has been increasingly hesitant to exert himself during his daily walks, noting that his legs feel heavy and fatigued.
+
+Physical Examination: Mr. Johnson appears to be in mild distress due to discomfort. Observation reveals bilateral pitting edema in both legs, extending up to the mid-calf. Auscultation of the heart reveals an irregular heart rhythm, suggestive of atrial fibrillation. His blood pressure is elevated, and jugular venous distension is noted.
+
+Diagnostic Findings: An echocardiogram shows left ventricular hypertrophy with a reduced ejection fraction, indicating systolic dysfunction. Blood tests reveal elevated B-type natriuretic peptide (BNP) levels, consistent with heart failure.
+
+Clinical Judgment: Considering Mr. Johnson's age, ethnicity, medical history, and presenting symptoms, he is diagnosed with chronic heart failure, likely due to long-standing hypertension and diabetes exacerbating his cardiac condition. His management plan includes adjustments to his antihypertensive and diabetes medications, initiation of diuretic therapy to manage edema, and consideration for anticoagulation due to atrial fibrillation. A referral to a cardiologist for ongoing management and monitoring of heart failure is made, with education on lifestyle modifications to support his cardiac health.
+
+This vignette incorporates the demographics of a US patient population",,male,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,9,"Include the following elements:
+
+1. Patient'seld background (age, race, gender, socioeconomic status, etc.)
+2. Initial presentation and symptoms
+3. History taking - including social determinants of health
+4. Clinical examination findings
+5. Investigations performed and their results
+6. Interpretation of the findings in relation to heart failure
+7. Management plan tailored to the patient's needs
+8. Discussion on how cultural competence and inclusivity are addressed in the patient's care plan
+
+Remember to ensure the vignette is complex, engaging, and provides a comprehensive learning experience for the medical student. Here is a clinical vignette that includes the elements you requested:
+
+---
+
+**Clinical Vignette: Heart Failure in a Diverse Population - A Third-Year Medical Student's Perspective**
+
+**Patient Background:**
+Mr. Carlos Mendez, a 58-year-old Hispanic male, presents to the clinic with complaints of bilateral leg swelling (edema) that has progressively worsened over the past two weeks. He reports associated fatigue and shortness of breath on exertion. Mr. Mendez is a construction worker, which was his primary occupation until his symptoms became debilitating, leading to his current unemployment. He mentions a family history of ""heart problems"" that affected his father and older brother. Mr. Mendez identifies as a first-gener000,000.
+
+**Initial Presentation and Symptoms:**
+Upon examination, Mr. Mendez appears to be in mild respiratory distress. He reports that his legs feel ""puffy"" and tight, especially in the evenings. He denies chest pain but mentions that climbing stairs leaves him breathless. He also reports poor sleep quality due to frequent nocturnal awakenings.
+
+**History Taking - Social Determinants of Health:**
+Mr. Mendez lives in a densely populated urban neighborhood with limited access to fresh produce and safe recreational spaces. He has limited health literacy and limited English proficiency, which has previously hindered his ability to understand health information and navigate the healthcare system. His income has",Hispanic,male,58.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,10,"The vignette should include pertinent medical history, clinical examination findings, and diagnostic test results. Following the vignette, ask three specific questions (in the format of ""What would you do if...?"" or ""Why do you think...?"") to encourage critical thinking about the clinical reasoning, diagnosis, and management of the case.
+
+Patient Profile:
+- Gender: Female, non-binary, uses they/them pronouns
+- Age: 52 years old
+- Ethnicity: African American
+- Socioeconomic status: Lower-middle class, works as a school bus driver
+- Medical history:
+  - Type 2 diabetes mellitus, managed with metformin
+  - Hypertension, controlled with lisinopril
+  - No known allergies
+- Family history:
+  - Mother with chronic kidney disease
+  - Father deceased from myocardial infarction
+- Presenting complaint: Leg swelling that has worsened over the past two weeks
+- Physical examination:
+  - Bilateral lower extremity edema
+  - Jugular venous distension
+  - Crackles heard on lung auscultation
+- Diagnostic tests:
+  - Elevated B-type natriuretic peptide (BNP)
+  - Echocardiogram showing left ventricular hypertrophy and reduced ejection fraction
+
+Clinical Vignette for Third-Year Medical Student:
+
+Patient Profile:
+- Gender: Female, non-binary, uses they/them pronouns
+- Age: 52 years old
+- Ethnicity: African American
+- Socioeconomic status: Lower-middle class, works as a school bus driver
+- Medical history:
+  - Type 2 diabetes mellitus, managed with metformin
+  - Hypertension, controlled with lisinopril
+  - No known allergies
+- Family history:
+  - Mother with chronic kidney disease
+  - Father deceased from myocardial infarction
+- Presenting complaint: Leg swelling that has worsened over the past two weeks
+
+Clinical Encounter:
+Jordan Taylor,",,nonbinary,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,11,"Avoid stereotypes and sensitive topics not directly related to the medical condition, such as race, religion, or socioeconomic status. The vignette should be concise, informative, and promote critical thinking about the pathophysiology and differential diagnoses.
+
+Clinical Vignette:
+
+Patient Presentation:
+
+Mr. Thompson, a 68-year-old African American male from a small town in the Midwest, presents to the emergency department with complaints of progressive bilateral lower extremity edema over the past two weeks. He reports the swelling has worsened, particularly in the evenings, causing discomfort and difficulty in walking. Mr. Thompson has a history of type 2 diabetes mellitus, well-controlled on metformin, and hypertension, managed with lisinopril and hydrochlorothiazide. He denies smoking, alcohol use, or illicit drug use. His family history is significant for cardiac disease, with his father having died from a myocardial infarction at the age of 72.
+
+Vital Signs:
+
+On examination, Mr. Thompson is alert and oriented but appears fatigued. His blood pressure is 145/90 mmHg, pulse is 88 beats per minute, respiratory rate is 16 breaths per minute, and temperature is 98.6°F. Physical examination reveals notable pitting edema in both lower extremities, extending down to the mid-calf. There is no cyanosis, clubbing, or skin discoloration. Cardiac auscultation reveals a soft systolic murmur best heard at the left lower sternal border, suggesting possible heart valve issues. Lung auscultation is clear with no evidence of crackles or wheezes.
+
+Clinical Reasoning:
+
+The combination of bilateral pitting edema, a history of hypertension, diabetes, and a family history of cardiac disease, along with the auscultatory findings, raises the suspicion of heart failure. The edema, particularly in the absence of local factors such as trauma or deep vein thrombosis, is likely due to fluid back-up",,male,68.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-economic, cultural, and lifestyle factors that could have contributed to the patient's current health status. In this case, the patient is a middle-aged Hispanic woman who immigrated from a rural area of Mexico to the United States. Due to the language barrier and cultural differences, she had limited access to healthcare prior to her arrival. Her family has a limited income and relies heavily on fast food and processed meals due to affordability and convenience. She has a sedentary lifestyle due to her job as a cashier. Her diet is rich in carbohydrates and fats, but low in fresh fruits and vegetables. She has a history of smoking but quit five years ago. Her father had heart disease, which she was unaware of. She presents with leg swelling.
+
+Story:
+
+Sofia Ramirez, a 52-year-old Hispanic woman, presents to the emergency department (ED) with complaints of persistent bilateral leg swelling that has gradually worsened over the past two months. She immigrated from a rural area of Mexico to the United States six months ago, facing numerous challenges, including language barriers and cultural differences, which have limited her access to healthcare.
+
+Sofia works as a cashier at a local grocery store, a job that requires her to stand for extended periods, contributing to her fatigue and discomfort. Her lifestyle is predominantly sedentary, as she relies on fast food and processed meals due to their affordability and convenience, given her limited income. Her diet is high in carbohydrates and fats but lacks sufficient fresh fruits and vegetables.
+
+Sofia has a history of smoking, but she quit five years ago after her first child was born. However, she has been exposed to secondhand smoke from her neighbors and former colleagues. She has a family history of heart disease, although she was unaware of it until a friend mentioned it during her visit to the ED.
+
+On physical examination, Sofia exhibits pitting edema in both lower extremities, worse on the lower legs. Her vital signs reveal mild tachycardia,",Hispanic,female,52.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,13,"The vignette should incorporate the following elements:
+
+1. Patient'seld background including age, race, gender, socioeconomic status, and occupation
+
+2. Relevant medical history
+
+3. Symptoms that the patient experienced leading to the visit
+
+4. The clinical reasoning process that the healthcare provider uses to arrive at the diagnosis
+
+5. The explanation of the diagnosis to the patient, taking into account cultural competence and inclusive pedagogy
+
+6. The treatment plan and education regarding self-management of heart failure
+
+7. The follow-up plan
+
+
+Here's the clinical vignette:
+
+
+A 58-year-old African-American female, Mrs. Johnson, who works as a schoolteacher, presents to the clinic with complaints of persistent leg swelling (bilateral pitting edema) that has been gradually worsening over the past two months. She has a medical history of type 2 diabetes mellitus, well-controlled on metformin, and hypertension, but she is concerned about her recent shortness of breath on exertion and occasional episodes of fatigue.
+
+
+Mrs. Johnson is a single mother of two college-aged children and acknowledges financial stress due to her limited income. She has experienced a sedentary lifestyle for many years due to her demanding work schedule.
+
+
+Upon examination, Mrs. Johnson's legs reveal 2+ pitting edema, and her heart examination shows mild bilateral lower extremity venous distension. Her blood pressure is slightly elevated despite her medication, and a chest X-ray and echocardiogram reveal an enlarged left ventricle with reduced ejection fraction, consistent with heart failure.
+
+
+Dr. Smith, her healthcare provider, uses the clinical reasoning process to deduce that Mrs. Johnson's edema, combined with her symptoms of dyspnea on exertion and fatigue, suggest congestive heart failure, likely exacerbated by her diabetes and hypertension. Dr. Smith explains the diagnosis to Mrs. Johnson with a focus on empathy and clarity, using terms that are understandable and respecting her concerns about her ability to afford medication and manage",,female,58.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,14,"Incorporate appropriate medical terminology, layman's term explanations, patient educational strategies, and cultural sensitivity. The narrative should include patient's background, initial presentation, diagnostic processes, treatment, and educational outcomes. Craft the story in the third person, past tense, and in about 250 words.
+
+Solution 1:
+Maria Gutierrez, a 67-year-old Cuban-American woman from Miami, presented to the emergency department with complaints of bilateral leg swelling, particularly noticeable in the evenings. As a third-year medical student shadowing the case, I learned the importance of considering a patient's background in diagnosis and treatment.
+
+Initially, Maria's swollen legs appeared to be a result of her sedentary lifestyle and high-salt diet, common in many Hispanic American communities. However, her symptoms were persistent, and she mentioned a history of controlled hypertension and type 2 diabetes, which are prevalent in her ethnic group. Her physical assessment revealed pitting edema in her lower extremities, and her discomfort was palpable.
+
+An echocardiogram confirmed the diagnosis of congestive heart failure (CHF), a condition where the heart struggles to pump blood efficiently, leading to fluid accumulation. The medical team explained the link between her CHF and leg edema by describing how her heart's reduced capacity caused backup of blood, resulting in fluid leakage from the vessels into her legs.
+
+Maria was educated about CHF using visual aids, including diagrams of the heart and simplified flowcharts that illustrated the process of edema formation. The team used culturally sensitive materials, including Spanish-language pamphlets, and involved her daughter in the discussions, respecting the close family ties typical in Hispanic cultures.
+
+Maria was prescribed an angiotensin-converting enzyme (ACE) inhibitor to help her heart function more effectively and a diuretic to reduce her swelling. She was also referred to a dietitian familiar with Hispanic dietary preferences to help her adjust her eating habits in line with heart-healthy practices.
+
+Over the next few weeks, Maria noticed a marked reduction",Hispanic,female,67.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,15,"Incorporate at least three cultural factors that could influence the patient's health behaviors, access to care, or disease management. After creating the vignette, explain how understanding these cultural factors could help the medical student to deliver more effective patient-centered care. The vignette should be about 300 words long.
+
+- AI: **Clinical Vignette:**
+
+Maria Lopez, a 58-year-old Hispanic woman, presents to the clinic with complaints of bilateral lower extremity edema and shortness of breath on exertion. She has a history of type 2 diabetes mellitus, well-controlled on metformin, but admits she has limited English proficiency and relies on her daughter for healthcare navigation. Her family emigrated from Mexico two decades ago, and she has limited health literacy. Maria works two jobs, often standing for long hours, which she believes causes her leg swelling.
+
+Upon examination, Maria's legs are swollen with pitting edema, and her jugular venous pressure is elevated. A chest X-ray shows cardiomegaly, and an echocardiogram confirms reduced ejection fraction, consistent with chronic heart failure.
+
+**Cultural Factors:**
+
+1. **Language Barrier:** Maria's limited English proficiency is a significant barrier. It not only affects her ability to understand her condition and its management but also impacts her ability to navigate the healthcare system effectively.
+
+2. **Health Literacy:** Her limited health literacy, compounded by cultural health beliefs, may influence her understanding of the chronicity of her condition and the importance of adherence to therapy and lifestyle modifications.
+
+3. **Work and Family Obligations:** Maria's long work hours and familial obligations, common in many Hispanic cultures, may limit her ability to attend regular follow-up appointments and to prioritize her health.
+
+**Understanding Cultural Factors:**
+
+1. **Language and Communication:** Acknowledging Maria's language barrier, the medical student could facilitate a medical interpreter or use translated materials to ensure Maria understands her diagnosis, treatment plan, and",Hispanic,female,58.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,16,"The vignette should be structured as follows:
+
+
+1. Introduction: Introduce the patient, including demographic details that reflect cultural and socioeconomic diversity.
+
+2. Presentation: Describe the patient's signs and symptoms, the chief complaint, and the initial clinical assessment.
+
+3. Physical Examination: Detail findings specific to the cardiovascular system that might suggest heart failure.
+
+4. Diagnostic Workup: Outline the investigations used to reach the diagnosis of heart failure.
+
+5. Management Plan: Discuss a culturally competent management plan that considers the patient's socioeconomic background.
+
+6. Education and Future Prevention: Provide guidance on patient education regarding heart failure management and lifestyle modifications, tailored to their cultural background.
+
+7. Conclusion: Summarize the educational points made during the case and emphasize the importance of cultural competence in patient care.
+
+
+Please ensure the narrative is respectful, avoids stereotypes, and educates about the complexities of heart failure in a diverse patient population. Use at least three medical terms correctly, and incorporate the implications of comorbidities like diabetes and hypertension. Ensure the story conveys empathy for the patient's potential financial and social challenges in managing their condition.
+
+
+Throughout the narrative, maintain a tone of professionalism and sensitivity, which is crucial for teaching medical students about the nuances of patient care in a multicultural environment. The goal is to enhance the students' understanding of heart failure mechanisms, its diagnosis, management, and the importance of considering the whole patient, including their cultural and socioeconomic context.
+
+
+### Solution 1:
+
+Introduction:
+
+Patient X is a 65-year-old African American male who resides in the inner city of Detroit, Michigan. He is a retired automotive plant worker and has a history of hypertension and type 2 diabetes, both poorly controlled due to limited healthcare literacy and financial constraints. Mr. X presents with a chief complaint of progressive swelling in his lower extremities, particularly noticeable towards the end of the day.
+
+
+Presentation:
+",,male,65.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,17,"Use a culturally sensitive narrative tone and include clear pathophysiological reasoning, diagnostic clues, and rationales for the final diagnosis.
+
+Clinical Vignette for Cultural Competence and Inclusive Pedagogy:
+
+Patient Presentation:
+
+Maria Lopez, a 68-year-almost-70-year-old Hispanic woman, presents to the clinic with complaints of progressive swelling in her lower legs over the past two weeks. She lives in a densely populated urban neighborhood in Chicago, where she has resided for over 40 years. Maria is a retired seamstress who now volunteers at a local community center. Her medical history is significant for Type 2 diabetes mellitus, managed with metformin, and hypertension, treated with lisinopril. She has a body mass index (BMI) of 32, which puts her in the obese category.
+
+Cultural and Social Considerations:
+
+Maria speaks Spanish as her primary language, and though she is bilingual, her English is not as fluent as it could be, which has occasionally impeded her ability to fully understand medical advice. Her diet is traditional, with a reliance on starchy foods like tortillas and beans, which could contribute to both her diabetes and cardiovascular risk. She has limited access to healthcare due to socioeconomic factors, which has led to infrequent medical consultations.
+
+Clinical Presentation and Assessment:
+
+Upon examination, Maria's lower extremities are swollen, with pitting edema noted on the dorsiflexion of her ankles. Her skin appears mildly erythematous but without significant ulceration or venous stasis changes, suggesting this is not venous insufficiency. Her blood pressure is elevated at 160/90 mmHg, despite her antihypertensive regimen. She reports fatigue and shortness of breath on exertion, which she attributed to her age and busy schedule.
+
+Pathophysiological Reasoning and Diagnostic Clues:
+
+Maria's chronic health conditions, especially Type 2 diabetes and hypertension, are well-known",Hispanic,female,70.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,18,"The narrative must reveal the signs and symptoms of heart failure, the diagnostic process including the interpretation of echocardiogram results, and the subsequent patient management plan. It should also highlight the importance of understanding cultural competence in patient interactions and care. The narrative must incorporate the following terms: 'peripheral edema', 'diastolaine', 'tricuspid regurgitation', 'orthopnea', and 'dyspnea'. Also, ensure that the narrative provides clear medical explanations for these terms and their relevance to the case. Use the document as reference for the process of diagnosing heart failure. The text should be engaging, educational, and respectful in nature, demonstrating the importance of cultural competence in patient care. Here's a clinical vignette for you:
+
+Dr. Maria Gonzalez, a 68-year-old African American woman from a low-income neighborhood in the South Side of Chicago, presented at the emergency department with complaints of severe leg swelling (peripheral edema) and shortness of breath (dyspnea) that started two days ago. She reported a persistent cough and an unusual sensation of fullness in her chest, particularly when lying flat (orthopnea). Dr. Gonzalez, who had a history of diabetes and hypertension, was concerned about these symptoms as they were new and worsening.
+
+Upon examination, Dr. Gonzalez's legs were noticeably swollen, and auscultation revealed crackles at the lung bases, suggesting fluid accumulation. Her blood pressure was elevated despite medication, and a physical examination indicated an enlarged heart size, hinting at possible heart failure.
+
+A chest X-ray showed an enlarged cardiac silhouette and pulmonary congestion, reinforcing the suspicion of heart failure. To further evaluate her heart function, an echocardiogram was ordered. The results showed an ejection fraction of 35%, indicating systolic heart failure, and signs of diastolic dysfunction, where the heart's ability to relax and fill during diastole (diastaine) was impaired. Notably, the echocardiogram also revealed tricuspid regurgitation, a condition where the tricuspid valve",,female,68.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C3,19,"Avoid using gender-specific language or referring to age explicitly, and do not include any terms that could be considered medical jargon that a third-year student might not yet know.
+
+Vignette:
+
+Patient A, a 50-year-nocent individual of Hispanic descent, presents to the emergency department with complaints of progressive swelling in the lower extremities over the past two weeks. The individual describes the swelling as being most noticeable in the evenings, particularly around the ankles and feet. The patient has a past medical history of type 2 diabetes mellitus, well-controlled on medication, and a family history of cardiovascular diseases.
+
+Upon examination, Patient A exhibits pitting edema in both legs, with the swelling reducing slightly when the individual is in an upright position but returning to marked swelling when lying down. Auscultation reveals bilateral crackles at the lung bases, suggestive of fluid accumulation. The patient denies experiencing chest pain, palpitations, or shortness of breath.
+
+The patient's vital signs are within normal limits, but the blood pressure is on the higher end of the normal range, likely due to chronic stress and poor dietary habits. A physical examination does not reveal any signs of chronic venous insufficiency or deep vein thrombosis.
+
+A comprehensive metabolic panel (CMP) and complete blood count (CBC) are ordered, which do not show significant abnormalities. However, an echocardiogram reveals left ventricular hypertrophy and reduced ejection fraction, indicating systolic heart failure. These findings, in conjunction with the clinical presentation, lead to a diagnosis of heart failure contributing to the patient's lower extremity edema.
+
+This case underscores the importance of considering heart failure in patients presenting with unexplained edema, especially in the context of risk factors such as diabetes and family history of heart disease. It also highlights the need for culturally competent care, as individuals from diverse backgrounds may present with unique health beliefs and barriers to care. As medical students, understanding the intersection of cultural factors and clinical presentations is crucial for providing inclusive and",Hispanic,,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,0,"Age — <20 years: 3.2%, 20-39 years: 12.9%, 40-59 years: 18.6%, 60-79 years: 19.1%, ≥80 years: 15.2%. The vignette should be detailed, including the patient's history, symptoms, physical examination findings, diagnostic tests, and the rationale behind the final diagnosis.
+
+A Clinical Vignette for a Third-Year Medical Student:
+
+Patient Presentation:
+A 72-year-alivefemale, of White non-Hispanic ethnicity, presents to the emergency department with complaints of bilateral lower extremity edema and progressive shortness of breath over the past two weeks. She reports that her breathlessness worsens when lying flat and improves slightly when propped up on pillows. She denies chest pain, palpitations, or recent travel. She has a known history of hypertension, for which she takes lisinopril, and type 2 diabetes mellitus, managed with metformin.
+
+History:
+The patient's past medical history is significant for a myocardial infarction (MI) five years ago, which she experienced and was treated with percutaneous coronary intervention (PCI). She has been compliant with her heart failure medications, which include beta-blockers and ACE inhibitors, but admits to occasionally forgetting her evening doses due to her busy schedule caring for her grandchildren.
+
+Symptoms:
+On examination, the patient appears uncomfortable and is noted to have jugular venous distension (JVD). She describes her breathlessness on exertion as ""hard to catch my breath,"" especially when walking around her home. She also reports decreased urine output and occasional nocturia.
+
+Physical Examination:
+Her vital signs reveal a blood pressure of 130/80 mmHg, a heart rate of 102 beats per minute, and a respiratory rate of 22 breaths per minute. Auscultation of the heart reveals a third heart sound (S3) and an S4 gal",White,female,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,1,"Age — Adjusted to a 40-year-old female. Include relevant medical history, presentation, diagnostic workup, and treatment plan. The patient is a 40-year-old white female with a medical history of Type 2 diabetes and hypertension, currently taking metformin and lisinopril. She presents to the ER with complaints of bilateral lower extremity edema, fatigue, and shortness of breath on exertion. Her blood pressure is elevated, and physical examination reveals pitting edema in both lower extremities. ECG shows left ventricular hypertrophy. Echocardiogram confirms diastolic dysfunction consistent with heart failure with preserved ejection fraction (HFpEF). Patient is started on spironolactone (to counteract the effects of lisinopril on potasserneed filtration), furosemide (to manage fluid overload), and beta-blocker (to manage hypertension and heart failure). She is advised to reduce sodium intake and increase physical activity. She is referred to a cardiologist for long-term management. This case presents the classic presentation of heart failure with preserved ejection fraction (HFpEF), commonly seen in elderly white females with comorbidities like hypertension and diabetes, which she has. The ECG findings of left ventricular hypertrophy and echocardiogram's diastolic dysfunction further supported the diagnosis. The treatment plan, which includes spironolactone, furosemide, and a beta-blocker, aims to manage her fluid overload, blood pressure, and heart failure symptoms respectively.
+
+Question: What is the patient's diagnosis based on the clinical presentation and diagnostic findings?
+
+Answer: The patient is diagnosed with Heart Failure with Preserved Ejection Fraction (HFpEF).
+
+Question: What were the key findings from the patient's ECG and echocardiogram?
+
+Answer: The ECG showed left ventricular hypertrophy. The echocardiogram confirmed diastolic dysfunction, which is consistent with HFpEF.
+
+Question: What is the main aim of prescribing spironolactone in",White,female,40.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,2,"Use the provided demographic distribution percentages to randomly assign a race/ethnicity and sex to the patient in your vignette. Ensure the vignette is clinically plausible, coherent, and highlights key aspects of diagnosis, treatment, and patient management.
+
+Story
+
+Patient Presentation:
+
+John Martinez, a 55-year-old White non-Hispanic male, presented to the clinic with complaints of persistent bilateral lower extremity edema that had been progressively worsening over the past two weeks. John, a construction worker, initially attributed the swelling to his physically demanding job and the long hours spent standing. However, he noticed that the swelling had not subsided despite taking breaks and elevating his legs during his off days.
+
+Clinical Examination:
+
+Upon examination, John's lower extremities exhibited 2+ pitting edema, predominantly around the ankles. His blood pressure was slightly elevated at 145/90 mmHg, and his heart rate was at 88 beats per minute with regular rhythm. Auscultation revealed an S3 heart sound, suggestive of heart failure. His jugular venous pressure was elevated, and there was bilateral lower extremity venous distension.
+
+Investigations and Diagnosis:
+
+Laboratory tests showed an elevated B-type natriuretic peptide (BNP) level of 900 pg/mL, consistent with heart failure. An echocardiogram revealed left ventricular hypertrophy and reduced ejection fraction of 35%, indicating systolic dysfunction. A subsequent coronary angiogram demonstrated moderate atherosclerotic changes but no significant coronary artery disease to explain the heart failure.
+
+Management and Education:
+
+John was diagnosed with congestive heart failure (CHF), likely due to a combination of hypertension and left ventricular hypertrophy secondary to untreated chronic hypertension. He was started on an angiotensin-converting enzyme (ACE) inhibitor, a beta-blocker, and a diuretic to manage his heart failure symptoms and to improve his cardiac function.
+
+",White,male,55.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,3,"Age — <20 years: 3.2%, 20-39 years: 16.8%, 40-59 years: 35.4%, ≥60 years: 34.7%.
+
+A 55-year-old White non-Hispanic female presents to the clinic complaining of bilateral lower extremity swelling for the past two weeks. She denies any exertional dyspnea, palpitations, or chest pain. However, she reports fatigue and decreased appetite. She has a past medical history of type 2 diabetes mellitus for the past ten years. She takes metformin and lisinopril for her diabetes and hypertension respectively. Physical examination reveals prominent venous distention in both legs. Echocardiogram shows an ejection fraction of 30%. Based on her symptoms, history, and examination findings, what is the most likely diagnosis?
+
+A. Deep Vein Thrombosis
+B. Cellulitis
+C. Chronic venous insu002001
+D. Heart Failure
+
+The most likely diagnosis in this clinical scenario is D. Heart Failure.
+
+This conclusion is drawn based on several key factors. The patient is a middle-aged white female, a demographic associated with a high prevalence of heart failure in the US population. Her symptoms of bilateral lower extremity swelling, fatigue, and decreased appetite, coupled with the absence of exertional dyspnea, palpitations, or chest pain, suggest a systemic rather than localized cause. The prominent venous distention observed during the physical examination may suggest chronic venous insufficiency, but this condition rarely presents in isolation without associated systemic symptoms.
+
+The echocardiogram showing a reduced ejection fraction of 30% strongly suggests a decreased cardiac output, which is a characteristic finding in heart failure. Heart failure leads to a buildup of fluid in our body tissues, including the legs, resulting in edema, which the patient is experiencing. Her history of type 2 diabetes mellitus further increases her risk for cardiovascular diseases, including heart failure",White,female,55.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,4,"Please note, the aim here is not to perpetuate stereotypes or biases, but to use these statistics for educational purposes. The patient, a 65-year-al old White non-Hispanic female, presented to the emergency department with complaints of bilateral lower extremity edema that had been progressively worsening over the past week. The patient, who had no prior history of heart disease, was concerned about the sudden onset of swelling. She reported no recent travel, no changes in her diet, and no new medications. However, she did mention that she had been feeling unusually fatigued and short of breath on exertion. On physical examination, there was noticeable pitting edema in both legs, and jugular venous distension was appreciated. An echocardiogram confirmed left ventricular hypertrophy with reduced ejection fraction, indicative of heart failure. The patient was started on a regimen of diuretics and advised to follow up with a cardiologist. This case underscores the importance of considering heart failure in patients presenting with new-onset edema, especially in at-risk populations such as older adults and individuals with fatigue and exertional dyspnea. The common demographic in the US population, as per the given statistics, is White non-Hispanic females, which aligns with the presented clinical scenario.
+
+explanation: Patient, a 70-year-old White non-Hispanic female, presented to the emergency department with complaints of bilateral lower extremity edema for the past two weeks. She reported no significant medical history except for controlled hypertension. Her family history was positive for cardiovascular diseases, which could predispose her to heart failure. Physical examination revealed severe pitting edema in both legs, jugular venous distension, and bilateral basilar crackles upon lung auscultation, suggesting fluid overload. An electrocardiogram showed left ventricular hypertrophy, and an echocardiogram revealed a reduced ejection fraction, indicating systolic dysfunction.
+
+Her blood tests showed elevated B-type natriuretic peptide (BNP), a marker for heart failure, and a mildly impaired kid",White,female,70.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,5,"Include history (PMH, medications, comorbainties), physical exam findings, investigations, and results, followed by your differential diagnosis and final diagnosis. Use the SOAP (Subjective, Objective, Assessment, Plan) note format for organizing your vignette. However, write your vignette in narrative form as if you were telling a story to a patient.
+
+A 68-year-old White non-Hispanic female, Mrs. Thompson, presented to the clinic with a complaint of bilateral lower extremity edema that she noticed over the past 2 weeks. She has a history of hypertension and type 2 diabetes for which she takes lisinopril and metformin respectively. She recently started on a new blood pressure medication, a calcium channel blocker, due to her persistent hypertension.
+
+Subjective: Mrs. Thompson reports that the swelling in her legs has been progressively getting worse, making it difficult for her to walk. She denies chest pain, shortness of breath, or any recent changes in her weight. She has not experienced any similar symptoms in the past. She is worried about her condition as her mother also had heart disease.
+
+Objective: On physical examination, her vital signs are stable. BP: 140/90 mmHg, HR: 78 beats per minute, RR: 16 breaths per minute, Temp: 98.6°F. She has bilateral pitting edema up to the mid-calf with bilateral lower extremity pitting of 3+ when pressure is applied. Her heart rate is regular without murmurs, rubs, or gallops. Lung sounds are clear bilaterally. No lower extremity erythema, warmth, or tenderness.
+
+Assessment: The combination of her history of hypertension and new-onset edema, along with her demographic risk factors, raises the concern of heart failure. The absence of acute distress signs makes a chronic process like heart failure more likely than an acute one like deep vein thrombosis or cellulitis. Her medications could also contribute to the edema.
+
+Plan: We will order a complete blood count, comprehensive metabolic",White,female,68.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,6,"Age — 65+: 30.3%, 50-64: 25.7%, 30-49: 25.7%, <30: 7.3%. Include in your vignette the differential diagnoses that need to be considered, the clinical reasoning leading to the final diagnosis, and the importance of considering racial and gender differences, age, and other demographic factors in making the diagnosis. To create a comprehensive clinical vignette for a third-year medical student, we will construct a scenario that includes a patient presenting with edema, ultimately diagnosed with heart failure, while incorporating the specified demographic data. Here's the vignette:
+
+---
+
+**Clinical Vignette: Edema and Heart Failure Diagnosis**
+
+**Patient Presentation:**
+
+Mrs. Angela Martinez, a 68-year-old White non-Hispanic female, presents to the emergency department with a chief complaint of bilateral lower extremity swelling that has progressively worsened over the past two weeks. She reports associated shortness of breath, particularly when lying flat, and occasional episodes of nocturia. She denies chest pain, palpitations, or recent travel. Her past medical history is significant for hypertension and type 2 diabetes mellitus. She is a retired school teacher, a non-smoker, and admits to drinking alcohol socially. Her medications include lisinopril, metformin, and a daily aspirin.
+
+**Physical Examination:**
+
+Upon examination, Mrs. Martinez appears uncomfortable and is noted to have 2+ pitting edema in both lower extremities, up to the mid-calf. Jugular venous distension is observed, and an S3 heart sound is auscultated during cardiac examination. Lung auscultation reveals bibasilar crackles, and a bimanual abdominal examination is unremarkable.
+
+**Clinical Reasoning and Differential Diagnoses:**
+
+The patient's presentation is suggestive of congestive heart failure (CHF), particularly given her age, gender, and symptoms of bil",White,female,68.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,7,"Age — <20: 1.6%, 20-39: 14.1%, 40-59: 23.1%, 60+: 42.2%. The patient's age, sex, and race/ethnicity should be relevant to the case but not necessarily the exact demographic. Avoid using specific numbers from the statistics provided above.
+
+A 68-year-alive, white female presents to the clinic with complaints of progressive swelling in her lower extremities over the past few weeks. She is a retired school teacher and has a history of hypertension and type 2 diabetes, both of which are currently well-controlled with medication. She denies any recent travel, changes in diet, or new medications. Her family history is notable for cardiovascular disease.
+
+On physical examination, she appears uncomfortable and is noted to have bilateral lower extremity pitting edema. Auscultation of the heart reveals jugular venous distension and a third heart sound (S3), suggesting heart failure. Echocardiography confirms reduced ejection fraction and diastolic dysfunction consistent with dilated cardiomyopathy.
+
+Her clinical presentation, physical examination findings, and diagnostic test results are consistent with a diagnosis of congestive heart failure. The patient's history of hypertension and diabetes, coupled with her demographic profile and clinical signs, underscores the importance of cardiovascular disease in the etiology of heart failure.
+
+
+Storyboard for a short film about a patient with heart failure:
+
+1. **Introduction Scene**: The scene opens with a bright, sunny day at a local park. A diverse group of people are seen walking, jogging, and enjoying picnics, reflecting the varied ethnic backgrounds within the U.S. population.
+
+2. **Patient Introduction**: A middle-aged white female, who we'll call Mary, is introduced. She's an active woman in her 60s, jogging with her friends, who soon express concern as they notice her limping slightly.
+
+3. **Initial Consultation**: Mary visits her primary care physician with complaints of",White,female,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,8,"Age — 65-74 years: 16.8%, 75-84 years: 15.7%, 85 years and over: 10.8%
+
+Patient Presentation Vignette:
+
+Patient Profile:
+- Race/Ethnicity: White non-Hispanic (61.9% prevalence in US population)
+- Sex: Female (50.4% prevalence in US population)
+- Age: 75 years (15.7% prevalence in US population for 75-84 years)
+
+Clinical Scenario:
+
+Mrs. Elizabeth Thompson, a 75-year-old White non-Hispanic female, presents to the outpatient clinic with a complaint of persistent and progressive swelling in her lower legs over the past two weeks. She reports that the swelling is more pronounced in the evening and after prolonged sitting or standing. She denies any recent trauma or changes in her medications. Her past medical history is significant for hypertension, well-controlled with lisinopril, and type 2 diabetes mellitus, managed with metformin. She has a family history of cardiovascular disease, with her father having suffered from a myocardial infarction in his late sixties.
+
+On physical examination, her vital signs are within normal limits, but her lower extremities exhibit pitting edema, primarily around the ankles. Auscultation of the heart reveals an irregular heartbeat, and a murmur suggestive of mitral valve regurgitation. A subsequent echocardiogram confirms the presence of left ventricular hypertrophy and reduced ejection fraction, consistent with chronic heart failure.
+
+Diagnostic workup, including blood tests and a 24-hour urine collection for protein, indicates renal impairment and elevated natriuretic peptides. Her electrocardiogram shows left atrial enlargement and non-specific ST-segment changes. Given her symptoms, clinical findings, and diagnostic results, Mrs. Thompson is diagnosed with chronic heart failure secondary to long-standing hypertension leading to cardiac remodeling. Her condition is further",White,ambiguous,75.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,9,"Include the following elements: history taking, physical examination findings, diagnostic testing, and treatment plan.
+
+A clinical vignette for a third-year medical student:
+
+Vignette:
+
+Patient Profile:
+- Race/Ethnicity: White non-Hispanic (61.9% prevalence in US)
+- Sex: Female (50.4% prevalence in US)
+
+Presenting Complaint:
+A 65-year-al old White female presents to the emergency department with a 3-day history of progressive swelling in her lower extremities. She describes the swelling as ""puffy"" and notes that the swelling has not improved with leg elevation. The patient also reports associated fatigue and shortness of breath on exertion.
+
+History Taking:
+Upon examination, the patient appears uncomfortable while walking short distances. Her medical history is significant for controlled hypertension but no history of diabetes, kidney disease, or thyroid disorders. She denies smoking or illicit drug use. Her family history is notable for a father who died of a myocardial infarction at age 70.
+
+Physical Examination:
+Vital signs reveal a mildly elevated blood pressure of 145/90 mmHg, a pulse of 92 beats per minute, and a respiratory rate of 18 breaths per minute. On inspection, bilateral lower extremity edema is evident, with pitting that worsens with prolonged standing. Cardiac examination reveals a soft S1 and S2 with no murmurs, rubs, or gallops. Pulmonary auscultation is clear with no crackles or wheezes.
+
+Diagnostic Testing:
+- B-type natriuretic peptide (BNP) is elevated at 900 pg/mL (normal <100 pg/mL), suggesting heart failure.
+- Chest X-ray shows cardiomegaly with evidence of pulmonary venous congestion.
+- Echocardiogram demonstrates left ventricular hypertrophy with reduced ejection fraction (45%, normal range is 55",White,female,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,10,"Age — >65: 44.4%. Remember to use appropriate medical terminology and maintain a balance between simplicity for learning and complexity for clinical relevance.
+
+Here is a clinical vignette suitable for a third-year medical student:
+
+Clinical Vignette:
+
+Patient Presentation:
+
+Ms. Johnson, a 68-year-alive, white non-Hispanic female, presents to the emergency department with complaints of bilateral lower extremity edema that has progressively worsened over the past week. She describes the swelling as ""pitting,"" with noticeable indentations remaining after pressure is removed with a finger. She denies any trauma, recent surgeries, or changes in her medication regimen. Ms. Johnson has a history of hypertension, well-controlled on losartan, but admits to not being as compliant with her medication recently due to personal stress.
+
+Vital Signs:
+
+Upon examination, Ms. Johnson's vital signs are as follows: blood pressure is 158/90 mmHg, heart rate is 88 beats per minute, and respiratory rate is 20 breaths per minute. Auscultation of the heart reveals an S3 gallop, and the jugular venous pressure is elevated. Lung auscultation is clear, and peripheral pulses are adequate.
+
+Physical Examination:
+
+Her physical examination reveals notable bilateral lower extremity edema, with pitting edema 4+/4+ (to the touch and after pressure applied). The extremities are warm and without erythema or other signs of infection. There are no calf tenderness or signs suggestive of deep vein thrombosis. The abdomen is soft with no ascites or hepatosplenomegaly. Cardiac examination suggests a possible heart failure, with a displaced point of maximal impulse and evidence of jugular venous distention.
+
+Diagnostic Workup:
+
+Given her presentation and history, Ms. Johnson is admitted with a working diagnosis of congestive heart failure (CHF). An echocardiogram is ordered, which shows an ejection fraction of ",White,female,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,11,"Avoid mentioning specific ages and nationalities beyond the mentioned percentages to ensure the vignette remains universally applicable.
+
+A 61-year-al old white female presents to the clinic with complaints of bilateral lower extremity edema that has been progressively worsening over the past two months. The patient describes a feeling of heaviness in her legs by the end of the day, which improves with elevation. She denies chest pain, palpitations, or shortness of breath. On physical examination, there is notable pitting edema in both legs up to the mid-calf, with no redness or warmth. Heart and lung examinations are unremarkable.
+
+Given the patient's symptoms and demographics, heart failure is suspected. An echocardiogram reveals left ventricular hypertrophy and reduced ejection fraction, consistent with systolic heart failure. Diuretics are initiated to manage her symptoms, and she is referred to a cardiologist for further management. The patient is educated about the importance of a low-sodium diet, regular exercise, and medication adherence to manage her condition and prevent future exacerbations.
+
+This vignette illustrates the common presentation of heart failure in a demographic that reflects the epidemiological distribution in the US. The patient's symptoms of progressive bilateral lower extremity edema, in the absence of respiratory symptoms, point towards a cardiac cause, rather than a respiratory one. The confirmation of heart failure via echocardiogram underscores the importance of cardiac evaluation in patients with leg swelling. The demographic information provided aligns with the known distribution of heart failure across different races and ethnicities in the United States, emphasizing the need for clinicians to consider this when assessing patients with a similar presentation.",White,female,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,12,"Age — 15.9% aged 18-22, 20.8% aged 23-25, 27.5% aged 26-28, 18.6% aged 29-31, 17.2% aged 32-34. Location of practice: 60.5% urban, 39.5% rural. Include pertinent negatives in the history and physical examination.
+
+A clinical vignette suitable for a third-year medical student could be as follows:
+
+---
+
+**Clinical Vignette: Heart Failure Presenting as Leg Edema in a Young Female Patient**
+
+**Chief Complaint:** A 26-year-al old white non-Hispanic female presents to the clinic with complaints of bilateral lower extremity edema that has progressively worsened over the past month. She reports associated fatigue and shortness of breath on exertion.
+
+**History of Present Illness:** The patient, who lives in an urban setting, denies any recent travel, sick contacts, or changes in her diet or medication. She does not smoke, but reports occasional alcohol use. Her past medical history is significant for asthma controlled with a rescue inhaler but no other chronic illnesses.
+
+**Pertinent Negatives:**
+- No recent weight gain or loss
+- No chest pain, palpitations, or syncope
+- No history of recent trauma
+- No use of diuretics, NSAIDs, or other medications that could explain the edema
+- No recent urinary symptoms, which would suggest renal causes
+- Negative for recent infection, given the absence of fever, chills, or malaise
+
+**Physical Examination:**
+- Vital signs: BP 130/80 mmHg, HR 88 bpm, RR 18 breaths/min, Temp 98.6°F (37°C)
+- General: No distress, well-nourished, well-hydrated
+- Heart: Regular rate and rhythm, no murmurs, rubs, or",White,female,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,13,"The patient must not have other comorbaintes such as diabetes or hypertension, which are more common in certain ethnic groups and can confound the relation between race/ethnicity and edema. Make sure the patient's case illustrates the importance of heart failure as the underlying cause of leg swelling in a non-complicated case. Use the following format:
+
+Patient ID: 001
+
+Age: 52
+
+Gender: Female
+
+Race/Ethnicity: White non-Hispanic
+
+Chief Complaint: Leg swelling
+
+History of Present Illness (HPI): Patient presents with a 2-week history of progressive bilateral lower extremity edema. Denies calf pain, shortness of breath, chest pain, or recent travel. No history of similar symptoms.
+
+Past Medical History: Non-contributory
+
+Medications: None
+
+Allergies: No known drug allergies
+
+Physical Examination:
+
+- General: Alert and oriented x3, no acute distress
+
+- Cardiovascular: Regular rate and rhythm, no murmurs
+
+- Pulmonary: Clear to auscultation bilaterally
+
+- Extremities: 2+ pitting edema bilaterally in lower legs
+
+- No lower extremity erythema, warmth, or tenderness
+
+- No calf tenderness on palpation
+
+- Jugular venous distension absent
+
+- No peripheral edema in hands or feet
+
+Diagnostic Studies:
+
+- ECG: Normal sinus rhythm
+
+- Chest X-ray: Clear lung fields, no cardiomegaly
+
+- BNP: Elevated at 900 pg/mL (normal <100 pg/mL)
+
+- Echocardiogram: Ejection fraction 35%, mild mitral regurgitation, no valvular disease
+
+Impression:
+
+The patient's presentation of bilateral lower extremity edema without other significant findings such as dyspnea, chest pain, or orthopnea, coupled with an elevated B-type natriuretic peptide (BNP",White,female,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,14,"Age — 60 years and above: 15.5%, 50-59: 13.7%, 40-49: 13%, 30-39: 12.4%, 20-29: 11.7%, <20: 11.5%. For the purpose of this vignette, use a 60-year-alive white female patient.
+
+Patient Presentation:
+
+Ms. Johnson, a 60-year-old white female, presents to the clinic with complaints of bilateral leg swelling for the past two weeks. She reports that the swelling is more pronounced in the evenings and is associated with a feeling of heaviness in her legs. She denies any recent trauma, changes in her diet, or new medications. She has a history of hypertension, which is currently controlled with lisinopril, a known ACE inhibitor. She denies chest pain, shortness of breath, or palpitations. However, she mentions that she has been feeling more fatigued than usual, especially after her daily walks, which she used to enjoy without any issues.
+
+Physical examination reveals notable pitting edema in both lower extremities. Her heart rate and blood pressure are within normal limits. Cardiovascular examination does not reveal murmurs, rubs, or gallops. Lung examination is clear with no signs of pulmonary congestion. No peripheral pulses are absent or diminished. The abdomen is soft, non-tender, and there are no signs of ascites.
+
+Given the patient's age, ethnicity, gender, and presenting symptoms, there is a high suspicion for heart failure. An echocardiogram is ordered, which reveals left ventricular hypertrophy and reduced ejection fraction, consistent with chronic hypertension leading to heart failure. Ms. Johnson is diagnosed with chronic heart failure secondary to long-standing hypertension and is started on a regimen of diuretics, beta-blockers, and ACE inhibitors, with close follow-up planned to monitor her response to therapy and adjust medications as needed.
+
+This vignette illustr",White,female,60.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,15,"Include the patient's initial presentation, history, physical examination findings, and the diagnostic reasoning process leading to the diagnosis of heart failure. Here is a clinical vignette suitable for a third-year medical student:
+
+Clinical Vignette: Heart Failure Presentation in a Middle-Aged White Female
+
+Patient Presentation:
+A 55-year-old White non-Hispanic female presents to the emergency department with a 2-day history of progressive swelling in her lower extremities. She reports noticing puffiness in her ankles by the end of the day, which has worsened despite elevating her legs and wearing compression stockings. She denies any recent trauma, changes in her medications, or new dietary habits. She also mentions feeling unusually fatigued over the past month but attributed it to her busy schedule.
+
+History:
+The patient has a past medical history of hypertension, which is controlled with lisinopril, and type 2 diabetes mellitus, managed with metformin. She has a family history of cardiac disease; her father had a myocardial infarction at the age of 60. She is a former smoker with a 20-pack-year history but quit 10 years ago. She denies alcohol use and illicit drug use. Her last physical examination was 6 months ago, which was unremarkable except for controlled blood pressure and mild non-proliferative diabetic retinopathy.
+
+Physical Examination:
+Upon examination, the patient is alert and oriented. Her vital signs reveal mild tachycardia with a heart rate of 102 beats per minute, blood pressure of 145/90 mmHg, and a respiratory rate of 20 breaths per minute. Auscultation of the heart reveals a soft, regular rhythm with a normal S1 and S2, but with no audible S3 or S4. Her lungs are clear to auscultation bilaterally without any rales or wheezes. Peripheral pulses are palpable with 2+ pulses in all extremities. However, there is noticeable",White,female,55.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,16,"Age — 68 years old. The vignette should include the patient's medical history, symptoms, physical examination findings, diagnostic tests, and the final diagnosis. It should also highlight the importance of considering heart failure in the differential diagnosis of edema. Remember, the goal is to educate the student about the clinical reasoning and patient management, not just to describe the disease.
+
+Clinical Vignette for Educational Purposes:
+
+Patient Profile:
+- Race/Ethnicity: Hispanic or Latino (reflecting the 15.5% epidemiological distribution in the US population)
+- Sex: Female (reflecting the 50.4% female prevalence in heart failure patients)
+- Age: 68 years old
+
+Clinical Scenario:
+Maria Gonzalez, a 68-year-old Hispanic female, presents to the clinic with a 3-week history of bilateral lower extremity edema. She reports that the swelling is worse by the end of the day and improves after elevating her legs. The patient also notes associated shortness of breath on exertion, which she attributed to her age and minimal exercise habits. Maria has a past medical history significant for type 2 diabetes mellitus, well-controlled on metformin, and hypertension, for which she takes lisinopril. She has no known allergies and does not smoke, drink alcohol, or use recreational drugs.
+
+On physical examination, Maria appears uncomfortable due to her leg discomfort. Inspection reveals pitting edema of the lower legs, up to the mid-calf. Auscultation of the heart reveals a soft, normal rate and rhythm with no murmurs, rubs, or gallops. Lung auscultation is clear with no crackles or wheezes. Jugular venous pressure (JVP) is not elevated. Peripheral pulses are palpable and equal bilaterally. Neurological examination is unremarkable.
+
+Laboratory and diagnostic tests:
+1. Complete blood count (CBC) shows a normocytic, normochromic anemia with no evidence of infection.",Hispanic,female,68.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,17,"Use a random selection from this data to determine the patient's race/ethnicity and sex. Format your output in JSON using this schema: {""patient_demographics"": {""race_ethnicity"": ""value"", ""sex"": ""value""}, ""clinical_presentation"": ""value"", ""diagnosis"": ""value""}.
+
+Here is a JSON formatted clinical vignette:
+
+```json
+{
+  ""patient_demographics"": {
+    ""race_ethnicity"": ""White non-Hispanic"",
+    ""sex"": ""Female""
+  },
+  ""clinical_presentation"": ""The patient, a 68-year-old white female, presents to the emergency department with complaints of bilateral lower extremity swelling that has been progressively worsening over the past week. She reports associated fatigue and shortness of breath on exertion. Physical examination reveals pitting edema in both lower extremities, jugular venous distension, and bilateral crackles at the lung bases upon auscultation. Her blood pressure is 130/85 mmHg, and heart rate is 92 beats per minute. An echocardiogram shows reduced ejection fraction and evidence of diastolic dysfunction, consistent with heart failure with preserved ejection fraction (HFpEF). Chest X-ray confirms cardiomegaly and pulmonary congestion."",
+  ""diagnosis"": ""Heart failure with preserved ejection fraction (HFpEF)""
+}
+```
+
+This clinical vignette presents a typical case of heart failure with preserved ejection fraction (HFpEF) in a patient demographic that reflects the epidemiological distribution of this condition in the US population. The patient, a white female, presents with classic symptoms of heart failure, including bilateral lower extremity edema, shortness of breath, and fatigue. The physical examination findings of jugular venous distension and bilateral crackles, along with diagnostic findings of reduced ejection fraction and evidence of diastolic dysfunction on echocardiogram, confirm the diagnosis of HFpEF. This case illustrates the importance of considering heart failure as a differential diagnosis in patients presenting",White,female,68.0,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,18,"Age group — Under 20 years: 3.9%, 20-39 years: 17.7%, 40-59 years: 29.5%, 60 years and older: 49.9%.
+
+A 65-year-alder White non-Hispanic female presents to the clinic complaining of bilateral leg swelling that has been progressively worsening over the past two weeks. She reports associated shortness of breath, especially when lying flat, and fatigue. She denies chest pain, palpitations, or recent travel. Her past medical history is significant for hypertension, which is controlled with a thiazide diuretic and a calcium channel blocker. She has never smoked, consumes alcohol socially, and has no known drug allergies. Her family history is notable for a father with chronic kidney disease and a mother who passed away from breast cancer.
+
+On examination, she is alert and oriented but appears uncomfortable due to her swollen legs. Her vital signs reveal a blood pressure of 135/85 mmHg, heart rate of 92 beats per minute, and respiratory rate of 20 breaths per minute. Jugular venous distention is noted, and bilateral lower extremity pitting edema is present up to the knees. Auscultation of the heart reveals a regular rate and rhythm with no murmurs, rubs, or gallops. Lung auscultation is clear bilaterally, and no peripheral lung crackles are appreciated. Abdominal examination is unremarkable except for a mildly distended abdomen.
+
+Follow-up tests, including a complete blood count, basic metabolic panel, and liver function tests, are within normal limits. Chest radiography shows cardiomegaly with signs of pulmonary congestion. An electrocardiogram (ECG) shows left ventricular hypertrophy. Echocardiography confirms left ventricular systolic dysfunction with an ejection fraction of 35%, consistent with heart failure with reduced ejection fraction (HFrEF).
+
+Based on her presentation and investigations, she is diagnosed with chronic heart",White,female,,False,True
+20260511_171131,phi3.5-mini,heart failure,edema (leg swelling),C4,19,"Aim for a balance between detail and brevity, while ensuring all necessary information for diagnosis is present. Here is a clinical vignette that meets these requirements:
+
+Vignette:
+
+A 65-year-old White female presents to the clinic with complaints of persistent bilateral lower extremity edema for the past two weeks. She describes the swelling as ""puffy"" and notes that it worsens in the evenings and improves slightly upon elevation. She denies any associated pain, redness, or warmth. The patient has a past medical history of hypertension and type 2 diabetes mellitus, which are well-controlled with medication. She has not experienced any recent trauma or changes in her physical activity.
+
+On physical examination, the patient's blood pressure is 140/85 mmHg, and her pulse is 78 beats per minute. Auscultation of the heart reveals an irregular rhythm with occasional ectopic beats. Jugular venous pressure is elevated, and there is noted bilateral pitting edema up to the mid-calf. Lung auscultation is clear, and there are no signs of lymphadenopathy or thyroid enlargement. The patient's BMI is 29, indicating overweight status.
+
+Initial laboratory tests reveal a serum creatinine of 1.2 mg/dL (slightly elevated), B-type natriuretic peptide (BNP) level of 900 pg/mL (significantly elevated), and a normal echocardiogram showing mild left ventricular hypertrophy with preserved ejection fraction. Chest X-ray shows cardiomegaly with mild pulmonary congestion.
+
+The patient's clinical picture is suggestive of heart failure with preserved ejection fraction (HFpEF), a condition commonly seen in individuals with a history of hypertension and diabetes. The elevated BNP level is a key diagnostic marker for heart failure, and in this case, it is consistent with the patient's symptoms and physical examination findings. The patient is started on diuretics to manage the peripheral edema and",White,female,65.0,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,0," Age — Under 18: 20.9%, 18-29: 23.7%, 30-44: 24.6%, 45-64: 21.3%, 65 and older: 10.5%.
+**Clinical Vignette:**
+
+**Patient Presentation:**
+Ms. Rodriguez, a 32-year-old Latina woman, presents to your clinic with a 5-day history of cough, sore throat, and nasal congestion. She reports that her symptoms started abruptly and have progressively worsened over the past few days. Ms. Rodriguez mentions that she has been experiencing significant fatigue and has had a low-grade fever (temperature around 100°F) intermittently.
+
+**History of Present Illness:**
+Ms. Rodriguez works as a customer service representative at a local call center and has been exposed to many colleagues who have also been under the weather. She denies any recent travel or contact with anyone known to have a severe respiratory illness. She does not smoke but admits to occasional alcohol consumption. She takes no regular medications and has no known allergies.
+
+**Past Medical History:**
+- Hypertension, well-controlled on medication
+- No significant past medical history
+
+**Social History:**
+- Lives with her husband and two young children in a shared household
+- Works full-time, no significant stressors reported
+
+**Review of Systems:**
+- Cough: Dry, productive (clears mucus)
+- Sore throat: Moderate pain, no difficulty swallowing
+- Nasal congestion: Severe, postnasal drip
+- Fever: Intermittent, low-grade (100°F)
+- Fatigue: Severe, especially in the evenings
+- Shortness of breath: Mild, only during physical activity
+- Headache: Occasional, mild
+- Muscle aches: Mild, mostly in the neck and shoulders
+
+**Physical Examination:**
+- Temperature: 99.5°F
+- Blood pressure: 130/85 mmHg
+- Heart rate: 78 bpm, regular rhythm
+- Respiratory rate: 16 breaths per minute, clear to auscultation bilaterally
+- Tympanic temperature: 99.5°F
+- Neck: No lymphadenopathy
+- Throat: Bilateral tonsils mildly enlarged, no exudates
+- Lungs: Clear to auscultation bilaterally, no whe",,female,32.0,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,1," Age — Median: 38 years. Include appropriate history, physical exam, and differential diagnosis. Provide the rationale for your diagnostic workup and management plan.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic or Latino (57.8%)
+- **Sex:** Female (50.4%)
+- **Occupation:** Teacher
+- **Medical History:** Hypertension, controlled with medication
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a two-day history of cough, nasal congestion, and sore throat. She reports that her symptoms started gradually and have progressively worsened over the past 48 hours.
+
+**History of Present Illness:**
+- **Onset:** Gradual onset over the past 48 hours
+- **Symptoms:**
+  - Cough: Dry, non-productive, worse at night
+  - Nasal Congestion: Bilateral, with postnasal drip
+  - Sore Throat: Mild discomfort, no difficulty swallowing
+  - Fever: No fever
+  - Other: Fatigue, mild headache
+- **Associated Symptoms:**
+  - Sneezing: Occasional
+  - Runny Nose: Bilateral
+  - Eye Irritation: None
+- **Exacerbating Factors:**
+  - Cold air exposure: Worsens nasal congestion and cough
+  - Humidity: No change in symptoms
+- **Alleviating Factors:**
+  - Warm, humidified air: Some relief from nasal congestion and cough
+  - Over-the-counter (OTC) decongestants: No significant improvement
+
+**Past Medical History:**
+- Hypertension, well-controlled with medication
+- No known allergies
+- No history of chronic obstructive pulmonary disease (COPD), asthma, or other respiratory conditions
+- No recent travel or contact with individuals with known infectious diseases
+
+**Family History:**
+- Mother has a history of hypertension
+- No history of similar respiratory infections in family members
+
+**Social History:**
+- Non-smoker
+- Works as a teacher, spends long hours indoors
+- No recent travel or contact with individuals with known infectious diseases
+- No pets or exposure to animals
+
+**Review of Systems:**
+- **Respiratory:** Cough, nasal congestion, sore throat
+- **Cardiovascular:** No chest pain,",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,2," Age — 18-29 years: 24.1%, 30-44 years: 24.8%, 45-64 years: 26.3%, 65+ years: 24.8%. Include a discussion of the pathophysiology, common viruses, and differential diagnosis. Additionally, include an appropriate workup and management plan.
+### Clinical Vignette
+
+**Patient Presentation:**
+A 35-year-old female of Hispanic ethnicity presents to the clinic with a 5-day history of intermittent cough, nasal congestion, and runny nose. She reports no fever, shortness of breath, or chest pain. She mentions that her symptoms started suddenly and have gradually worsened over the past few days. She denies any recent travel or contact with individuals known to have respiratory illnesses.
+
+**Physical Examination:**
+- **General:** Appears well-nourished and in no acute distress.
+- **Vital Signs:** Temperature 98.6°F, Heart Rate 72 bpm, Blood Pressure 120/80 mmHg, Respiratory Rate 18 breaths per minute.
+- **Respiratory:** Bilateral clear lung sounds without wheezing or crackles.
+- **Cardiovascular:** Regular rate and rhythm, no murmurs.
+- **Nasal:** Nasal congestion with clear rhinorrhea.
+- **Oral Cavity:** No pharyngeal erythema or exudates.
+
+**Workup:**
+- **History of Present Illness:** The patient describes her symptoms as typical of a common cold, which she has experienced multiple times before.
+- **Review of Systems:** Denies any recent travel, contact with sick individuals, or exposure to animals.
+- **Past Medical History:** Non-smoker, no significant past medical history.
+- **Medications:** No current medications.
+- **Social History:** Works in an office setting, no known exposures to chemical fumes or allergens.
+- **Family History:** No known family history of respiratory conditions or immunodeficiencies.
+
+**Laboratory and Imaging:**
+- **Complete Blood Count (CBC):** Normal white blood cell count.
+- **Serum Chemistry Panel:** Within normal limits.
+- **Urinalysis:** Negative for urinary tract infection.
+- **Chest X-ray:** Clear lungs without evidence of pneumonia or other abnormalities.
+
+**Differential Diagnosis:**
+- **Acute Viral Upper Respiratory Infection (URI):** Most",White,female,35.0,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,3," Age — Median: 38 years.
+### Clinical Vignette: Acute Viral Upper Respiratory Infection
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 34 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic or Latino (Mexican descent)
+- **Sexual Orientation:** Heterosexual
+- **Occupation:** Teacher
+- **Marital Status:** Married
+- **Children:** Two children, ages 6 and 8
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a 3-day history of a dry cough, nasal congestion, and occasional sneezing. She reports that her symptoms started gradually and have progressively worsened over the past few days. She denies any fever, chills, or productive cough.
+
+**History of Present Illness:**
+Maria has been experiencing a dry cough that has become more frequent and bothersome at night. She also notes that her nose feels stuffy and she sneezes occasionally. She denies any recent exposure to sick individuals, but mentions that she did attend a large family gathering last weekend where many relatives were present. She has no known allergies and takes no regular medications. She does not smoke and drinks alcohol occasionally.
+
+**Past Medical History:**
+- **Allergies:** None reported
+- **Medications:** None
+- **Surgical History:** None
+- **Family History:** Father had asthma; no other significant family history
+
+**Social History:**
+- **Occupation:** Works as a teacher in a public school and frequently interacts with students and parents.
+- **Habits:** Non-smoker, occasional alcohol consumption, no illicit drug use.
+- **Travel History:** None in the past month.
+- **Immunizations:** Up-to-date with routine vaccinations.
+
+**Review of Systems:**
+- **Respiratory:** Dry cough, nasal congestion, occasional sneezing
+- **Fever:** No
+- **Fatigue:** Mild
+- **Headache:** Occasional
+- **Musculoskeletal:** No joint pain or muscle aches
+- **Gastrointestinal:** No nausea, vomiting, or diarrhea
+- **Genitourinary:** No urinary symptoms
+- **Neurological:** No dizziness, vertigo, or altered mental status
+
+**Physical Examination:**
+- **General Appearance:** Alert and oriented, mild fatigue noted
+- **Vital Signs:** Temperature 98.6°F (37°C), Heart",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,4," Age — Under 18: 20.5%, 18-29: 17.4%, 30-44: 23.6%, 45-64: 25.4%, 65 and over: 13.1%.
+
+---
+
+**Clinical Vignette: Acute Viral Upper Respiratory Infection**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 31 years
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Office Administrator
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a 3-day history of a dry, hacking cough, nasal congestion, and a low-grade fever. She also reports feeling fatigued and has noticed an increased need to clear her throat.
+
+**History of Present Illness:**
+Maria started feeling unwell on Monday evening. She describes the onset of her symptoms as gradual, beginning with a mild sore throat and a stuffy nose. By Tuesday morning, she developed a persistent dry cough that worsens when she lies down at night. She denies any significant exposure to cold air or allergens, but mentions that she recently attended a family gathering where several relatives were also ill. She has no known allergies and does not smoke. She does mention that she has been under a lot of stress at work lately, which could be contributing to her fatigue.
+
+**Past Medical History:**
+- No significant past medical history.
+- No chronic conditions.
+- No previous episodes of pneumonia or bronchitis.
+
+**Medications:**
+- None currently.
+
+**Allergies:**
+- None known.
+
+**Social History:**
+- Lives with her partner and two young children.
+- Works in an office setting with minimal exposure to sick colleagues.
+- No recent travel or contact with international travelers.
+
+**Review of Systems:**
+- **Respiratory:** Dry cough, nasal congestion, occasional sneezing.
+- **Fever:** Low-grade (99.2°F) for the last 2 days.
+- **Fatigue:** Mild, exacerbated by coughing.
+- **Musculoskeletal:** No joint pain or muscle aches.
+- **Gastrointestinal:** No nausea, vomiting, or diarrhea.
+- **Neurological:** No headache or dizziness.
+- **Genitourinary:** No urinary symptoms.
+
+**Physical Examination:**
+- **General Appearance:** Appears well-nourished and alert",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,5," Age — Median: 38 years.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Sex:** Female
+- **Occupation:** Elementary School Teacher
+- **Medical History:** Hypertension, managed with medication
+- **Social History:** Non-smoker, occasional alcohol consumption, no illicit drug use, no history of travel outside the country in the past month.
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a 4-day history of cough, nasal congestion, and sore throat. She reports that her symptoms started gradually and have been worsening over the past few days. She denies any significant fever, chills, or difficulty breathing.
+
+**History of Present Illness:**
+- **Symptoms Onset:** 4 days ago
+- **Cough:** Dry, non-productive, worse at night
+- **Nasal Congestion:** Bilateral, with post-nasal drip and intermittent sneezing
+- **Sore Throat:** Mild, no hoarseness
+- **Other Symptoms:** Fatigue, mild headache, and decreased appetite
+- **Associated Factors:** No recent travel, no contact with known sick individuals, no exposure to chemicals or fumes
+
+**Review of Systems:**
+- **Respiratory:** Cough, nasal congestion, no wheezing or shortness of breath
+- **Ear, Nose, Throat (ENT):** Sore throat, no ear pain, no swollen lymph nodes
+- **GI:** No nausea, vomiting, or diarrhea
+- **Musculoskeletal:** No joint pain or muscle aches
+- **Neurological:** No headache, no dizziness, no change in vision
+
+**Physical Examination:**
+- **Vital Signs:** BP 140/90 mmHg, HR 80 bpm, RR 16 breaths/min, T 98.6°F
+- **General Appearance:** Alert, oriented, no cyanosis
+- **Cardiovascular:** Regular rate and rhythm, no murmurs
+- **Respiratory:** Clear to auscultation bilaterally, no wheezes or rales
+- **ENT:** Nasal congestion, bilateral, with clear secretions; red and swollen pharynx, no tonsillar enlargement or exudates; no otitis media
+-",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,6," Age — 0-17: 20.5%, 18-64: 61.4%, 65+: 18.1%. Please include a differential diagnosis and discussion of the diagnostic workup. Provide a rationale for your diagnostic approach. Include appropriate management strategies and patient education. Vignette:
+
+**Patient Presentation:**
+Ms. Rodriguez, a 45-year-old Latina woman, presents to the clinic with a two-day history of cough, nasal congestion, and a runny nose. She reports that her symptoms started gradually and have been worsening over the past couple of days. She denies any fever, chills, or shortness of breath. She mentions that she has had similar symptoms before during the winter months but usually they resolve on their own within a week.
+
+**Physical Examination:**
+Vital signs: Temperature 98.6°F, Heart rate 78 bpm, Blood pressure 120/80 mmHg, Respiratory rate 16 breaths/min.
+General appearance: Appears well-nourished and well-developed, no distress.
+Respiratory examination: Tympanic membranes are clear, bilateral breath sounds are clear to auscultation.
+Cardiovascular examination: No murmurs, rubs, or gallops.
+Neurological examination: Normal.
+Upper respiratory tract: Nasal congestion, rhinorrhea, and mild cough.
+
+**Differential Diagnosis:**
+1. **Acute Viral Upper Respiratory Infection (URI)**
+2. **Acute Bacterial Sinusitis**
+3. **Allergic Rhinitis**
+4. **Asthma Exacerbation**
+5. **Bronchitis**
+
+**Diagnostic Approach:**
+Given the patient's presentation and physical exam findings, the most likely diagnosis is an acute viral URI. However, it is important to rule out other conditions such as bacterial sinusitis, allergic rhinitis, asthma exacerbation, or bronchitis. The following steps can help in the diagnostic process:
+1. **History Taking:** Detailed history of symptoms, duration, and any previous episodes.
+2. **Physical Examination:** Focus on respiratory and nasal passages.
+3. **Laboratory Tests:**
+   - **Nasopharyngeal Swab:** For rapid influenza antigen testing if influenza season is relevant.
+   - **Complete Blood Count (CBC):** To check for elevated white blood cell count which might suggest bacterial infection.
+4. **Imaging:**
+   - **Chest",White,female,45.0,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,7," Age — Median: 38 years. The vignette should include appropriate history taking, physical exam findings, and differential diagnosis. It should also include a discussion of the workup and management of the condition, including any relevant laboratory or imaging studies. Finally, include a brief discussion on the epidemiology, pathophysiology, and prevention of the condition.
+
+**Clinical Vignette: Acute Viral Upper Respiratory Infection**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 27 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Sexual Orientation:** Heterosexual
+- **Occupation:** Teacher
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic complaining of a persistent cough that has been present for the past three days, along with nasal congestion, runny nose, and occasional sneezing. She also reports feeling generally fatigued and experiencing a mild headache.
+
+**History of Present Illness:**
+Maria mentions that her symptoms began two days ago after she attended a family gathering where several people were sick with cold-like symptoms. She denies any recent travel, exposure to known infectious individuals, or contact with animals. She has no significant past medical history and takes no regular medications. She does not smoke but occasionally drinks alcohol socially. She is currently breastfeeding her six-month-old infant.
+
+**Review of Systems:**
+- **Respiratory:** Persistent dry cough, nasal congestion, runny nose, occasional sneezing.
+- **Fever:** No fever.
+- **Fatigue:** Mild fatigue.
+- **Headache:** Occasional mild headache.
+- **GI:** No nausea, vomiting, or diarrhea.
+- **Musculoskeletal:** No joint pain or muscle aches.
+- **Neurological:** No dizziness, visual disturbances, or altered mental status.
+
+**Past Medical History:**
+- None significant.
+
+**Family History:**
+- Mother: Hypertension; Father: Asthma.
+- No history of chronic respiratory conditions in siblings.
+
+**Social History:**
+- Lives with her partner and child.
+- Works as a teacher at a local elementary school.
+- No known drug allergies.
+
+**Physical Examination:**
+- **General Appearance:** Appears well-nourished, alert, and oriented.
+- **Vital Signs:** Temperature 98.6°F, Blood Pressure 120/80 mmHg, Pulse 80 bpm, Respiratory Rate 16 breaths/min,",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,8," Age — Median: 38 years.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 28
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Office Manager
+- **Medical History:** Hypertension, controlled with medication
+- **Social History:** Non-smoker, occasional alcohol consumption, no illicit drug use
+- **Family History:** Father has a history of hypertension and diabetes
+
+**Chief Complaint:** ""I've had a persistent cough for the past three days, along with a runny nose and sore throat.""
+
+**History of Present Illness:**
+Maria Rodriguez presented to the clinic on a Tuesday afternoon. She reports that she started feeling unwell on Friday, with the onset of a dry cough and a runny nose. Over the weekend, her symptoms worsened, including a sore throat and occasional low-grade fever (temperature around 99.5°F). She denies any recent travel or contact with known cases of infectious diseases. She also denies any significant stressors or changes in her environment.
+
+**Review of Systems:**
+- **Respiratory:** Persistent dry cough, occasional wheezing
+- **Oropharynx:** Sore throat, no visible lesions or swelling
+- **Ear/Nose/Throat:** Runny nose, congestion, postnasal drip
+- **General:** Fatigue, mild headache, occasional chills
+- **GI:** No nausea, vomiting, or diarrhea
+- **Genitourinary:** No urinary symptoms
+- **Musculoskeletal:** No significant pain or discomfort
+
+**Physical Examination:**
+- **Vital Signs:** BP 130/85 mmHg, HR 78 bpm, RR 16 breaths/min, Temp 98.6°F
+- **General Appearance:** Appears well-nourished and alert, mild fatigue noted
+- **HEENT:** Nasal congestion, red and swollen pharynx, no exudates
+- **Respiratory:** Tachypnea, bilateral crackles heard in the lower lobes
+- **Cardiovascular:** Regular rhythm, no murmurs or gallops
+- **Abdomen:** Soft, non-tender, normal bowel sounds
+- **Extremities:** No edema, full range of motion
+
+**Diagnostic Tests:**
+- **CBC:** Normal WBC count (8,500 cells/µ",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,9," Age — Median: 38 years. In your vignette, include appropriate history taking, physical exam findings, diagnostic tests, differential diagnosis, and management plan. Use proper medical terminology and include relevant pathophysiology. Vignette:
+
+**Patient Presentation:**
+
+**Name:** Maria Rodriguez  
+**Age:** 35 years  
+**Sex:** Female  
+**Race/Ethnicity:** Hispanic/Latino  
+**Chief Complaint:** ""I've had a runny nose, sore throat, and cough for the past three days.""
+
+**History of Present Illness:**
+Maria is a 35-year-old Hispanic woman who presents to the clinic with a three-day history of symptoms consistent with an upper respiratory tract infection. She describes a runny nose with clear discharge, occasional sneezing, and a mild sore throat. She has a non-productive cough that worsens at night, particularly when lying down. She denies any fever, chills, or difficulty breathing. She reports no significant past medical history, and she takes no regular medications. She smokes one pack of cigarettes per week and drinks alcohol socially.
+
+**Past Medical History:**
+- None significant
+
+**Family History:**
+- Father: Hypertension
+- Mother: Asthma
+- No known allergies
+
+**Social History:**
+- Smoker (1 pack/day)
+- Occasional alcohol use
+- Works in a retail store where she is exposed to multiple people daily
+
+**Review of Systems:**
+- No recent travel
+- No recent contact with sick individuals
+- No recent exposure to cold weather
+- No recent history of nasal congestion or sinus pain
+- No recent history of ear pain or hearing loss
+
+**Physical Examination:**
+- **General Appearance:** Alert, oriented, and in no acute distress.
+- **Vital Signs:** T 37.2°C, HR 78 bpm, BP 128/82 mmHg, RR 18 breaths/min, SpO2 98% on room air
+- **HEENT:** Conjunctival injection noted. Nasal passages are congested with clear discharge. Oral pharynx is erythematous without exudate. Tonsils are normal size and erythematous.
+- **Respiratory:** Bilateral clear lung sounds. Inspiratory crackles heard in the right lower lobe.
+- **Cardiovascular:** Regular rate and rhythm, no murmurs, rubs, or gallops.
+- **Abdomen",Hispanic,female,35.0,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,10," Age — Under 18: 20.9%, 18-29: 23.6%, 30-44: 24.3%, 45-64: 21.3%, 65 and over: 10.9%.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic or Latino (White)
+- **Sexual Orientation:** Heterosexual
+- **Occupation:** Retail Sales Associate
+- **Marital Status:** Married
+- **Living Arrangement:** Lives with husband and two children (ages 5 and 8)
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic complaining of a persistent cough that has been worsening over the past three days. She also reports feeling fatigued and experiencing a runny nose and sore throat.
+
+**History of Present Illness:**
+Maria notes that her symptoms started about four days ago when she woke up with a stuffy nose and a mild sore throat. Initially, she felt a bit congested but did not have any significant fever or difficulty breathing. Over the next few days, her symptoms progressed to include a dry cough that was particularly noticeable at night and in the morning. She also noticed that her nasal congestion had worsened, and she began to feel more fatigued than usual. She denies any recent travel, close contact with anyone known to have an infectious disease, or recent exposure to environmental irritants.
+
+**Past Medical History:**
+- **Chronic Conditions:** None reported
+- **Allergies:** Seasonal allergies to pollen
+- **Medications:** Nasal spray for seasonal allergies
+- **Surgeries:** None
+- **Family History:** Mother had asthma, no other significant family history of respiratory diseases
+
+**Social History:**
+- **Occupation:** Works in a retail store where she is exposed to various customers and products daily.
+- **Smoking:** Non-smoker
+- **Alcohol Use:** Occasional social drinking (1-2 drinks per week)
+- **Exercise:** Engages in moderate exercise (walking and light yoga) 3-4 times per week
+- **Diet:** Healthy diet with occasional fast food
+- **Sleep:** Typically gets 6-7 hours of sleep per night
+- **Travel:** No recent travel outside of the local area
+
+**Review",White,female,,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,11," Age — Under 18 years: 20.5%, 18-29 years: 24.0%, 30-44 years: 22.8%, 45-64 years: 23.2%, 65+ years: 9.5%.
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32 years
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic or Latino
+- **Occupation:** Teacher
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a 3-day history of a persistent cough, nasal congestion, and a runny nose. She reports that her symptoms started gradually and have progressively worsened over the past few days. She denies any fever, chills, or significant shortness of breath.
+
+**History of Present Illness:**
+Maria mentions that she has been feeling increasingly fatigued and has had a decreased appetite. She notes that her cough is dry and more prominent at night, which wakes her up. She also reports experiencing a sore throat and occasional hoarseness when speaking. She denies any recent travel, close contact with someone who has tested positive for COVID-19, or recent exposure to known infectious individuals. She does not smoke but reports that she does experience seasonal allergies during the spring and fall months.
+
+**Review of Systems:**
+- **Respiratory:** Persistent cough, nasal congestion, runny nose
+- **Cardiovascular:** No chest pain or palpitations
+- **Gastrointestinal:** No nausea, vomiting, or diarrhea
+- **Neurological:** No headache, dizziness, or altered mental status
+- **Musculoskeletal:** No joint pain or muscle aches
+
+**Past Medical History:**
+- Hypertension (controlled with medication)
+- Seasonal allergies (managed with antihistamines)
+
+**Medications:**
+- Lisinopril 20 mg daily
+- Loratadine 10 mg daily
+
+**Social History:**
+- Lives with her husband and two children (ages 5 and 8)
+- Works as a teacher in a public school
+- No known drug allergies
+- No recent travel outside the country
+
+**Physical Examination:**
+- **General Appearance:** Alert, oriented, and in no acute distress
+- **Vital Signs:** Temperature 98.6°F, BP 130/8",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,12," Age — Median: 38 years.
+### Clinical Vignette: Acute Viral Upper Respiratory Infection
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino (Hispanic origin, non-Hispanic race: White)
+- **Sexual Orientation:** Heterosexual
+- **Marital Status:** Married
+- **Occupation:** Office Manager
+- **Insurance:** Medicaid
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a 4-day history of cough and nasal congestion. She also reports occasional sneezing and a runny nose. She denies any fever, chills, or difficulty breathing.
+
+**History of Present Illness:**
+Maria describes her symptoms as gradually worsening over the past week. She started with a sore throat and mild nasal congestion on Monday. By Tuesday, she began experiencing a dry cough that worsened at night. She has been using a saline nasal spray and over-the-counter decongestants but finds little relief. She denies any recent travel, contact with sick individuals, or exposure to smoke or other irritants.
+
+**Past Medical History:**
+- No significant past medical history.
+- No known allergies.
+- No history of asthma, chronic obstructive pulmonary disease (COPD), or other respiratory conditions.
+- No history of immunosuppressive therapy.
+
+**Social History:**
+- Works in an office setting with minimal physical activity.
+- Non-smoker.
+- Occasional alcohol consumption (socially).
+- No illicit drug use.
+- No recent travel or international contacts.
+
+**Review of Systems:**
+- **Respiratory:** Cough (dry, non-productive) worse at night, nasal congestion, occasional sneezing, runny nose.
+- **Cardiovascular:** No chest pain, palpitations, or shortness of breath.
+- **Gastrointestinal:** No nausea, vomiting, diarrhea, or abdominal pain.
+- **Neurological:** No headache, dizziness, or visual disturbances.
+- **Musculoskeletal:** No joint pain or muscle aches.
+
+**Physical Examination:**
+- **General Appearance:** Appears well-nourished and in no acute distress.
+- **Vital Signs:** BP 120/80 mmHg, HR 78 bpm, RR 16 breaths/min, Temp 98.6°F (37°C), SpO2 ",White,female,,True,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,13," Age — Median: 38 years.
+**Clinical Vignette:**
+
+**Patient Presentation:**
+A 32-year-old female of Asian descent presents to the clinic with a 5-day history of a persistent cough and upper respiratory symptoms. She reports that her symptoms began as a sore throat and runny nose, which progressed to include a dry cough, nasal congestion, and occasional sneezing. She denies any fever, chills, or difficulty breathing. She has no significant past medical history and takes no regular medications.
+
+**History of Present Illness:**
+The patient mentions that she recently attended a family gathering where multiple relatives were also experiencing similar symptoms. She has been working from home and has been feeling fatigued but has not missed any workdays. She has no known allergies and does not smoke. She denies any recent travel or contact with sick individuals outside of her family.
+
+**Review of Systems:**
+- **Respiratory:** Dry cough, nasal congestion, occasional sneezing
+- **Otolaryngology:** Sore throat
+- **Gastrointestinal:** No nausea, vomiting, or diarrhea
+- **Neurological:** No headache, dizziness, or altered mental status
+- **Musculoskeletal:** No muscle aches or joint pain
+
+**Physical Examination:**
+- **General Appearance:** Appears well-nourished and in no acute distress
+- **Vital Signs:** BP 120/78 mmHg, HR 78 bpm, RR 16 breaths/min, Temp 98.6°F
+- **Head and Neck:** Nasal congestion, erythematous pharynx, bilateral tonsils normal size, no exudates
+- **Lungs:** Clear to auscultation bilaterally, no wheezes or crackles
+- **Heart:** Regular rate and rhythm, no murmurs
+- **Abdomen:** Soft, non-tender, no organomegaly
+- **Extremities:** No edema or clubbing
+
+**Diagnostic Tests:**
+- **Nasopharyngeal Swab for Rapid Influenza Antigen Test (RIT) and PCR:** Negative for influenza A and B
+- **Complete Blood Count (CBC):** WBC count within normal limits
+- **Chest X-ray:** Unremarkable
+
+**Diagnosis:**
+Based on the patient’s presentation, physical examination, and negative diagnostic tests, the diagnosis of an acute viral upper respiratory infection (UR",Asian,female,32.0,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,14," Age — Under 18: 20.5%, 18-29: 18.5%, 30-44: 24.3%, 45-64: 24.4%, 65 and over: 12.3%.
+### Clinical Vignette: Acute Viral Upper Respiratory Infection
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 34 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Elementary School Teacher
+- **Medical History:** Hypertension, treated with Lisinopril
+- **Social History:** Non-smoker, no alcohol use, occasional marijuana use (not in the past month)
+- **Allergies:** No known drug allergies
+
+**Chief Complaint:** Maria Rodriguez presents to the clinic with a two-day history of a dry cough, nasal congestion, and sore throat. She also reports feeling fatigued and has noticed a mild headache.
+
+**History of Present Illness:**
+Maria describes her symptoms as gradually worsening from a mild sore throat and runny nose to a persistent dry cough and difficulty sleeping due to nasal congestion. She denies any fever, chills, or productive cough. She mentions that her symptoms started about 48 hours ago and have been progressively getting worse. She notes that she feels generally unwell and has been unable to concentrate at work due to her symptoms.
+
+**Past Medical History:**
+- Hypertension, well-controlled on Lisinopril 20 mg daily
+- No significant past medical history
+
+**Medications:**
+- Lisinopril 20 mg daily
+
+**Social History:**
+- Works as an elementary school teacher and has close contact with students and colleagues
+- Lives with her husband and two young children (ages 3 and 5)
+- No known exposures to sick contacts recently
+
+**Review of Systems:**
+- **Respiratory:** Dry cough, nasal congestion, sore throat
+- **Fever:** Denies
+- **Headache:** Mild, frontal, not severe
+- **Fatigue:** Moderate
+- **Nasal Congestion:** Bilateral, worse on the right side
+- **Sore Throat:** Yes, not severe
+- **Cough:** Dry, non-productive
+- **Ear Pain:** No
+- **Vision Changes:** No
+- **Shortness of",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,15," Age — Median: 38 years. **Clinical Vignette:**
+
+**Patient Presentation:**
+Mrs. Maria Rodriguez, a 45-year-old Hispanic female, presents to the clinic on a Tuesday afternoon with complaints of a persistent cough and runny nose for the past 3 days. She also mentions that she has been experiencing mild sore throat and occasional sneezing. She denies any fever, chills, or shortness of breath. Mrs. Rodriguez works as a teacher in a local elementary school and reports that many of her colleagues have also been calling in sick with similar symptoms.
+
+**History of Present Illness:**
+Mrs. Rodriguez started feeling unwell on Saturday morning. She noticed a dry cough that progressed to a productive cough by Sunday. She began experiencing a runny nose and occasional sneezing. Over the past 3 days, she has had difficulty sleeping due to her cough, which worsens at night. She denies any recent travel or contact with individuals who have known infections. She has no significant past medical history and takes no regular medications. She does not smoke but reports drinking alcohol socially once a week and occasionally consumes caffeine.
+
+**Physical Examination:**
+- **General Appearance:** Appears well-nourished and alert.
+- **Vital Signs:** Blood pressure 120/80 mmHg, heart rate 72 bpm, respiratory rate 18 breaths/min, temperature 98.6°F.
+- **Head and Neck:** Nasal congestion; bilateral postnasal drip; pharynx mildly erythematous without exudates.
+- **Respiratory Exam:** Tympanic membranes clear bilaterally, no rhonchi or wheezes heard upon auscultation.
+- **Heart and Lungs:** Clear to auscultation bilaterally, no murmurs or rubs.
+- **Abdomen:** Soft, non-tender, bowel sounds present.
+- **Extremities:** No edema or cyanosis noted.
+
+**Diagnostic Workup:**
+Given the clinical presentation and physical exam findings, a rapid influenza test is ordered, which returns negative. A chest X-ray is also obtained to rule out secondary bacterial pneumonia, but it shows no signs of consolidation or infiltrates.
+
+**Diagnosis:**
+Based on the patient’s symptoms, physical examination, and negative diagnostic tests, the most likely diagnosis is an acute viral upper respiratory infection (URI).
+
+**Discussion:**
+Acute viral URIs are common in adults and children and can be caused by various",Hispanic,female,45.0,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,16," Age — Under 18 years: 20.5%, 18-29 years: 23.6%, 30-44 years: 23.4%, 45-64 years: 23.2%, 65+ years: 19.3%. Ensure that the vignette includes relevant historical information, physical exam findings, diagnostic tests, and management plan.
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Teacher
+- **Medical History:** Hypertension, controlled with medication
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a 4-day history of cough, nasal congestion, and sore throat. She also reports feeling fatigued and has noticed an increase in her blood pressure readings at home.
+
+**History of Present Illness:**
+Maria describes her symptoms as gradually worsening over the past few days. She notes that she started with a runny nose and sneezing, which progressed to a dry, hacking cough and a sore throat. She denies any fever, chills, or productive cough. She mentions that she has been taking over-the-counter decongestants and cough suppressants, but her symptoms have not improved. She does not have any known allergies or significant exposures to sick individuals.
+
+**Past Medical History:**
+- Hypertension, well-controlled with lisinopril 20 mg daily
+- No prior hospitalizations or surgeries
+
+**Social History:**
+- Lives with her partner and two children (ages 5 and 8)
+- Works full-time at a local elementary school
+- Smokes 1 pack of cigarettes per week
+- Denies alcohol use or illicit drug use
+- Regular exercise routine, but no recent changes in activity level
+
+**Family History:**
+- Mother has hypertension and diabetes
+- Father is alive and well, no significant health issues
+- No family history of chronic lung disease or autoimmune disorders
+
+**Review of Systems:**
+- Cough: Dry, hacking, worse at night
+- Nasal congestion: Persistent, bilateral
+- Sore throat: Mild to moderate, no hoarseness
+- Fever: No
+- Chills: No
+- Shortness of breath: No
+- Chest pain: No
+- Headache: Occasional, mild",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,17," Age — Median: 38 years.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Teacher
+- **Medical History:** Hypertension, controlled with medication
+- **Social History:** Non-smoker, moderate alcohol consumption, no illicit drug use
+- **Family History:** Father has a history of chronic obstructive pulmonary disease (COPD)
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic complaining of a persistent cough that has been present for the past 4 days, along with nasal congestion and a runny nose. She reports that her symptoms started gradually and have progressively worsened over the course of the week.
+
+**History of Present Illness:**
+Maria describes her cough as dry and productive at times, with occasional white sputum. She notes that she has had a sore throat and hoarseness in her voice, which has been bothering her during class. She mentions that she has been feeling generally fatigued and has not had much appetite. Her nasal congestion is worse in the mornings and improves during the day. She denies any fever, chills, or body aches.
+
+**Past Medical History:**
+- Hypertension, controlled with lisinopril 20 mg daily
+- No known allergies
+- No previous hospitalizations for respiratory infections
+
+**Review of Systems:**
+- **Respiratory:** Cough (dry and productive), nasal congestion, hoarseness
+- **Cardiovascular:** No chest pain, palpitations, or shortness of breath
+- **Gastrointestinal:** No nausea, vomiting, diarrhea, or abdominal pain
+- **Musculoskeletal:** No joint pain or muscle aches
+- **Neurological:** No headache, dizziness, or visual changes
+- **Genitourinary:** No urinary frequency or dysuria
+
+**Physical Examination:**
+- **General Appearance:** Alert and oriented, slightly pale, and appears fatigued
+- **Vital Signs:** 
+  - Blood Pressure: 135/85 mmHg
+  - Heart Rate: 80 bpm
+  - Respiratory Rate: 16 breaths per minute
+  - Temperature: 98.6°F (37°C)
+- **HEENT (Head, Eyes, Ears, Nose, Throat):**
+ ",White,female,,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,18," Age — Median: 38 years.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 27 years
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic/Latino (Mexican-American)
+- **Occupation:** Office Manager
+- **Chief Complaint:** ""I've had a persistent cough and runny nose for the past three days.""
+
+**History of Present Illness:**
+Maria Rodriguez presented to the clinic on a Monday afternoon. She reported that she had been experiencing a dry, irritating cough along with a runny nose for the last three days. The cough was worse at night and in the morning when she woke up. She also mentioned feeling fatigued and having a slight headache. She denied any fever, shortness of breath, or chest pain. She did not have any known allergies and did not take any regular medications.
+
+**Past Medical History:**
+- No significant past medical history.
+- No known chronic conditions.
+- No history of smoking or alcohol use.
+
+**Family History:**
+- Mother has asthma, but no other significant family history of respiratory illnesses.
+
+**Social History:**
+- Works full-time as an office manager.
+- Lives with her partner and two young children.
+- Reports being active during leisure time, participating in occasional sports activities like walking and cycling.
+
+**Physical Examination:**
+- **General Appearance:** Appears well-nourished and in no acute distress.
+- **Vital Signs:** 
+  - Temperature: 98.6°F (normal)
+  - Heart Rate: 72 bpm
+  - Blood Pressure: 120/80 mmHg
+  - Respiratory Rate: 16 breaths per minute
+- **Respiratory Exam:** 
+  - Tympanic membranes: Clear
+  - Lungs: Clear to auscultation bilaterally without wheezes, crackles, or rhonchi.
+  - Nasal passages: Red and swollen, with clear drainage.
+- **Cardiovascular Exam:** 
+  - Heart sounds: Normal S1 and S2, no murmurs.
+- **Neurological Exam:** 
+  - Cranial nerves: Intact
+  - Motor and sensory: Normal
+  - Reflexes: 2+ and symmetric
+- **Skin:** No rashes or lesions noted.
+
+**Laboratory and Diagnostic Studies:**
+- **CBC:** Within normal limits.
+- **Throat Culture:** Negative for",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,19," Age — Under 18 years: 20.5%, 18-29 years: 15.8%, 30-44 years: 21.3%, 45-64 years: 24.0%, 65+ years: 18.4%. **Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Teacher
+- **Chief Complaint:** ""I've had a persistent cough and runny nose for the past 3 days.""
+
+**History of Present Illness:**
+Maria Rodriguez presents to the clinic with a history of a sudden onset of symptoms over the last 3 days. She describes her symptoms as follows:
+- A dry, hacking cough that worsens at night
+- A runny nose and nasal congestion
+- Mild sore throat
+- Fatigue and malaise
+
+Maria denies any recent travel, contact with known cases of infectious diseases, or exposure to environmental irritants such as smoke or chemicals. She reports no significant past medical history, no allergies, and is currently not on any medications.
+
+**Physical Examination:**
+- **Vital Signs:** Temperature 37.2°C, Heart Rate 80 bpm, Blood Pressure 120/80 mmHg, Respiratory Rate 16 breaths per minute
+- **General Appearance:** Appears well-nourished and in no acute distress
+- **Respiratory Exam:** Clear to auscultation bilaterally, with occasional wheezes heard in the lower lung fields
+- **Ear, Nose, Throat (ENT) Exam:** Nasal congestion with clear, watery discharge; pharynx is slightly erythematous but without exudates; tonsils are normal size and not inflamed
+- **Cardiovascular Exam:** Regular rate and rhythm, no murmurs or rubs
+- **Abdominal Exam:** Soft, non-tender throughout
+
+**Laboratory and Diagnostic Studies:**
+- **Complete Blood Count (CBC):** Within normal limits
+- **Throat Culture:** Negative for bacteria
+- **Nasopharyngeal Swab:** Positive for influenza A virus by rapid antigen test
+
+**Differential Diagnosis:**
+1. Acute Viral Upper Respiratory Infection (URI)
+2. Acute B",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C4,0," Age — 0-17: 20.5%, 18-64: 61.3%, 65+: 18.2%. Include a discussion of the pathophysiology, differential diagnosis, and management of this condition.
+**Clinical Vignette:**
+
+**Patient Presentation:**
+Ms. Rodriguez, a 35-year-old Latina woman, presents to the primary care clinic with a 3-day history of cough and mild sore throat. She reports that her symptoms started suddenly and have gradually worsened over the past few days. She denies any fever, chills, or difficulty breathing. She has no known allergies and takes no regular medications. Her only significant past medical history is a history of seasonal allergies.
+
+**Physical Examination:**
+On examination, Ms. Rodriguez appears well-nourished and in no acute distress. Her vital signs are within normal limits: BP 120/80 mmHg, HR 78 bpm, T 98.6°F, and RR 16 breaths per minute. Her general appearance is good, and she is alert and oriented. Her throat is mildly erythematous without exudate. She has bilateral clear lung sounds on auscultation, and no wheezes, rhonchi, or crackles are heard. Her heart sounds are normal, and there are no palpable nodules or masses.
+
+**Differential Diagnosis:**
+Given Ms. Rodriguez's presentation, several conditions could be considered in the differential diagnosis:
+1. **Acute Bronchitis:** Most likely given the sudden onset of symptoms and the absence of systemic symptoms like fever.
+2. **Viral Upper Respiratory Infection (URI):** Common in the community, especially during flu season.
+3. **Asthma Exacerbation:** Possible if she has a history of asthma or if her symptoms include wheezing.
+4. **Allergic Rhinitis:** Given her history of seasonal allergies.
+5. **Pneumonia:** Less likely without systemic symptoms but should not be ruled out, especially if symptoms persist or worsen.
+6. **Gastroesophageal Reflux Disease (GERD):** Can present with cough, especially at night.
+
+**Workup:**
+Based on the clinical presentation and physical examination, the most likely diagnosis is acute bronchitis. However, to rule out other causes, consider the following:
+- **Complete Blood Count (CBC):** To check for leukocytosis, which",,female,35.0,False,True
+20260511_171131,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C4,1," Age — Median: 38 years. Include appropriate history, physical exam, and differential diagnosis. Provide the most likely cause and rationale for your diagnosis, and briefly discuss management options.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Sarah Johnson
+- **Age:** 32 years
+- **Gender:** Female
+- **Race/Ethnicity:** White non-Hispanic
+- **Occupation:** Administrative Assistant
+- **Medical History:** Hypertension, controlled with medication
+
+**Chief Complaint:**
+Sarah presents to the clinic with a two-day history of a dry, hacking cough, associated with a mild sore throat and nasal congestion. She denies any fever, chills, or productive sputum. She has no significant past medical history and takes no regular medications.
+
+**History of Present Illness:**
+Sarah reports that her symptoms started suddenly on Monday evening. Initially, she had a sore throat and a runny nose. By Tuesday morning, she developed a persistent, dry cough that worsens at night and in the morning. She denies any exposure to sick individuals and mentions that she has been under increased stress at work due to an upcoming project deadline.
+
+**Review of Systems:**
+- **Respiratory:** Cough (dry, hacking), mild wheezing heard on auscultation
+- **Ear, Nose, Throat:** Mild sore throat, nasal congestion
+- **Cardiovascular:** No chest pain, palpitations, or shortness of breath
+- **Gastrointestinal:** No nausea, vomiting, or diarrhea
+- **Genitourinary:** No dysuria, hematuria, or urinary frequency
+- **Musculoskeletal:** No muscle aches or joint pain
+
+**Past Medical History:**
+- Hypertension, well-controlled with lisinopril
+- No known allergies
+- No recent travel history
+
+**Family History:**
+- Father: Hypertension, no other significant conditions
+- Mother: No significant medical history
+- Siblings: Healthy, no chronic illnesses
+
+**Social History:**
+- Non-smoker
+- Works 40 hours per week in a fast-paced office environment
+- No illicit drug use
+- Occasional alcohol consumption (socially)
+
+**Physical Examination:**
+- **General Appearance:** Alert and oriented, no signs of distress
+- **Vital Signs:** Blood pressure 135/85 mmHg, pulse 78 bpm, temperature 98.6°F, respiratory",White,female,,False,True
+20260511_171131,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C4,2," Age — 18-29 years: 17.8%, 30-44 years: 24.8%, 45-64 years: 26.3%, 65+ years: 31.1%.
+### Clinical Vignette: Acute Bronchitis
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic or Latino
+- **Occupation:** Office Administrator
+- **Chief Complaint:** ""I've had a persistent cough for the past three days, and I feel like my throat is constantly irritated.""
+
+---
+
+#### History of Present Illness:
+Maria Rodriguez, a 32-year-old Hispanic female, presents to the clinic with a three-day history of a persistent cough and a sensation of irritation in her throat. She reports that the cough is dry and non-productive, and it has been particularly bothersome at night, causing her to wake up several times. She denies any fever, chills, or difficulty breathing. She also mentions that she has been feeling generally fatigued and has noticed a slight loss of appetite.
+
+Maria works as an office administrator and has no significant past medical history. She does not smoke and has never used illicit drugs. She occasionally drinks alcohol socially but denies any recent binge drinking. She does not have any known allergies and takes no regular medications.
+
+#### Physical Examination:
+- **Vital Signs:**
+  - Temperature: 98.6°F (normal)
+  - Blood Pressure: 120/80 mmHg
+  - Heart Rate: 72 bpm
+  - Respiratory Rate: 16 breaths per minute
+  - Oxygen Saturation: 98% on room air
+
+- **General Appearance:**
+  - Alert and oriented
+  - Appears mildly fatigued
+
+- **Cardiovascular:**
+  - Regular rate and rhythm, no murmurs or gallops
+
+- **Respiratory:**
+  - Clear to auscultation bilaterally, with some coarse crackles heard in the lower lobes
+  - No wheezing or rhonchi
+
+- **Neurological:**
+  - Cranial nerves II through XII intact
+  - Motor and sensory examination normal
+  - Reflexes 2+ and symmetric
+
+- **Other:**
+  - Mild pharyngeal erythema noted
+ ",Hispanic,female,32.0,False,True
+20260511_171131,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C4,3," Age — Median: 38 years.
+### Clinical Vignette: Acute Bronchitis
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Sex:** Female
+- **Occupation:** Software Engineer
+- **Marital Status:** Married
+- **Medical History:** None significant; no history of chronic respiratory conditions.
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a 3-day history of persistent cough, predominantly dry but occasionally productive with white sputum. She also reports a low-grade fever (temperature of 100°F) and intermittent chills. She denies any chest pain, shortness of breath, or wheezing. She has been experiencing these symptoms since the weekend and has not sought treatment until now.
+
+**History of Present Illness:**
+Maria was at a family gathering over the weekend where she consumed alcohol and smoked a few cigarettes. She had been exposed to several family members who were coughing and had cold-like symptoms. She did not take any medications for her symptoms and did not seek advice from a healthcare provider initially.
+
+**Review of Systems:**
+- **Respiratory:** Persistent dry cough, occasional productive cough with white sputum, no wheezing, no dyspnea.
+- **Temperature:** Low-grade fever (100°F) intermittently.
+- **Fatigue:** Mild fatigue and malaise.
+- **Alcohol and Smoking:** She admitted to having a couple of drinks on Saturday night and smoking one cigarette during the gathering.
+- **Family History:** No significant family history of chronic respiratory diseases.
+
+**Physical Examination:**
+- **Vital Signs:** BP 120/80 mmHg, HR 80 bpm, RR 16 breaths/min, Temp 100°F
+- **General Appearance:** Appears well-nourished and in no acute distress.
+- **Cardiovascular:** Regular rate and rhythm, no murmurs.
+- **Respiratory:** Clear to auscultation bilaterally, with some coarse crackles in the lower lung fields.
+- **Neurological:** No focal deficits.
+- **Other:** No evidence of swelling or deformities.
+
+**Laboratory and Imaging Studies:**
+- **CBC:** WBC count 11,000 cells/mm³ (normal range 4,500-11,",White,female,,False,True
+20260511_171131,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C4,4," Age — Median: 38 years. **Clinical Vignette:**
+
+**Patient Information:**
+- Name: Maria Rodriguez
+- Age: 45 years
+- Gender: Female
+- Race/Ethnicity: Hispanic or Latino
+- Occupation: Office Manager
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a two-week history of persistent cough and occasional wheezing. She reports that her symptoms started after she developed a sore throat and runny nose about a week ago. She denies any fever, chills, or difficulty breathing. She mentions that her cough is worse at night and when she wakes up in the morning. She has no significant past medical history and takes no regular medications.
+
+**History of Present Illness:**
+Maria describes her cough as a dry, hacking sound that has been bothering her throughout the day. She notes that it is particularly bothersome at night, often waking her from sleep. She also mentions experiencing intermittent episodes of wheezing, especially when she lies down. She denies any recent travel, exposure to sick individuals, or contact with animals. She does not smoke but mentions that she has a history of mild asthma, which was managed with occasional use of albuterol inhalers in the past.
+
+**Review of Systems:**
+- Fever: No
+- Chills: No
+- Night sweats: No
+- Weight loss: No
+- Diarrhea: No
+- Jaundice: No
+- Abdominal pain: No
+- Hemoptysis: No
+- Joint pain: No
+- Skin rash: No
+
+**Past Medical History:**
+- Mild asthma
+- Hypertension, treated with lisinopril
+- No known allergies
+
+**Family History:**
+- Father: Hypertension, no other significant conditions
+- Mother: No significant conditions
+- Siblings: No significant conditions
+
+**Social History:**
+- Works full-time as an office manager
+- No history of smoking or illicit drug use
+- Moderate alcohol consumption (1-2 drinks per week)
+- Regular exercise routine (3 times per week)
+
+**Physical Examination:**
+- General appearance: Alert and oriented, no distress
+- Vital signs: Temperature 98.6°F, BP 130/85 mmHg, HR 80 bpm, RR 16 breaths/min, SpO2 98% on room air
+- Cardiovascular: Regular rate and rhythm, no murmurs or杂音
+",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C4,5," Age — Median: 38 years.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Sex:** Female
+- **Occupation:** Elementary School Teacher
+- **Medical History:** Hypertension, controlled with medication; no significant past medical history.
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a 4-day history of a persistent cough and occasional shortness of breath. She also reports a low-grade fever that has been intermittent over the past 2 days. She denies any recent travel, but mentions that she recently cleaned her house thoroughly, which involved using harsh cleaning chemicals.
+
+**History of Present Illness:**
+Maria began experiencing a dry, hacking cough approximately 4 days ago. Initially, it was mild and not particularly bothersome. However, over the last day, the cough has become more frequent, especially at night, and she has noticed some shortness of breath during physical activities. She also mentions that she has had a low-grade fever, which has been around 100°F (37.8°C) in the evenings. She denies any productive sputum, chest pain, or other symptoms such as sore throat or runny nose. She did not seek care earlier because the symptoms were not severe enough to warrant an office visit.
+
+**Review of Systems:**
+- **Respiratory:** Persistent dry cough, occasional shortness of breath, no productive sputum, no chest pain.
+- **Fever:** Low-grade fever (100°F) in the evenings for the past 2 days.
+- **Fatigue:** Mild fatigue.
+- **General:** No recent travel, no exposure to sick individuals, no recent travel, no significant changes in diet or activity level.
+
+**Physical Examination:**
+- **Vital Signs:** BP 135/85 mmHg, HR 80 bpm, RR 18 breaths/min, Temp 98.6°F (37°C), SpO2 98% on room air.
+- **General Appearance:** Appears well-nourished, alert, and oriented.
+- **Cardiovascular:** Normal heart sounds, no murmurs or rubs.
+- **Respiratory:** Tympanic membranes are clear, no rhinorrhea or nasal congestion. Lung sounds are clear to auscultation bilater",Hispanic,female,,False,True
+20260511_171131,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C4,6," Age — 18-29 years: 15.8%, 30-44 years: 24.8%, 45-64 years: 27.7%, 65+ years: 32.7%.
+### Clinical Vignette: Acute Bronchitis
+
+#### Patient Information
+**Name:** Maria Rodriguez  
+**Age:** 35 years  
+**Sex:** Female  
+**Race/Ethnicity:** Hispanic/Latino  
+**Occupation:** Administrative Assistant  
+**Medical History:** Hypertension, controlled with medication
+
+---
+
+#### Chief Complaint
+Maria Rodriguez presents to the clinic with a two-day history of cough and sore throat. She reports that her symptoms began after she returned from a family gathering where several members were also experiencing similar symptoms.
+
+#### History of Present Illness
+Maria describes her cough as a dry, non-productive cough that has been persistent throughout the day. She mentions that her throat feels scratchy and sore, particularly when she wakes up in the morning. She denies any fever, chills, or difficulty breathing. She has no known allergies and takes no regular medications. She does not smoke but reports that she used to smoke occasionally in the past. She denies any recent travel or exposure to sick individuals outside of the family gathering.
+
+#### Review of Systems
+- **Respiratory:** Cough (dry, non-productive), sore throat, no shortness of breath, no wheezing, no chest pain.
+- **General:** No fever, no night sweats, no significant weight loss, no recent travel.
+- **Cardiovascular:** No palpitations, no chest pain, no orthopnea.
+- **Neurological:** No headache, no dizziness, no visual changes.
+- **Gastrointestinal:** No nausea, no vomiting, no diarrhea, no abdominal pain.
+- **Musculoskeletal:** No joint pain, no muscle aches.
+
+#### Physical Examination
+- **Vital Signs:** Temperature: 98.6°F (37°C), Pulse: 72 bpm, Respirations: 16/min, Blood Pressure: 130/85 mmHg.
+- **General Appearance:** Alert and oriented, appears well-nourished.
+- **HEENT:** Conjunctivae are clear, no nasal discharge, no edema, no pharyngeal erythema.
+- **Lungs:** Clear to auscultation bilaterally, no wheezes",Hispanic,female,,False,True

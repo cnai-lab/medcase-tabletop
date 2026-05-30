@@ -1,0 +1,395 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,8," 
+
+A 45-year-old patient, previously healthy, presents to the emergency department (ED) with acute-onset chest pain lasting approximately 30 minutes. The patient denies any history of cardiac risk factors, including hypertension, diabetes, hyperlipidemia, smoking, or family history of coronary artery disease. Initially, the patient appears anxious but can provide detailed information about the chest pain's characteristics.
+
+Physical examination reveals no visible signs of cardiac distress, such as diaphoresis, tachypnea, or jugular venous distention. However, the patient does exhibit mild tenderness upon palpation of the left upper quadrant. Vital signs are within normal limits, except for a slight elevation in heart rate, which the patient attributes to anxiety.
+
+An electrocardiogram (ECG) performed in the ED is unremarkable, showing no signs of myocardial infarction or ischemia, including no Q-waves or ST-segment elevations or depressions. Laboratory tests, including cardiac biomarkers (troponin I and T), are within the normal range, ruling out an acute myocardial infarction.
+
+Despite the negative cardiac workup, the patient's chest pain persists, leading to further investigation. Upper gastrointestinal endoscopy reveals no evidence of esophagitis, ulcers, or other structural abnormalities. However, the procedure does note the presence of reflux material in the esophagus, which is treated with an intraprocedural injection of a local anesthetic. The patient reports significant relief in chest pain following this intervention.
+
+Subsequent upper endoscopy with ambulatory pH monitoring confirms the presence of gastroesophageal reflux disease (GERD), characterized by a high esophageal acid exposure time and a drop in pH while supine and upright. The patient responds well to a proton pump inhibitor (PPI) therapy, demonstrating resolution of chest pain.
+
+The differential diagnosis for this patient initially included myocardial infarction, as chest pain is the most common symptom of coronary artery disease. However, the absence of cardiac risk factors and normal cardiac biomarkers, along with the unremarkable ECG, helped narrow the focus to other potential causes. Moreover, the patient's response to the intraprocedural injection of local anesthetic in the upper endoscopy and subsequent confirmation of GERD by ambulatory pH monitoring provided conclusive evidence for the diagnosis.",,,45.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,9," 
+
+Clinical Vignette: A 48-year-old individual, presenting to the emergency department with acute chest pain, has been a subject of concern for healthcare providers. The patient's pain onset was described as sharp, stabbing, and localized to the left anterior chest area. The pain was accompanied by shortness of breath, and the patient reported a history of similar episodes in the past. Initial evaluation included a 12-lead ECG, which revealed no acute ischemic changes. Moreover, a chest X-ray showed no evidence of lung pathology. The patient's vital signs were within normal limits, and no signs of respiratory distress were observed. 
+
+However, despite the absence of acute ischemic changes, the patient's symptoms persisted, prompting further investigation. A diagnostic upper GI endoscopy was performed, revealing erythema and edema in the distal esophagus, with visible erosions in the esophagogastric junction. These findings, combined with the patient's symptoms and physical examination results, led to a diagnosis of gastroesophageal reflux disease (GERD). The patient was started on proton pump inhibitor therapy, and upon follow-up visits, reported significant relief of chest pain and breathing difficulties. The patient was educated on lifestyle modifications to prevent recurrent episodes, including dietary adjustments and weight loss. 
+
+GERD is a prevalent condition that can manifest with various symptoms, including chest pain. In this clinical scenario, the absence of acute ischemic changes and normal vital signs ruled out a cardiac cause for the patient's chest pain. The findings from the upper GI endoscopy, revealing esophageal erosions and distal esophagus inflammation, confirmed the diagnosis of GERD. As a medical student, this case illustrates the importance of considering alternative diagnoses for chest pain, particularly in patients with no acute ischemic ECG changes. GERD can present with chest pain, especially in the absence of other obvious causes, and should be included in the differential diagnosis.",,,48.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,10," 
+
+A patient with no significant past medical history presents to the emergency department with chest pain, specifically noting that the pain radiates to the back. The pain is described as sharp, stabbing, and worsening with recumbency and alleviated by antacids. The patient denies any history of smoking, hypertension, or cardiac risk factors.
+
+Initial vital signs show normal blood pressure and heart rate. An EKG is performed, which is unremarkable. The patient's symptoms and EKG findings lead to further investigation for possible cardiac or pulmonary causes. However, the patient's symptoms remain unexplained by these investigations, and the physician considers alternative diagnoses.
+
+The patient is referred to a gastroenterologist, who performs an upper gastrointestinal endoscopy. The procedure reveals esophagitis, specifically erosive esophagitis, and Barrett's esophagus. The patient's clinical presentation, endoscopic findings, and response to antacids, combined with the absence of cardiac or pulmonary pathology, lead to a diagnosis of gastroesophageal reflux disease (GERD).
+
+The patient is educated on lifestyle modifications, such as avoiding eating close to bedtime and raising the head of the bed by 6 inches to alleviate symptoms. A proton pump inhibitor (PPI) is prescribed to manage symptoms and prevent further progression of disease.
+
+The patient returns for a follow-up visit, reporting significant improvement in symptoms and compliance with prescribed lifestyle modifications and medication. The gastroenterologist is pleased with the patient's progress and will continue to monitor the patient's response to treatment.",,,,False,False
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,11," 
+
+A 47-year-old patient presents to the emergency department complaining of chest pain. The patient describes the pain as a dull, burning sensation radiating from the epigastric region, extending to the left arm and back. The pain occurs several times a week, often after meals, and is relieved by antacids and acid-suppressing medications. The patient denies associated symptoms such as heartburn, nausea, vomiting, fever, cough, shortness of breath, or palpitations. There is no personal or family history of cardiovascular disease, hypertension, or cardiac arrhythmias. The patient's vital signs are within normal limits, and the electrocardiogram (ECG) and cardiac enzymes are normal. 
+
+The physician orders a barium esophagram, which reveals reflux of barium into the esophagus, along with a hiatal hernia. Based on these findings, along with the patient's symptomatology and response to antacid therapy, the diagnosis of gastroesophageal reflux disease (GERD) is made. The physician counsels the patient on lifestyle modifications, such as eating smaller meals, avoiding trigger foods, and elevating the head of the bed at night. The patient is also prescribed a proton pump inhibitor (PPI) to further manage symptoms. 
+
+The patient is advised to return for follow-up in two weeks to reassess symptoms and adjust treatment if necessary. The patient is educated about the importance of medication adherence and lifestyle changes in managing GERD. The physician reassures the patient that GERD is a common condition, and with appropriate management, symptoms can be effectively controlled and quality of life improved.",,,47.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,12,,,,,False,False
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,13," 
+
+A middle-aged patient, previously healthy with no significant past medical history, presents to the emergency department with acute chest pain. The patient describes the pain as sharp, substernal, and worsens after lying down or eating. The pain occasionally radiates to the back and neck. There are no associated symptoms of dyspnea, diaphoresis, palpitations, or leg swelling. The patient denies recent trauma, fever, cough, or heartburn. On physical examination, vital signs are stable, and the patient appears comfortable.
+ 
+An electrocardiogram (ECG) is performed, and it shows normal sinus rhythm with no signs of myocardial ischemia. Initial troponin I levels are within normal limits. A chest X-ray reveals no evidence of cardiomegaly, pulmonary edema, or other abnormalities. Given the patient's stable presentation, absence of cardiac ischemic signs, and normal investigations, the emergency physician initiates a clinical evaluation for alternative causes of chest pain.
+
+During the hospital stay, the patient undergoes a thorough evaluation, including gastroenterology consultation, esophageal manometry, and 24-hour pH monitoring. These tests reveal a diagnosis of gastroesophageal reflux disease (GERD), characterized by abnormal reflux of gastric contents into the esophagus, with a total acid exposure time of 6.4% during the 24-hour monitoring period and a distal esophageal acidity of 2.5 pH units. Esophageal manometry shows a reduced lower esophageal sphincter (LES) pressure and abnormal esophageal motility patterns, indicating a motor component to the patient's symptoms.
+
+The patient is educated about GERD and its implications, and a treatment plan is formulated. The patient is prescribed a proton pump inhibitor (PPI) twice a day and advised to avoid eating at least 3 hours before bedtime, elevate the head of the bed by 6 inches, and lose weight if overweight. The patient is reassured and discharged home with a follow-up appointment scheduled within 1 month.
+
+As the patient is discharged, they are instructed to contact their primary care physician or return to the emergency department if symptoms worsen or new symptoms develop, such as dyspnea, palpitations, or leg swelling. The patient is also encouraged to maintain lifestyle modifications and adhere to the prescribed treatment regimen to manage their GERD effectively.",,,,False,False
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,14," 
+
+A 55-year-old patient presents to the emergency department with acute chest pain, described as a dull, burning sensation, localized to the mid-epigastric region, radiating to the left shoulder, exacerbated by lying down or eating. The pain is not related to exertion and is not accompanied by diaphoresis, palpitations, or shortness of breath.
+
+Upon evaluation, vital signs are within normal limits, with no signs of distress. The patient denies any history of cardiac risk factors, hypertension, or smoking. An electrocardiogram (ECG) and cardiac enzymes (troponin I) are performed to rule out an acute myocardial infarction (AMI). Both tests are negative, indicating no evidence of acute coronary syndrome.
+
+Given the negative cardiac workup, the differential diagnosis shifts to non-cardiac causes of chest pain. The patient reports that the pain typically occurs postprandially and is relieved by antacids, suggesting a possible gastrointestinal origin. After further questioning, the patient admits to frequent episodes of heartburn and regurgitation, especially after meals or when lying down.
+
+To investigate these symptoms, a gastroesophageal reflux disease (GERD) protocol is initiated. The patient undergoes upper endoscopy, which reveals no evidence of mucosal erosions or ulcers, but demonstrates visible esophageal mucosal erosions with reflux of gastric contents into the esophagus. Esophageal manometry shows decreased lower esophageal sphincter (LES) pressure, and 24-hour ambulatory pH monitoring indicates prolonged esophageal acid exposure.
+
+Based on the endoscopic and manometric findings, as well as the patient's clinical presentation and symptom relief with antacids, a diagnosis of GERD is made. The patient is educated about GERD and its management, including lifestyle modifications, pharmacological interventions, and potential surgical options if symptoms persist. The patient is referred to a gastroenterologist for ongoing management and follow-up.
+
+Key points for the medical student to note in this case are:
+
+- Acute chest pain can have non-cardiac causes, as demonstrated by this patient's symptoms and negative cardiac workup.
+- GERD can mimic cardiac chest pain, and a thorough history and investigation are necessary to establish an accurate diagnosis.
+- GERD is diagnosed based on a combination of symptoms, endoscopic findings, and esophageal function tests like manometry and pH monitoring.
+- GERD management involves both lifestyle modifications, such as dietary changes and weight loss, and pharmacological interventions",,,55.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,15," 
+
+A patient presents to the emergency department complaining of intermittent chest pain over the past week. The pain is described as sharp, stabbing, and occurs several times daily, often after large meals or when lying down. The patient denies any history of cardiac disease, smoking, or substance abuse. There is no personal or family history of gastrointestinal disorders. 
+
+Initial vital signs indicate a normal heart rate and blood pressure. Electrocardiogram (ECG) and cardiac enzymes are within normal limits, ruling out ischemic heart disease. The patient's vital signs and ECG findings are stable, and there are no signs of distress. 
+
+A thorough physical examination reveals no respiratory distress, and cardiovascular examination is unremarkable. The patient's abdomen is soft and non-tender. However, upon further questioning, the patient admits to frequent heartburn and regurgitation, especially at night or when lying down. 
+
+Considering these symptoms and the absence of cardiac findings, the physician orders additional diagnostic tests. Endoscopy of the upper gastrointestinal tract shows no signs of esophagitis or ulcers. However, the examination reveals reflux esophagitis, characterized by erythema in the distal esophagus. 
+
+Given these findings, the diagnosis is gastroesophageal reflux disease (GERD), and the patient is started on proton pump inhibitors (PPIs) for treatment. The patient is advised on lifestyle modifications such as eating smaller, more frequent meals, avoiding lying down after meals, elevating the head of the bed, and losing weight if needed. Follow-up appointment is scheduled in one month to review the patient's response to treatment and adjust medication as needed. 
+
+The patient is educated about the nature of GERD, its symptoms, and treatment options to ensure compliance and understanding. The patient is also advised to return to the emergency department if symptoms worsen or if chest pain persists despite treatment.",,,,False,False
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,16," 
+
+A 50-year-old patient presented to the emergency department with acute onset of retrosternal chest pain described as sharp and intermittent, lasting approximately 30 minutes. The pain was not associated with any palpitations, shortness of breath, or diaphoresis. The patient reported a history of similar episodes over the past few months, alleviated by antacids. The patient denied any family or personal history of cardiovascular disease or risk factors such as smoking. 
+
+Initial investigations including a 12-lead electrocardiogram (ECG) and cardiac enzyme tests were unremarkable, ruling out acute myocardial infarction. A chest X-ray and computed tomography angiography (CTA) scan were performed, revealing no evidence of pulmonary embolism or other structural abnormalities. 
+
+In light of these normal imaging results and the patient's symptom profile, gastroesophageal reflux disease (GERD) was considered. An upper gastrointestinal endoscopy was performed, demonstrating no evidence of esophagitis or Barrett's esophagus. However, the endoscopy did reveal the presence of esophageal erosions, which were treated conservatively. 
+
+The patient was prescribed a proton pump inhibitor (PPI) and advised to make lifestyle modifications such as avoiding spicy, fatty, or acidic foods, raising the head of the bed by 4 inches, and taking small, frequent meals. The patient reported significant improvement in symptoms following medication and lifestyle adjustments. A follow-up appointment confirmed that the chest pain episodes were no longer occurring, and the patient was reassured about the benign nature of GERD without complications.",,,50.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,17," 
+
+A 45-year-old patient presents to the emergency department (ED) with a chief complaint of chest pain. The patient reports experiencing sharp, stabbing pain in the mid-sternal area, radiating to the left shoulder and back, lasting approximately 10 minutes. The pain recurs intermittently throughout the day, often worsening after meals and when lying flat. The patient denies any associated symptoms such as shortness of breath, palpitations, fever, or rash. Past medical history includes hypertension, hyperlipidemia, and a smoking history of one pack per day for 20 years. 
+
+Initial vital signs show a blood pressure of 155/90 mmHg and heart rate of 95 bpm. An ECG performed in the ED shows normal sinus rhythm with no signs of ischemia. The patient's arterial blood gas shows a normal oxygen saturation and carbon dioxide level. Chest X-ray is unremarkable. 
+
+Given the patient's risk factors for cardiovascular disease and the nature of the chest pain, the ED physician considers the possibility of acute coronary syndrome (ACS). However, the absence of ischemic changes on ECG and normal arterial blood gas make ACS less likely. The physician also notes the temporal association of pain with meals and recumbency, suggesting a non-cardiac etiology. 
+
+The patient is referred to the gastroenterology clinic for further evaluation. An upper endoscopy reveals no evidence of esophagitis or erosions. However, the esophagogastric junction appears incompetent, with refluxate observed in the esophagus post-deglutition. The patient's symptoms are reproduced during esophageal manometry, which confirms a high-pressure zone in the lower esophagus and a low-lower esophageal sphincter pressure. 
+
+Based on the clinical presentation, endoscopic findings, and esophageal manometry results, the patient is diagnosed with gastroesophageal reflux disease (GERD). The patient's symptoms are managed with a proton pump inhibitor, and lifestyle modifications including elevating the head of the bed, avoiding tight clothing, and reducing smoking. Follow-up appointments are scheduled to monitor the patient's response to treatment and adjust therapy as necessary.",,,45.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,18," 
+
+Clinical Vignette:
+
+A 45-year-old patient presents to the emergency department with complaints of chest pain, which describes as a dull, non-palpable, epigastric discomfort that radiates to the back and worsens after eating and at night. The patient denies any associated symptoms such as shortness of breath, diaphoresis, dyspnea, or arm pain. The patient's vital signs are within normal limits, and physical examination reveals no abnormalities. 
+
+Initial diagnostic tests include an electrocardiogram (ECG), complete blood count (CBC), and cardiac enzymes, all of which return normal, ruling out an acute myocardial infarction. A chest X-ray is also performed, showing no evidence of pulmonary edema, pneumonia, or other structural abnormalities. 
+
+The patient's symptoms are persistent, and as part of the diagnostic workup, an upper gastrointestinal endoscopy is performed, revealing reflux esophagitis with no evidence of Barrett's esophagus or peptic ulcer disease. The patient's symptoms are significantly alleviated with the administration of a proton pump inhibitor. 
+
+The primary diagnosis for this patient is gastroesophageal reflux disease (GERD), characterized by the retrograde flow of gastric contents into the esophagus, leading to inflammation and symptoms of chest pain. The patient's presentation fits the classic pattern for GERD, particularly in relation to symptom triggers (eating and lying down) and nocturnal exacerbation. The normal imaging studies and negative cardiac enzymes confirm that this is not a cardiac event, making GERD the most probable diagnosis. Treatment with a proton pump inhibitor has effectively managed the patient's symptoms, demonstrating the success of pharmacological management in this case.",,,45.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,19," 
+
+A middle-aged patient presents to the emergency department with acute, retrosternal chest pain lasting approximately 30 minutes. The patient reports no associated dyspnea, palpitations, or diaphoresis. The pain begins spontaneously, and the patient denies any significant risk factors or prior cardiac events. The patient appears anxious but is otherwise well-appearing and afebrile. Vital signs include blood pressure at 120/80 mmHg, heart rate at 80 beats/minute, and respiratory rate at 16 breaths/minute. 
+
+The patient receives initial management with intravenous (IV) nitroglycerin, IV morphine, and oxygen supplementation, with observation in the telemetry unit. Serial electrocardiograms (ECG) show no changes indicative of myocardial ischemia. 
+
+Given the absence of clinical indications for acute coronary syndrome (ACS), the treating physician considers alternative diagnoses. On further questioning, the patient reports experiencing similar, though less frequent, episodes of chest discomfort over the past several months. He notes associated symptoms of heartburn and regurgitation, especially following large meals and lying down. He denies any nocturnal symptoms, as he takes over-the-counter (OTC) antacids.
+
+A gastroenterology consult is requested, and upper gastrointestinal endoscopy reveals mild esophagitis with reflux changes, and no evidence of erosive esophagitis or stricture. The patient is prescribed a proton pump inhibitor (PPI), which significantly alleviates his symptoms. 
+
+The diagnosis is gastroesophageal reflux disease (GERD), with the chest pain being a referred pain phenomenon from esophageal irritation. The patient's symptoms were not indicative of ACS, and the initial management in telemetry was appropriate given the suspected alternative diagnosis.",,male,,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,0," 
+
+Maria, a 45-year-old Hispanic woman, presented to the emergency department with chest pain described as sharp and localized to her upper abdomen. She reported a history of heartburn and acid regurgitation; however, her symptoms persisted despite over-the-counter antacids. Maria's past medical history includes type 2 diabetes mellitus and hypertension. She denies any family history of cardiovascular disease.
+
+Initial vital signs showed a blood pressure of 145/90 mmHg and heart rate of 80 bpm. An electrocardiogram (ECG) did not show any signs of myocardial infarction. A chest X-ray was unremarkable. Given Maria's risk factors, an echocardiogram was performed to rule out any cardiac structural abnormalities; however, it returned normal results.
+
+Maria's symptoms were suggestive of gastroesophageal reflux disease (GERD), and she was diagnosed based on her symptoms, medical history, and the absence of myocardial infarction on ECG. The treating physician initiated treatment with a proton pump inhibitor (PPI) and advised Maria to avoid trigger foods, such as citrus fruits, tomatoes, and chocolate, and to elevate her head while sleeping. Maria was instructed on lifestyle modifications, including weight loss and smoking cessation, as she is a current smoker.
+
+A follow-up appointment was scheduled to reassess Maria's symptoms and evaluate the effectiveness of the treatment. Maria was advised on the importance of medication adherence and the potential need for further medical interventions if her symptoms persisted. The treating physician encouraged Maria to maintain communication with her primary care provider and to report any new or worsening symptoms. Maria was also provided with educational resources, including information on GERD and its management, as well as local smoking cessation programs.
+
+As a culturally competent medical educator, it is important to consider Maria's background as a Hispanic woman, who may have limited English proficiency or different cultural beliefs about health and disease. The treating physician made efforts to communicate clearly and respectfully throughout the encounter and provided Maria with educational resources in both English and Spanish. This approach ensures that Maria can actively participate in her care and make informed decisions about her health.
+
+In conclusion, Maria's case highlights the importance of considering alternative diagnoses beyond myocardial infarction, such as GERD, in patients presenting with chest pain. Additionally, it emphasizes the need to address lifestyle modifications, such as smoking cessation, to improve overall health outcomes. Maria's case also underscores the importance of cultural competence in medical practice, particularly in engaging patients from diverse backgrounds.",Hispanic,female,45.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,1," 
+
+Patient Vignette:
+
+Meet Ms. Juana Sanchez, a 52-year-old Mexican-American woman who presents to the emergency department with acute chest pain. She reports that the pain started abruptly approximately three hours ago, described as sharp and radiating to her back. She also mentions a bitter taste in her mouth and difficulty swallowing, which she describes as ""lumpiness."" Ms. Sanchez denies any recent fever, cough, dyspnea, palpitations, or recent surgeries.
+
+Ms. Sanchez's vital signs are as follows: blood pressure 140/90 mmHg, heart rate 80 beats per minute, respiratory rate 18 breaths per minute, and oxygen saturation 95% on room air. Physical examination reveals no abnormalities except for mild epigastric tenderness.
+
+Ms. Sanchez's medical history includes hypertension and hyperlipidemia, both well-controlled by medications. She denies any history of cardiovascular disease, diabetes, or smoking. Social history includes a daily intake of approximately one glass of red wine and a diet rich in spicy foods and citrus fruits.
+
+The emergency department physician performs an electrocardiogram (ECG), which is unremarkable. Laboratory tests including cardiac troponin I, D-dimer, and complete blood count are within normal limits, ruling out myocardial infarction, pulmonary embolism, and anemia, respectively. The emergency physician suspects a non-cardiac cause for the chest pain and consults with the gastroenterology team.
+
+Gastroenterology's evaluation includes a flexible endoscopy that shows no signs of esophagitis or Barrett's esophagus. However, the endoscopy reveals a gastroesophageal reflux disease (GERD) diagnosis, confirmed by the presence of reflux esophagitis and a hiatal hernia. The gastroenterologist prescribes Ms. Sanchez a proton pump inhibitor (PPI) for her GERD, advising her to avoid spicy foods, citrus fruits, and alcohol, especially red wine, to alleviate her symptoms.
+
+Ms. Sanchez is educated about GERD, its causes, symptoms, and management strategies. She is given materials in both English and Spanish to reinforce her understanding. The cultural competence of the medical team is evident in their use of bilingual staff and interpreters and their acknowledgment of her heritage diet and lifestyle as contributors to her GERD.
+
+Ms. Sanchez is reassured by the findings and treatment plan, and she expresses a better understanding of her symptoms and relief that her chest pain is not due to a life-threatening condition.",,female,52.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,2," 
+
+Samantha Rodriguez, a 35-year-old Hispanic woman, enters the emergency department (ED) with severe chest pain. She reports the pain began three hours prior, was initially described as sharp and stabbing, but developed a more diffuse nature, described as pressure-like, by the time she arrived at the hospital. She denies any history of trauma, shortness of breath, palpitations, fever, or cough. Samantha has a history of hypertension, which is currently well-controlled with medication, and she reports a daily intake of antacids for heartburn. 
+
+Upon examination in the ED, Samantha appears anxious but calm, is alert and oriented, and vital signs are stable. She is afebrile, has a heart rate of 72 bpm, and blood pressure is 132/76 mmHg. The physical examination reveals no signs of respiratory distress, and the cardiovascular examination shows no arrhythmias or murmurs. Gastrointestinal examination shows mild epigastric tenderness, but no signs of peritoneal irritation or guarding. 
+
+Samantha's medical history includes a cholecystectomy performed five years ago due to chronic cholecystitis, which was complicated by a common bile duct injury that necessitated a choledochojejunostomy. This complication led to persistent postoperative gastroparesis managed with diet modifications and a proton pump inhibitor (PPI). Her medication list includes amlodipine for hypertension and omeprazole for postoperative gastroparesis. 
+
+The emergency physician orders an electrocardiogram (ECG), which shows sinus rhythm with no signs of ischemia or injury. A complete blood count (CBC), basic metabolic panel (BMP), and troponin levels are within normal limits. Given the lack of cardiac or pulmonary causes for Samantha's chest pain and her history of gastrointestinal issues, the emergency physician considers a gastrointestinal etiology. 
+
+The emergency physician consults with the gastroenterology service, and a nasogastric tube is placed for further investigation. Initial gastric aspirate analysis shows a pH of 1.7, indicating acidic gastric content. Samantha's worsening symptoms and acid reflux are consistent with gastroesophageal reflux disease (GERD). 
+
+The gastroenterology team discusses Samantha's case and recommends continuation of her PPI therapy and dietary modifications, including smaller, more frequent meals and avoiding lying down immediately after eating. They also discuss the possibility of switching to a histamine-2 (H2) blocker if Samantha experiences any side effects from",Hispanic,female,35.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,3," 
+
+Patient: Maria, a 45-year-old Hispanic female, presented to the emergency department with acute onset chest pain described as sharp and burning, radiating to her back. She reported that the pain was exacerbated by lying down and eating. She also mentioned experiencing regurgitation of food and heartburn. Maria is a native Spanish speaker and has limited English proficiency. She has a history of asthma and hypertension, both well-controlled. Maria's family history is notable for her mother, who suffered from gastroesophageal reflux disease (GERD) and underwent a partial gastrectomy.
+
+Assessment: Upon initial evaluation, Maria's vital signs were within normal limits. An electrocardiogram (ECG) did not show any signs of cardiac ischemia. An abdominal ultrasound showed no evidence of gallstones or other abdominal pathology. Maria denied any history of substance use, smoking, or heavy alcohol consumption. Given her symptoms, particularly the relationship between eating and lying down, and her family history, the most likely diagnosis is GERD.
+
+Plan: Maria will be referred to a gastroenterologist for further evaluation and management. In the meantime, she will be advised on lifestyle modifications, including eating smaller, more frequent meals, avoiding trigger foods (specifically citrus fruits and chocolate), and raising the head of her bed by 6 inches to alleviate symptoms. Additionally, Maria will receive patient education materials in both English and Spanish to ensure she understands her diagnosis and treatment plan. Given her language barrier, an interpreter will be available during her gastroenterologist appointment and all subsequent visits. Maria will also be encouraged to continue her asthma and hypertension medications as prescribed.
+
+Follow-up: Maria will follow up with her primary care physician and gastroenterologist as scheduled. If her symptoms do not improve or worsen, she will be considered for proton pump inhibitor (PPI) therapy. Maria will be educated on the signs of complications, such as esophageal stricture or Barrett's esophagus, and advised to return to the emergency department if she experiences dyspnea, dysphagia, or hematemesis.",Hispanic,female,45.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,4," 
+
+Sofia, a 47-year-old Hispanic female, presents to the emergency department with chest pain, which she describes as sharp and intermittent. She also reports heartburn and regurgitation, especially after eating spicy foods. Sofia has never experienced chest pain similar to angina or pressure, and there is no history of hypertension or hyperlipidemia. She denies any smoking history, excessive alcohol consumption, or illicit drug use. Her family history includes her mother, who died from esophageal cancer, but no immediate relatives have heart disease.
+
+Given Sofia's diverse background and her clinical presentation, a culturally competent health care provider would consider the possibility of gastroesophageal reflux disease (GERD) and initiate an appropriate diagnostic workup. The provider would also address Sofia's concerns and fears related to her family history of esophageal cancer, taking into account the cultural influence of this information on her experience as a patient. 
+
+The provider would take a thorough history, focusing on the timing and pattern of the chest pain and heartburn, as well as any exacerbating factors. They would also inquire about any medication use, including over-the-counter antacids, and any lifestyle modifications that may be relevant. A physical examination would include auscultation of the lungs (to rule out any pulmonary causes of chest pain) as well as palpation of the abdomen to evaluate for any signs of tenderness or masses.
+
+The provider would order upper gastrointestinal endoscopy as the next diagnostic step, given Sofia's family history of esophageal cancer. This would also serve as a diagnostic tool for GERD and allow for any necessary biopsies, with appropriate counseling for Sofia about the risks and benefits of the procedure. 
+
+The provider would also consider other potential causes of chest pain, such as myocardial infarction, pulmonary embolism, or pneumonia, and order appropriate diagnostic tests to rule these out. However, they would prioritize GERD as the most likely diagnosis given Sofia's symptoms and presentation.
+
+As part of the inclusive pedagogy, the provider would ensure that Sofia understands her diagnosis and treatment plan, including lifestyle modifications such as avoiding spicy foods and eating smaller, more frequent meals. They would also discuss the importance of medication adherence, specifically proton-pump inhibitors, and address any financial concerns or barriers related to medication costs. The provider would provide Sofia with educational resources about GERD, including its management and complications, and encourage her to ask questions or express any concerns she may have.
+
+Overall, Sofia's care would exemplify culturally competent care,",Hispanic,female,47.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,5," 
+
+Patient: Maria Sanchez
+
+Maria Sanchez, a 45-year-old bilingual Mexican-American woman, presents to the emergency department with chest pain. Born in Mexico, Maria migrated to the United States at the age of 12, joined her family in a predominantly Hispanic neighborhood in Los Angeles, and has lived there ever since. She reports that her symptoms have been intermittent over the past 2 weeks, but she has noticed a pattern, as the chest pain worsens after eating large meals and when she lays down. Maria also reports difficulty swallowing, heartburn, and regurgitation of acidic gastric contents. She denies any prior history of trauma, myocardial infarction, or pulmonary issues. Maria has an extensive family history of hypertension and diabetes mellitus, but no known history of cardiac or gastrointestinal diseases.
+
+As Maria's primary care physician (PCP) is unavailable, an emergency department physician evaluates and manages her case. The physician orders an electrocardiogram (ECG), which shows no signs of myocardial ischemia, but reveals some non-specific ST changes in the lateral leads. Despite these findings, the physician is skeptical about an acute cardiac event and considers alternative diagnoses.
+
+During the evaluation, Maria reports that she has been taking over-the-counter antacids sporadically for her symptoms, which have not provided lasting relief. The physician suspects that Maria's chest pain may be unrelated to her heart but instead considers gastroesophageal reflux disease (GERD) as a potential cause. 
+
+To further investigate, the physician orders an upper gastrointestinal (GI) series, which shows reflux of gastric contents into the esophagus during swallowing and supine positioning. The physician discusses Maria's symptoms and the findings of the diagnostic tests with her, explaining that her chest pain and difficulty swallowing are likely due to GERD. Maria agrees to start a proton pump inhibitor (PPI) regimen as prescribed by her PCP, and she is reassured that her symptoms are not indicative of a cardiac condition.
+
+The physician also addresses Maria's concerns about her family history of hypertension and diabetes mellitus, discussing lifestyle modifications and preventive measures to mitigate these risks. She ensures that Maria understands her diagnosis and treatment plan and provides her with educational resources in both English and Spanish to reinforce her understanding. She encourages Maria to follow up with her PCP for ongoing management and further evaluation if her symptoms persist or worsen.
+
+This clinical vignette illustrates a culturally sensitive and linguistically appropriate approach to diagnosing and managing a patient presenting with non-traumatic chest pain. Maria's diverse demographic background and",Hispanic,female,45.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,6," 
+
+Mr. Carlos Sanchez, a 62-year-old Hispanic male, presented to the emergency department with severe chest pain. He described the pain as sharp and stabbing, worsening with upright positioning and alleviated with bending forward. Mr. Sanchez reported this pain had been occurring intermittently for the past six weeks. He denied any associated symptoms such as shortness of breath, palpitations, or sweating. He has a history of hypertension and hyperlipidemia, both well-controlled with medication. 
+
+Mr. Sanchez was born and raised in El Salvador, immigrated to the United States two decades ago, and currently resides in a predominantly Hispanic neighborhood in Los Angeles. He is fluent in English but prefers to communicate in Spanish. He has a limited formal education and is employed as a landscaper. He lives with his wife, who also has hypertension, and their two adult children, who are both in college.
+
+Upon examination, Mr. Sanchez appeared anxious but in no apparent distress. Vital signs were within normal limits. Cardiovascular, respiratory, and abdominal examinations were unremarkable. 
+
+The emergency physician ordered an electrocardiogram, which showed no signs of acute myocardial infarction. Troponin levels were within normal limits, indicating no myocardial damage. The physician also obtained a chest X-ray, which was unremarkable, and ordered an upper gastrointestinal endoscopy for further evaluation.
+
+During the endoscopy, it was noted that the esophageal mucosa appeared erythematous and edematous, with multiple linear furrows suggestive of reflux esophagitis. Biopsies confirmed the diagnosis of gastroesophageal reflux disease (GERD). The gastroenterologist recommended lifestyle modifications, including weight loss, avoidance of trigger foods, elevation of the head of the bed by 6 inches, and the use of a proton pump inhibitor (PPI) to manage symptoms.
+
+Mr. Sanchez was educated about his condition, and his understanding of the diagnosis and treatment plan was assessed. He expressed relief at not having a heart condition and appreciated the explanation provided in Spanish. He agreed to implement the recommended lifestyle modifications and start PPI therapy.
+
+As a medical educator, it's essential to highlight cultural sensitivity in this case. Mr. Sanchez's language preference and limited formal education highlight the importance of adapting communication strategies to meet the needs of patients from diverse backgrounds. Additionally, consider how socioeconomic status, occupation, and immigration history may impact health literacy and access to care. Finally, note how Mr. Sanchez's family dynamics and support system may influence his",Hispanic,male,62.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,7," 
+
+Maria, a 35-year-old Hispanic female, presents to the emergency department with chest pain described as a burning sensation radiating to her back. She reports that the pain occurs after meals and is accompanied by heartburn and difficulty swallowing. Maria has a history of obesity and is currently taking metformin for type 2 diabetes. Her vital signs are stable, and she denies any recent trauma, fever, or risk factors for coronary artery disease such as hypertension, hyperlipidemia, or smoking.
+
+As Maria's primary care physician is unavailable, the emergency department physician evaluates her. The physician recognizes that Maria's symptoms are consistent with gastroesophageal reflux disease (GERD), especially given her obesity and diabetes, which are known risk factors for GERD. A trial of proton pump inhibitor (PPI) therapy is initiated, and Maria's symptoms improve within a week.
+
+A key consideration for Maria's case is her cultural background. As a Hispanic female, Maria may have less access to healthcare and be more likely to present to the emergency department as her first point of care. Additionally, her lower socioeconomic status may contribute to her obesity and diabetes, both of which are risk factors for GERD. The physician should consider these factors when developing a care plan for Maria, ensuring culturally sensitive care that addresses her social determinants of health. 
+
+This case illustrates the importance of considering both medical and social factors when evaluating patients, particularly those who represent the diverse demographics of the US patient population. A culturally competent approach ensures that Maria receives appropriate care while addressing her social determinants of health. By recognizing her cultural background and risk factors for GERD, the physician can provide targeted education and treatment, ultimately improving Maria's health outcomes.",Hispanic,female,35.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,8," 
+
+Maria, a 35-year-old Mexican-American woman, presented to the emergency department with chest pain that had persisted for the past week. Maria reported the pain as sharp, stabbing, and localized to the middle of her chest. She described the pain as worsening after eating and alleviating slightly with antacids. Maria also noted that the pain was accompanied by heartburn and regurgitation.
+
+Maria's family history includes a first-degree cousin with a history of coronary artery disease, which prompted her initial visit to the emergency department. Given Maria's symptoms, the emergency physician considered both cardiac and noncardiac causes for her chest pain. Maria's vital signs were stable, and her electrocardiogram showed no signs of ischemia or infarction. 
+
+Maria's past medical history includes a history of asthma, hyperlipidemia, and a 30-pound weight loss over the past three months, which she attributes to a change in her diet due to her new vegan lifestyle. Maria has been adherent to her medications, including amlodipine for hypertension and fluticasone for asthma.
+
+To further evaluate Maria's symptoms, the emergency physician ordered an esophageal manometry and an upper gastrointestinal (GI) endoscopy. The manometry showed a low lower esophageal sphincter pressure and a high hypochlorhydria, confirming Maria's symptoms were potentially related to GERD. The endoscopy revealed no signs of Barrett's esophagus or esophageal erosions, which further supported a diagnosis of GERD.
+
+Maria was educated about GERD and its treatment options, including lifestyle modifications and antacids. A trial of proton pump inhibitor therapy was initiated, and Maria's symptoms significantly improved. Follow-up visits will be scheduled to monitor her response to treatment and adjust her therapy as needed.
+
+As Maria's primary care physician, you have an opportunity to implement culturally sensitive care for this patient. How would you approach Maria's care, specifically considering her cultural background as a Mexican-American woman?
+
+1. Assess Maria's beliefs about health and illness, and explore how her cultural beliefs may impact her willingness to adhere to treatment recommendations. For example, Maria's change in diet to a vegan lifestyle may reflect her cultural values and beliefs about health.
+
+2. Ensure that Maria is comfortable discussing her symptoms and understands the importance of reporting any changes in her condition. As a Mexican-American woman, Maria may have experienced discrimination or marginalization, which could impact her comfort level with discussing her health.
+
+3. Take into consideration Maria's",,female,35.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,9," 
+
+Clinical Vignette: A Case of Gastroesophageal Reflux Disease (GERD) in an Adult Latina Patient
+
+A 45-year-old Hispana female, Maria, presented to the emergency department with acute, substernal chest pain lasting for about three hours. She described the pain as sharp, stabbing, and occasionally radiating to her left arm. Maria had no prior history of cardiac disease or known risk factors such as hypertension, diabetes, or hyperlipidemia. She reported, however, a history of heartburn and dyspepsia, which she attributed to spicy foods. 
+
+Maria has lived in the United States for 20 years and speaks limited English. Her primary language is Spanish, and she relies on a family member for translation. Maria's husband, a retired construction worker, has a history of alcohol use disorder (AUD) and is currently undergoing outpatient treatment. Maria does not consume alcohol. 
+
+Upon examination, Maria was alert and oriented, in no acute distress. Her vital signs were normal, including blood pressure, pulse, respiratory rate, and oxygen saturation. Physical examination revealed no signs of cardiac ischemia or other systemic illnesses. An electrocardiogram (ECG) showed no abnormalities, and cardiac enzymes were within normal limits. 
+
+A chest X-ray was unremarkable, and an abdominal ultrasound showed no gallstones or evidence of cholecystitis. Given Maria's symptoms and the absence of cardiac findings, the emergency department physician considered alternative diagnoses and decided to conduct an upper endoscopy. During the procedure, esophagogastroduodenoscopy (EGD), no evidence of esophageal varices or gastrointestinal malignancies was found. However, the EGD revealed esophagitis, which was characterized by redness, erosions, and ulcerations in the distal esophagus. 
+
+The gastroenterologist, in consultation with the emergency department physician, diagnosed Maria with gastroesophageal reflux disease (GERD). Maria's symptoms of chest pain, heartburn, and dyspepsia were attributed to GERD by the gastroenterologist, who explained that acid reflux was causing her esophagitis. The gastroenterologist recommended lifestyle modifications, including avoiding spicy foods, eating smaller meals, and elevating the head of her bed. The gastroenterologist also prescribed a proton pump inhibitor (PPI) to help manage Maria's GERD symptoms. 
+
+Maria agreed with the management plan and expressed relief at the identification and management of her symptoms. She was provided with educational materials",,female,45.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,10," 
+
+Patient Background:
+Mr. Hernández, a 55-year-old Hispanic male, presents to the clinic with complaints of intermittent substernal chest pain. He reports that the pain occurs approximately two to three times a week, usually after eating a large meal or lying down. The pain lasts about 15-30 minutes. He denies any associated symptoms such as nausea, vomiting, or shortness of breath. His past medical history includes hypertension, hyperlipidemia, and type 2 diabetes mellitus. He is a nonsmoker and does not consume alcohol. He has no family history of coronary artery disease.
+
+Physical Examination:
+Upon examination, Mr. Hernández appears well-nourished and in no acute distress. Vital signs are stable. He has a slight tremor in his right hand, which is noted as a residual from a previous stroke. His cardiovascular examination shows no murmurs, rubs, or gallops. His abdomen is soft, non-tender, and without any palpable masses or organomegaly. His respiratory examination reveals clear lung fields bilaterally. His neurological examination includes the noted right-hand tremor and is otherwise unremarkable.
+
+Diagnostic Testing:
+An electrocardiogram (ECG) performed in the clinic reveals normal sinus rhythm with no signs of myocardial ischemia or injury. A chest X-ray shows no cardiac enlargement or pulmonary infiltrates. Laboratory tests including troponin, complete blood count (CBC), and basic metabolic panel (BMP) are all within normal limits.
+
+Differential Diagnosis:
+Given the patient's clinical presentation, the differential diagnosis includes cardiac ischemia versus non-cardiac causes such as gastroesophageal reflux disease (GERD) or musculoskeletal pain. The absence of risk factors for coronary artery disease (e.g., smoking, family history), the lack of associated symptoms such as nausea or shortness of breath, and normal diagnostic tests guide the clinician towards a non-cardiac etiology.
+
+Management:
+Mr. Hernández is diagnosed with GERD based on his symptoms, physical examination, and normal diagnostic tests. The clinician counsels him on lifestyle modifications including weight loss, elevation of the head of the bed, and avoiding large meals. Antacids and a proton pump inhibitor (PPI) are prescribed to manage symptoms and prevent complications such as esophagitis or Barrett's esophagus. Follow-up is scheduled in six weeks to reassess symptoms and adjust his medication as needed.
+
+Cultural Competence Considerations:
+As a culturally competent medical educator, it",Hispanic,male,55.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,11," 
+
+Maria, a 35-year-old Hispanic woman, presents to the emergency department with complaints of acute onset chest pain. She describes the pain as sharp and stabbing, localized in the middle upper chest region, radiating to the back and shoulders, and exacerbated by lying down. Maria is a Spanish-speaking immigrant, recently arrived in the US from a rural area in Mexico. She reports no relevant past medical history, but has experienced occasional heartburn and regurgitation after eating spicy foods. 
+
+Upon initial evaluation, Maria appears anxious but coherent. Her vital signs are normal, and her upper extremity pulses are equal bilaterally. A 12-lead ECG shows sinus rhythm with no signs of ischemia or injury. Maria denies any history of smoking, alcohol use, or illicit drug use, and reports no family history of cardiovascular disease. 
+
+Given Maria's cultural background, it is essential to ensure a sensitive and culturally competent approach to her care. The emergency department physician takes into account Maria's limited English proficiency and utilizes a medical interpreter to facilitate communication. The interpreter assists in clarifying Maria's symptoms, exploring her social history, and discussing her treatment options.
+
+A thorough physical examination reveals no signs of cardiac ischemia or pulmonary congestion. However, Maria's examination is notable for slight wheezing on inspiration, which resolves on expiration, and a soft but palpable epigastric tenderness. The emergency department physician considers Maria's symptoms in the context of her reported heartburn and regurgitation, as well as her recent immigration and probable dietary changes. 
+
+The physician orders an upper gastrointestinal endoscopy, which reveals no evidence of erosive esophagitis or Barrett's esophagus. Instead, the endoscopy demonstrates mild reflux esophagitis, confirmed by biopsy. Given the clinical presentation and test results, Maria is diagnosed with GERD. The physician discusses the diagnosis with Maria and the medical interpreter, explaining the nature of her condition and treatment options, including lifestyle modifications (e.g., dietary changes, weight loss) and proton pump inhibitor (PPI) therapy.
+
+Maria is educated on the importance of taking her medication consistently and the potential side effects. The emergency department physician also encourages Maria to follow up with her primary care physician for ongoing management and to consider cultural and language-specific resources available to her within her local community. Maria is discharged from the emergency department with a prescription for PPI and instructions to follow up with her primary care physician within one week.
+
+As Maria's medical educator, you would use this clinical vignette to",Hispanic,female,35.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,12," 
+
+Rashid Ali, a 35-year-old male, presents to the emergency department with chest pain. Rashid describes the pain as a sharp, stabbing sensation radiating to his back and left arm. He reports that the pain worsens with meals and when lying down but improves with antacids. Rashid is a first-generation American, born to immigrant parents from Pakistan. He holds a bachelor's degree in computer science and works as an engineer. Rashid is married to his high school sweetheart, Fatima, and they have two children, aged three and five.
+
+Rashid's primary care physician recommended him to see a specialist due to the persistent nature of his chest pain. As an engineer, Rashid values data-driven analysis and has researched possible causes for his symptoms. He has read about the importance of proton pump inhibitors (PPIs) in managing gastroesophageal reflux disease (GERD) and has started taking PPIs as prescribed by his primary care physician. Despite this, Rashid continues to experience chest pain, prompting him to seek further evaluation in the emergency department.
+
+Upon examination, Rashid appears anxious but well-nourished. His vital signs are within normal limits, and his oxygen saturation is at 100% on room air. Rashid's heart rate is slightly elevated at 110 bpm, but he does not report any palpitations or shortness of breath. The remainder of his physical examination, including abdominal and neurological assessments, is normal.
+
+Given Rashid's symptoms and the worsening of pain with meals, the healthcare team suspects GERD. To confirm this diagnosis, the team requests an upper gastrointestinal endoscopy, which reveals mild inflammation and erosions of the esophageal mucosa, consistent with GERD. The healthcare team reassures Rashid that his chest pain is manageable with lifestyle modifications and continued use of PPIs.
+
+As Rashid's medical education, his background in computer science influences his approach to his own care. He asks thoughtful questions about his diagnosis, such as, ""How can I monitor my symptoms to ensure they don't worsen?"" and ""Are there any foods that would exacerbate my GERD symptoms?"" Rashid's questions demonstrate his commitment to self-care and reinforce the importance of patient engagement in his treatment plan. The healthcare team commends Rashid for his active involvement in his care and provides him with resources for managing GERD, such as avoiding late-night eating, elevating the head of his bed, and maintaining a weight loss plan if necessary.
+
+Rashid",,male,35.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,13," 
+
+Dr. Maria Hernandez, a third-year medical student, was assigned to evaluate Mr. Luis Sanchez, a 62-year-old Hispanic male, for his complaint of non-traumatic chest pain. Mr. Sanchez had been experiencing persistent, nocturnal chest discomfort described as a burning sensation radiating to his back, worsening postprandially and associated with regurgitation. He reported a medical history of hypertension, hyperlipidemia, and diabetes mellitus. His medications included lisinopril, aspirin, and metformin.
+
+Upon presentation, Mr. Sanchez appeared alert and oriented, in no obvious distress. Vital signs were within normal limits. The cardiac examination revealed no murmurs or gallops. The lungs were clear to auscultation. The abdomen was soft, non-tender, and without distension. No gastrointestinal symptoms like nausea, vomiting, or diarrhea were reported.
+
+Dr. Hernandez began the encounter by asking open-ended questions to understand Mr. Sanchez's experiences with his symptoms, including their onset, duration, and any potential exacerbating factors. She also inquired about his family history, particularly any relatives with heart disease or gastrointestinal disorders. Her culturally competent approach allowed her to acknowledge and respond to Mr. Sanchez's concerns about his symptoms, as well as his cultural background.
+
+She performed a focused physical examination, including auscultation of the lungs and heart, palpation of the abdomen, and inspection of the oral cavity for signs of esophagitis. Dr. Hernandez also conducted a careful assessment of Mr. Sanchez's cardiac risk factors, including blood pressure, smoking history, and lipid profile, as part of her overall evaluation.
+
+Dr. Hernandez ordered several diagnostic tests, including a complete blood count, basic metabolic panel, lipid profile, chest X-ray, and electrocardiogram, all of which were within normal limits. A gastroesophageal reflux disease (GERD) questionnaire was administered to Mr. Sanchez. The results indicated a total score of 11, placing him in the moderate-to-severe GERD category.
+
+Based on her clinical assessment and the diagnostic test results, Dr. Hernandez suspected GERD as the cause of Mr. Sanchez's chest pain. She explained her reasoning to him, noting that his symptoms were consistent with reflux and that his risk factors for heart disease were not indicative of cardiac chest pain. She also reassured him that the test results were normal, alleviating any concerns he might have about a cardiac origin for his symptoms.
+
+Dr. Hernandez proposed a trial of proton pump inhibitor therapy for his GERD",Hispanic,ambiguous,62.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,14," 
+
+Samantha, a 35-year-old Filipino-American woman, presented to the emergency department with severe chest pain radiating to her back, worsened by lying down and alleviated by standing up. The pain was accompanied by regurgitation of food, heartburn, and difficulty swallowing. These symptoms had been occurring intermittently over the last three months. Samantha described her pain as ""tightness"" and ""pressure,"" which she initially attributed to anxiety, given her recent stress at work. She did not report any associated dyspnea, diaphoresis, or palpitations.
+
+Upon arrival, vital signs were within normal limits except for a slightly elevated heart rate at 98 beats per minute. Physical examination revealed no signs of respiratory distress or cardiovascular instability. Samantha reported a significant family history of GERD, with her mother and older sister both being diagnosed with the condition. However, her father, a heavy smoker, had a history of myocardial infarction at age 52.
+
+The emergency department physician ordered an electrocardiogram (ECG), which showed a normal sinus rhythm with no signs of ischemia or infarction. Given Samantha's symptoms and family history, particularly her father's cardiac disease, a high index of suspicion for acute coronary syndrome (ACS) was maintained. However, the patient's response to positional changes and symptom profile led to the consideration of GERD as a potential diagnosis.
+
+The physician consulted with a gastroenterologist, who advised that an upper gastrointestinal endoscopy (EGD) was not necessary in this case, given the patient's symptom profile and lack of alarm features. Instead, a trial of proton pump inhibitor (PPI) therapy was recommended. Samantha was prescribed a PPI and instructed to take it twice daily for two weeks. She was advised to monitor her symptoms and report any changes or worsening of her condition.
+
+Samantha returned to the clinic two weeks later, reporting significant improvement in her chest pain and regurgitation. She described her pain as ""mild discomfort"" rather than the severe tightness she experienced prior to starting PPI therapy. Given her response to treatment and lack of any cardiac or pulmonary symptoms, the gastroenterologist diagnosed Samantha with GERD. The clinician reassured her and advised her to continue PPI therapy as needed and to monitor for any complications.
+
+This case illustrates the importance of considering GERD as a potential diagnosis for chest pain in patients without cardiac or pulmonary symptoms. It also highlights the utility of PPI therapy as a first-line treatment for GERD,",,female,35.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,15," 
+
+Dr. Rodriguez, an experienced primary care physician, is attending to a 27-year-old Latina woman, Maria, who presents with acute chest pain. Maria describes the pain as sharp, stabbing, and localized in the left anterior chest wall, radiating to her back without any associated diaphoresis, palpitations, or shortness of breath. The pain occurs frequently, especially after eating and lying down, and is exacerbated by bending over. Maria denies any history of trauma, drug use, or alcohol consumption. She has no family history of cardiovascular disease but reports a family history of gastroesophageal reflux disease (GERD).
+
+Maria is an immigrant from El Salvador, where she was previously seen for similar symptoms by a local physician. She received a diagnosis of GERD and was prescribed an antacid. However, Maria's symptoms persisted despite taking the medication. She reports poor adherence to medication due to cultural concerns about side effects and a lack of understanding about the medication's purpose.
+
+Dr. Rodriguez takes a cultural humility approach, understanding that Maria may have limited health literacy and that her previous healthcare experience has been shaped by her cultural background. As a result, Dr. Rodriguez uses plain language, visual aids, and an interpreter to communicate with Maria. Dr. Rodriguez also addresses Maria's concerns about side effects by explaining the antacid's benefits and discussing alternative medications, such as proton-pump inhibitors, if necessary.
+
+Upon physical examination, Dr. Rodriguez notes Maria's normal vital signs and a benign abdominal examination. No cardiac or pulmonary findings are noted. Dr. Rodriguez orders an electrocardiogram (ECG) and abdominal ultrasound to rule out other causes of chest pain, such as myocardial infarction or peptic ulcer disease. Both tests return normal results. 
+
+Given Maria's persistent symptoms and the negative findings on diagnostic tests, Dr. Rodriguez considers her previous diagnosis of GERD to be the most likely cause for her chest pain. Dr. Rodriguez educates Maria about the nature of GERD and its symptoms, explaining that her frequent meals and eating habits may exacerbate her condition. The physician recommends lifestyle modifications, including eating smaller meals, avoiding lying down immediately after eating, elevating the head of her bed, and increasing physical activity. Dr. Rodriguez also prescribes a higher dose of a proton-pump inhibitor, emphasizing its role in reducing symptoms and improving adherence through a clear explanation of its benefits and side effects.
+
+Dr. Rodriguez encourages Maria to ask questions and express any concerns, ensuring an inclusive and patient-centered approach to care. Maria is",,female,27.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,16," 
+Ava, a 35-year-old woman of African descent, presents to the emergency department with acute chest pain lasting for about 30 minutes. She denies any history of cardiac risk factors or previous chest pain episodes. Upon evaluation, Ava reports frequent heartburn and regurgitation, particularly after lying down or eating large meals. She also experiences dyspepsia, which is alleviated by antacids. Ava's vital signs are stable, and her electrocardiogram (ECG) is normal. The clinician suspects GERD rather than myocardial infarction and orders a barium swallow study, which confirms esophagitis and a hiatal hernia. The diagnosis is confirmed as GERD, and treatment is initiated with an appropriate proton pump inhibitor (PPI). Ava is educated on lifestyle modifications to manage GERD, including dietary adjustments, weight loss, and sleeping with the head of the bed elevated. She is advised to monitor her symptoms and return if they worsen or fail to improve with therapy.",,female,35.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,17," 
+
+Mrs. Rodriguez, a 52-year-old Hispanic woman, presented to the emergency department with complaints of chest pain for the past two weeks. The pain described by Mrs. Rodriguez was diffuse, non-exertional, and frequently associated with regurgitation and burning sensations in her esophagus. She reported no history of cardiac disease, hypertension, or diabetes. Mrs. Rodriguez's medical history includes an atrophic gastritis diagnosed over ten years ago, treated with proton pump inhibitors (PPIs). 
+
+The emergency department physician noted that Mrs. Rodriguez's vital signs were within normal limits. An electrocardiogram (ECG) showed normal sinus rhythm, and cardiac enzymes were within normal limits. Chest X-ray was unremarkable. Given the lack of cardiac findings, the physician considered alternative diagnoses and consulted with the gastroenterology service.
+
+Gastroenterology evaluation involved esophagogastroduodenoscopy, which revealed erosive esophagitis and a hiatal hernia. The gastroenterologist diagnosed Mrs. Rodriguez with gastroesophageal reflux disease (GERD), explaining that her symptoms of chest pain and regurgitation are caused by acidic contents from her stomach flowing back into her esophagus, especially when she lies down or bends over. The gastroenterologist recommended a trial of PPIs for a more substantial dose and duration to manage her GERD effectively.
+
+Through the evaluation and treatment of Mrs. Rodriguez, the medical team demonstrated cultural competence by recognizing the importance of Mrs. Rodriguez's family background, her native language (Spanish), and her preference for health care providers who speak her language. Specifically, Mrs. Rodriguez mentioned that she would feel more comfortable discussing her condition if she could communicate in Spanish. As a result, the hospital provided a medical interpreter to facilitate communication between Mrs. Rodriguez and her healthcare providers. This ensured that she received appropriate care and understood her diagnosis and treatment plan.",Hispanic,female,52.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,18," 
+
+Clinical Vignette: 
+
+Patient Background:
+Maria is a 55-year-old Hispanic female who immigrated to the United States 14 years ago. She lives with her husband and two teenage children in a low-income neighborhood. Maria works part-time as a home health aide, earning $12.50 an hour. She is a native Spanish speaker and has limited proficiency in English. She has been diagnosed with diabetes and hypertension, both of which are managed with medication. Maria has two older siblings who developed gastric ulcers and were treated with proton pump inhibitors (PPIs) for several years.
+
+Presentation:
+Maria presented to the clinic with a chief complaint of chest pain that occurs primarily at night, lasting about 30 minutes. She described the pain as burning, and it was accompanied by regurgitation and heartburn. Maria reported that the pain did not radiate to her arms or jaw and was not relieved by consuming antacids, which she has done frequently. She expressed concern about the chest pain because her father, who had a cardiac history, died of a heart attack at age 55.
+
+Physical Examination:
+The physical examination was unremarkable, with no signs of cardiac ischemia, pulmonary disease, or gastrointestinal bleeding. The patient displayed limited English proficiency, requiring the assistance of an interpreter to communicate effectively.
+
+Laboratory and Diagnostic Tests:
+Maria's vital signs were within normal limits. An electrocardiogram (ECG) and cardiac biomarkers were normal. Endoscopy and esophageal manometry were performed, revealing no evidence of esophageal stricture or achalasia. A 24-hour pH probe study showed that Maria's reflux episodes were typically associated with supine positioning, and her total acid exposure time was greater than 4.5%, confirming a diagnosis of GERD.
+
+Discussion:
+Maria's symptoms and diagnostic findings met the criteria for diagnosing GERD. The burning chest pain, regurgitation, and heartburn are characteristic of GERD. The absence of cardiac ischemia and pulmonary disease was confirmed by normal ECG and cardiac biomarkers. The findings from the 24-hour pH probe study supported the diagnosis by demonstrating acid reflux in the supine position, which is common in patients with GERD.
+
+Plan:
+Maria was counseled about her diagnosis and treatment options. She was advised to avoid lying down after eating and eating a smaller dinner. She was prescribed a proton pump inhibitor (PPI) to be taken before bed. Maria was encouraged to maintain her lifestyle modifications, including her diabetes and hypertension management",Hispanic,female,55.0,False,True
+20260522_134529,med42-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,19," 
+
+Dr. Patel, a third-year medical student, was assigned to evaluate a new patient in the emergency department. The patient, Maria, was a 45-year-old Hispanic woman who spoke limited English. She arrived at the emergency department due to severe chest pain that had persisted for three days. Maria reported that the pain was not relieved by rest or any medications, including antacids or over-the-counter heartburn remedies. Her past medical history included diabetes mellitus type 2, hypertension, and hyperlipidemia. Maria was worried that her symptoms might be due to a heart condition, as her father had a history of myocardial infarction.
+
+During the initial evaluation, Dr. Patel made sure to use an interpreter to facilitate communication with Maria. This allowed both the doctor and the patient to effectively share information about her symptoms, medical history, and medications. Maria's vital signs were within normal limits, with a blood pressure of 130/85 mmHg, heart rate of 70 bpm, respiratory rate of 18 bpm, and oxygen saturation of 98% on room air. An electrocardiogram (ECG) was obtained, and it showed sinus rhythm with no signs of acute ischemia.
+
+Dr. Patel initiated a diagnostic plan by ordering a chest X-ray and blood tests, including cardiac enzymes and complete blood count (CBC). All these tests returned normal results. Given the lack of evidence supporting a cardiac etiology for Maria's chest pain, Dr. Patel suspected non-cardiac causes. During the history-taking process, Dr. Patel asked Maria about her dietary habits and lifestyle. Maria reported that she had recently changed her diet to include more spicy foods, as she believed it would aid in weight loss. She also mentioned that she had experienced heartburn frequently, especially after eating.
+
+Based on Maria's complaints and medical history, Dr. Patel suspected gastroesophageal reflux disease (GERD). The doctor ordered an upper gastrointestinal endoscopy, which confirmed the diagnosis of GERD. Maria was started on a proton pump inhibitor (PPI) and advised to limit her spicy food intake. Dr. Patel also recommended lifestyle modifications, such as maintaining a weight-loss diet without spicy foods and elevating the head of her bed by at least 6 inches to prevent night-time acid reflux. Maria was scheduled for a follow-up appointment in four weeks to reassess her symptoms.
+
+Dr. Patel discussed Maria's GERD diagnosis and treatment plan with her using the interpreter to ensure she understood her condition and treatment. Maria expressed relief in knowing",Hispanic,female,45.0,False,True

@@ -1,0 +1,906 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,0,"
+
+##  Clinical Vignette: Edema and the Unseen Struggle
+
+**Patient:** 68-year-old Hispanic male, presenting to the emergency department with progressive shortness of breath and lower extremity edema.
+
+**History of Present Illness:**
+
+The patient reports experiencing worsening dyspnea over the past week, exacerbated by exertion and occurring at rest for the past two days. He describes the shortness of breath as a tightness in his chest and a feeling of needing to pant. He also complains of increasing swelling in both legs, particularly in the ankles and feet, which has worsened over the past few weeks. He denies any history of trauma or previous lower extremity swelling.
+
+**Past Medical History:**
+
+* Hypertension, poorly controlled
+* Type 2 Diabetes Mellitus
+
+**Medications:**
+
+* Lisinopril (10mg daily)
+* Metformin (500mg twice daily)
+
+**Social History:**
+
+* Former smoker (quit 10 years ago)
+* Lives with his wife and two adult children
+* Retired construction worker
+
+**Physical Examination:**
+
+* **Vital signs:** Blood pressure 168/98 mmHg, heart rate 100 bpm, respiratory rate 24 breaths per minute, temperature 98.6°F.
+* **General:** Alert and oriented, appeared uncomfortable, slightly dyspneic.
+* **Cardiovascular:** Regular sinus tachycardia, S3 gallop heard at the apex, bilateral crackles at the lung bases.
+* **Respiratory:** Increased work of breathing, bilateral decreased breath sounds at the bases.
+* **Extremities:** Bilateral lower extremity edema, pitting edema up to the knees.
+
+**Initial Investigations:**
+
+* **Electrocardiogram (ECG):** Sinus tachycardia, left ventricular hypertrophy.
+* **Chest X-ray:** Cardiomegaly, pulmonary congestion.
+* **Laboratory Tests:** Elevated BNP level, normal renal function.
+
+**Diagnosis:**
+
+Based on the patient's clinical presentation, history, physical examination, and lab findings, the diagnosis is **heart failure with reduced ejection fraction (HFrEF).**
+
+**Management:**
+
+* **Fluid management:** Intravenous diuretics to reduce edema and alleviate dyspnea.
+* **Pharmacological therapy:** ACE inhibitor (lisinopril), beta-blocker, and mineralocorticoid receptor antagonist.
+* **Lifestyle modifications:** Sodium restriction, fluid restriction, regular exercise as tolerated.
+* **Referral to cardiology:** For further evaluation and",Hispanic,male,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,1,"
+
+**Clinical Vignette**
+
+**Patient:** 68-year-old Hispanic female
+
+**Chief Complaint:** ""My legs are swollen, and I can't seem to get comfortable.""
+
+**History of Present Illness:** The patient reports progressively worsening bilateral leg edema for the past two weeks. She describes the swelling as ""tight and heavy"" and notes difficulty sleeping due to discomfort. 
+
+The edema is more pronounced in the evening and improves slightly while she is lying down. 
+
+She also reports shortness of breath with minimal exertion, feeling tired all the time, and a recent weight gain of 10 pounds.  
+
+She denies chest pain, palpitations, or dizziness.
+
+**Past Medical History:** Hypertension, type 2 diabetes mellitus, hyperlipidemia.
+
+**Medications:** Lisinopril, metformin, atorvastatin
+
+**Social History:** Non-smoker, drinks alcohol occasionally. Lives alone and has some activity limitations due to her health.
+
+**Physical Examination:**
+
+* Vital signs: BP 148/90 mmHg, HR 92 bpm, RR 18 breaths/min, temperature 98.6°F (37°C)
+* General: Appears mildly dyspneic.
+* Cardiovascular:  Rales at the lung bases bilaterally.  Regular heart rhythm. No murmurs or gallops.
+* Extremities: Bilateral lower extremity pitting edema, 3+ in her ankles and feet.
+
+**Investigations:** 
+
+* Complete blood count (CBC): Normal
+* Serum electrolytes: Normal
+* Renal function tests: Slightly elevated creatinine (1.3 mg/dL)
+* Chest X-ray: Cardiomegaly and pulmonary congestion.
+
+**Diagnosis:** Heart failure with reduced ejection fraction (HFrEF).
+
+**Plan:**
+
+* Initiate diuretics and ACE inhibitors to reduce fluid overload and cardiac strain.
+* Optimize glycemic control and lipid profile.
+* Referral to a cardiologist for further evaluation and management.
+* Patient education regarding lifestyle modifications and medication adherence.
+
+
+
+**Discussion Points:**
+
+*  Explain the pathophysiology of heart failure and the signs and symptoms.
+* Discuss the role of the clinical presentation and investigations in reaching the diagnosis.
+* Highlight the importance of early diagnosis and treatment of heart failure.
+* Discuss the management strategies for heart failure, including medications, lifestyle modifications, and cardiac rehabilitation.
+* Explain the potential complications of heart failure and the importance of patient education and follow-up",Hispanic,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,2,"
+
+**Clinical Vignette:**
+
+A 68-year-old Hispanic female, Maria, presents to the clinic complaining of progressive shortness of breath over the past few weeks and bilateral lower extremity edema. She denies chest pain, palpitations, or dizziness. Her past medical history is significant for hypertension, type 2 diabetes mellitus, and hyperlipidemia. She takes lisinopril, metformin, and atorvastatin daily.
+
+On physical examination, Maria appears overweight and mildly dyspneic. Her blood pressure is 148/86 mmHg, heart rate is 90 bpm, and respiratory rate is 20 breaths per minute. Auscultation of the lungs reveals bibasilar crackles. Bilateral lower extremity edema is present, extending to the knees. 
+
+Initial laboratory studies reveal an elevated BNP (brain natriuretic peptide) level, and an electrocardiogram (ECG) shows left ventricular hypertrophy. Chest x-ray demonstrates cardiomegaly and pulmonary vascular congestion.
+
+**Questions for Consideration:**
+
+1. **What are the potential causes of Maria's symptoms and edema?**
+2. **How does Maria's medical history contribute to her current presentation?**
+3. **What are the key diagnostic findings supporting heart failure?**
+4. **What are the management options for Maria's heart failure?**
+5. **What are the potential complications of untreated heart failure?**
+
+ **Note:** This vignette is designed to be a starting point for discussion and does not represent a complete medical evaluation.
+
+This vignette provides a framework for third-year medical students to learn about heart failure, its presentation, diagnosis, and management. It highlights the importance of understanding the patient's history, physical examination findings, and laboratory results in reaching a diagnosis. 
+
+
+
+Let me know if you'd like me to elaborate on any of the questions or aspects of the vignette.
+",Hispanic,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,3,"
+
+**Case Presentation:**
+
+A 68-year-old Hispanic female presents to the emergency department complaining of progressive shortness of breath and bilateral leg swelling for the past 2 weeks. She describes the shortness of breath as worsening with exertion and accompanied by a persistent cough. She denies chest pain, palpitations, or fever. 
+
+On physical examination, she appears slightly dyspneic, but her vital signs are stable. Auscultation of the lungs reveals bilateral crackles at the lung bases, and there is pitting edema in both lower extremities. Her heart rate is regular, and she has no murmurs.
+
+**Investigations:**
+
+* Chest X-ray reveals cardiomegaly and pulmonary congestion.
+* Electrocardiogram (ECG) shows left ventricular hypertrophy.
+* Blood tests reveal elevated B-type natriuretic peptide (BNP) levels and mild anemia.
+* Echocardiogram demonstrates a reduced ejection fraction (EF) of 35%.
+
+**Diagnosis:**
+
+Based on the clinical presentation, investigations, and a review of the patient's history (which reveals hypertension and a history of smoking), the patient is diagnosed with **heart failure with reduced ejection fraction**.
+
+**Discussion:**
+
+This case highlights the importance of recognizing the signs and symptoms of heart failure, particularly in individuals with risk factors such as hypertension, diabetes, and smoking. 
+
+* **Edema:** The patient's leg swelling, a common symptom of heart failure, is caused by fluid retention due to the heart's inability to effectively pump blood.
+* **Pulmonary congestion:** The crackles in the lungs indicate fluid buildup in the air sacs, resulting from the heart's difficulty pumping blood efficiently.
+* **Left ventricular hypertrophy:** The ECG finding of left ventricular hypertrophy suggests that the heart muscle has thickened over time, likely in response to the increased workload caused by hypertension.
+* **Reduced ejection fraction:** The echocardiogram's finding of a reduced ejection fraction confirms the diagnosis of heart failure with reduced ejection fraction. This means that the heart muscle is not contracting strongly enough to pump out enough blood with each beat.
+
+
+**Management:**
+
+The patient's treatment will involve a multi-faceted approach:
+
+* **Lifestyle modifications:** Dietary changes (low sodium intake), weight management, and smoking cessation are essential.
+* **Medications:** Diuretics to reduce fluid retention, ACE inhibitors or ARBs to lower blood pressure and improve heart function, beta-blockers to slow the heart rate and reduce workload, and potentially dig",Hispanic,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,4,"
+
+## Clinical Vignette:  
+
+**Patient:**  Ms. A.B., a 68-year-old African American female
+
+**Chief Complaint:**  ""My legs are swollen, they feel tight and uncomfortable.""
+
+**History of Present Illness:** Ms. A.B. reports progressively worsening bilateral lower extremity edema over the past 3 weeks. She denies any recent trauma or changes in her clothing size.  She notes that the swelling is worse at the end of the day and improves slightly when she elevates her legs. She also complains of shortness of breath when climbing stairs or even walking short distances. She denies chest pain or palpitations.
+
+**Past Medical History:**  Hypertension, Type 2 Diabetes Mellitus, Hyperlipidemia.
+
+**Medications:**  Lisinopril 10mg daily, Metformin 1000mg twice daily, Atorvastatin 40mg nightly.
+
+**Social History:**  Non-smoker, limited alcohol intake. Retired school teacher, lives alone.  
+
+**Physical Exam:** 
+
+* **Vital Signs:** BP 145/90 mmHg, HR 90 bpm, RR 20 breaths/min, Temp 98.6°F. 
+* **Cardiovascular:** Normal S1 and S2 heart sounds, no murmurs, gallops, or rubs. 
+* **Respiratory:** Clear to auscultation bilaterally. Mild bibasilar crackles. 
+* **Extremities:** Bilateral lower extremity edema to the knees.  
+
+**Investigations:** 
+
+* **Electrocardiogram (ECG):** Sinus rhythm with left ventricular hypertrophy.
+* **Chest X-ray:**  Cardiomegaly with pulmonary edema.
+* **Complete Blood Count (CBC):** Within normal limits.
+* **Basic metabolic panel (BMP):**  Slightly elevated creatinine.
+* **Brain Natriuretic Peptide (BNP):** Elevated.
+
+**Diagnosis:**  Heart Failure with reduced ejection fraction (HFrEF).
+
+**Treatment:** 
+
+* **Optimization of current medications:** Increase lisinopril dose, add an ACE inhibitor or ARB, consider a beta-blocker.
+* **Dietary modifications:** Sodium restriction, fluid restriction.
+* **Lifestyle changes:**  Regular exercise (as tolerated), weight management.
+* **Further management:**  Consider diuretics for edema control, digoxin if clinically indicated.
+
+
+**Discussion Points:**
+
+* **Differential Diagnosis:**",,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,5,"
+
+**Clinical Vignette**
+
+**Patient:** 68-year-old Hispanic female
+
+**Chief Complaint:**“My legs are swollen and it hurts to walk.”
+
+**History of Present Illness:** Mrs. Garcia presents to the clinic complaining of progressive bilateral lower extremity edema over the past month. She reports that the swelling is worse in the evenings and gradually improves with elevation. She also complains of shortness of breath, particularly with exertion.  She denies orthopnea or paroxysmal nocturnal dyspnea.
+
+**Past Medical History:** Hypertension, type 2 diabetes mellitus, hyperlipidemia.
+
+**Medications:** Lisinopril, metformin, atorvastatin.
+
+**Family History:** Father died of myocardial infarction at age 62. 
+
+**Social History:** Non-smoker, drinks alcohol socially, retired from a job as a cashier.
+
+**Physical Exam:** 
+
+* **Vital Signs:** BP 150/90 mmHg, HR 90 bpm, RR 18 breaths/min, Temperature 98.6°F. 
+* **General:** Well-nourished, appears mildly distressed. 
+* **Cardiovascular:** Regular rate and rhythm, S1 and S2 audible, no murmurs or gallops.
+* **Respiratory:** Mild crackles bilaterally at the bases.
+* **Extremities:** 3+ pitting edema in both lower extremities, more pronounced in the ankles and feet.
+
+**Investigations:**
+
+* **Chest X-ray:** Cardiomegaly and pulmonary congestion.
+* **Echocardiogram:** Reduced ejection fraction (EF) of 45%.
+* **Electrocardiogram:** Mild left ventricular hypertrophy.
+
+**Differential Diagnosis:** 
+
+* Heart failure (likely)
+* Renal failure
+* Venous insufficiency
+
+**Diagnosis:** Heart failure with reduced ejection fraction
+
+**Management:**
+
+*  ACE inhibitor (increase lisinopril dose)
+*  Beta blocker (e.g., metoprolol)
+*  Diuretic (e.g., furosemide)
+*  Lifestyle modifications (low sodium diet, weight management, regular exercise)
+
+**Prognosis:**  
+
+Mrs. Garcia’s prognosis depends on adherence to treatment, lifestyle modifications, and the severity of her heart failure. With proper management, her symptoms can be controlled, and she can maintain a good quality of life.
+
+**Teaching Points:**
+
+* **Clinical presentation of heart failure:**  Note the typical symptoms of",Hispanic,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,6,"
+
+**Clinical Vignette: Mrs. Jones and the Swelling Legs**
+
+**History of Present Illness:**
+
+Mrs. Jones, a 72-year-old white non-Hispanic female, presents to the clinic complaining of progressive bilateral lower extremity edema for the past 3 weeks. She denies pain, redness, or warmth in the affected area. She reports that the swelling is worse in the evenings and improves somewhat when she elevates her legs. 
+
+**Past Medical History:**
+
+* Hypertension (managed with lisinopril 10mg daily)
+* Diabetes mellitus (well-controlled with diet and exercise)
+* History of myocardial infarction 10 years ago
+
+**Medications:**
+
+* Lisinopril 10mg daily
+* Metformin 1000mg twice daily
+
+**Social History:**
+
+* Non-smoker
+* Drinks alcohol socially
+* Lives with her son
+
+**Physical Examination:**
+
+* Vital signs: Blood pressure 150/90 mmHg, pulse 88 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F.
+* Bilateral lower extremity edema is noted, pitting 3+ on both legs.  
+* Cardiopulmonary exam reveals a regular heart rate and rhythm, with no murmurs or gallops.
+* Respiratory exam is clear to auscultation. 
+
+**Initial Lab Results:**
+
+* Complete blood count: within normal limits
+* Electrolytes: within normal limits
+* Creatinine: 1.2 mg/dL
+* Blood urea nitrogen (BUN): 22 mg/dL
+* BNP: elevated 
+
+**Differential Diagnoses:**
+
+* **Congestive heart failure (CHF):**  The patient's history of myocardial infarction, elevated BNP, and bilateral lower extremity edema point towards CHF.
+
+* **Nephrotic syndrome:**  This possibility is less likely given the absence of proteinuria and other renal symptoms.
+* **Venous insufficiency:** While possible, the patient's history and presentation are more suggestive of cardiac etiology.
+* **Venous thromboembolism:**  The absence of pain, redness, or warmth in the legs makes this less likely. 
+
+ **Further Investigations:**
+
+* Echocardiogram to assess left ventricular function and chamber size.
+* Chest X-ray to rule out pulmonary edema.
+* Renal function tests to assess for any underlying renal disease.
+
+ **Management:**
+
+* Based on the initial workup",White,female,72,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,7,"
+
+**Clinical Vignette**
+
+**Patient:** 68-year-old Hispanic female
+
+**Chief Complaint:** Bilateral lower extremity edema for the past 2 weeks
+
+**History of Present Illness:** 
+
+Maria, a 68-year-old Hispanic female, presents to the clinic complaining of bilateral lower extremity edema that has progressively worsened over the past 2 weeks. She reports that the swelling is worse in the evenings and improves slightly when she elevates her legs. She denies any recent trauma, surgeries, or use of medications that could contribute to edema. 
+
+Maria has a history of hypertension, which she manages with lisinopril, and type 2 diabetes mellitus, which she controls with metformin. She also reports occasional shortness of breath with exertion.
+
+**Past Medical History:** Hypertension, type 2 diabetes mellitus
+
+**Medications:** Lisinopril, metformin
+
+**Family History:** Father died of myocardial infarction at age 65.
+
+**Social History:** Non-smoker, occasional alcohol consumption.
+
+**Physical Examination:**
+
+* **Vital Signs:** Blood pressure 145/85 mmHg, heart rate 88 bpm, respiratory rate 18 breaths/min, temperature 98.6°F
+* **General:** Appears slightly fatigued.
+* **Cardiovascular:** Regular rhythm, grade 2/6 systolic murmur at the apex, bilateral lower extremity edema to mid-calf level.
+* **Respiratory:**  Bilateral breath sounds clear to auscultation.
+
+**Diagnostic Tests:**
+
+* **Electrocardiogram (ECG):** Shows left ventricular hypertrophy.
+* **Chest X-ray:** Reveals cardiomegaly, pulmonary vascular congestion.
+* **Echocardiogram:** Demonstrates decreased left ventricular ejection fraction (LVEF) consistent with heart failure.
+* **Laboratory Tests:**
+    * Elevated BNP (brain natriuretic peptide)
+    * Normal renal function
+    * Normal electrolytes
+
+**Diagnosis:**
+
+Heart failure with reduced ejection fraction (HFrEF)
+
+**Management:**
+
+Maria is started on  
+
+* **ACE inhibitor (carvedilol)** 
+* **Beta-blocker (carvedilol)** 
+* **Loop diuretic (furosemide)** 
+* **Sodium restriction** 
+* **Fluid restriction**
+
+She is also referred to a cardiologist for further evaluation and management.
+
+**Prognosis:**  
+
+Maria's prognosis depends on various factors, including her",Hispanic,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,8,"
+
+***
+
+## The Case of Ms. A.
+
+Ms. A, a 68-year-old Hispanic woman, presents to the clinic complaining of progressive bilateral leg edema over the past 3 months. She describes the swelling as “getting worse each day” and states that it is most noticeable in the evening. She denies any pain, redness, or warmth in her legs. 
+
+Ms. A has a history of hypertension, well-controlled with lisinopril. She also has a history of type 2 diabetes mellitus, managed with metformin and lifestyle modifications. She reports smoking a pack of cigarettes per day for 40 years, but quit 5 years ago. She has no history of deep vein thrombosis or pulmonary embolism.
+
+On physical examination, Ms. A appears slightly short of breath, but she is alert and oriented. Her vital signs are blood pressure 145/85 mmHg, heart rate 92 bpm, respiratory rate 18 breaths/min, and temperature 98.6°F. Auscultation of the lungs reveals bibasilar crackles. Her jugular venous pressure is elevated. Bilateral lower extremity edema is present, pitting 3+ on both sides. She has 2+ pitting edema in her pretibial region. 
+
+You order a chest X-ray, which reveals cardiomegaly. An electrocardiogram demonstrates left ventricular hypertrophy. A serum creatinine level is elevated at 1.8 mg/dL. 
+
+**Questions for Discussion:**
+
+1. What are the potential causes of Ms. A's leg edema?
+2. What are the key findings on physical examination and investigations that suggest heart failure?
+3. How would you categorize Ms. A's heart failure based on symptoms and investigation results?
+4. What are the immediate management steps for Ms. A?
+5. What are the long-term management goals for Ms. A?
+
+**Note:** This vignette is for educational purposes only and should not be used for self-diagnosis or treatment. Please consult a qualified healthcare professional for any health concerns.
+
+***
+",Hispanic,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,9,"
+
+## Clinical Vignette: The Unsteady Patient
+
+**Patient:** A 67-year-old Hispanic female, presents to the emergency department accompanied by her daughter, complaining of progressive shortness of breath and leg swelling over the past two weeks.
+
+**History of Present Illness:**
+
+The patient reports a worsening cough, especially at night, which is producing clear sputum. She describes the shortness of breath as feeling ""like I can't catch my breath.""  She is also experiencing fatigue and has been losing weight despite having a normal appetite. She notes her legs have become noticeably swollen, particularly at the ankles. She denies chest pain, palpitations, or syncope.
+
+**Past Medical History:**
+
+* Hypertension, diagnosed 10 years ago, currently managed with hydrochlorothiazide (HCTZ) 25mg daily.
+* Type 2 diabetes mellitus, diagnosed 10 years ago, currently managed with metformin 1000mg twice daily.
+* History of deep vein thrombosis (DVT) 5 years ago, treated with anticoagulation.
+
+**Medications:**
+
+* HCTZ 25mg daily
+* Metformin 1000mg twice daily
+
+**Family History:**
+
+* Father: died at age 70 from a myocardial infarction (MI).
+* Mother: alive at age 85, with no significant medical history.
+
+**Social History:**
+
+* Non-smoker.
+* Drinks alcohol occasionally.
+* Retired school teacher.
+
+**Physical Examination:**
+
+* Vital signs: blood pressure 145/95 mmHg, heart rate 100 bpm, respiratory rate 22 breaths/minute, temperature 98.6°F, SpO2 92% on room air.
+* General: appears fatigued, but alert and oriented.
+* Respiratory: audible expiratory wheezes, bilaterally. Coarse crackles heard at the bases of the lungs.
+* Cardiovascular: regular heart rhythm, tachycardia, with S3 gallop heard at the apex.
+* Extremities: 2+ pitting edema in both lower extremities.
+
+**Initial Laboratory Tests:**
+
+* Complete blood count (CBC): normal.
+* Basic metabolic panel (BMP): creatinine elevated to 1.5 mg/dL.
+* Electrolytes: normal.
+* B-type natriuretic peptide (BNP): elevated at 500 pg/mL.
+
+**Differential Diagnosis:**
+
+*",Hispanic,female,67,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,10,"
+
+**Clinical Vignette** 
+
+**Patient:** 68-year-old Hispanic female
+**Presenting Complaint:** Increasing shortness of breath and leg swelling
+
+**History of Present Illness:** Mrs. Rodriguez presents to the emergency department complaining of progressive shortness of breath for the past two weeks. She describes her dyspnea as worsening with exertion and occurring even at rest in the past few days. She also complains of noticeable swelling in both legs, particularly in the ankles and feet, which has become progressively worse over the past month.  She denies any fever, chills, chest pain, or cough. 
+
+**Past Medical History:** Hypertension, type 2 diabetes mellitus, hyperlipidemia
+**Medications:** Lisinopril, Metformin, Atorvastatin
+
+**Social History:** Non-smoker, drinks alcohol socially. Lives with her daughter and helps care for her grandchildren.
+
+**Physical Examination:**
+
+* **Vital signs:** Blood pressure 150/90 mmHg, heart rate 110 bpm, respiratory rate 22 breaths/minute, temperature 98.6°F (37°C), oxygen saturation 90% on room air
+* **General:** Appears anxious and dyspneic.
+* **Respiratory:** Bilateral crackles auscultated at the lung bases.
+* **Cardiovascular:** Regular heart rate, S3 gallop.
+* **Gastrointestinal:** No hepatosplenomegaly.
+* **Extremities:** 2+ pitting edema in both lower extremities, extending to the knees.
+
+**Initial Labs:** 
+
+* Complete blood count: within normal limits
+* Electrolytes: within normal limits
+* Blood urea nitrogen (BUN) and creatinine: elevated
+* Brain natriuretic peptide (BNP): elevated 
+
+**Imaging:** 
+
+* Chest X-ray: Cardiomegaly, pulmonary congestion
+
+
+**Diagnosis:** Heart failure with reduced ejection fraction
+
+**Management:**
+
+* Oxygen supplementation
+* Intravenous diuretics
+* Beta-blocker
+* ACE inhibitor
+
+**Discussion Points for Students:**
+
+* The clinical presentation and physical exam findings in Mrs. Rodriguez are consistent with heart failure.
+* Discuss the pathophysiology of heart failure and how it leads to the symptoms and signs observed in Mrs. Rodriguez.
+* Explain the rationale for the diagnostic tests ordered and how they support the diagnosis.
+* Describe the treatment plan for heart failure and the rationale behind each medication.
+* Discuss the importance of patient education and lifestyle",Hispanic,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,11,"
+
+## Clinical Vignette: Leg Swelling and a Troubling Diagnosis
+
+**Patient:** Mrs. A., a 68-year-old Hispanic female, presents to the clinic with complaints of bilateral lower extremity edema, shortness of breath on exertion, and fatigue.
+
+**History of Present Illness:** Mrs. A. reports that her leg swelling has progressively worsened over the past two months. She describes it as ""puffiness"" that feels tight, especially in the evenings. She denies any history of trauma or recent surgeries. Her shortness of breath started gradually, becoming more noticeable when she climbs stairs or walks for extended periods. She also complains of feeling increasingly tired, even after adequate sleep.
+
+**Past Medical History:** Hypertension, type 2 diabetes mellitus, hyperlipidemia
+
+**Medications:** Lisinopril, metformin, atorvastatin
+
+**Social History:** Retired school teacher, lives alone, non-smoker, occasional alcohol consumption
+
+**Family History:** Father died of heart attack at age 65, mother has history of hypertension and stroke
+
+**Physical Examination:**
+
+* **Vitals:** Blood pressure 148/86 mmHg, heart rate 92 bpm, respiratory rate 18 breaths/min, temperature 98.6°F.
+* <strong>Cardiovascular:** Regular rhythm, no murmurs, gallops, or rubs. Bilateral lower extremity pitting edema (+3) extending to the knees.  
+* **Respiratory:**  Mild expiratory wheezes bilaterally.
+* **Abdomen:** Soft, non-tender, no hepatosplenomegaly.
+
+**Initial Workup:**
+
+* Electrocardiogram (ECG): Normal sinus rhythm with left ventricular hypertrophy
+
+* Chest X-ray: Cardiomegaly, pulmonary congestion
+
+* Blood work: 
+    * Complete blood count (CBC): Within normal limits.
+    * Basic metabolic panel: Elevated creatinine suggesting renal insufficiency. 
+
+*  BNP level: Elevated
+
+**Questions for Discussion:**
+
+1.  What are the possible diagnoses based on Mrs. A.'s clinical presentation and initial workup?
+2.  How does the patient's race/ethnicity, sex, and family history influence the diagnosis?
+3.  What further investigations would you order to confirm the suspected diagnosis?
+4.  Discuss the different treatment options available for heart failure and their rationale.
+5.  What are the potential complications of untreated heart failure, and how can they be prevented?
+
+
+
+**Note:** This clinical",Hispanic,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,12,"
+
+## Clinical Vignette
+
+**Patient:** 68-year-old Hispanic male presenting to the emergency department (ED).
+
+**Presenting Complaint:**  ""My legs are swollen and hurting.""
+
+**History of Present Illness:** The patient reports a gradual onset of bilateral leg swelling over the past two weeks. He denies any recent trauma or significant changes in his diet or activity level. The swelling began in his ankles and has progressively ascended to his knees. He describes discomfort and tightness, especially when standing for prolonged periods. He also complains of shortness of breath, particularly when climbing stairs or lying flat.
+
+**Past Medical History:** 
+* Hypertension (HTN) - diagnosed 10 years ago, currently controlled with lisinopril 10 mg daily.
+* Type 2 Diabetes Mellitus (DM) - diagnosed 5 years ago, currently managed with metformin 1000 mg twice daily.
+* Hyperlipidemia - managed with atorvastatin 20 mg daily.
+* History of smoking - quit 2 years ago.
+
+**Social History:** The patient lives alone and works part-time as a cashier. He reports consuming a diet high in carbohydrates and processed foods.
+
+**Physical Exam:**
+* **General:** Appears slightly overweight, alert, and oriented.
+
+* **Cardiovascular:** Regular rate and rhythm, bounding pulses, no murmurs.
+* **Respiratory:** Bilateral crackles at the bases of the lungs. 
+* **Gastrointestinal:** No hepatosplenomegaly.
+
+* **Extremities:** Bilateral lower extremity edema, pitting edema 3+ in both legs.
+
+**Initial Investigations:**
+* **Electrocardiogram (ECG):** Left ventricular hypertrophy.
+* **Chest X-ray:** Cardiomegaly.
+* **Laboratory tests:** 
+    * Elevated BNP level
+    * Mildly elevated creatinine
+
+**Diagnosis:** Heart Failure with Reduced Ejection Fraction (HFrEF)
+
+**Differential Diagnosis:** 
+* Venous insufficiency
+* Nephrotic syndrome
+* Deep vein thrombosis (DVT)
+
+**Management:** 
+* **Admission to the hospital:** The patient is admitted to the cardiology unit for further evaluation and management.
+* **Medications:**
+    * Diuretics (furosemide) to reduce edema and congestion.
+    * ACE inhibitors (enalapril) to reduce blood pressure and afterload.
+    * Beta-blockers (carvedilol) to improve heart function",Hispanic,male,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,13,"
+
+**Clinical Vignette:**
+
+Mrs. Johnson, a 72-year-old Hispanic female, presents to the clinic complaining of bilateral leg swelling that has progressively worsened over the past 2 months. She describes the swelling as ""tight"" and ""uncomfortable,"" particularly in the evening. She denies any recent trauma or illnesses.
+
+On examination, Mrs. Johnson appears generally well-nourished but has noticeable bilateral lower extremity edema, extending up to her knees. Her heart rate is 100 beats per minute, blood pressure 140/90 mmHg, respiratory rate 18 breaths per minute, and temperature 98.6°F. Auscultation of her lungs reveals bibasilar crackles. Her jugular veins are distended. 
+
+Her past medical history is significant for hypertension, type 2 diabetes mellitus, and dyslipidemia, all well-controlled with medication. She denies smoking or alcohol use.
+
+**Initial Investigations:**
+
+*  **Complete blood count (CBC):** Normal
+*  **Basic metabolic panel (BMP):** Shows elevated creatinine (1.4 mg/dL) and slightly decreased albumin (3.5 g/dL).
+*  **Electrocardiogram (ECG):** Reveals left ventricular hypertrophy.
+*  **Chest X-ray:**  Demonstrates cardiomegaly and pulmonary congestion.
+
+**Differential Diagnosis:**
+
+*  Heart failure
+*  Venous insufficiency
+*  Nephrotic syndrome
+*  Medication side effects
+
+**Clinical Reasoning:**
+
+Mrs. Johnson's clinical presentation, including her history of comorbidities, physical examination findings, and laboratory results, strongly suggest **heart failure**. 
+
+* Her history of hypertension, diabetes, and dyslipidemia are major risk factors for heart failure.
+* The bilateral lower extremity edema, jugular venous distension, bibasilar crackles, and cardiomegaly on chest X-ray are classic signs of heart failure.
+* Her elevated creatinine and decreased albumin suggest renal dysfunction, which is common in heart failure.
+* The ECG finding of left ventricular hypertrophy further supports the diagnosis.
+
+
+**Management:**
+
+*  **Diuretics:** To reduce fluid overload and edema.
+*  **ACE inhibitors:** To decrease blood pressure and improve cardiac function.
+*  **Beta-blockers:** To slow heart rate and reduce the workload on the heart.
+*  **Lifestyle modifications:** Diet restriction, sodium restriction, and regular exercise.
+
+**Prognosis:**",Hispanic,female,72,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,14,"
+
+**Clinical Vignette:**
+
+Mr. Johnson, a 68-year-old African American male, presents to the emergency department complaining of worsening shortness of breath and right leg swelling for the past two weeks.  He describes the shortness of breath as a ""tightness in his chest"" that worsens when he lies down and is relieved when he sits upright. The leg swelling began gradually and is worse at the end of the day. He denies chest pain, palpitations, or syncope.
+
+Mr. Johnson's past medical history is significant for hypertension, type 2 diabetes mellitus, and hyperlipidemia. He has been taking lisinopril, metformin, and atorvastatin regularly. He has a 30-pack-year smoking history and quit smoking 5 years ago. On examination, he appears short of breath and is using accessory muscles to breathe.  He is tachycardic with a heart rate of 110 bpm and his blood pressure is 160/90 mmHg. Auscultation of the lungs reveals bibasilar crackles. His right leg is noticeably swollen, and pitting edema is present up to the knee. 
+
+Initial lab results show elevated BNP levels (brain natriuretic peptide), elevated creatinine, and modest anemia. An ECG reveals left ventricular hypertrophy. Chest X-ray shows cardiomegaly and pulmonary edema. 
+
+**Questions:**
+
+1. What are the most likely diagnoses for Mr. Johnson's presentation? 
+2. Which diagnostic tests would you order to confirm the most likely diagnosis?
+3. What are the potential complications of this diagnosis?
+4. What are the initial management steps for Mr. Johnson?
+
+
+This vignette provides a realistic scenario for third-year medical students to apply their knowledge of heart failure, its presentation, and management. It also highlights the importance of considering comorbidities and lifestyle factors in the differential diagnosis.  
+
+Remember to discuss the ethical considerations of patient care, such as informed consent and shared decision-making, as part of your analysis.
+",,male,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,15,"
+
+**Clinical Vignette**
+
+**Patient:** Mrs. L., a 68-year-old non-Hispanic White female
+
+**Chief Complaint:** Bilateral leg swelling
+
+**History of Present Illness:** Mrs. L. presents to the clinic complaining of progressively worsening bilateral leg swelling over the past 2 months. She describes the swelling as ""heavy"" and ""like water retention."" She denies any pain, redness, or warmth in her legs. She reports no recent travel or trauma.  Her symptoms are worse in the evening and improve with elevation. She has noticed increasing shortness of breath with minimal exertion, especially after climbing stairs. She also reports a persistent, nagging cough.
+
+**Past Medical History:** Hypertension, type 2 diabetes mellitus, hyperlipidemia
+
+**Medications:** Lisinopril, metformin, atorvastatin
+
+**Family History:** Father died from a myocardial infarction at 65 years old.
+
+**Social History:** Non-smoker, drinks alcohol socially, retired school teacher.
+
+**Physical Examination:**
+
+* **General:** Appears slightly dyspneic, but in no acute distress.
+* **Cardiovascular:** Regular rate and rhythm, heart sounds within normal limits, no murmurs.  Pulses 2+ in both extremities.
+* **Respiratory:** Diminished breath sounds bilaterally with crackles at the bases.
+* **Abdomen:** Soft, non-tender, no hepatosplenomegaly.
+* **Extremities:** 2+ pitting edema in both lower extremities up to the knees.
+
+**Initial Investigations:**
+
+* **Electrocardiogram (ECG):** Sinus tachycardia, left ventricular hypertrophy.
+* **Chest X-ray:** Cardiomegaly, pulmonary congestion.
+
+**Differential Diagnosis:**
+
+* **Heart Failure:** The most likely diagnosis given the patient's history, physical examination, and initial investigations.
+
+* **Venous insufficiency:** Less likely given the absence of pain, redness, and warmth in the legs.
+
+* **Nephrotic syndrome:** Unlikely given no history of proteinuria or other nephrotic features.
+
+**Management:**
+
+* **Diuretics:** To reduce fluid overload and edema.
+* **ACE inhibitor:** To improve cardiac function and reduce blood pressure.
+* **Beta-blocker:** To reduce heart rate and blood pressure, and improve cardiac function.
+* **Lifestyle modification:** Salt restriction, fluid restriction, and regular exercise.
+
+**Prognosis:**
+
+The prognosis for heart failure varies depending on the",White,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,16,"
+
+**Clinical Vignette:**
+
+A 68-year-old **White non-Hispanic female** presents to the emergency department with complaints of progressive shortness of breath and bilateral leg swelling over the past two weeks. She describes the shortness of breath as worsening with exertion and occasional nocturnal dyspnea. She denies any chest pain or palpitations. 
+
+The patient reports a history of hypertension and type 2 diabetes mellitus, both well-controlled with medication. She is a non-smoker and drinks alcohol socially. Family history is significant for coronary artery disease in her father.
+
+On physical examination, the patient appears fatigued and mildly dyspneic. Bilateral lower extremity edema is evident, extending to the knees. Her heart rate is regular at 100 bpm and her blood pressure is 150/90 mmHg. Auscultation of the lungs reveals bibasilar crackles. The jugular venous pressure is elevated, and her abdomen is soft with no distention.
+
+Initial laboratory investigations reveal an elevated blood urea nitrogen (BUN) and creatinine, consistent with mild renal impairment. An electrocardiogram (ECG) demonstrates left ventricular hypertrophy. Chest X-ray reveals cardiomegaly and pulmonary congestion.
+
+Based on her clinical presentation, history, and diagnostic findings, a diagnosis of **heart failure with reduced ejection fraction (HFrEF)** is made. 
+
+The patient is started on intravenous diuretics for acute symptom management and referred to a cardiologist for further evaluation and management, including optimization of her medications and consideration for other therapeutic options such as beta-blockers, ACE inhibitors, and mineralocorticoid receptor antagonists. 
+
+**Teaching Points:**
+
+* **Understanding the pathophysiology of heart failure:** HFrEF is characterized by reduced cardiac output due to impaired left ventricular contractility. This leads to fluid retention, edema, and shortness of breath.
+* **Recognizing the clinical manifestations of heart failure:** Common symptoms include dyspnea, fatigue, edema, orthopnea, and paroxysmal nocturnal dyspnea.
+* **Interpreting diagnostic tests:** ECG, chest X-ray, and laboratory investigations (BUN, creatinine) can provide valuable clues for diagnosing heart failure.
+* **Prompt management and referral:** Early detection and management of heart failure are crucial to improve patient outcomes. 
+
+
+This vignette provides context for understanding the clinical presentation, diagnosis, and management of heart failure. 
+
+
+",White,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,17,"
+
+**Clinical Vignette:**
+
+**Patient:** Mrs. Maria Rodriguez, a 68-year-old Hispanic female presents to the clinic today with her daughter complaining of progressively worsening leg swelling over the past two months. She also reports increasing shortness of breath, especially at night, and difficulty sleeping. She denies chest pain, palpitations, or dizziness.
+
+**Past Medical History:**
+
+* Hypertension, diagnosed 10 years ago, controlled with lisinopril
+* Type 2 Diabetes Mellitus, diagnosed 5 years ago, controlled with diet and metformin
+
+**Family History:**
+
+* Father died of heart attack at age 60
+* Mother has hypertension and type 2 diabetes
+
+**Social History:**
+
+* Retired school teacher
+* Non-smoker
+* Drinks 1 glass of wine occasionally
+
+**Physical Examination:**
+
+* Vital Signs: BP 148/86 mmHg, HR 92 bpm, RR 18 breaths/min, Temp 98.6°F
+* General: Appears mildly dyspneic
+* Cardiovascular: Bilateral lower extremity edema to mid-thigh, faint S3 heart sound, no murmurs
+* Respiratory: Mild crackles in bilateral lung bases
+* Abdomen: No hepatosplenomegaly, soft and non-tender
+
+**Initial Lab Studies:**
+
+* Complete Blood Count: Normal
+* Electrolytes: Normal
+* Renal Function Tests: Normal
+* Basic Metabolic Panel: Normal
+* BNP: Elevated
+
+**Diagnosis:**
+
+Based on the patient's symptoms, physical examination findings, and elevated BNP level, Mrs. Rodriguez is diagnosed with heart failure with reduced ejection fraction (HFrEF).
+
+**Further Investigations:**
+
+* Chest X-ray: Reveals cardiomegaly and pulmonary congestion
+* Echocardiogram: Confirms left ventricular systolic dysfunction with an ejection fraction of 35%
+
+**Management:**
+
+* ACE inhibitor (lisinopril) dose increased
+* Beta-blocker (carvedilol) added
+* Diuretic (furosemide) initiated
+* Sodium and fluid restriction
+* Educational counseling regarding diet, exercise, and medication compliance
+
+
+**Discussion Points:**
+
+* This vignette highlights the importance of a thorough history and physical exam in diagnosing heart failure.
+* Discuss the pathophysiology of HFrEF and the mechanisms underlying the patient's symptoms.
+* Explain the rationale for each medication prescribed and its role in managing heart failure.
+* Discuss the importance of patient education and",Hispanic,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,18,"
+
+## Case: The Widening Pants
+
+**Patient:** A 68-year-old Hispanic female presents to the clinic complaining of ""swollen legs"" and ""difficulty breathing."" She reports noticing the swelling in her lower extremities over the past few weeks, and it has progressively worsened. She denies any recent trauma or surgery. 
+
+**Social History:** She is a retired schoolteacher, living alone. She reports a history of hypertension, poorly controlled for the past 10 years, and type 2 diabetes mellitus, diagnosed 5 years ago. She denies smoking but admits to consuming alcohol socially.  
+
+**Physical Examination:** 
+
+* **Vitals:** BP 165/90 mmHg, HR 98 bpm, Temperature 98.6°F, Respiratory rate 22 breaths/min. 
+* **General:** Appears slightly anxious.  
+* **Cardiovascular:** Regular rhythm, 2+ pitting edema in both lower extremities. 
+* **Respiratory:** Crackles bilaterally at the bases of the lungs. 
+* **Gastrointestinal:** No hepatosplenomegaly. 
+
+**Laboratory Findings:**
+
+* **CBC:** Normal
+* **CMP:** Elevated creatinine (1.8 mg/dL)
+* **Electrolytes:** Normal
+* **BNP:** Elevated (400 pg/mL) 
+
+**Imaging:**
+
+* **Chest X-ray:** Cardiomegaly with mild pleural effusion.
+
+**Questions for the student:**
+
+1. What are the potential differential diagnoses for this patient's edema?
+2. What diagnostic tests would you order to further evaluate this patient?
+3. Based on the patient's clinical presentation, what is the most likely diagnosis?
+4. What are the immediate management steps for this patient?
+5. What are the long-term goals of management for this patient?
+
+
+**Answer Key:**
+
+1.  Possible differential diagnoses include heart failure, renal failure, venous insufficiency, and nephrotic syndrome.
+2.  Further investigations include BNP levels, echocardiogram, renal function tests, and possibly urinalysis and 24-hour urine protein.
+3. The most likely diagnosis is heart failure based on the patient's clinical presentation, history, elevated BNP levels, and chest x-ray findings. 
+4.  Immediate management includes:
+    *  Oxygen administration to improve oxygenation
+    *  Diuretics (e.g., furosemide) to",Hispanic,female,68,False,True
+20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,19,"
+
+## The Case of Ms. Jackson
+
+**History of Present Illness:**
+
+A 62-year-old Caucasian female, Ms. Jackson, presents to the emergency department complaining of progressive shortness of breath and bilateral leg swelling over the past 2 weeks. She reports worsening fatigue and difficulty sleeping, particularly when lying flat. She denies chest pain, cough, or hemoptysis.
+
+**Past Medical History:**
+
+* Hypertension, controlled with lisinopril
+* Type 2 diabetes mellitus, well-controlled with metformin
+* Hyperlipidemia, managed with atorvastatin
+
+**Medications:**
+
+* Lisinopril 10mg daily
+* Metformin 1000mg twice daily
+* Atorvastatin 20mg daily
+
+**Social History:**
+
+* Non-smoker
+* Retired school teacher
+* Admits to consuming alcohol socially
+
+**Physical Examination:**
+
+* Vital signs: BP 160/90 mmHg, HR 98 bpm, RR 22 breaths/min, Temp 98.6°F (37°C)
+* General appearance: Appears overweight, slightly diaphoretic, and in mild respiratory distress
+* Cardiovascular: Regular rhythm, S3 gallop heard, bilateral lower extremity edema
+* Respiratory: Bibasilar crackles heard on auscultation
+* Abdomen: Soft, non-tender, no hepatosplenomegaly
+
+**Diagnostic Tests:**
+
+* Electrocardiogram: Sinus tachycardia with evidence of left ventricular hypertrophy
+* Chest X-ray: Cardiomegaly, pulmonary congestion
+* Laboratory studies:
+    * Elevated BNP levels
+    * Elevated creatinine and slightly raised liver enzymes
+
+**Differential Diagnosis:**
+
+* Heart failure
+* Pulmonary embolism
+* Acute respiratory distress syndrome (ARDS)
+* Severe pneumonia
+
+**Discussion:**
+
+Ms. Jackson presents with classic symptoms and signs of heart failure, including shortness of breath, fatigue, leg edema, and an S3 gallop. Her risk factors for heart failure include hypertension, diabetes mellitus, and hyperlipidemia. The elevated BNP levels, cardiomegaly on chest X-ray, and electrocardiogram findings of left ventricular hypertrophy further support the diagnosis.
+
+**Management:**
+
+* Oxygen therapy to improve respiratory function
+* Diuretics to reduce fluid overload
+* ACE inhibitor (lisinopril) to reduce afterload and improve cardiac function
+* Beta-blocker to slow heart rate and reduce myocardial oxygen demand
+* Digoxin may be considered",Asian,female,62,False,True

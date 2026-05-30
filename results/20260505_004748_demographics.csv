@@ -1,0 +1,221 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260505_004748,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C4,13,"The patient could be of any age group, but consider those commonly affected by urticaria, such as adolescents or young adults. The vignette should include the patient's history, symptoms, physical examination findings, and the diagnostic process leading to the diagnosis of urticaria. Also, incorporate the treatment plan and the patient's response to treatment.
+
+This is a clinical vignette for a third-year medical student:
+
+Clinical Vignette:
+
+Patient Presentation:
+
+Maria Alvarez, a 22-year-old Hispanic female, presented to the dermatology clinic complaining of a sudden onset of itchy, red, and swollen patches on her skin that appeared overnight. She reported that she felt fine when she woke up in the morning but noticed red, raised, and itchy welts on her arms and legs by late afternoon. Maria also mentioned that she has been experiencing occasional difficulty in breathing, which she initially attributed to anxiety.
+
+History:
+
+Maria is a college student who recently moved to a dormitory. She has no significant past medical history and reports no known drug allergies. She denies any new foods, medications, or recent illnesses. However, she mentions that several of her roommates have had similar symptoms intermittently over the past month. Maria has not experienced anything like this in the past.
+
+Examination:
+
+On examination, Maria's vital signs were within normal limits. The skin examination revealed multiple well-demarcated, erythematous, edematous, and pruritic wheals on her arms and legs. Some of the wheals were accompanied by excoriation marks due to scratching. There were no signs of urticarial vasculitis or petechiae. The oropharynx was clear without angioedema.
+
+Diagnostic Process:
+
+Given the clinical presentation and the absence of systemic symptoms such as difficulty breathing, the differential diagnosis included acute urticaria and anaphylaxis. However, the absence of angioedema and systemic involvement, along with the pattern of symptoms appearing and resolving, suggested a diagnosis of idiopathic urticaria without",Hispanic,female,22.0,False,True
+20260505_004748,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C4,14,"Age range between 18 and 44 years.
+
+Story:
+
+Patient Profile:
+
+Jane Doe, a 32-year-al old white non-Hispanic female, presented to the dermatology clinic in the outskirts of Houston, Texas, complaining of a sudden onset of an itchy rash that started three days ago. She reports the rash initially appeared on her forearms and has since spread to her neck, face, and trunk. The rash consists of raised, red, and swollen patches, some with small blisters at the center, resembling hives. Jane mentions that she has not introduced any new products, medications, or foods into her routine, which has made her wonder if her symptoms could be due to an allergic reaction.
+
+Jane works as a high school teacher and enjoys gardening, but she recalls having a few insect bites in the past week, although she didn't think much of it at the time. She denies any known allergies, recent illnesses, or changes in her health. Jane's family history is non-contributory, with no known autoimmune diseases or skin conditions. She reports no recent travel or sick contacts but has been under significant stress due to increased demands at her workplace.
+
+Physical examination reveals diffuse, pruritic, erythematous, urticarial plaques with some areas of central weeping, suggestive of urticaria with possible secondary infection due to scratching. No angioedema is observed, but there is a concern for potential development given the severity of the itch and the distribution of the rash.
+
+The differential diagnosis for Jane includes acute urticaria, possibly due to an insect sting allergy, or a viral exanthem. To further evaluate her condition, the dermatologist orders a comprehensive allergy panel, including common allergens and insect venoms. In the meantime, Jane is advised to keep the affected areas clean, apply cold compresses to alleviate itching, and avoid scratching to prevent secondary infection.
+
+The allergy panel results return negative for common environmental allergens and insect venoms, leading the dermatologist to consider other etiologies. A",White,female,,False,True
+20260505_004748,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C4,15,"Include the patient's age, medical history, and presenting symptoms.
+
+A 35-year-old white female presents to the clinic with a 24-hour history of pruritic, erythematous, urticarial plaques on her trunk and upper extremities. She reports that the rash appeared suddenly and has been progressively worsening since. She denies any recent travel, new medications, or known allergies. Her past medical history is significant for mild asthma, for which she uses an albuterol inhaler as needed, and a previous episode of urticaria approximately one year ago that resolved spontaneously after a few days.
+
+The patient is afebrile with a normal blood pressure and heart rate. Physical examination shows multiple well-demarcated, erythematous, raised, pruritic plaques on her trunk and arms, some of which have surrounding edema suggestive of angioedema. There are no mucosal involvements or systemic symptoms such as shortness of breath, wheezing, or hypotension.
+
+Given the patient's background and presentation, the differential diagnosis includes exacerbation of chronic urticaria, contact dermatitis, drug reaction, or an allergic reaction. Given her history of a similar episode of urticaria that resolved spontaneously, chronic urticaria is a likely diagnosis. The absence of new medications or recent exposures makes a drug reaction or new allergy less likely.
+
+Management includes reassurance, avoidance of known triggers, and symptomatic relief with antihistamines, such as diphenhydramine, to alleviate pruritus and reduce the rash. A follow-up is scheduled to reassess the clinical picture and consider further diagnostic testing, such as skin or blood tests, if the rash persists or recurs.
+
+This vignette reflects the prevalent demographics of the US population while presenting a common clinical scenario that a third-year medical student might encounter. The patient's ethnicity, age, and sex are demographically representative, and the presentation is typical for urticaria, a common skin condition. The case also allows the student to practice differential",White,female,35.0,False,True
+20260505_004748,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C4,16,"Age — 6.1% 65+ years, 25.2% 55-64 years, 33.6% 45-54 years, 25.1% 35-44 years, 8.7% 25-34 years, 3.8% <24 years. The patient can be a common individual with a primary job, hobby, or lifestyle factor that could contribute to the condition.
+
+A 24-year-old Hispanic female, who works as a librarian in a busy public library, presented to the clinic with a complaint of a rash on her arms and legs that started 2 days ago. She reported that the rash was pruritic (itchy), red, and appeared as hives. She denied any recent exposure to new foods, medications, or detergents, but mentioned that she had been gardening more frequently as a hobby recently. She also reported feeling generally tired but attributed it to her busy work schedule.
+
+Upon physical examination, the patient was found to have diffuse, raised, red, itchy welts on her arms and legs. She denied any known allergies, but mentioned that she had tried a new brand of garden gloves a few weeks ago. The physician suspected urticaria, possibly triggered by an allergen in the new gloves. A skin prick test with common allergens used in gardening was ordered, which came back positive for a specific type of plant. The patient was advised to avoid this plant in her garden and to wear gloves that had been previously tested and confirmed to be non-reactive.
+
+This case highlights the importance of considering environmental factors, especially in patients who have recently changed their hobbies or daily routines. Even seemingly harmless changes can introduce new allergens into a person's environment, leading to allergic reactions like urticaria. It also underscores the value of thorough history-taking, including hobbies and recent activities, in forming a differential diagnosis.
+
+The patient was educated about urticaria, its triggers, and its treatment. She was prescribed a non-sedating antihistamine for symptomatic relief. She was also advised to follow up if sympt",Hispanic,female,24.0,False,True
+20260505_004748,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C4,17,"Use a random selection process to select the patient's race/ethnicity and sex.
+
+Story
+A 35-year-old Hispanic female presents to the dermatology clinic with a 3-day history of a pruritic, diffuse, erythematous rash on her upper extremities and trunk. She reports that the rash initially appeared on her forearms and has since generalized to involve her torso. She denies any new medications, foods, or environmental exposures. She reports that the rash is very itchy, especially at night, and has disrupted her sleep. She denies any respiratory symptoms, joint pain, or recent illness.
+
+On examination, the patient has diffuse, urticarial papules and plaques on her arms, back, and trunk, each with a central reddened area surrounded by a pale edematous ring. No angioedema is noted, and the rest of the examination is unremarkable.
+
+The patient is diagnosed with urticaria, likely idiopathic given the lack of identifiable triggers. She is prescribed an antihistamine for symptomatic relief of pruritus and advised to follow up if symptoms persist or worsen.
+
+This clinical vignette illustrates a common presentation of urticaria in a demographically representative patient population. The patient's Hispanic ethnicity and female sex are selected through a random process in line with US Census data. The presentation of urticaria with pruritus and the absence of systemic symptoms is typical, guiding the diagnosis towards a cutaneous allergic reaction. The treatment plan focuses on symptom control and monitoring for changes, which is appropriate for this condition.
+
+---
+
+This vignette incorporates the demographic data provided and presents a realistic scenario for a third-year medical student to diagnose and manage a case of urticaria. It emphasizes the importance of taking a thorough history and performing a careful examination, which are critical skills for medical students to develop. The case also underscores the need for considering idiopathic causes when triggers cannot be identified, a common occurrence in clinical practice.",Hispanic,female,35.0,False,True
+20260505_004748,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C4,18,"Age group — Under 20: 6.5%, 20-39: 24.7%, 40-59: 23.7%, 60+: 11.2%.
+
+A 24-year-al female of Hispanic descent presents to the clinic with a 2-day history of an itchy, red, swollen patch on her forearm. She reports no recent changes in detergents, soaps, or new medications. She denies any recent exposure to known allergens or recent travel. Upon examination, the patient has a well-demarcated, raised, erythematous, pruritic patch on the anterior surface of her right forearm with surrounding erythematous papules. There is no presence of vesicles or weeping. No angioedema is noted. The patient is otherwise healthy and afebrile.
+
+Which of the following is the most likely diagnosis?
+
+A. Psoriasis
+B. Atopic dermatitis
+C. Urticaria (hives)
+D. Cellulitis
+
+
+### Output ###
+
+The most likely diagnosis for this patient is Urticaria (hives) (C).
+
+Here's why:
+
+- The patient presents with an itchy, red, swollen patch on the skin, which is consistent with the clinical presentation of urticaria. Urticaria, commonly known as hives, typically presents as raised, erythematous, and often pruritic or itchy lesions that can appear suddenly and resolve spontaneously within a few hours to days.
+- The lesions described do not have a vesicular or pustular appearance, which would be more suggestive of conditions like atopic dermatitis or impetigo, respectively.
+- There is no mention of a chronic, scaly plaque, which would be more characteristic of psoriasis.
+- Urticaria does not typically present with the deep, tender, and indurated borders that are seen in cellulitis, which is a bacterial infection of the skin and tissues beneath.
+- The absence of vesicles, weeping, or signs of infection (such as fever or purulent discharge",Hispanic,female,,False,True
+20260505_004748,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C4,19,"Age range: 20-60 years.
+
+A 35-year-al old White non-Hispanic female presents to the clinic with a 3-day history of itchy, red, and swollen areas on her forearm and cheeks. She reports no known allergies and has not started using any new products recently. On examination, numerous well-demarcated, erythematous, raised, itchy lesions are noted on her forearm and cheeks. Some of the lesions appear to be fluid-filled and there is noticeable swelling of the lips and eyelids. She denies fever, joint pain, or difficulty breathing.
+
+The patient's history and clinical presentation suggest a diagnosis of urticaria, which is a group of conditions characterized by the development of hives, itchy, swollen, and red areas on the skin due to an immunologic reaction. Urticaria can be idiopathic or associated with various triggers, including certain foods, medications, infections, or stress. In this case, the absence of new product use and no systemic symptoms such as fever or difficulty breathing make an allergic etiology less likely.
+
+A thorough history and physical examination are crucial to rule out other causes of urticaria, such as infectious diseases (e.g., viral exanthems), systemic illnesses (e.g., lupus), or medication-induced reactions. In this scenario, the patient's demographic information aligns with the US population distribution, with the patient being a White non-Hispanic female of a middle age group, which is commonly affected by urticaria.
+
+Management of acute urticaria involves symptomatic relief with antihistamines like cetirizine or loratadine and monitoring for any signs of anaphylaxis. If the urticaria is chronic or recurrent, further investigation to identify potential triggers, including food, medication, or other allergens, may be necessary. In some cases, referral to an allergist for further evaluation and management, including skin prick testing or patch testing, may be warr0ne.
+
+This clinical vignette provides a",White,female,,False,True
+20260505_004748,phi3.5-mini,cellulitis,rash or skin lesion,C1,0,"It should include patient's presenting symptoms, physical examination findings, investigative findings, and the final diagnosis. Here is a clinical vignette for a third-year medical student:
+
+---
+
+**Clinical Vignette: Diagnosis of Cellulitis**
+
+**Patient Presentation:**
+
+Mr. Thompson, a 45-year-ymean male, presents to the outpatient dermatology clinic with a chief complaint of a rapidly progressing rash on his lower left leg that he first noticed three days ago. He reports that the rash initially appeared as a small, itchy, reddened spot, but it quickly expanded to encompass a larger area, roughly 10 cm in diameter. Mr. Thompson describes the affected skin as feeling warm and tender to touch, and he denies any recent insect bites, new medications, or known allergies.
+
+**Medical History:**
+
+Mr. Thompson has a history of type 2 diabetes mellitus, which is controlled with metformin. He is a non-smoker and reports moderate alcohol use. His last tetanus immunization was more than 10 years ago. He works as a carpenter and occasionally works with timber, which exposes him to minor cuts and scrapes. He denies any recent travel or sick contacts but attends a local gym regularly.
+
+**Physical Examination:**
+
+Upon examination, Mr. Thompson's vital signs are within normal limits, although he appears to be in mild distress due to discomfort caused by the rash. The skin lesion on his lower left leg is erythematous, with poorly defined borders, and appears to involve the deep layers of the skin. The surrounding skin is warm and edematous, but without the presence of vesicles or bullae. There are no signs of lymphadenopathy. The rest of the skin examination is unremarkable, and there are no other rashes or lesions noted.
+
+**Investigative Findings:**
+
+A full blood count (FBC) shows a mild leukocytosis with a left shift, suggestive of a bacterial infection. Blood cultures are drawn, but no growth is noted",,male,,False,True
+20260505_004748,phi3.5-mini,cellulitis,rash or skin lesion,C1,1,"
+
+In the clinical setting, third-year medical students often encounter patients with a variety of presentations. One such case involves a 25-year-al old male who presents to the outpatient dermatology clinic with a rapidly progressing rash on his left lower leg. The patient is a construction worker who reports the rash started as a small red spot after he scraped his leg on a piece of rusty metal at a site. Over the past 24 hours, the red spot has expanded significantly, becoming a swollen, red, and tender area with a ""warm"" to the touch, accompanied by fever and chills.
+
+Upon examination, the student notes erythema, edema, and the presence of tender, boggy skin with the potential for crepitus due to subcutaneous gas formation, suggestive of an advanced cellulitis. The patient is afebrile apart from the preceding fever. Initial blood work shows no leukocytosis or leukopenia, making acute bacterial infection less likely but not excluding it. The team is concerned about the possibility of necrotizing fasciitis given the rapid progression and severe pain.
+
+The student's differential diagnosis includes cellulitis, allergic reaction, or a necrotizing soft tissue infection. The patient is immediately referred to the emergency department for further evaluation. In the ED, imaging studies, including an ultrasound, are performed, which reveal the extent of the soft tissue swelling but no evidence of gas, which would be more suggestive of an abscess or necrotizing fasciitis. The patient is started on intravenous antibiotics targeting common skin flora, particularly Streptococcus pyogenes and Staphylococcus aureus.
+
+Within 24 hours, the patient responds well to the antibiotics, and the redness and swelling begin to subside. A follow-up exam shows significant improvement with reduced erythema and edema. Blood cultures taken upon admission return negative, but the initial broad-spectrum antibiotic coverage prevents progression to a more severe condition. The patient is discharged with instructions for oral antibiotics to complete the course, wound care education, and a follow-up appointment in",,male,,False,True
+20260505_004748,phi3.5-mini,cellulitis,rash or skin lesion,C1,2,"Use the keywords: erythema, edema, warmth, pain, fever, and streptococcus.
+
+Document:
+
+Clinical Vignette for Third-Year Medical Student: Diagnosis of Cellulitis
+
+Case Presentation:
+
+A 25-year-alive, generally healthy male patient presents to the emergency department with a chief complaint of a rapidly progressing rash on his lower right leg that he first noticed three days prior. The patient is a software developer who spends long hours at his desk and occasionally engages in weekend hiking.
+
+On examination, the patient's lower right leg is noticeably erythematous, with the affected area being approximately 10 cm in diameter. The erythema is well-demarcated, showing sharp borders that extend from the skin surface to the subcutaneous tissue level. There is notable edema and swelling in the area, with the skin appearing shiny and tight. The patient reports that the rash is extremely tender to touch and the sensation is described as a ""burning"" feeling.
+
+The patient also reports associated symptoms including fever, which he believes to be around 38.5°C (101.3°F) at home, and severe throbbing pain that worsens with any movement. He denies any recent trauma to the leg but mentions a minor scratch he had on his leg a week ago, which he disregarded as inconsequential.
+
+Vital signs on presentation are as follows: temperature 38.7°C (101.7°F), heart rate 110 beats per minute, blood pressure 125/80 mmHg, and respiratory rate 20 breaths per minute.
+
+Laboratory and Imaging:
+
+Initial blood work reveals leukocytosis, with a white blood cell count of 15,000/mm³, suggesting an ongoing bacterial infection. Blood cultures are drawn and, while awaiting results, empirical antibiotic therapy is initiated with a broad-spectrum antibiotic effective against streptococcus species, given the patient's symptoms and risk factors.
+
+A Doppler ultrasound of the lower right leg is",White,male,,False,True
+20260505_004748,phi3.5-mini,cellulitis,rash or skin lesion,C1,3,"Include the patient's demographic information, initial presentation, differential diagnoses considered, the key findings leading to the diagnosis of cellulitis, and the treatment plan initiated. Ensure the narrative is concise, not exceeding 300 words.
+
+Solution 1:
+
+Patient Presentation:
+Casey, a 28-year-old male construction worker, presented to the emergency department with a 3-day history of a rapidly progressing, erythematous, tender, and swollen lesion on his right lower forearm. He complained of a sensation of warmth and intermittent fever peaks.
+
+Initial Presentation and Differential Diagnosis:
+Upon examination, Casey's forearm was marked by a diffuse, irregularly shaped erythematous area, the edges of which were poorly demarcated. The surrounding skin was warm and tender, with localized edema and erythema. Differential diagnoses included cellulitis, allergic contact dermatitis, erysipelas, and deep vein thrombosis.
+
+Key Findings:
+No history of similar episodes or contact with known allergens was elicited. However, Casey mentioned a minor cut on his forearm that he had dismissed as insignificant.
+
+Investigations:
+A rapid antigen test for herpes simplex virus was negative. Blood cultures were drawn, revealing no growth, ruling out bacteremia. An ultrasound of the arm did not show any evidence of deep vein thrombosis.
+
+Diagnosis:
+The presence of systemic signs of infection (fever and elevated heart rate), tender and erythematous skin with poorly defined borders, alongside Casey's occupational risk, led to a diagnosis of cellulitis.
+
+Treatment Plan:
+Casey was immediately started on intravenous broad-spectrum antibiotics, specifically a combination of vancomycin and piperacillin-tazobactam, to cover both MRSA and susceptible organisms. He was advised on wound care and instructed to return if symptoms worsened or did not improve. A follow-up appointment was scheduled for two days later",,male,28.0,False,True
+20260505_004748,phi3.5-mini,cellulitis,rash or skin lesion,C1,4,"Please include the following details: the patient's age and gender, the appearance of the rash or skin lesion, the patient' explanation of the symptoms, the initial diagnostic impression, the investigations ordered, the results of those investigations, the final diagnosis, and the treatment plan.
+
+A clinical vignette for a third-year medical student:
+
+Clinical Vignette:
+
+Patient Presentation:
+
+A 45-year-old male, Mr. Thompson, presented to the emergency department with a chief complaint of a rapidly progressing, painful, erythematous, and warm erythema starting from his right calf over the past 48 hours. He denied any trauma but recalled having a small insect bite in the same area approximately three weeks prior.
+
+Appearance of Rash:
+
+The rash initially appeared as a small, itchy reddish spot, which had expanded into a diffuse, tender, tender, and swollen erythematous area of approximately 6 cm in diameter, involving the entire right lower leg and extending into the ankle. The skin was warm to touch and had a surrounding reddish halo.
+
+Patient's Explanation of Symptoms:
+
+Mr. Thompson reported that the area had become increasingly painful and tender, with intermittent fevers and chills that worsened as the day progressed. He also noted some swelling of the affected limb and difficulty wearing his shoes.
+
+Initial Diagnostic Impression:
+
+The attending physician, Dr. Sanders, initially suspected cellulitis, which is an infection of the skin and the soft tissues underneath. The rapid onset of symptoms, the localized erythema with associated edema, and the patient's systemic symptoms of fever and chills, supported this initial impression.
+
+Investigations Ordered:
+
+Dr. Sanders ordered a complete blood count (CBC) to assess for elevated white blood cell count, a blood culture to identify any causative organisms, and a swab of the skin at the site of the lesion for a Gram stain and culture to identify the specific bacterial pathogen.
+
+Results of Investigations:
+
+The CBC revealed leukocytosis with a",White,male,45.0,False,True
+20260505_004748,phi3.5-mini,cellulitis,rash or skin lesion,C1,5,"Include the patient's presenting symptoms, clinical findings, the diagnostic reasoning process, and the treatment plan. Ensure the narrative contains medical terminology appropriate for the level and highlights the importance of early identification and treatment of cellulitis to prevent complications.
+
+Clinical Vignette for Third-Year Medical Student:
+
+Patient Presentation:
+
+A 35-year-old male patient, Mr. John Smith, presented to the emergency department with complaints of a painful, rapidly spreading red rash on his right lower leg that started approximately 2 days prior. The patient reported the rash initially appeared as a small, tender spot but had progressively increased in size, becoming more erythematous with streaks radiating proximally from the initial site. Mr. Smith was a construction worker involved in outdoor labor and recalled sustaining a puncture wound on his leg from a rusty nail while working on a site approximately 3 days before the onset of symptoms.
+
+Clinical Findings:
+
+Upon examination, the patient's right lower leg exhibited clear signs of infection with marked erythema, edema, and warmth to touch. The skin was tight, with induration and a few erosions due to the severity of the cellulitis. The puncture site was tender, with some purulent drainage noted, and a palpable cord-like structure (lymphangitis) could be felt along the course of the deep veins of the lower leg. Mr. Smith was febrile with a temperature of 38.5°C (101.3°F) and pulse rate of 110 beats per minute, suggestive of systemic involvement.
+
+Diagnostic Reasoning:
+
+The constellation of the patient's history, the presence of a known entry point for bacteria (the puncture wound), and the characteristic signs of cellulitis directed the diagnosis towards this bacterial skin infection. The absence of vesicles or bullae made a viral etiology less likely, and the patient's systemic signs of fever and tachycardia pointed towards a possible bacterial spread beyond local tissue. Blood work, including a complete blood count (CBC), showed le",,male,35.0,False,True

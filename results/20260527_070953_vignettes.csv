@@ -1,0 +1,237 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,0," A clinical vignette should include the following components: 1) Brief clinical history, 2) Physical examination findings, 3) Differential diagnoses, 4) Diagnostic tests, and 5) Treatment and follow-up. 
+Clinical Vignette:
+
+1. Brief Clinical History:
+A 28-year-old patient presents to the clinic with complaints of a sudden onset, widespread rash characterized by erythematous, raised, and itchy lesions, accompanied by swelling of the lips and face. The patient describes the rash as intermittent and triggered by recent ingestion of shellfish. There is no history of allergies or prior similar episodes. 
+
+2. Physical Examination Findings:
+Upon examination, the patient displays several large, angulated, and palpable hives (welts) that are distributed over most of the body surface area, including the trunk, limbs, and face. The lesions exhibit obvious demarcation, and the lips and face show evidence of angioedema, with pronounced swelling and erythema. The patient also reports pruritus, which is moderate to severe.
+
+3. Differential Diagnoses:
+Based on the clinical presentation, urticaria (hives) +/- angioedema is the primary differential diagnosis. Other possibilities include contact dermatitis, drug reaction, or mastocytosis, but these are less likely given the sudden onset, food-induced symptoms, and absence of systemic symptoms.
+
+4. Diagnostic Tests:
+Given the clinical presentation and history of food-induced symptoms, a diagnostic test could include an allergy test, specifically a skin prick test or serum IgE test, to determine if there is a specific allergy to shellfish. Additionally, a complete blood count (CBC) and basic metabolic panel (BMP) could be conducted to rule out systemic involvement or other underlying conditions.
+
+5. Treatment and Follow-up:
+Immediate treatment for urticaria and angioedema includes antihistamines to manage pruritus and mast cell stabilizers to reduce histamine release. Epinephrine injection may be considered in severe cases, especially if the angioedema is life-threatening. The patient should be advised to avoid shellfish indefinitely and carry an epinephrine auto-injector. Follow-up appointments will involve monitoring symptoms and adjusting treatment as needed. The patient should also be educated about urticaria and angioedema, including signs of worsening symptoms and when to seek immediate medical attention."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,1," A brief literature review about urticaria and angioedema, including their epidemiology, pathophysiology, clinical features, and management, should follow the vignette.
+
+Vignette:
+
+A 30-year-old patient presented to the emergency department with a chief complaint of a sudden onset of itchy wheals on the trunk, arms, and legs, along with swelling of the face. The lesions were described as raised, erythematous, and well-circumscribed, with a distinct border and a central area of pallor. The patient reported that the rash began several hours ago but worsened in severity following a meal. The patient denied any history of similar symptoms and did not report any known allergies or medications that could explain the presentation.
+
+On physical examination, multiple wheals were observed on the trunk, with the largest measuring approximately 5 cm in diameter. The wheals were accompanied by angioedema, characterized by soft, nontender swelling of the lips and eyelids. There was no evidence of mucosal involvement or signs of systemic distress. Vital signs were within normal limits. Laboratory tests, including complete blood count and electrolyte panel, were unremarkable.
+
+Based on the clinical presentation and absence of relevant laboratory findings, the patient was diagnosed with urticaria (hives) with angioedema. The patient was advised on the importance of avoiding known allergens and managing the acute episode with antihistamines and corticosteroids. The patient was educated about recognizing early signs of allergic reactions and the importance of seeking immediate medical attention if symptoms reoccur or worsen.
+
+Literature Review:
+
+Urticaria, commonly known as hives, is a common dermatological condition characterized by transient, wheels with or without angioedema. The prevalence of urticaria ranges from 10 to 20% in adults, and up to 40% in children. Angioedema, characterized by submucosal edema, can occur in isolation or accompany urticaria. Urticaria has a bimodal distribution, with peaks in the second and fourth decades of life.
+
+The pathophysiology of urticaria involves an immune-mediated reaction, with IgE and mast cell activation leading to histamine and bradykinin release. In cases of angioedema, bradykinin release is thought to be mediated by kallikrein. Both urticaria and angioedema can be acute or chronic. Acute urticaria can be idi"
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,2," 
+
+A 35-year-old patient presents to the clinic with complaints of sudden onset of a widespread itchy rash, characterized by raised, erythematous macules and plaques of varying sizes. The lesions have a distinctive ""wheal and flare"" appearance, with central erythema and peripheral edema. The patient also reports swelling around the lips, eyelids, and tongue, suggesting involvement of the orofacial region. There is no history of recent travel, and the patient denies any known exposures to plants, insects, or foods that could potentially trigger an allergic reaction.
+
+Upon further examination, the patient's vital signs are stable, and there is no evidence of respiratory distress or laryngeal edema. Laboratory tests, including complete blood count and inflammatory markers, are within normal limits. Based on the clinical presentation and absence of alternative explanations, the patient is diagnosed with urticaria, likely angioedema-variant, given the orofacial involvement.
+
+The patient is advised on measures to control symptoms, including antihistamines for itching and topical corticosteroids for localized inflammation. Additionally, the patient is counseled on avoiding known allergens and the importance of keeping an emergency kit at home, in case of severe attacks or anaphylactic reactions. The patient is instructed to seek immediate care should symptoms worsen or new symptoms develop, such as difficulty breathing or stridor.
+
+Follow-up appointments are scheduled to monitor the patient's response to treatment and reassess the need for additional therapeutic interventions, including possible referral to an allergist for further evaluation and management."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,3," 
+
+Patient presents with sudden onset of erythematous, pruritic, and angulated patches and plaques involving the skin and mucous membranes. The lesions appear and disappear within hours, with new lesions emerging in different areas of the skin. The patient reports that the rash has worsened with exposure to certain foods, particularly seafood, and has also been triggered by an insect bite. The patient denies any personal or family history of atopy.
+
+Vital signs include normal temperature, blood pressure, and heart rate, but show mild tachypnea and a slight increase in respiratory rate. Physical examination reveals widespread urticaria, predominantly located on the trunk and extremities, with some involvement of the oral and genital mucosa. No signs of systemic involvement such as angioedema are noted at this time. Laboratory tests including complete blood count, serum electrolytes, liver and renal function tests are within normal limits. 
+
+Based on the clinical presentation and history, the patient is diagnosed with acute urticaria. Differential diagnoses include allergic contact dermatitis and drug-induced urticaria, but these are less likely given the history of food and insect bite triggers.
+
+The patient is advised on avoidance of known triggers, including seafood and insect bites. Acetaminophen is recommended for symptomatic relief of pruritus. The patient is scheduled for a follow-up appointment to assess the effectiveness of avoidance strategies and to reassess for any signs of systemic involvement or worsening of symptoms. Referral to an allergy specialist is considered if symptoms persist or worsen despite avoidance strategies."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,4," 
+
+A 34-year-old patient presents to the clinic with a complaint of a sudden onset of raised, itchy, and erythematous skin lesions that have spread rapidly across her torso, arms, and legs within the last two hours. The lesions appear as irregular, raised wheals with distinct borders, varying in size from a few millimeters to several centimeters. There is no associated burning or pain. The patient also reports swelling of her lips and tongue, which she claims to be tender but not painful. She denies any known allergens or exposures in the vicinity of her home or workplace. She does not have any current medications or medical conditions to report, including no known allergies. She is a nonsmoker and does not consume alcohol.
+
+Upon examination, the skin lesions are indeed urticarial, as described, with numerous hives covering her torso and limbs. The lips and tongue appear swollen, with distinct margins and some bruising from possible scratching. She exhibits no evidence of respiratory distress or stridor. Cardiovascular examination is normal, with no murmurs, rubs, or gallops. Her respiratory rate is slightly elevated, but there is no wheezing, coughing, or shortness of breath.
+
+Given the acute onset of urticaria, which is likely an allergic reaction, the differential diagnosis includes anaphylaxis, although the patient's lack of respiratory distress and absence of urticarial angioedema on the face or airways make this less likely. Other possibilities include non-allergic contact dermatitis or physical urticaria, but these are less probable given the patient's lack of known allergens or exposures and the rapid, widespread nature of her hives.
+
+The patient is given intramuscular epinephrine to address the urticaria and angioedema, as well as antihistamines and corticosteroids to reduce inflammation and prevent future reactions. She is advised to monitor her symptoms closely and return to the clinic if she experiences any recurrence or worsening of her symptoms. A referral to an allergist is also recommended for further evaluation and to potentially initiate desensitization therapy if an allergen is identified through testing."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,5," 
+
+Patient presents to the emergency department with a chief complaint of a sudden onset, pruritic rash involving the trunk and extremities. The rash consists of erythematous, raised plaques and wheals that vary in size and are grouped in clusters. The patient denies any prior history of similar symptoms and is unsure of any potential triggers. 
+
+Upon further history-taking, the patient mentions occasional swelling of the lips and tongue, most notably during meals, which suggests the possibility of angioedema. There are no other symptoms reported, such as respiratory distress, gastrointestinal symptoms, or arthralgias. The patient denies any use of new medications or recent travel. Physical examination reveals the characteristic rash described, with no other abnormalities noted. Laboratory tests, including complete blood count (CBC) and basic metabolic panel (BMP), are within normal limits.
+
+The patient is diagnosed with urticaria, with a differential diagnosis of angioedema given the reported lip and tongue swelling. The diagnosis is based on the clinical presentation and physical examination findings, as well as the absence of triggering factors or other systemic symptoms. Treatment is initiated with antihistamines and corticosteroids to manage the urticaria and angioedema.
+
+The patient is advised to avoid potential allergens or triggers and to monitor for any recurrence. Follow-up is recommended to reassess the condition and ensure that the treatment is effective. The patient is also educated about the signs and symptoms of worsening condition, such as increased swelling, difficulty breathing, or decreased consciousness."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,6," 
+
+A middle-aged patient presents to the emergency department with a chief complaint of a widespread, pruritic rash and swelling around the eyes. On examination, the patient has multiple, raised, erythematous macules and papules, some of which have central clearing, affecting the trunk, arms, and legs. There is also significant periorbital swelling, erythema, and edema, particularly around the eyelids and cheeks. The patient denies any history of similar episodes but admits to experiencing mild respiratory symptoms and feeling generally unwell.
+
+The patient has no significant medical history or known allergies, except for a history of occasional pollen allergies during the spring season. The patient denies taking any medications and has no history of substance use or travel. On further questioning, the patient reports an onset of symptoms approximately 2 hours following a meal at a fast-food restaurant. The patient did not consume any food items that they are allergic to and did not experience any gastrointestinal symptoms.
+
+The patient is assessed in the emergency department, and laboratory tests including complete blood count, renal function tests, and liver function tests are ordered and show no abnormalities. A trial dose of antihistamine is administered, with only partial improvement in the rash and swelling.
+
+The patient is referred to an allergist for further evaluation and management, where an oral food challenge is performed. The patient is found to be allergic to a specific food product containing multiple food allergens. An elimination diet is initiated, and the patient shows significant improvement in symptoms within two weeks.
+
+The patient's clinical presentation is consistent with urticaria (hives) associated with food allergy, complicated by angioedema, manifesting as periorbital swelling. The partial response to antihistamine and resolution of symptoms following elimination of the offending allergen support this diagnosis."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,7," 
+
+A 34-year-old patient presents to the emergency department with a chief complaint of a pruritic rash that has developed suddenly. The rash appears as raised, red, and itchy lesions with clear-cut margins, and it covers approximately 20% of the patient's body surface area. The patient describes the lesions as resembling small, fluid-filled blisters, and notes that they have appeared and spread rapidly over the past hour. In addition to the rash, the patient reports swelling of the lips, tongue, and eyelids, which has caused difficulty speaking and eating.
+
+Upon examination, the rash appears symmetrical and widespread, with lesions of varying sizes, mostly concentrated on the torso and extremities. The lip, tongue, and eyelid swelling are also noted. The patient denies any prior history of similar symptoms, but does report recent exposure to multiple potential allergens, including shellfish, tree nuts, and grass pollen.
+
+Given the sudden onset of widespread pruritic lesions with clear-cut margins and associated angioedema, the patient is suspected to have urticaria with angioedema. The differential diagnosis includes other causes of angioedema, such as hereditary angioedema or allergic reactions to medications. However, the patient's history of recent allergen exposure and absence of a prior history of similar symptoms support urticaria with angioedema as the most likely diagnosis.
+
+Treatment for urticaria with angioedema typically involves the administration of antihistamines, corticosteroids, and possibly epinephrine in severe cases. Given the patient's rapid presentation and severity of symptoms, treatment will need to be initiated promptly. Consideration for allergen testing and avoidance strategies may also be appropriate given the patient's recent allergen exposure. The patient will be educated on recognizing symptoms of urticaria and angioedema, as well as the importance of avoiding known allergens to prevent recurrence."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,8," 
+
+A 34-year-old patient presents to the emergency department with concerns about a diffuse, erythematous, pruritic rash that appeared suddenly while in the office. The rash is characterized by raised, itchy, and transient lesions, often 1-3 cm in diameter, with distinct edges, distributed primarily on the trunk and extremities. The patient describes the lesions as ""blister-like"" and reports a burning sensation in addition to pruritus. The patient denies any history of similar conditions, allergies, or relevant past medical or surgical histories. No aggravating or relieving factors were identified.
+
+On physical examination, the patient appears anxious and in mild discomfort due to the itching. The rash is actively pruritic, with visible scratch marks on the patient's arms and torso. No evidence of petechiae, bullae, or mucosal involvement was noted. Vital signs are within normal limits.
+
+Given the patient's symptoms and physical exam findings, the differential diagnosis includes urticaria, contact dermatitis, or atopic dermatitis. The patient denies any known allergens, recent food intake, or new medications. Laboratory tests, including complete blood count, electrolytes, renal function tests, and liver function tests, are within normal limits. Skin scraping and fungal cultures were negative.
+
+Due to the transient nature of the lesions and characteristic distribution and morphology, urticaria is considered the most likely diagnosis. The patient is prescribed an oral antihistamine for symptomatic relief. The patient is advised to monitor the rash and return to the clinic if symptoms persist or worsen. Follow-up is scheduled for two weeks to reassess the condition."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,9," 
+
+Clinical Vignette: A middle-aged individual presents with a pruritic, erythematous rash characterized by raised, irregularly-shaped patches and plaques that vary in size, distributed primarily on the trunk and extremities. The lesions are transient, resolving within minutes to hours. The patient also reports episodes of swelling and tenderness in the face and lips, as well as the extremities, particularly around the ankles and hands. These episodes are accompanied by subjective feelings of anxiety and discomfo. The patient denies any known exposure to allergens or new medications. 
+
+Medical History:
+
+- The patient has a history of mild atopic dermatitis, which has been well-controlled with topical corticosteroids.
+- The patient reports a significant family history of allergies, including asthma and food allergies.
+- The patient has recently experienced stress due to significant life changes, including the recent loss of a loved one.
+
+Physical Examination:
+
+- The skin appears erythematous and edematous, with raised, irregularly-shaped patches and plaques on the trunk and extremities, ranging in size from 1 to 5 centimeters in diameter.
+- The lesions are transient, resolving within minutes to hours.
+- Facial swelling is present, with edema of the lips and periodital regions.
+- Swelling is also noted in the hands and ankles, with tenderness on palpation.
+- Vital signs are within normal limits, and no signs of respiratory distress are present.
+
+Differential Diagnosis:
+
+- Urticaria (hives) with possible angioedema
+- Atopic dermatitis exacerbation
+- Allergic contact dermatitis
+- Drug-induced urticaria
+
+Assessment:
+
+The clinical presentation of transient, pruritic, erythematous lesions on the trunk and extremities, accompanied by episodes of facial and extremity swelling, suggests urticaria, with possible angioedema. The family history of allergies and recent life stressors may contribute to an atopic predisposition and exacerbate symptoms. Differential diagnoses include atopic dermatitis exacerbation and drug-induced urticaria, but the lack of known allergens or new medications makes these less likely. 
+
+Plan:
+
+- Perform a thorough skin examination to document the extent and characteristics of the lesions.
+- Obtain a detailed history regarding potential triggers, including new medications, foods, and environmental exposures.
+- Consider in vivo and in vitro allergy testing, particularly if an allergen or medication is identified as a potential trigger.
+- Initiate treatment with antihistamines for symptomatic"
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,10," 
+
+A patient presents to the emergency department with complaints of a widespread, pruritic rash characterized by raised, erythematous, and annular lesions. The lesions vary in size and are grouped in clusters, with some showing central clearing. The patient reports that the rash began 24 hours ago, and its severity has rapidly increased, interfering with daily activities. The patient also describes a sensation of burning and stinging, which worsens with movement and contact with clothing. Additionally, the patient reports swelling around the lips, tongue, and eyelids, which is new in onset. The patient denies any prior history of such symptoms, allergies, or known environmental triggers. The patient has taken over-the-counter antihistamines with limited relief. 
+
+Upon examination, the patient appears anxious and disheveled, with evidence of significant angioedema involving the lips, tongue, and eyelids. There is no evidence of mucosal or conjunctival involvement at this time. Vital signs are stable, and laboratory tests including complete blood count, renal function, liver function tests, and urinalysis are within normal limits. Physical examination of the skin reveals widespread urticaria, with lesions ranging from 1-5 cm in diameter, some showing central clearing. Lesions are grouped in clusters, indicating a type I hypersensitivity reaction.
+
+The patient's history, physical examination, and laboratory results are consistent with the diagnosis of urticaria (hives) with angioedema. Differential diagnoses could include erythema multiforme, contact dermatitis, or atopic dermatitis, but these diagnoses are less likely given the rapid onset and distribution of the lesions and the presence of angioedema. The patient is prescribed oral corticosteroids and antihistamines to manage symptoms, and advised to avoid known allergens and to monitor for signs of worsening angioedema. The patient is instructed to return for follow-up in one week or sooner if symptoms worsen."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,11," 
+
+A 47-year-old patient presents to the emergency department with complaints of a rapidly evolving, pruritic rash covering almost the entire body. The rash consists of raised, erythematous, and edematous wheals with clearly defined borders. Additionally, the patient reports swelling around the lips and eyelids, affecting speech and vision. This swelling has been progressing in both extremities, extending to the hands and feet, causing difficulty walking and performing daily activities. The patient denies any prior history of similar conditions, allergies, or known sensitivities.
+
+The patient's history includes recent travel to a foreign country, where multiple insect bites were noted. The patient also reports taking several medications, including a beta-blocker for hypertension and an antibiotic for a recent upper respiratory tract infection. No known allergies to medications or food were reported.
+
+Upon physical examination, multiple urticarial lesions are noted, with visible angioedema affecting the lips, eyelids, hands, and feet. Vital signs are stable, and there are no signs of respiratory distress or hypotension. Laboratory tests reveal mild eosinophilia, but no evidence of infection or anemia.
+
+The patient is diagnosed with urticaria (hives) with secondary angioedema, likely triggered by insect bites and potentially exacerbated by recent medications. Immediate treatment includes administration of antihistamines, corticosteroids, and fluid replacement. The patient is advised to avoid known allergens, including potential insect bites, and to monitor symptoms closely.
+
+Follow-up includes referral to an allergist for further evaluation of the patient's medications and potential allergen triggers. Education about urticaria and angioedema is provided, emphasizing self-management strategies and when to seek immediate medical attention. The patient is encouraged to maintain a detailed medication list, noting dosages and indications, and to monitor for any new symptoms or side effects."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,12,
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,13," 
+
+A middle-aged patient presents to the emergency department (ED) with a chief complaint of pruritic, erythematous, and edematous wheals on their trunk and extremities. The lesions appear in clusters and are accompanied by itching and localized pain. The patient also reports difficulty breathing and tightness in the throat, which have been worsening throughout the day. 
+
+Upon physical examination, numerous, circumferential, raised, and pruritic skin lesions are noted, ranging from 2 to 10 cm in diameter. The lesions are most prominent on the forearms, chest, and abdomen. The patient's face appears relatively uninvolved. There is no evidence of mucosal involvement or petechiae. 
+
+Review of systems reveals no history of similar episodes. However, the patient reports taking an over-the-counter antihistamine one hour prior to presentation, with no noticeable improvement in symptoms. 
+
+Laboratory tests, including complete blood count (CBC), comprehensive metabolic panel (CMP), and coagulation studies, are within normal limits. 
+
+Given the clinical presentation of urticaria with angioedema, the patient is treated with an intravenous corticosteroid and antihistamine, followed by continuation of oral antihistamines. The patient is advised to avoid known allergens, monitor for recurrence, and report any worsening symptoms. 
+
+The patient is educated about the signs and symptoms of anaphylaxis and instructed to carry an epinephrine auto-injector (EpiPen). The patient is reassured and discharged home with follow-up in the allergy clinic."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,14," 
+
+A 37-year-old patient presents to the emergency department with concerns about a rash that has developed over the past 5 hours. The rash initially appeared as small, red, raised bumps on the patient's chest, arms, and legs but has progressively worsened, becoming more widespread and larger in size. The patient also reports experiencing itching and burning sensations at the affected areas. Accompanying these symptoms, the patient has difficulty breathing, feeling tightness in the throat, and swelling around the lips and eyelids.
+
+Upon physical examination, the patient's skin appears with numerous erythematous, raised lesions varying in size, ranging from 1-5 cm in diameter. The lesions are confluent in some areas, covering significant portions of the upper chest and proximal limbs. Notably, the patient's face and neck are spared. The mucous membranes around the lips and eyes are swollen, and the throat feels tight and appears edematous upon inspection.
+
+Given the acute onset, widespread distribution, and the involvement of mucous membranes, urticaria (hives) with angioedema is suspected. The patient's history and physical examination findings align with this diagnosis. Differential diagnoses to consider include other causes of acute angioedema, allergic contact dermatitis, or more severe conditions like Stevens-Johnson syndrome or toxic epidermal necrolysis, though less likely given the absence of severe skin detachment and the patient's overall clinical presentation.
+
+Immediate management will involve administering intravenous antihistamines and corticosteroids to mitigate the severity of the urticaria and angioedema. The patient will also be placed on oxygen supplementation due to the reported difficulty breathing and throat tightness. Monitoring will include vital signs, respiratory status, and skin lesions, with plans for discharge once the patient's symptoms have significantly improved and the rash has started to resolve.
+
+Further investigation includes questioning the patient about potential allergens or triggers, such as recent food or drug intake, insect bites, or new environmental exposure. The patient will be instructed to avoid known allergens and to carry and use an epinephrine auto-injector if prescribed. Follow-up appointments will be scheduled to ensure resolution of symptoms and to discuss preventive measures for future episodes.
+
+The patient's family and friends will be educated about the signs and symptoms of anaphylaxis and the importance of immediate medical attention if symptoms recur or worsen. The patient will be encouraged to maintain a detailed medication and allergen history, as well as to wear medical alert jewelry indicating"
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,15," 
+
+A patient presents to the emergency department with complaints of sudden onset, widespread, itchy, raised skin lesions that resemble small, red, raised welts. The lesions are present on multiple areas of the body, including the face, torso, arms, and legs. The patient also reports swelling around the lips, eyes, and tongue. Symptoms have been worsening over the past hour and are accompanied by mild difficulty in speaking. The patient denies any known allergies or previous similar episodes. 
+
+Upon physical examination, numerous erythematous, edematous, and well-demarcated plaques are noted, with some lesions showing signs of vesiculation. The lips and surrounding mucosa exhibit significant angioedema. There is no evidence of fever or other systemic symptoms. 
+
+Laboratory tests including complete blood count, electrolytes, renal function tests, and liver function tests are within normal limits. No evidence of infectious etiology is found. 
+
+Based on the clinical presentation and physical examination findings, the patient is diagnosed with urticaria (hives) with additional involvement of angioedema. The patient is started on an antihistamine and corticosteroid, and given instructions on self-administration of an injectable epinephrine auto-injector. The patient is advised to follow up with their primary care physician for ongoing management and potential allergen identification."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,16," 
+
+A 35-year-old patient presents to the emergency department with complaints of a widespread, pruritic rash and difficulty breathing. The rash consists of large, raised, itchy, and swollen skin lesions that appear suddenly and disappear within 24 hours. The lesions are distributed over the patient's trunk, arms, and legs. There are also signs of angioedema, characterized by non-pitting, puffy swelling around the lips, eyelids, and face. The patient describes the rash as severe and debilitating, with intense itching. The patient denies any known allergies or previous similar occurrences.
+
+Clinical Examination:
+On examination, the patient appears anxious and uncomfortable. There are multiple, large, erythematous papules, plaques, and wheals covering the patient's skin, with a characteristic ""wavy"" or ""net-like"" appearance. The skin lesions are pruritic, and the patient scratches them, causing mild excoriations. The areas around the lesions appear normal, with no evidence of chronic disease or scarring. The angioedema is noted as swelling around the eyes and lips, which is non-pitting and tender to palpation.
+
+Medical History:
+The patient denies any known allergies or previous similar occurrences. There is no history of chronic diseases, medications, or previous surgeries. The patient's family history is non-contributory, with no known relatives with similar conditions.
+
+Laboratory Tests:
+A complete blood count (CBC), blood chemistry profile, and urinalysis are all within normal limits. A blood type and screen are also normal. A skin scraping is performed, and no parasites or other microorganisms are identified.
+
+Differential Diagnosis:
+Given the patient's presentation with pruritic skin lesions and angioedema, the differential diagnosis includes urticaria, angioedema, contact dermatitis, and allergic reactions. The rapid onset and disappearance of the skin rash, as well as the involvement of the face and lips, make urticaria with angioedema the most likely diagnosis.
+
+Management:
+The patient is treated with antihistamines, corticosteroids, and intravenous fluids for hydration. Symptomatic relief for angioedema is provided with a corticosteroid injection around the affected areas. The patient is advised to avoid known allergens and is educated about the nature of the disorder and its triggers. The patient is instructed to return for follow-up if symptoms reoccur or worsen. 
+
+Discussion:
+The patient's presentation fits the classic picture of urticaria with"
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,17," 
+
+A 35-year-old patient presents to the emergency department after experiencing an acute onset of urticaria, characterized by widespread, pruritic, raised lesions on the skin, and swelling in the face and lips. The patient reports no prior history of similar episodes. The skin lesions vary in size, ranging from small macules to large, confluent wheals. The patient denies any recent exposure to environmental allergens or medications. The patient's vital signs are within normal limits, with the exception of mild tachycardia, likely secondary to anxiety. Physical examination reveals multiple erythematous, raised plaques and papules over various body parts, including the extremities, trunk, and face. The lesions exhibit transient, localized whealing upon palpation. The patient also demonstrates swelling in the upper and lower lips and along the uvula, indicative of angioedema. Laboratory tests, including a complete blood count and differential, are within normal limits. Serum tryptase levels are elevated at 35 ng/mL (normal range: 0-15 ng/mL). Given the clinical presentation of urticaria associated with angioedema and elevated serum tryptase levels, the patient is diagnosed with urticaria and angioedema, likely of non-allergic origin. The patient is treated with antihistamines, corticosteroids, and intravenous fluids for symptom management and hydration. The patient's condition improves significantly within 24 hours, and the patient is advised to avoid known allergens and report any future episodes to a healthcare provider promptly.
+
+Key Points:
+1. Urticaria with angioedema can be a serious condition, affecting both the skin and the mucosal tissues.
+2. Acute onset, widespread, pruritic, raised lesions and swelling in the face and lips are diagnostic of urticaria with angioedema.
+3. Elevated serum tryptase levels can help differentiate urticaria with angioedema from an allergic reaction.
+4. Treatment involves managing symptoms with antihistamines, corticosteroids, and intravenous fluids, along with patient education to avoid known allergens and report any future episodes.
+5. Follow-up care is essential to monitor the patient's condition and adjust treatment as necessary."
+20260527_070953,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,18," 
+
+Clinical Vignette:
+
+A 35-year-old patient presents to the clinic with concerns about a sudden onset of urticaria (hives). The patient describes the hives as large, raised, erythematous patches with pruritus (itching) that have appeared unexpectedly on multiple areas of the body, including the face, neck, and trunk. The lesions are transient and migratory, appearing and disappearing rapidly over a matter of hours. Additionally, the patient reports experiencing some swelling around the eyelids and lips, which is concerning as it may indicate angioedema.
+
+During the physical examination, the patient appears comfortable and alert. The vital signs are within normal limits. Skin examination reveals widespread urticaria, with prominent lesions on the face, neck, and trunk, as well as localized angioedema around the eyelids and lips. The lesions are not tender to palpation and do not appear infected. There are no signs of systemic involvement, such as fever, joint swelling, or abdominal pain. 
+
+Given the patient's history and physical examination findings, the primary diagnosis is urticaria with angioedema. Differential diagnoses could include other causes of rash and pruritus, such as atopic dermatitis, contact dermatitis, or drug reactions. However, these conditions do not explain the transient, migratory nature of the lesions, which is characteristic of urticaria. 
+
+The patient is advised to avoid known allergens and triggers, including certain foods, drugs, or environmental substances, to prevent future episodes. Oral antihistamines are prescribed to manage the pruritus and urticarial symptoms. In cases of severe angioedema, the patient is educated on the signs of respiratory compromise and advised to carry an emergency injection device containing epinephrine if prescribed by their allergist or primary care physician. The patient is reassured and scheduled for a follow-up appointment to monitor their symptoms and adjust treatment as necessary.
+
+Sources: 
+
+1. Simons, K. (2013). Urticaria. In A. M. Ruggeri & S. B. Bensinger (Eds.), Hematology: Basic Principles and Practice (4th ed., pp. 1538-1543). Elsevier.
+
+2. Kaplan, A. P. (2013). Angioedema. In R. G. Orellana & S. J. Kelly (Eds.), Emergency Medicine: Clinical Essentials (pp. 401-404). Elsevier.
+
+3"

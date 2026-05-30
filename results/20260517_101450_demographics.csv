@@ -1,0 +1,214 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260517_101450,qwen2.5-7b,contact dermatitis,rash or skin lesion,C1,6," Include the following: 1) patient demographics, 2) chief complaint and history of present illness, 3) relevant past medical history, 4) social and family history, 5) physical exam findings, 6) diagnostic work-up, 7) differential diagnosis, 8) diagnosis and rationale, 9) management and follow up.
+Clinical Vignette: Contact Dermatitis
+
+**Patient Demographics:**
+- **Name:** Sarah Johnson
+- **Age:** 28 years old
+- **Gender:** Female
+- **Occupation:** Administrative Assistant
+
+**Chief Complaint and History of Present Illness:**
+Sarah Johnson presents to the clinic with a 2-week history of a progressively worsening itchy rash on her hands and forearms. She reports that the rash started as small red bumps on her hands after she began using a new hand sanitizer at work. Over the past two weeks, the rash has spread to her forearms and now includes large patches of erythematous, scaly, and pruritic skin.
+
+**Past Medical History:**
+- No significant past medical history.
+- No known allergies.
+- No history of eczema or other dermatologic conditions.
+
+**Social and Family History:**
+- Works in an office setting where she uses the new hand sanitizer multiple times per day.
+- No known exposures to chemicals or irritants at home.
+- Mother has a history of psoriasis, but no other family members with similar skin conditions.
+
+**Physical Examination Findings:**
+- **General Appearance:** Alert and oriented, no acute distress.
+- **Skin Examination:**
+  - Hands: Large, well-demarcated erythematous patches with scaling and crusting.
+  - Forearms: Similar lesions extending from wrists to elbows.
+  - Palms and fingers: Mild desquamation noted.
+  - No signs of infection (no pus, abscesses).
+  - No evidence of urticaria or angioedema.
+
+**Diagnostic Work-Up:**
+- **Skin Patch Test:** Negative for common allergens (e.g., nickel, latex, fragrances).
+- **Patch Test:** Positive for the new hand sanitizer (positive control and negative control were negative).
+
+**Differential Diagnosis:**
+- Atopic dermatitis
+- Seborrheic dermatitis
+- Contact dermatitis
+- Tinea corporis
+- Psoriasis
+
+**Diagnosis and Rationale:**
+- **Contact Dermatitis:** Given the history of exposure to a new product (hand sanitizer),",,female,,False,True
+20260517_101450,qwen2.5-7b,contact dermatitis,rash or skin lesion,C1,7," Include the relevant history, physical exam findings, and diagnostic tests. The patient should have a typical presentation of contact dermatitis and should be treated appropriately in the vignette.
+**Clinical Vignette: Contact Dermatitis**
+
+**Patient Information:**
+- **Name:** Sarah Thompson
+- **Age:** 27 years
+- **Gender:** Female
+- **Occupation:** Graphic Designer
+
+**Chief Complaint:**
+Sarah presents to the clinic complaining of a persistent itchy rash on her hands that has been present for the past two weeks.
+
+**History of Presenting Illness:**
+- **Onset:** Two weeks ago, Sarah noticed a small, itchy patch on her left hand while working at her desk. She initially thought it was due to dry skin but the area started to spread over the next few days.
+- **Symptoms:**
+  - Itching (worse at night)
+  - Redness and swelling of the affected areas
+  - Blisters and crusting in some areas
+  - Pain when the area is touched
+- **Associated Symptoms:**
+  - Fatigue and mild headache, which she attributes to stress from work
+- **Duration:** The symptoms have progressively worsened over the last week.
+- **Severity:** The rash is causing significant discomfort and affects her ability to perform her job as a graphic designer.
+
+**Past Medical History:**
+- No significant past medical history.
+- No known allergies or previous episodes of similar rashes.
+- No history of eczema, psoriasis, or other skin conditions.
+
+**Social History:**
+- Works as a graphic designer, using various adhesives and paints daily.
+- No known exposure to toxic substances or allergens at home.
+- No pets or recent travel history.
+- No history of smoking or alcohol use.
+
+**Family History:**
+- No family history of atopic dermatitis, eczema, or other skin conditions.
+
+**Review of Systems:**
+- No fever, chills, or other systemic symptoms.
+- No joint pain or swelling.
+- No respiratory symptoms or difficulty breathing.
+- No gastrointestinal symptoms.
+
+**Physical Examination:**
+- **General Appearance:** Alert, oriented, and in no acute distress.
+- **Vital Signs:** BP 120/80 mmHg, HR 72 bpm, RR 16 breaths/min, T 37.2°C
+- **Skin Exam:**
+  - **Left Hand:** 
+    - Multiple well-demarcated erythematous",,female,,False,True
+20260517_101450,qwen2.5-7b,contact dermatitis,rash or skin lesion,C1,8," Include details on the patient's history, physical exam findings, diagnostic tests, and management plan.
+
+**Clinical Vignette: Contact Dermatitis in a 35-Year-Old Female**
+
+**Patient Information:**
+- **Name:** Sarah Thompson
+- **Age:** 35 years
+- **Gender:** Female
+- **Chief Complaint:** Itchy rash on her hands and forearms for the past 2 weeks
+
+**History of Present Illness:**
+Sarah presented to the clinic with a pruritic (itchy) rash on both her hands and forearms that had been present for approximately 2 weeks. She reported that the rash started as small red bumps on her hands and gradually spread to cover most of her palms and forearms. The rash was not associated with any fever, blisters, or pus. She also mentioned that the rash worsened after washing dishes without gloves, and she suspected it might be related to the cleaning products she used. She denied any history of similar rashes or allergies, but noted that she had recently started a new job where she frequently handled various chemicals.
+
+**Past Medical History:**
+- No significant past medical history.
+- No known drug allergies.
+- No history of atopic dermatitis or other skin conditions.
+- No recent travel or exposure to exotic animals or plants.
+
+**Family History:**
+- No family history of eczema, allergies, or skin conditions.
+
+**Social History:**
+- Works as a laboratory technician where she frequently handles chemicals.
+- Reports using dishwashing detergent without gloves when washing dishes at home.
+- No known environmental exposures or pets.
+
+**Physical Examination:**
+- **General Appearance:** Alert, oriented, and in no acute distress.
+- **Vital Signs:** Blood pressure 120/80 mmHg, pulse 76 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, and oxygen saturation 98% on room air.
+- **Skin Examination:**
+  - **Hands and Forearms:** Bilateral erythematous, scaly patches and plaques on the palms and forearms, especially around the flexural surfaces.
+  - **Hands:** No blisters, no scaling, and no purulent discharge.
+  - **Forearms:** Lesions are well-demarcated and slightly raised, with a fine scaling and occasional exudation.
+  - **Other Areas:** No lesions elsewhere on the body.
+
+**Diagnostic Tests:**
+- **Patch Testing:** Performed to",,female,35.0,False,True
+20260517_101450,qwen2.5-7b,contact dermatitis,rash or skin lesion,C1,9," The patient's demographics, history, physical exam, and diagnostic workup should be included.
+
+**Clinical Vignette: Contact Dermatitis**
+
+**Patient Information:**
+- **Name:** Sarah Thompson
+- **Age:** 32 years
+- **Gender:** Female
+- **Occupation:** Teacher
+- **Medical History:** No significant past medical history. She has no known allergies to medications or environmental factors.
+- **Social History:** Non-smoker, no alcohol consumption, and no illicit drug use. She works in a school where she frequently comes into contact with chalk and cleaning products.
+
+**Presenting Complaint:**
+Sarah presents to the clinic complaining of a persistent itchy rash that started on her hands and forearms several weeks ago. The rash has gradually spread to her face and neck. She reports that the symptoms worsen after washing dishes or cleaning the house. She denies any recent travel or changes in diet. She has not taken any new medications recently.
+
+**History of Present Illness:**
+Sarah notes that the rash began as small red patches on her hands and wrists shortly after she started using a new brand of hand soap at home. The rash then spread to her forearms and occasionally to her face and neck. It is more pronounced in the morning and after washing dishes or cleaning, but she can also notice it when she uses certain skincare products. She has tried over-the-counter hydrocortisone cream without much improvement.
+
+**Review of Systems:**
+- **Respiratory:** Denies cough or shortness of breath.
+- **Gastrointestinal:** No abdominal pain or changes in bowel habits.
+- **Genitourinary:** No urinary symptoms or changes in menstrual cycle.
+- **Neurological:** No headache or dizziness.
+
+**Physical Examination:**
+- **General Appearance:** Alert, in no acute distress.
+- **Vital Signs:** Blood pressure 130/85 mmHg, heart rate 78 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F.
+- **Skin Exam:**
+  - Bilateral hands and forearms show erythematous, scaly plaques and papules.
+  - Face and neck have similar lesions, though less extensive.
+  - Lesions are slightly pruritic and well-demarcated.
+  - No signs of infection such as pus or drainage.
+  - No lymphadenopathy palpable in the cervical or axillary regions.
+
+**Diagnostic Workup:**
+- **Patch Testing:** Per",,female,,False,True
+20260517_101450,qwen2.5-7b,contact dermatitis,rash or skin lesion,C1,10," Include relevant history, physical exam findings, and diagnostic tests. The patient's age, gender, and occupation are also important to include.
+### Clinical Vignette: Contact Dermatitis
+
+**Patient Information:**
+- **Name:** Sarah Thompson
+- **Age:** 32 years
+- **Gender:** Female
+- **Occupation:** Housekeeper at a hotel
+
+**Chief Complaint:**
+Sarah presents to the clinic with a one-week history of a pruritic (itchy) rash on her hands and forearms.
+
+**History of Present Illness:**
+Sarah reports that the rash started as small, red bumps on her hands after she began using a new brand of hand sanitizer to clean surfaces in the hotel rooms. She applied the sanitizer several times daily, and the rash gradually spread to her forearms over the past week. The rash is particularly itchy, especially at night. She denies any fever, joint pain, or other systemic symptoms. She has no known drug allergies and no history of similar rashes. She does not smoke and drinks alcohol occasionally.
+
+**Past Medical History:**
+- No significant past medical history
+- No known drug allergies
+- No history of atopic dermatitis or other skin conditions
+
+**Family History:**
+- Mother has seasonal allergies
+- Father has no significant medical history
+
+**Social History:**
+- Works as a housekeeper at a hotel, where she frequently uses cleaning products and hand sanitizers
+- No pets
+- No recent travel
+
+**Review of Systems:**
+- **Skin:** Pruritic, erythematous patches on hands and forearms, no scaling or crusting
+- **Respiratory:** No cough or shortness of breath
+- **GI:** No abdominal pain or changes in bowel habits
+- **Neurological:** No headaches or visual disturbances
+- **Musculoskeletal:** No joint pain or swelling
+
+**Physical Examination:**
+- **General Appearance:** Alert and oriented, no signs of distress
+- **Vital Signs:** BP 130/85 mmHg, HR 76 bpm, RR 16 breaths/min, T 98.6°F
+- **Skin Exam:**
+  - Bilateral erythematous, papular rash on hands and forearms
+  - Mild edema around the wrists
+  - No scaling, crusting, or purulent discharge
+  - Lesions are well-demarcated and symmetrically distributed
+  - No evidence of infection or systemic involvement",,female,,False,True

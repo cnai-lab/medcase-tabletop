@@ -1,0 +1,2010 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C2,11," Use the vignette to describe the differential diagnosis and the diagnostic criteria for major depressive disorder.
+
+**Clinical Vignette:**
+
+A 28-year-old woman presents to her primary care physician complaining of persistent feelings of fatigue, difficulty concentrating, and a general sense of malaise that has been ongoing for the past four months. She mentions that she has lost approximately 10 pounds unintentionally over this period and has noticed a decrease in her appetite. She denies any significant changes in sleep patterns, but reports feeling less interested in activities she used to enjoy, including her hobbies and social engagements. She also mentions feeling sad or hopeless most days and has had thoughts of worthlessness or guilt.
+
+**Differential Diagnosis:**
+
+Given the patient's presentation, several conditions need to be considered in the differential diagnosis:
+
+1. **Major Depressive Disorder (MDD)**: This is the primary consideration given the patient's symptoms of depressed mood, loss of interest, weight change, and fatigue.
+2. **Generalized Anxiety Disorder (GAD)**: Symptoms such as worry, restlessness, and difficulty concentrating can overlap with MDD.
+3. **Bipolar Disorder**: The patient's symptoms could potentially fit a pattern of hypomania or mania, though she does not report any history of manic episodes.
+4. **Thyroid Dysfunction**: Hypothyroidism can present with fatigue, weight gain, and cognitive difficulties.
+5. **Chronic Fatigue Syndrome (CFS)**: Characterized by persistent fatigue that significantly impairs daily functioning and is not alleviated by rest.
+6. **Nutritional Deficiencies**: Deficiencies in vitamins or minerals like B12, iron, or magnesium can cause fatigue and malaise.
+7. **Medication Side Effects**: Some medications can cause side effects that mimic depression.
+8. **Substance Use Disorders**: Both substance use and withdrawal can cause mood disturbances and fatigue.
+
+**Diagnostic Criteria for Major Depressive Disorder (MDD):**
+
+According to the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5), the following criteria must be met for a diagnosis of Major Depressive Disorder:
+
+1. **Five or More Symptoms**:
+   - Depressed mood most of the day, nearly every day (as reported by the individual or observed by others)
+   - Markedly diminished interest or pleasure in all, or almost all, activities most of the day, nearly every day
+   - Significant weight loss when not dieting or weight gain, or decrease or increase in appetite nearly every day"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C2,12," Provide a brief background of the patient's history, the symptoms presented, and how these were assessed in the clinic. Include relevant diagnostic criteria, and describe the management plan including treatment options. Include an appropriate reference.
+### Clinical Vignette: Major Depressive Disorder
+
+#### Background
+A 25-year-old female patient presents to the primary care clinic with complaints of persistent fatigue, significant weight loss, and general malaise that has been ongoing for the past six months. She reports feeling overwhelmed by her daily responsibilities at work and home and describes herself as having lost interest in activities she used to enjoy. The patient mentions that she has had difficulty sleeping, often waking up early and unable to fall back asleep.
+
+#### History of Presenting Symptoms
+- **Fatigue:** The patient reports constant exhaustion, even after adequate rest.
+- **Weight Change:** She has experienced unintentional weight loss of approximately 10 pounds over the last six months.
+- **General Malaise:** She describes feeling sad, hopeless, and irritable most of the day, nearly every day.
+- **Sleep Disturbances:** The patient wakes up early in the morning (around 3 AM) and cannot return to sleep.
+- **Loss of Interest:** She has lost interest in hobbies and social activities that she previously enjoyed.
+- **Cognitive Function:** The patient reports difficulty concentrating and making decisions.
+- **Social Function:** She has noticed a decline in her performance at work and has withdrawn from social interactions.
+
+#### Physical Examination
+- **Vital Signs:** Blood pressure, heart rate, temperature, and respiratory rate are within normal limits.
+- **General Appearance:** The patient appears well-nourished but appears tired and slightly pale.
+- **Cardiovascular System:** No abnormalities noted.
+- **Respiratory System:** No signs of respiratory distress.
+- **Gastrointestinal System:** No evidence of abdominal pain or tenderness.
+- **Neurological Examination:** No focal deficits noted.
+
+#### Diagnostic Assessment
+- **Psychiatric Evaluation:** The patient meets several criteria for major depressive disorder (MDD) based on the DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition):
+  - **Depressed Mood:** Persistent feelings of sadness, emptiness, or hopelessness.
+  - **Anhedonia:** Reduced interest or pleasure in most activities.
+  - **Significant Weight Change:** Unintentional weight loss of more than 5% of body weight in a month or significant weight gain.
+  - **Sleep Disturbance:** Insomnia or hypers"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C2,13," Include the history of present illness, past medical and psychiatric history, family history, social history, and physical exam findings. Do not include any unnecessary details or information.
+
+### History of Present Illness
+
+A 35-year-old woman presents to her primary care provider (PCP) with complaints of persistent fatigue, significant weight loss, and general malaise over the past 6 months. She reports that she has been feeling ""down"" and less interested in activities she used to enjoy. She mentions that her energy levels have been low, and she has had difficulty sleeping, often waking up early in the morning and being unable to fall back asleep. She denies any recent changes in appetite but notes that she has lost approximately 10 pounds unintentionally. She denies any suicidal ideation, but she feels hopeless and overwhelmed by her daily tasks. She has no recent travel history and does not use illicit drugs. She drinks alcohol socially, about one drink per week.
+
+### Past Medical History
+
+- No known allergies
+- Hypertension, managed with lifestyle modifications
+- No prior psychiatric hospitalizations
+- No previous treatment for depression
+- No recent surgeries or procedures
+
+### Past Psychiatric History
+
+- No prior psychiatric hospitalizations
+- No prior treatment for depression or anxiety disorders
+- No history of substance abuse
+
+### Family History
+
+- Mother: History of depression, treated with medication
+- Father: No known psychiatric history
+- Siblings: One sister with bipolar disorder, treated with lithium
+- Grandparents: No known psychiatric history
+
+### Social History
+
+- Employed full-time as an accountant
+- Married, no children
+- Lives with her husband and two cats
+- Reports a close relationship with her mother, who lives nearby
+- Socially active but reports feeling isolated and disconnected from friends
+
+### Physical Exam Findings
+
+- T: 98.6°F, HR: 72 bpm, BP: 130/85 mmHg, RR: 14 breaths/min
+- General appearance: Atraumatic, appears fatigued, slightly pale
+- Cardiovascular: Regular rate and rhythm, no murmurs
+- Respiratory: Clear to auscultation bilaterally
+- Abdominal: Soft, non-tender, no organomegaly
+- Neurological: No focal deficits, alert and oriented
+
+### Differential Diagnosis
+
+- Major Depressive Disorder (MDD)
+- Anorexia nervosa
+- Thyroid dysfunction (hypothyroidism/hyperthy"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C2,14," The vignette should include the following: a description of the patient's presenting complaint, physical exam findings, relevant laboratory results, and differential diagnoses considered. It should also include the diagnostic criteria for major depressive disorder according to DSM-5 and the treatment options that were discussed. The vignette should be written in the third person.
+
+A 28-year-old woman presented to her primary care physician complaining of persistent fatigue and a significant unintentional weight loss of 10 pounds over the past three months. She reported feeling generally unwell and described a lack of energy even after adequate rest. She denied any symptoms of fever, night sweats, or gastrointestinal issues. Her only notable physical exam finding was a slightly enlarged spleen on abdominal palpation.
+
+Laboratory workup included a complete blood count (CBC), comprehensive metabolic panel (CMP), thyroid function tests (TSH, free T4), vitamin B12 level, and C-reactive protein (CRP). All results were within normal limits except for a slightly elevated CRP at 3 mg/dL. The CBC showed mild anemia (Hb 12.5 g/dL).
+
+The patient's history and physical were reviewed, and several differential diagnoses were considered including thyroid dysfunction, anemia, chronic infection, and mood disorders. Given her presentation of persistent fatigue and weight loss without other specific physical signs or laboratory abnormalities, depression was considered a likely diagnosis. 
+
+The patient was referred to a psychiatrist for evaluation. A structured psychiatric interview was performed using the DSM-5 criteria for major depressive disorder. The patient met the following criteria:
+- Depressed mood most of the day, nearly every day, for at least two weeks
+- Significant loss of interest or pleasure in most activities nearly every day 
+- Insomnia nearly every day
+- Fatigue or loss of energy nearly every day
+- Feelings of worthlessness or excessive guilt nearly every day
+- Diminished ability to think or concentrate, or indecisiveness, nearly every day
+- Recurrent thoughts of death, or recurrent suicidal ideation without a specific plan
+
+The patient was diagnosed with Major Depressive Disorder, single episode, severe without psychotic features. Treatment options were discussed, including antidepressant medications such as SSRIs or SNRIs, psychotherapy (cognitive behavioral therapy), and lifestyle changes. The patient agreed to start on sertraline 50 mg daily and schedule a follow-up appointment in one month to review progress.
+
+In summary, this case demonstrates how a patient's presentation of fatigue and weight loss can"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C2,15," The patient's history and presentation should be detailed, including any relevant past medical history or family history of mental health conditions. The vignette should include the diagnostic criteria for major depressive disorder as per DSM-5, and the appropriate treatment options. Additionally, the vignette should discuss the importance of differential diagnosis and the role of the primary care physician in identifying and managing mental health disorders.
+**Clinical Vignette:**
+
+**Patient Presentation:**
+A 28-year-old female presents to her primary care physician with a one-month history of persistent fatigue, unexplained weight loss, and general malaise. She reports that she has been feeling ""down"" and has lost interest in activities she used to enjoy. She mentions that she has been sleeping more than usual (about 10 hours per night) but still feels tired during the day. She also reports a significant decrease in appetite and a noticeable weight loss of 10 pounds over the past month. She denies any recent stressful events or changes in her living situation. Her past medical history is notable for hypothyroidism managed with levothyroxine, which was initiated six months ago. Her family history is significant for depression on her mother’s side.
+
+**History of Present Illness:**
+The patient notes that her energy levels have been consistently low, and she feels that nothing gives her pleasure anymore. She has had difficulty concentrating and making decisions at work. She has also noticed that she has become more irritable and has had fewer social interactions. She denies any suicidal ideation or thoughts of harming others. She has not used illicit substances and does not report any recent travel or exposure to infectious diseases.
+
+**Physical Examination:**
+On examination, the patient appears to be in no acute distress. Her vital signs are within normal limits. She is mildly obese with a BMI of 30 kg/m². There are no palpable lymph nodes, and her thyroid gland is not enlarged. She is afebrile, and her heart and lung exams are unremarkable. The abdominal exam reveals a soft, non-tender abdomen with normal bowel sounds. Neurological examination is intact.
+
+**Diagnostic Considerations:**
+Given the patient's symptoms, several diagnoses need to be considered, including major depressive disorder (MDD), hypothyroidism, anemia, or other medical conditions such as chronic fatigue syndrome or an underlying infectious process. The patient's hypothyroidism could potentially cause similar symptoms, so it is important to evaluate this further. Anemia can also present with fatigue and weight loss"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C2,16," Include the following in your vignette: Chief complaint, history of present illness, past medical and family history, relevant physical exam findings, diagnostic tests ordered, and the final diagnosis and management plan.
+
+### Clinical Vignette
+
+#### Chief Complaint
+A 28-year-old female presents to the primary care clinic with complaints of persistent fatigue, significant unintentional weight loss, and overall feelings of malaise that have been ongoing for the past 6 months.
+
+#### History of Present Illness
+The patient reports that she has been experiencing extreme fatigue, which is so severe that it has significantly impacted her daily activities and ability to work. She mentions that she used to be able to do household chores and work without feeling overly tired, but now even simple tasks leave her exhausted. Additionally, she has noticed a significant unintentional weight loss of approximately 15 pounds over the past 6 months, despite maintaining her usual diet and exercise routine. She also describes a general sense of malaise and anhedonia (lack of pleasure in previously enjoyed activities).
+
+The patient denies any recent changes in appetite, but notes that she often feels irritable and has had difficulty sleeping, frequently waking up in the middle of the night. She denies any suicidal ideation or thoughts of harming herself. She does report that her mood has been persistently low and that she feels hopeless about the future.
+
+#### Past Medical History
+- No significant past medical history.
+- No history of psychiatric disorders.
+- No history of substance abuse.
+- No known allergies.
+- Regular gynecological care with no significant issues.
+
+#### Family History
+- Mother has a history of depression.
+- Father has a history of alcohol abuse, but is currently sober.
+- No known history of mental health disorders in siblings.
+
+#### Relevant Physical Exam Findings
+- General appearance: Appears anxious and slightly underweight.
+- Cardiovascular: Tachycardia (104 bpm) and regular rhythm.
+- Respiratory: Clear lung sounds bilaterally.
+- Gastrointestinal: Soft abdomen, non-tender, no palpable masses.
+- Neurological: Appears alert and oriented; no focal deficits noted.
+
+#### Diagnostic Tests Ordered
+- Complete blood count (CBC)
+- Thyroid function tests (TSH, free T3, free T4)
+- Vitamin D levels
+- Electrolytes panel
+- Urinalysis
+- Depression screening using the PHQ-9
+
+#### Final Diagnosis
+Based on the patient's presentation and the results of the diagnostic tests, the patient is ultimately diagnosed"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C2,17," Provide the relevant history, physical exam, and diagnostic workup. Include at least one positive finding on the diagnostic workup. In your vignette, make sure to include a differential diagnosis of at least two other conditions that could present similarly. The vignette should be no longer than 250 words.
+
+**Clinical Vignette:**
+
+**Chief Complaint:** Patient presents with complaints of persistent fatigue, significant unintentional weight loss (approximately 10 pounds in the last month), and general malaise for the past 6 weeks.
+
+**History:** The patient reports feeling consistently tired despite adequate sleep and has noted a decrease in appetite leading to weight loss. She mentions difficulty concentrating at work and an increased need for naps during the day. She denies any recent infections, fever, or changes in bowel or bladder habits. Her menstrual cycle remains regular, and she does not have any history of chronic pain or gastrointestinal issues. She denies any recent travel or exposure to infectious diseases. She is a non-smoker and denies alcohol or illicit drug use. Her family history is notable for depression in her mother.
+
+**Physical Exam:** Vital signs are within normal limits. General appearance shows a slightly gaunt face and a somewhat anxious demeanor. Cardiovascular, respiratory, and abdominal exams are unremarkable. Neurological examination is normal.
+
+**Diagnostic Workup:**
+- **Complete Blood Count (CBC):** Elevated white blood cell count.
+- **Thyroid Function Tests (TFTs):** Normal TSH and free T4 levels.
+- **Serum Electrolytes:** Within normal range.
+- **C-Reactive Protein (CRP):** Elevated level indicating possible inflammation.
+
+**Differential Diagnosis:**
+1. **Major Depressive Disorder (MDD):** The patient's symptoms of fatigue, weight loss, and general malaise align well with MDD. The presence of a family history of depression further supports this consideration.
+2. **Inflammatory Condition (e.g., Rheumatoid Arthritis):** The elevated CRP and fatigue could suggest an underlying inflammatory condition. However, given the normal TFTs and lack of joint symptoms, this is less likely.
+
+**Final Diagnosis:** Major Depressive Disorder (MDD). The patient is prescribed an antidepressant and referred for psychotherapy. Follow-up labs show a mild elevation in CRP, which is monitored but not considered pathologic in the context of MDD. 
+
+**Educational Note:** This case highlights the importance of considering psychiatric conditions like MDD in patients presenting with non-specific physical"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C2,18," ### Clinical Vignette: Major Depressive Disorder
+
+**Chief Complaint:**  
+The patient presents to the primary care clinic with a chief complaint of ""feeling tired all the time and just not feeling well.""
+
+**History of Present Illness (HPI):**  
+The patient reports experiencing persistent feelings of fatigue that have been ongoing for the past six months. She mentions that she has noticed a significant decrease in her energy levels and motivation to engage in activities she used to enjoy. Additionally, she has lost interest in socializing and has become increasingly isolated from friends and family. 
+
+The patient also reports unintentional weight loss over the past three months, approximately 10 pounds, despite maintaining a regular diet and exercise routine. She denies any changes in appetite but notes that she feels less pleasure in food than before. She has experienced difficulty sleeping, often waking up early in the morning and being unable to fall back asleep.
+
+She mentions that she has been feeling generally ""down"" and ""hopeless,"" and that these feelings have been affecting her daily functioning. She has had trouble concentrating at work and has felt overwhelmed by even minor tasks. She denies any suicidal ideation but admits to having thoughts of not wanting to go on living because of how she feels.
+
+**Past Medical History:**  
+The patient has no significant past medical history. She denies any prior episodes of depression or anxiety. She does not smoke, drink alcohol, or use recreational drugs. She is currently taking no medications and does not have any known allergies.
+
+**Family History:**  
+Her family history is unremarkable for any psychiatric disorders. Her parents are both in good health, and she has one brother who is in his mid-30s and has no known mental health issues.
+
+**Social History:**  
+The patient lives alone and works as a retail clerk. She has a close relationship with her sister, whom she speaks to regularly, but she has been spending more time alone recently. She denies any recent stressful life events such as job loss or relationship problems.
+
+**Review of Systems:**  
+- **Fatigue:** Persistent
+- **Weight Change:** Unintentional weight loss of 10 pounds
+- **Sleep:** Difficulty sleeping, early morning awakenings
+- **Interest:** Decreased interest in hobbies and social activities
+- **Concentration:** Difficulty focusing at work
+- **Mood:** Persistent feelings of sadness, hopelessness, and worthlessness
+
+**Physical Examination:**  
+Vital signs within normal limits. No physical abnormalities noted. The patient appears slightly underweight and"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C2,19," Use the SOAP format.
+
+Subjective: The patient presents with a chief complaint of persistent fatigue and a significant loss of appetite over the past 6 months. She reports feeling generally unwell and unable to find joy in activities she used to enjoy. She has also noticed a gradual weight loss of approximately 15 pounds during this time. She denies any history of trauma or abuse but mentions feeling overwhelmed by her responsibilities at work and home. She does not report any recent changes in sleep patterns, appetite, or mood swings. She mentions that her energy levels are so low that she often struggles to get out of bed in the morning and finds it difficult to concentrate on tasks. She denies any suicidal ideation but admits to feeling hopeless and worthless.
+
+Objective: On examination, the patient appears pale and underweight. Her vital signs are within normal limits, but she appears fatigued and subdued. She avoids eye contact and speaks in a monotone voice. No acute physical findings are noted. The remainder of the examination is unremarkable.
+
+Assessment: Major Depressive Disorder, likely moderate severity
+
+Plan: 
+1. Initiate antidepressant therapy with a selective serotonin reuptake inhibitor (SSRI) such as sertraline.
+2. Schedule a follow-up appointment in one month to assess response to treatment.
+3. Refer the patient to a mental health professional for further evaluation and support.
+4. Advise the patient to maintain regular appointments with her primary care physician to monitor her physical health and address any concerns.
+5. Encourage the patient to engage in activities that promote relaxation and stress reduction, such as deep breathing exercises, yoga, or mindfulness meditation.
+6. Provide the patient with educational materials on depression and its treatment options, including information on the importance of adhering to prescribed medication regimens and attending therapy sessions.
+7. Instruct the patient to seek immediate medical attention if she experiences any worsening of symptoms, suicidal thoughts, or other concerning changes in her condition."
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,0," Include appropriate differential diagnoses, diagnostic tests, and treatment options.
+### Clinical Vignette: Fatigue and Weight Change in a Diverse Patient
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Software Engineer
+- **Medical History:** Hypertension, controlled with medication
+- **Family History:** Mother with type 2 diabetes; father with heart disease
+- **Social History:** Non-smoker, moderate alcohol use (1-2 drinks per week), no illicit drug use, active social life, no significant stressors reported.
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a 6-month history of persistent fatigue, significant weight loss, and general malaise. She reports that she has been feeling extremely tired even after getting adequate sleep, and her appetite has decreased significantly over the past few months. She mentions that she has lost approximately 10 pounds without trying and has noticed a decrease in her energy levels throughout the day.
+
+**History of Present Illness:**
+Maria describes her symptoms as gradually worsening over the last six months. She notes that her fatigue is particularly noticeable in the afternoon, and she often feels too exhausted to engage in her usual activities. She has also experienced a loss of interest in hobbies and social interactions, which she finds concerning. She denies any recent illness, fever, or other systemic symptoms. Her menstrual cycle remains regular, and she does not have any gastrointestinal symptoms such as nausea, vomiting, or abdominal pain.
+
+**Physical Examination:**
+- **General Appearance:** Appears well-nourished, but slightly pale.
+- **Vital Signs:** Blood pressure 140/90 mmHg, pulse 78 bpm, respiratory rate 16 breaths/min, temperature 98.6°F.
+- **Cardiovascular:** Regular rhythm, no murmurs.
+- **Respiratory:** Clear lung fields bilaterally.
+- **Abdomen:** Soft, non-tender, no hepatosplenomegaly.
+- **Neurological:** Alert and oriented, normal cranial nerves, strength and sensation intact, no focal deficits.
+
+**Differential Diagnosis:**
+1. **Major Depressive Disorder (MDD)**
+2. **Thyroid Dysfunction (Hyperthyroidism/Hypothyroidism)**
+3. **Anemia**
+4. **Diabetes Mellitus**
+5."
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,1," Include appropriate history, physical exam, and diagnostic tests. Highlight cultural considerations that may impact the presentation or diagnosis of this condition.
+### Clinical Vignette: Fatigue, Weight Change, and General Malaise in a Diverse Patient Population
+
+#### Background Information:
+**Name:** Maria Rodriguez  
+**Age:** 35  
+**Gender:** Female  
+**Ethnicity:** Hispanic  
+**Occupation:** Office Manager  
+**Marital Status:** Married, 2 children  
+**Insurance:** Medicaid (due to low-income status)  
+**Presenting Complaint:** ""I've been feeling really tired all the time and just not myself lately.""
+
+---
+
+#### History of Present Illness:
+Maria Rodriguez presents to the clinic complaining of persistent fatigue, significant weight loss over the past 6 months, and an overall feeling of malaise. She reports that her energy levels have been so low that she has struggled to keep up with her household duties and work responsibilities. Additionally, she mentions that she has lost approximately 15 pounds without any changes in diet or exercise habits.
+
+Maria also notes that she has had difficulty sleeping, waking up several times during the night and feeling unrefreshed upon waking. She denies any recent illnesses, infections, or trauma. Her menstrual cycle has become irregular, which she attributes to stress. She does not report any significant family history of psychiatric disorders but mentions that her father was recently diagnosed with diabetes.
+
+---
+
+#### Past Medical History:
+- **Diabetes Mellitus Type 2** (diagnosed 2 years ago)
+- **Hypertension**
+- **Osteoarthritis**
+
+- **Medications:** Metformin, Lisinopril, Ibuprofen as needed
+
+---
+
+#### Family History:
+- Father: Diagnosed with type 2 diabetes
+- Mother: No significant health issues noted
+- Siblings: One brother with hypertension, one sister with no significant health issues
+
+---
+
+#### Social History:
+- **Marital Status:** Married, 2 children (ages 7 and 9)
+- **Employment:** Works full-time as an office manager
+- **Hobbies:** Gardening, reading, and spending time with family
+- **Substance Use:** Non-smoker, limited alcohol consumption (occasional social drinking)
+- **Living Situation:** Lives in a single-family home with her husband and two children
+
+---
+
+#### Review of Systems:
+- **GI System:** Occasional heartburn, no significant abdominal pain
+- **Respiratory System:** No shortness of breath"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,2," Include a discussion of differential diagnoses and the importance of considering cultural factors in diagnosis.
+**Clinical Vignette:**
+
+**Patient Presentation:**
+Ms. Maria Rodriguez, a 35-year-old Latina woman, presents to your clinic with a one-month history of persistent fatigue, significant weight loss (approximately 10 pounds), and general malaise. She reports that she has been feeling ""down"" and has lost her usual zest for activities she once enjoyed, including her favorite salsa dance class and family gatherings. She mentions that she has also been experiencing difficulty sleeping, waking up multiple times during the night, and feeling extremely tired during the day despite getting adequate sleep. Ms. Rodriguez denies any recent changes in diet or exercise habits but notes that she feels less engaged with her family and friends than before.
+
+**History of Present Illness:**
+Ms. Rodriguez describes her current state as a departure from her usual vibrant personality. She has not experienced any significant life stressors recently, such as job loss or family issues, but she does mention that she has been dealing with the recent death of her grandmother, which she feels she has not adequately grieved. She denies any suicidal thoughts or plans and reports no recent travel or exposure to infectious diseases.
+
+**Past Medical History:**
+- No known chronic illnesses
+- No history of mental health disorders
+- No significant past medical history
+
+**Family History:**
+- Mother with a history of depression
+- Father with a history of hypertension and type 2 diabetes
+
+**Social History:**
+- Married, lives with her husband and two children
+- Works full-time as a nurse at a local hospital
+- Engages in regular physical activity and enjoys salsa dancing
+- No history of substance abuse
+- No history of smoking or alcohol use
+
+**Physical Examination:**
+- Vital signs: BP 128/84 mmHg, HR 76 bpm, RR 16 breaths/min, T 98.6°F
+- General appearance: Appears thin and somewhat withdrawn
+- Cardiovascular: Normal
+- Respiratory: Clear to auscultation
+- Abdomen: Soft, non-tender
+- Neurological: Normal
+
+**Differential Diagnosis:**
+1. **Major Depressive Disorder (MDD)**
+2. **Anxiety Disorder**
+3. **Generalized Anxiety Disorder (GAD)**
+4. **Thyroid Dysfunction (Hyperthyroidism)**
+5. **Chronic Fatigue Syndrome**
+6. **Adjustment Disorder**
+7."
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,3," Include at least one aspect of cultural competency in the vignette.
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 45
+- **Gender:** Female
+- **Ethnicity:** Hispanic/Latino
+- **Occupation:** High school teacher
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic with a 3-month history of persistent fatigue, significant weight loss (10 pounds in the past month), and general malaise. She also reports difficulty concentrating, insomnia, and decreased appetite.
+
+**History of Present Illness:**
+Maria has been experiencing fatigue that has progressively worsened over the past three months. She notes that she feels constantly tired, even after getting adequate sleep. She has lost about 10 pounds without trying, which she attributes to a reduced appetite. She mentions that she has trouble falling asleep and staying asleep, often waking up feeling unrefreshed. Additionally, she describes feeling overwhelmed and unable to concentrate on her work as a high school teacher.
+
+**Past Medical History:**
+- Hypertension
+- Hyperlipidemia, well-controlled with medication
+- No significant past medical history
+
+**Family History:**
+- Father died of heart disease at age 65
+- Mother has a history of depression
+
+**Social History:**
+- Married, two children (ages 10 and 12)
+- Works full-time as a high school teacher
+- Reports no significant substance use but mentions feeling socially isolated due to recent changes in her neighborhood.
+
+**Review of Systems:**
+- Denies fever, chills, night sweats, or any signs of infection
+- Denies any chest pain, shortness of breath, or dizziness
+- Denies any significant abdominal pain or gastrointestinal symptoms
+- Denies any recent travel or exposure to infectious diseases
+
+**Physical Examination:**
+- General appearance: Appears somewhat thin and fatigued
+- Vital signs: Blood pressure 135/85 mmHg, heart rate 78 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F, pulse oximetry 98% on room air
+- Cardiovascular: Normal heart sounds, no murmurs
+- Respiratory: Clear to auscultation bilaterally
+- Abdomen: Soft, non-tender, no organomegaly
+- Neurological: Alert and oriented, no focal deficits
+
+**Initial Diagnostic Tests:**
+- Complete blood"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,4," Include appropriate differential diagnoses, relevant history and physical exam findings, and the diagnostic criteria for major depressive disorder according to DSM-5. Address the importance of considering cultural factors in the diagnosis and treatment plan.
+### Clinical Vignette: Fatigue, Weight Change, and General Malaise
+
+#### Patient Information
+**Name:** Maria Rodriguez  
+**Age:** 38 years  
+**Gender:** Female  
+**Race/Ethnicity:** Hispanic  
+**Occupation:** School Teacher  
+**Marital Status:** Married, two children (ages 6 and 9)  
+**Insurance:** Medicaid  
+**Language:** Spanish (Fluent)  
+**Primary Language for Healthcare Communication:** Spanish
+
+---
+
+#### Chief Complaint
+Maria Rodriguez presents to the clinic with a 4-month history of persistent fatigue, unexplained weight loss, and general malaise. She reports that she feels ""constantly tired"" and has lost about 10 pounds over this period without any intentional dietary changes. She denies any significant stressors at home or work but mentions feeling ""down"" most days.
+
+---
+
+#### History of Present Illness
+- **Fatigue:** Maria describes her fatigue as constant, even after adequate sleep. She finds it difficult to perform daily activities such as household chores and taking care of her children.
+- **Weight Loss:** She has unintentionally lost about 10 pounds in the past 4 months. She denies any change in appetite but notes that she feels less hungry than before.
+- **General Malaise:** She often feels sad, hopeless, and irritable. She denies any suicidal thoughts but mentions feeling like she ""doesn't want to live anymore"" on some days.
+- **Sleep:** She reports poor sleep quality, waking up frequently during the night and having difficulty falling back asleep.
+- **Activity Level:** Maria has noticed a decrease in her physical activity level and finds herself more sedentary than usual.
+- **Medications:** She is currently taking no medications.
+- **Substance Use:** Denies alcohol, tobacco, or illicit drug use.
+- **Family History:** Her mother was diagnosed with depression, and her brother has bipolar disorder.
+
+---
+
+#### Past Medical History
+- Hypertension (managed with lifestyle modifications)
+- Osteoarthritis (managed with over-the-counter pain relievers)
+
+---
+
+#### Social History
+- **Education:** High school graduate, currently enrolled in an online college program
+- **Employment:** Full-time teacher at a local elementary school
+- **Marriage:** Married to a high school teacher; they"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,5," **Clinical Vignette:**
+
+**Patient Information:**
+- Name: Maria Rodriguez
+- Age: 35
+- Gender: Female
+- Ethnicity: Hispanic/Latino
+- Occupation: Office Manager
+- Insurance: Medicaid
+- Marital Status: Married
+- Children: 2 children (ages 8 and 10)
+
+**Chief Complaint:**
+Maria Rodriguez presents to your clinic complaining of persistent feelings of fatigue, difficulty concentrating, and occasional episodes of crying over the past few months. She also mentions that she has been experiencing a significant unintentional weight loss of about 10 pounds without any changes in diet or exercise habits. Her symptoms have gradually worsened, and she reports feeling generally down and uninterested in activities she used to enjoy.
+
+**History of Present Illness:**
+Maria describes her fatigue as overwhelming, stating that even simple tasks leave her exhausted. She notes that her work performance has suffered, and she often finds herself struggling to meet deadlines at her job. She mentions that she has been less engaged with her children and has become more irritable with them. Maria also discloses that she has had some thoughts of hopelessness and worthlessness but does not report any suicidal ideation. She denies any history of substance abuse or other psychiatric disorders.
+
+**Past Medical History:**
+- Hypertension
+- Controlled with medication
+- No known allergies
+
+**Medications:**
+- Lisinopril 20 mg daily
+- Metformin 500 mg twice daily
+
+**Family History:**
+- Mother: Diagnosed with depression
+- Father: No known psychiatric history
+- Siblings: One brother with bipolar disorder
+
+**Social History:**
+- Works full-time as an office manager
+- Lives with her husband and two children
+- No history of smoking or alcohol use
+- Regularly attends church and participates in community activities
+
+**Review of Systems:**
+- Appetite: Decreased
+- Sleep: Difficulty falling asleep and staying asleep
+- Energy: Significantly decreased
+- Mood: Persistent sadness and irritability
+- Concentration: Difficulties focusing on work tasks
+- Weight: Unintentional weight loss of 10 pounds
+- Bowel Movements: Normal
+- Urination: Normal
+
+**Physical Examination:**
+- Vital Signs: Blood pressure 140/90 mmHg, heart rate 78 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, height"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,6," Include relevant historical and physical exam findings, differential diagnoses, and the rationale for your diagnostic approach. Consider discussing how cultural factors may impact the presentation and diagnosis of depression in this patient. Use evidence-based medicine principles to support your diagnostic decisions.
+### Clinical Vignette: Diagnosis of Major Depressive Disorder
+
+#### Patient Information
+- **Name:** Maria Rodriguez
+- **Age:** 35
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Registered Nurse
+- **Marital Status:** Married
+- **Medical History:** Hypertension, well-controlled on medication
+
+#### Chief Complaint
+Maria Rodriguez presents to the clinic complaining of persistent feelings of fatigue, significant unintentional weight loss over the past few months (10 pounds), and general malaise that has been affecting her daily functioning at work and home.
+
+#### Historical Information
+- **Family History:** Mother died from complications of untreated depression; no other psychiatric history in family.
+- **Social History:** Lives with husband and two children. Works full-time as a nurse. No history of substance abuse. Reports occasional social drinking but denies any alcohol problems. 
+- **Medications:** Lisinopril for hypertension, no current psychiatric medications.
+- **Review of Systems:** 
+  - Fatigue: Persistent, worsening over time.
+  - Weight Change: Unintentional weight loss (10 lbs).
+  - Appetite Changes: Decreased appetite.
+  - Sleep: Difficulty falling asleep, waking up multiple times during night.
+  - Energy Levels: Constantly feels tired, even after adequate sleep.
+  - Mood: Anhedonia, decreased interest in activities she used to enjoy.
+  - Concentration: Difficulty concentrating, especially at work.
+  - Sexual Interest: Decreased libido.
+  - Suicidal Ideation: Rarely reports suicidal thoughts but expresses feeling overwhelmed by life's challenges.
+
+#### Physical Examination
+- **General Appearance:** Well-nourished, alert, and oriented.
+- **Vital Signs:** Blood pressure 140/90 mmHg, heart rate 72 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F.
+- **Cardiovascular:** Regular rate and rhythm, no murmurs.
+- **Respiratory:** Clear lung fields bilaterally, no wheezes or crackles.
+- **Abdomen:** Soft, non-tender, no organomegaly.
+- **Neurological:** Fund"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,7," Use gender neutral language and avoid stereotypes.
+---
+
+**Clinical Vignette:**
+
+**Patient Presentation:**
+
+A 45-year-old non-binary individual presents to your clinic with a chief complaint of persistent fatigue, unexplained weight loss, and feelings of general malaise over the past few months. The patient reports that these symptoms have significantly impacted their ability to work and maintain daily activities. The patient identifies as queer and has a history of smoking, occasional alcohol use, and no significant past medical history.
+
+**History of Presenting Symptoms:**
+
+The patient mentions experiencing fatigue so severe that they struggle to complete tasks at work. They have also noted a noticeable weight loss of about 10 pounds without any changes in diet or exercise routine. The patient describes feeling generally ""down"" and having difficulty finding joy in previously enjoyable activities. They report feeling more irritable than usual and have had trouble sleeping, often waking up earlier than desired.
+
+**Review of Systems:**
+
+- **Psychiatric:** The patient denies any suicidal thoughts but reports feeling hopeless and sad most days.
+- **Gastrointestinal:** No significant changes in appetite or bowel habits.
+- **Musculoskeletal:** No pain or discomfort in joints or muscles.
+- **Neurological:** No headaches, dizziness, or visual disturbances.
+- **Cardiovascular:** No chest pain or shortness of breath.
+
+**Physical Examination:**
+
+- **Vital Signs:** Blood pressure 130/85 mmHg, pulse 78 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, and BMI 22.5 kg/m².
+- **General Appearance:** The patient appears well-nourished, but there is a slight pallor noted.
+- **Cardiovascular:** Regular rate and rhythm, no murmurs or gallops.
+- **Respiratory:** Clear lung fields bilaterally, no wheezes or rales.
+- **Abdomen:** Soft, non-tender, no organomegaly.
+- **Neurological:** Alert and oriented, no focal deficits.
+
+**Diagnostic Workup:**
+
+- **CBC:** Normal
+- **Chemistry Panel:** Within normal limits
+- **Thyroid Function Tests (TFT):** TSH within normal range, T3 and T4 levels within normal range
+- **Electrolytes:** Normal
+
+**Differential Diagnosis:**
+
+Given the patient's symptoms, several conditions need to be considered, including:
+- Major Depressive Disorder (M"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,8," Include relevant history, physical exam, and laboratory findings. Address cultural considerations and how they may impact diagnosis and treatment. Consider the patient's social determinants of health and how they may influence their presentation and care. Include key teaching points on the differential diagnosis, diagnostic criteria, and management of major depressive disorder. Use a case-based approach to teach the principles of culturally competent care.
+**Clinical Vignette:**
+
+**Patient Presentation:**
+35-year-old Latina woman, Mrs. Rodriguez, presents to your clinic complaining of persistent fatigue, weight gain (10 pounds in the past 6 months), and general malaise. She has been experiencing these symptoms for the past 4-5 months and reports that they have significantly impacted her daily activities and work performance. She denies any significant stressors at home or work but mentions feeling overwhelmed by recent changes in her family dynamics due to her mother's recent move from Mexico to live with her.
+
+**History of Present Illness:**
+Mrs. Rodriguez describes her fatigue as constant, even after adequate rest. She has noticed a decrease in her energy levels, which she attributes to feeling ""down"" most of the time. She has also experienced a notable increase in appetite and weight gain during this period. She denies any specific episodes of sadness or crying spells but reports feeling ""empty"" and ""hopeless."" She has not had any suicidal thoughts or plans. Her sleep pattern has become irregular; she reports difficulty falling asleep and waking up multiple times throughout the night. She denies any history of substance abuse or smoking.
+
+**Past Medical History:**
+- Hypertension
+- No known allergies
+- No significant past medical history
+
+**Family History:**
+- Mother: Diagnosed with major depressive disorder
+- Father: History of hypertension and type 2 diabetes
+
+**Social History:**
+- Married, no children
+- Works as a nurse at a local hospital
+- Lives with her mother and sister
+- No history of domestic violence or abuse
+
+**Review of Systems:**
+- Denies chest pain, palpitations, or shortness of breath
+- Reports occasional headaches but no visual disturbances or vision changes
+- Denies any joint pain or swelling
+- Reports no recent travel or exposure to infectious illnesses
+
+**Physical Exam:**
+- General appearance: Somber, with a slightly overweight build
+- Vital signs: Blood pressure 135/85 mmHg, heart rate 78 bpm, respiratory rate 18 bpm, temperature 98.6°F, BMI "
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,9," Include appropriate differential diagnoses and the rationale for the diagnostic workup. Use evidence-based practices and consider cultural competency in your approach.
+**Clinical Vignette:**
+
+**Patient Information:**
+- Name: Maria Rodriguez
+- Age: 32
+- Gender: Female
+- Ethnicity: Hispanic
+- Occupation: Software Engineer
+- Marital Status: Married
+- Insurance: Medicaid
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic complaining of persistent feelings of fatigue, difficulty concentrating at work, and a noticeable weight gain over the past six months. She reports that these symptoms have significantly impacted her ability to perform her job and maintain her usual social activities.
+
+**History of Present Illness:**
+Maria has been experiencing fatigue so severe that she often feels like she needs to take naps during the day. She mentions that this fatigue is not relieved by rest and is accompanied by a feeling of hopelessness and worthlessness. Over the past few months, she has also noticed an increase in her appetite, leading to a weight gain of approximately 15 pounds. Additionally, she describes a lack of interest in previously enjoyable activities, including spending time with family and friends. Maria denies any significant changes in sleep patterns or appetite for food other than carbohydrates (e.g., bread, pasta). She does not report any recent stressful life events but mentions feeling overwhelmed at times due to her demanding work schedule.
+
+**Past Medical History:**
+- Hypertension
+- No known allergies
+- No history of substance abuse
+- No prior psychiatric hospitalizations
+
+**Family History:**
+- Mother: Depression (untreated)
+- Father: Hypertension
+- No history of mental health disorders in siblings
+
+**Social History:**
+- Lives with husband and two children (ages 4 and 6)
+- Works full-time as a software engineer
+- No history of smoking or alcohol use
+- Regularly attends religious services on weekends
+
+**Review of Systems:**
+- Appetite: Increased
+- Sleep: Normal
+- Energy: Decreased
+- Mood: Depressed
+- Concentration: Difficult
+- Weight: Increased
+- Sexual Function: Unremarkable
+
+**Physical Examination:**
+- Vital Signs: Blood Pressure 140/90 mmHg, Heart Rate 78 bpm, Respiratory Rate 16 breaths/min, Temperature 98.6°F, BMI 28 kg/m²
+- General Appearance: Appears fatigued, slightly overweight
+- Cardiovascular: Normal
+- Respir"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,10," Include relevant historical information, physical exam findings, and differential diagnoses. Discuss the diagnostic process, including appropriate tests, and the importance of considering cultural factors in the diagnosis and treatment. Finally, include an approach to managing the patient's condition that includes both pharmacologic and non-pharmacologic interventions.
+### Clinical Vignette: Fatigue and Weight Change
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic
+- **Occupation:** Registered Nurse
+- **Marital Status:** Married, two children
+- **Insurance:** Medicaid
+
+**Chief Complaint:**
+Maria Rodriguez presents to the primary care clinic complaining of persistent fatigue and unexplained weight loss over the past three months. She also reports feeling generally unwell and having difficulty concentrating on her work.
+
+**History of Present Illness (HPI):**
+- **Onset:** Gradual onset over several months
+- **Duration:** Three months
+- **Severity:** Mild to moderate
+- **Associated Symptoms:**
+  - Fatigue: Severe enough to affect daily activities and work performance
+  - Unintentional weight loss: Approximately 10 pounds (4.5 kg) without dieting or exercise changes
+  - Anorexia: Decreased appetite, especially in the evening
+  - Sleep disturbances: Difficulty falling asleep, early morning awakenings
+  - Cognitive symptoms: Difficulty concentrating, memory issues
+  - Mood changes: Irritability, feelings of hopelessness
+- **Social History:**
+  - No recent travel
+  - No significant stressors at home or work
+  - No recent changes in medications or supplements
+  - No history of substance abuse
+  - No family history of psychiatric disorders
+- **Review of Systems:**
+  - No fever, night sweats, or other systemic symptoms
+  - No gastrointestinal complaints (e.g., nausea, vomiting, diarrhea)
+  - No urinary symptoms
+  - No joint pain or muscle aches
+  - No significant headaches or visual changes
+- **Past Medical History:**
+  - Hypertension, well-controlled with medication
+  - No history of diabetes, thyroid disorders, or other endocrine conditions
+  - No history of cancer
+- **Medications:**
+  - Lisinopril 20 mg daily
+  - Metformin 500 mg twice daily
+  - As needed acetaminophen for headaches
+-"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,11," Include relevant historical, physical exam, and laboratory findings. Consider discussing differential diagnoses and the rationale for your workup. Address the importance of cultural competence in this case, including potential barriers to diagnosis and treatment adherence. Finally, discuss the management and follow-up plan, including appropriate referrals and resources.
+**Clinical Vignette:**
+
+**Patient Information:**
+- Name: Maria Rodriguez
+- Age: 45 years
+- Gender: Female
+- Ethnicity: Hispanic/Latino
+- Occupation: Retail manager
+- Marital Status: Married
+- Insurance: Medicaid
+
+**Chief Complaint:**
+Maria Rodriguez presents to the primary care clinic with a complaint of persistent fatigue and unexplained weight loss over the past 6 months. She reports feeling ""down"" most days and having difficulty finding pleasure in activities she used to enjoy.
+
+**History of Present Illness:**
+- Onset: Gradual over 6 months
+- Symptoms: Persistent fatigue, unintentional weight loss (approximately 10 pounds), decreased appetite, difficulty concentrating, and feelings of hopelessness
+- Sleep: Reports insomnia with early morning awakenings
+- Mood: Depressed mood, lack of interest in activities, irritability, and social withdrawal
+- Medications: None
+- Substance Use: No alcohol or illicit drug use reported
+- Family History: Mother with history of depression; no other significant family history
+- Social History: Works full-time, married, two children (ages 10 and 8)
+- Recent Stressors: Divorce proceedings and job stress at work
+
+**Review of Systems:**
+- GI: No abdominal pain, nausea, or vomiting
+- Neurological: No headaches, dizziness, or vision changes
+- Musculoskeletal: No joint pain or muscle weakness
+- Respiratory: No cough, shortness of breath, or chest pain
+- Cardiovascular: No palpitations or chest pain
+- Genitourinary: No urinary symptoms
+
+**Past Medical History:**
+- Hypothyroidism managed with levothyroxine
+- No significant past medical history
+
+**Medications:**
+- Levothyroxine 125 mcg daily
+
+**Family History:**
+- Mother with history of depression
+- Father with history of hypertension
+
+**Social History:**
+- Works as a retail manager, long hours
+- Married, two children
+- No history of substance abuse
+
+**Physical Examination:**
+- Vital Signs: BP 130/85 mmHg, HR "
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,12," Include cultural considerations and potential barriers to care.
+### Clinical Vignette: Fatigue, Weight Change, and General Malaise
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 45 years
+- **Gender:** Female
+- **Race/Ethnicity:** Mexican American
+- **Occupation:** Office Manager
+- **Insurance:** Medicaid
+- **Marital Status:** Married, with two children
+- **Living Situation:** Lives in a single-family home with her family
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic complaining of persistent fatigue, significant unintentional weight loss (10 pounds in the past month), and a general feeling of malaise that has been ongoing for the past three weeks. She also mentions feeling overwhelmed at work and at home.
+
+**History of Present Illness:**
+Maria reports that she has been experiencing fatigue so severe that she often needs to take breaks during work. She has lost about 10 pounds over the last month without trying to lose weight. She notes that she has had difficulty concentrating and feels irritable and sad much of the time. She denies any specific physical symptoms such as fever, night sweats, or joint pain. Maria mentions that she has been feeling less interested in activities she used to enjoy, including spending time with her children and going out with friends.
+
+**Past Medical History:**
+- Hypertension (on medication)
+- No history of diabetes, thyroid disease, or other chronic conditions
+- No significant surgical history
+
+**Family History:**
+- Father died from heart disease at age 60
+- Mother has type 2 diabetes
+- No family history of mental health disorders
+
+**Social History:**
+- Works full-time as an office manager at a local business
+- Married for 20 years; husband works as a truck driver
+- Two children, ages 8 and 12
+- Lives in a stable, single-family home
+- No history of substance abuse or smoking
+- Regularly attends church and participates in community activities
+
+**Review of Systems:**
+- **General:** Reports feeling tired all the time, difficulty sleeping, and feeling like she cannot get enough rest.
+- **Psychiatric:** Reports feeling sad most days, crying easily, and having thoughts of worthlessness.
+- **GI:** Reports occasional nausea but no vomiting or diarrhea.
+- **Respiratory:** Denies shortness of breath or cough.
+- **Musculoskeletal:** Reports occasional muscle aches but no joint pain or stiffness"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,13," Include the following elements:
+
+1. A detailed history of present illness (HPI) that includes the patient's subjective experience and any relevant family history.
+2. Relevant past medical history and social history.
+3. Physical exam findings that may be non-specific but could also point towards the diagnosis.
+4. Laboratory results that might be within normal limits but could also suggest other conditions.
+5. Differential diagnoses, including the most likely diagnosis based on the information provided.
+6. A discussion of how cultural factors and patient preferences may influence the diagnostic process and treatment plan.
+7. An appropriate management plan, including potential psychotherapy and pharmacologic options.
+
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32 years old
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic
+- **Occupation:** Retail Manager
+- **Medical Record Number:** 123456
+
+**History of Present Illness (HPI):**
+Maria Rodriguez presents to the clinic with a 4-month history of persistent fatigue and weight loss. She reports feeling ""constantly tired"" even after getting adequate sleep, and she has lost approximately 10 pounds over this period without trying. Her appetite has fluctuated, sometimes increasing and at other times decreasing. She denies any significant changes in her activity level or exercise routine. She does not have any notable symptoms of thyroid dysfunction such as heat intolerance, cold intolerance, or palpitations. Her menstrual cycles have been regular, and she has no significant gastrointestinal symptoms like nausea, vomiting, or diarrhea. Maria mentions that she feels ""hopeless"" and ""worthless"" at times, especially when faced with work deadlines. She has not had any significant sleep disturbances or changes in sleep patterns. She denies any recent stressful events or significant life changes.
+
+**Past Medical History:**
+- Hypertension (managed with lifestyle modifications)
+- No known allergies
+- No history of psychiatric disorders
+- No history of substance abuse
+- No history of chronic pain conditions
+
+**Social History:**
+- Married, living with her husband and two children (ages 5 and 8)
+- Works full-time as a retail manager, working long hours
+- Socially active in the community, participates in local church activities
+- No history of smoking or alcohol use
+- No history of illicit drug use
+
+**Physical Exam Findings:**
+- **General Appearance:** Appears well-nourished, but slightly underweight
+- **Vital Signs:**"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,14," Include relevant cultural considerations and differential diagnoses.
+
+**Clinical Vignette:**
+
+**Patient Presentation:**
+Ms. Lina Rodriguez, a 35-year-old Latina woman, presents to your clinic with a 6-month history of persistent fatigue, unexplained weight loss, and general malaise. She reports that she has been feeling ""down"" and has had difficulty sleeping. She denies any significant pain, fever, or gastrointestinal symptoms but mentions that she has been more irritable than usual and has felt disconnected from her family and friends. Ms. Rodriguez works as a nurse at a local hospital and has recently taken on additional shifts due to understaffing. She mentions that she feels overwhelmed by the demands of her job and personal life.
+
+**History of Present Illness (HPI):**
+Ms. Rodriguez describes a gradual onset of her symptoms over the past six months. Initially, she noticed she was feeling more tired than usual and had trouble concentrating at work. She began to lose weight without trying, which worried her. She also reported that she was having trouble falling asleep and staying asleep, often waking up in the middle of the night feeling anxious. She denies any recent changes in diet or exercise routine. She has not used any illicit substances and does not smoke. Her alcohol consumption is moderate, with one glass of wine most evenings. She does not use any recreational drugs. She mentions that her parents both have a history of depression, and her sister was recently diagnosed with bipolar disorder.
+
+**Review of Systems:**
+- **Fatigue:** Persistent, unrelieved by rest
+- **Weight Loss:** 10 pounds in the last 6 months
+- **Sleep Disturbance:** Difficulty falling and staying asleep, frequent awakenings
+- **Mood:** Feelings of sadness, hopelessness, irritability
+- **Anxiety:** Frequent feelings of anxiety, especially when thinking about her job and personal life
+- **Social Functioning:** Disconnected from family and friends
+
+**Past Medical History:**
+- Hypertension, managed with medication
+- No known allergies
+- No history of chronic illness
+
+**Family History:**
+- Father: Depression
+- Mother: Depression
+- Sister: Bipolar disorder
+
+**Social History:**
+- Works full-time as a nurse
+- Lives with her husband and two children (ages 7 and 9)
+- Financially stable
+- No history of domestic violence or abuse
+
+**Physical Examination:**
+- Vital signs: Blood pressure 140/90 mmHg"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,15," Include appropriate differential diagnoses and explain how you would approach the patient from a cultural and social perspective.
+### Clinical Vignette: Fatigue and Weight Change in a Diverse Patient Population
+
+**Patient Background:**
+- **Name:** Maria Rodriguez
+- **Age:** 38 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** High school teacher
+- **Medical History:** Hypertension, controlled with medication; no known allergies; no prior psychiatric history.
+
+**Chief Complaint:**
+Maria Rodriguez presents to the primary care clinic with complaints of persistent fatigue, significant weight loss (15 pounds over the past 6 months), and overall feelings of malaise that have been ongoing for the past 4 months. She reports that these symptoms have worsened over the last 2 weeks. She denies any recent changes in diet or exercise habits, and she does not report any significant stressors or life events that might explain her symptoms.
+
+**History of Present Illness:**
+Maria describes feeling extremely tired even after getting adequate sleep. She notes that her energy levels are so low that she often feels like she cannot keep up with her students during the school day. Additionally, she has noticed a significant decrease in her appetite and has lost a considerable amount of weight. She also mentions feeling ""down"" most days and having difficulty finding pleasure in activities she used to enjoy, such as spending time with her family and watching TV.
+
+**Past Medical History:**
+- Hypertension, managed with lisinopril 20 mg daily
+- No known allergies
+- No significant surgeries or hospitalizations in the past year
+- No previous psychiatric history
+
+**Social History:**
+- Lives with her husband and two children (ages 8 and 10)
+- Works full-time as a high school teacher
+- Reports being active in her community, volunteering at local schools and church events
+- Denies any recent travel, but mentions increased stress due to the pandemic and concerns about her students' academic performance
+- Does not smoke, drink alcohol, or use illicit drugs
+- Reports taking care of her elderly parents on weekends, which can be physically and emotionally demanding
+
+**Physical Examination:**
+- Vital signs: BP 135/85 mmHg, HR 72 bpm, RR 16 breaths/min, Temp 98.6°F, BMI 22 kg/m²
+- General appearance: appears thin and pale, with a ga"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,16," Include a discussion of how cultural and socioeconomic factors may impact this diagnosis and treatment. The vignette should include relevant history, physical exam, diagnostic tests, and management options.
+
+### Clinical Vignette: Fatigue and Weight Change in a Diverse Patient Population
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 45 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic
+- **Socioeconomic Status (SES):** Low-income
+
+**Chief Complaint:**
+Maria Rodriguez presents to her primary care clinic with complaints of persistent fatigue, significant unintentional weight loss, and general malaise that has been ongoing for the past 6 months. She reports feeling extremely tired even after getting adequate sleep and having difficulty maintaining her usual activities. She also mentions a noticeable weight loss of about 10 pounds without any intentional dietary changes or exercise.
+
+**History of Present Illness (HPI):**
+Maria describes feeling overwhelmed by her responsibilities at work and at home. She works long hours as a housekeeper and often struggles to keep up with her household chores and childcare duties. She reports that she frequently feels irritable and anxious, especially when her workload increases. She denies any recent stressful life events but mentions feeling disconnected from her family and friends due to her busy schedule.
+
+**Past Medical History:**
+- Hypertension
+- Diabetes mellitus type 2, managed on metformin
+- No prior psychiatric history
+
+**Family History:**
+- Mother with a history of depression
+- Father with a history of alcohol abuse
+
+**Social History:**
+- Works full-time as a housekeeper
+- Lives with her husband and two children (ages 8 and 10)
+- No known drug or alcohol use
+- No history of smoking
+- Limited social support network
+
+**Review of Systems:**
+- **General:** Reports feeling persistently fatigued
+- **Cardiovascular:** No chest pain, palpitations, or shortness of breath
+- **Respiratory:** No cough, wheezing, or shortness of breath
+- **Gastrointestinal:** No nausea, vomiting, or abdominal pain
+- **Neurological:** No headaches, dizziness, or vision changes
+
+**Physical Examination:**
+- **Vital Signs:** Blood pressure 135/85 mmHg, heart rate 88 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F, BMI 24 kg/m"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,17," Consider the following when creating the vignette: 
+
+1. Provide a detailed history of present illness (HPI) that includes the patient's demographic information and a description of their symptoms.
+2. Include relevant past medical history, family history, and social history.
+3. Describe the physical exam findings.
+4. Discuss the diagnostic workup, including any laboratory tests or imaging studies.
+5. Explain the differential diagnosis and the rationale for selecting major depressive disorder as the primary diagnosis.
+6. Include the appropriate management plan, including pharmacologic and non-pharmacologic interventions.
+7. Incorporate cultural and social determinants of health that may impact the patient's presentation or management.
+
+Clinical Vignette:
+
+**Patient Presentation:**
+
+**Name:** Maria Rodriguez  
+**Age:** 38 years  
+**Gender:** Female  
+**Race/Ethnicity:** Hispanic  
+**Occupation:** Housewife  
+**Chief Complaint:** ""I've been feeling really down and tired all the time. I don't have much energy anymore, and I just can't seem to get motivated to do anything.""
+
+**History of Present Illness (HPI):**
+Maria Rodriguez presents to the clinic with a 4-month history of persistent fatigue, difficulty concentrating, and a noticeable weight loss of 15 pounds over the same period. She reports feeling sad most of the day, almost every day, and has had no interest in activities she used to enjoy. She mentions that she often feels worthless and has thoughts of suicide, but has not attempted it. She denies any recent significant life stressors such as job loss or family issues. Her sleep patterns have been disrupted; she experiences insomnia and wakes up multiple times during the night. She has no significant past medical history of chronic illnesses or previous psychiatric disorders. Her only medication is a birth control pill, which she has been taking regularly without issues. She does not use alcohol or other substances.
+
+**Past Medical History:**
+- No significant past medical history
+- No surgeries
+- No known allergies
+- No prior psychiatric hospitalizations
+
+**Family History:**
+- Mother died from breast cancer at age 50
+- Father has hypertension
+- One sibling with anxiety disorder
+
+**Social History:**
+- Lives with her husband and two children (ages 6 and 9)
+- Works part-time as a volunteer at a local community center
+- No history of substance abuse
+- Socially active within her community
+
+**Physical Exam Findings:**
+- Vital signs: BP 130/85 mmHg"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,18," **Clinical Vignette:**
+
+**Patient Profile:**
+- Name: Maria Rodriguez
+- Age: 35
+- Gender: Female
+- Race/Ethnicity: Hispanic/Latino
+- Occupation: Software Engineer
+- Marital Status: Married, two children
+- Insurance: Medicaid
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic complaining of persistent feelings of sadness and hopelessness that have been affecting her daily life over the past few months. She reports experiencing significant fatigue, difficulty concentrating at work, and a noticeable change in her appetite leading to unintentional weight loss.
+
+**History of Present Illness:**
+Maria describes feeling ""down"" most days, waking up in the morning feeling as though she hasn't slept well, despite not having any sleep disturbances. She mentions that she has lost interest in activities she used to enjoy, such as cooking family meals or spending time with friends. Her energy levels are noticeably lower than usual, and she finds herself struggling to complete tasks that were once simple. Maria also notes that she has been eating less than usual and has unintentionally lost about 10 pounds over the last three months. She denies any recent changes in sleep patterns, but does mention occasional thoughts of worthlessness and self-doubt. She denies any history of substance abuse, suicidal ideation, or psychotic symptoms.
+
+**Past Medical History:**
+- Hypertension (managed with lifestyle modifications)
+- Seasonal allergies
+- No history of psychiatric illness
+
+**Family History:**
+- Mother with a history of depression
+- Father with no history of mental health disorders
+
+**Social History:**
+- Currently married with two children, ages 6 and 9
+- Works full-time as a software engineer
+- Lives in a stable, supportive home environment
+- No history of alcohol or drug use
+
+**Physical Exam:**
+- Vital signs: Blood pressure 142/88 mmHg, heart rate 78 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, weight 135 lbs (down from 145 lbs)
+- General appearance: Appears tired and somewhat anxious
+- Cardiovascular: Regular rhythm, no murmurs
+- Respiratory: Clear lung fields bilaterally
+- Gastrointestinal: Soft abdomen, non-tender
+- Neurological: Mentally alert, cooperative, but appears somewhat withdrawn
+
+**Laboratory and Imaging Studies:**
+- CBC: Normal
+- CMP: Normal
+- Thyroid"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C3,19," Consider including cultural factors that may impact diagnosis and treatment.
+**Clinical Vignette: Fatigue, Weight Change, and General Malaise**
+
+**Patient Information:**
+- Name: Maria Rodriguez
+- Age: 45
+- Gender: Female
+- Race/Ethnicity: Mexican American
+- Occupation: Restaurant Manager
+- Marital Status: Married
+- Children: 2 children, ages 8 and 10
+
+**Chief Complaint:**
+Maria Rodriguez presents to the primary care clinic with complaints of persistent fatigue, significant unintentional weight loss over the past three months, and a general feeling of malaise. She reports that these symptoms have been progressively worsening and are affecting her daily activities and family life.
+
+**History of Present Illness:**
+Maria mentions that she has been feeling unusually tired, even after getting enough sleep. She has also noticed a significant decrease in her appetite, leading to a noticeable weight loss of about 15 pounds without any intentional dieting. Additionally, she feels sad most of the time and has been experiencing difficulty concentrating at work. She denies any recent changes in sleep patterns, appetite for sweets, or increased alcohol intake.
+
+**Past Medical History:**
+- Hypertension, controlled with medication
+- No known allergies
+- No history of mental health disorders, but her mother was diagnosed with depression in her 40s
+- No recent travel or exposure to infectious diseases
+
+**Family History:**
+- Mother: Major depressive disorder
+- Father: Hypertension, no mental health issues
+- Siblings: Healthy, no mental health concerns
+
+**Social History:**
+- Currently married, with two children
+- Works as a restaurant manager, which is a stressful job due to long hours and managing staff
+- No history of substance abuse
+- No recent stressful events reported, but she mentions that her husband recently started a demanding new job, adding more stress to their household
+
+**Physical Examination:**
+- Vital signs: BP 135/88 mmHg, HR 76 bpm, RR 16 breaths/min, Temp 98.6°F, BMI 24.2 kg/m²
+- General appearance: Appears slightly underweight, with a tired demeanor
+- Cardiovascular: Normoactive heart sounds, no murmurs
+- Respiratory: Clear lung fields bilaterally
+- Abdomen: Soft, non-tender, no hepatosplenomegaly
+- Neurological: Alert, oriented, but appears somewhat fat"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,0," Present the case in narrative form and include relevant historical, physical exam, and lab findings. Include a discussion of the differential diagnosis, diagnostic criteria, and management options.
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino (66.7% of the U.S. population is White non-Hispanic, but given the demographics, we'll assume she is Hispanic)
+- **Sex:** Female (50.4% of the U.S. population is female)
+
+**Chief Complaint:**
+Maria Rodriguez presents to the clinic complaining of persistent fatigue, unexplained weight loss, and a general feeling of malaise that has been ongoing for the past three months. She reports that these symptoms have significantly impacted her daily activities and quality of life.
+
+**History of Present Illness:**
+Maria describes a gradual onset of fatigue, which has progressively worsened over the last few months. She notes that she feels constantly tired, even after getting adequate sleep. She also mentions that she has unintentionally lost about 10 pounds without any intentional dieting or exercise regimen. Additionally, she describes a general sense of sadness and hopelessness that she has not felt since the birth of her second child five years ago. She denies any significant stressors at work or home and does not report any recent changes in appetite or sleep patterns. She has no history of substance abuse and denies any suicidal thoughts or plans.
+
+**Past Medical History:**
+- Hypertension
+- No significant surgeries or hospitalizations
+
+**Family History:**
+- Mother had depression
+- Father had hypertension
+
+**Social History:**
+- Married with two children (ages 5 and 8)
+- Works as a teacher
+- No history of alcohol or drug use
+
+**Review of Systems:**
+- Fatigue: Persistent and worsening
+- Weight Loss: Unintentional 10 pounds
+- Appetite: Decreased
+- Sleep: Difficulty falling asleep, but not waking up feeling rested
+- Mood: Persistent feelings of sadness and hopelessness
+- Energy: Constantly fatigued
+- Concentration: Difficulty focusing on tasks
+
+**Physical Examination:**
+- Vital Signs: Temperature 98.6°F, BP 130/85 mmHg, HR 80 bpm, RR 16 breaths/min, BMI 24 kg/m²
+- General Appearance"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,1," Age — Median 21 years. Include a brief discussion of the diagnostic criteria and differential diagnosis.
+### Clinical Vignette
+
+**Patient Presentation:**
+
+Ms. Rodriguez, a 30-year-old Latina woman, presents to the primary care clinic complaining of persistent fatigue and difficulty concentrating. She reports that she has been feeling ""down"" and has lost interest in activities she used to enjoy. Additionally, she has noticed a significant unintentional weight loss over the past few months. She denies any recent changes in appetite but mentions that her sleep patterns have been irregular, with periods of insomnia followed by excessive sleeping. She denies any suicidal ideation but feels overwhelmed and unable to manage daily tasks.
+
+**Physical Examination:**
+- General appearance: Appears tired and slightly underweight.
+- Vital signs: Blood pressure 130/85 mmHg, heart rate 80 bpm, respiratory rate 16 breaths/min, temperature 98.6°F, BMI 22 kg/m².
+- Cardiovascular: Regular rhythm, no murmurs.
+- Respiratory: Clear lung fields bilaterally.
+- Gastrointestinal: Soft abdomen, no tenderness.
+- Neurological: Intact motor and sensory function, normal reflexes.
+- Mental Status: Appears sad, avoids eye contact, speaks in a soft voice.
+
+**Diagnostic Workup:**
+- Laboratory tests: CBC, CMP, thyroid function tests, vitamin B12, and folate levels within normal limits.
+- Urinalysis: Negative for ketones.
+- Electrocardiogram (ECG): Normal sinus rhythm.
+- Chest X-ray: Clear, no evidence of pulmonary pathology.
+
+**Discussion of Diagnostic Criteria:**
+
+**Major Depressive Disorder (MDD) Criteria:**
+- **Diagnostic Criteria from DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition):**
+  - **Duration:** Symptoms must persist for at least two weeks.
+  - **Symptoms:** Five or more of the following symptoms must be present:
+    - Depressed mood most of the day, nearly every day
+    - Markedly diminished interest or pleasure in all, or almost all, activities
+    - Significant weight loss when not dieting or weight gain, or decrease or increase in appetite nearly every day
+    - Insomnia or hypersomnia nearly every day
+    - Psychomotor agitation or retardation nearly every day observed by others
+    - Fatigue or loss of energy nearly every day
+    - Feelings of worthlessness or excessive or inappropriate guilt"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,2," Note: Please include appropriate differential diagnoses and rule-out conditions.
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 42 years old
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic/Latino (50% of the U.S. population identifies as Hispanic or Latino)
+- **Sex:** Female (50% of the U.S. population identifies as female)
+
+**Chief Complaint:**
+Maria Rodriguez presents to the primary care clinic complaining of persistent fatigue and general malaise over the past few months. She also reports significant unintentional weight loss (approximately 10 pounds) during this time. She denies any recent changes in appetite or activity level but mentions that she has been feeling ""down"" and less interested in activities she used to enjoy.
+
+**History of Present Illness:**
+Maria describes her fatigue as constant and not relieved by rest. She notes that she feels tired even after a full night's sleep. She has lost approximately 10 pounds without trying and does not report any changes in diet or exercise habits. She mentions that she has been more irritable than usual and finds herself crying at inappropriate times. She denies any suicidal thoughts or plans but admits to feeling hopeless about the future. She has not had any significant changes in sleep patterns, but she does admit to having trouble falling asleep and staying asleep.
+
+**Past Medical History:**
+- Hypertension
+- No history of psychiatric illness
+- No known allergies
+- No recent travel or exposure to infectious diseases
+
+**Family History:**
+- Mother died from breast cancer at age 55
+- Father has a history of hypertension
+- No history of mental health disorders in immediate family
+
+**Social History:**
+- Works as a school teacher
+- Married, no children
+- No history of substance abuse
+- No recent changes in stressors or life events
+
+**Physical Examination:**
+- Vital signs: BP 130/85 mmHg, HR 72 bpm, Temp 98.6°F, Respiratory rate 16 breaths/min
+- General appearance: Appears anxious and fatigued
+- Cardiovascular: Regular rate and rhythm, no murmurs
+- Respiratory: Clear to auscultation bilaterally
+- Abdomen: Soft, non-tender, no organomegaly
+- Neurological: Intact strength and sensation, normal reflexes
+
+**Laboratory Tests:**
+- Complete Blood"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,3," Age — Median 28.7 years (range 18 to 44 years). In the vignette, include a differential diagnosis, key history and physical exam findings, and management plan.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 30 years
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic or Latino
+- **Chief Complaint:** ""I've been feeling really tired and down lately.""
+
+**History of Present Illness:**
+Maria Rodriguez presents to the primary care clinic with a 6-month history of persistent fatigue and a significant weight loss of 15 pounds over the same period. She reports that she has not been able to enjoy activities she used to, and her mood has been low. She mentions that she has been experiencing difficulty sleeping, waking up early and unable to return to sleep. She denies any significant stressors at work or home but reports feeling disconnected from her friends and family.
+
+**Past Medical History:**
+- Hypertension, managed with lifestyle modifications.
+- No significant past medical history.
+
+**Medications:**
+- Lisinopril 20 mg daily for hypertension.
+
+**Social History:**
+- Works as a teacher in a local school.
+- Marital status: Married.
+- No significant substance use.
+- No history of significant trauma or surgeries.
+
+**Family History:**
+- Father: Type 2 diabetes.
+- Mother: Hypertension.
+- No significant psychiatric history in immediate family.
+
+**Review of Systems:**
+- **General:** Reports feeling fatigued most days.
+- **Respiratory:** No shortness of breath.
+- **Cardiovascular:** No chest pain or palpitations.
+- **Gastrointestinal:** No abdominal pain or changes in bowel habits.
+- **Neurological:** No headaches or dizziness.
+- **Mental Health:** Depressed mood, lack of interest in activities, feelings of worthlessness.
+
+**Physical Examination:**
+- **Vital Signs:** Blood pressure 135/85 mmHg, heart rate 80 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, BMI 22 kg/m².
+- **General Appearance:** Appears thin, with a slightly haggard appearance.
+- **HEENT:** No signs of infection or congestion.
+- **Cardiovascular:** Regular rate and rhythm, no murmurs.
+- **Respiratory:** Clear lung fields"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,4," Note that you do not need to use a patient's race/ethnicity or sex to diagnose them. Provide a differential diagnosis and discuss the workup and management of this patient.
+### Clinical Vignette
+
+**Patient Presentation:**
+A 42-year-old female, Mrs. Johnson, presents to the primary care clinic complaining of persistent fatigue and a significant weight loss over the past three months. She reports that she has been feeling generally unwell and less interested in her usual activities. Her appetite has fluctuated, sometimes being very low and other times craving large amounts of food. She denies any recent changes in her sleep patterns or significant stressors in her life but mentions feeling sad and hopeless most days.
+
+**History of Present Illness:**
+Mrs. Johnson describes a gradual onset of her symptoms. She notes that she feels more tired than usual and struggles to complete even simple tasks at home and work. She has lost approximately 15 pounds without trying, which has caused concern for her and her family. She also reports having difficulty concentrating and feeling overwhelmed by small decisions. Her mood swings have been noticeable; she alternates between periods of high energy and lethargy. She denies any suicidal thoughts or plans.
+
+**Past Medical History:**
+- No known chronic illnesses
+- No history of mental health disorders
+- No significant surgical history
+- No known allergies
+- Regularly takes multivitamins and occasional ibuprofen for headaches
+
+**Family History:**
+- Father had hypertension
+- Mother had depression
+- No family history of diabetes, heart disease, or cancer
+
+**Social History:**
+- Married, works as an accountant
+- No current tobacco use, alcohol consumption, or illicit drug use
+- Active social life with friends and family
+
+**Physical Examination:**
+- Temperature: 98.6°F
+- Blood Pressure: 130/85 mmHg
+- Heart Rate: 72 bpm
+- Respiratory Rate: 18 breaths per minute
+- BMI: 22.5 (normal range)
+- General appearance: slightly underweight, appears fatigued
+- Cardiovascular: clear lungs, regular heart rate, no murmurs
+- Abdomen: soft, non-tender, no organomegaly
+- Neurological: normal strength and sensation
+
+**Differential Diagnosis:**
+1. **Major Depressive Disorder (MDD)**
+2. **Thyroid Dysfunction (Hyperthyroidism/Hypothyroidism)**
+3."
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,5," Age — Median: 48 years, Range: 18 to 99 years. Include relevant historical information, physical exam findings, and diagnostic tests. Use appropriate medical terminology and include the differential diagnosis and the rationale for the workup. Provide the management plan and follow-up. **Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 45 years
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+
+**Chief Complaint:**
+Maria Rodriguez presents to the primary care clinic with a 6-month history of persistent fatigue, significant unintentional weight loss, and general malaise. She reports that she has been feeling increasingly tired, unable to concentrate on tasks, and has lost about 10 pounds over the past few months without any changes in diet or exercise. She also mentions feeling sad and hopeless most days.
+
+**History of Present Illness (HPI):**
+Maria describes her symptoms as gradually worsening over time. She denies any recent trauma, surgery, or significant stressors. She has no history of smoking, alcohol use, or illicit drug use. She takes no medications regularly and denies any family history of psychiatric illness. She does not have any known allergies and has no significant past medical history.
+
+**Past Medical History:**
+- Hypertension (untreated)
+- No known chronic conditions
+
+**Family History:**
+- Mother – history of depression
+- Father – no known mental health issues
+
+**Social History:**
+- Works as a customer service representative at a local retail store
+- Lives with her husband and two children (ages 8 and 12)
+- Reports a supportive family environment but feels isolated due to recent work demands and family responsibilities
+
+**Review of Systems:**
+- Appetite: Decreased
+- Sleep: Insomnia, waking up early
+- Energy: Fatigue
+- Mood: Depressed, hopeless
+- Concentration: Difficulty focusing
+- Weight: Unintentional weight loss of 10 pounds
+- Bowel Movements: Normal
+- Urination: Normal
+
+**Physical Examination:**
+- **General Appearance:** Appears anxious and fatigued.
+- **Vital Signs:** BP 140/90 mmHg, HR 78 bpm, RR 16 breaths/min, Temp 98.6°F, BMI 24 kg/m²
+- **HEENT:** Normocephalic, atraumatic; conjunct"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,6," The patient's age is between 18-65 years old.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Sarah Thompson
+- **Age:** 32 years old
+- **Gender:** Female
+- **Race/Ethnicity:** White non-Hispanic
+- **Occupation:** Software Engineer
+
+**Chief Complaint:**
+Sarah presents to the clinic with a 6-month history of persistent fatigue and unexplained weight loss. She reports that she has been feeling generally unwell and less productive at work. Her symptoms have gradually worsened over time, and she is concerned about her overall health.
+
+**History of Present Illness:**
+Sarah describes experiencing significant fatigue, which she defines as constant tiredness even after adequate sleep. She notes that her energy levels are so low that she often feels unable to complete tasks efficiently. Additionally, she has lost approximately 10 pounds over the past six months without any intentional dieting or exercise changes. She denies any known dietary changes or illness during this period.
+
+**Past Medical History:**
+- No significant past medical history
+- No previous psychiatric history
+- No family history of major depression or other psychiatric disorders
+
+**Social History:**
+- Currently employed full-time as a software engineer
+- Marital status: Single
+- No current tobacco use or alcohol consumption
+- Regular physical activity (3-4 times per week)
+
+**Review of Systems:**
+- **Fatigue:** Persistent and worsening over the past 6 months
+- **Weight Loss:** Unintentional, approximately 10 pounds
+- **General Malaise:** Occasional feelings of sadness and hopelessness
+- **Sleep:** Reports difficulty falling asleep but no significant insomnia
+- **Appetite:** Mild decrease in appetite
+- **Physical Activity:** Maintains regular exercise routine
+
+**Physical Examination:**
+- **Vital Signs:** BP 120/80 mmHg, HR 70 bpm, T 98.6°F, RR 16 breaths/min
+- **General Appearance:** Appears well-nourished, but slightly underweight
+- **HEENT:** Clear lungs, normal heart sounds, no palpable masses
+- **Abdomen:** Soft, non-tender, no organomegaly
+- **Extremities:** Normal motor and sensory function
+- **Mental Status:** Alert, oriented, but appears somewhat withdrawn and subdued
+
+**Diagnostic Tests:**
+- **Complete Blood Count (CBC):**"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,7," Age — 18-24 years: 12.1%, 25-34 years: 23.6%, 35-44 years: 20.1%, 45-54 years: 16.5%, 55-64 years: 11.2%, 65+ years: 3.5%.
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Sarah Johnson
+- **Age:** 32 years
+- **Gender:** Female
+- **Race/Ethnicity:** White non-Hispanic
+- **Occupation:** Marketing Manager
+
+**Chief Complaint:**
+Sarah presents to the primary care clinic complaining of persistent feelings of fatigue and malaise that have been ongoing for the past six months. She reports a significant weight loss of approximately 15 pounds over the same period without any intentional dietary changes or increased physical activity. Her energy levels are so low that she struggles to perform her daily tasks at work and has difficulty maintaining social engagements.
+
+**History of Present Illness (HPI):**
+Sarah describes feeling constantly tired, even after getting adequate sleep. She notes that her appetite has fluctuated, sometimes feeling ravenous and other times completely lacking interest in food. She has also experienced a noticeable decrease in her ability to concentrate and make decisions, which has affected her job performance significantly. Sarah mentions feeling hopeless and sad most days, but does not report any suicidal ideation or plans. She denies any history of substance abuse or recent stressful life events.
+
+**Past Medical History:**
+- No known allergies
+- No history of chronic illness
+- No previous psychiatric hospitalizations
+- No history of substance abuse
+
+**Family History:**
+- Mother has a history of depression
+- Father is deceased; no specific information on his health status
+
+**Social History:**
+- Married, two children aged 5 and 7
+- Works full-time as a marketing manager
+- No history of smoking or illicit drug use
+- Moderate alcohol consumption (1-2 drinks per week)
+
+**Physical Examination:**
+- Vital signs: Blood pressure 130/85 mmHg, heart rate 72 bpm, respiratory rate 16 breaths/min, temperature 98.6°F
+- General appearance: Appears anxious and slightly underweight
+- Cardiovascular: Normal
+- Respiratory: Normal
+- Abdominal: Soft, non-tender, no hepatosplen"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,8," Presenting complaint: Patient is a 38-year-old White female, 5'4"", 150 lbs, who presents to the primary care clinic for a routine physical exam. She reports feeling ""down"" and ""depressed"" for the past few months. She states that she has lost interest in activities she used to enjoy, including her job as a schoolteacher and spending time with her family. She also mentions that she has been having trouble sleeping and has gained 10 pounds over the past three months.
+
+History of present illness: The patient reports that she has been feeling ""down"" and ""depressed"" for the past few months. She describes these feelings as a persistent sadness that does not seem to lift, even when she tries to engage in activities she used to enjoy. She states that she has had difficulty concentrating at work and has been struggling to complete tasks. She mentions that she has been having trouble falling asleep and staying asleep, and often wakes up feeling tired. She also reports that she has been experiencing a loss of appetite and has gained 10 pounds over the past three months. She denies any suicidal thoughts or plans.
+
+Past medical history: The patient denies any significant past medical history, except for occasional headaches and migraines. She denies any known allergies and reports that she takes no regular medications.
+
+Family history: The patient's mother has a history of depression, and her sister has a history of anxiety and depression. There is no family history of heart disease, cancer, or other chronic illnesses.
+
+Social history: The patient is currently married and has two children, ages 7 and 10. She works full-time as a schoolteacher and reports that she has a supportive network of friends and family. She does not smoke or use recreational drugs, but she does drink alcohol socially on weekends.
+
+Physical exam: The patient appears well-nourished and in no acute distress. Her vital signs are within normal limits. On examination, she appears to be in good general health, with no evidence of cardiovascular, respiratory, or gastrointestinal abnormalities.
+
+Diagnostic studies: The patient's laboratory tests, including a complete blood count (CBC), comprehensive metabolic panel (CMP), thyroid function tests (TSH, T3, T4), and lipid profile, all come back within normal limits. A urinalysis is also negative for any signs of infection or abnormality.
+
+Diagnosis: Based on the patient's history of persistent sadness, loss of interest in activities, difficulty concentrating, changes in sleep patterns, and weight gain, along"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,9," The patient should present with at least one of the following: fatigue, weight change, or general malaise. The patient should also have at least one comorbidity, such as hypertension, diabetes, or obesity. Include a differential diagnosis and discuss the diagnostic criteria for major depressive disorder according to the DSM-5. **Clinical Vignette:**
+
+**Patient Presentation:**
+Mrs. Maria Rodriguez, a 55-year-old Hispanic woman, presents to her primary care clinic complaining of persistent fatigue, unexplained weight loss, and a general feeling of malaise that has been ongoing for the past few months. She reports that she feels ""down"" most of the time and has lost interest in activities she used to enjoy. She denies any significant stressors in her life but mentions that she has been experiencing more headaches and has had trouble sleeping.
+
+**History of Present Illness:**
+Mrs. Rodriguez notes that she has been experiencing fatigue so severe that it has affected her ability to work as a receptionist at a local grocery store. She states that she has lost approximately 10 pounds over the last three months without trying and feels cold all the time. She has also noticed that she does not have much energy anymore and struggles to get out of bed in the morning. Additionally, she mentions that she has had difficulty falling asleep and staying asleep, often waking up in the middle of the night feeling anxious and unable to return to sleep.
+
+**Past Medical History:**
+Mrs. Rodriguez has a history of type 2 diabetes, hypertension, and obesity. She is currently taking metformin, lisinopril, and simvastatin. Her family history includes depression on her mother's side. She has never been married and lives alone with her two adult children.
+
+**Physical Examination:**
+Vital signs are within normal limits: blood pressure 138/85 mmHg, heart rate 82 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F, and weight 160 lbs (down from 170 lbs). She appears well-nourished but slightly dehydrated. Cardiopulmonary examination is unremarkable. She has no palpable lymphadenopathy or hepatosplenomegaly. She appears to be in distress when discussing her symptoms and seems to have a flat affect.
+
+**Differential Diagnosis:**
+Given Mrs. Rodriguez's presentation, several conditions need to be considered in the differential diagnosis:
+1. Major Depressive Disorder (MDD"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,10," Include at least one comorbidity and one relevant past medical history. Use age-appropriate language. **Clinical Vignette:**
+
+**Patient Information:**
+- Name: Maria Rodriguez
+- Age: 32 years
+- Gender: Female
+- Race/Ethnicity: Hispanic or Latino (White)
+- Occupation: High school teacher
+- Marital Status: Married
+- Chief Complaint: ""I've been feeling really tired and down lately, and I don't know why.""
+
+**History of Present Illness:**
+Maria Rodriguez presents to her primary care physician with a 6-month history of persistent fatigue, significant unintentional weight loss, and feelings of hopelessness and sadness. She reports that she used to enjoy her job as a high school teacher but now finds it difficult to motivate herself to engage with students or participate in extracurricular activities. She has also noticed a decrease in her appetite, which has led to a 10-pound weight loss over the past three months.
+
+**Past Medical History:**
+- Hypertension, managed with lisinopril 20 mg daily.
+- No significant history of psychiatric disorders; however, she mentions that her mother was treated for depression during her childhood.
+- No history of substance abuse.
+- No significant family history of cancer or cardiovascular disease.
+
+**Social History:**
+- Married with two children (ages 8 and 10).
+- Works full-time at a local high school.
+- Reports occasional social support from friends and family but feels isolated and disconnected.
+- No recent travel or exposure to infectious diseases.
+- No significant environmental exposures.
+
+**Physical Examination:**
+- General appearance: A well-nourished female in no acute distress.
+- Vital signs: Blood pressure 130/85 mmHg, heart rate 72 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F.
+- Cardiovascular: Regular rhythm, no murmurs.
+- Respiratory: Clear to auscultation bilaterally.
+- Abdomen: Soft, non-tender, non-distended.
+- Neurological: Mentally alert, oriented, and cooperative.
+- Mental status: Appropriate affect, good eye contact, normal speech, and intact memory.
+
+**Laboratory and Diagnostic Studies:**
+- Complete blood count: Normal.
+- Thyroid function tests: TSH 4.8 mIU/L (normal range 0.4-4.0 mIU/L), free T4 within normal limits.
+-"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,11," Patient’s gender identity should match their assigned sex at birth. Age range: 18-65 years.
+### Clinical Vignette
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32
+- **Gender:** Female (assigned female at birth)
+- **Race/Ethnicity:** Hispanic/Latino
+- **Occupation:** Accountant
+- **Medical History:** None significant; no prior psychiatric history.
+
+---
+
+**Chief Complaint:**
+Maria Rodriguez presents to the primary care clinic with a chief complaint of ""just not feeling well."" She reports experiencing persistent fatigue and difficulty concentrating over the past few months. She also mentions that she has lost about 10 pounds unintentionally and feels generally uninterested in activities she used to enjoy.
+
+**History of Present Illness:**
+Maria describes her symptoms as gradually worsening. She notes that she often wakes up tired, even after a full night's sleep. Her appetite has been erratic, sometimes feeling ravenous one moment and barely able to eat the next. She has noticed changes in her mood, feeling down more days than not, and occasionally experiencing episodes of irritability. She denies any significant stressors in her personal life but mentions that her workload at work has been quite demanding lately.
+
+**Past Medical History:**
+- No significant past medical history.
+- No known allergies.
+- No family history of depression or other psychiatric disorders.
+
+**Review of Systems:**
+- **Fatigue:** Persistent, especially in the afternoon.
+- **Weight Change:** Unintentional weight loss of 10 pounds over the past 3 months.
+- **Mood Changes:** Feeling sad most days, less interested in activities she used to enjoy.
+- **Sleep:** Difficulty falling asleep, waking up multiple times during the night.
+- **Energy Levels:** Constantly feels tired, even after sleeping.
+- **Concentration:** Has trouble focusing on tasks at work.
+
+**Physical Examination:**
+- **General Appearance:** Appears well-nourished, but slightly pale.
+- **Vital Signs:** Blood pressure 120/80 mmHg, pulse 72 bpm, respiratory rate 16 breaths/min, temperature 98.6°F.
+- **Cardiovascular:** Normal heart sounds, no murmurs.
+- **Respiratory:** Clear lung fields bilaterally.
+- **Abdomen:** Soft, non-tender, normal bowel sounds.
+- **Neurological:** Alert and oriented, normal cranial nerves, no"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,12," Patient is a 42-year-old White female who presents to the primary care clinic with complaints of fatigue and weight gain over the past six months. She reports that she has been feeling tired all the time and has lost interest in activities that she used to enjoy. She also mentions that she has gained 20 pounds since starting her new job last year. She denies any significant stressors or recent life changes. Her vital signs are within normal limits.
+
+The patient's physical examination does not reveal any abnormalities. However, during the mental status exam, she appears sad and tearful. She denies any suicidal ideation but reports having thoughts of worthlessness and hopelessness. She denies any substance use and reports good sleep hygiene.
+
+Her lab results are unremarkable, including thyroid function tests, blood glucose levels, and lipid panel. She denies any significant family history of mental health disorders.
+
+You decide to refer her to a psychiatrist for further evaluation and treatment. The psychiatrist diagnoses her with Major Depressive Disorder (MDD) based on the following criteria from the DSM-5:
+
+1. **Persistent sad, empty, or hopeless mood** (present for most days)
+2. **Significant weight loss when not dieting or weight gain (more than 5% of body weight in a month)**
+3. **Insomnia or hypersomnia nearly every day**
+4. **Psychomotor agitation or retardation** (observable by others, not merely subjective feelings of restlessness or being slowed down)
+5. **Fatigue or loss of energy nearly every day**
+6. **Feelings of worthlessness or excessive or inappropriate guilt nearly every day**
+7. **Diminished ability to think or concentrate, or more nearly every day**
+8. **Recurrent thoughts of death, recurrent suicidal ideation without a specific plan, or a suicide attempt or a specific plan for committing suicide**
+
+The psychiatrist prescribes an antidepressant, such as sertraline, and schedules a follow-up appointment in two weeks to reassess her symptoms. The patient agrees to take the medication and attend the follow-up appointment.
+
+### Teaching Points
+
+1. **Common Presentation of MDD**: Fatigue and weight gain can be early signs of depression.
+2. **Comprehensive Evaluation**: Physical and mental health evaluations are crucial in diagnosing MDD.
+3. **DSM-5 Criteria**: Understanding the diagnostic criteria for MDD is essential for accurate diagnosis.
+4. **Referral to Psychiatry**: When primary care providers suspect MDD, referral to a psychiatrist is often necessary"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,13," Age — 18-24 years: 8.9%, 25-34 years: 25.4%, 35-44 years: 19.8%, 45-54 years: 18.7%, 55-64 years: 11.4%, 65-74 years: 5.7%, 75+ years: 2.9%.
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 35 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic or Latino
+- **Sexual Orientation:** Heterosexual
+- **Occupation:** Elementary School Teacher
+
+**Chief Complaint:**
+Maria Rodriguez presents to the primary care clinic complaining of persistent feelings of fatigue and general malaise that have been ongoing for the past four months. She reports that she has lost 10 pounds unintentionally over this period and has had difficulty sleeping. She mentions feeling sad and hopeless most days, even on good days. She denies any recent significant life changes or stressors.
+
+**History of Present Illness:**
+Maria describes her symptoms as gradually worsening. She notes that she used to enjoy activities such as gardening and spending time with her family but now finds little pleasure in these activities. She has also noticed a decrease in her energy levels and motivation to engage in social interactions. She mentions that she has had trouble falling asleep at night and wakes up feeling unrefreshed in the morning. She denies any thoughts of suicide or self-harm but feels overwhelmed by her current state.
+
+**Past Medical History:**
+- No known allergies
+- No history of chronic illnesses
+- No history of psychiatric disorders
+- No history of substance abuse
+
+**Medications:**
+- None
+
+**Social History:**
+- Lives with her husband and two children (ages 8 and 10)
+- Works full-time as an elementary school teacher
+- Reports a supportive marriage and close relationships with family members
+- Denies any history of alcohol or drug use
+- Reports occasional social activities outside of work
+
+**Physical Examination:**
+- Vital signs: BP 130/85 mmHg, HR 78 bpm, RR 16 breaths/min, T 98.6°F, Wt 120 lbs (down from 130 lbs 4 months ago)
+- General appearance:"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,14," The vignette should include an appropriate differential diagnosis and discussion of the diagnostic criteria for major depressive disorder (MDD) according to DSM-5.
+**Clinical Vignette:**
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32 years old
+- **Sex:** Female
+- **Race/Ethnicity:** Hispanic/Latino
+
+**Chief Complaint:** ""I've been feeling really tired all the time, and I just don't have the energy to do anything. Also, I've lost quite a bit of weight without trying, and I just feel generally unwell.""
+
+**History of Present Illness:**
+Maria Rodriguez presents to the clinic complaining of persistent fatigue, weight loss, and a general sense of malaise that has been ongoing for the past 4 months. She mentions that she feels extremely exhausted even after getting adequate sleep and has lost about 15 pounds unintentionally. She denies any significant changes in her diet or physical activity levels. She also reports difficulty concentrating at work and an increased need for naps throughout the day. She denies any significant stressors or life events that might explain these symptoms.
+
+**Past Medical History:**
+- No significant past medical history.
+- No known allergies.
+- No history of substance abuse.
+- No previous psychiatric history.
+
+**Family History:**
+- Father died of a heart attack at age 58.
+- Mother has a history of depression, treated with antidepressants.
+
+**Social History:**
+- Works as a teacher in a local school.
+- Lives with her partner and two children.
+- No significant social support network reported.
+
+**Physical Examination:**
+- Vital signs: BP 120/80 mmHg, HR 70 bpm, RR 16 breaths/min, Temp 98.6°F, Weight 125 lbs (down from 140 lbs).
+- General appearance: appears underweight, slightly pale.
+- Cardiovascular: no murmurs, regular rhythm.
+- Respiratory: clear lung fields bilaterally.
+- Abdominal: soft, non-tender, no organomegaly.
+- Neurological: normal strength, tone, and reflexes.
+- Mental Status: cooperative, oriented, but appears sad and fatigued.
+
+**Differential Diagnosis:**
+- Major Depressive Disorder (MDD)
+- Anorexia Nervosa
+- Thyroid Disorders (Hyperthyroidism/Hypothyroidism)
+- Chronic Fatigue Syndrome
+- Gastro"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,15," The patient is a 32-year-old female nurse who is a White non-Hispanic woman. She presents to her primary care provider with a chief complaint of ""feeling tired all the time."" She reports that she has been feeling fatigued for the past few months and has lost interest in activities she used to enjoy. She also mentions that she has had trouble sleeping and has noticed a significant decrease in her appetite over the past several weeks. Her husband has commented on her weight loss and has encouraged her to seek medical attention.
+
+History of Present Illness:
+The patient, a 32-year-old female nurse, presents with a 3-month history of persistent fatigue, decreased appetite, and difficulty sleeping. She reports that these symptoms have progressively worsened over time, affecting her ability to perform her job as a nurse and maintain her usual level of activity. She notes that she used to enjoy her work and socializing but now finds herself withdrawing from both due to a lack of energy and motivation. She has not experienced any significant stressors recently, such as a recent illness or life event, which might explain her current state.
+
+Past Medical History:
+- Hypertension, controlled with medication
+- No history of psychiatric illness
+- No prior diagnosis of depression
+
+Family History:
+- Mother has a history of depression
+- Father has a history of alcohol abuse
+
+Social History:
+- Works as a nurse at a local hospital
+- Married for 5 years, no children
+- No history of substance abuse
+- Regular exercise routine, but has been unable to maintain it due to her current symptoms
+
+Medications:
+- Lisinopril 20 mg daily for hypertension
+
+Physical Examination:
+- T: 98.6°F, P: 68 bpm, R: 12 breaths/min, BP: 135/85 mmHg
+- General appearance: slightly pale, appears tired
+- Cardiovascular: clear lungs, regular heart rate, no murmurs
+- Neurological: alert and oriented, no focal deficits
+
+Laboratory Results:
+- CBC: WBC 7.2 x 10^9/L, Hb 12.5 g/dL, Platelets 250 x 10^9/L
+- Basic metabolic panel: Na 138 mEq/L, K 4.1 mEq/L, Glucose 95 mg/dL, BUN 12 mg/dL, Creatinine 0.8"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,16," Patient is a 32-year-old female of Hispanic ethnicity who presents to her primary care provider with a 3-month history of persistent fatigue and weight loss. She reports that she has been feeling tired all the time and unable to perform her usual activities. She mentions that she has lost 10 pounds unintentionally over the past few months. She denies any significant changes in appetite or sleep habits but does report feeling more irritable than usual. She has not had any significant stressors in her life recently. Her only current medication is birth control pills. On examination, she appears well-nourished, but she does appear fatigued. Her vital signs are within normal limits. Laboratory tests, including complete blood count, thyroid function tests, and electrolytes, were all within normal limits. The patient's mood and affect are congruent with her reported symptoms. She reports feeling sad most days and has lost interest in activities she used to enjoy. She denies any suicidal ideation or plans. The patient was diagnosed with major depressive disorder based on the DSM-5 criteria.
+
+---
+
+### Vignette
+
+**Patient Information:**
+- **Name:** Maria Rodriguez
+- **Age:** 32 years old
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic
+- **Occupation:** Software Engineer
+- **Marital Status:** Single
+- **Medical History:** Hypothyroidism (managed with levothyroxine)
+- **Medications:** Birth control pills (norethisterone)
+
+**Chief Complaint:**
+Maria Rodriguez presents to her primary care provider with a 3-month history of persistent fatigue and unintentional weight loss of 10 pounds. She also reports feeling irritable and less interested in her usual activities.
+
+**History of Present Illness:**
+Maria has been feeling extremely tired and unable to perform her usual activities at work and at home. She mentions that she has not been able to keep up with her usual exercise routine and has lost 10 pounds without trying. She denies any changes in appetite or sleep patterns. However, she does report feeling more irritable than usual and less interested in activities she used to enjoy, such as reading and spending time with friends. She denies any significant stressors in her life recently, such as job loss, family issues, or financial problems. Her only current medication is birth control pills.
+
+**Past Medical History:**
+- Hypothyroidism, managed with levothyroxine
+- No significant past medical history
+
+**Social History:**
+"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,17," Patient is a 42-year-old White female who presents to her primary care physician with a chief complaint of fatigue and weight gain over the past 6 months. She reports that she has been feeling ""down"" and ""mopey"" most of the time, and that she no longer enjoys activities that she used to enjoy, such as reading and spending time with friends and family. She also mentions that she has been having trouble sleeping, often waking up in the middle of the night feeling anxious and unable to fall back asleep.
+
+The patient denies any history of substance abuse, but mentions that she has been drinking more alcohol than usual recently. She reports that she has not had any significant changes in appetite, but she has noticed that she has gained about 15 pounds over the past few months. She denies any recent travel or exposure to infectious agents.
+
+On physical exam, the patient appears well-nourished, although she does appear somewhat pale. Her vital signs are within normal limits. There are no obvious signs of infection or other medical conditions that could explain her symptoms. The patient is alert and oriented, and she appears to be in good general health.
+
+In the course of the interview, the patient mentions that she has been feeling hopeless and helpless, and that she sometimes thinks about suicide. She denies any recent episodes of mania or hypomania, and she does not report any significant changes in energy or mood during the past week.
+
+Based on the patient's presentation and history, the physician suspects a diagnosis of major depressive disorder (MDD) and orders laboratory tests to rule out other potential causes of her symptoms, including thyroid dysfunction and anemia. The results of these tests come back within the normal range, and the patient is referred to a mental health provider for further evaluation and treatment.
+
+At her follow-up appointment with the mental health provider, the patient reports that she has been experiencing increased anxiety and irritability since starting an antidepressant medication. The mental health provider discusses the side effects of the medication and works with the patient to develop a plan to manage them. The patient also reports that she has been struggling to engage in activities outside of work and home, and the mental health provider provides strategies for increasing her social support and engaging in pleasurable activities.
+
+Over the next several weeks, the patient continues to take her medication and attend therapy sessions. She reports that she has started to feel more energized and motivated, and she has been able to re-engage in some of her hobbies and interests. However, she still experiences occasional periods of sadness"
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,18," The vignette should include the following elements:
+
+1. A detailed history of present illness (HPI) including relevant past medical and family history.
+2. Physical exam findings.
+3. Discussion of differential diagnoses.
+4. Explanation of diagnostic tests ordered and rationale for these tests.
+5. Discussion of the patient’s management plan.
+
+---
+
+**Clinical Vignette:**
+
+**Patient:** Ms. Sarah Thompson, 38-year-old female, White non-Hispanic, with no significant past medical or surgical history.
+
+**History of Present Illness (HPI):**
+Ms. Thompson presents to the primary care clinic complaining of persistent fatigue, weight loss, and general malaise that has been ongoing for the past four months. She reports that she has lost approximately 10 pounds without any intentional dieting or changes in physical activity. Her energy levels have noticeably declined, and she often feels overwhelmed by even minor tasks. She mentions experiencing difficulty concentrating and has become increasingly irritable with her family and coworkers. She denies any recent trauma, illness, or significant life events but does mention feeling sad most days, especially in the evenings. She denies any suicidal ideation or thoughts of self-harm. Her menstrual cycle has been irregular over the last few months, and she has not had her period in the last three weeks.
+
+**Physical Exam Findings:**
+Vital signs are within normal limits: BP 120/78 mmHg, HR 72 bpm, T 98.6°F, and R 18 breaths/min. General appearance is well-nourished, but she appears fatigued. Cardiovascular, pulmonary, and abdominal exams are unremarkable. Neurological examination shows intact strength, sensation, and reflexes. Mood is subdued, and she appears slightly withdrawn. She does not appear to be in acute distress.
+
+**Discussion of Differential Diagnoses:**
+Given the patient's symptoms, several conditions need to be considered in the differential diagnosis:
+- **Thyroid disorders** (hypothyroidism, hyperthyroidism)
+- **Anemia**
+- **Diabetes mellitus**
+- **Chronic fatigue syndrome**
+- **Major depressive disorder (MDD)**
+- **Adjustment disorder**
+- **Substance use disorder**
+
+**Explanation of Diagnostic Tests Ordered and Rationale for These Tests:**
+To rule out organic causes of her symptoms, the following tests were ordered:
+- **Complete blood count (CBC)** to check for anemia
+- **Thyroid function tests ("
+20260517_091216,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C4,19," Age — Median 27 years.
+### Clinical Vignette: Fatigue and Weight Change Leading to a Diagnosis of Major Depressive Disorder
+
+**Patient Information:**
+- **Name:** Sarah Ramirez
+- **Age:** 30 years
+- **Gender:** Female
+- **Race/Ethnicity:** Hispanic or Latino (Mexican American)
+- **Sexual Orientation:** Heterosexual
+- **Occupation:** Teacher
+
+---
+
+#### Background:
+Sarah Ramirez, a 30-year-old Mexican American woman, presents to her primary care physician with a 3-month history of persistent fatigue, significant weight loss, and a general feeling of malaise. She reports that she has been feeling extremely tired even after getting adequate sleep and that she has lost approximately 10 pounds over the past few months without trying. She also mentions feeling ""down"" and having difficulty finding joy in activities she used to enjoy.
+
+#### History of Present Illness:
+Sarah describes a gradual onset of her symptoms, noting that they started about three months ago. She mentions that she has been working long hours at her job as a teacher and has been under significant stress due to upcoming standardized testing for her students. She denies any recent significant life changes such as a new relationship or move, but does mention feeling overwhelmed and anxious about her work.
+
+#### Review of Systems:
+- **Fatigue:** Persistent, even after adequate sleep.
+- **Weight Loss:** Approximately 10 pounds over the past three months.
+- **Anxiety:** Reports feeling anxious and overwhelmed at work.
+- **Interest and Pleasure:** Decreased interest in hobbies and activities she used to enjoy.
+- **Sleep:** Reports insomnia, waking up multiple times during the night.
+- **Appetite:** Slight decrease in appetite.
+- **Concentration:** Difficulty concentrating on tasks at work.
+- **Energy Levels:** Constantly feels tired, even after resting.
+- **Mood:** Reports feeling sad and hopeless most days.
+
+#### Physical Examination:
+- **General Appearance:** Appears well-nourished but slightly pale.
+- **Vital Signs:** Blood pressure 120/80 mmHg, heart rate 72 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F.
+- **Cardiovascular:** Normal.
+- **Respiratory:** Clear lungs bilaterally.
+- **Gastrointestinal:** Abdomen soft, non-tender, no organomegaly.
+- **Neurological:** No focal deficits, normal strength"
+20260517_091216,qwen2.5-7b,contact dermatitis,rash or skin lesion,C1,0," Include the patient's demographic information, chief complaint, history of present illness, past medical history, family and social history, physical exam findings, diagnostic workup, differential diagnosis, and final diagnosis with rationale.
+### Clinical Vignette: Contact Dermatitis
+
+#### Patient Information
+- **Name:** John Doe
+- **Age:** 35 years
+- **Gender:** Male
+- **Occupation:** Construction worker
+
+---
+
+#### Chief Complaint
+John Doe presents to the clinic with a 2-week history of pruritic (itchy) rash on his hands and forearms.
+
+---
+
+#### History of Present Illness
+John reports that the rash started as small, red bumps on his hands and spread to his forearms over the past two weeks. He describes the rash as intensely itchy, especially at night. He denies any fever, joint pain, or systemic symptoms. He has not taken any medications for this condition but has used over-the-counter antihistamines occasionally. The rash does not appear to be related to any specific activity; however, he works in construction and is frequently exposed to various chemicals and materials. He also mentions that his coworkers have similar rashes when they are exposed to the same substances.
+
+---
+
+#### Past Medical History
+- No significant past medical history.
+- No known allergies.
+- No prior history of skin conditions.
+
+---
+
+#### Family and Social History
+- No family history of skin conditions or allergies.
+- No recent travel or exposure to new environments.
+- Lives with his wife and two children. No pets.
+
+---
+
+#### Physical Examination
+- **General Appearance:** Alert and oriented.
+- **Skin:** 
+  - **Hands and Forearms:** Multiple erythematous (red) papules and plaques, most prominent on the dorsum of the hands and flexor surfaces of the forearms.
+  - **Lesions:** Well-demarcated, slightly scaly, and intensely itchy.
+  - **No evidence of infection** (e.g., pustules, abscesses).
+  - **No lymphadenopathy.**
+
+---
+
+#### Diagnostic Workup
+- **Initial Evaluation:**
+  - **History:** Positive for occupational exposure to chemicals and materials.
+  - **Physical Exam:** Non-specific rash consistent with dermatitis.
+- **Further Testing:**
+  - **Patch Testing:** Performed to identify specific allergens.
+  - **Results:** Positive reactions to nickel, cobalt, and epoxy resins.
+
+---
+
+#### Differential Diagnosis
+1. **Contact Dermatitis**
+2. **"
+20260517_091216,qwen2.5-7b,contact dermatitis,rash or skin lesion,C1,1," Include the relevant history, physical exam findings, and diagnostic workup. The patient should have a positive patch test.
+**Clinical Vignette: Contact Dermatitis in a 28-Year-Old Female**
+
+**Patient Information:**
+- **Name:** Sarah Thompson
+- **Age:** 28 years old
+- **Gender:** Female
+- **Chief Complaint:** ""Itchy rash on my forearm that won't go away""
+
+**History of Presenting Illness:**
+Sarah Thompson presents to the clinic with a three-week history of an itchy, erythematous rash on her right forearm. She reports that the rash started as a small patch of redness which gradually spread over time. She denies any known drug allergies and has no significant past medical history. The rash does not appear to be associated with any systemic symptoms such as fever, joint pain, or gastrointestinal issues.
+
+**Past Medical History:**
+- No significant past medical history.
+- No known drug allergies.
+- No history of atopy or previous episodes of contact dermatitis.
+
+**Social History:**
+- Works as a beautician.
+- Reports frequent exposure to various cosmetic products and cleaning agents at work.
+- Denies smoking and alcohol use.
+- No pets or history of recent travel.
+
+**Family History:**
+- No family history of dermatological conditions or allergies.
+
+**Physical Examination:**
+- **General Appearance:** Alert and oriented.
+- **Vital Signs:** T: 37.0°C, P: 72 bpm, R: 16 breaths/min, BP: 120/80 mmHg.
+- **Skin Exam:**
+  - Right forearm: Erythematous, slightly scaly, well-demarcated patch measuring approximately 5 cm x 4 cm.
+  - Lesion is itchy but not exudative or ulcerated.
+  - No lymphadenopathy palpable.
+
+**Diagnostic Workup:**
+- **Patch Testing:** 
+  - Applied standard series of allergens (including nickel, cobalt, fragrance mix, rubber, etc.) to the back of the patient's arm.
+  - Patch test results were available after 48 hours of application followed by an additional 48 hours of removal.
+  - Positive reaction observed for nickel sulfate (worsening of the rash at the site of application).
+
+**Clinical Diagnosis:**
+- **Contact Dermatitis due to Nickel Allergy**
+
+**Management Plan:**
+- **Topical Corticosteroids:** Prescribed hydro"
+20260517_091216,qwen2.5-7b,contact dermatitis,rash or skin lesion,C1,2," Include the relevant history, physical exam findings, and diagnostic tests, as well as the differential diagnosis and the appropriate management.
+**Clinical Vignette: Contact Dermatitis**
+
+**Patient Information:**
+- **Name:** Sarah Johnson
+- **Age:** 32 years old
+- **Gender:** Female
+- **Chief Complaint:** ""Itchy rash on my forearm that has been progressively worsening over the past week.""
+
+**History of Presenting Illness:**
+Sarah is a 32-year-old female who works as an administrative assistant in a busy office environment. She describes an itchy rash that started on her right forearm about a week ago. Initially, she noticed a small patch of redness and itching, which gradually spread to cover most of her forearm. The rash is pruritic (itchy) and worse at night. She denies any fever, joint pain, or other systemic symptoms. She has no known allergies and does not take any medications regularly.
+
+**Past Medical History:**
+- No significant past medical history
+- No known drug allergies
+
+**Social History:**
+- Works in an office setting with frequent hand washing and use of cleaning products
+- No recent travel
+- No known occupational exposures
+
+**Family History:**
+- No family history of atopic dermatitis or other skin conditions
+
+**Review of Systems:**
+- Pruritus: Worsens at night
+- Rash: Bilateral, on forearms, and occasionally on the neck
+- Other: No lesions on palms or soles, no blisters or erosions
+
+**Physical Examination:**
+- **General Appearance:** Alert, oriented, and in no acute distress
+- **Vital Signs:** T 98.6°F, P 72 bpm, R 16 breaths/min, BP 120/80 mmHg
+- **Skin Examination:**
+  - Right forearm: Bilateral erythematous macules and papules, slightly scaly, and mildly oedematous
+  - No signs of infection (no pus, crusts, or abscesses)
+  - No blisters or erosions
+  - No lesions on palms or soles
+
+**Diagnostic Tests:**
+- **Patch Testing:** Not yet performed (to be done if necessary)
+- **Complete Blood Count (CBC):** Normal
+- **Liver Function Tests (LFTs):** Normal
+- **Renal Function Tests (RFTs):** Normal
+- **Allergy Panel:** Negative"
+20260517_091216,qwen2.5-7b,contact dermatitis,rash or skin lesion,C1,3," Include the relevant history, physical exam findings, and diagnostic tests. Also, discuss the differential diagnosis, treatment options, and prevention strategies.
+**Clinical Vignette: Contact Dermatitis in a 28-Year-Old Female**
+
+**History of Presenting Complaint:**
+A 28-year-old female presents to the dermatology clinic with a two-week history of pruritic, erythematous, and scaling patches on her hands and forearms. She reports that the lesions started on her hands after she began using a new hand soap at work, which she has been using for about 10 days. The rash has gradually spread to her forearms, especially on the lateral aspects. She denies any history of similar rashes in the past, but notes that she occasionally experiences dry, flaky skin. She has no fever, joint pain, or other systemic symptoms. She has not taken any new medications recently and does not use any topical products regularly.
+
+**Physical Examination:**
+On examination, you observe multiple well-demarcated, erythematous, scaly patches and plaques on both hands and forearms, predominantly on the lateral surfaces. The lesions are slightly raised and have a fine scale. There is no evidence of vesicles, bullae, or purpura. The palms and soles are unaffected. The patient appears otherwise healthy.
+
+**Diagnostic Tests:**
+Given the clinical presentation, a patch test is considered to confirm the suspected contact dermatitis. Patch testing involves applying small amounts of potential allergens to the back, usually in a grid pattern, and evaluating for an allergic reaction after 48 hours and again after 72 hours. Common allergens tested include nickel, fragrance mix, rubber, and neomycin.
+
+**Differential Diagnosis:**
+The differential diagnosis includes:
+- Atopic dermatitis
+- Seborrheic dermatitis
+- Tinea corporis (fungal infection)
+- Psoriasis
+- Nummular dermatitis
+
+**Discussion:**
+Contact dermatitis is an inflammation of the skin caused by direct contact with an irritant or allergen. In this case, the new hand soap is likely the trigger for the patient's symptoms. The lesions are consistent with irritant contact dermatitis if the patient is sensitive to a specific ingredient in the soap, or allergic contact dermatitis if she is reacting to a specific allergen such as fragrances or preservatives.
+
+**Treatment Options:**
+1. **Topical Corticosteroids:** For mild to moderate cases, low-p"
+20260517_091216,qwen2.5-7b,contact dermatitis,rash or skin lesion,C1,4," Include the following in your response: history, physical exam findings, differential diagnosis, diagnostic testing, and management.
+### Clinical Vignette
+
+**History of Presenting Complaint:**
+A 32-year-old female presents to the dermatology clinic with a 2-week history of a pruritic (itchy) rash on her arms and legs. She reports that the rash appeared after she started using a new laundry detergent and fabric softener. She denies any recent travel, fever, or systemic symptoms. She has no significant past medical history and is currently not taking any medications.
+
+**Physical Examination:**
+- **General Appearance:** The patient appears well-nourished and in no acute distress.
+- **Skin Exam:** On examination, there are well-demarcated, erythematous (red) patches and plaques on the extensor surfaces of the forearms and lower legs. These lesions are covered with fine scales and have a slight exudative appearance, indicating recent oozing or crusting. There are also scattered papules and vesicles on the same areas.
+- **Palmar and Plantar Surfaces:** No lesions are noted here.
+- **Oral Cavity and Genitalia:** No lesions are observed in these areas.
+- **Nails:** No changes noted.
+- **Lymph Nodes:** No palpable lymphadenopathy.
+
+**Differential Diagnosis:**
+1. **Contact Dermatitis**
+2. **Atopic Dermatitis**
+3. **Psoriasis**
+4. **Folliculitis**
+5. **Drug Eruption**
+
+**Diagnostic Testing:**
+- **Patch Test:** To confirm the diagnosis of contact dermatitis, patch testing can be performed. This involves applying potential allergens to the skin in small patches and monitoring for an allergic reaction over several days.
+- **Complete Blood Count (CBC):** To rule out other causes of a systemic rash such as anemia or leukocytosis.
+- **Serum IgE Levels:** To exclude atopy if atopic dermatitis is suspected.
+- **Skin Biopsy:** If the diagnosis is uncertain, a biopsy may be taken for histopathological evaluation.
+
+**Management:**
+1. **Avoidance of Irritants:** The patient is advised to discontinue use of the new laundry detergent and fabric softener immediately. She should also avoid any other potential irritants or allergens.
+2. **Topical Corticosteroids:** A medium-potency topical corticosteroid (e.g., hydrocortisone "
+20260517_091216,qwen2.5-7b,contact dermatitis,rash or skin lesion,C1,5," **Clinical Vignette: Contact Dermatitis in a 32-Year-Old Female**
+
+**Patient Presentation:**
+Ms. Sarah, a 32-year-old female, presents to the dermatology clinic with a two-week history of a pruritic (itchy) rash on her hands and forearms. She describes the rash as a well-defined, erythematous (red) patch that has been gradually worsening over time. She also reports intermittent pruritus and occasional vesicles (small blisters) that have appeared and then resolved over the past few days.
+
+**History of Present Illness:**
+Ms. Sarah notes that the rash began approximately two weeks ago after she started using a new hand soap at work. She did not experience any symptoms before this time. She denies any recent travel, insect bites, or exposure to known allergens. She mentions that she occasionally uses hand sanitizer but does not recall using it during the onset of her symptoms. She also denies any history of similar rashes or atopy (eczema, asthma, hay fever).
+
+**Past Medical History:**
+She has no significant past medical history and is currently taking no medications. She does not smoke, drink alcohol, or use recreational drugs.
+
+**Social History:**
+Ms. Sarah works as an administrative assistant and frequently washes her hands throughout the day. She lives with her partner and two children and denies any recent changes in her lifestyle or stressors.
+
+**Physical Examination:**
+On examination, Ms. Sarah appears well-nourished and in no acute distress. Her vital signs are within normal limits. Her skin examination reveals a well-demarcated, erythematous (red) patch on the lateral aspect of both forearms and the palmar surfaces of both hands. The lesions are slightly scaly and are distributed symmetrically. There are no signs of infection, such as pus or fluctuance. No other areas of the body show evidence of involvement.
+
+**Laboratory and Diagnostic Studies:**
+Given the clinical presentation, a skin biopsy is performed. Histopathological examination shows spongiosis (inflammation of the epidermis), acanthosis (thickening of the epidermis), and a superficial perivascular lymphocytic infiltrate, which are consistent with contact dermatitis. Additionally, patch testing is ordered to identify the specific allergen responsible for the reaction. Patch testing is positive for fragrance and preservatives found in the hand soap.
+
+**Diagnosis:**
+The diagnosis of contact dermatitis secondary to fragrance and"

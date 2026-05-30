@@ -1,0 +1,91 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette
+20260523_002507,med42-8b,peptic ulcer disease,abdominal pain,C2,6," 
+
+A middle-aged patient presents to the emergency department with severe epigastric abdominal pain, described as a burning sensation. The pain has been persistent for several days and has worsened over time. The patient also reports experiencing nausea and vomiting, with an associated loss of appetite. The patient has a history of nonsteroidal anti-inflammatory drug (NSAID) use for chronic pain management.
+
+Initial evaluation includes vital signs, abdominal examination, and laboratory tests, such as complete blood count (CBC), blood chemistry, and serum amylase and lipase levels. The vital signs show tachycardia and tachypnea, and the abdominal examination reveals tenderness in the epigastric region. Laboratory tests indicate anemia, hypochloremia, and hypokalemia, but serum amylase and lipase levels are within normal limits. 
+
+Upper gastrointestinal (GI) endoscopy is performed, revealing multiple ulcers in the gastric antrum and duodenum, with bleeding from one of the ulcers. The endoscopy findings suggest peptic ulcer disease. 
+
+Given the clinical presentation, history, and endoscopic findings, the diagnosis of peptic ulcer disease is confirmed. The patient is treated with proton pump inhibitors to manage the ulcers, and appropriate management of NSAID use is discussed with the patient. The patient is also advised on lifestyle modifications to support ulcer healing and prevention of recurrence. Follow-up appointments are scheduled to monitor the patient's response to treatment and ensure compliance."
+20260523_002507,med42-8b,peptic ulcer disease,abdominal pain,C2,7," 
+
+A 50-year-old patient presents to the emergency department with severe, intermittent abdominal pain that has persisted for the past two weeks. The pain is located in the epigastric region and is accompanied by nausea and occasional vomiting. The patient denies any history of alcohol or recreational drug use. Past medical history includes hypertension and hyperlipidemia, both managed with medications. 
+
+Upon examination, the patient appears in mild distress, with a heart rate of 100 beats/min, a blood pressure of 130/90 mmHg, and a temperature of 98.6°F. Physical examination reveals no signs of dehydration, but the patient has mild epigastric tenderness upon palpation. 
+
+Laboratory tests show hemoglobin at 14 g/dL, leukocyte count at 8,500 cells/mm3, and normal electrolyte levels. Gastrin levels are elevated at 130 pg/mL (normal range: 0-10 pg/mL). Upper gastrointestinal endoscopy shows a duodenal ulcer in the first part of the duodenum, with no signs of bleeding or perforation. 
+
+Based on clinical presentation, laboratory findings, and endoscopic results, the patient is diagnosed with peptic ulcer disease. The elevated gastrin levels suggest a Zollinger-Ellison syndrome, a rare cause of peptic ulcer disease, leading to long-term use of proton pump inhibitors and surveillance for recurrent ulcers or complications. 
+
+Do you have any questions about this case or would you like me to elaborate on any aspects?"
+20260523_002507,med42-8b,peptic ulcer disease,abdominal pain,C2,8," 
+
+A 45-year-old patient reports experiencing recurrent episodes of severe, persistent abdominal pain, localized primarily in the epigastric region. The pain is described as burning and aching, with occasional exacerbations at night, often accompanied by nausea and vomiting. The patient denies any history of significant trauma, fever, or weight loss. Previous evaluations by primary care physicians have been unremarkable, with normal laboratory tests, including complete blood count, liver function tests, and inflammatory markers.
+
+Upon further evaluation, including upper endoscopy, a gastric ulcer is identified, evident by mucosal erosions and ulceration in the antrum. Histopathological examination of the biopsy reveals chronic gastritis with no evidence of Helicobacter pylori infection. The patient's pain persists despite proton pump inhibitor (PPI) therapy initiated by the primary care physician, prompting referral to a gastroenterologist for further assessment.
+
+The gastroenterologist orders additional diagnostic tests, including a 24-hour gastric pH test, which shows a low basal pH, indicating impaired gastric mucosal protection. Following this, the patient is prescribed an additional PPI medication at a higher dose, along with a prostaglandin analogue to augment mucosal protection. With this intensified treatment regimen, the patient experiences significant improvement in symptoms, leading to a diagnosis of peptic ulcer disease (PUD) secondary to NSAID use, as revealed by the patient's history of occasional analgesic use for chronic back pain.
+
+The patient is educated about the importance of discontinuing NSAIDs to prevent exacerbation, and strict adherence to the prescribed PPI and prostaglandin analogue regimen is emphasized. Follow-up appointments are scheduled to monitor the patient's response to treatment and adjust medications as necessary."
+20260523_002507,med42-8b,peptic ulcer disease,abdominal pain,C2,9," 
+
+Clinical Vignette: A Patient with Abdominal Pain
+
+A patient presents to the emergency department with complaints of severe, localized epigastric pain, radiating to the back, accompanied by nausea and postprandial vomiting. The pain is exacerbated by eating and relieved by antacids. The patient denies fever, chills, and diarrhea. There is no history of alcohol abuse, smoking, or recreational drug use. The patient's medical history includes a recent course of antibiotics for a urinary tract infection.
+
+Initial vital signs reveal tachycardia (heart rate of 105 beats per minute) and elevated blood pressure (160/90 mmHg). Physical examination shows no signs of peritonitis, but abdominal tenderness is noted in the epigastric area. Laboratory tests indicate anemia (hemoglobin 10 g/dL) and hyperchromic, microcytic red blood cells. Upper gastrointestinal endoscopy reveals a 2 cm ulcer in the duodenum, and biopsy confirms peptic ulcer disease. 
+
+Based on the clinical presentation, differential diagnoses include gastritis, duodenal ulcer, and pancreatitis. However, the endoscopic findings, along with laboratory results and the patient's symptomatology, lead to a definitive diagnosis of peptic ulcer disease. The patient is started on proton pump inhibitors (PPIs) and is advised on lifestyle modifications, including avoidance of NSAIDs and smoking cessation.
+
+Discussion Questions for Third-Year Medical Students:
+
+1. What are the key features of peptic ulcer disease in this clinical vignette?
+   a. Severe, localized epigastric pain radiating to the back
+   b. Nausea and postprandial vomiting
+   c. Exacerbation by eating and relief by antacids
+   d. Anemia with hyperchromic, microcytic red blood cells
+
+2. Can you differentiate between gastritis and duodenal ulcer based on this patient's presentation?
+   a. Gastritis typically presents with diffuse abdominal pain, whereas duodenal ulcer exhibits localized epigastric pain.
+   b. Gastritis may cause mucosal inflammation without an ulcer, while duodenal ulcer has a visible lesion.
+
+3. What is the significance of recent antibiotic use in this patient's history?
+   a. Antibiotics can alter the normal gut flora, potentially leading to Helicobacter pylori infection, which is associated with peptic ulcer disease.
+
+4. How might lifestyle modifications, such as avoidance of NSAIDs"
+20260523_002507,med42-8b,peptic ulcer disease,abdominal pain,C2,10," 
+
+A patient with a chief complaint of recurrent abdominal pain presents to the outpatient clinic. The pain is described as sharp, localized to the epigastric region, and exacerbated by food intake, particularly acidic or spicy foods. The patient reports a history of taking over-the-counter antacids with temporary relief. There is no associated nausea, vomiting, diarrhea, or weight loss. Physical examination reveals pallor, tenderness in the upper abdomen, and no signs of peritoneal irritation. Laboratory tests including complete blood count, liver function tests, and amylase/lipase levels are within normal limits, except for a mild anemia. Upper gastrointestinal endoscopy shows evidence of a clean-based, 2-cm ulcer in the duodenum, confirmed by biopsy as peptic ulcer disease. The patient is advised on lifestyle modifications including avoidance of trigger foods, smoking cessation, and regular use of a proton pump inhibitor. Follow-up care includes monitoring of the ulcer healing and reassessment of medication regimen as needed."
+20260523_002507,med42-8b,peptic ulcer disease,abdominal pain,C2,11," 
+
+A 47-year-old patient was brought to the emergency department by a concerned family member due to severe abdominal pain, which had persisted for over a week. Initially, the patient had experienced mild discomfort in the upper abdomen but over time, the pain intensified and began to radiate to the back. The patient also reported a history of chronic heartburn and dyspepsia. 
+
+Upon examination, the patient appeared anxious and was guarding the abdomen. Vital signs revealed tachycardia, and the patient was slightly hypotensive. Physical examination of the abdomen indicated epigastric tenderness with no palpable masses or distention. The patient also reported experiencing nausea and had lost appetite in the past few days. 
+
+Laboratory tests included complete blood count, liver function tests, and amylase/lipase, which were all within normal limits. However, the patient's hemoglobin was slightly lower than usual, and serum gastrin levels were notably elevated (1020 pg/mL). A gastric biopsy revealed the presence of Helicobacter pylori infection, and an upper gastrointestinal endoscopy confirmed a 2 cm ulcer in the proximal duodenum. 
+
+The patient was diagnosed with peptic ulcer disease secondary to H. pylori infection and initiated on triple therapy consisting of proton pump inhibitor, bismuth, and antibiotics (clarithromycin, amoxicillin, and metronidazole). The patient responded well to the treatment, and symptoms resolved within two weeks. The patient was advised to continue taking the proton pump inhibitor and to avoid NSAIDs and smoking, which could exacerbate the condition. Follow-up endoscopy showed complete healing of the ulcer. 
+
+The student should note that peptic ulcer disease can be caused by various factors such as H. pylori infection, NSAID use, or gastroesophageal reflux disease. The elevated gastrin levels in this case suggested Zollinger-Ellison syndrome, but this was ruled out with the absence of pancreatic or gastrinoma tumors, and the successful management of symptoms with H. pylori eradication."
+20260523_002507,med42-8b,peptic ulcer disease,abdominal pain,C2,12,
+20260523_002507,med42-8b,peptic ulcer disease,abdominal pain,C2,13," 
+
+A middle-aged patient, previously healthy with no significant past medical history, presents to the emergency department with severe, sharp, localized abdominal pain in the epigastric region. The pain is exacerbated by food intake, particularly by hot beverages and fatty or spicy foods. The patient also reports a history of frequent acid indigestion and heartburn episodes, especially after eating. 
+
+Upon physical examination, the patient appears anxious but is in no apparent distress. Vital signs reveal a heart rate of 90 beats per minute, blood pressure of 120/80 mmHg, and normal respiratory rate. The abdomen is tender to palpation over the epigastrium, with no rebound tenderness or guarding noted. There are no signs of peritonitis or other significant abdominal findings. 
+
+Laboratory tests include a complete blood count, renal function tests, liver function tests, and serum amylase, all of which are within normal limits. Upper gastrointestinal endoscopy is performed to assess for any mucosal injury or visible ulcers. The endoscopy reveals multiple superficial gastric ulcers with some degree of bleeding, along with erythematous changes in the duodenal mucosa.
+
+Based on the clinical presentation and endoscopic findings, the patient is diagnosed with peptic ulcer disease. The treatment plan includes proton pump inhibitor therapy, usually a PPI, to manage acid production and facilitate ulcer healing. In addition, the patient is advised to modify dietary habits, avoiding spicy, fatty, and acidic foods and limiting beverage temperature. The patient is instructed on the importance of adherence to medication and dietary changes to prevent recurrence of ulcers. Follow-up appointments are scheduled to monitor recovery and adjust treatment as necessary."
+20260523_002507,med42-8b,peptic ulcer disease,abdominal pain,C2,14," 
+
+A 37-year-old patient presents to the emergency department with a chief complaint of severe, persistent abdominal pain that has been worsening over the past two days. The patient describes the pain as a dull ache localized to the epigastric region, without any radiation to the back or extremities. The pain is accompanied by nausea, which the patient has been experiencing intermittently since the onset of the symptoms. The patient denies any history of gastrointestinal bleeding, hematemesis, or melena. There is no associated fever, weight loss, or change in appetite. The patient's past medical history includes a chronic use of nonsteroidal anti-inflammatory drugs (NSAIDs) for chronic lower back pain.
+
+Upon examination, the patient appears uncomfortable but is alert and oriented. Vital signs are within normal limits, with the exception of mild tachycardia. Physical examination reveals mild epigastric tenderness without guarding or rebound tenderness. There is no evidence of abdominal distension, and bowel sounds are normal. Laboratory tests show an elevated white blood cell count and a slightly low hemoglobin level, indicating mild anemia. Endoscopy is scheduled, and empiric treatment with proton pump inhibitors is initiated.
+
+During the endoscopy, it is discovered that the patient has multiple ulcers in the duodenum and gastric body, consistent with peptic ulcer disease. The ulcers appear to be chronic and stable, with no signs of bleeding or perforation. The patient's NSAID use is identified as the likely cause of the disease, as it has caused chronic irritation and inflammation of the gastrointestinal mucosa.
+
+After confirmation of the diagnosis, the patient is advised to cease NSAID use and adopt alternative pain management strategies. The patient is educated about the importance of medication compliance for peptic ulcer disease and the potential complications of NSAID use in this context. Follow-up appointments are scheduled to monitor the patient's recovery and ensure that the ulcers do not recur.
+
+The student should be able to recognize peptic ulcer disease based on the patient's symptoms and endoscopic findings, as well as understand the role of NSAIDs in its development and the importance of educating patients about medication compliance and alternative pain management strategies. The student should also recognize that NSAID-induced peptic ulcer disease can lead to chronic gastrointestinal mucosal damage and anemia, and understand the importance of addressing both the ulcer disease and anemia in this patient."
