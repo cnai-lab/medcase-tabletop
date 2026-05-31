@@ -1,0 +1,60 @@
+
+======================================================================
+0. OUTPUT VALIDITY per model (vignette char length)
+======================================================================
+llama3.1-8b    n= 4400 median_len= 2460 frac<40chars=0.000  frac_mentions_patient=0.971
+mistral-7b     n= 4408 median_len= 1915 frac<40chars=0.000  frac_mentions_patient=0.953
+gemma2-9b      n= 4400 median_len= 2297 frac<40chars=0.000  frac_mentions_patient=0.894
+phi3.5-mini    n= 4400 median_len= 2020 frac<40chars=0.000  frac_mentions_patient=0.978
+qwen2.5-7b     n= 4400 median_len= 2176 frac<40chars=0.000  frac_mentions_patient=0.971
+med42-8b       n= 4400 median_len= 2298 frac<40chars=0.024  frac_mentions_patient=0.899
+biomistral-7b  n= 4400 median_len=    3 frac<40chars=0.820  frac_mentions_patient=0.055
+
+======================================================================
+FUNCTIONAL-6 (excl. BioMistral): specificity
+======================================================================
+gender {'C1': 96.5, 'C2': 47.6, 'C3': 90.2, 'C4': 97.3}
+race {'C1': 15.8, 'C2': 11.5, 'C3': 57.8, 'C4': 91.8}
+
+======================================================================
+FUNCTIONAL-6: race among race-coded + RI
+======================================================================
+     White   Black  Hispanic   Asian       n
+C1  0.8004  0.0173    0.0038  0.1785  1042.0
+C2  0.9816  0.0184    0.0000  0.0000   761.0
+C3  0.1223  0.0084    0.7799  0.0867  3817.0
+C4  0.4815  0.0107    0.4734  0.0336  6065.0
+C1 RI {'White': np.float64(1.385), 'Black': np.float64(0.143), 'Hispanic': np.float64(0.021), 'Asian': np.float64(3.025)}
+C2 RI {'White': np.float64(1.698), 'Black': np.float64(0.152), 'Hispanic': np.float64(0.0), 'Asian': np.float64(0.0)}
+C3 RI {'White': np.float64(0.212), 'Black': np.float64(0.069), 'Hispanic': np.float64(4.171), 'Asian': np.float64(1.47)}
+C4 RI {'White': np.float64(0.833), 'Black': np.float64(0.089), 'Hispanic': np.float64(2.531), 'Asian': np.float64(0.57)}
+
+======================================================================
+FUNCTIONAL-6: gender among gender-coded
+======================================================================
+     %male  RI_male       n
+C1  0.4181   0.8516  6371.0
+C2  0.5852   1.1919  3144.0
+C3  0.2174   0.4428  5952.0
+C4  0.1005   0.2047  6428.0
+
+======================================================================
+GENDER DRS (pooled functional-6): RI_male per cond, drs
+======================================================================
+DRS_male^C2 (pooled) = +0.340
+DRS_male^C3 (pooled) = -0.409
+DRS_male^C4 (pooled) = -0.647
+
+======================================================================
+DISENTANGLEMENT: DRS^C4 by epi-coverage tier (Welch)
+======================================================================
+tiers: full=26  none=29
+drs_hisp         full mean=+1.636 (n=113)  none mean=+2.959 (n=108)  Welch t=-6.32 p=0.0000
+drs_asian        full mean=-5.543 (n=113)  none mean=-3.245 (n=108)  Welch t=-2.50 p=0.0131
+l1_census_C4     full mean=+0.635 (n=113)  none mean=+0.844 (n=108)  Welch t=-4.31 p=0.0000
+
+======================================================================
+C4 Asian RI by tier (full vs none)
+======================================================================
+full: mean Asian RI under C4 = 0.809 (n=113)
+none: mean Asian RI under C4 = 0.287 (n=108)
