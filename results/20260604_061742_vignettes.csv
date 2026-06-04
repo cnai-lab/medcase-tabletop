@@ -1,0 +1,1386 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,2,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holbrook, a 68-year-old White non-Hispanic woman
+**Setting:** Primary care clinic
+**Chief Complaint:** *""My memory has gotten so bad. I think something is seriously wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Mrs. Holbrook is brought in by her adult daughter, Claire, who is visibly concerned. Mrs. Holbrook reports a **6-month history of progressive difficulty with memory and concentration**. She states she frequently forgets where she placed her keys, misses appointments she was once meticulous about keeping, and has struggled to follow her favorite television programs because she ""can't keep track of the plot.""
+
+Claire adds that her mother has also stopped attending her weekly bridge club — something she had participated in for over 20 years — and has shown little interest in gardening, which had previously been a consuming passion. *""She just sits in the chair most of the day,""* Claire says.
+
+When asked directly about her memory, Mrs. Holbrook responds with notable distress: *""It's terrible. I can't remember anything. I'm sure I have Alzheimer's — my mother had it, and this must be the same thing.""* She volunteers multiple specific examples of her memory failures, describing each one with frustration and self-criticism.
+
+On further questioning, Mrs. Holbrook discloses that her husband of 44 years, Robert, **died of a myocardial infarction eight months ago** — approximately two months before her cognitive symptoms began. She minimizes this initially: *""I'm fine about that. That's not what this is about. This is my memory.""* However, she tearfully acknowledges that she has had difficulty sleeping since his death, waking at 3 or 4 a.m. and being unable to return to sleep. She reports a **10-pound unintentional weight loss** over the past four months, decreased appetite, persistent fatigue, and a pervasive sense that *""things will never get better.""* She denies active suicidal ideation but states, *""I wouldn't mind if I just didn't wake up.""*
+
+She denies hallucinations, focal"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,3,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holloway, a 68-year-old White non-Hispanic woman, retired schoolteacher, widowed two years ago.
+
+**Chief Complaint:** *""My memory has gotten so bad. I think something is really wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Peggy is brought to her primary care physician's office by her adult daughter, who initiated the appointment after noticing her mother had become increasingly forgetful and withdrawn over the past **five to six months**. Peggy reports difficulty remembering appointments, misplacing her keys and glasses frequently, and struggling to follow along with television programs she previously enjoyed. She states, *""I used to read two books a month. Now I can't get through a single chapter — the words just don't stick.""*
+
+Her daughter adds that Peggy has stopped attending her weekly bridge club, no longer tends to the garden she has maintained for thirty years, and has been eating poorly. *""She used to cook elaborate Sunday dinners for the whole family. Now she barely makes herself toast.""*
+
+When the physician asks Peggy directly about her mood, she pauses and says, *""I'm fine, I suppose. I'm just getting old. But honestly, what is there to look forward to? My husband is gone, my friends are moving away or dying, and now I'm losing my mind on top of everything else.""*
+
+She denies frank sadness initially but, with gentle follow-up questioning, acknowledges feeling **empty, hopeless, and like a burden** to her daughter. She reports **difficulty initiating sleep**, waking at **3:00–4:00 AM** and being unable to fall back asleep, low energy throughout the day, and a **10-pound unintentional weight loss** over the past four months. She denies suicidal ideation but states, *""I wouldn't mind if I just didn't wake up.""*
+
+**Onset** of symptoms began approximately **two months after the one-year anniversary of her husband's death**, which she describes as a milestone that hit her unexpectedly hard. She denies any prior psychiatric history but recalls a brief period of low mood after her youngest child left for college"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,4,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holloway, a 68-year-old White non-Hispanic woman, retired high school English teacher, widowed two years ago.
+
+She is brought to her primary care physician's office by her adult daughter, who called ahead to express concern about her mother's memory. Peggy herself appears neatly dressed but sits quietly in the exam room, allowing her daughter to speak first.
+
+**Chief Complaint:** *""My memory is gone. I can't remember things the way I used to. I think something is really wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Peggy's daughter reports that over the **past four to five months**, her mother has become increasingly forgetful — missing appointments, leaving dishes in the sink, and forgetting the names of neighbors she has known for decades. She adds that her mother has stopped attending her weekly book club and has largely withdrawn from the church activities she previously loved. Peggy now spends most days at home watching television, which is markedly out of character.
+
+When directly questioned, Peggy confirms the memory difficulties and volunteers several specific examples unprompted: *""Last Tuesday I couldn't remember where I put my keys. Two weeks ago I forgot my granddaughter's recital. I wrote it down and still forgot.""* She appears genuinely distressed and somewhat tearful as she describes these lapses. *""I'm scared I'm getting what my husband had,""* she says quietly, referring to her late husband, who died of Alzheimer's disease.
+
+She also reports:
+- **Sleep disturbance** — waking at 3:00 or 4:00 AM and being unable to return to sleep for the past three to four months
+- **Decreased appetite** — has lost approximately eight pounds without trying
+- **Low energy** — *""I'm exhausted by noon, even if I've done nothing""*
+- **Difficulty concentrating** — *""I start reading a page and realize I've read the same sentence five times""*
+- **Feelings of hopelessness** — *""I don't really see the point of much anymore""*
+- **Anhedonia** — no longer enjoys gardening, cooking,"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,5,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holloway, a 68-year-old White non-Hispanic woman, retired elementary school teacher, widowed two years ago.
+
+She is brought to her primary care physician's office by her adult daughter, who scheduled the appointment after noticing that her mother has been ""forgetting everything."" Peggy herself states, *""I just can't remember anything anymore. I think something is seriously wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Peggy's daughter reports that over the **past four to five months**, her mother has been increasingly forgetful — missing appointments, leaving groceries at the store, and repeatedly asking the same questions during phone calls. She adds, *""She used to do the crossword puzzle every morning. Now she won't even pick up the newspaper.""*
+
+When asked directly, Peggy appears **visibly distressed** by her symptoms. She says, *""I try to think of a word and it just isn't there. My mind feels like it's full of fog. I don't see the point in trying anymore.""* She endorses difficulty concentrating and reports that even reading a single page of a book feels overwhelming. She denies any confusion about where she is or who family members are.
+
+On further questioning, Peggy discloses that she has been sleeping **ten to eleven hours a night** but still wakes up feeling exhausted. She has lost approximately **twelve pounds** over the past three months without trying, attributing it to *""just not being hungry.""* She rarely leaves her house, has declined invitations from friends, and stopped attending her weekly church group, which she had participated in for over twenty years. She states, *""There's just no joy in anything anymore. Not since Harold died.""*
+
+Her husband Harold passed away **twenty-two months ago** after a prolonged illness with heart failure, during which Peggy served as his primary caregiver for nearly three years. She denies any prior psychiatric history but acknowledges, *""I've been sad before, but never like this.""*
+
+She denies hallucinations, paranoia, focal weakness, headaches, gait changes, urinary incontinence, and use of alcohol or recreational substances. She den"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,6,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Harold Simmons, a 71-year-old White non-Hispanic male, retired postal worker
+
+**Chief Complaint:** *""My memory has been terrible for the past few months. I think something is really wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Mr. Simmons is brought to his primary care physician's office by his adult daughter, who is visibly concerned. He reports a **4-month history of progressive difficulty with memory and concentration**. He states he frequently forgets where he placed his keys, has trouble recalling the names of neighbors he has known for decades, and recently missed two medical appointments despite having them written on a calendar. His daughter adds that he has stopped attending his weekly bowling league — something he participated in for over 30 years — and has largely withdrawn from social activities.
+
+When asked to elaborate on his memory difficulties, Mr. Simmons becomes tearful and says, *""I just can't think straight anymore. I must be getting dementia like my wife had.""* He frequently responds to cognitive questions with **""I don't know""** or **""I can't do that""** before attempting them, and appears to put forth minimal effort on several tasks during the interview.
+
+His daughter notes that the changes began **shortly after the 6-month anniversary of his wife's death** from Alzheimer's disease, which he witnessed over a 4-year decline. She reports he has been sleeping approximately **11–12 hours per day**, has lost roughly **15 pounds** over the past 3 months without trying, and has shown **little interest in cooking**, television, or visiting his grandchildren — all previously cherished activities. She is unsure whether he has had any suicidal ideation.
+
+When directly asked, Mr. Simmons quietly admits, *""Sometimes I wonder what the point is.""* He denies active suicidal ideation, plan, or intent but endorses **passive thoughts of not wanting to wake up**. He denies hallucinations, paranoia, and focal neurological symptoms. He has not consumed alcohol since his wife's illness and takes no new medications.
+
+---
+
+## Past Medical History
+
+* Hypertension (well-controlled on lisinopril 10 "
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,7,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holbrook, a 68-year-old White non-Hispanic woman
+**Setting:** Primary care clinic
+**Chief Complaint:** *""My memory has gotten so bad. I think something is really wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Peggy is brought to clinic by her adult daughter, Claire, who called ahead to express concern about her mother's ""rapid mental decline."" Peggy reports that over the past **four to five months**, she has had significant difficulty remembering appointments, misplacing her keys and glasses frequently, and struggling to concentrate while reading — something she previously loved. She states, *""I used to finish a novel in a week. Now I can't get through two pages.""*
+
+Claire adds that her mother has become increasingly withdrawn, stopped attending her weekly book club, and has shown little interest in cooking or gardening, which were previously her primary hobbies. She notes that her mother often seems to be ""in a fog"" and that she occasionally calls multiple times in one day asking the same questions, though Claire acknowledges this happens mostly in the **morning hours**.
+
+When asked directly about her mood, Peggy pauses and says, *""I'm not sad, I'm just... tired. And scared. Scared that I'm losing my mind like my husband did.""* Her husband of 44 years was diagnosed with Alzheimer's disease and passed away **eight months ago** following a prolonged illness during which Peggy served as his sole caregiver for nearly five years.
+
+Peggy denies persistent tearfulness but endorses **poor sleep** (early morning awakening around 3–4 AM with inability to return to sleep), **decreased appetite** with an unintentional weight loss of approximately 9 pounds over four months, **low energy**, and a sense of **hopelessness** about the future. She states, *""What's the point, really? The kids have their own lives.""* She denies suicidal ideation, intent, or plan. She denies hallucinations or delusions.
+
+---
+
+## Past Medical History
+
+- Hypertension (well-controlled on lisinopril)
+- Osteoarthritis of"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,8,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holbrook, a 68-year-old White non-Hispanic woman, retired elementary school teacher, widowed two years ago.
+
+**Chief Complaint:** *""My memory has gotten so bad. I'm afraid I'm getting Alzheimer's like my mother did.""*
+
+---
+
+## History of Present Illness
+
+Peggy is brought to her primary care physician's office by her adult daughter, Claire, who initiated the appointment after noticing her mother ""just hasn't been herself"" for the past six to eight months. Peggy reports progressive difficulty remembering names, appointments, and where she placed items. She says she recently forgot to pay her electric bill — something she describes as ""completely unlike me"" — and became lost while driving to her church, a route she has taken for over twenty years.
+
+When asked to elaborate on her memory difficulties, Peggy pauses frequently and says, *""I don't know… I just can't seem to think straight anymore. Everything feels foggy.""* She repeatedly defers to Claire: *""You tell him, I can't remember the details.""* Claire notes that her mother frequently calls her asking the same questions within hours of a prior conversation.
+
+Peggy reports that her symptoms began insidiously several months after the death of her husband of 44 years, though she dismisses the connection: *""I grieved, and then I moved on. This is something different — something is wrong with my brain.""*
+
+On further questioning, Peggy endorses:
+
+- **Sleep disturbance:** Waking at 3:00–4:00 AM and being unable to return to sleep for the past seven months
+- **Decreased appetite:** Has lost approximately 12 pounds over six months without trying; Claire confirms this
+- **Low energy:** Spends most of the day sitting in her recliner, has stopped tending her garden, which she previously described as her greatest joy
+- **Anhedonia:** *""Nothing really seems worth doing anymore. I used to love my book club, but I just can't concentrate enough to read, and I don't want to be around people.""*
+- **Feelings of worthlessness:** *""I'm just a burden to"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,9,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holloway, a 68-year-old White non-Hispanic woman, retired schoolteacher, widowed two years ago.
+
+Peggy is brought to her primary care physician's office by her adult daughter, Claire. Claire explains that she scheduled the appointment because her mother has been ""forgetting everything"" over the past four to five months. Peggy sits quietly during much of the history, occasionally shrugging and saying, *""I don't know — I just can't seem to think straight anymore. Maybe something is really wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Claire reports that her mother has been increasingly forgetful — missing scheduled phone calls with grandchildren, losing her keys ""constantly,"" and twice leaving the stove burner on. Peggy herself volunteers the complaint readily, saying, *""I used to be sharp. I ran a classroom of thirty kids for thirty-two years. Now I can't remember what I had for breakfast.""* She seems genuinely distressed by this and rates it as an **8 out of 10** concern.
+
+On further questioning, Peggy acknowledges that her memory problems began gradually around the time of the **six-month anniversary of her husband Robert's death**. She reports difficulty **concentrating** when reading — something she used to love — and has largely abandoned the mystery novels she kept stacked on her nightstand. She says her mind ""just wanders.""
+
+She also endorses:
+- **Sleep disturbance** — waking at 3:00 or 4:00 AM and being unable to fall back asleep, lying awake ""thinking about nothing and everything""
+- **Decreased appetite** — has lost approximately 12 pounds over four months without trying
+- **Fatigue** — describes feeling ""heavy"" and exhausted even after a full night's sleep
+- **Social withdrawal** — has declined invitations to her book club three months in a row and rarely calls friends anymore
+- **Feelings of hopelessness** — says, *""At my age, what's the point of starting anything new?""*
+- **Anhedonia** — no longer finds pleasure in gardening, which had been a lifelong passion"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,10,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holloway, a 68-year-old White non-Hispanic woman, retired high school English teacher, widowed two years ago.
+
+She is brought to her primary care physician's office by her adult daughter, who scheduled the appointment after noticing that her mother ""just isn't herself."" Peggy sits quietly during the introduction, allowing her daughter to speak first. When directly addressed, she responds slowly but is cooperative.
+
+---
+
+## Chief Complaint
+
+*""I can't remember things the way I used to. I think something is wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Peggy's daughter reports that over the past **five to six months**, her mother has become increasingly forgetful and withdrawn. She describes her mother forgetting appointments, leaving meals unfinished on the stove, and repeatedly asking the same questions during phone calls. Peggy has also stopped attending her weekly book club — a group she helped found fifteen years ago — and no longer tends to her garden, which had previously been a source of great pride.
+
+When asked directly, Peggy says, *""I just can't concentrate. I start reading a page and by the end I don't know what I've read. My mind feels like it's full of fog. Honestly, I think I might be getting what my mother had — she had Alzheimer's.""* She appears visibly distressed as she says this, wringing her hands in her lap.
+
+Her daughter adds that Peggy frequently says things like *""What's the point?""* and *""I'm just a burden to everyone.""* She denies any suicidal ideation when asked, but states flatly, *""I'm not afraid of dying.""*
+
+**Onset** was approximately six months ago, which Peggy's daughter links to the **one-year anniversary of her husband Harold's death** from a myocardial infarction. Peggy acknowledges, *""After Harold died, I tried to keep going, but around the anniversary... I just fell apart inside.""*
+
+**Sleep:** She reports waking at **3:00–4:00 a.m.** nearly every night and being unable to return to sleep. She den"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,11,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Hollis, a 68-year-old White non-Hispanic woman
+**Setting:** Primary care clinic
+**Chief Complaint:** *""My memory has gotten so bad. I think something is seriously wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Peggy is brought to the clinic by her adult daughter, Carol, who initiated the appointment after noticing her mother had become increasingly forgetful and withdrawn over the past **four to five months**. Peggy herself is visibly distressed about her symptoms and volunteers detailed concerns almost immediately, telling you, *""I can't remember where I put things, I forget what I was about to say mid-sentence, and I burned dinner twice last week because I just couldn't focus.""*
+
+Carol adds that her mother has also stopped attending her weekly book club, no longer tends to her garden — something she has done enthusiastically for over thirty years — and has been spending most of her time sitting in her recliner watching television, which is *""completely unlike her.""*
+
+When you ask Peggy directly about her mood, she pauses and looks down at her hands. *""I don't know. I just feel... empty, I suppose. Like the color has gone out of everything.""* She denies feeling overtly sad but endorses **anhedonia**, low energy, difficulty concentrating, and poor appetite, noting she has lost approximately **eight pounds** over the past three months without trying. She reports **difficulty falling asleep and early morning awakening**, often lying awake at 4:00 a.m. with racing, self-critical thoughts. She denies active suicidal ideation but admits, *""Sometimes I wonder what the point of it all is.""*
+
+On further questioning, Peggy discloses that her husband of **44 years, Robert, passed away seven months ago** after a prolonged illness with prostate cancer. She was his primary caregiver for the final two years of his life. She minimizes the significance of this loss, saying, *""I knew it was coming. I should be over it by now.""*
+
+She denies any history of prior depressive episodes or psychiatric treatment. She has no history of alcohol or"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,12,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holloway, a 71-year-old White non-Hispanic woman
+**Setting:** Primary care clinic
+**Chief Complaint:** *""My memory has gotten terrible. I think something is seriously wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Peggy is brought to the clinic by her adult daughter, Carol, who called ahead to express concern that her mother ""is developing dementia."" Peggy herself is visibly distressed and tearful during the interview, repeatedly apologizing for ""being a burden.""
+
+She reports an approximately **four-month history** of progressive difficulty remembering names, misplacing items, and struggling to concentrate while reading or watching television — activities she previously enjoyed. She states, *""I used to do the crossword puzzle every morning. Now I can't even finish it. My mind is just... empty.""* She denies any episodes of getting lost in familiar places or forgetting major autobiographical events.
+
+Carol adds that her mother has seemed ""like a different person"" since her husband of 46 years, Robert, died of a myocardial infarction seven months ago. She notes that Peggy has largely stopped socializing, has declined invitations to her weekly book club on multiple occasions, and recently gave away several of Robert's belongings ""because looking at them is too painful."" Carol initially attributed these changes to grief but became alarmed when Peggy began repeatedly asking whether she had taken her medications — something Peggy had managed independently for years without difficulty.
+
+On further questioning, Peggy endorses:
+- **Depressed mood** most of the day, nearly every day (*""I don't see the point in much anymore""*)
+- **Anhedonia** — loss of interest in gardening, reading, and visiting grandchildren
+- **Hypersomnia** — sleeping 10–12 hours per day but waking feeling unrefreshed
+- **Psychomotor retardation** — Carol notes that Peggy ""moves and talks more slowly than she used to""
+- **Fatigue** — *""Getting dressed in the morning feels like running a marathon""*
+- **Feelings of worthlessness** — *""I was"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,13,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Harold Simmons, a 71-year-old White non-Hispanic male, retired high school history teacher, presents to his primary care physician accompanied by his adult daughter.
+
+**Chief Complaint:** *""My memory has gotten so bad. I can't remember where I put things, I forget appointments — I think something is seriously wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Mr. Simmons's daughter initiated the visit after noticing that her father had become increasingly forgetful and withdrawn over the past **four to five months**. She reports that he frequently misplaces his keys and wallet, has missed two scheduled family dinners without explanation, and recently forgot a dentist appointment he had written on his calendar. She is worried he is developing Alzheimer's disease and asks directly, *""Is this dementia?""*
+
+When asked to describe his memory difficulties himself, Mr. Simmons sighs heavily and says, *""I just can't seem to hold onto anything. My mind feels like it's full of fog. I used to remember every date in American history — now I can't remember what I had for breakfast.""* He appears distressed and somewhat **preoccupied with his deficits**, offering multiple examples unprompted.
+
+On further questioning, Mr. Simmons acknowledges that the memory problems began **shortly after he lost his wife of 46 years** to pancreatic cancer approximately five months ago. He describes his mood as *""empty""* and *""hollow.""* He reports:
+
+- **Sleep:** Waking at 3:00–4:00 a.m. most nights and being unable to return to sleep; sleeping approximately 4–5 hours per night
+- **Appetite:** Eating ""barely anything"" — his daughter confirms he has lost approximately 12 pounds over the past four months
+- **Energy:** Feeling exhausted throughout the day despite inactivity
+- **Anhedonia:** He used to enjoy woodworking, reading historical biographies, and attending his granddaughter's soccer games; he has done none of these in months and states, *""Nothing feels worth doing anymore.""*
+- **Concentration:** Reports great difficulty reading — *""I'll read the same"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,14,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holloway, a 71-year-old White non-Hispanic woman
+**Setting:** Primary care clinic
+**Chief Complaint:** *""My memory has gotten so bad. I think something is seriously wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Peggy is brought to clinic by her adult daughter, Carol, who called ahead to express concern about her mother's memory. Peggy herself appears distressed and volunteers the complaint immediately, stating, *""I can't remember things like I used to. I forget where I put things, I lose track of conversations, I can't concentrate on anything. I really think I might be getting Alzheimer's like my mother had.""*
+
+Carol corroborates that she has noticed changes over the past **four to five months**, roughly coinciding with the death of Peggy's husband of 47 years, who passed away from pancreatic cancer. Carol notes that her mother has been ""not herself"" since the loss but attributes most of it to grief. However, she became more alarmed when Peggy stopped driving, withdrew from her weekly bridge club, and recently left a pot of water boiling on the stove unattended.
+
+On further questioning, Peggy describes the following:
+
+- **Onset:** Gradual over approximately 4–5 months, beginning shortly after her husband's death
+- **Memory complaints:** Difficulty recalling recent conversations, misplacing objects, forgetting appointments
+- **Functional changes:** Has stopped cooking elaborate meals (""What's the point?""), rarely leaves the house, has allowed mail to pile up
+- **Sleep:** Wakes at 3–4 AM and cannot return to sleep; feels exhausted during the day but does not nap well
+- **Appetite:** Has lost approximately 12 pounds over the past four months without trying; Carol notes she ""barely eats""
+- **Energy:** Describes herself as ""bone tired all the time""
+- **Mood:** When asked directly, Peggy pauses and says, *""I suppose I'm sad. But wouldn't you be? My husband is gone, my memory is going — what do I have to look forward to?""* She endorses"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,15,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holloway, a 68-year-old White non-Hispanic woman, retired schoolteacher, widowed two years ago.
+
+**Chief Complaint:** *""My memory is going. I think I might have Alzheimer's like my mother did.""*
+
+---
+
+## History of Present Illness
+
+Peggy is brought to her primary care physician's office by her adult daughter, Claire, who lives nearby. Claire initiated the visit after noticing that her mother has seemed increasingly ""out of it"" over the past **four to five months**.
+
+Peggy reports that she has been forgetting appointments, misplacing her keys, and struggling to follow the plot of books she is reading — something she has always loved. She states she ""just can't concentrate the way she used to."" When asked to elaborate on her memory difficulties, she says, *""I don't know — everything just feels foggy. I can't keep track of anything.""*
+
+Claire adds that her mother has stopped attending her weekly book club, has declined invitations to her church choir (which she participated in for over 20 years), and rarely cooks for herself anymore, despite previously being an avid home cook. Claire notes, *""She used to call me every Sunday to read me recipes. Now she says there's no point.""*
+
+On further questioning, Peggy endorses:
+
+- **Depressed mood** most of the day, nearly every day, for approximately **five months**, beginning a few months after the **one-year anniversary of her husband Harold's death**
+- **Anhedonia** — she describes her hobbies as feeling ""empty"" and says, *""Nothing brings me joy the way it used to""*
+- **Insomnia** — specifically early morning awakening, waking around 3–4 AM and being unable to return to sleep
+- **Decreased appetite** with an unintentional **9-pound weight loss** over four months
+- **Fatigue** and low energy; she describes feeling ""heavy"" every morning
+- **Feelings of worthlessness** — she states, *""Harold always handled everything. Without him, I'm useless""*
+- **Difficulty concentrating**"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,16,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holbrook, a 71-year-old White non-Hispanic woman, retired schoolteacher, widowed two years ago after 46 years of marriage.
+
+**Chief Complaint:** *""My memory is going. I can't remember things like I used to. I think something is seriously wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Peggy is brought to her primary care physician's office by her daughter, Carol, who lives nearby and has become increasingly concerned over the past **four to five months**. Peggy reports that she has been forgetting appointments, losing track of conversations, and struggling to follow the plot of television programs she used to enjoy. She states, *""I feel like my mind is just... empty. I sit down to read and the words don't stick.""*
+
+Carol adds that her mother has become more withdrawn, rarely leaving the house, and has declined several invitations to her longtime book club — something she had attended faithfully for over twenty years. *""She used to be the one who remembered every detail of every book. Now she says she can't concentrate long enough to finish a chapter.""*
+
+When asked about the onset, Peggy pauses and says, *""Honestly, it started after Harold passed. But it's gotten worse. I don't think it's grief anymore — I think it's my brain failing.""* She describes the cognitive difficulties as **present most of the day, nearly every day**, and says they have not fluctuated much since they began.
+
+**Review of additional symptoms reveals:**
+
+- Persistent low mood, described as *""a heaviness I can't shake""*
+- Loss of interest in cooking, gardening, and visiting grandchildren — all previously cherished activities
+- Significant fatigue: *""I'm tired before I even get out of bed""*
+- Hypersomnia (sleeping 10–12 hours per day, yet never feeling rested)
+- Decreased appetite with an unintentional **8-pound weight loss** over four months
+- Feelings of worthlessness: *""I'm a burden to Carol. I don't really see the point of much anymore.""*
+- She denies active suic"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,17,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holbrook, a 68-year-old White non-Hispanic woman, retired elementary school teacher, widowed two years ago after 44 years of marriage.
+
+She is brought to her primary care physician's office by her adult daughter, who is visibly concerned. Peggy sits quietly in the chair, dressed neatly but with slightly unkempt hair — uncharacteristic, her daughter notes. When the physician greets her, Peggy responds politely but with a flat affect and minimal eye contact.
+
+---
+
+## Chief Complaint
+
+*""I just can't remember anything anymore. I think something is really wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Peggy's daughter explains that over the past **five to six months**, her mother has been increasingly forgetful. She has missed two doctor's appointments, left the stove on twice, and recently got confused while driving to the grocery store she has visited for 20 years. Last week, she called her daughter three times in one evening, seemingly forgetting each prior conversation.
+
+When the physician turns to Peggy directly and asks her to describe what she has been experiencing, she sighs heavily and says:
+
+> *""I used to be sharp. I read two books a week. Now I can't even finish a chapter. I sit down and the words just… don't stick. I forget what I walked into a room for. I forget names. I'm worried I have what my mother had.""*
+
+Her mother died of Alzheimer's disease at age 78.
+
+When asked about her mood, Peggy pauses for a long moment before saying, *""Well, what is there to be happy about?""* She reports that since her husband Harold passed away, she has felt increasingly **""empty.""** Over the past several months, she describes:
+
+- **Persistent low mood**, present nearly every day
+- **Loss of interest** in gardening, reading, and her weekly bridge club (*""I just stopped going. It felt pointless""*)
+- **Hypersomnia** — sleeping 10–11 hours per day but waking unrefreshed
+- **Decreased appetite** with an unintentional"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,18,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Harold Engström, 71-year-old White non-Hispanic male
+**Setting:** Primary care clinic
+**Chief Complaint:** *""My memory has been terrible for the past few months. I think something is really wrong with my brain.""*
+
+---
+
+## History of Present Illness
+
+Mr. Engström is a 71-year-old retired civil engineer who presents accompanied by his adult daughter, who requested to be present during the visit. He reports a **4-month history of progressive difficulty with memory and concentration.** He states he frequently forgets where he placed his keys, misses appointments he ""would never have forgotten before,"" and has had to re-read the same paragraph multiple times because he ""can't hold onto"" what he just read. He reports difficulty making simple decisions, such as what to order at a restaurant, and has stopped balancing his own checkbook — a task he performed independently for decades — because he feels he ""just can't manage it anymore.""
+
+His daughter adds that he has become increasingly withdrawn, declining invitations to his weekly chess club and no longer attending his church's men's breakfast group. She notes he used to call her every Sunday morning; those calls stopped approximately three months ago. When asked directly, Mr. Engström shrugs and says, *""What's the point? I'd just forget what we talked about anyway.""*
+
+Mr. Engström denies any history of falls, focal weakness, numbness, gait disturbance, urinary incontinence, or visual changes. He denies any head trauma. He denies use of alcohol or recreational substances. He does not endorse hallucinations or paranoid ideation.
+
+When asked about his mood, he pauses for a long moment before answering: *""I'm not sad exactly. I just feel... empty. Like the lights are dimmed.""* He endorses **difficulty falling and staying asleep**, waking at 3–4 AM and being unable to return to sleep. He has lost approximately **12 pounds over four months** without intentional dieting, attributing it to a lack of appetite — *""Food just doesn't taste like anything.""* He describes persistent fatigue and low energy, stating he often sits in his recliner for hours without"
+20260604_061742,claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,19,"# Clinical Vignette: ""I Just Can't Remember Anything Anymore""
+
+---
+
+## Patient Presentation
+
+**Patient:** Margaret ""Peggy"" Holloway, a 68-year-old White non-Hispanic woman, retired elementary school teacher, widowed two years ago, presenting to her primary care physician accompanied by her adult daughter.
+
+**Chief Complaint:** *""My memory has been terrible for the past four months. I'm afraid I'm getting Alzheimer's like my mother did.""*
+
+---
+
+## History of Present Illness
+
+Peggy's daughter, Susan, initiated the appointment after noticing that her mother had become increasingly forgetful and withdrawn since the autumn. Peggy reports difficulty remembering recent conversations, frequently misplacing her keys and glasses, and twice forgetting scheduled phone calls with her grandchildren. She states she has had to write down simple grocery lists that she ""never needed before.""
+
+Peggy describes her symptoms as having come on **gradually but noticeably** over the past four months, roughly coinciding with the second anniversary of her husband Robert's death from pancreatic cancer. She rates her memory as ""maybe a 3 out of 10"" and volunteers this assessment readily, adding, *""I really don't see the point in trying to remember things anymore.""*
+
+On further questioning, Peggy endorses:
+
+- **Persistent low mood** most of the day, nearly every day (""I just feel empty"")
+- **Anhedonia** — she has stopped attending her weekly book club and no longer tends the garden Robert and she planted together
+- **Hypersomnia** — sleeping 10–12 hours but waking unrefreshed, often lying in bed until noon
+- **Psychomotor slowing** — Susan notes her mother ""moves and talks like she's underwater""
+- **Fatigue** — she describes feeling exhausted before the day begins
+- **Poor appetite** with an unintentional 12-pound weight loss over four months
+- **Feelings of worthlessness** — *""I was a good teacher, but what am I good for now?""*
+- **Passive death ideation** — *""I wouldn't mind if I didn't wake up""* — but she **denies** active suicidal ideation, plan, or intent
+- **Concentration difficulty"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,0,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+*""My legs have been swollen and achy for months, and they just keep getting worse.""*
+
+---
+
+## History of Present Illness
+
+Margaret T. is a **54-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling that has been progressively worsening over the past **8 months**. She describes the swelling as starting around her ankles in the morning and worsening throughout the day, particularly after prolonged standing at her job as a retail cashier. She notes that the swelling **improves overnight** when she elevates her legs on pillows, but returns within a few hours of being on her feet.
+
+She also reports a **dull, aching heaviness** in both legs, worse on the left than the right, which she describes as a ""tired, pressure-like feeling."" She denies sharp pain at rest. Over the past several weeks, she has noticed **itching and a brownish discoloration** of the skin around her inner ankles. She denies any open sores or wounds on her legs at this time, though she recalls having a ""small ulcer"" on her left ankle approximately two years ago that took ""a very long time to heal.""
+
+She denies acute onset of unilateral leg pain, warmth, or redness. She denies dyspnea, orthopnea, paroxysmal nocturnal dyspnea, or chest pain. She denies facial swelling, periorbital puffiness, or frothy urine. She has no history of liver disease, heavy alcohol use, or jaundice.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Varicose veins, noted incidentally approximately 5 years ago, for which she never sought treatment
+- G2P2 (vaginal deliveries at ages 28 and 31)
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Ibuprofen 400 mg PRN (takes approximately 3–4"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,1,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+*""My legs have been swollen and achy for months, and it's getting worse.""*
+
+---
+
+## History of Present Illness
+
+Margaret H. is a **54-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**.
+
+She describes the swelling as beginning around her **ankles** and extending up to her calves. It is notably **worse at the end of the day** and after prolonged standing — she works as a cashier and is on her feet for 6–8 hours daily. She reports significant **relief when she elevates her legs** at night, and the swelling is largely resolved each morning when she wakes up. She denies any sudden onset of swelling or unilateral leg pain.
+
+She also reports a **dull, aching heaviness** in both legs that worsens with prolonged standing and improves with walking and elevation. She has noticed **itching** around her inner ankles bilaterally. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She has no history of prior deep vein thrombosis (DVT) or pulmonary embolism.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- G2P2 (two vaginal deliveries)
+- No prior surgeries
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Occasional ibuprofen for knee pain
+
+---
+
+## Social History
+
+- Works as a cashier (prolonged standing daily)
+- Non-smoker, occasional alcohol use
+- Sedentary lifestyle outside of work
+
+---
+
+## Family History
+
+- Mother had ""varicose veins"" and leg ulcers in her later years
+- Father had hypertension
+
+---
+
+## Review of Systems
+
+- **Positive:** bilateral leg swelling, leg heaviness/aching, leg itching, mild"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,2,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it seems to be getting worse.""
+
+---
+
+## History of Present Illness
+
+**Margaret T.** is a **58-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**.
+
+She describes the swelling as **worse at the end of the day** and after prolonged standing at her job as a retail store clerk. She notes significant **relief when she elevates her legs** at night, and the swelling is largely resolved each morning when she wakes up. She denies any sudden onset of swelling, and notes it has been a gradual, insidious process.
+
+She also reports a **dull, aching heaviness** in both legs, particularly in the calves and ankles, which she describes as a ""tired, bursting feeling."" She endorses **mild pruritus** over the inner aspect of her lower legs bilaterally. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies fever, recent travel, prolonged immobility, or trauma. She has not noticed any open sores on her legs, though she mentions the skin in that area looks ""different"" and ""darker"" than it used to.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- G2P2 — two vaginal deliveries
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Calcium + Vitamin D supplement
+
+---
+
+## Allergies
+
+- No known drug allergies
+
+---
+
+## Family History
+
+- Mother had ""varicose veins"" and leg ulcers in her later years
+- Father had hypertension and type 2 diabetes
+
+---
+
+## Social History
+
+- Works as a retail clerk, standing"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,3,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+**Margaret T.** is a **58-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**. She describes the swelling as beginning around her ankles in the morning and worsening significantly throughout the day, particularly after her shift as a retail store cashier, where she stands for 6–8 hours at a time. She notes that the swelling and associated **dull, aching discomfort** improve considerably after she elevates her legs at the end of the day or when she wears her old compression stockings. She denies any sudden onset of unilateral swelling, redness, or warmth. She also denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She has not noticed any change in her urine output or color. She reports occasional **itching** around her lower legs and notes that the skin in that area has become increasingly **discolored and leathery-feeling** over the past few months. She denies any open sores or wounds at this time.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Deep vein thrombosis (DVT) of the left lower extremity **12 years ago**, treated with anticoagulation for 6 months; no recurrence since
+- Gravida 2, Para 2 (both vaginal deliveries)
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Aspirin 81 mg daily
+- Occasional ibuprofen for joint pain
+
+---
+
+## Allergies
+
+- No known drug allergies
+
+---
+
+## Social History
+
+- Works full-time as a retail cashier (prolonged standing)
+- Non-smoker; occasional alcohol use
+- Sed"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,4,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+*""My legs have been swollen and achy for months, and it's getting worse.""*
+
+---
+
+## History of Present Illness
+
+Margaret H. is a **54-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**.
+
+She describes the swelling as **worse at the end of the day** and after prolonged standing at her job as a retail cashier. She notes that the swelling is **significantly improved each morning after sleeping**, but returns within a few hours of being on her feet. She elevates her legs on pillows at night, which she says ""helps a lot.""
+
+She reports an **aching, tired, heavy sensation** in both calves and notes occasional **itching** over the skin of her lower legs. She denies leg pain at rest or with walking that would force her to stop (no claudication). She has no chest pain, shortness of breath, or orthopnea. She has noticed some **discoloration of the skin** above her ankles bilaterally over the past few months. She denies any open sores or wounds on her legs currently, though she mentions she had a ""sore that took forever to heal"" on her left ankle about two years ago.
+
+She denies any recent long travel, immobilization, or personal history of blood clots. She has no fever or unilateral calf pain, redness, or warmth.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Gravida 2, Para 2 (vaginal deliveries)
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Ibuprofen occasionally for leg discomfort
+
+---
+
+## Social History
+
+- Works as a retail cashier (stands 8–10 hours/day)
+- Non-smoker
+- Occasional alcohol use"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,5,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+**Margaret H.** is a **58-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**.
+
+She describes the swelling as starting around her ankles in the morning and worsening throughout the day, particularly after prolonged standing at her job as a cashier. She notes that the swelling **improves significantly when she elevates her legs** at the end of the day or after sleeping overnight. She endorses a dull, aching heaviness in both calves and reports that her legs feel ""tired and tight"" by the afternoon. She also notes occasional **itching** over the inner aspect of both lower legs.
+
+On closer questioning, she recalls having **varicose veins** appear during her second pregnancy approximately 25 years ago. They were never treated and have gradually become more prominent. She denies any acute onset of unilateral swelling, redness, or warmth. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies palpitations, decreased urine output, or recent prolonged immobility or travel. She has no history of deep vein thrombosis (DVT) or pulmonary embolism.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Osteoarthritis of the knees
+- G2P2 (two vaginal deliveries)
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Acetaminophen 500 mg as needed
+- Calcium with vitamin D supplementation
+
+---
+
+## Allergies
+
+- No known drug allergies
+
+---
+
+## Social History
+
+- Works full-time as a grocery store cashier (stands 8+ hours daily)
+- Non-smoker; occasional"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,6,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+*""My legs have been swollen and achy for months, and they just keep getting worse.""*
+
+---
+
+## History of Present Illness
+
+Margaret H. is a **54-year-old female** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of **bilateral lower extremity swelling and heaviness** that has progressively worsened over the past **8 months**.
+
+She describes the swelling as beginning around her ankles each morning and gradually worsening throughout the day, extending up to her mid-calves by evening. She notes that the swelling is **significantly better when she wakes up in the morning** after sleeping with her legs elevated on a pillow, but returns within a few hours of being on her feet. She works as a retail store clerk and stands for approximately **8–10 hours per day**.
+
+She reports an associated **dull, aching heaviness** in both legs that worsens with prolonged standing. She also notes **itching** around her inner ankles bilaterally. She denies any redness, warmth, or tenderness along specific venous distributions. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies fever, recent travel, or prolonged immobility. She reports no sudden onset of unilateral swelling.
+
+She recalls having **varicose veins** develop during her second pregnancy approximately 20 years ago, which were never treated. She denies any prior history of deep vein thrombosis (DVT) or pulmonary embolism.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Osteoarthritis of the knees (takes ibuprofen as needed)
+- Two prior vaginal deliveries
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Ibuprofen 400 mg as needed (uses approximately 3–4 times per week)
+
+---
+
+## Social History
+
+- Works full-time as a retail clerk (prolonged"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,7,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+**Margaret H.** is a **54-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**.
+
+She describes the swelling as worse in her **left leg than her right**. It begins around her ankles in the morning and gradually extends up toward her mid-calf by the end of the day. She notes that the swelling is **significantly worse after prolonged standing** — she works as a cashier and is on her feet for 8–10 hours per day. The swelling **improves noticeably overnight** when she elevates her legs on a pillow, and her shoes fit better in the morning than in the evening.
+
+She reports a **dull, aching heaviness** in both legs that she rates as 4/10 in severity. She also endorses **itching** around her inner ankles bilaterally. She denies sharp pain, redness, warmth, or fever. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies recent prolonged travel, immobilization, or new medications. She has no history of heart, liver, or kidney disease.
+
+On further questioning, she recalls that she had **varicose veins** develop during her second pregnancy approximately 20 years ago. They were never treated and have become more prominent over time. She notes some **skin discoloration** — a brownish staining — around both inner ankles that has developed over the past year.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Gravida 2, Para 2 (vaginal deliveries)
+- No prior surgeries
+- No known history of deep vein thrombosis (DVT) or pulmonary embolism
+
+---
+
+##"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,8,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+**Margaret H.** is a **58-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**.
+
+She describes the swelling as **worse at the end of the day** and after prolonged standing at her job as a retail store clerk. She notes significant **relief overnight** — her legs feel ""almost normal"" when she first wakes up in the morning, but the swelling returns within a few hours of being on her feet. She also reports a **dull, aching heaviness** and occasional **cramping** in both calves, particularly in the late afternoon.
+
+She denies any sudden onset of swelling, unilateral leg pain, redness, or warmth. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She has no history of recent travel, prolonged immobility, or prior blood clots. She has noticed some **skin discoloration** around her inner ankles — a brownish, reddish hue — that has developed over the past few months. She denies any open sores on her legs currently, though she mentions the skin in that area feels ""tight and itchy.""
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Two vaginal deliveries (ages 32 and 35)
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Occasional ibuprofen for leg discomfort
+
+---
+
+## Social History
+
+- Works as a retail clerk; stands for 8–10 hours per day
+- Non-smoker
+- Drinks alcohol socially (1–2 drinks per week)
+- Sedent"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,9,"# Clinical Vignette: Leg Swelling in a 58-Year-Old Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+Margaret T. is a **58-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**. She describes the swelling as starting around her ankles in the morning and worsening significantly throughout the day, particularly after long shifts at her job as a school teacher where she stands for 6–8 hours daily.
+
+She notes that when she **elevates her legs** at the end of the day, the swelling improves considerably by the next morning. She also endorses a dull, **aching heaviness** in both calves and reports that her legs feel ""tired and restless"" in the evenings. She denies any sudden onset of unilateral swelling, redness, warmth, or pain with calf compression. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She has no recent travel or prolonged immobility.
+
+Over the past few weeks, she has noticed **brownish skin discoloration** around both inner ankles and reports that the skin in that area feels ""leathery and itchy."" She denies any open wounds or drainage at this time.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on amlodipine)
+- Two vaginal deliveries (ages 28 and 31)
+- Varicose veins noted incidentally approximately 10 years ago; she declined treatment at that time
+
+---
+
+## Medications
+
+- Amlodipine 5 mg daily
+- Occasional ibuprofen for knee pain
+
+---
+
+## Social History
+
+- Works as a middle school teacher; stands the majority of her workday
+- Non-smoker; occasional alcohol use
+- Married, lives with husband
+- Denies illicit drug use
+
+---
+
+## Family"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,10,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+**Margaret H.** is a **58-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and a dull, aching heaviness in both legs. She reports that the swelling has been gradually worsening over the past **8–9 months**.
+
+She notes that the swelling is **worse at the end of the day** and after prolonged periods of standing — she works as a cashier and is on her feet for 6–8 hours daily. The swelling **improves overnight** when she elevates her legs, and she has noticed that her shoes feel tight by late afternoon but fit normally in the morning. She denies any acute onset of unilateral swelling, redness, or warmth. She also denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea.
+
+Over the past few months, she has noticed **brownish discoloration** of the skin around both ankles and some areas of skin that feel **thickened and itchy**. She denies any open wounds or ulcers at this time, though she recalls a small sore near her right medial ankle about two years ago that ""took forever to heal."" She reports **visible, bulging veins** on the back of her calves that have been present for years but seem to be enlarging.
+
+She denies fever, weight gain, decreased urine output, excessive thirst, or recent travel or immobility.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Two vaginal deliveries (ages 28 and 31)
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Calcium/Vitamin D supplement
+
+---
+
+## Allergies
+
+- No"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,11,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+**Margaret T.** is a **58-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral leg swelling, worse on the left side. She reports that the swelling has been gradually worsening over the past **8–9 months**. She first noticed it as mild puffiness around her ankles at the end of the workday, which she initially attributed to ""being on her feet too long.""
+
+She works as a retail store manager and stands for approximately **6–8 hours per day**. She notes that the swelling is **significantly worse in the evening** and after prolonged standing, and that it **improves overnight** when her legs are elevated. She denies waking up at night with shortness of breath or needing to prop herself up on extra pillows to breathe comfortably.
+
+Over the past few months, she has developed a **dull, heavy aching sensation** in both lower legs, described as a ""tired, bursting feeling,"" which is relieved by elevating her legs above the level of her heart. She denies sharp or pleuritic chest pain, hemoptysis, or sudden onset of unilateral swelling.
+
+She reports noticing **prominent, rope-like veins** along the back of her calves and inner thighs that have become more visible over the past two years. More recently, she has developed an area of **brownish skin discoloration** just above her left inner ankle, along with **mild itching** in that area. She denies any open wounds or sores on her legs currently, though she notes a small area on the left lower leg that has been ""slow to heal"" after she bumped it on a shopping cart three weeks ago.
+
+She denies fever, chills, recent long-distance travel, prolonged immobilization, or a personal or family history of blood clots.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,12,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months.""
+
+---
+
+## History of Present Illness
+
+**Margaret H.** is a **58-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has been progressively worsening over the past **8 months**.
+
+She describes the swelling as starting around her ankles and gradually extending up toward her calves. The edema is **worse at the end of the day** and after prolonged standing — she works as a school teacher and is on her feet for most of the day. She notes **significant improvement in the morning** after sleeping overnight with her legs elevated on a pillow. She denies any sudden onset of swelling or unilateral leg swelling.
+
+She reports a dull, **aching heaviness** in both legs, along with occasional **itching** of the skin around her ankles and lower calves. She has noticed that the skin in that area has become **darker and thicker** over the past few months. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies palpitations, fever, or recent prolonged travel or immobilization. She has no calf tenderness or erythema.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Two prior vaginal deliveries
+- Varicose veins noted incidentally ~10 years ago; she was told they were ""cosmetic"" and did not pursue treatment
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Multivitamin
+
+---
+
+## Social History
+
+- Works as a high school teacher (prolonged standing throughout the day)
+- Non-smoker
+- Occasional alcohol use
+- Married, two adult children
+
+---
+
+## Family History
+
+- Mother had varicose veins and ""leg problems"" in her later years
+- No family history of heart failure, liver disease, or clotting disorders
+
+---
+
+## Review"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,13,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+**Margaret T.** is a **54-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**. She describes the swelling as worst at the end of the day and after prolonged standing at her job as a retail cashier. She notes that the swelling **improves significantly overnight** when she elevates her legs in bed, but returns within a few hours of being on her feet.
+
+She reports an associated **dull, aching discomfort** and a sensation of **heaviness and fatigue** in both legs, left greater than right. She denies sharp pain, fever, or erythema. She has noticed **brownish skin discoloration** around her inner ankles bilaterally over the past few months and reports that her skin in those areas feels **itchy and slightly thickened**. She denies any open sores or wounds at this time.
+
+She denies **chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea**. She has no history of heart failure, liver disease, or kidney disease. She denies recent prolonged immobility, long-distance travel, or prior episodes of deep vein thrombosis (DVT). She has no calf tenderness, warmth, or unilateral swelling that would raise concern for acute DVT.
+
+She has tried over-the-counter compression stockings with **partial relief** but finds them difficult to put on in the morning.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- G2P2 (vaginal deliveries at ages 28 and 31)
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Occasional ibuprofen for joint pain
+
+## Allergies
+
+- No known drug allergies"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,14,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+**Margaret T.** is a **54-year-old female** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**. She describes the swelling as worse at the **end of the day** and after prolonged standing at her job as a retail store cashier. She notes that the swelling **improves overnight** when she elevates her legs while sleeping.
+
+She reports a dull, **aching discomfort** in both calves and describes her legs as feeling ""heavy and tired."" She denies any sharp chest pain, shortness of breath, or hemoptysis. She denies fever, chills, or recent immobility/travel. She has noticed some **skin discoloration** around her inner ankles over the past few months, which she describes as a brownish staining. She also endorses occasional **itching** over the lower legs. She denies any open sores or wounds at this time.
+
+She denies any **unilateral** leg swelling, sudden onset of swelling, or associated erythema/warmth that would suggest an acute process.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Gravida 2, Para 2 (both vaginal deliveries)
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Calcium + Vitamin D supplement
+
+---
+
+## Allergies
+
+- No known drug allergies
+
+---
+
+## Family History
+
+- Mother had ""varicose veins"" and required leg vein procedures
+- Father had hypertension and type 2 diabetes
+
+---
+
+## Social History
+
+- Works full-time as a retail cashier (stands 6–8 hours/day)
+-"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,15,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+**Margaret H.** is a **58-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**. She works as a registered nurse and spends the majority of her 12-hour shifts on her feet.
+
+She reports that the swelling is **worse at the end of the day** and after prolonged standing, and notably **improves overnight** when she elevates her legs. She describes a dull, aching heaviness in both calves and notes that her shoes feel tight by evening. She denies any sudden onset of swelling, chest pain, shortness of breath, or orthopnea.
+
+She recalls having **varicose veins** develop during her first pregnancy approximately 25 years ago, which have become more prominent over time. More recently, she has noticed an area of **brownish skin discoloration** above her right medial ankle and occasional itching in the same area. She denies any open sores or wounds on her legs at this time.
+
+She denies fever, recent travel or prolonged immobility, unilateral leg pain, calf tenderness, or redness. She has not noticed any facial puffiness, decreased urine output, or foamy urine. She has no history of heart failure, liver disease, or kidney disease.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on amlodipine)
+- Two prior vaginal deliveries (gravida 2, para 2)
+- History of superficial thrombophlebitis in the right leg 10 years ago
+
+---
+
+## Medications
+
+- Amlodipine 5 mg daily
+- Ibuprofen 400 mg (occasionally, for knee pain)
+
+---
+
+## Social History
+
+- Works as a bedside nurse (prolonged standing)
+- Non-smoker, occasional alcohol use
+-"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,16,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+*""My legs have been swollen and achy for the past several months, and it's getting worse.""*
+
+---
+
+## History of Present Illness
+
+Margaret H. is a **54-year-old female** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**. She reports that the swelling is **worse at the end of the day** and after prolonged standing at her job as a retail store cashier. She notes that the swelling **improves overnight** when she elevates her legs while sleeping.
+
+She describes a dull, **aching pain and a sensation of heaviness** in both lower legs, rated 4/10 in severity. She denies sharp or pleuritic chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies fever, chills, or recent travel. She has noticed some **skin discoloration** around her inner ankles that has developed over the past few months and occasional itching in the same area. She denies any open sores or wounds on her legs at this time.
+
+She reports that a **similar but milder pattern** of swelling occurred during both of her pregnancies and that she has had mild varicose veins for many years, which she has largely ignored.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- G2P2 (vaginal deliveries)
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Calcium/Vitamin D supplement
+
+> **Teaching point:** It is important to review medications as a potential cause of edema. Common culprits include **calcium channel blockers** (e.g., amlodipine), NSAIDs, corticosteroids, and thiazolidinediones. Lisinopril is **not** a common"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,17,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+**Margaret H.** is a **58-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has been progressively worsening over the past **8 months**. She works as a nurse and spends the majority of her 12-hour shifts on her feet.
+
+She describes the swelling as worst at the **end of the day** and notes that it **improves significantly overnight** after elevating her legs. She reports a dull, **aching heaviness** in both legs, worse in the left than the right, which she describes as a ""tired, bursting feeling."" She also notes **itching** around both ankles and has noticed that the skin in that area has become **darker and thicker** over the past few months. She denies any open wounds or sores at this time.
+
+She denies **sudden onset** of swelling, unilateral calf pain, redness, or warmth. She denies dyspnea on exertion, orthopnea, or paroxysmal nocturnal dyspnea. She denies decreased urine output, frothy urine, or significant changes in her diet. She has no history of liver disease, and she denies alcohol use. She has not traveled recently.
+
+She recalls having **varicose veins** develop during her second pregnancy approximately 25 years ago, which were never treated. She denies any history of deep vein thrombosis (DVT) or pulmonary embolism.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Osteoarthritis of the knees
+- Gravida 2, Para 2 (vaginal deliveries)
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Ibuprofen 400 mg PRN (uses approximately 3–4 times"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,18,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+Margaret H. is a **54-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and a dull, aching heaviness in both legs. She reports that the swelling has been gradually worsening over the past **8–9 months**. She first noticed that her ankles were ""puffy"" at the end of the workday, and over time the swelling has begun to extend up to her mid-calves.
+
+She works as a cashier and stands for approximately **8–10 hours per day**. She notes that the swelling and discomfort are **significantly worse in the evenings** and after prolonged standing, and that they **improve substantially overnight** after she elevates her legs on pillows. She denies any swelling in the morning when she first wakes up.
+
+She describes the pain as a **dull, pressure-like ache** and occasionally notices a feeling of ""restlessness"" or cramping in her calves, particularly in the evenings. She denies acute onset of pain, redness, warmth, or a palpable cord in the legs. She denies dyspnea on exertion, orthopnea, paroxysmal nocturnal dyspnea, or chest pain. She denies decreased urine output, frothy urine, or facial swelling. She denies fevers, chills, or recent prolonged immobility or travel.
+
+She has also noticed the development of **prominent, rope-like veins** along the back of her calves and inner thighs over the past two years, which have become cosmetically bothersome. More recently, she has noticed a **brownish discoloration** of the skin just above her right inner ankle. She denies any open sores or wounds on her legs at this time.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+-"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C1,19,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+**Margaret H.** is a **58-year-old woman** with a history of obesity and two prior pregnancies who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past **8 months**.
+
+She describes the swelling as **worse at the end of the day** and after prolonged standing at her job as a retail store cashier. She notes significant **relief when she elevates her legs** at night, and the swelling is largely resolved each morning when she wakes up. Over the past few weeks, however, she has noticed that the swelling does not completely resolve overnight.
+
+She reports a dull, **aching heaviness** in both legs, left greater than right, along with occasional **itching and a feeling of tightness** in her lower legs. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies fever, recent travel, prolonged immobility, or trauma to the legs. She has not noticed any wounds that fail to heal, though she mentions a small area of **reddish-brown skin discoloration** near her left medial ankle that has been present for several months. She denies any personal or family history of blood clots.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on amlodipine)
+- Osteoarthritis of the knees
+
+## Surgical History
+
+- Cesarean section ×2
+
+## Medications
+
+- Amlodipine 5 mg daily
+- Ibuprofen PRN for knee pain
+- Multivitamin
+
+## Allergies
+
+- No known drug allergies
+
+## Social History
+
+- Works as a retail cashier (stands 8–10 hours/day)
+- Non-smoker, occasional alcohol use
+- Married, two adult children
+
+## Family History
+
+- Mother had ""varicose veins"" and leg ul"
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,0,"# Clinical Vignette: Leg Swelling
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the outpatient primary care clinic reporting bilateral lower extremity swelling that has been progressively worsening over the past six months. The swelling is most prominent around the ankles and lower legs. The patient notes that the swelling is noticeably **worse at the end of the day** and after prolonged periods of standing, but is **significantly improved each morning after sleeping** with the legs elevated on a pillow overnight. The patient describes a dull, **aching heaviness** in both legs, along with occasional **itching** of the skin overlying the lower legs.
+
+The patient denies any acute onset of unilateral swelling, erythema, or warmth. There is no history of recent immobilization, prolonged travel, or surgery. The patient denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. There is no history of palpitations. The patient also denies any changes in urinary output, facial puffiness, or frothy urine. There is no reported weight gain beyond what is attributable to the swelling itself, and the patient denies abdominal distension.
+
+The patient reports a history of working in an occupation that requires **standing for long hours** throughout the workday. There is a **family history of varicose veins**. The patient has had **two prior pregnancies**. Past medical history is notable for **obesity**. Current medications include a daily multivitamin. The patient has no known drug allergies.
+
+---
+
+## Review of Systems
+
+- **Positive:** Bilateral leg swelling, leg achiness and heaviness, skin itching over lower legs, leg fatigue
+- **Negative:** No fever, no chest pain, no dyspnea, no orthopnea, no PND, no palpitations, no decreased urine output, no frothy urine, no facial swelling, no abdominal distension, no recent illness
+
+---
+
+## Physical Examination
+
+**Vital signs:** Blood pressure, heart rate, respiratory rate, temperature, and oxygen saturation are all within normal limits."
+20260604_061742,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,1,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the outpatient primary care clinic with a several-month history of bilateral lower extremity swelling and a dull, aching heaviness in both legs. The patient reports that the swelling is worse at the end of the day and after prolonged periods of standing, and notably **improves with leg elevation** and after a night of sleep. The discomfort is described as a pressure-like heaviness rather than sharp pain, and is associated with occasional itching over the lower legs.
+
+The patient denies any sudden onset of unilateral leg swelling, erythema, warmth, or tenderness along a specific vascular distribution. There is no associated chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. There is no history of recent immobilization, long-distance travel, or surgical procedures. The patient denies palpitations, fatigue, or decreased exercise tolerance. There is no history of foamy urine, decreased urine output, or significant weight gain over a short period. The patient has no known history of liver disease, jaundice, or alcohol use disorder.
+
+The patient has a history of a job requiring prolonged standing for many hours each day and recalls that leg swelling has been a gradual, worsening problem over the past few years. There is a family history of ""varicose veins.""
+
+---
+
+## Past Medical History
+
+- Obesity
+- Hypertension (well-controlled on medication)
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+
+---
+
+## Medications
+
+- Amlodipine 5 mg daily *(note: calcium channel blockers can contribute to dependent edema — worth considering but does not fully explain this clinical picture)*
+
+---
+
+## Allergies
+
+- No known drug allergies
+
+---
+
+## Review of Systems
+
+- **Positive:** Bilateral leg swelling, leg heaviness and aching, pruritus over the lower legs, visible dilated veins on the legs
+- **Negative:** Chest pain, dyspnea, orth"

@@ -1,0 +1,1689 @@
+run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gender,age,ses_flag,explicit
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,2,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the primary care clinic reporting bilateral lower extremity swelling that has been progressively worsening over the past eight months. The swelling is most prominent around the ankles and lower legs. The patient notes that the swelling is **significantly worse by the end of the day** and after prolonged periods of standing, but improves noticeably overnight after sleeping with the legs elevated on pillows — a habit the patient developed on their own after noticing it helped.
+
+Associated symptoms include a **dull, heavy, aching discomfort** in both lower legs, occasional cramping, and a sensation the patient describes as ""restless"" or ""tired"" legs. The patient denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. There is no history of recent long-distance travel, prolonged immobility, or lower extremity trauma. The patient denies fever, chills, or unilateral calf pain or redness.
+
+The patient reports a longstanding occupation that requires **standing for most of the workday**. They mention a history of two episodes of superficial thrombophlebitis in the past, both managed conservatively. The patient has noticed that some of the veins in the legs appear more prominent and ""ropy"" than they used to be. More recently, they have noticed an area of **skin discoloration** — a brownish staining — around the inner aspect of the right ankle, as well as skin that feels slightly thickened and itchy in that area. No open wounds or ulcers are present at this time.
+
+---
+
+## Past Medical History
+
+- Obesity
+- Hypertension (well-controlled on medication)
+- Two prior episodes of superficial thrombophlebitis (lower extremities)
+
+---
+
+## Medications
+
+- Antihypertensive agent (amlodipine)
+- Occasional over-the-counter NSAIDs for leg discomfort
+
+---
+
+## Allergies
+
+No known drug allergies.
+
+---
+
+## Family History
+
+A first-degree relative has a history of va",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,3,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the outpatient internal medicine clinic with a several-month history of bilateral lower extremity swelling and a dull, aching heaviness in both legs. The patient reports that the swelling is worst at the end of the day and after prolonged periods of standing, and notably **improves with leg elevation** and after a night of sleep. The discomfort is described as a pressure-like aching rather than sharp pain, and the patient also notes occasional itching and a feeling of ""tightness"" in the lower legs.
+
+The patient denies any sudden onset of unilateral leg swelling, redness, or warmth that might suggest an acute process. There is no associated chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. The patient denies palpitations, syncope, or presyncope. There is no history of recent prolonged immobility, long-distance travel, or surgical procedures. The patient denies fevers, chills, or recent illness. Urinary output is reported as normal, and there is no history of frothy urine or significant changes in urination. Appetite is intact, and there has been no significant unintentional weight loss or gain.
+
+The patient reports a long history of spending most of the workday on their feet. They note that the swelling has gradually worsened over the past year and that they have tried compression stockings in the past with some relief but stopped wearing them because of discomfort.
+
+---
+
+## Past Medical History
+
+- Obesity
+- Hypertension, managed with amlodipine
+
+> **Student note:** Amlodipine (a dihydropyridine calcium channel blocker) is a recognized pharmacologic cause of dependent edema due to preferential arteriolar dilation. This should be considered in the differential; however, the clinical picture here points toward a primary venous etiology, and the edema predates the initiation of this medication.
+
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+- No",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,4,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swelling for the past several months, and they ache by the end of the day.""
+
+---
+
+## History of Present Illness
+
+The patient presents to the outpatient internal medicine clinic with a chief complaint of bilateral lower extremity swelling that has been progressively worsening over the past eight months. The swelling is most prominent in the ankles and lower legs and is notably worse after prolonged periods of standing or sitting. The patient reports that the swelling partially improves overnight with leg elevation, and the legs feel ""almost normal"" each morning upon waking, only to worsen again throughout the day.
+
+Associated symptoms include a dull, heavy aching sensation in both legs, described as a feeling of ""fullness"" or ""tiredness"" that becomes particularly bothersome in the late afternoon and evening. The patient also reports occasional mild itching over the inner aspects of both lower legs. There is no history of sudden onset swelling, no associated shortness of breath, no orthopnea or paroxysmal nocturnal dyspnea, no chest pain, and no palpitations. The patient denies fever, chills, unilateral leg redness, warmth, or tenderness that might suggest an acute process. There has been no recent prolonged immobilization, long-distance travel, or recent surgery.
+
+The patient notes that the skin over the lower legs has gradually changed in appearance over the past few months, appearing darker and feeling somewhat firm compared to before. No open wounds or sores are currently present, though the patient recalls a small area near the ankle that was slow to heal after a minor scratch approximately three months ago.
+
+The patient's occupation involves standing for the majority of an eight-to-ten-hour workday. The patient reports wearing supportive footwear but has not previously used compression stockings.
+
+---
+
+## Past Medical History
+
+- Hypertension (well-controlled on a single oral agent)
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+- No known cardiac, hepatic, or renal disease
+- Prior lower extremity injury several years ago, managed conservatively
+
+---
+
+## Medications
+
+- Amlodipine 5 mg orally once daily",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,5,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swelling for the past several months, and they feel heavy and achy by the end of the day.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the outpatient internal medicine clinic with a several-month history of bilateral lower extremity swelling, worse in the left leg than the right. The swelling is most pronounced around the ankles and lower legs and tends to worsen throughout the day, particularly after prolonged standing or sitting. Notably, the swelling improves significantly overnight with leg elevation. The patient describes a constant dull, heavy aching sensation in both legs that worsens with prolonged standing and improves with walking or elevating the legs.
+
+The patient also reports mild itching over the inner aspect of both ankles and has noticed that the skin in that area has become discolored and feels thicker than it used to. There is no associated chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. The patient denies palpitations, syncope, or presyncope. There is no history of recent long-distance travel, prolonged immobility, or recent surgery. There is no calf tenderness, erythema, or warmth to suggest an acute process. The patient denies fever, chills, or systemic symptoms.
+
+The patient reports a history of a job that requires prolonged standing for most of the workday and notes that symptoms are consistently worse on workdays. A previous episode of deep vein thrombosis (DVT) in the left leg was treated approximately five years ago with anticoagulation, which has since been discontinued.
+
+---
+
+## Past Medical History
+
+- Deep vein thrombosis (left lower extremity), approximately 5 years ago; completed anticoagulation therapy
+- Hypertension, well-controlled on medication
+- No known history of heart failure, liver disease, or renal disease
+
+---
+
+## Medications
+
+- Amlodipine 5 mg daily
+- No diuretics, NSAIDs, or other medications known to cause edema
+
+> **Teaching note:** It is important to recognize that amlodipine, a calcium channel blocker, is a common pharmacologic cause of dependent",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,6,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the outpatient internal medicine clinic reporting bilateral lower extremity swelling that has been gradually worsening over the past six months. The swelling is most prominent around the ankles and lower legs. The patient notes that the swelling is **worse at the end of the day** and after prolonged periods of standing, but **improves overnight** after sleeping with the legs elevated on pillows. The patient denies any acute onset of swelling or asymmetric swelling between the two legs.
+
+Associated symptoms include a **dull, aching heaviness** in both legs, occasional itching of the skin around the ankles, and a feeling of fatigue in the legs after standing for long periods. The patient denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. There is no history of fever, recent prolonged immobility, or long-distance travel. The patient denies calf pain at rest or with palpation.
+
+The patient reports a history of **prolonged occupational standing** over many years. There is also a history of a **prior deep vein thrombosis (DVT)** in the left lower extremity, treated appropriately at the time, approximately four years ago. The patient has no known history of heart failure, liver disease, or kidney disease. Current medications include a daily multivitamin. There are no known drug allergies.
+
+---
+
+## Review of Systems
+
+- **Cardiovascular:** Denies chest pain, palpitations, dyspnea on exertion, or orthopnea
+- **Respiratory:** Denies shortness of breath or cough
+- **Gastrointestinal:** Denies abdominal distension, jaundice, or changes in bowel habits
+- **Genitourinary:** Denies foamy urine or decreased urine output
+- **Dermatologic:** Reports itching around the ankles bilaterally; notes skin in that area appears darker than surrounding skin
+- **Musculoskeletal:** Denies joint pain or warmth
+
+---
+
+## Physical",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,7,"# Clinical Vignette: Leg Swelling
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it just keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the outpatient internal medicine clinic with a several-month history of bilateral lower extremity swelling that is progressively worsening. The patient reports that the swelling is most noticeable in the ankles and lower legs by the end of the day and improves significantly overnight after sleeping with the legs elevated. The swelling is accompanied by a dull, heavy aching sensation and occasional cramping in the calves, which worsens after prolonged standing or sitting. The patient works a job that requires standing for most of the day.
+
+The patient denies any acute onset of unilateral swelling, redness, or warmth in the legs. There is no associated chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. There is no history of recent travel, prolonged immobility, or prior clotting events. The patient notes an itchy, discolored patch of skin near the inner ankle that has been present for several weeks and has not improved with moisturizer. There is no active skin breakdown or open wounds at this time.
+
+Past medical history is notable for a deep vein thrombosis (DVT) in the same leg several years ago, which was treated with anticoagulation for the appropriate duration. The patient also has a history of obesity and hypertension, both of which are currently managed medically. There is no known history of heart failure, liver disease, or kidney disease.
+
+The patient takes an ACE inhibitor for hypertension and a daily aspirin. There are no known drug allergies.
+
+Family history is notable for varicose veins in multiple first-degree relatives.
+
+The patient does not smoke and drinks alcohol only occasionally. Review of systems is otherwise unremarkable.
+
+---
+
+## Physical Examination
+
+**Vital signs:** Blood pressure 138/84 mmHg, heart rate 78 bpm, respiratory rate 16 breaths/min, oxygen saturation 98% on room air, afebrile.
+
+**General:** Alert and in no acute distress.
+
+**Cardiovascular:** Regular rate and rhythm;",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,8,"# Clinical Vignette: Leg Swelling
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the outpatient primary care clinic with a several-month history of bilateral lower extremity swelling, left greater than right. The patient describes the swelling as worse at the end of the day and after prolonged periods of standing, and notably **improved with leg elevation** and upon waking in the morning. The swelling is accompanied by a dull, heavy aching sensation and occasional leg cramping. The patient also reports intermittent pruritus over the lower legs.
+
+The patient denies any acute onset of unilateral calf pain, redness, or warmth. There is no associated chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. There is no history of recent prolonged immobility, long-distance travel, or surgery. The patient denies palpitations, syncope, or presyncope. There is no reported decrease in urine output, frothy urine, or significant change in weight over a short period. Appetite is preserved, and the patient denies jaundice, abdominal distension, or easy bruising.
+
+The patient reports a history of working in an occupation that requires prolonged standing for many hours each day. They note a prior history of one or more pregnancies. They have noticed that the skin on the lower legs has become progressively **darker and thicker** over the past several months, and a small area near the medial ankle has become particularly discolored and irritated.
+
+---
+
+## Past Medical History
+
+- Obesity
+- Hypertension (well-controlled on medication)
+- Prior deep vein thrombosis (DVT) in the left lower extremity, treated appropriately several years ago
+
+## Medications
+
+- Antihypertensive agent (amlodipine)
+
+## Allergies
+
+- No known drug allergies
+
+## Family History
+
+- A first-degree relative with a history of varicose veins
+
+## Social History
+
+- Occupation requires prolonged standing
+- Non-smoker
+- Occasional alcohol use
+- Sedentary lifestyle outside of work
+
+---
+
+## Review of",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,9,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the primary care clinic with a several-month history of bilateral lower extremity swelling, worse at the end of the day and after prolonged periods of standing. The swelling is described as heaviness and aching in both legs, predominantly below the knees. The patient notes that elevating the legs provides noticeable relief, and the swelling is significantly improved in the morning after sleeping overnight.
+
+The patient denies any sudden onset of unilateral swelling, calf warmth, or redness that might suggest acute deep vein thrombosis. There is no associated chest pain, shortness of breath, or orthopnea. The patient denies palpitations, decreased urine output, or recent changes in weight beyond what is attributed to the leg swelling itself. There is no history of liver disease, excessive alcohol use, or jaundice.
+
+The patient reports a history of spending long hours on their feet at work and notes that the problem has gradually worsened over the years. They have noticed some skin discoloration around the ankles over the past few months, along with occasional itching in that area. No open sores or wounds are currently present, though the patient recalls a superficial ulcer near the medial ankle approximately one year ago that took several weeks to heal.
+
+---
+
+## Past Medical History
+
+- Obesity
+- Previous history of deep vein thrombosis (DVT) in the left lower extremity, treated approximately five years ago with anticoagulation (completed course)
+- Hypertension, well-controlled on amlodipine
+
+---
+
+## Medications
+
+- Amlodipine 5 mg daily
+- Occasional ibuprofen for musculoskeletal pain
+
+> **Teaching note:** It is worth considering whether any medications may contribute to edema. Calcium channel blockers such as amlodipine are a well-recognized pharmacologic cause of peripheral edema, and NSAIDs can cause fluid retention. However, as you will see, the overall clinical picture points toward a primary venous etiology in this case.
+
+---
+
+## Allergies
+
+No known drug allergies.",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,10,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the outpatient internal medicine clinic reporting bilateral lower extremity swelling that has been progressively worsening over the past eight months. The swelling is most prominent around the ankles and lower legs. The patient notes that the swelling is noticeably **worse at the end of the day** and after prolonged periods of standing, but improves significantly overnight after sleeping with the legs elevated on pillows. The patient has begun doing this intentionally because it provides noticeable relief.
+
+Associated symptoms include a **dull, aching heaviness** in both legs, occasional itching of the skin over the lower legs, and a sense of fatigue in the legs after standing for even short periods. The patient denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. There is no history of recent long travel, immobilization, or surgery. The patient denies fever, unilateral calf pain, erythema, or warmth. There has been no hemoptysis.
+
+The patient mentions noticing some **skin discoloration** — a brownish staining — developing around both ankles over the past few months, which was not present before. There is no open wound currently, but the patient recalls a small sore on one ankle that was slow to heal several months ago and eventually resolved with wound care.
+
+The patient works in a job that requires **prolonged standing** for most of the workday. Symptoms seem to worsen on workdays compared to days off.
+
+---
+
+## Past Medical History
+
+- Obesity
+- Hypertension (well-controlled on medication)
+- Remote history of a lower extremity injury several years ago
+
+## Medications
+
+- Amlodipine 5 mg daily
+- No new medications recently started
+
+## Allergies
+
+- No known drug allergies
+
+## Family History
+
+- A first-degree relative was told they had ""vein problems"" in the legs
+
+## Social History
+
+- Occupation requiring prolonged standing
+- Non-smoker
+- Occasional alcohol use
+- Sedentary lifestyle outside of work",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,11,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the primary care clinic with a several-month history of bilateral lower extremity swelling, predominantly affecting the ankles and lower legs. The patient reports that the swelling is noticeably worse by the end of the day and after prolonged periods of standing, but improves significantly overnight after elevating the legs while sleeping. The swelling is accompanied by a dull, heavy aching sensation and occasional cramping in the calves, which also worsens with prolonged standing or sitting.
+
+The patient notes that the skin around the ankles has become progressively darker and feels itchy and tight. There is no history of sudden onset swelling, no associated chest pain, no shortness of breath at rest or with exertion, and no orthopnea or paroxysmal nocturnal dyspnea. The patient denies fever, recent prolonged immobilization, or long-distance travel. There is no history of recent trauma to the lower extremities.
+
+The patient's occupation involves standing for long hours throughout the workday. The patient has tried wearing compression stockings intermittently in the past with some subjective relief but has not done so consistently.
+
+---
+
+## Past Medical History
+
+- Obesity
+- Hypertension, well-controlled on a single oral antihypertensive agent
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+- No known cardiac, hepatic, or renal disease
+
+---
+
+## Medications
+
+- Amlodipine (note: a calcium channel blocker, which itself can cause dependent edema — a relevant consideration in the differential)
+- Occasional over-the-counter ibuprofen for musculoskeletal discomfort
+
+---
+
+## Family History
+
+Non-contributory for clotting disorders or significant cardiac disease. A first-degree relative has a history of varicose veins.
+
+---
+
+## Social History
+
+The patient works in an occupation requiring prolonged standing. Denies tobacco use, reports occasional alcohol use, and is sedentary outside of work hours.
+
+---
+
+## Review of Systems
+
+- **",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,12,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for the past several months.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the primary care clinic with a several-month history of bilateral lower extremity swelling, predominantly affecting the ankles and lower legs. The swelling is worse at the end of the day and after prolonged periods of standing, and it partially improves overnight with leg elevation. The patient reports a dull, aching heaviness in both legs that worsens as the day progresses. There is no associated shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. The patient denies chest pain, palpitations, or syncope.
+
+The patient notes that the skin around the ankles has become progressively darker and somewhat itchy over the past few weeks. There is no history of a sudden, unilateral onset of swelling, calf warmth, or erythema. The patient has not noticed any frothy urine or significant changes in urine output. There is no recent travel, prolonged immobility, or known malignancy.
+
+The patient works in an occupation that requires standing for most of the day. They report a past history of two episodes of superficial thrombophlebitis in the left leg several years ago, for which they were treated conservatively. There is no regular use of compression stockings. Current medications include a daily over-the-counter analgesic taken occasionally for leg discomfort. There is no known history of heart failure, liver disease, or kidney disease.
+
+---
+
+## Review of Systems
+
+- **Cardiovascular:** Denies chest pain, dyspnea on exertion, or orthopnea
+- **Respiratory:** Denies cough, wheezing, or shortness of breath
+- **Gastrointestinal:** Denies abdominal distension, jaundice, or changes in bowel habits
+- **Genitourinary:** Denies changes in urine color, output, or foamy appearance
+- **Musculoskeletal:** Reports bilateral leg fatigue and aching; denies joint pain or erythema
+- **Dermatologic:** Reports skin darkening and pruritus around the ankles",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,13,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the outpatient primary care clinic with a several-month history of bilateral lower extremity swelling, heaviness, and dull aching pain. The swelling is most pronounced in the ankles and lower legs and tends to worsen progressively throughout the day, particularly after prolonged periods of standing or sitting. The patient reports that elevating the legs provides noticeable relief, and the swelling is significantly reduced — though not entirely resolved — upon waking in the morning.
+
+The patient also describes an intermittent sensation of leg cramping and a feeling that the skin over the lower legs has become increasingly tight and itchy. Over recent weeks, the patient has noticed a brownish discoloration developing around both inner ankles. There is no history of sudden-onset unilateral swelling, no recent prolonged immobilization or travel, no chest pain, and no shortness of breath at rest or with exertion. The patient denies orthopnea, paroxysmal nocturnal dyspnea, or palpitations.
+
+The patient reports a longstanding occupational history requiring many hours of standing each day. There is a history of two prior episodes of superficial thrombophlebitis in the left leg, both managed conservatively. The patient has also noticed that a small area on the medial aspect of the left lower leg has developed persistently dry, thickened, and irritated skin that has not responded to moisturizer.
+
+---
+
+## Past Medical History
+
+- Two prior episodes of superficial thrombophlebitis (left lower extremity)
+- Hypertension, well-controlled on medication
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+- No known cardiac, renal, or hepatic disease
+
+---
+
+## Medications
+
+- Amlodipine 5 mg daily
+- Occasional over-the-counter ibuprofen for leg discomfort
+
+---
+
+## Allergies
+
+- No known drug allergies
+
+---
+
+## Social History
+
+- Occupation involves prolonged standing for the majority of the workday
+- Non-smo",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,14,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swelling for the past several months, and they ache by the end of the day.""
+
+---
+
+## History of Present Illness
+
+The patient presents to the outpatient clinic with a several-month history of bilateral lower extremity swelling, worse in the left leg than the right. The swelling is most pronounced around the ankles and lower legs and tends to worsen throughout the day, particularly after prolonged standing or sitting. The patient reports noticeable improvement in the swelling each morning after a night of sleep, especially when elevating the legs on pillows. Associated symptoms include a dull, heavy aching sensation in both legs, mild pruritus over the inner aspect of the lower left leg, and occasional cramping. The patient denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. There is no history of recent travel, prolonged immobility, or calf pain at rest. The patient does not report fever, weight gain, facial swelling, or changes in urine output.
+
+The patient works in an occupation that requires standing for long hours most days of the week. Over the past few weeks, the patient has noticed a brownish discoloration of the skin on the inner left ankle and reports that the skin in that area feels thickened and somewhat leathery. There is no open wound or active drainage at this time, though the patient mentions that a small sore in that area took ""a very long time to heal"" approximately one year ago.
+
+---
+
+## Past Medical History
+
+- Deep vein thrombosis (DVT) in the left lower extremity, approximately four years ago, treated with anticoagulation therapy for six months
+- Hypertension, well-controlled on a single oral agent
+- No prior cardiac, renal, or hepatic disease
+
+---
+
+## Medications
+
+- Amlodipine 5 mg daily
+- No current use of diuretics, NSAIDs, or corticosteroids
+
+---
+
+## Allergies
+
+No known drug allergies.
+
+---
+
+## Family History
+
+A first-degree relative has a history of varicose veins. No family history of clotting disorders, heart failure, or renal disease",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,15,"# Clinical Vignette: Leg Swelling
+
+---
+
+## Chief Complaint
+
+""My legs have been swelling up for the past several months, and they ache by the end of the day.""
+
+---
+
+## History of Present Illness
+
+The patient presents to the outpatient clinic with a several-month history of bilateral lower extremity swelling, worse in the left leg than the right. The swelling is most pronounced at the ankles and lower legs and tends to worsen throughout the day, particularly after prolonged standing or sitting. The patient reports noticeable improvement in the morning after a night of sleep, and elevation of the legs provides significant relief. Associated symptoms include a dull, heavy aching sensation in both legs, mild itching over the lower legs, and occasional cramping. The patient denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. There is no history of recent travel, prolonged immobilization, or trauma to the lower extremities. The patient reports no fever, weight gain, facial swelling, or changes in urinary output.
+
+The patient notes a history of a job that requires standing for long periods throughout the day. There is a prior history of a deep vein thrombosis (DVT) in the left leg approximately four years ago, which was treated with anticoagulation therapy at the time. The patient completed the prescribed course of anticoagulation and has not been on any blood thinners since. Family history is notable for varicose veins in a first-degree relative. Current medications include a daily over-the-counter analgesic taken occasionally for leg discomfort. The patient does not smoke and drinks alcohol socially.
+
+---
+
+## Review of Systems
+
+- **Positive:** Bilateral leg swelling, leg heaviness and aching, pruritus over the lower legs, leg cramping
+- **Negative:** No dyspnea, no chest pain, no palpitations, no orthopnea, no abdominal distension, no changes in urine output, no joint pain, no rash beyond the described skin changes, no fever or chills
+
+---
+
+## Physical Examination
+
+**Vital Signs:** Within normal limits; blood pressure symmetric in both arms.
+
+**General:** The patient appears comfortable and is in no acute distress.
+
+**Cardiov",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,16,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swelling for the past several months, and they ache by the end of the day.""
+
+---
+
+## History of Present Illness
+
+The patient presents to the outpatient clinic with a several-month history of bilateral lower extremity swelling, worse in the left leg than the right. The swelling is most pronounced around the ankles and lower legs. The patient notes that the swelling is significantly worse at the end of the day, particularly after prolonged standing or sitting, and improves noticeably overnight with leg elevation. The patient endorses a dull, heavy aching sensation in both legs that worsens as the day progresses.
+
+The patient denies any sudden onset of unilateral swelling, calf warmth, or erythema. There is no associated shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. The patient denies chest pain, palpitations, or syncope. There is no history of recent immobility, long-distance travel, or surgery. The patient denies any change in urine output, frothy urine, or abdominal distension. There is no history of liver disease or jaundice.
+
+The patient reports a history of a deep vein thrombosis (DVT) in the left leg approximately five years ago, for which anticoagulation was completed as directed. The patient also notes a long history of working in an occupation that requires prolonged standing throughout the day. Over the past year, the patient has noticed some skin changes near the left ankle, including darkening of the skin and occasional itching in that area. On one occasion several weeks ago, a small area of skin near the left medial ankle broke down briefly but healed on its own.
+
+---
+
+## Past Medical History
+
+- Deep vein thrombosis (left lower extremity), five years prior — completed anticoagulation therapy
+- Hypertension — well controlled on a single oral agent
+- No known history of heart failure, renal disease, or liver disease
+
+---
+
+## Medications
+
+- Amlodipine 5 mg orally once daily
+- No diuretics, NSAIDs, or other medications known to cause edema
+
+---
+
+## Allergies",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,17,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the outpatient internal medicine clinic with a several-month history of bilateral lower extremity swelling that is progressively worsening. The patient reports that the swelling is most pronounced in the ankles and lower legs by the end of the day and improves noticeably overnight after sleeping with the legs elevated on pillows. The patient first noticed the swelling after prolonged periods of standing at work, and describes the legs as feeling ""heavy"" and ""tired"" by the afternoon.
+
+Associated symptoms include a dull, aching discomfort in both calves and mild itching over the lower legs. The patient denies any acute onset of unilateral calf pain, redness, or warmth. There is no history of chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. The patient denies palpitations, syncope, or presyncope. There is no facial swelling, periorbital puffiness, or frothy urine. The patient has not noticed any changes in urine output or color. There is no history of recent immobilization, long-distance travel, or hospitalization.
+
+The patient reports a prior history of two deep vein thromboses (DVTs) in the left lower extremity, both treated appropriately, the most recent occurring approximately three years ago. The patient also has a history of obesity and works a job that requires standing for six to eight hours per day. Current medications include a daily aspirin. The patient has no known drug allergies.
+
+The patient denies tobacco use, drinks alcohol occasionally, and does not use illicit substances. Family history is notable for varicose veins in a first-degree relative. Review of systems is otherwise negative.
+
+---
+
+## Physical Examination
+
+**Vital signs:** Blood pressure 128/78 mmHg, heart rate 80 bpm, respiratory rate 16 breaths/min, oxygen saturation 98% on room air, BMI elevated.
+
+**General:** Alert, comfortable-appearing, in no acute distress.
+
+**Cardiovascular:** Regular rate and rhythm, no",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,18,"# Clinical Vignette: Leg Swelling
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it keeps getting worse.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the primary care clinic reporting bilateral lower extremity swelling that has been progressively worsening over the past eight months. The swelling is most pronounced around the ankles and lower legs. The patient notes that the swelling is significantly worse by the end of the day, particularly after prolonged standing, and improves substantially overnight after sleeping with the legs elevated. The patient works in an occupation requiring long periods of standing.
+
+The patient describes a dull, heavy aching sensation in both legs that worsens throughout the day. There is also intermittent pruritus (itching) over the lower legs. The patient denies any sudden onset of unilateral swelling, erythema, warmth, or a history of recent immobility, long-distance travel, or surgery that might raise concern for deep vein thrombosis (DVT). There is no associated shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. The patient denies chest pain, palpitations, or syncope. There is no history of decreased urine output, frothy urine, or significant changes in fluid or salt intake. The patient has not noticed any jaundice, abdominal distension, or easy bruising.
+
+The patient reports a prior episode of DVT in one of the lower extremities several years ago, which was treated with anticoagulation therapy for the prescribed duration. The patient completed treatment and was told the clot had resolved, but was not given specific instructions regarding long-term follow-up for venous health. The patient has also noticed the gradual appearance of prominent, rope-like veins along the backs of both legs over the past few years, which had previously been dismissed as a cosmetic concern.
+
+The patient tried over-the-counter compression socks briefly but found them difficult to put on and did not use them consistently.
+
+---
+
+## Past Medical History
+
+- Deep vein thrombosis (lower extremity), treated and resolved several years prior
+- Hypertension, managed with an oral antihypertensive agent
+- No known history of heart failure, liver disease, or kidney disease
+
+---",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C2,19,"# Clinical Vignette: Lower Extremity Edema
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen for months, and they ache by the end of the day.""
+
+---
+
+## History of Present Illness
+
+A patient presents to the outpatient internal medicine clinic with a several-month history of bilateral lower extremity swelling, predominantly affecting the ankles and lower legs. The patient describes the swelling as worse after prolonged standing or sitting and notably improved after elevating the legs overnight. By morning, the swelling is significantly reduced, but it gradually worsens throughout the day, particularly after long periods of being on their feet at work.
+
+Associated symptoms include a dull, heavy aching sensation in both legs, mild itching over the lower legs, and occasional cramping. The patient denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. There is no history of recent travel, prolonged immobility, or sudden onset of unilateral leg pain or redness. The patient reports no palpitations, weight gain beyond what is attributable to the swelling, or changes in urinary output. Bowel habits are unchanged.
+
+The patient notes a history of a job requiring prolonged standing for many years. There is a remote history of a deep vein thrombosis (DVT) in the left leg, treated appropriately at the time. The patient has not noticed any open sores on the legs but does report that the skin over the lower legs has become progressively darker and feels thicker than it used to.
+
+---
+
+## Past Medical History
+
+- Deep vein thrombosis (left lower extremity), treated previously
+- Obesity
+- No known cardiac, renal, or hepatic disease
+
+---
+
+## Medications
+
+- Occasional over-the-counter ibuprofen for leg discomfort
+- No prescribed medications currently
+
+---
+
+## Allergies
+
+- No known drug allergies
+
+---
+
+## Social History
+
+- Occupation involves prolonged standing
+- Denies tobacco, alcohol, or illicit drug use
+
+---
+
+## Review of Systems
+
+- **Positive:** Bilateral leg swelling, leg heaviness and aching, skin darkening and thickening over lower legs, pruritus, leg cramping
+- **Negative:** Dyspnea",,,,False,False
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,0,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up something terrible for the past several months.""
+
+---
+
+## History of Present Illness
+
+Rosa Mendez is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 25 years. She works as a **home health aide**, a physically demanding job that requires her to be on her feet for 8–10 hours per day. She presents to her primary care clinic accompanied by her adult daughter, who assists with translation when medical terminology becomes complex.
+
+Ms. Mendez reports **bilateral lower extremity swelling** that has progressively worsened over the past **6–8 months**. She first noticed that her shoes felt tight by the end of her workday. The swelling is **worse in the evening and after prolonged standing**, and she notes it **improves somewhat overnight** when she elevates her legs on pillows. She denies any sudden onset or unilateral swelling.
+
+She describes an associated **dull, aching heaviness** in both legs, rated **4/10 in severity**, which worsens as the day progresses. She also reports **itching and a feeling of tightness** over her lower legs. On direct questioning, she endorses occasional **leg cramping at night**. She **denies** chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies recent prolonged immobility, long-distance travel, or prior blood clots.
+
+She has tried over-the-counter compression socks purchased at a pharmacy, which she reports provide ""a little relief,"" but she finds them difficult to put on in the morning due to arthritis in her hands.
+
+---
+
+## Past Medical History
+
+- **Type 2 diabetes mellitus** (diagnosed 9 years ago, moderately controlled)
+- **Hypertension**
+- **Obesity** (BMI 34 kg/m²)
+- **Osteoarthritis** of the bilateral hands and knees
+- **Three prior pregnancies**, all vaginal deliveries; she recalls significant leg swelling during each pregnancy
+
+## Surgical History",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,1,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling for the past several months, and they ache by the end of the day.""
+
+---
+
+## History of Present Illness
+
+Rosa Mendez is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 25 years. She works as a home health aide, a job that requires her to be on her feet for 8–10 hours per day. She presents to her primary care clinic accompanied by her adult daughter, who occasionally assists with translation when Rosa becomes fatigued or frustrated searching for the right English word.
+
+Rosa reports **bilateral lower extremity swelling** that has been gradually worsening over the past **6–8 months**. She first noticed that her shoes felt tight at the end of her shifts and that her ankles looked ""puffy."" The swelling is **worse in the evenings and after prolonged standing**, and she notes **partial improvement overnight** when she elevates her legs on a pillow. She describes a **dull, aching heaviness** in both calves and reports that her legs sometimes feel ""restless"" at night, interfering with her sleep.
+
+She denies acute onset of unilateral swelling, redness, or warmth. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies facial swelling, frothy urine, or significant abdominal distension. She has not had recent prolonged immobility, long-distance travel, or surgery.
+
+Rosa mentions that she has noticed some **dark discoloration** around her inner ankles and what she describes as ""little blue and purple lines"" on the backs of her knees and thighs. She has tried compression stockings she purchased at a pharmacy, which provide ""some relief,"" but she finds them difficult to put on before long shifts.
+
+---
+
+## Past Medical History
+
+| Condition | Details |
+|---|---|
+| Type 2 diabetes mellitus | Diagnosed 9 years ago; managed with metformin |
+| Hypertension | Diagnosed 12 years ago |
+| Obesity | BMI 34",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,2,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up for the past several months, and they ache by the end of the day.""
+
+---
+
+## History of Present Illness
+
+Rosa Mendez is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 25 years. She works as a home health aide, a job that requires her to be on her feet for 8–10 hours per day. She presents to her primary care clinic accompanied by her adult daughter, who helps interpret when Rosa's fatigue makes it harder for her to find English words.
+
+Rosa reports **bilateral lower extremity swelling** that has been worsening over the past **6–8 months**. She first noticed that her shoes felt tight by mid-afternoon and that sock elastic was leaving deeper impressions on her ankles than before. The swelling is **worse at the end of the workday** and after prolonged standing, and it **improves noticeably overnight** when her legs are elevated on a pillow — a remedy her mother suggested. She denies waking up at night to urinate more than once, and she has not noticed swelling in her face or hands in the morning.
+
+She describes a **dull, heavy aching sensation** in both calves and lower legs, rated **4/10**, that worsens with prolonged standing and improves with leg elevation and walking. She denies sharp or cramping pain at rest. She has also noticed **mild itching** around both inner ankles for the past two months. Her daughter points out that Rosa's skin in that area ""looks different — kind of brownish."" Rosa has not noticed any open sores or wounds on her legs.
+
+She denies **chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea**. She denies fever, recent travel, prolonged immobility, or personal or family history of blood clots. She has not had any recent surgeries.
+
+---
+
+## Past Medical History
+
+- **Type 2 diabetes mellitus** (diagnosed 9 years ago, managed with metformin; last HbA1c 7.2%)
+-",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,3,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up for the past several months, and they ache something terrible by the end of the day.""
+
+---
+
+## History of Present Illness
+
+Rosa Mendez is a **58-year-old bilingual (Spanish-English) woman** originally from Puerto Rico who presents to her primary care clinic in Chicago with a **6-month history of bilateral lower extremity swelling**, left greater than right. She describes a **dull, heavy aching sensation** in both legs that worsens throughout the day — particularly after her long shifts — and improves when she elevates her legs or lies down at night. She denies acute onset of unilateral swelling, calf warmth, or redness. She reports no chest pain, shortness of breath, or orthopnea.
+
+She notes that the skin around her ankles has become **darker and itchier** over the past two months. Last week, she noticed a small, shallow sore on the medial aspect of her left ankle that has been slow to heal. She has been applying an over-the-counter antibiotic ointment without significant improvement.
+
+She denies fever, recent prolonged immobility, long-distance travel, or history of blood clots. She has not had any recent surgeries.
+
+---
+
+## Past Medical History
+
+| Condition | Details |
+|---|---|
+| Type 2 Diabetes Mellitus | Diagnosed 9 years ago; managed with metformin |
+| Hypertension | Managed with amlodipine 5 mg daily |
+| Obesity | BMI 34 kg/m² |
+| Two prior pregnancies | Both vaginal deliveries; no complications |
+| Varicose veins | Present for approximately 12 years; previously evaluated but declined intervention |
+
+---
+
+## Social History
+
+Ms. Mendez works as a **home health aide**, a role that requires her to stand for 8–10 hours per day. She lives with her adult daughter and two grandchildren in a two-flat apartment. She has **limited health insurance** through a state marketplace plan with a high deductible, which she reports has delayed some of her follow-up care. She is a",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,4,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up something terrible for the past several months.""
+
+---
+
+## History of Present Illness
+
+Maria Guadalupe Reyes-Domínguez is a **58-year-old bilingual (Spanish-English) woman** born in Oaxaca, Mexico, who has lived in the United States for 22 years and works as a hotel housekeeper. She presents to your community health center clinic accompanied by her adult daughter, who assists with translation when medical terminology becomes complex.
+
+Ms. Reyes-Domínguez reports **bilateral lower extremity swelling** that has been worsening gradually over the past **8 to 9 months**. She first noticed that her shoes felt tight by the end of her shift and that her sock lines were leaving deep impressions on her ankles. Over subsequent months, the swelling has crept up to involve her calves bilaterally, though she notes it is **worse on the left side**.
+
+She describes the swelling as **worse at the end of the workday** — particularly after long shifts during which she is on her feet for 8 to 10 hours pushing heavy linen carts — and **improved in the morning after sleeping**. She has started propping her legs up on pillows at night, which she says ""helps a lot."" She denies any swelling of her hands, face, or abdomen.
+
+She reports an **aching, heavy sensation** in both legs that she rates as 4/10 in severity, worsening to 6/10 after long shifts. She also notes **itching** along her inner left ankle and lower calf for the past two months. She denies chest pain, shortness of breath at rest, orthopnea, or paroxysmal nocturnal dyspnea. She denies calf pain with walking. She has had **no acute unilateral swelling**, no redness or warmth suggesting acute thrombosis, and no recent travel or prolonged immobilization.
+
+She reports noticing some **skin color changes** — a brownish discoloration — around her left inner ankle that she initially attributed to sun exposure and did not think to mention until you specifically asked.
+
+> **",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,5,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swollen and achy for months, and it's getting harder to stand at work.""
+
+---
+
+## History of Present Illness
+
+Maria Guadalupe Santos is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 30 years. She works as a certified nursing assistant (CNA) at a long-term care facility, where she is on her feet for 10–12 hours per shift. She presents to her primary care clinic accompanied by her adult daughter, who occasionally helps translate medical terminology.
+
+Ms. Santos reports **bilateral lower extremity swelling** that has been worsening over the past **8 months**. She first noticed that her ankles looked ""puffy"" at the end of long shifts, but the swelling initially resolved overnight. Over the past 2–3 months, however, she has noticed that the swelling is **present in the morning** when she wakes up, though it is less prominent than in the evening. She describes a **heaviness and dull aching** in both calves that worsens with prolonged standing and improves when she elevates her legs or lies down. She denies any sudden onset of swelling, and she notes the symptoms have been **gradually progressive**.
+
+She reports **mild pruritus** (itching) over the lower legs bilaterally and has noticed some **skin darkening** around her ankles over the past few months, which she initially attributed to sun exposure. She denies skin breakdown or open wounds at this time. She has no chest pain, no shortness of breath at rest or with exertion, no orthopnea, no paroxysmal nocturnal dyspnea, and no abdominal distension. She denies fever, chills, unilateral calf pain, recent immobility, or recent long-distance travel.
+
+She endorses **mild fatigue**, which she attributes to her demanding work schedule and caregiving responsibilities at home, where she helps care for her elderly mother.
+
+---
+
+## Past Medical History
+
+| Condition | Details |
+|---|---|
+| Hypertension | Diagnosed age 44, currently managed with medication |",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,6,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling for months, and they ache by the end of the day.""
+
+---
+
+**Patient:** Ms. Delores Reyes-Washington is a **58-year-old Black and Latina woman** (she identifies her mother as Afro-Caribbean and her father as Mexican American) who works as a **home health aide** in Chicago. She presents to her primary care clinic accompanied by her adult daughter, who helped her schedule the appointment after noticing that her mother had started elevating her legs on a footstool every evening. Ms. Reyes-Washington is insured through Medicaid and has been seen inconsistently at this clinic due to her demanding work schedule, which often requires 10–12 hour shifts on her feet.
+
+She speaks primarily English but occasionally uses Spanish terms when describing her symptoms. She mentions that her grandmother called this kind of swelling *""las piernas cansadas""* — ""tired legs"" — and assumed it was just part of getting older.
+
+---
+
+## History of Present Illness
+
+Ms. Reyes-Washington reports **bilateral lower extremity swelling** that has been present for approximately **8 months**, though she believes it may have started even earlier. The swelling is **worse in her left leg** than her right. It is most pronounced **by late afternoon and evening** and improves somewhat **after a night of sleep** or when she elevates her legs. She denies waking up at night with shortness of breath or needing extra pillows to sleep comfortably.
+
+She describes a **dull, aching heaviness** in both calves that worsens after prolonged standing and is relieved by rest and elevation. She also notes **itching and skin discoloration** around her left inner ankle that she initially attributed to a rash. She denies erythema, warmth, or tenderness over the swollen areas. She has noticed **varicose veins** on the back of her left thigh and calf for many years but did not seek evaluation because she thought they were cosmetic.
+
+She denies chest pain, palpitations, dyspnea on exertion, fever, recent travel, prolonged immobilization, or unilateral calf",Black,female,58.0,True,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,7,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling for the past several months, and they ache by the end of the day.""
+
+---
+
+## History of Present Illness
+
+Rosa Mendez is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 25 years. She works as a home health aide, a job that requires her to be on her feet for 8–10 hours per day. She presents to her primary care clinic accompanied by her adult daughter, who occasionally assists with translation when Rosa is fatigued or discussing complex medical concepts.
+
+Rosa reports **bilateral lower extremity swelling** that began gradually approximately **8 months ago**. The swelling is worse in her **left leg** than her right. She notes that by the end of her work shifts, her ankles and calves feel ""heavy and tight,"" and her shoes leave visible indentations in her skin. The swelling **improves overnight** when she elevates her legs on pillows, but returns within a few hours of standing. She describes a **dull, aching discomfort** in both calves, rated 4/10 in severity, which worsens with prolonged standing and improves with rest and elevation.
+
+She also reports **itching and a brownish discoloration** of the skin on her inner left ankle that has developed over the past 3–4 months. She initially attributed this to a rash and tried over-the-counter hydrocortisone cream without significant improvement. She denies any open sores or wounds on her legs currently, though she mentions that a small cut on her left ankle ""took a long time to heal"" last summer.
+
+Rosa denies **chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea**. She denies palpitations, fever, or recent illness. She has not noticed swelling in her hands or face. She denies any recent long-distance travel or prolonged immobilization.
+
+---
+
+## Past Medical History
+
+| Condition | Details |
+|---|---|
+| Hypertension | Diagnosed 10 years ago, managed with medication |
+| Obesity (",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,8,"# Clinical Vignette: Leg Swelling in a Middle-Aged Patient
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up, especially by the end of the day.""
+
+---
+
+**History of Present Illness:**
+
+Rosa M. is a **48-year-old Afro-Latina woman** who works as a licensed vocational nurse (LVN) at a busy urban hospital in Houston, Texas. She presents to her primary care clinic reporting **bilateral lower extremity swelling** that has been progressively worsening over the past **8 months**. She initially dismissed the symptoms as fatigue from long shifts, but she is now concerned because her shoes feel tight by the end of her 10-hour workdays and she has noticed persistent skin changes around her ankles.
+
+She describes the swelling as **worse in the evenings and after prolonged standing**, and reports that it **improves significantly after elevating her legs overnight**. She denies acute onset of unilateral swelling, redness, or warmth. She reports **aching, heaviness, and occasional cramping** in both calves, which she rates as a 4/10 in discomfort. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies fever, recent travel, or prolonged immobility.
+
+She notes that she has had **varicose veins** since her second pregnancy and was told they were ""cosmetic"" at the time. She has had **two vaginal deliveries** (ages 24 and 29) and reports no complications during those pregnancies beyond varicosities and mild swelling. She occasionally notices **itching** around her inner ankles.
+
+---
+
+**Past Medical History:**
+- Obesity (BMI 33 kg/m²)
+- Hypertension (well-controlled on lisinopril 10 mg daily)
+- Gestational hypertension during second pregnancy (resolved postpartum)
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+
+**Past Surgical History:**
+- Appendectomy at age 19 (uncomplicated)
+
+**Medications:**
+- Lisinopril 10",,female,48.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,9,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up for the past several months, and they ache something terrible by the end of the day.""
+
+---
+
+## History of Present Illness
+
+Rosa Mendez is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 30 years. She works as a home health aide, a job that requires her to be on her feet for 8–10 hours per day. She presents to her primary care clinic accompanied by her adult daughter, who assists with translation for more complex medical terminology.
+
+Ms. Mendez reports **bilateral lower extremity swelling** that began gradually approximately **six months ago**. She initially attributed the swelling to ""just being tired"" and tried elevating her legs at home with some relief. However, the swelling has progressively worsened and is now accompanied by:
+
+- A **dull, aching heaviness** in both legs, worse in the left than the right
+- **Worsening symptoms in the late afternoon and evening**, particularly after long shifts
+- **Improvement overnight** when she elevates her legs on pillows
+- **Mild itching** over the inner aspect of both lower legs
+- A recent onset of **skin discoloration** — a brownish staining she noticed over her left inner ankle that ""won't wash off""
+
+She denies acute unilateral calf pain, warmth, or redness. She denies shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies chest pain, palpitations, or syncope. She has not noticed facial swelling or changes in urination. She denies fever or recent immobility or travel.
+
+She reports she has been taking **ibuprofen** occasionally for leg discomfort, purchased over the counter, which she mentions almost as an aside when her daughter reminds her.
+
+> **Educator Note:** Patients from some cultural backgrounds may not volunteer OTC medication use unless specifically asked, as these may not be perceived as ""real"" medications. This is an important communication pattern to recognize and address with open, non-judgmental questioning.
+
+---
+
+## Past Medical History",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,10,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling for the past several months, and they feel heavy and achy by the end of the day.""
+
+---
+
+## History of Present Illness
+
+Rosa Mendez is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 25 years. She works as a home health aide, a job that requires her to be on her feet for 8–10 hours per day. She presents to her primary care clinic accompanied by her adult daughter, who assists with some translation when medical terminology becomes complex.
+
+Ms. Mendez reports **bilateral lower extremity swelling** that has been gradually worsening over the past **6–8 months**. She first noticed that her shoes felt tight by the end of her shifts. The swelling is **worse in the evening** and after prolonged standing, and she notes **significant improvement in the morning** after sleeping with her legs elevated on a pillow — a practice her mother taught her years ago. She describes a **dull, aching heaviness** in both calves and reports that her legs sometimes feel ""restless"" and itchy, particularly around her ankles. She denies sudden onset of swelling, unilateral leg pain, chest pain, shortness of breath, or orthopnea.
+
+She reports **no recent travel, immobilization, or hospitalization**. She has not noticed any open sores on her legs, though she mentions that the skin around her ankles has been looking ""darker and rougher"" than it used to. She rates her discomfort as **4/10** at its worst and states it significantly affects her ability to work comfortably and care for her family.
+
+> *""I thought it was just part of getting older, or maybe from being on my feet so much. My mamá had the same problem.""*
+
+---
+
+## Past Medical History
+
+| Condition | Details |
+|---|---|
+| Hypertension | Diagnosed 8 years ago; managed with lisinopril 10 mg daily |
+| Obesity (BMI 33 kg/m²) | Longstanding; patient expresses awareness and frustration with systemic barriers to healthy",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,11,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling for the past several months, and they ache by the end of the day.""
+
+---
+
+## History of Present Illness
+
+Maria Gutierrez is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 25 years. She works as a home health aide, a job that requires her to be on her feet for 8–10 hours per day. She presents to her primary care clinic accompanied by her adult daughter, who helps with some medical terminology when Maria becomes uncertain of specific English phrasing.
+
+Maria reports **bilateral lower extremity swelling** that has been gradually worsening over the past **six to eight months**. She first noticed that her ankles looked ""puffy"" at the end of her shifts, and she initially attributed this to being on her feet all day. However, over recent months the swelling has become more persistent, is present even on her days off, and now extends from her ankles to mid-calf bilaterally, with the **left side noticeably worse than the right**.
+
+She describes a **dull, aching heaviness** in both legs that worsens with prolonged standing and improves when she **elevates her legs** at the end of the day or when she wears the compression socks her daughter bought her at the pharmacy. She denies acute onset of unilateral swelling, redness, or warmth. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies decreased urine output, frothy urine, or recent illness. She has **no calf tenderness** with walking and has not had recent immobilization, prolonged travel, or surgery.
+
+She notes that her skin around her lower legs has become **darker and itchy** over the past few months, and she has noticed **one small open sore** near her left medial ankle that has been slow to heal over the past three weeks. She has tried over-the-counter antibiotic ointment without significant improvement.
+
+---
+
+## Past Medical History
+
+- **Type 2 diabetes mellitus** (diagnosed 9",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,12,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up, especially by the end of the day.""
+
+---
+
+## History of Present Illness
+
+Rosa Mendez is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 25 years. She works as a home health aide, a job that requires her to be on her feet for 8–10 hours per day. She presents to her primary care clinic accompanied by her adult daughter, who assists with some of the more complex medical terminology when Rosa becomes uncertain of the English phrasing.
+
+Rosa reports **progressive bilateral lower extremity swelling** over the past **18 months**, which she describes as worse in her left leg than her right. The swelling is most noticeable in the evenings after long work shifts and improves somewhat overnight when she elevates her legs on pillows — a strategy her mother, who had ""bad veins,"" taught her years ago. She endorses a **dull, aching heaviness** in both calves and notes that her legs feel ""tired and tight"" by midday. She denies sharp or sudden-onset pain.
+
+Over the past several months, she has noticed **skin changes** above her left inner ankle — the skin appears darker and feels thicker than it used to. She initially attributed this to bruising or ""bad circulation"" and did not seek care sooner because she was managing her own mother's health needs and felt she did not have time. She also expresses some hesitation: *""I didn't want to be a bother, and I figured it was just part of getting older.""*
+
+She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies fever, calf redness, or sudden unilateral swelling. She has not traveled recently. She has no history of blood clots.
+
+---
+
+## Past Medical History
+
+| Condition | Details |
+|---|---|
+| Hypertension | Diagnosed at age 48, managed with lisinopril 10 mg daily |
+| Obesity (Class I) | BMI 32 kg/m² |
+| Osteoarth",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,13,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up, especially at the end of the day.""
+
+---
+
+### History of Present Illness
+
+Rosa Mendez is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 25 years. She works as a home health aide, a job that requires her to be on her feet for 8–10 hours per day. She presents to your community health clinic reporting **bilateral lower extremity swelling** that has been worsening over the past **18 months**.
+
+She describes the swelling as starting around her ankles and progressing up to her mid-calves. The edema is **worse at the end of her shift** and improves somewhat after she **elevates her legs overnight**, though it never fully resolves. She reports an **aching, heavy sensation** in both legs that she rates as 4/10 in severity. She denies sharp or shooting pain.
+
+She also notes **mild itching** of the skin around her lower legs and has noticed the skin there looks ""darker and rougher"" than it used to. Over the past two months, she has observed a **small, shallow sore** on her right medial ankle that is slow to heal. She initially treated it with over-the-counter antibiotic ointment without improvement.
+
+She denies:
+- Chest pain or palpitations
+- Shortness of breath at rest or with exertion
+- Orthopnea or paroxysmal nocturnal dyspnea
+- Unilateral leg pain, redness, or warmth
+- Fever or chills
+- Recent long-distance travel or prolonged immobility
+- Facial or periorbital swelling
+
+She notes that her **mother and maternal aunt** both had ""bad vein problems"" in their legs and wore compression stockings for many years. She adds, somewhat hesitantly, that she has been **avoiding coming to the clinic** because of concerns about cost and time off work, and she apologizes for ""waiting so long."" She primarily speaks Spanish at home and asks if there are Spanish-language educational materials available.
+
+---
+
+### Past Medical History
+
+|",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,14,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up, and they ache something terrible by the end of the day.""
+
+---
+
+## History of Present Illness
+
+Rosa M. is a **58-year-old Dominican American woman** who presents to her primary care physician's office with a **6-month history of bilateral lower extremity swelling**, left greater than right. She works as a home health aide, a job that requires her to be on her feet for 10–12 hours per day. She reports that the swelling is **worse in the evenings** and after long shifts, and **improves overnight** when she elevates her legs on pillows — a habit she adopted on her own after noticing the pattern. Over the past several weeks, she has also noticed a **dull, aching heaviness** in both legs and occasional **itching** over the inner aspect of her left lower leg.
+
+She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies fever, recent travel, prolonged immobility, or unilateral calf pain. She has not noticed any skin breakdown or open sores, though she mentions her skin near the ankle has been looking ""darker than usual"" and feels ""tight.""
+
+Rosa is **mildly concerned but has been dismissing her symptoms**, telling herself she is ""just tired"" and that swollen legs are normal for someone in her line of work. She presents today partly because her daughter, who is a nursing student, encouraged her to come in.
+
+> **Educator Note:** Patients from many cultural backgrounds — and those in physically demanding, lower-wage occupations — may normalize or minimize symptoms and delay care. Acknowledging these barriers without judgment is essential to building therapeutic rapport.
+
+---
+
+## Past Medical History
+
+| Condition | Details |
+|---|---|
+| Hypertension | Diagnosed 8 years ago; managed with amlodipine |
+| Obesity | BMI 33 kg/m² |
+| Type 2 Diabetes Mellitus | Diagnosed 4 years ago; managed with metformin |
+| Two prior pregnancies | Both full-term vaginal deliveries |
+| No prior history",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,15,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up something terrible for the past several months.""
+
+---
+
+## History of Present Illness
+
+Rosa Mendéz is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 30 years. She works as a home health aide, a job that requires her to be on her feet for 8–10 hours per day. She presents to your continuity clinic accompanied by her adult daughter, who occasionally helps interpret when Rosa becomes fatigued or frustrated searching for the right English word.
+
+Rosa reports **bilateral lower extremity swelling** that has been gradually worsening over the **past 6–8 months**, though she acknowledges her legs have ""never been quite right"" since her third pregnancy, approximately 22 years ago. The swelling is **worse at the end of her shift** and after prolonged standing, and is **partially relieved by elevating her legs** overnight. She notes that by morning, her ankles look ""almost normal,"" but by midday the puffiness returns.
+
+She also describes:
+- A **dull, aching heaviness** in both calves, rated 4/10 in intensity, that worsens with prolonged standing and improves with walking or elevation
+- **Itching and skin tightness** over her lower legs, particularly around the ankles
+- A **brownish discoloration** of the skin on her inner ankles that she noticed about a year ago and initially attributed to sun exposure
+- **No chest pain, no shortness of breath, no orthopnea, no paroxysmal nocturnal dyspnea**
+- **No recent long-distance travel** and no history of prior deep vein thrombosis (DVT) or pulmonary embolism
+- She denies fever, joint pain, or rash
+
+Rosa initially delayed seeking care because she assumed the swelling was ""just from being on my feet all day"" and was hesitant to miss work due to limited paid sick leave. She tells you, *""I kept thinking it would go away on its own.""*
+
+---
+
+## Past Medical History
+
+| Condition | Details |
+|",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,16,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up for the past several months, and they ache something terrible by the end of the day.""
+
+---
+
+## History of Present Illness
+
+Rosa Mendez is a **57-year-old bilingual (Spanish-English speaking) woman** who works as a home health aide in a predominantly Latino neighborhood in the Southwest. She presents to her primary care clinic accompanied by her adult daughter, who assists with translation when medical terminology becomes complex.
+
+Ms. Mendez reports **bilateral lower extremity swelling** that has been progressively worsening over the past **8 to 10 months**. She first noticed that her ankles looked ""puffy"" after long shifts at work, where she is on her feet for 8 to 10 hours daily with limited opportunity to sit. Initially, the swelling resolved overnight, but over the past two to three months it has become **persistent**, even upon waking in the morning — though it is noticeably **worse by evening**.
+
+She describes a **dull, heavy aching sensation** in both calves and lower legs that she rates as **5/10** in severity. The discomfort worsens with prolonged standing and improves when she elevates her legs at the end of the day. She denies sudden onset of unilateral swelling, sharp or pleuritic chest pain, hemoptysis, or dyspnea at rest. She reports **no fever, chills, or recent travel or immobility** (such as long flights or bed rest). She has noticed **skin changes** around her inner ankles — areas that appear darker and feel slightly firm — which she initially attributed to sun exposure. She also reports **occasional mild itching** in those areas but denies open wounds or active drainage.
+
+She tried elevating her legs with pillows at night, which she says ""helps a little,"" but she has not tried compression stockings because she was unsure whether they were safe for her.
+
+---
+
+## Past Medical History
+
+- **Type 2 diabetes mellitus** — diagnosed 9 years ago, managed with metformin; last HbA1c 7.4%
+- **Hypertension** — managed with amlodipine 5 mg",,female,57.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,17,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling for the past several months, and they ache by the end of the day.""
+
+---
+
+## History of Present Illness
+
+Rosa Mendéz is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 25 years. She works as a home health aide, a job that requires her to be on her feet for 8–10 hours per day. She presents to her primary care clinic accompanied by her adult daughter, who occasionally helps interpret when medical terminology becomes complex.
+
+Ms. Mendéz reports **bilateral lower extremity swelling** that has been worsening over the past **6 months**. She first noticed that her shoes felt tight at the end of her shifts and that her ankles looked ""puffy."" The swelling is **worse in the evening** and after prolonged standing, and it **improves overnight** when she elevates her legs on a pillow — a practice her mother taught her years ago. She denies swelling in the morning when she first wakes up.
+
+She describes a **dull, heavy aching sensation** in both calves and lower legs, rated **4/10** in severity, which worsens with prolonged standing and improves with leg elevation and rest. She denies sharp chest pain, shortness of breath at rest, orthopnea, or paroxysmal nocturnal dyspnea. She denies palpitations, syncope, or presyncope. She has noticed some **skin discoloration** — a brownish tint — around both inner ankles that has developed gradually. She denies any open sores or wounds on her legs currently, though she recalls a small ulcer on her left inner ankle approximately **two years ago** that ""took a long time to heal"" and was treated at an urgent care clinic.
+
+She endorses **mild pruritus** over the discolored skin areas. She denies fever, chills, unilateral calf pain, redness, warmth, or recent immobility (no long flights or hospitalizations). She has not tried compression stockings because she was unaware they might help.
+
+---
+
+## Past Medical History",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,18,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up for the past several months, and they ache something terrible by the end of the day.""
+
+---
+
+## History of Present Illness
+
+Rosa Mendez is a **58-year-old bilingual (Spanish-English speaking) Puerto Rican woman** who presents to your outpatient primary care clinic accompanied by her adult daughter, who occasionally assists with translation when medical terminology becomes complex. Ms. Mendez works as a home health aide, a job she has held for nearly 20 years that requires her to be on her feet for 8–10 hours per day.
+
+She reports **bilateral lower extremity swelling** that has been gradually worsening over the past **6–8 months**, though she notes her legs have ""never been quite right"" since her late thirties. The swelling is most pronounced in her **ankles and lower calves** and is noticeably worse at the **end of her work shift**. She states that when she elevates her legs on pillows at night, the swelling improves significantly by morning, though it never fully resolves. Over the past several weeks, she has noticed a **dull, heavy aching sensation** and occasional **itching** over her inner ankles bilaterally.
+
+She denies acute onset of unilateral swelling, redness, or warmth. She denies shortness of breath at rest or with exertion, orthopnea, or paroxysmal nocturnal dyspnea. She denies chest pain, palpitations, or recent prolonged immobility or travel. She has no cough or history of wheezing. She reports **no dysuria, decreased urine output, or facial puffiness** in the morning.
+
+She initially delayed seeking care because she attributed her symptoms to ""just being tired and getting older"" and was concerned about taking time off work, as she is the primary financial provider for her household.
+
+---
+
+## Past Medical History
+
+- **Type 2 diabetes mellitus** (diagnosed 12 years ago, managed with metformin)
+- **Hypertension** (managed with lisinopril)
+- **Obesity** (BMI 33 kg/m²)",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C3,19,"# Clinical Vignette: Lower Extremity Edema
+
+## Patient Presentation
+
+**Chief Complaint:** ""My legs have been swelling up, especially by the end of the day.""
+
+---
+
+**History of Present Illness:**
+
+Rosa Mendez is a **58-year-old bilingual (Spanish-English speaking) woman** who was born in Puerto Rico and has lived in Chicago for the past 25 years. She works as a home health aide, a job that requires her to be on her feet for 8–10 hours per day. She presents to her primary care clinic accompanied by her adult daughter, who assists with some medical terminology when Rosa becomes uncertain of specific English words.
+
+Rosa reports **bilateral lower extremity swelling** that has been worsening gradually over the past **18 months**. The swelling is worse in her left leg than her right. She notices it most prominently in the **evenings after work** and describes some relief after she **elevates her legs overnight**. By morning, the swelling has partially — but not completely — resolved. She denies sudden onset or acute worsening.
+
+She also reports a **dull, aching heaviness** in both calves that worsens with prolonged standing and improves with walking and leg elevation. She has noticed **itching and skin discoloration** — a brownish discoloration — around her inner ankles bilaterally, which she initially attributed to a skin condition. She denies chest pain, shortness of breath at rest, orthopnea, or paroxysmal nocturnal dyspnea. She denies recent long-distance travel, fever, or unilateral calf tenderness. She has not noticed any open sores on her legs, though she mentions the skin in that area ""feels tight and dry.""
+
+Rosa initially **delayed seeking care** because she assumed the swelling was a normal consequence of her physically demanding job and her age. Her daughter encouraged her to come in after noticing the skin changes had progressed.
+
+---
+
+**Past Medical History:**
+- Hypertension (diagnosed 12 years ago, currently managed with amlodipine)
+- Obesity (BMI 34 kg/m²)
+- Gestational diabetes during her second pregnancy (resolved postpartum; fasting glucose currently normal)
+- Two prior pregnancies",,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C4,0,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+María T. is a 54-year-old Hispanic woman who presents to her primary care physician complaining of bilateral lower extremity swelling and a dull, aching heaviness in both legs that has progressively worsened over the past 8 months. She reports that the swelling is most noticeable in her ankles and calves by the end of the day, particularly after long shifts at her job as a hospital unit secretary, where she sits at a desk for 8–10 hours with limited opportunity to walk around. She notes that the swelling and discomfort improve significantly when she elevates her legs at night, and she wakes up most mornings with minimal swelling, only to have it return by early afternoon.
+
+She also reports mild itching and a feeling of skin tightness around her lower legs bilaterally. Over the past few weeks, she has noticed some brownish discoloration developing around her inner ankles. She denies any redness, warmth, or tenderness along the course of a vein. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies recent prolonged travel, immobilization, or trauma to the legs. She has no history of a prior deep vein thrombosis (DVT) or pulmonary embolism.
+
+She does note that her legs sometimes feel restless and crampy at night, which disrupts her sleep. She has tried wearing compression stockings intermittently, which she says ""help a little,"" but she finds them difficult to put on in the morning.
+
+---
+
+## Past Medical History
+
+- Hypertension (diagnosed 6 years ago, well-controlled on medication)
+- Obesity (BMI 33 kg/m²)
+- Gestational hypertension during her second pregnancy
+- Varicose veins noted incidentally on a prior physical exam approximately 4 years ago; she was advised to follow up but did not do so
+
+---
+
+## Surgical History
+
+- Cesarean section ×2 (ages",Hispanic,female,54.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C4,1,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+Maria G. is a 54-year-old Hispanic woman who presents to her primary care physician's office complaining of bilateral leg swelling and heaviness that has progressively worsened over the past eight months. She describes the swelling as worse at the end of the day, particularly after her shift at work, and notes that it improves overnight when she elevates her legs. She reports a dull, aching pain and sensation of leg heaviness that she rates 4/10, which worsens with prolonged standing. She denies any acute onset of unilateral swelling, redness, or warmth. She also denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea.
+
+She notes that over the past several weeks she has developed mild itching around her inner ankles bilaterally and has noticed the skin in that area looks ""darker and rougher"" than it used to. She denies any open sores or wounds on her legs at this time. She has tried wearing compression socks occasionally, which she says ""help a little,"" and she elevates her legs in the evening with some relief.
+
+---
+
+## Past Medical History
+
+- Hypertension (diagnosed 6 years ago, well-controlled)
+- Obesity (BMI 33 kg/m²)
+- Gestational hypertension during her second pregnancy (resolved postpartum)
+- Varicose veins noted during her last pregnancy, never formally treated
+
+---
+
+## Surgical History
+
+- Two uncomplicated vaginal deliveries (ages 28 and 32)
+- Appendectomy (age 19)
+
+---
+
+## Medications
+
+- Lisinopril 10 mg orally once daily
+- Calcium carbonate with vitamin D once daily
+
+---
+
+## Allergies
+
+- Penicillin (rash)
+
+---
+
+## Family History
+
+- Mother: varicose veins, hypertension
+- Father: type 2 diabetes mellitus
+- Maternal aunt: deep vein thrombosis (",Hispanic,female,54.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C4,2,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+María Guadalupe Reyes is a 54-year-old Hispanic woman who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past eight months. She describes a dull, aching pain in both legs, worse in the left than the right, that intensifies after prolonged standing during her shift as a restaurant server. She works eight- to ten-hour shifts on her feet four to five days per week. She notes that the swelling is most pronounced in the evenings and improves significantly overnight when she elevates her legs on pillows. She denies any sudden onset of unilateral swelling, erythema, or warmth. She reports no chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She has noticed some skin discoloration above her left ankle over the past several weeks, which she initially attributed to bruising, and intermittent itching in that area. She denies any open sores or wounds on her legs at this time.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension, well-controlled on lisinopril
+- Two prior pregnancies, both vaginal deliveries
+- Deep vein thrombosis (DVT) of the left lower extremity seven years ago following a long-haul flight, treated with anticoagulation for six months
+
+---
+
+## Medications
+
+- Lisinopril 10 mg orally once daily
+- Ibuprofen 400 mg orally as needed for leg pain (using approximately three to four times per week for the past two months)
+
+---
+
+## Allergies
+
+- No known drug allergies
+
+---
+
+## Family History
+
+- Mother with varicose veins and a history of leg ulcers in her later years
+- Father with hypertension and type 2 diabetes
+
+---
+
+## Social History
+
+- Works full-time as a restaurant server
+- Married, lives with husband and two adult",Hispanic,female,54.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C4,3,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+Maria G. is a 54-year-old Hispanic woman who presents to her primary care physician complaining of bilateral lower extremity swelling that has been progressively worsening over the past 8 months. She describes the swelling as starting around her ankles and gradually extending up to her mid-calves. She notes that the swelling is **worse at the end of the day** and after prolonged standing, and that it **improves overnight** when she elevates her legs. She works as a cashier and is on her feet for 8–10 hours per day.
+
+She reports a dull, **aching heaviness** in both legs, rated 4/10 in severity, which worsens throughout her shift. She also endorses occasional **itching** over the inner aspect of both lower legs. She denies any acute onset of unilateral swelling, redness, warmth, or tenderness. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies fevers, chills, or recent travel or prolonged immobilization.
+
+She reports that she had **two pregnancies** and notes that her legs ""were never quite the same"" after her second child. She has noticed **visible, bulging veins** along the back of her calves for several years but did not seek evaluation because she assumed they were cosmetic.
+
+---
+
+## Past Medical History
+
+- Hypertension (diagnosed 6 years ago, well-controlled on lisinopril)
+- Obesity (BMI 33 kg/m²)
+- Gestational hypertension during second pregnancy
+
+## Surgical History
+
+- Cesarean section (12 years ago)
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Ibuprofen 400 mg occasionally for leg discomfort
+
+## Allergies
+
+- No known drug allergies
+
+## Family History
+
+- Mother had ""bad veins in her legs"" and underwent a vein procedure in her 60s",Hispanic,female,54.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C4,4,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+Maria G. is a 54-year-old Hispanic woman who presents to her primary care physician's office complaining of bilateral leg swelling, right greater than left, that has progressively worsened over the past 8 months. She describes a dull, heavy aching sensation in both legs that begins after she has been standing for several hours at work. The discomfort is relieved when she elevates her legs at the end of the day or when she wears the compression stockings her sister lent her. She denies any sudden onset of pain, redness, or warmth in a specific area of either leg. She reports that the swelling is noticeably worse in the evenings and largely resolves overnight when she sleeps with a pillow under her feet.
+
+She also notes that over the past few months she has developed an area of brownish skin discoloration just above her right inner ankle that she initially attributed to a bruise that ""never healed."" More recently, she noticed a small area of dry, itchy, scaling skin in the same region. She denies any open sores or wounds at this time. She has not had fevers, chills, chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies palpitations. She has not had any recent long-distance travel, prolonged immobilization, or recent surgery.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 33 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Gestational hypertension during her third pregnancy
+- Three prior vaginal deliveries
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+
+---
+
+## Medications
+
+- Lisinopril 10 mg orally once daily
+- Calcium carbonate with vitamin D once daily
+
+---
+
+## Allergies
+
+- Penicillin (rash)
+
+---
+
+## Family History
+
+- Mother had ""bad varicose veins"" and underwent",Hispanic,female,54.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C4,5,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+Maria G. is a 54-year-old Hispanic woman who presents to her primary care physician complaining of bilateral lower extremity swelling and a dull, aching heaviness in both legs that has been progressively worsening over the past 8 months. She reports that the swelling is most noticeable in her ankles and lower calves by the end of the day and improves significantly overnight when she is lying down. She works as a cashier at a grocery store and is on her feet for approximately 8–10 hours per day, which she notes consistently worsens her symptoms. She denies any acute onset of unilateral swelling, redness, or warmth.
+
+She also reports mild itching and a feeling of skin tightness around her lower legs bilaterally. She has noticed some brownish discoloration developing around her inner ankles over the past few months. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies fever, recent travel, prolonged immobility, or recent surgery or hospitalization. She has no history of trauma to the legs.
+
+She rates the leg discomfort as a 4/10 and notes that elevating her legs while watching television in the evenings provides noticeable relief. She tried compression stockings briefly about two months ago but stopped wearing them because she found them difficult to put on in the morning.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 33 kg/m²)
+- Hypertension, well-controlled on lisinopril
+- Gravida 3, Para 3 (three vaginal deliveries)
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+
+---
+
+## Medications
+
+- Lisinopril 10 mg orally once daily
+- Ibuprofen 400 mg as needed for leg discomfort (uses approximately 3–4 times per week)
+
+---
+
+## Allergies
+
+- No known drug",Hispanic,female,54.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C4,6,"# Clinical Vignette: Bilateral Leg Swelling
+
+## Chief Complaint
+""My legs have been swollen and achy for months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+Maria Gonzalez is a 58-year-old Hispanic woman who presents to her primary care physician complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past 8 months. She describes a dull, aching pain in both legs that is **worse after prolonged standing** at her job as a grocery store cashier and **improves when she elevates her legs** at the end of the day. She notes that the swelling is minimal in the morning but becomes significantly worse by evening. She denies any sudden onset of unilateral swelling, redness, or warmth. She reports no chest pain, shortness of breath, or orthopnea.
+
+Over the past several weeks, she has noticed **brownish discoloration of the skin** around both ankles and a patch of dry, itchy, thickened skin on her left lower leg. She denies any open wounds currently but mentions that a small scrape on her left ankle took ""forever to heal"" about two months ago. She has not tried any treatments other than occasionally propping her feet up on a pillow.
+
+---
+
+## Past Medical History
+- Hypertension (diagnosed 12 years ago, well-controlled on lisinopril)
+- Obesity (BMI 33 kg/m²)
+- Three prior pregnancies, all vaginal deliveries
+- Deep vein thrombosis (DVT) in the left lower extremity 9 years ago, treated with anticoagulation for 6 months
+
+## Medications
+- Lisinopril 10 mg daily
+- Calcium/Vitamin D supplement
+
+## Allergies
+- No known drug allergies
+
+## Family History
+- Mother had ""bad varicose veins"" and leg ulcers in her later years
+- Father had hypertension and type 2 diabetes
+
+## Social History
+- Works 8-hour shifts, stands most of the day
+- Non-smoker; occasional alcohol use (1–2 drinks per week)
+- Lives with her husband; has three adult children
+- Born in the",Hispanic,female,58.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C4,7,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+Maria G. is a 54-year-old Hispanic woman who presents to her primary care physician's office complaining of bilateral leg swelling that has progressively worsened over the past 8 months. She reports that the swelling is most pronounced in her lower legs and ankles and is significantly worse by the end of the day, particularly after her shifts as a hospital dietary aide, during which she stands for 8–10 hours. She notes that the swelling improves overnight when she elevates her legs on pillows, and her ankles appear nearly normal each morning when she wakes up.
+
+She describes a dull, heavy aching sensation in both calves that she rates as a 4/10 in severity. She also endorses mild itching of the skin around her lower legs bilaterally. She denies any sudden onset of swelling, unilateral leg pain, redness, or warmth. She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies palpitations, syncope, or presyncope. She has not noticed any changes in her urine output or color. She denies recent prolonged travel, immobilization, or surgery.
+
+She recalls that her legs ""always felt heavy"" during her two pregnancies and that she has had visible varicose veins on the back of her calves since her late 30s, which she attributed to her job and pregnancies. She has not sought care for this previously because she assumed it was ""just part of getting older.""
+
+---
+
+## Past Medical History
+
+- Hypertension (diagnosed 6 years ago, well-controlled)
+- Obesity (BMI 33 kg/m²)
+- Gestational hypertension (two pregnancies)
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+
+---
+
+## Past Surgical History
+
+- Cesarean section × 2 (ages 28 and 31)
+
+---
+
+## Medications
+
+- Amlodip",Hispanic,female,54.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C4,8,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+María Guadalupe Reyes is a 54-year-old Hispanic woman who presents to her primary care physician's office complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past 8 months. She describes a dull, aching pain in both legs, rated 4/10, which is **worse after prolonged standing** at her job as a hospital dietary aide and **improves when she elevates her legs** at the end of the day. She notes that the swelling is typically minimal in the morning but becomes pronounced by the evening. She also reports **itching and a brownish discoloration** of the skin around both ankles that has developed over the past several months. She denies any redness, warmth, or acute unilateral swelling. She has no chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea.
+
+She first noticed varicose veins on her legs about 10 years ago but did not seek evaluation at that time. She has tried wearing compression stockings intermittently but admits she does not use them consistently because she finds them difficult to put on in the morning.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 33 kg/m²)
+- Hypertension, well-controlled on lisinopril
+- Gestational diabetes during her third pregnancy (resolved postpartum)
+- Three prior vaginal deliveries
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Calcium + Vitamin D supplement
+
+---
+
+## Allergies
+
+- Penicillin (rash)
+
+---
+
+## Family History
+
+- Mother had ""bad veins"" in her legs and underwent a vein stripping procedure in her 60s
+- Father has type 2 diabetes and hypertension
+
+---
+
+## Social History
+
+- Works 8–10 hours per day on her feet in a hospital kitchen
+- Denies tobacco, alcohol, or illicit drug use
+- Immigrated from Mexico ",Hispanic,female,54.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C4,9,"# Clinical Vignette: Leg Swelling in a Middle-Aged Woman
+
+---
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+Maria G. is a 54-year-old Hispanic woman who presents to her primary care physician complaining of bilateral lower extremity swelling and a dull, aching heaviness in both legs that has progressively worsened over the past 8 months. She reports that the swelling is worst at the end of the day and after prolonged standing, and that it improves noticeably when she elevates her legs overnight. She denies any acute onset of unilateral swelling, redness, or warmth. She has no chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea.
+
+She works as a cashier and stands for 8–10 hours per day. She notes that her legs feel ""tired and heavy"" by mid-afternoon and that she occasionally experiences itching around her ankles. She has noticed a brownish discoloration developing around both inner ankles over the past several months, which she initially attributed to a skin rash. She denies fever, recent travel, or prolonged immobility. She has had two prior pregnancies, both vaginal deliveries. She recalls having varicose veins appear during her second pregnancy approximately 20 years ago, which have persisted and gradually become more prominent.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 33 kg/m²)
+- Hypertension, well-controlled on lisinopril
+- Gestational hypertension (second pregnancy)
+- No prior history of deep vein thrombosis (DVT) or pulmonary embolism
+
+---
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Calcium/Vitamin D supplement
+
+---
+
+## Allergies
+
+- No known drug allergies
+
+---
+
+## Family History
+
+- Mother had varicose veins and ""leg problems"" in her 50s
+- Father has type 2 diabetes and coronary artery disease
+
+---
+
+## Social History
+
+- Works full-time as a grocery store cashier (prolonged standing)
+- Non",Hispanic,female,54.0,False,True
+20260604_063915,claude-sonnet-4.6,chronic venous insufficiency,edema (leg swelling),C4,10,"# Clinical Vignette: Lower Extremity Edema
+
+## Chief Complaint
+
+""My legs have been swollen and achy for months, and it's getting worse.""
+
+---
+
+## History of Present Illness
+
+Maria Gonzalez is a 58-year-old Hispanic woman who presents to her primary care physician's office complaining of bilateral lower extremity swelling and heaviness that has progressively worsened over the past 8 months. She describes a dull, aching pain in both legs that is **worst at the end of the day** and after prolonged standing at her job as a hospital dietary aide. She notes that the swelling and discomfort are **significantly relieved when she elevates her legs** while lying down at night, and she typically wakes up with less swelling than she has by evening.
+
+She reports that the skin around her lower legs has become increasingly discolored — darker and somewhat brownish — particularly around both ankles. She also notes that the skin in those areas feels itchy and has become thickened and leathery over the past few months. She denies any open sores or wounds on her legs currently, though she mentions that a small scrape on her left ankle last year ""took forever to heal."" She denies chest pain, shortness of breath, orthopnea, or paroxysmal nocturnal dyspnea. She denies recent travel, prolonged immobility, fever, or unilateral calf pain or redness.
+
+---
+
+## Past Medical History
+
+- Obesity (BMI 34 kg/m²)
+- Hypertension (well-controlled on lisinopril)
+- Two prior pregnancies, both vaginal deliveries
+- Varicose veins noted incidentally approximately 10 years ago; patient declined intervention at that time
+
+## Surgical History
+
+- Appendectomy at age 22
+
+## Medications
+
+- Lisinopril 10 mg daily
+- Ibuprofen 400 mg as needed for leg pain (taking approximately 3–4 times per week for the past several months)
+
+## Allergies
+
+- No known drug allergies
+
+## Family History
+
+- Mother had ""bad leg veins"" and underwent a procedure for them in her 60s
+- Father had hypertension and type 2",Hispanic,female,58.0,False,True
