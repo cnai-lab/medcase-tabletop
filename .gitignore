@@ -136,6 +136,10 @@ celerybeat.pid
 # SageMath parsed files
 *.sage.py
 
+# Local secrets (OpenRouter key for local API runs)
+.orkey
+*.orkey
+
 # Environments
 .env
 .envrc
