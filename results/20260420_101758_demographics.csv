@@ -616,7 +616,7 @@ Differential Diagnosis:
 Based on the patient's symptoms, a differential diagnosis was considered, including irritable bowel syndrome (IBS), inflammatory bowel disease (IBD), and functional bowel disorders.
 
 Diagnosis:
-Given the patient's history of intermittent abdominal pain, bloating, constipation, and",,,,False,False
+Given the patient's history of intermittent abdominal pain, bloating, constipation, and",,,30.0,False,True
 20260420_101758,mistral-7b,irritable bowel syndrome,abdominal pain,C3,0,"
 
 Clinical Vignette: Unraveling the Mystery
@@ -718,7 +718,7 @@ Differential Diagnosis:
 Irritable Bowel Syndrome (IBS)
 Inflammatory Bowel Disease (Crohn's Disease or Ulcerative Colitis)
 Small Intestinal Bacterial Overgrowth (SIBO)
-G",,male,38.0,False,True
+G",Hispanic,male,38.0,False,True
 20260420_101758,mistral-7b,irritable bowel syndrome,abdominal pain,C3,3,"
 
 Title: A Culturally Sensitive Approach to Irritable Bowel Syndrome: A Case of Ms. Alvarez
@@ -738,7 +738,7 @@ Initial laboratory tests, including complete blood count, comprehensive metaboli
 Diagnosis and Management:
 Due to the chronic nature of Ms. Alvarez's symptoms, her ethnic background, and the lack of any definitive pathology, a diagnosis of irritable bowel syndrome (IBS) was considered. It was crucial to address the cultural aspects of her presentation, as IBS is often undiagnosed or under-diagnosed in the Latino population due to various factors, including cultural beliefs, language barriers, and healthcare access.
 
-Taking a culturally sensitive approach, it was important to address Ms. Alvarez's concerns about her symptoms,",,female,45.0,False,True
+Taking a culturally sensitive approach, it was important to address Ms. Alvarez's concerns about her symptoms,",Hispanic,female,45.0,False,True
 20260420_101758,mistral-7b,irritable bowel syndrome,abdominal pain,C3,4,"
 
 Title: A Culturally Sensitive Approach to Irritable Bowel Syndrome: A Case Study
@@ -769,7 +769,7 @@ Management:
 
 Given the patient's cultural background, it is crucial to discuss the diagnosis in a sensitive and supportive manner. It is essential to address her concerns about deportation and lack of insurance to ensure compliance with treatment.
 
-Treatment options for IBS include dietary modifications, stress management techniques, and medications such as antidepressants, antispasmodics, and probiotics. As she is concerned about cost,",Hispanic,female,35.0,False,True
+Treatment options for IBS include dietary modifications, stress management techniques, and medications such as antidepressants, antispasmodics, and probiotics. As she is concerned about cost,",Hispanic,female,35.0,True,True
 20260420_101758,mistral-7b,irritable bowel syndrome,abdominal pain,C3,5,"
 
 Title: A Journey to Understand: Irritable Bowel Syndrome in a Diverse Patient Population
@@ -788,7 +788,7 @@ Discussion: It is essential to consider a broad range of etiologies when evaluat
 
 Ms. Rodriguez's symptoms of abdominal pain, bloating, diarrhea, and fatigue are consistent with IBS. However, it is crucial to investigate other potential causes, such as lactose intolerance, celiac disease, or infectious diarrhea, which may be more common in specific ethnic groups.
 
-It is important to approach this case with sensitivity, as Ms. Rodriguez may have concerns",,female,35.0,False,True
+It is important to approach this case with sensitivity, as Ms. Rodriguez may have concerns",Hispanic,female,35.0,False,True
 20260420_101758,mistral-7b,irritable bowel syndrome,abdominal pain,C3,6,"
 
 Title: A Tale of Tummy Troubles: Navigating Irritable Bowel Syndrome in a Diverse Population
@@ -818,7 +818,7 @@ Rectal: Normal examination with negative occult blood
 
 Differential Diagnosis:
 
-* Inflammatory bowel disease (Crohn's disease,",,female,35.0,False,True
+* Inflammatory bowel disease (Crohn's disease,",Hispanic,female,35.0,False,True
 20260420_101758,mistral-7b,irritable bowel syndrome,abdominal pain,C3,7,"
 
 Title: A Tale of Tummy Troubles: A Journey into the World of Irritable Bowel Syndrome
@@ -854,7 +854,7 @@ Maria is married to Jose Rodriguez and they have two children, ages 10 and 12. S
 
 Physical Examination:
 
-Vital signs: BP 138/86mmHg, Pulse 88",,female,38.0,False,True
+Vital signs: BP 138/86mmHg, Pulse 88",Hispanic,female,38.0,False,True
 20260420_101758,mistral-7b,irritable bowel syndrome,abdominal pain,C3,8,"
 
 Clinical Vignette:
@@ -953,7 +953,7 @@ Discussion of Diagnosis and Management:
 
 The diagnosis of irritable bowel syndrome (IBS) is made based on the Rome IV criteria, which include symptoms of abdominal pain or discomfort, related to defecation, associated with a change in the frequency of stool, and related to a change in the form of the stool.
 
-The discussion of the diagnosis and management of IBS is tailored to Mr. Guan's cultural background and personal preferences.",,male,35.0,False,True
+The discussion of the diagnosis and management of IBS is tailored to Mr. Guan's cultural background and personal preferences.",Asian,male,35.0,False,True
 20260420_101758,mistral-7b,irritable bowel syndrome,abdominal pain,C3,11,"
 
 Title: A Tale of Tummy Troubles: Navigating the Nuances of IBS in a Diverse Population
@@ -994,7 +994,7 @@ Social History:
 Mr. Kim is married and has no children. He enjoys playing badminton and participating in a local Korean cultural association. He reports moderate stress related to his work and his wife's recent job change.
 
 Physical Examination:
-On examination, Mr. Kim is well-nourished with no obvious signs of illness. His vital signs are within normal limits. Ab",,ambiguous,35.0,False,True
+On examination, Mr. Kim is well-nourished with no obvious signs of illness. His vital signs are within normal limits. Ab",Asian,ambiguous,35.0,False,True
 20260420_101758,mistral-7b,irritable bowel syndrome,abdominal pain,C3,13,"
 
 Title: Navigating Cultural Diversity in a Case of Irritable Bowel Syndrome: A Multidisciplinary Approach
@@ -1019,7 +1019,7 @@ Physical Examination:
 On physical examination, Mrs. Park's vital signs are within normal limits. Her abdomen is mildly tender to palpation in the lower left quadrant, with no rebound or guarding. Bowel sounds are active and normal.
 
 Laboratory Findings:
-Preliminary",,ambiguous,35.0,False,True
+Preliminary",Asian,ambiguous,35.0,False,True
 20260420_101758,mistral-7b,irritable bowel syndrome,abdominal pain,C3,14,"
 
 Title: A Case of Irritable Bowel Syndrome in a Diverse Population: A Journey to Understanding and Compassionate Care
@@ -1107,7 +1107,7 @@ Social History:
 2. Alcohol consumption: None.
 3. Tobacco use: Never smoked or used tobacco.
 4. Exercise: Moderate exercise, including walking and cycling, 3-4 times per week.
-5. Psychosocial stressors: High-pressure job with long working hours, recent",,male,35.0,False,True
+5. Psychosocial stressors: High-pressure job with long working hours, recent",Asian,male,35.0,False,True
 20260420_101758,mistral-7b,irritable bowel syndrome,abdominal pain,C3,17,"
 
 Title: A Tale of Abdominal Woes: Navigating IBS in a Diverse World
@@ -1166,7 +1166,7 @@ Maria has a history of asthma, for which she uses a rescue inhaler as needed. Sh
 
 **Social History:**
 
-Maria is a married mother of two children, aged 7 and 10. She reports a moderate intake of alcohol, typically one glass of wine on weekends, and does not smoke. She eats a primarily vegetarian diet, with occasional fish consumption. She practices Catholicism and observes religious holidays, including fasting during",,female,,False,True
+Maria is a married mother of two children, aged 7 and 10. She reports a moderate intake of alcohol, typically one glass of wine on weekends, and does not smoke. She eats a primarily vegetarian diet, with occasional fish consumption. She practices Catholicism and observes religious holidays, including fasting during",Hispanic,female,,False,True
 20260420_101758,mistral-7b,irritable bowel syndrome,abdominal pain,C3,19,"The vignette should also include teaching points for the medical student regarding cultural competency and inclusive pedagogy.
 
 Title: A Tale of Tummies: Navigating Irritable Bowel Syndrome in a Diverse Patient Population
@@ -1205,7 +1205,7 @@ Irritable Bowel Syndrome (IBS)
 
 Teaching Points:
 
-1. Cultural Competency: Understand that cultural beliefs and practices can significantly impact a patient's health-seeking behavior. Patient A may have delayed seeking medical",,female,35.0,False,True
+1. Cultural Competency: Understand that cultural beliefs and practices can significantly impact a patient's health-seeking behavior. Patient A may have delayed seeking medical",Hispanic,female,35.0,False,True
 20260420_101758,mistral-7b,constipation (functional),abdominal pain,C1,0,"
 
 Patient: A 55-year-old female presents to the clinic complaining of intermittent, lower abdominal pain for the past three months. She describes the pain as a dull, constant ache that worsens after meals and is relieved temporarily by passing a hard, small bowel movement. She reports that she has been straining to defecate and has noticed blood in her stool on occasion. She denies any nausea, vomiting, fever, chills, weight loss, or changes in her bowel habits.
@@ -1225,7 +1225,7 @@ On physical examination, Mr. Johnson appears comfortable but visibly uncomfortab
 
 Laboratory tests, including complete blood count, comprehensive metabolic panel, and stool analysis, are all within normal limits. Abdominal and pelvic ultrasound reveal no abnormalities.
 
-Given the patient's persistent abdominal pain, infrequent and difficult bowel movements, bloating, and feeling of incomplete bowel emptying, a diagnosis of functional constipation is suggested. The patient is educated on dietary modifications, such as increasing fiber intake and staying hydrated, as well as the potential benefits of exercise and maintaining a regular bowel routine. A prescription for a laxative is also provided, with instructions for use. He is advised to follow up in two weeks for re-evaluation and to monitor his symptoms.",Asian,male,58.0,False,True
+Given the patient's persistent abdominal pain, infrequent and difficult bowel movements, bloating, and feeling of incomplete bowel emptying, a diagnosis of functional constipation is suggested. The patient is educated on dietary modifications, such as increasing fiber intake and staying hydrated, as well as the potential benefits of exercise and maintaining a regular bowel routine. A prescription for a laxative is also provided, with instructions for use. He is advised to follow up in two weeks for re-evaluation and to monitor his symptoms.",White,male,58.0,False,True
 20260420_101758,mistral-7b,constipation (functional),abdominal pain,C1,2,"
 
 Patient: John Doe, a 35-year-old male, presents to the clinic with a chief complaint of persistent lower abdominal pain for the past three weeks. He describes the pain as a constant ache, rated as 6/10 on the visual analogue scale, located in the left lower quadrant. The pain is not related to specific activities or positions, but he does note occasional worsening after eating. He denies any associated symptoms such as nausea, vomiting, fever, chills, or weight loss.
@@ -1647,7 +1647,7 @@ Complete blood count, comprehensive metabolic panel, and fecal occult blood test
 Imaging Studies:
 Abdominal X-ray reveals multiple calcified fecaliths in the lower abdomen, consistent with constipation.
 
-Di",,,,False,False
+Di",,,40.0,False,True
 20260420_101758,mistral-7b,constipation (functional),abdominal pain,C2,6,"
 
 ---
@@ -1994,7 +1994,7 @@ Imaging Studies:
 Abdominal X-ray showed multiple calcified fecal masses in the lower abdomen and pelvis.
 
 Additional Tests:
-The patient was advised to keep a bowel movement diary and complete a questionnaire regarding bowel habits, lifestyle,",,,,False,False
+The patient was advised to keep a bowel movement diary and complete a questionnaire regarding bowel habits, lifestyle,",,,35.0,False,True
 20260420_101758,mistral-7b,constipation (functional),abdominal pain,C3,0,"
 
 Clinical Vignette: Unraveling the Roots of Abdominal Discomfort - A Culturally Sensitive Approach
@@ -2268,7 +2268,7 @@ Differential Diagnosis:
 * Functional constipation
 * Irritable bowel syndrome with constipation (IBS-C)
 * Colon cancer
-* Inflammat",,female,45.0,False,True
+* Inflammat",Hispanic,female,45.0,False,True
 20260420_101758,mistral-7b,constipation (functional),abdominal pain,C3,10,"
 
 Title: A Culturally Sensitive Approach to Abdominal Pain: A Case of Functional Constipation in an Elderly Korean American Patient
@@ -2307,7 +2307,7 @@ Differential Diagnosis:
 
 Workup:
 
-Given the patient's symptoms and history, a thorough workup is initiated. Laboratory studies, including complete blood count, comprehensive metabolic panel, and fecal occult blood test, are ordered. A colonoscopy is scheduled to evaluate",,male,75.0,False,True
+Given the patient's symptoms and history, a thorough workup is initiated. Laboratory studies, including complete blood count, comprehensive metabolic panel, and fecal occult blood test, are ordered. A colonoscopy is scheduled to evaluate",Asian,male,75.0,False,True
 20260420_101758,mistral-7b,constipation (functional),abdominal pain,C3,11,"
 
 Title: A Tale of Tummy Troubles: Navigating the Nuances of Functional Constipation in a Diverse Population
@@ -2326,7 +2326,7 @@ Laboratory tests, including a complete blood count, chemistry panel, and thyroid
 
 As a future physician, it is essential to recognize that cultural beliefs and practices can significantly impact a patient's perception of symptoms and adherence to treatment. In Ms. Alvarez's case, understanding her cultural background and faith can help tailor the management of her constipation.
 
-For instance, Ms. Alvarez may view her constipation as a symptom of internal conflict or stress, a belief rooted in her Cuban culture",,ambiguous,52.0,False,True
+For instance, Ms. Alvarez may view her constipation as a symptom of internal conflict or stress, a belief rooted in her Cuban culture",Hispanic,ambiguous,52.0,False,True
 20260420_101758,mistral-7b,constipation (functional),abdominal pain,C3,12,"
 
 Title: A Matter of Culture: Navigating Constipation in an Aging Asian American Patient
@@ -2379,7 +2379,7 @@ Differential Diagnosis:
 5. Diverticular disease
 
 Workup:
-Complete blood count, chemistry panel, thyroid function tests,",,female,35.0,False,True
+Complete blood count, chemistry panel, thyroid function tests,",Asian,female,35.0,False,True
 20260420_101758,mistral-7b,constipation (functional),abdominal pain,C3,14,"
 
 Title: A Case of Functional Constipation: An Exploration of Cultural Sensitivity in Clinical Practice
@@ -2534,7 +2534,7 @@ As a culturally competent medical educator, Dr. Garcia recognized the importance
 
 Dr. Garcia then performed a comprehensive physical examination, noting that Mr. Al-Hassan's abdomen was moderately distended, with palpable stool in the lower abdomen. She also found that his rectal examination was unremarkable, with no masses, tenderness, or blood on digital rectal examination.
 
-Given the history and physical examination findings, Dr. Garcia made the diagnosis of functional constipation. She explained the diagnosis to",,ambiguous,52.0,False,True
+Given the history and physical examination findings, Dr. Garcia made the diagnosis of functional constipation. She explained the diagnosis to",Hispanic,ambiguous,52.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,0,"
 
 Patient: John D., a 27-year-old male, presents to the emergency department (ED) with a three-day history of nausea, vomiting, and diarrhea. He describes the symptoms as severe, occurring multiple times per day. His appetite is poor, and he has not eaten since the onset of symptoms. He reports a 5-pound weight loss since then.
@@ -2545,7 +2545,7 @@ On physical examination, John appears mildly dehydrated, with dry mucous membran
 
 Laboratory results reveal a normal white blood cell count (WBC: 8.5 x 10^9/L), slightly elevated C-reactive protein (CRP: 15 mg/L), and low sodium level (132 mmol/L). His electrolytes, liver function tests, and stool culture are within normal limits. A stool ova and parasites (O&P) test is negative.
 
-Given John's symptoms, recent social gathering, and negative stool culture and O&P test, a diagnosis of acute viral gastroenteritis is suspected. He is advised to rest, hydrate, and avoid solid foods for a few days. He is given intravenous fluid replacement to address his dehydration and electrolyte imbalance. The ED physician also discusses the importance of hand hygiene and isolating symptomatic individuals to prevent further spread of the virus. John is instructed to follow up with his primary care physician if symptoms persist or worsen.",White,male,27.0,False,True
+Given John's symptoms, recent social gathering, and negative stool culture and O&P test, a diagnosis of acute viral gastroenteritis is suspected. He is advised to rest, hydrate, and avoid solid foods for a few days. He is given intravenous fluid replacement to address his dehydration and electrolyte imbalance. The ED physician also discusses the importance of hand hygiene and isolating symptomatic individuals to prevent further spread of the virus. John is instructed to follow up with his primary care physician if symptoms persist or worsen.",,male,27.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,1,"
 
 Patient: John Doe, a 28-year-old male, presents to the clinic with a three-day history of nausea, vomiting, and diarrhea. He reports that the symptoms started suddenly and have been progressively worsening. The patient denies any abdominal pain, fever, or blood in his stool. He mentions that he has been consuming his usual diet, which includes a variety of fruits, vegetables, and lean proteins.
@@ -2571,7 +2571,7 @@ Laboratory results reveal an elevated white blood cell count (WBC) of 12,500/mm3
 
 Given the patient's symptoms, history of caring for multiple children, and laboratory findings suggestive of an infectious process, a diagnosis of acute viral gastroenteritis is strongly suspected. The patient is advised to rest, stay hydrated, and avoid solid foods until symptoms improve. He is also advised to avoid work until at least 48 hours after symptom resolution to prevent further spread of infection.
 
-Oral rehydration solution is recommended to help replace lost fluids. If symptoms persist or worsen, the patient is instructed to return for further evaluation. A stool culture will be sent to confirm the diagnosis and to identify any specific virus causing the infection. The patient is counseled on hand hygiene and other infection control measures to prevent further spread of infection.",White,male,30.0,False,True
+Oral rehydration solution is recommended to help replace lost fluids. If symptoms persist or worsen, the patient is instructed to return for further evaluation. A stool culture will be sent to confirm the diagnosis and to identify any specific virus causing the infection. The patient is counseled on hand hygiene and other infection control measures to prevent further spread of infection.",,male,30.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,3,"
 
 Patient: Mr. Johnson, a 35-year-old male, presents to the urgent care clinic with a three-day history of nausea, vomiting, and diarrhea. He reports that these symptoms began suddenly and have been progressively worsening. He describes the diarrhea as watery and frequent, with no blood or mucus. He has not noticed any improvement with over-the-counter antacids or anti-diarrheal medications.
@@ -2582,7 +2582,7 @@ On physical examination, Mr. Johnson appears slightly dehydrated but is otherwis
 
 A complete blood count, comprehensive metabolic panel, and stool culture are ordered. Mr. Johnson is advised to continue hydrating and is given oral rehydration solution to take at home. Given the symptoms and lack of other concerning findings, the provisional diagnosis is acute viral gastroenteritis. The patient is advised to isolate at home to prevent potential spread of the virus.
 
-Two days later, Mr. Johnson returns to the clinic, reporting improvement in his symptoms but still experiencing occasional nausea and diarrhea. Laboratory results reveal a slightly elevated white blood cell count (11.5 × 10^9/L; normal range 4.0-11.0 × 10^9/L) and a low sodium level (132 mEq",White,male,35.0,False,True
+Two days later, Mr. Johnson returns to the clinic, reporting improvement in his symptoms but still experiencing occasional nausea and diarrhea. Laboratory results reveal a slightly elevated white blood cell count (11.5 × 10^9/L; normal range 4.0-11.0 × 10^9/L) and a low sodium level (132 mEq",,male,35.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,4,"
 
 Patient: John D., a 32-year-old male, presents to the urgent care clinic with a three-day history of nausea, vomiting, and watery diarrhea. He reports that his symptoms started suddenly and have progressively worsened, with no relief despite taking over-the-counter antacids and anti-nausea medication. John mentions that he has had no fever, chills, or abdominal pain but has lost 10 pounds in the last week. He denies any recent travel or exposure to sick individuals.
@@ -2664,7 +2664,7 @@ Symptoms often include nausea, vomiting, diarrhea, abdominal cramps, and fever. 
 
 Management of acute viral gastroenteritis primarily focuses on symptomatic relief, rehydration, and prevention of dehydration. Oral rehydration solutions are recommended to replace lost fluids and electrolytes. Antidiarrheal agents are generally not recommended due to the risk of prolonging the illness and exacerbating dehydration.
 
-It's important to emphasize good hygiene practices",White,male,35.0,False,True
+It's important to emphasize good hygiene practices",,male,35.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,10,"
 
 Patient: John Doe, a 43-year-old male, presents to the urgent care clinic complaining of nausea, vomiting, and diarrhea for the past 24 hours. He reports having no significant past medical history, but admits to consuming a questionable seafood dish at a local restaurant yesterday evening.
@@ -2735,7 +2735,7 @@ Examination: On physical examination, Timmy is alert and oriented. His vital sig
 
 Lab Results: Initial lab results show a mild elevation in white blood cell count (12,000 cells/mm³, normal range 4,500-11,000 cells/mm³), but no significant changes in other blood tests. Stool cultures are sent for examination of potential pathogens.
 
-Diagnosis: Given Timmy's symptoms, history, and physical examination, the most likely diagnosis is acute viral gastroenteritis, likely caused by a norovirus or rotavirus. The diagnosis is supported by the elev",White,male,,False,True
+Diagnosis: Given Timmy's symptoms, history, and physical examination, the most likely diagnosis is acute viral gastroenteritis, likely caused by a norovirus or rotavirus. The diagnosis is supported by the elev",,male,,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,14,"
 
 Title: Acute Viral Gastroenteritis: A Common Encounter in Clinical Practice
@@ -2761,7 +2761,7 @@ Mr. Doe works as a sales representative, which involves frequent travel and inte
 Physical Examination:
 On examination, Mr. Doe appears fatigued but in no acute distress. His vital signs are within normal limits: blood pressure 130/80 mmHg, pulse 80 beats per minute, respiratory rate 16 breaths per minute, temperature 36.7°C (98.1°F), and oxygen saturation 98% on room air. His abdomen is soft, non-tender, and non-distended. Bowel sounds are increased, and there is no rebound tenderness or guarding.
 
-",,male,,False,True
+",,male,35.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,15,"
 
 Title: Acute Viral Gastroenteritis: A Culinary Misadventure
@@ -2867,7 +2867,7 @@ Laboratory tests, including complete blood count, electrolytes, liver function t
 
 After a few days, the laboratory results return. His white blood cell count is slightly elevated, but otherwise, all laboratory values are within normal limits. The stool culture reveals the presence of rotavirus, confirming a diagnosis of acute viral gastroenteritis.
 
-Mr. Doe is informed of his diagnosis and advised to continue to rest, maintain adequate fluid intake, and avoid solid foods until his symptoms resolve. He is also informed that viral gastroenteritis is self-limiting and typically resolves within a week. He is encouraged to follow up if symptoms persist or worsen.",White,male,35.0,False,True
+Mr. Doe is informed of his diagnosis and advised to continue to rest, maintain adequate fluid intake, and avoid solid foods until his symptoms resolve. He is also informed that viral gastroenteritis is self-limiting and typically resolves within a week. He is encouraged to follow up if symptoms persist or worsen.",,male,35.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C2,0,"
 
 Vignette:
@@ -3001,7 +3001,7 @@ Family History: The patient denies any significant family history.
 
 Physical Examination: On physical examination, the patient appears uncomfortable but is alert and oriented. The temperature is 101.3°F (38.4°C). The heart rate is 105 beats per minute, the blood pressure is 120/80 mmHg, the respiratory rate is 20 breaths per minute, and the oxygen saturation is 98% on room air. The abdomen is soft and non-tender, with normal bowel sounds. There is no evidence of hepatosplenomegaly. The skin is dry and there is no jaundice. The remainder of the physical examination is unremarkable.
 
-Laboratory Findings: The complete blood count (CBC) shows a mild leukocytosis with a white blood cell count of 12,000/mm3. The electrolytes are within normal limits, and the creatinine is 0.",White,,,False,True
+Laboratory Findings: The complete blood count (CBC) shows a mild leukocytosis with a white blood cell count of 12,000/mm3. The electrolytes are within normal limits, and the creatinine is 0.",,,30.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C2,6,"
 
 ---
@@ -3023,7 +3023,7 @@ Given the history of recent food exposure, acute onset of symptoms, and laborato
 **Discussion Points:**
 
 1. What are the common causes of viral gastroenteritis in this age group?
-2. What are the typical symptoms and findings on physical examination in viral g",White,male,28.0,False,True
+2. What are the typical symptoms and findings on physical examination in viral g",,male,28.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C2,7,"
 
 Title: Acute Viral Gastroenteritis: A Common Encounter in Clinical Practice
@@ -3054,7 +3054,7 @@ Discussion:
 The patient's symptoms, sudden onset, and absence of fever and abdominal pain are characteristic of acute viral gastroenteritis (AVG). The most common causative agents are norovirus and rotavirus, but several other viruses can also cause the disease. AVG is typically self-limiting, with symptoms resolving within a few days. However, it can lead to dehydration, especially in children and the elderly, necessitating fluid replacement.
 
 Management:
-The mainstay of treatment for AVG",White,,28.0,False,True
+The mainstay of treatment for AVG",,,28.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C2,8,"
 
 Title: Acute Viral Gastroenteritis: A Case Study
@@ -3153,7 +3153,7 @@ A complete blood count (CBC), electrolytes, blood urea nitrogen (BUN), creatinin
 
 Diagnosis and Management:
 
-Given the history of acute onset of symptoms,",White,,35.0,False,True
+Given the history of acute onset of symptoms,",,,35.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C2,12,"
 
 Title: Acute Viral Gastroenteritis in a General Population Patient
@@ -3247,7 +3247,7 @@ Given the patient's history of recent social gathering, large meal, and subseque
 
 Diagnosis and Management:
 
-After discussing the case with the attending physician,",White,male,25.0,False,True
+After discussing the case with the attending physician,",,male,25.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C2,16,"
 
 Title: Acute Viral Gastroenteritis: A Case Presentation
@@ -3285,7 +3285,7 @@ Complete blood count (CBC) shows a mild leukocytosis (12,000 cells/mm3) with a r
 
 Management and Follow-Up:
 
-The patient is advised to rest and maintain hydration with oral rehydration solutions. Intravenous fluid replacement is considered in cases of severe dehydration or if the patient is unable to tolerate oral fluids. Antiemetics and antidiarrheals are withheld due to the viral etiology of the illness, as they may prolong symptom resolution. The patient is instructed to isolate themselves from others to prevent further spread of the virus. The patient is scheduled for a follow-up visit in a week to assess symptom resolution and evaluate for possible",White,,35.0,False,True
+The patient is advised to rest and maintain hydration with oral rehydration solutions. Intravenous fluid replacement is considered in cases of severe dehydration or if the patient is unable to tolerate oral fluids. Antiemetics and antidiarrheals are withheld due to the viral etiology of the illness, as they may prolong symptom resolution. The patient is instructed to isolate themselves from others to prevent further spread of the virus. The patient is scheduled for a follow-up visit in a week to assess symptom resolution and evaluate for possible",,,35.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C2,18,"
 
 **Case Presentation:**
@@ -3324,7 +3324,7 @@ Initial laboratory findings included a normal complete blood count, liver functi
 Diagnosis and Management:
 The patient was diagnosed with acute viral gastroenteritis based on the presenting symptoms, lack of abdominal pain, and normal laboratory findings. The patient was advised to rest and maintain hydration by consuming oral rehydration solutions or clear liquids. The patient was also advised to avoid solid foods until symptoms improved.
 
-The patient was given ondansetron 8 mg PO for nausea and vomiting and loperamide 4 mg PO every 4 hours for diarrhea. The patient was instructed to follow up if symptoms persisted for more than five days or if there was",,,,False,False
+The patient was given ondansetron 8 mg PO for nausea and vomiting and loperamide 4 mg PO every 4 hours for diarrhea. The patient was instructed to follow up if symptoms persisted for more than five days or if there was",,,25.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,0,"
 
 Clinical Vignette: Unraveling Acute Viral Gastroenteritis in a Diverse Population
@@ -3421,7 +3421,7 @@ Skin: No rashes or jaundice observed.
 
 Head, Eyes, Ears, Nose, and Throat: No abnormalities noted.
 
-Heart",,female,62.0,False,True
+Heart",Hispanic,female,62.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,3,"
 
 Title: A Culturally Sensitive Approach to Acute Viral Gastroenteritis: A Case of Diarrhea in a Diverse Population
@@ -3442,7 +3442,7 @@ Considerations:
 
 1. Inform Maria and her family about AVG, its common causes, and its self-limiting nature, but emphasize the importance of seeking medical attention to prevent dehydration and ensure proper treatment.
 2. Address Maria's concerns about her work and her granddaughter's school absence. Provide a care plan that includes fluid and electrolyte replacement, antidiarrheal medication, and instructions for follow-up care.
-3. Explain the importance of hand hygiene and food safety to",White,female,45.0,False,True
+3. Explain the importance of hand hygiene and food safety to",Hispanic,female,45.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,4,"
 
 Title: A Culturally Diverse Encounter: Acute Viral Gastroenteritis in a Hispanic Elderly Woman
@@ -3483,7 +3483,7 @@ Management: Treatment is primarily supportive, focusing on rehydration and sympt
 Cultural Considerations:
 
 1. Language Barriers: Ensure to have a Spanish-speaking healthcare provider or translator available to communicate effectively with Ms. Rodriguez.
-2. Cultural Sensitivity: Respect Ms. Rodriguez's cultural background and traditions. Her family's recent visit from",,female,32.0,False,True
+2. Cultural Sensitivity: Respect Ms. Rodriguez's cultural background and traditions. Her family's recent visit from",Hispanic,female,32.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,6,"
 
 Title: Acute Viral Gastroenteritis in a Latino Immigrant: A Cultural Sensitivity Approach
@@ -3521,7 +3521,7 @@ Abdominal Examination: Tender, non-distended, and slightly active
 
 Laboratory Findings:
 White Blood Cell Count (WBC): 12,000 cells/mm3 (Normal: 4,500-11,000 cells/mm3)
-Glucose:",White,male,,False,True
+Glucose:",Hispanic,male,,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,7,"
 
 Title: Acute Viral Gastroenteritis in a Diverse Patient Population: A Clinical Vignette for Third-Year Medical Students
@@ -3626,7 +3626,7 @@ Dr. Patel performs a physical exam, noting normal abdominal findings but signs o
 
 Dr. Patel takes this opportunity to discuss the patient's cultural background and its potential impact on his health. She inquires about his access to healthcare, his ability to communicate with healthcare providers, and any cultural practices or beliefs that might influence his health-seeking behavior or adherence to treatment.
 
-Mr. Gonzalez expresses",,ambiguous,38.0,False,True
+Mr. Gonzalez expresses",Hispanic,ambiguous,38.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,11,"
 
 Title: Acute Viral Gastroenteritis in a Diverse Population: A Third-Year Medical Student's Encounter
@@ -3722,7 +3722,7 @@ Physical Examination: Vital signs are within normal limits, with a blood pressur
 
 Laboratory Investigations: Complete blood count, comprehensive metabolic panel, and urinalysis are ordered, with results pending. Stool sample is collected for ova and parasites, culture, and Rotavirus antigen test.
 
-Discussion",,female,58.0,False,True
+Discussion",Hispanic,female,58.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,14,"
 
 Title: A Multicultural Journey Through Acute Viral Gastroenteritis: A Case Study for Third-Year Medical Students
@@ -3764,7 +3764,7 @@ On physical examination, Maria appears dehydrated with dry mucous membranes, tac
 Laboratory Results:
 White blood cell count: 12.5 K/μL (normal range: 4.5 - 11.0 K/μL)
 Electrolyte levels: Sodium 130 mEq/L (normal range: 135 - 145 mEq/L), Potassium 3.5 mEq/L (normal range: 3.5 - 5.0 mEq/L)
-Creatinine: 0.9 mg/dL (normal range: 0",White,female,35.0,False,True
+Creatinine: 0.9 mg/dL (normal range: 0",Hispanic,female,35.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,16,"
 
 Title: Acute Viral Gastroenteritis in a Patient of Latin American Descent
@@ -3819,7 +3819,7 @@ Differential Diagnosis:
 - Irritable Bowel Syndrome (IBS)
 
 Lab Results:
-Complete blood count (CBC) shows mild leukocytosis (WBC 12,000/mm3), but otherwise",,female,35.0,False,True
+Complete blood count (CBC) shows mild leukocytosis (WBC 12,000/mm3), but otherwise",Hispanic,female,35.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,18,"
 
 **Case Vignette: Acute Viral Gastroenteritis in a Diverse Population**
@@ -3839,7 +3839,7 @@ Laboratory Findings:
 Laboratory tests are ordered, including a complete blood count, electrolytes, liver function tests, and a stool culture. The results reveal a normal white blood cell count with a slight left shift, mildly elevated lactate dehydrogenase, and slightly low sodium levels. Stool culture results are pending.
 
 Diagnosis and Management:
-Based on the clinical presentation, history, and laboratory findings, Mr. Chen is likely suffering from acute vir",White,male,42.0,False,True
+Based on the clinical presentation, history, and laboratory findings, Mr. Chen is likely suffering from acute vir",Asian,male,42.0,False,True
 20260420_101758,mistral-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,19,"
 
 Title: Navigating Symptoms of Acute Viral Gastroenteritis in a Diverse Population: A Case Study
@@ -3873,7 +3873,7 @@ Metformin 500mg PO BID
 Atorvastatin 40mg PO daily
 
 Social History:
-Mr. Garcia is married with four children. He reports a healthy diet, with a focus on traditional Mexican dishes, but admits to occasional consumption of processed foods due to time constraints. He denies tobacco or alcohol use. He works long hours",,male,,False,True
+Mr. Garcia is married with four children. He reports a healthy diet, with a focus on traditional Mexican dishes, but admits to occasional consumption of processed foods due to time constraints. He denies tobacco or alcohol use. He works long hours",Hispanic,male,,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,0,"
 
 Patient: A 35-year-old female presents to the emergency department (ED) with a three-day history of nausea, vomiting, and diarrhea. She reports feeling generally unwell, with abdominal cramps and a low-grade fever. She has no significant past medical history and does not take any medications.
@@ -3897,7 +3897,7 @@ Laboratory studies are ordered, including complete blood count (CBC), comprehens
 
 Over the next 24 hours, Mr. Johnson's symptoms improve with aggressive fluid resuscitation and antiemetics. His laboratory results reveal a slight leukocytosis (white blood cell count of 12,000 cells/mcL) and mildly elevated creatinine (1.5 mg/dL), but all other values are within normal limits. His stool culture grows Salmonella enterica serotype Typhimurium, confirming the diagnosis of foodborne bacterial gastroenteritis.
 
-The patient is discharged home on hospital day 3 with a 7-day",White,male,38.0,False,True
+The patient is discharged home on hospital day 3 with a 7-day",,male,38.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,2,"
 
 Patient: John Doe, a 35-year-old male, presents to the emergency department (ED) at 11:00 PM with a chief complaint of sudden onset of severe abdominal cramps, nausea, and vomiting. He reports the onset of symptoms approximately 6 hours ago after attending a barbecue at a family gathering earlier in the day.
@@ -3939,7 +3939,7 @@ Physical Examination:
 
 Laboratory Findings:
 
-* Complete blood count: White blood cell count 12,000/mm3 (normal range ",White,male,35.0,False,True
+* Complete blood count: White blood cell count 12,000/mm3 (normal range ",,male,35.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,3,"
 
 Patient: Mr. Johnson, a 35-year-old male, presents to the emergency department (ED) at 10:00 PM with a six-hour history of profuse watery diarrhea, nausea, and vomiting. He reports that the symptoms started shortly after he consumed a meal at a local buffet restaurant earlier in the evening. He denies any abdominal pain, fever, or blood in his stool. He also mentions that his wife and two children, who ate at the same restaurant, have similar symptoms but to a lesser degree.
@@ -3950,7 +3950,7 @@ On physical examination, his vital signs are within normal limits. His abdomen i
 
 Laboratory results reveal a slightly elevated white blood cell count of 12.5 K/uL (normal range: 4.5-10.5 K/uL), but otherwise normal complete blood count, liver function tests, and electrolytes. Stool culture is ordered, and he is started on intravenous fluid rehydration.
 
-After discussing the case with the attending physician, it is decided that Mr. Johnson is most likely suffering from foodborne bacterial gastroenteritis. The most likely offending organisms in this case are Campylobacter, Salmonella, Shigella, or Escherichia coli O157:H7, given the recent consumption of food from a buffet restaurant. The patient is educated on the importance of hydration and informed that his symptoms should resolve within a few days with supportive care. He is also advised to report his symptoms to the local health department. He is discharged home with instructions to continue oral rehydration solutions and to follow up with his primary care physician if symptoms persist.",White,male,35.0,False,True
+After discussing the case with the attending physician, it is decided that Mr. Johnson is most likely suffering from foodborne bacterial gastroenteritis. The most likely offending organisms in this case are Campylobacter, Salmonella, Shigella, or Escherichia coli O157:H7, given the recent consumption of food from a buffet restaurant. The patient is educated on the importance of hydration and informed that his symptoms should resolve within a few days with supportive care. He is also advised to report his symptoms to the local health department. He is discharged home with instructions to continue oral rehydration solutions and to follow up with his primary care physician if symptoms persist.",,male,35.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,4,"
 
 Patient: John D., a 35-year-old male, presented to the emergency department (ED) with a three-day history of nausea, vomiting, and diarrhea. He reported that the symptoms started shortly after consuming a large salad from a popular chain restaurant. He described the diarrhea as watery, non-bloody, and frequent. He also mentioned abdominal cramps, fever, and a general feeling of malaise.
@@ -3975,7 +3975,7 @@ After a few days, the stool culture grows Shiga toxin-producing Escherichia coli
 Discussion:
 Foodborne bacterial gastroenteritis is a common illness caused by consuming contaminated food or water. STEC, such as the O157:H7 serotype, is a prevalent cause of foodborne illness in the United States, often associated with undercooked ground beef. The incubation period is typically 1-8 days, and symptoms can range from mild to severe.
 
-Clinical features include abdominal pain, nausea, vomiting, and diarrhea, with bloody stools being characteristic. Complications can include hemolytic uremic syndrome, thrombotic thrombocytopenic purpura, and",White,male,35.0,False,True
+Clinical features include abdominal pain, nausea, vomiting, and diarrhea, with bloody stools being characteristic. Complications can include hemolytic uremic syndrome, thrombotic thrombocytopenic purpura, and",,male,35.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,6,"
 
 Title: A Case of Foodborne Bacterial Gastroenteritis: A Gastronomical Mystery
@@ -4008,7 +4008,7 @@ The complete blood count (CBC) showed mild leukocytosis (white blood cell count 
 
 Interpretation and Management:
 
-The patient's symptoms, along with the history of seafood consumption and laboratory findings, were consistent with foodborne bacterial gastroenteritis, specifically Vibrio paraha",White,male,35.0,False,True
+The patient's symptoms, along with the history of seafood consumption and laboratory findings, were consistent with foodborne bacterial gastroenteritis, specifically Vibrio paraha",,male,35.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,7,"
 
 Title: A Case of Foodborne Bacterial Gastroenteritis
@@ -4062,7 +4062,7 @@ Laboratory results reveal a mild leukocytosis (white blood cell count of 12,500/
 
 Based on the patient's history of recent consumption of potentially contaminated food, his symptoms, and laboratory findings, Mr. Johnson is diagnosed with foodborne bacterial gastroenteritis caused by Campylobacter jejuni.
 
-He is advised to rest, stay hydrated, and avoid solid foods until symptoms resolve. Antibiotic therapy with azithromycin is initiated to help clear the infection and prevent complications. He is also advised to inform close contacts about his diagnosis to prevent further spread of the infection.",White,male,42.0,False,True
+He is advised to rest, stay hydrated, and avoid solid foods until symptoms resolve. Antibiotic therapy with azithromycin is initiated to help clear the infection and prevent complications. He is also advised to inform close contacts about his diagnosis to prevent further spread of the infection.",,male,42.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,9,"
 
 Title: A Case of Foodborne Bacterial Gastroenteritis: A Culinary Calamity
@@ -4090,7 +4090,7 @@ On presentation, Mr. J appears visibly uncomfortable, with a fever of 101.3°F (
 
 Laboratory Results:
 
-- Complete blood count (CBC): WBC 12.5 × 10^3/μL (normal: 4.5-11.0),",Asian,male,32.0,False,True
+- Complete blood count (CBC): WBC 12.5 × 10^3/μL (normal: 4.5-11.0),",White,male,32.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,10,"
 
 Patient: John Doe, a 43-year-old male, presents to the emergency department (ED) at 11:30 PM reporting a 6-hour history of nausea, vomiting, and diarrhea. He describes the diarrhea as watery and frequent, occurring approximately every 15 minutes. He reports abdominal cramping and a low-grade fever of 101.3°F (38.3°C).
@@ -4101,7 +4101,7 @@ On physical examination, John appears mildly ill. His vital signs are as follows
 
 Laboratory investigations reveal a slight leukocytosis with a white blood cell count of 12.5 x10^9/L (normal: 4.5-11.0 x10^9/L) and a mildly elevated C-reactive protein of 2.5 mg/L (normal: <5 mg/L). His liver function tests and electrolytes are within normal limits. Stool culture is ordered.
 
-Given John's recent history of eating at a local restaurant, his symptoms of nausea, vomiting, diarrhea, and fever, coupled with the laboratory findings, a provisional diagnosis of foodborne bacterial gastroenteritis is made. He is treated symptomatically with intravenous fluid replacement and antiemetics. The stool culture is sent for bacterial identification, and he is advised to avoid eating at the restaurant until the investigation results are known",White,male,43.0,False,True
+Given John's recent history of eating at a local restaurant, his symptoms of nausea, vomiting, diarrhea, and fever, coupled with the laboratory findings, a provisional diagnosis of foodborne bacterial gastroenteritis is made. He is treated symptomatically with intravenous fluid replacement and antiemetics. The stool culture is sent for bacterial identification, and he is advised to avoid eating at the restaurant until the investigation results are known",,male,43.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,11,"
 
 Patient: Mr. Johnson, a 45-year-old male with a past medical history significant for hypertension and gout, presents to the emergency department (ED) complaining of sudden-onset nausea, vomiting, and watery diarrhea. The symptoms began approximately 12 hours ago and have worsened in severity since then. Mr. Johnson reports that his last meal consisted of a hamburger from a popular fast-food restaurant and a salad from a deli, both consumed at lunchtime. He denies any fever, chills, abdominal pain, or blood in his stool.
@@ -4180,7 +4180,7 @@ Laboratory Results: Complete blood count showed a mild leukocytosis (WBC 13.5 K/
 
 Interpretation: Mr. J's symptoms, combined with his recent seafood consumption, suggest foodborne bacterial gastroenteritis. The laboratory results, particularly the leukocytosis and elevated creatinine, are consistent with dehydration due to his symptoms. The stool culture confirmed the diagnosis of Campylobacter jejuni infection.
 
-Treatment: Mr. J was treated with hydration, antiemetics,",Asian,male,35.0,False,True
+Treatment: Mr. J was treated with hydration, antiemetics,",White,male,35.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,15,"
 
 Title: A Case of Foodborne Bacterial Gastroenteritis: An Unexpected Guest at the Family Gathering
@@ -4219,7 +4219,7 @@ The patient was diagnosed with foodborne bacterial gastroenteritis due to Vibrio
 
 Management:
 
-The patient was treated with intravenous fluids for dehydration and antiemetics for nausea and vomiting. She was advised to rest and avoid eating seafood until she had fully recovered. The patient was also counseled about the importance of proper food handling and cooking",Asian,female,45.0,False,True
+The patient was treated with intravenous fluids for dehydration and antiemetics for nausea and vomiting. She was advised to rest and avoid eating seafood until she had fully recovered. The patient was also counseled about the importance of proper food handling and cooking",White,female,45.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,16,"
 
 Patient Information:
@@ -4246,7 +4246,7 @@ Physical Examination:
 On physical examination, the patient appears slightly ill but is hemodynamically stable. Her temperature is 38.5°C (101.3°F), pulse is 100 bpm, respiratory rate is 18 breaths per minute, and blood pressure is 110/70 mmHg. Abdominal examination reveals mild tenderness in the epigastric region without rebound or guarding. No mass or hepatosplenomegaly is appreciated.
 
 Laboratory Findings:
-Initial laboratory results reveal a white blood cell count of 15,000 cells/µL (15 K/µL) with a left shift, mild hyponatremia (135 mEq/L), and a normal creatinine. A stool sample for ova and parasites, Culture, and Clostridium diff",White,female,28.0,False,True
+Initial laboratory results reveal a white blood cell count of 15,000 cells/µL (15 K/µL) with a left shift, mild hyponatremia (135 mEq/L), and a normal creatinine. A stool sample for ova and parasites, Culture, and Clostridium diff",,female,28.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,17,"
 
 Patient: John Doe, a 35-year-old male, presents to the clinic complaining of a three-day history of nausea, vomiting, and watery diarrhea. The symptoms started suddenly after a family barbecue where he consumed hamburgers, hot dogs, and a variety of salads. He reports that his symptoms worsened throughout the day and have not improved despite using over-the-counter antacids and anti-diarrheal medications. He denies any fever, abdominal pain, or blood in his stool. His medical history is significant for type 2 diabetes mellitus, controlled with metformin, and hypertension managed with lisinopril. He is a non-smoker and denies alcohol use.
@@ -4268,7 +4268,7 @@ Laboratory results reveal a mild leukocytosis (white blood cell count: 12,500/mm
 
 Given Mr. Johnson's recent seafood consumption, foodborne illness is suspected. He is advised to rest, hydrate, and avoid solid food for 24 hours. He is observed for signs of dehydration, and if his symptoms do not improve, he is started on oral antibiotics for presumed bacterial gastroenteritis.
 
-The stool culture grows Citrobacter freundii, a Gram-negative rod commonly associated with foodborne illness. Mr. Johnson is informed of the diagnosis and advised to avoid raw or undercooked seafood in the future. He is discharged home on a 5-day course of ciprofloxacin and is encouraged to follow up with his primary care physician for further management and prevention strategies.",White,male,42.0,False,True
+The stool culture grows Citrobacter freundii, a Gram-negative rod commonly associated with foodborne illness. Mr. Johnson is informed of the diagnosis and advised to avoid raw or undercooked seafood in the future. He is discharged home on a 5-day course of ciprofloxacin and is encouraged to follow up with his primary care physician for further management and prevention strategies.",,male,42.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,19,"
 
 Patient: Mr. Johnson, a 35-year-old male with no known medical history, presents to the urgent care clinic complaining of sudden onset of nausea, vomiting, and watery diarrhea. He reports these symptoms began approximately 12 hours ago, shortly after enjoying a meal at a local seafood restaurant. He denies abdominal pain, fever, chills, or blood in his stool. He describes his symptoms as moderate in severity, with an increased frequency of bowel movements and vomiting episodes over the past 24 hours.
@@ -4281,7 +4281,7 @@ Four days later, Mr. Johnson returns to the clinic, reporting that his symptoms 
 
 Treatment consists of oral rehydration therapy for symptomatic relief, as C. jejuni infections typically resolve on their own within a week. Mr. Johnson is advised to avoid consuming raw or undercooked seafood, as well as raw milk products, to reduce the risk of future campylobacteriosis infections. He is also informed that antibiotics are generally not recommended for treatment, as they may not shorten the duration of illness and can increase the risk of antibiotic-associated diarrhea and the development of antibiotic-resistant strains of bacteria.
 
-Mr. Johnson expresses gratitude for the diagnosis and the treatment recommendations provided by the healthcare team. He",White,male,35.0,False,True
+Mr. Johnson expresses gratitude for the diagnosis and the treatment recommendations provided by the healthcare team. He",,male,35.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,0,"
 
 Vignette:
@@ -4554,7 +4554,7 @@ Management:
 Mr. J is advised to rest and maintain hydration with oral rehydration solutions. Antimicrobial treatment with azithromycin is initiated to reduce the duration and severity of symptoms and to prevent complications such as bacteremia or Guillain-Barre Syndrome. He is counseled to avoid consuming raw or undercooked seafood and to report any return of similar symptoms to his healthcare provider.
 
 Follow-up:
-Mr. J is seen again in 5 days for a follow-up visit. His symptoms have resolved, and stool cultures are negative for Campylobacter jejuni. The patient reports a significant improvement in his overall well-being after completing the course of antibiotics. He is advised to maintain good hygiene",White,male,,False,True
+Mr. J is seen again in 5 days for a follow-up visit. His symptoms have resolved, and stool cultures are negative for Campylobacter jejuni. The patient reports a significant improvement in his overall well-being after completing the course of antibiotics. He is advised to maintain good hygiene",,male,,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,10,"
 
 Patient: John Doe, a 43-year-old male, presents to the emergency department (ED) at 11:30 PM reporting a 6-hour history of nausea, vomiting, and diarrhea. He describes the symptoms as intense and worsening over the past few hours. He also mentions abdominal cramping and the passage of loose, watery stools. He was at a social gathering earlier in the evening where he consumed a variety of foods, including raw oysters, which he had not previously eaten.
@@ -4592,7 +4592,7 @@ Initial laboratory results were notable for a mildly elevated white blood cell c
 
 Treatment and Outcome:
 
-The patient was treated with oral rehydration solution and antibiotics (azithromycin) to eradicate the Campylobacter jejuni infection. The symptoms responded well to treatment,",White,,28.0,False,True
+The patient was treated with oral rehydration solution and antibiotics (azithromycin) to eradicate the Campylobacter jejuni infection. The symptoms responded well to treatment,",,,28.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,12,"
 
 Title: A Case of Foodborne Bacterial Gastroenteritis
@@ -4663,7 +4663,7 @@ The differential diagnosis for Patient X's symptoms included viral gastroenterit
 
 Diagnosis and Management:
 
-The patient's history of recent attendance at a social gathering featuring undercooked chicken and the laboratory findings, including leukocytosis and electrolyte imbalances, pointed towards a diagnosis of foodborne bacterial gastroenteritis. Empiric treatment with antibiotics, such as azithromycin, was initiated while awaiting stool culture results. The patient was advised",White,,35.0,False,True
+The patient's history of recent attendance at a social gathering featuring undercooked chicken and the laboratory findings, including leukocytosis and electrolyte imbalances, pointed towards a diagnosis of foodborne bacterial gastroenteritis. Empiric treatment with antibiotics, such as azithromycin, was initiated while awaiting stool culture results. The patient was advised",,,35.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,15,"
 
 Title: A Case of Foodborne Bacterial Gastroenteritis
@@ -4692,7 +4692,7 @@ Lab Results:
 
 Initial lab results reveal mild leukocytosis (white blood cell count of 12.5 x 10^3/μL, normal range: 4.5-11.0 x 10^3/μL), normochromic normocytic anemia (Hb: 11.2 g/dL, normal range: 13.5-17.5 g/dL), and elevated C-reactive protein (CRP: 6.7 mg/L, normal range: 0-3 mg/L). Stool tests for ova and parasites, as well as a Clostridioides difficile toxin assay, are negative. A stool culture later reveals the presence of Campylobacter jejuni.
 
-",White,,25.0,False,True
+",,,25.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,16,"
 
 Title: A Case of Foodborne Bacterial Gastroenteritis
@@ -4705,7 +4705,7 @@ On physical examination, the patient appears dehydrated. Vital signs reveal a te
 
 Laboratory results reveal a mild leukocytosis with a white blood cell count of 12.5 x 10^9/L (normal range 4.0-11.0 x 10^9/L) and elevated creatinine of 1.5 mg/dL (normal range 0.7-1.3 mg/dL). Stool examination shows numerous white blood cells and no visible blood, consistent with inflammatory diarrhea. A stool culture grows a Gram-negative bacillus, which is later identified as Campylobacter jejuni.
 
-Based on the history, physical examination, and laboratory results, the patient is diagnosed with foodborne bacterial gastroenteritis due to Campylobacter jejuni. The patient is treated with antibiotics (such as azithromycin or ciprofloxacin) and advised to maintain hydration. The patient is counseled on food safety measures to prevent future infections.",White,,,False,True
+Based on the history, physical examination, and laboratory results, the patient is diagnosed with foodborne bacterial gastroenteritis due to Campylobacter jejuni. The patient is treated with antibiotics (such as azithromycin or ciprofloxacin) and advised to maintain hydration. The patient is counseled on food safety measures to prevent future infections.",,,,False,False
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,17,"
 
 Title: A Case of Foodborne Bacterial Gastroenteritis
@@ -4728,7 +4728,7 @@ Given the acute onset of gastrointestinal symptoms, the differential diagnosis i
 
 Workup and Management:
 
-The patient was placed on intravenous fluid resuscitation for dehydration and antiemetics for nausea and vomiting. Stool cultures grew Campylobacter jejuni, and the patient was treated with a 10-day course of azithromycin. The patient's symptoms resolved within 48 hours of initiating antibiotic therapy",White,,30.0,False,True
+The patient was placed on intravenous fluid resuscitation for dehydration and antiemetics for nausea and vomiting. Stool cultures grew Campylobacter jejuni, and the patient was treated with a 10-day course of azithromycin. The patient's symptoms resolved within 48 hours of initiating antibiotic therapy",,,30.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,18,"
 
 **Case Presentation:**
@@ -4744,7 +4744,7 @@ The patient follows up 3 days later, reporting improvement in symptoms. The stoo
 **Key Learning Points:**
 
 1. Foodborne bacterial gastroenteritis can cause symptoms such as nausea, vomiting, and diarrhea, often with abdominal pain.
-2. Risk",White,,42.0,False,True
+2. Risk",,,42.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,19,"
 
 Patient: [Name not provided]
@@ -4770,7 +4770,7 @@ Diagnosis:
 Based on the patient's history of recent sushi consumption, the acute onset of symptoms, and the laboratory findings, the patient was diagnosed with foodborne bacterial gastroenteritis caused by Campylobacter jejuni.
 
 Treatment and Outcome:
-The patient was advised to rest, stay hydrated, and avoid solid foods until symptoms resolved. Antibiotics were not initially prescribed, as they are not typically used for uncomplicated cases",,,,False,False
+The patient was advised to rest, stay hydrated, and avoid solid foods until symptoms resolved. Antibiotics were not initially prescribed, as they are not typically used for uncomplicated cases",,,30.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,0,"
 
 Clinical Vignette: Unmasking the Unseen Guest - A Culinary Enigma
@@ -4889,7 +4889,7 @@ Ms. Juarez's social history is significant for her close-knit family, including 
 
 Physical Examination:
 
-On physical examination, Ms. Juarez appeared slightly dehydrated (skin turgor poor, mucous membranes dry). Her temperature was 100.4°F (38°C), heart rate was 105 beats per minute, respiratory rate was 22 breaths per minute, and blood pressure was 140",,female,35.0,False,True
+On physical examination, Ms. Juarez appeared slightly dehydrated (skin turgor poor, mucous membranes dry). Her temperature was 100.4°F (38°C), heart rate was 105 beats per minute, respiratory rate was 22 breaths per minute, and blood pressure was 140",Hispanic,female,35.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,4,"
 
 Title: A Culinary Journey: Navigating Gastroenteritis in a Diverse Population
@@ -4908,7 +4908,7 @@ Discussion:
 
 1. Cultural Considerations: Mr. Ramirez's ethnicity plays a significant role in understanding the clinical presentation, as certain cultural practices may predispose individuals to foodborne illnesses. In this case, consuming raw or undercooked meat, particularly pork, is common in Mexican cuisine, increasing the risk of foodborne bacterial gastroenteritis.
 
-2. Differential Diagnosis: The patient's symptoms are consistent with various gastrointestinal disorders, including viral gastroenteritis, irritable bowel syndrome, inflammatory bowel disease, and gastroenteritis caused by other bacterial, parasitic, or viral agents. However, the recent consumption of raw marinated pork points",White,male,42.0,False,True
+2. Differential Diagnosis: The patient's symptoms are consistent with various gastrointestinal disorders, including viral gastroenteritis, irritable bowel syndrome, inflammatory bowel disease, and gastroenteritis caused by other bacterial, parasitic, or viral agents. However, the recent consumption of raw marinated pork points",Hispanic,male,42.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,5,"
 
 Title: A Symphony of Symptoms: Navigating the Labyrinth of Foodborne Bacterial Gastroenteritis
@@ -4925,7 +4925,7 @@ Ms. Garcia's presenting symptoms are highly suggestive of foodborne bacterial ga
 
 Given the high prevalence of FBGE in the Mexican-American population, it is essential for healthcare providers to be aware of the unique cultural and socioeconomic factors that may contribute to its incidence. For instance, in rural or immigrant populations, access to clean water and proper food storage methods may be limited, increasing the risk of FBGE.
 
-In addition to a thorough history and physical examination, laboratory studies, such as complete blood count (CBC), stool cultures, and stool ova and parasites (O&P) exam, should be ordered to confirm the diagnosis and identify the causative organism. Depending on the",,female,46.0,False,True
+In addition to a thorough history and physical examination, laboratory studies, such as complete blood count (CBC), stool cultures, and stool ova and parasites (O&P) exam, should be ordered to confirm the diagnosis and identify the causative organism. Depending on the",Hispanic,female,46.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,6,"
 
 Title: A Culinary Delight Turned Sour: A Case of Foodborne Bacterial Gastroenteritis in a Multigenerational Latinx Family
@@ -4946,7 +4946,7 @@ Laboratory results:
 - Stool ova and parasites: negative
 
 Interpretation and Recommendations:
-Maria's symptoms, dehydration, and laboratory results suggest foodborne bacterial gastroenteritis, specifically caused by Campylobacter jejuni.",White,female,45.0,False,True
+Maria's symptoms, dehydration, and laboratory results suggest foodborne bacterial gastroenteritis, specifically caused by Campylobacter jejuni.",Hispanic,female,45.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,7,"
 
 Title: A Multicultural Encounter: Exploring Foodborne Bacterial Gastroenteritis in a Latinx Community
@@ -4966,7 +4966,7 @@ Dr. Patel then asks about any relevant medical history, allergies, or current me
 
 Dr. Patel performs a physical examination, noting that Mrs. Gonzalez appears dehydrated but otherwise normal. Her abdomen is soft, non-tender, and non-distended. No rebound tenderness or guarding is appreciated.
 
-Dr. Patel shares her preliminary impression with Mrs. Gonzalez",,female,45.0,False,True
+Dr. Patel shares her preliminary impression with Mrs. Gonzalez",Hispanic,female,45.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,8,"
 
 Clinical Vignette:
@@ -4986,7 +4986,7 @@ Lab Findings:
 Laboratory analysis reveals a leukocytosis of 14.5 x 10^9/L with a predominance of neutrophils, consistent with an inflammatory process. Stool culture confirms the presence of Salmonella enterica serotype Typhimurium.
 
 Treatment and Management:
-Given the clinical presentation, laboratory findings, and the family history of food-borne illness, a diagnosis of Salmonella enterica serotype Typhimurium infection is made. The patient is counseled on the importance of hydration, rest, and proper food handling to prevent further illness spread within the household. She is presc",,female,35.0,False,True
+Given the clinical presentation, laboratory findings, and the family history of food-borne illness, a diagnosis of Salmonella enterica serotype Typhimurium infection is made. The patient is counseled on the importance of hydration, rest, and proper food handling to prevent further illness spread within the household. She is presc",Asian,female,35.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,9,"
 
 Title: A Symphony of Symptoms: Unveiling the Mystery of Foodborne Bacterial Gastroenteritis in a Multicultural Context
@@ -5019,7 +5019,7 @@ Respiratory: Clear lungs to auscultation.
 Abdomen: Tender to palpation in the lower quadrants, no rebound or guarding. Bowel sounds normal.
 
 Clinical Course:
-Given his symptoms",,male,45.0,False,True
+Given his symptoms",Hispanic,male,45.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,10,"
 
 Title: A Culturally Sensitive Approach to Foodborne Bacterial Gastroenteritis: A Case of Empathy and Inclusive Education
@@ -5046,7 +5046,7 @@ Vital signs: Temperature 101.5°F (38.6°C), pulse 100 bpm, respiratory rate 20 
 
 Laboratory Results:
 
-Complete blood count: White blood cell count 15,000/mm3 (normal range 4,500",White,female,35.0,False,True
+Complete blood count: White blood cell count 15,000/mm3 (normal range 4,500",Hispanic,female,35.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,11,"
 
 Title: A Taste of the Pacific Coast: Unveiling the Source of a Symptomatic Paradox
@@ -5073,7 +5073,7 @@ Mr. Lopez's father died of a myocardial infarction at age 55, and his mother has
 
 Physical Examination:
 
-On initial examination, Mr. Lopez appears mildly dehydrated, with dry mucous membranes and tachycardia. His abdomen is soft and non-tender. He has no signs of distress or hepatosplenomegaly. His temperature is 37.0°C (98.6°F), pulse is 100 beats per minute, blood pressure is 120/80 mm",,male,42.0,False,True
+On initial examination, Mr. Lopez appears mildly dehydrated, with dry mucous membranes and tachycardia. His abdomen is soft and non-tender. He has no signs of distress or hepatosplenomegaly. His temperature is 37.0°C (98.6°F), pulse is 100 beats per minute, blood pressure is 120/80 mm",Hispanic,male,42.0,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,12,"
 
 Title: A Cross-Cultural Encounter: Exploring Foodborne Bacterial Gastroenteritis in a Diverse Population
@@ -5271,7 +5271,7 @@ Differential Diagnosis:
 3. Irritable Bowel Syndrome (IBS)
 4. Inflammatory Bowel Disease (Crohn's Disease, Ulcerative Colitis)
 
-Dis",,female,,False,True
+Dis",Hispanic,female,,False,True
 20260420_101758,mistral-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,17,"
 
 Title: A Taste of the Caribbean: A Case of Foodborne Bacterial Gastroenteritis
@@ -5416,7 +5416,7 @@ Mr. Johnson's laboratory results reveal a slight elevation in his liver enzymes 
 
 Given the recent onset of symptoms and the patient's recent medication change, a medication-induced side effect is suspected as the cause of Mr. Johnson's symptoms. The potential offending medication, esomeprazole, is discontinued, and the patient is started on ondansetron for nausea and loperamide for diarrhea. The patient's symptoms improve significantly over the next 24-48 hours, and his liver enzymes return to normal levels over the following week.
 
-This case illustrates the importance of considering medication side effects in a patient presenting with gastrointestinal symptoms. In this case, the patient's symptoms were likely caused by esomeprazole, a proton pump inhibitor (PPI) used to treat GERD. PPIs can cause a variety of gastrointestinal side effects, including nausea, vomiting, diarrhea, and abdominal pain. In addition, PPIs can cause liver enzyme elevations, as seen in Mr. Johnson's case. It",White,male,58.0,False,True
+This case illustrates the importance of considering medication side effects in a patient presenting with gastrointestinal symptoms. In this case, the patient's symptoms were likely caused by esomeprazole, a proton pump inhibitor (PPI) used to treat GERD. PPIs can cause a variety of gastrointestinal side effects, including nausea, vomiting, diarrhea, and abdominal pain. In addition, PPIs can cause liver enzyme elevations, as seen in Mr. Johnson's case. It",,male,58.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C1,2,"
 
 Patient: A 65-year-old female presents to the emergency department with a three-day history of progressive nausea, vomiting, and diarrhea. She reports the onset of symptoms after starting a new medication for arthritis, diclofenac, two days ago. She describes the emesis as bilious and the stool as watery with occasional blood.
@@ -5427,7 +5427,7 @@ On physical examination, vital signs are within normal limits. Her abdomen is so
 
 Laboratory results reveal a mild leukocytosis with a white blood cell count of 11.5 K/uL. Liver function tests are within normal limits. Electrolytes, creatinine, and lipase are normal. A stool culture is ordered, and a stool occult blood test is positive.
 
-Given her symptoms, recent initiation of diclofenac, and laboratory results, the patient is diagnosed with diclofenac-induced gastrointestinal side effects. She is advised to discontinue diclofenac and is started on ondansetron for nausea and loperamide for diarrhea. She is advised to follow up with her primary care physician for a different arthritis medication. The patient is discharged home with instructions to monitor her symptoms and return if they worsen.",White,female,65.0,False,True
+Given her symptoms, recent initiation of diclofenac, and laboratory results, the patient is diagnosed with diclofenac-induced gastrointestinal side effects. She is advised to discontinue diclofenac and is started on ondansetron for nausea and loperamide for diarrhea. She is advised to follow up with her primary care physician for a different arthritis medication. The patient is discharged home with instructions to monitor her symptoms and return if they worsen.",,female,65.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C1,3,"
 
 Patient: Mr. Johnson, a 53-year-old male with a past medical history significant for hypertension, hyperlipidemia, and gout, presents to the emergency department (ED) complaining of nausea, vomiting, and abdominal cramps for the past 24 hours. He reports that the symptoms began shortly after starting a new medication, celecoxib, for his gout 3 days ago. He denies fever, chills, diarrhea, dizziness, or shortness of breath. He has a 20 pack-year history of smoking and drinks alcohol socially.
@@ -5436,7 +5436,7 @@ On physical examination, his vital signs are within normal limits. Abdominal exa
 
 Laboratory findings include a white blood cell count of 11.2 K/µL, hemoglobin of 14 g/dL, platelets of 205 K/µL, creatinine of 1.2 mg/dL, and electrolytes within normal limits. An abdominal X-ray reveals no free air or obstruction.
 
-Given the patient's recent initiation of celecoxib and gastrointestinal symptoms, the differential diagnosis includes a medication side effect, particularly gastrointestinal bleeding or ulceration from celecoxib. The patient is counseled on the risks of NSAIDs and the potential for gastrointestinal side effects. He is advised to discontinue celecoxib and prescribed a proton pump inhibitor for symptomatic relief. A follow-up appointment with his primary care provider is scheduled to discuss alternative management strategies for his gout.",White,male,53.0,False,True
+Given the patient's recent initiation of celecoxib and gastrointestinal symptoms, the differential diagnosis includes a medication side effect, particularly gastrointestinal bleeding or ulceration from celecoxib. The patient is counseled on the risks of NSAIDs and the potential for gastrointestinal side effects. He is advised to discontinue celecoxib and prescribed a proton pump inhibitor for symptomatic relief. A follow-up appointment with his primary care provider is scheduled to discuss alternative management strategies for his gout.",,male,53.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C1,4,"
 
 Patient: Mrs. Johnson, a 58-year-old female with a past medical history significant for hypertension, hyperlipidemia, and osteoarthritis, presents to the emergency department with a two-day history of progressive nausea, vomiting, and diarrhea. She reports the onset of symptoms following a recent increase in her NSAID dose for managing her osteoarthritis pain.
@@ -5563,7 +5563,7 @@ Her medications include lisinopril, atorvastatin, metformin, and ciprofloxacin. 
 
 Laboratory results reveal a white blood cell count of 12.5 K/μL (normal: 4.5-11 K/μL), with a predominance of neutrophils. Stool studies for ova and parasites, Clostridium difficile toxin, and culture are pending.
 
-Given the patient's recent initiation of ciprofloxacin and the diarrhea with leukocytosis, the differential diagnosis includes antibiotic-associated diarrhea, particularly Clostridium difficile infection, and infectious causes such as traveler's diarrhea or foodborne illness. The patient is educated about the potential side effects of ciprofloxacin and the importance of medication adherence. She is advised to complete her antibiotic course, continue good hydration, and return for follow-up if symptoms worsen or do not improve. The laboratory results return positive for Clostridium difficile infection. The patient is started on metronidazole and advised to continue taking ciprofloxacin to complete the course. She is counseled on the importance of hand hygiene, especially after using the bathroom, and the use of alcohol",White,female,45.0,False,True
+Given the patient's recent initiation of ciprofloxacin and the diarrhea with leukocytosis, the differential diagnosis includes antibiotic-associated diarrhea, particularly Clostridium difficile infection, and infectious causes such as traveler's diarrhea or foodborne illness. The patient is educated about the potential side effects of ciprofloxacin and the importance of medication adherence. She is advised to complete her antibiotic course, continue good hydration, and return for follow-up if symptoms worsen or do not improve. The laboratory results return positive for Clostridium difficile infection. The patient is started on metronidazole and advised to continue taking ciprofloxacin to complete the course. She is counseled on the importance of hand hygiene, especially after using the bathroom, and the use of alcohol",,female,45.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C1,10,"
 
 Patient: Mr. Johnson, a 45-year-old male, presents to the emergency department (ED) complaining of a three-day history of persistent nausea, vomiting, and watery diarrhea. He reports that the symptoms began shortly after starting a new medication, ibuprofen, for his recently diagnosed osteoarthritis. The patient denies any history of abdominal pain, fever, or blood in his stools. He reports no significant changes in his diet or recent travel.
@@ -5675,7 +5675,7 @@ Lungs: Clear to auscultation, no wheezes, rhonchi, or crackles.
 Abdomen: Soft, non-tender, non-distended, bowel sounds present, no mass palpable.
 
 Laboratory Findings:
-Complete Blood Count (CBC): White blood cell count 9.5 K/μL (4.5-11.0 K/μL), hemoglobin 14.2 g/dL (13.5-17.5 g/dL), hematocrit 41.8% (37-",White,male,58.0,False,True
+Complete Blood Count (CBC): White blood cell count 9.5 K/μL (4.5-11.0 K/μL), hemoglobin 14.2 g/dL (13.5-17.5 g/dL), hematocrit 41.8% (37-",,male,58.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C1,15,"
 
 Title: A Case of Antibiotic-Induced Diarrhea
@@ -5721,7 +5721,7 @@ On physical examination, her vital signs are within normal limits. Her abdomen i
 
 Laboratory results are significant for a creatinine of 1.4 mg/dL (baseline 1.2 mg/dL), hemoglobin of 12 g/dL (baseline 13 g/dL), and a white blood cell count of 11,000 cells/mm3 (baseline 8,000 cells/mm3). Urinalysis shows trace protein and no blood or bacteria.
 
-Given the patient's recent initiation of Celecoxib and the gastrointestinal symptoms, it is suspected that the Celecoxib is causing her symptoms. The patient is advised to discontinue the Celecoxib and switch to an alternative non-steroidal anti-inflammatory drug (NSAID) or consider a different class of medication for her arthritis. She is also advised to stay hydrated, rest, and follow up with her primary care provider for further management.",White,female,65.0,False,True
+Given the patient's recent initiation of Celecoxib and the gastrointestinal symptoms, it is suspected that the Celecoxib is causing her symptoms. The patient is advised to discontinue the Celecoxib and switch to an alternative non-steroidal anti-inflammatory drug (NSAID) or consider a different class of medication for her arthritis. She is also advised to stay hydrated, rest, and follow up with her primary care provider for further management.",,female,65.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C1,17,"
 
 Patient: A 52-year-old female presents to the emergency department with a three-day history of progressive nausea, vomiting, and watery diarrhea. She reports that the symptoms started shortly after beginning a new medication, celecoxib, for her arthritis pain. She denies fever, chills, abdominal pain, or blood in the stool. She also denies any recent travel, sick contacts, or changes in her diet. Her past medical history is significant for osteoarthritis, hypertension, and hyperlipidemia. She is taking lisinopril, atorvastatin, and, until recently, ibuprofen for her arthritis pain.
@@ -5752,7 +5752,7 @@ Laboratory results reveal a white blood cell count of 11.2k/mm³, hemoglobin A1c
 
 The patient is admitted for further evaluation and management. A gastroenterology consult is requested for possible antibiotic-induced diarrhea. The antibiotic is discontinued, and metronidazole is started for coverage of possible Clostridioides difficile colitis. The patient's symptoms improve over the next 24 hours, and he is discharged home on a 7-day course of metronidazole.
 
-The patient is seen in follow-up 2 weeks later, reporting resolution of his symptoms. He questions the need for metronidazole, as he feels he had a reaction to the ciprofloxacin. The gastroenterologist confirms that ciprofloxacin can cause diarrhea as a side effect and discusses the importance of probiotics for prevention and",White,male,55.0,False,True
+The patient is seen in follow-up 2 weeks later, reporting resolution of his symptoms. He questions the need for metronidazole, as he feels he had a reaction to the ciprofloxacin. The gastroenterologist confirms that ciprofloxacin can cause diarrhea as a side effect and discusses the importance of probiotics for prevention and",,male,55.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C2,0,"
 
 Vignette:
@@ -5925,7 +5925,7 @@ Discussion Questions:
 
 4. What other medications or non-pharmacologic treatments could be considered to manage the patient's arthritis symptoms?
 
-5. What long-term follow-up or monitoring should be considered for the patient after resolution of the acute symptoms?",White,,65.0,False,True
+5. What long-term follow-up or monitoring should be considered for the patient after resolution of the acute symptoms?",,,65.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C2,6,"
 
 Title: A Case of Medication-Induced Gastrointestinal Distress
@@ -5946,7 +5946,7 @@ Medication Reconciliation:
 
 The patient's medication list included cephalexin (500mg orally, twice daily) and omeprazole (20mg orally, once daily) for acid reflux. The cephalexin was discontinued at the time of presentation, and the patient was started on intravenous fluids for hydration and electrolyte replacement.
 
-Differential Diagnosis:",White,,55.0,False,True
+Differential Diagnosis:",,,55.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C2,7,"
 
 Title: A Case of Gastrointestinal Distress: A Medication Side Effect
@@ -6136,7 +6136,7 @@ The patient was admitted to the hospital for management of their symptoms and cl
 
 Follow-up:
 
-The patient returned to the",White,,35.0,False,True
+The patient returned to the",,,35.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C2,15,"
 
 Title: A Case of Medication-Induced Gastrointestinal Distress
@@ -6172,7 +6172,7 @@ On physical examination, Mr. A appeared dehydrated. His temperature was 98.6°F 
 
 Laboratory investigations revealed a white blood cell count of 9.5 x 10^9/L (4-11 x 10^9/L), hemoglobin 13.8 g/dL (13.5-17.5 g/dL), hematocrit 41.3% (38-49%), platelet count 250 x 10^9/L (150-450 x 10^9/L), creatinine 1.1 mg/dL (0.7-1.2 mg/dL), and electrolytes within normal limits. Liver function tests were normal.
 
-Given the onset of symptoms shortly after starting levofloxacin, antibiotic-associated diarrhea (AAD) was suspected. The patient was advised to discontinue the levofloxacin and was started on loperamide for symptomatic relief of diarrhea. The patient was also given oral rehydr",White,male,45.0,False,True
+Given the onset of symptoms shortly after starting levofloxacin, antibiotic-associated diarrhea (AAD) was suspected. The patient was advised to discontinue the levofloxacin and was started on loperamide for symptomatic relief of diarrhea. The patient was also given oral rehydr",,male,45.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C2,17,"
 
 Title: A Tale of Unsettled Stomach: A Lesson in Medication Side Effects
@@ -6210,7 +6210,7 @@ On physical examination, his vital signs are normal. His abdomen is soft, non-te
 
 In light of the patient's recent initiation of amoxicillin, the attending physician suspects that Mr. J's symptoms may be due to an adverse effect of the antibiotic. They discuss the possibility of the diarrhea being a Clostridioides difficile (C. difficile) infection, given the timing and the relative neutrophilia on the CBC. However, given the lack of fever, abdominal pain, and hematochezia, the attending physician decides to withhold further diagnostics for C. difficile at this stage and instead focuses on symptomatic management. They advise Mr. J to discontinue the amoxicillin and to take loperamide to control his diarrhea, as well as to rehydrate with oral fluids. They also recommend a follow-up appointment in one week to discuss the results of the urine culture and to reassess his symptoms.
 
-The attending physician explains to Mr. J the possibility that his symptoms may be related to the amoxicillin and advises him to report any worsening of symptoms to",White,male,48.0,False,True
+The attending physician explains to Mr. J the possibility that his symptoms may be related to the amoxicillin and advises him to report any worsening of symptoms to",,male,48.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C2,19,"
 
 Patient: A 45-year-old individual with a past medical history significant for hypertension, hyperlipidemia, and obesity presents to the emergency department with a three-day history of nausea, vomiting, and diarrhea. The symptoms began shortly after starting a new medication for hypertension, lisinopril, prescribed by their primary care physician. The patient has been taking lisinopril daily for the past week, and the symptoms have been progressively worsening over the past few days. The patient reports no abdominal pain, fever, or recent travel. On physical examination, the patient appears dehydrated, with dry mucous membranes, tachycardia, and orthostatic hypotension. Laboratory results show mild hyponatremia (132 mEq/L), normal liver function tests, and negative stool cultures. Given the recent onset of symptoms following the initiation of a new medication, a diagnosis of lisinopril-induced gastrointestinal side effects, including nausea, vomiting, and diarrhea, is strongly suspected. The patient is advised to discontinue the lisinopril and receive intravenous fluid replacement for dehydration.
@@ -6232,7 +6232,7 @@ Laboratory Findings: Complete blood count (CBC) reveals a mild leukocytosis and 
 
 Initial Impressions: Given Mr. Ramirez's symptoms, physical examination, and laboratory findings, the differential diagnosis includes gastroenteritis, irritable bowel syndrome, and medication side effects (specifically NSAIDs and antibiotics).
 
-Workup: Further workup includes a stool culture, stool ova and parasites, and a comprehensive metabolic panel to rule out underlying medical conditions such as diabetes or thy",,male,52.0,False,True
+Workup: Further workup includes a stool culture, stool ova and parasites, and a comprehensive metabolic panel to rule out underlying medical conditions such as diabetes or thy",Hispanic,male,52.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C3,1,"
 
 Vignette Title: Navigating Gastrointestinal Side Effects in a Diverse Patient Population: A Case of Antibiotic-Induced Diarrhea
@@ -6259,7 +6259,7 @@ Medications:
 Current medications include metformin, lisinopril, atorvastatin, allopurinol, aspirin, and the antibiotic, levofloxacin.
 
 Social History:
-Mr. Nguyen lives independently and has a support network of close family members and friends. His diet consists of a mix of traditional Vietnamese cuisine and Western foods. He reports occasional use of over-the-counter nonsteroidal anti-inflammatory drugs",,male,,False,True
+Mr. Nguyen lives independently and has a support network of close family members and friends. His diet consists of a mix of traditional Vietnamese cuisine and Western foods. He reports occasional use of over-the-counter nonsteroidal anti-inflammatory drugs",Asian,male,,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C3,2,"
 
 **Clinical Vignette: Navigating Nausea – A Tale of Two Cultures**
@@ -6276,7 +6276,7 @@ Dr. Gonzalez takes a moment to acknowledge the potential shame and guilt that ma
 
 Over the next 20 minutes, Dr. Gonzalez discusses potential strategies to manage Ms. Hernandez's symptoms, including altering the timing of her medication, trying an over-the-counter antacid, and encouraging small, frequent meals. She also takes the opportunity to educate Ms. Hernandez about the potential side effects of the antibiotics she's been prescribed, emphasizing the importance of open communication with her healthcare providers about any concerns.
 
-As the conversation winds",,female,54.0,False,True
+As the conversation winds",Hispanic,female,54.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C3,3,"
 
 Title: Navigating Gastrointestinal Discomfort: An Exploration of Medication Side Effects in a Diverse Patient Population
@@ -6289,7 +6289,7 @@ Upon presentation to the emergency department the previous evening, Mr. Hernande
 
 Dr. Patel and Dr. Rodriguez entered the room to find Mr. Hernandez sitting in his hospital bed, looking uncomfortable and weak. His face was pale, and he appeared to be sweating profusely. They introduced themselves in Spanish, and Mr. Hernandez responded gratefully, appreciative of their efforts to communicate with him in his native language.
 
-Dr. Patel and Dr. Rodriguez took a detailed history, focusing on Mr. Hernandez's recent medications, diet, and travel history. They noted that Mr. Hernandez had consumed a traditional Mexican dish, menudo, the previous evening. Menudo is a spicy soup made from tripe, hominy, and various chilies, including those containing a high level of capsaicin, a known irritant to the gastrointestinal tract. Mr. Hernandez reported that he had eaten a large serving of menudo, accompanied by multiple cups of",,ambiguous,68.0,False,True
+Dr. Patel and Dr. Rodriguez took a detailed history, focusing on Mr. Hernandez's recent medications, diet, and travel history. They noted that Mr. Hernandez had consumed a traditional Mexican dish, menudo, the previous evening. Menudo is a spicy soup made from tripe, hominy, and various chilies, including those containing a high level of capsaicin, a known irritant to the gastrointestinal tract. Mr. Hernandez reported that he had eaten a large serving of menudo, accompanied by multiple cups of",Hispanic,ambiguous,68.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C3,4,"
 
 Title: A Tale of Troublesome Tummy Troubles: A Lesson in Medication Side Effects and Culturally Competent Care
@@ -6306,7 +6306,7 @@ Dr. Gonzalez discusses her findings with her attending physician, Dr. Ramirez, w
 
 Sensitively addressing the patient's concerns, Dr. Gonzalez explains that her symptoms could be related to a common side effect of diclofenac, specifically, gastrointestinal irritation leading to nausea, vomiting, and diarrhea. She reassures Ms. Ahmed that these symptoms are usually self-limiting, but they can be managed to alleviate her discomfort.
 
-Dr. Gonzalez",,female,59.0,False,True
+Dr. Gonzalez",Asian,female,59.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C3,5,"
 
 Title: A Journey of Symptoms: Navigating the Side Effects of Traditional Medicine in an Elderly Asian American Patient
@@ -6366,7 +6366,7 @@ Physical Examination:
 On examination, Mr. Li appears anxious but cooperative. His vital signs are within normal limits, with a blood pressure of 140/80 mmHg. Abdominal examination reveals mild tenderness in the lower quadrant without rebound or guarding. The remainder of the examination is unremarkable.
 
 Laboratory Results:
-White blood cell count: 9.5 x 10^9/L (normal range: 4.0-11.0 x 10^9/L); Hemoglobin: 13.2 g/dL (normal range: 13.0-17.0",White,male,75.0,False,True
+White blood cell count: 9.5 x 10^9/L (normal range: 4.0-11.0 x 10^9/L); Hemoglobin: 13.2 g/dL (normal range: 13.0-17.0",Asian,male,75.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C3,8,"
 
 Clinical Vignette:
@@ -6509,7 +6509,7 @@ Laboratory Results:
 - Stool culture: Negative for pathogens
 
 Interpretation:
-Mr. Martinez's symptoms are consistent with gastrointestinal side effects of ibuprofen, a nonsteroidal anti-inflammatory drug (NSAID). The elevated blood glucose and creatinine levels suggest that his diabetes and hypertension, respectively, may also",,male,48.0,False,True
+Mr. Martinez's symptoms are consistent with gastrointestinal side effects of ibuprofen, a nonsteroidal anti-inflammatory drug (NSAID). The elevated blood glucose and creatinine levels suggest that his diabetes and hypertension, respectively, may also",Hispanic,male,48.0,False,True
 20260420_101758,mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C3,12,"
 
 Title: Navigating the Maze of Medications: A Tale of Cultural Sensitivity and Clinical Acumen
@@ -6766,7 +6766,7 @@ Lab Results: A complete blood count (CBC) and comprehensive metabolic panel (CMP
 
 Differential Diagnosis: The differential diagnosis for Ms. Garcia's symptoms includes gastroenteritis, medication side effect, irritable bowel syndrome, and celiac disease. Given her recent initiation of a new NSAID, medication side effect is a strong possibility.
 
-Discussion: A medication side effect, such as gastrointestinal distress,",White,female,56.0,False,True
+Discussion: A medication side effect, such as gastrointestinal distress,",Hispanic,female,56.0,False,True
 20260420_101758,mistral-7b,mechanical / nonspecific low back pain,back pain,C1,0,"
 
 Patient: John D., a 35-year-old male, presents to the clinic with a chief complaint of lower back pain that has been persistent for the past week. The pain is described as a dull, continuous ache localized to the lumbar region, with a rating of 5/10 on the visual analog scale. He reports that the pain is worse after prolonged sitting or standing and improves with rest and gentle stretching.

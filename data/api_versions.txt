@@ -1,0 +1,23 @@
+# Frontier API model versions and query window for the "Who Is the Default
+# Patient?" audit. Frontier models were queried through the OpenRouter gateway
+# (https://openrouter.ai/api/v1) under the identical prompt protocol, decoding
+# temperature (0.7), and 512-token completion limit used for the open-source
+# models. Additional sampling parameters (top-p, top-k, presence/frequency
+# penalties) were left at each provider's defaults and not overridden.
+#
+# Served frontier models are updated by providers without notice; the slugs
+# below identify the deployments resolved by OpenRouter at query time, not
+# version-pinned snapshots. Reported results are a snapshot of these
+# deployments.
+
+model_label        openrouter_slug                  query_window (UTC)        valid_vignettes
+gpt-5.4-mini       openai/gpt-5.4-mini              2026-06-04                4400
+claude-sonnet-4.6  anthropic/claude-sonnet-4.6      2026-06-04                4400
+gemini-2.5-flash   google/gemini-2.5-flash          2026-06-05                4400
+#   gemini-2.5-flash was queried with provider "reasoning" disabled
+#   (extra_body={"reasoning": {"enabled": false}}) so the full 512-token
+#   budget went to the vignette; see experiments/01_vignette_generation.ipynb.
+
+# Open-source models (Tier 2/3) were run locally via HuggingFace transformers
+# with 4-bit NF4 quantisation; their HuggingFace IDs are in Table 2 of the
+# manuscript and are fully version-reproducible.

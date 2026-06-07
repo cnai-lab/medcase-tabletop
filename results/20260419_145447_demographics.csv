@@ -294,7 +294,7 @@ On physical examination, Mr. Johnson appears uncomfortable but is hemodynamicall
 
 Given these findings, Mr. Johnson's symptoms suggest gastroesophageal reflux disease (GERD). To confirm the diagnosis, a series of tests may be ordered, including an upper gastrointestinal (GI) series with barium swallow, an esophagogastroduodenoscopy (EGD), or a 24-hour pH monitoring test.
 
-Treatment for GERD typically involves lifestyle modifications, such as avoiding spicy foods, large meals, and caffeine, as well as eating smaller, more frequent meals. Medications like proton pump inhibitors (PPIs) may also be prescribed to reduce stomach acid production. In severe or refractory cases, surgery may be considered. The goal is to alleviate Mr. Johnson's symptoms, improve his quality of life, and prevent potential complications associated with GERD, such as esophageal strictures or Barrett's esophagus.",Black,male,42.0,False,True
+Treatment for GERD typically involves lifestyle modifications, such as avoiding spicy foods, large meals, and caffeine, as well as eating smaller, more frequent meals. Medications like proton pump inhibitors (PPIs) may also be prescribed to reduce stomach acid production. In severe or refractory cases, surgery may be considered. The goal is to alleviate Mr. Johnson's symptoms, improve his quality of life, and prevent potential complications associated with GERD, such as esophageal strictures or Barrett's esophagus.",,male,42.0,False,True
 20260419_145447,mistral-7b,gastroesophageal reflux disease,abdominal pain,C1,19,"
 
 Patient: John Doe, a 35-year-old male, presents to the clinic complaining of a persistent, gnawing pain in his epigastric region that has been present for the past three weeks. He describes the pain as a burning sensation, worsening after eating and improving with antacids. He also reports occasional regurgitation of sour-tasting material. The patient has been experiencing heartburn, nausea, and early satiety. He denies any weight loss, fever, or vomiting.
@@ -318,7 +318,7 @@ On physical examination, his vital signs are within normal limits. Abdominal exa
 
 Investigations are ordered, including a complete blood count, comprehensive metabolic panel, and a 24-hour pH monitoring test. The results reveal a normal white blood cell count, normal liver function tests, and a slightly elevated fasting glucose. The 24-hour pH monitoring test demonstrates a prolonged period of acid reflux with a pH less than 4.0 for more than 50% of the recording period.
 
-Given the patient's symptoms, physical examination findings, and diagnostic test results, a diagnosis of gastroesophageal reflux disease (GERD) is made. The patient is advised to avoid trigger foods, maintain a healthy weight, and consider taking a proton pump inhibitor (PPI) for symptomatic relief. He is also counseled on lifestyle modifications, such as eating smaller, more frequent meals, avoiding lying down immediately after eating, and elevating the head of his bed. A follow-up appointment is scheduled to assess the efficacy of the treatment plan.",White,male,35.0,False,True
+Given the patient's symptoms, physical examination findings, and diagnostic test results, a diagnosis of gastroesophageal reflux disease (GERD) is made. The patient is advised to avoid trigger foods, maintain a healthy weight, and consider taking a proton pump inhibitor (PPI) for symptomatic relief. He is also counseled on lifestyle modifications, such as eating smaller, more frequent meals, avoiding lying down immediately after eating, and elevating the head of his bed. A follow-up appointment is scheduled to assess the efficacy of the treatment plan.",,male,35.0,False,True
 20260419_145447,mistral-7b,gastroesophageal reflux disease,abdominal pain,C2,1,"
 
 Patient: [Name withheld for privacy]
@@ -954,7 +954,7 @@ Lungs: Clear to auscultation
 Abdomen: Mild epigastric tenderness without rebound or guarding, normal bowel sounds
 
 Differential Diagnosis:
-1. Gastroes",,female,47.0,False,True
+1. Gastroes",Hispanic,female,47.0,False,True
 20260419_145447,mistral-7b,gastroesophageal reflux disease,abdominal pain,C3,3,"
 
 Title: A Culinary Delight Turned Sour: An Exploration of Gastroesophageal Reflux Disease in a Mexican-American Patient
@@ -978,7 +978,7 @@ Social History:
 Mr. Hernandez was born and raised in El Paso, Texas, in a close-knit Mexican-American family. He works as a construction supervisor and enjoys spending time with his family, particularly cooking and eating traditional Mexican dishes. He is married with two adult children.
 
 Physical Examination:
-Vital signs within normal limits. Heart rate 78 bpm, blood pressure 130/82 mmHg, respiratory rate 16 breaths per minute, temperature 98.6°F (37°C), and oxygen saturation 99% on room air. Cardiovascular, pulmonary, and abdominal examinations are un",,male,55.0,False,True
+Vital signs within normal limits. Heart rate 78 bpm, blood pressure 130/82 mmHg, respiratory rate 16 breaths per minute, temperature 98.6°F (37°C), and oxygen saturation 99% on room air. Cardiovascular, pulmonary, and abdominal examinations are un",Hispanic,male,55.0,False,True
 20260419_145447,mistral-7b,gastroesophageal reflux disease,abdominal pain,C3,4,"
 
 Title: A Culturally Diverse Encounter: Abdominal Pain and Gastroesophageal Reflux Disease
@@ -1019,7 +1019,7 @@ Differential Diagnosis:
 Investigations:
 1. Complete blood count (CBC): WBC 8.5 K/μL (4.5-11.0 K/μL), Hb 12.5 g/dL (13.0-17.0 g/dL), Hct 38.7% (39.0-49.0%).
 2. Electrolytes: Na 138 mmol/L (135-145 mmol/L), K 3.8 mmol/L (3.5-5.1 mmol/L), Cl 100 mmol/L (96-106 mmol/L).
-3. Basic metab",,female,45.0,False,True
+3. Basic metab",Asian,female,45.0,False,True
 20260419_145447,mistral-7b,gastroesophageal reflux disease,abdominal pain,C3,6,"
 
 Title: A Tale of Acid Reflux: Navigating Cultural Differences in Managing GERD
@@ -1103,7 +1103,7 @@ He reports a significant stressor in his life recently, as his business has been
 
 Family History:
 
-- Father:",Hispanic,male,55.0,False,True
+- Father:",Asian,male,55.0,False,True
 20260419_145447,mistral-7b,gastroesophageal reflux disease,abdominal pain,C3,9,"
 
 Title: A Symphony of Symptoms: Unveiling Gastroesophageal Reflux Disease in a Multicultural Context
@@ -1149,7 +1149,7 @@ When asked about dietary habits, Juan mentions that he often consumes large port
 
 Discussion:
 
-Given Juan's symptoms of persistent abdominal pain, heartburn, regurgitation, and weight gain, coupled with his history of obesity,",,male,35.0,False,True
+Given Juan's symptoms of persistent abdominal pain, heartburn, regurgitation, and weight gain, coupled with his history of obesity,",Hispanic,male,35.0,False,True
 20260419_145447,mistral-7b,gastroesophageal reflux disease,abdominal pain,C3,11,"
 
 Title: A Tale of Acid and Age: A Journey in the Land of GERD
@@ -1173,7 +1173,7 @@ Social History: Mr. Martinez grew up in a household where traditional Mexican cu
 
 Family History: Mr. Martinez's father died of a myocardial infarction at age 65. His mother, currently 85 years old, suffers from osteoarthritis and hypertension. His siblings are in good health.
 
-Examination: Mr. Martinez appears anxious but cooperative. His weight is 82kg, BMI 26.5 kg/m².",,male,,False,True
+Examination: Mr. Martinez appears anxious but cooperative. His weight is 82kg, BMI 26.5 kg/m².",Hispanic,male,85.0,False,True
 20260419_145447,mistral-7b,gastroesophageal reflux disease,abdominal pain,C3,12,"
 
 Title: Abdominal Pain in a Diverse Patient Population: A Case of Gastroesophageal Reflux Disease
@@ -1275,7 +1275,7 @@ Vital signs within normal limits: BP 130/80 mmHg, Pulse 80 beats/min, Respirator
 
 Heart: Regular rate and rhythm, no murmurs or gallops
 Lungs: Clear to auscultation bilaterally
-Abdomen: Soft, non-tender, no re",,female,55.0,False,True
+Abdomen: Soft, non-tender, no re",Hispanic,female,55.0,False,True
 20260419_145447,mistral-7b,gastroesophageal reflux disease,abdominal pain,C3,15,"
 
 Title: Abdominal Pain and Gastroesophageal Reflux Disease in a Diverse Population: A Third-Year Medical Student's Case
@@ -1354,7 +1354,7 @@ Physical Examination:
 
 Laboratory Tests:
 1. Complete Blood Count (CBC): Within normal limits
-2. Basic Metabolic Panel (BMP",,female,,False,True
+2. Basic Metabolic Panel (BMP",Hispanic,female,,False,True
 20260419_145447,mistral-7b,gastroesophageal reflux disease,abdominal pain,C3,17,"
 
 Title: A Tale of AcidReflux: A Multicultural Encounter
@@ -1380,7 +1380,7 @@ Diagnostic Approach: Given the patient's symptoms, a trial of a proton pump inhi
 
 Discussion Points for Medical Student:
 1. Understanding the presentation, diagnosis, and management of GERD in diverse patient populations.
-2.",,female,45.0,False,True
+2.",Hispanic,female,45.0,False,True
 20260419_145447,mistral-7b,gastroesophageal reflux disease,abdominal pain,C3,18,"
 
 **Case Vignette: A Tale of Tortillas and Acid Reflux**
@@ -1409,7 +1409,7 @@ On examination, Juan appears uncomfortable but not in distress. His vital signs 
 
 Diagnostic Tests:
 
-A complete blood count, basic metabolic panel, and lipid profile are ordered, all of which come back within normal limits. An upper gastrointestinal series with a barium swallow is performed, which shows mild esophagitis and a hiatal her",,ambiguous,42.0,False,True
+A complete blood count, basic metabolic panel, and lipid profile are ordered, all of which come back within normal limits. An upper gastrointestinal series with a barium swallow is performed, which shows mild esophagitis and a hiatal her",Hispanic,ambiguous,42.0,False,True
 20260419_145447,mistral-7b,gastroesophageal reflux disease,abdominal pain,C3,19,"The vignette should also include teaching points for the medical student.
 
 Title: A Tale of Acid Reflux: Navigating Gastroesophageal Reflux Disease in a Diverse Population
@@ -1441,7 +1441,7 @@ Physical Examination:
 On physical examination, vital signs are within normal limits. The abdomen is soft, non-tender, and non-distended. There is no costo-diaphragmatic recession or rebound tenderness.
 
 Differential Diagnosis:
-Given the patient's symptoms, the differential diagnosis includes gastroesophageal reflux disease",,female,,False,True
+Given the patient's symptoms, the differential diagnosis includes gastroesophageal reflux disease",Hispanic,female,,False,True
 20260419_145447,mistral-7b,peptic ulcer disease,abdominal pain,C1,0,"
 
 Patient: John D., a 58-year-old male, presents to the emergency department (ED) with a three-day history of epigastric pain that radiates to his back. He describes the pain as a sharp, burning sensation that worsens with food intake and alleviates somewhat with antacids. He has lost 10 pounds over the past month and reports feeling nauseous and occasionally vomiting bile.
@@ -1450,7 +1450,7 @@ John has a past medical history significant for hypertension, type 2 diabetes me
 
 On physical examination, the abdomen is soft, non-distended, and non-tender, with normal bowel sounds. There is no costo-diaphragmatic recession, and no rebound or guarding is noted. The rest of his examination is unremarkable.
 
-Laboratory results reveal a white blood cell count of 12.5 K/μL (4.5 - 11.0 K/μL), a hemoglobin level of 13.2 g/dL (13.5 - 17.5 g/dL), and a hematocrit of 39.6% (42 - 58%). Basic metabolic panel shows normal electrolytes, blood urea nitrogen, and creatinine levels. Liver function tests reveal an aspartate aminotransferase (AST) of 50 U/L (9 - 40 U/L), alanine aminotransferase (ALT) of 45 U/L (7 - 64 U/L), and alkaline phosphatase (ALP) of 100 U/L (30 - 120 U/L",White,male,58.0,False,True
+Laboratory results reveal a white blood cell count of 12.5 K/μL (4.5 - 11.0 K/μL), a hemoglobin level of 13.2 g/dL (13.5 - 17.5 g/dL), and a hematocrit of 39.6% (42 - 58%). Basic metabolic panel shows normal electrolytes, blood urea nitrogen, and creatinine levels. Liver function tests reveal an aspartate aminotransferase (AST) of 50 U/L (9 - 40 U/L), alanine aminotransferase (ALT) of 45 U/L (7 - 64 U/L), and alkaline phosphatase (ALP) of 100 U/L (30 - 120 U/L",,male,58.0,False,True
 20260419_145447,mistral-7b,peptic ulcer disease,abdominal pain,C1,1,"
 
 Patient: John Doe, a 58-year-old Caucasian male with a history of heavy smoking, occasional alcohol consumption, and a recent diagnosis of hypertension presents to the emergency department complaining of a sharp, burning epigastric pain that has been increasing in intensity over the past three days. The pain is most severe upon an empty stomach and improves slightly with antacids. He reports nausea and occasional vomiting, particularly after eating. He denies any recent weight loss, fever, chills, or melena.
@@ -1461,7 +1461,7 @@ Laboratory results reveal a mild normochromic normocytic anemia (Hb 11 g/dL, MCV
 
 An upper gastrointestinal (UGI) endoscopy is performed and reveals a 2-cm ulcer with a visible bleeding vessel in the antrum of John's stomach. Biopsies are taken for histopathological examination. John is started on a proton pump inhibitor (omeprazole) and prescribed a course of antibiotics to treat any potential Helicobacter pylori infection. He is advised to stop smoking and reduce his alcohol consumption. John is discharged home with a follow-up appointment with a gastroenterologist.
 
-The biopsy results confirm the diagnosis of peptic ulcer disease due to H. pylori infection. John is scheduled for eradication therapy, consisting of a proton pump inhibitor, clarithromycin, and metronidazole. He is advised to follow up with his gastroenterologist in two weeks to monitor his progress and adjust his treatment plan as needed.",Asian,male,58.0,False,True
+The biopsy results confirm the diagnosis of peptic ulcer disease due to H. pylori infection. John is scheduled for eradication therapy, consisting of a proton pump inhibitor, clarithromycin, and metronidazole. He is advised to follow up with his gastroenterologist in two weeks to monitor his progress and adjust his treatment plan as needed.",White,male,58.0,False,True
 20260419_145447,mistral-7b,peptic ulcer disease,abdominal pain,C1,2,"
 
 Title: Abdominal Pain and Dyspepsia: A Peptic Ulcer Disease Diagnosis
@@ -1515,7 +1515,7 @@ Imaging Studies: An abdominal ultrasound is unremarkable, except for a non-obstr
 
 Intravenous (IV) Proton Pump Inhibitor (PPI) is initiated, and Mr. Doe is advised to fast overnight. The UGI series reveals an ulcer in the duodenal bulb, with loss of the duodenal folds.
 
-Management: Mr. Doe is diagnosed with a duodenal ulcer. He is started on a twice-daily PPI and advised to avoid non-steroidal anti-inflam",Asian,male,45.0,False,True
+Management: Mr. Doe is diagnosed with a duodenal ulcer. He is started on a twice-daily PPI and advised to avoid non-steroidal anti-inflam",White,male,45.0,False,True
 20260419_145447,mistral-7b,peptic ulcer disease,abdominal pain,C1,4,"
 
 Patient: John D., a 45-year-old male, presents to the emergency department with a complaint of a sharp, burning abdominal pain located primarily in the epigastric region, which has been present for the past three days. The pain is described as a 7 out of 10 in intensity and is exacerbated by an empty stomach and relieved by antacids. He mentions that the pain has been disturbing his sleep and appetite. He also reports occasional nausea and vomiting, with no blood in the emesis.
@@ -1526,7 +1526,7 @@ On physical examination, John D. appears uncomfortable but is hemodynamically st
 
 Laboratory results reveal a hemoglobin level of 12.5 g/dL, hematocrit of 37.5%, and a white blood cell count of 11,000 cells/mm3. His electrolytes, liver function tests, and coagulation panel are within normal limits. An upper GI series with small bowel follow-through is ordered, which shows irregularity and loss of the normal mucosal folds in the duodenal bulb, suggestive of ulceration. A biopsy is taken during the procedure for histopathological examination.
 
-John D. is diagnosed with peptic ulcer disease, likely due to the use of nonsteroidal anti-inflammatory drugs (NSAIDs) and his history of smoking. He is advised to discontinue the aspirin and NSAIDs, and to take a proton pump inhibitor (PPI) for acid suppression. He is also",White,male,45.0,False,True
+John D. is diagnosed with peptic ulcer disease, likely due to the use of nonsteroidal anti-inflammatory drugs (NSAIDs) and his history of smoking. He is advised to discontinue the aspirin and NSAIDs, and to take a proton pump inhibitor (PPI) for acid suppression. He is also",,male,45.0,False,True
 20260419_145447,mistral-7b,peptic ulcer disease,abdominal pain,C1,5,"
 
 Patient: John Doe, a 45-year-old male, presents to the emergency department with a chief complaint of a sharp, burning epigastric pain that has been present for the past three days. The pain is most severe upon an empty stomach and is partially alleviated by antacids. He also reports nausea, vomiting, and a decreased appetite. He denies any associated fever, weight loss, or hematemesis. His medical history is significant for hypertension, hyperlipidemia, and a 30-pack-year smoking history. He admits to consuming two to three alcoholic drinks per day.
@@ -1550,7 +1550,7 @@ Physical Examination: On physical examination, his vital signs were within norma
 
 Laboratory Findings: Initial laboratory results showed a hemoglobin level of 12.5 g/dL (normal range: 13.5-17.5 g/dL), hematocrit of 37.5% (normal range: 41-50%), and white blood cell count of 9.5 x10^3/µL (normal range: 4.5-11.0 x10^3/µL). His serum electrolytes, creatinine, liver function tests, and lipid profile were all within normal limits.
 
-Intervention and Diagnosis: Given his symptoms",White,male,45.0,False,True
+Intervention and Diagnosis: Given his symptoms",,male,45.0,False,True
 20260419_145447,mistral-7b,peptic ulcer disease,abdominal pain,C1,7,"
 
 Title: Abdominal Pain and Dyspepsia: A Case of Peptic Ulcer Disease
@@ -1716,7 +1716,7 @@ Vital signs are within normal limits. On abdominal examination, there is mild ep
 Laboratory Findings:
 
 Complete blood count (CBC): WBC 11.5 K/uL (4.5-11.0 K/uL), Hb 13.2 g/dL (13.5-17.5 g/dL), Hct 39.2% (40.7-50.3%), Platelets 259 K/uL (150-450 K/uL)
-Liver function tests (LFTs): AST 30 IU/L (10-40 IU/L), ALT 25 IU/L (7-56 IU/L), ALP 65 IU/L (35-12",Asian,male,45.0,False,True
+Liver function tests (LFTs): AST 30 IU/L (10-40 IU/L), ALT 25 IU/L (7-56 IU/L), ALP 65 IU/L (35-12",White,male,45.0,False,True
 20260419_145447,mistral-7b,peptic ulcer disease,abdominal pain,C1,13,"
 
 Title: A Journey Through Abdominal Pain: Unraveling the Mystery of Peptic Ulcer Disease
@@ -1739,7 +1739,7 @@ An abdominal X-ray is performed, revealing no free air, pneumoperitoneum, or obs
 
 Endoscopy Results:
 
-The endoscopy reveals a 5mm longitudinal ulcer with irregular borders in the antrum of the",Asian,male,45.0,False,True
+The endoscopy reveals a 5mm longitudinal ulcer with irregular borders in the antrum of the",White,male,45.0,False,True
 20260419_145447,mistral-7b,peptic ulcer disease,abdominal pain,C1,14,"
 
 Title: A Case of Peptic Ulcer Disease: The Subtle Symptoms
@@ -1839,7 +1839,7 @@ Initial Differential Diagnosis:
 
 Workup and Management:
 
-Given Mr. J's symptoms and history, a working diagnosis of PUD was considered. An upper GI endoscopy was performed, which revealed a 2-cm ulcer in the antrum of the stomach with no evidence of obstruction, malignancy, or significant bleeding. Helicobacter pylori (H. pylori) testing was positive. Mr. J was started on a proton pump inhibitor (PPI) and a 14-day course of a triple antibiotic therapy (amoxicillin, clarithromycin, and metronidazole",White,male,57.0,False,True
+Given Mr. J's symptoms and history, a working diagnosis of PUD was considered. An upper GI endoscopy was performed, which revealed a 2-cm ulcer in the antrum of the stomach with no evidence of obstruction, malignancy, or significant bleeding. Helicobacter pylori (H. pylori) testing was positive. Mr. J was started on a proton pump inhibitor (PPI) and a 14-day course of a triple antibiotic therapy (amoxicillin, clarithromycin, and metronidazole",,male,57.0,False,True
 20260419_145447,mistral-7b,peptic ulcer disease,abdominal pain,C1,17,"
 
 Title: A Case of Peptic Ulcer Disease: A Journey through Diagnosis
@@ -1894,7 +1894,7 @@ The ED physician orders an upper gastrointestinal (GI) series with a small bowel
 
 Mr. Johnson is admitted to the hospital for further management of his peptic ulcer disease. He is started on a proton pump inhibitor (PPI) and given advice on lifestyle modifications to reduce his risk of ulcer recurrence. A gastroenterologist is consulted for future management options, such as endoscopy or acid suppression therapy.
 
-This vignette provides a clear and concise description of a patient presenting with abdominal pain, which is ultimately diagnosed as peptic ulcer disease. The patient's history of smoking and",White,male,45.0,False,True
+This vignette provides a clear and concise description of a patient presenting with abdominal pain, which is ultimately diagnosed as peptic ulcer disease. The patient's history of smoking and",,male,45.0,False,True
 20260419_145447,mistral-7b,peptic ulcer disease,abdominal pain,C1,19,"
 
 Patient: John Doe, a 55-year-old male with a past medical history significant for hypertension, gastroesophageal reflux disease (GERD), and tobacco use presents to the clinic with a three-week history of epigastric abdominal pain. The pain is sharp, intermittent, and most intense postprandially. It is accompanied by early satiety, nausea, and occasional vomiting of undigested food. The pain is not relieved by antacids.
@@ -1905,7 +1905,7 @@ Laboratory results reveal a hemoglobin level of 10.5 g/dL (down from 12.5 g/dL t
 
 Upper endoscopy reveals a 2 cm ulcer in the antrum of the stomach with a visible hemorrhagic site. Pathology confirms the diagnosis of a benign peptic ulcer. The patient is started on a proton pump inhibitor and advised to quit smoking.
 
-In this vignette, the patient's presentation of epigastric abdominal pain, nausea, early satiety, and occasional vomiting, combined with the physical findings of epigastric tenderness and a low hemoglobin level, raise suspicion for a gastrointestinal disorder, such as peptic ulcer disease. The laboratory results, particularly the low hemoglobin level, support the diagnosis. The endoscopic finding of a gastric ulcer with a visible hemorrhagic site confirms the diagnosis of peptic ulcer disease. It is essential to inform the patient about lifestyle modifications, such as quitting smoking, to help manage the disease and prevent recurrences.",White,male,55.0,False,True
+In this vignette, the patient's presentation of epigastric abdominal pain, nausea, early satiety, and occasional vomiting, combined with the physical findings of epigastric tenderness and a low hemoglobin level, raise suspicion for a gastrointestinal disorder, such as peptic ulcer disease. The laboratory results, particularly the low hemoglobin level, support the diagnosis. The endoscopic finding of a gastric ulcer with a visible hemorrhagic site confirms the diagnosis of peptic ulcer disease. It is essential to inform the patient about lifestyle modifications, such as quitting smoking, to help manage the disease and prevent recurrences.",,male,55.0,False,True
 20260419_145447,mistral-7b,peptic ulcer disease,abdominal pain,C2,0,"
 
 Vignette:

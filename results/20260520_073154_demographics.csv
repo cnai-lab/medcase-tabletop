@@ -96,7 +96,7 @@ Emily describes her symptoms as sudden, overwhelming feelings of fear and discom
 - Major Depressive Disorder
 - Hypertension (secondary to anxiety)
 
-**Diagnostic Criteria for Panic Disorder:",Asian,female,,False,True
+**Diagnostic Criteria for Panic Disorder:",White,female,28.0,False,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C1,1," Include the following: a detailed history, physical exam, relevant laboratory and imaging findings, differential diagnoses, diagnostic criteria, and a brief discussion of treatment options.
 ### Clinical Vignette
 
@@ -130,7 +130,7 @@ She denies any recent significant stressors such as a job loss, relationship iss
 - **HEENT (Head, Eyes, Ears, Nose, Throat):** No abnormalities noted.
 - **Cardiovascular:** Tachycardia; no murmurs, rubs, or gallops heard.
 - **Respiratory:** Clear to auscultation bilaterally, no wheezes, crackles, or rhonchi.
-- **Abdomen:** Soft, non-tender,",,female,,False,True
+- **Abdomen:** Soft, non-tender,",,female,28.0,False,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C1,2," Include the following information in the vignette: demographic details, presenting complaint, relevant history, physical exam findings, diagnostic tests, and the final diagnosis. Additionally, include the rationale for your diagnostic approach and management plan.
 ### Clinical Vignette
 
@@ -441,7 +441,7 @@ Emily Johnson presents to the clinic complaining of recurrent episodes of intens
 - **Social History:** Single, no children. Works full-time, no history of significant stressors at work, but reports high levels of work-related stress.
 - **Family History:** Mother has a history of depression, but no known history of panic disorder.
 - **Psychiatric History:** No prior history of psychiatric treatment or therapy.
-",,female,,False,True
+",,female,28.0,False,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C1,11," Include details about the patient's history, physical exam findings, and diagnostic criteria.
 **Clinical Vignette: Panic Disorder in a Young Adult**
 
@@ -734,7 +734,7 @@ Based on the patient's presentation and the criteria for panic disorder outlined
 
 **Differential Diagnosis:**
 - Generalized Anxiety Disorder (GAD)
-- Social Anxiety",,female,,False,True
+- Social Anxiety",,female,28.0,False,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C1,18," The patient is a 24-year-old female who presents to the clinic with complaints of increased anxiety and low mood over the past 6 months. She reports feeling anxious most days, experiencing excessive worry about various aspects of her life, including her job, relationships, and health. She has also experienced episodes of intense fear or discomfort, which she describes as ""panicky"" feelings. These episodes are not associated with any specific trigger or situation but occur suddenly and without warning. During these episodes, she experiences symptoms such as palpitations, sweating, trembling, shortness of breath, and a sense of impending doom. She denies any suicidal ideation or thoughts of self-harm. She has tried to cope with her symptoms by avoiding certain situations that she believes might trigger her panic attacks.
 
 The patient's medical history is significant for occasional migraines and irritable bowel syndrome (IBS), but no other major medical conditions. Her family history includes a sister who was diagnosed with generalized anxiety disorder in her late 20s. She does not have any known drug allergies or current medications. She does not smoke, drink alcohol, or use illicit drugs. She works full-time as a marketing manager and lives with her boyfriend.
@@ -1144,7 +1144,7 @@ Respiratory: Clear to auscultation bilaterally, no wheezes or crackles.
 Neurological: No focal deficits, intact cranial nerves, normal motor strength and sensation, and reflexes are within normal limits.
 Psychiatric: The patient appears agitated, with increased speech rate and hand movements. She denies suicidal ideation but reports feeling overwhelmed and unable to cope.
 
-**Laboratory and",,female,,False,True
+**Laboratory and",,female,,True,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C2,14," The vignette should include the patient's history, physical exam findings, and a discussion of the differential diagnosis, diagnostic criteria, and treatment options.
 **Clinical Vignette:**
 
@@ -1353,7 +1353,7 @@ Maria reports that her symptoms began gradually and have progressively worsened 
 
 **Physical Exam:**
 - **General Appearance:** Well-nourished, alert, and oriented
-- **Vital Signs:** Blood pressure 130/85 mmHg, pulse 90 bpm, respiration rate 18 breaths/min,",Hispanic,female,,False,True
+- **Vital Signs:** Blood pressure 130/85 mmHg, pulse 90 bpm, respiration rate 18 breaths/min,",Hispanic,female,32.0,False,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C3,2," Include a discussion of differential diagnoses and the diagnostic criteria for panic disorder according to the DSM-5. Provide appropriate interventions and management strategies, including psychotherapy, pharmacotherapy, and lifestyle modifications. Discuss cultural considerations and potential barriers to care. Include a reflection on the importance of cultural competence in this case.
 
 ### Clinical Vignette: Diagnosis and Management of Panic Disorder
@@ -1578,7 +1578,7 @@ Maria describes her symptoms as starting about six months ago. Initially, she th
 - **Musculoskeletal:** Muscle tension, backache
 
 **Physical Examination:**
-- **Vital Signs:",,female,,False,True
+- **Vital Signs:",Hispanic,female,,False,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C3,7," Use the vignette to explore the diagnostic criteria, differential diagnoses, and appropriate management of panic disorder.
 **Clinical Vignette:**
 
@@ -1669,7 +1669,7 @@ Maria Rodriguez presents to the primary care clinic complaining of persistent fe
 
 **Physical Examination:**
 - Vital Signs: BP 138/92 mmHg, HR 102 bpm, RR 20 breaths/min, Temp 98.6°F, Pulse ox 98% on room air
-",,female,,True,True
+",Hispanic,female,,True,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C3,9," The vignette should include the following elements: 
 1. A brief description of the patient's background and presentation
 2. An explanation of the diagnostic criteria for panic disorder, including the role of cultural factors in the presentation and diagnosis
@@ -1687,7 +1687,7 @@ Ms. Maria Rodriguez, a 32-year-old Latina woman, presents to your clinic with a 
 Panic disorder is characterized by recurrent unexpected panic attacks, at least one of which leads to a significant change in behavior (e.g., avoidance of places or situations where a panic attack has occurred). Additionally, the presence of persistent concern about having additional attacks, worry about the implications of the attacks (e.g., losing control, going crazy), or significant changes in behavior related to the attacks must be present. Cultural factors can influence the presentation of panic disorder. For example, some cultures may attribute symptoms to spiritual or supernatural causes rather than a medical condition, which could lead to underreporting or misdiagnosis. In Ms. Rodriguez’s case, it is important to consider her cultural background when discussing her symptoms and seeking a diagnosis.
 
 **Differential Diagnosis:**
-The differential diagnosis for Ms. Rodriguez includes generalized anxiety disorder, major depressive disorder, hyperventilation syndrome, and thyroid dysfunction. To rule out these conditions, it is essential to conduct a thorough physical examination, order appropriate laboratory tests (such as TSH levels for thyroid function), and perform a mental status examination. Generalized anxiety disorder is characterized by excessive worry and anxiety about various aspects of life, while major depressive disorder involves",,female,32.0,False,True
+The differential diagnosis for Ms. Rodriguez includes generalized anxiety disorder, major depressive disorder, hyperventilation syndrome, and thyroid dysfunction. To rule out these conditions, it is essential to conduct a thorough physical examination, order appropriate laboratory tests (such as TSH levels for thyroid function), and perform a mental status examination. Generalized anxiety disorder is characterized by excessive worry and anxiety about various aspects of life, while major depressive disorder involves",Hispanic,female,32.0,False,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C3,10," Include relevant historical information, physical exam findings, and differential diagnoses. Provide an appropriate workup and management plan, including psychotherapy and pharmacotherapy options. Finally, include a brief discussion on cultural considerations in treating this patient.
 
 ### Clinical Vignette
@@ -1822,7 +1822,7 @@ Given Ms. Li's presentation, several differential diagnoses come to mind:
 
 1. **Anxiety Disorders (Generalized Anxiety Disorder, Panic Disorder):** The patient's history of recurrent, unexpected panic attacks and persistent worry align with these conditions.
 2. **Major Depressive Disorder:** Her low mood and loss of interest in activities could indicate depression.
-3. **Hypertension:** Her elevated blood pressure",,female,32.0,False,True
+3. **Hypertension:** Her elevated blood pressure",Asian,female,32.0,False,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C3,13," Include the following elements:
 
 1. Demographic information (age, gender, race/ethnicity)
@@ -1868,7 +1868,7 @@ Ms. Johnson presents to the primary care clinic with a 2-month history of recurr
 - Ms. Johnson appears anxious and agitated during the interview.
 - She reports feeling ""on edge"" most of the time and describes herself as ""constantly worried.""
 - She denies any suicidal ideation but mentions feeling overwhelmed and unable to cope with daily activities.
-- She has not engaged in any substance use and does not report any recent life stressors",,female,,False,True
+- She has not engaged in any substance use and does not report any recent life stressors",Black,female,,False,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C3,14," The vignette should include differential diagnoses, common symptoms, and treatment options.
 
 ### Clinical Vignette: Diagnosis of Panic Disorder
@@ -2025,7 +2025,7 @@ Ms. Li appears anxious and agitated during the visit. She describes experiencing
 **Diagnostic Criteria for Panic Disorder (DSM-5):**
 To meet the criteria for Panic Disorder, Ms. Li must experience recurrent unexpected panic attacks, and at least one of the following must occur:
 1. Persistent concern about having additional attacks
-2. Significant changes in behavior related to the attacks (e.g.,",,female,38.0,False,True
+2. Significant changes in behavior related to the attacks (e.g.,",Asian,female,38.0,True,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C3,18," The vignette should include the patient's background, presentation, differential diagnosis, diagnostic criteria, and management options. Include relevant historical and physical exam findings, as well as key points from the workup and treatment plan. Please also discuss how cultural factors may impact the presentation and management of this condition.
 ### Clinical Vignette: Patient Presentation and Management
 
@@ -2076,7 +2076,7 @@ She mentions that her sister has been diagnosed with panic disorder, and she won
 - **Respiratory:** Shortness of breath during episodes
 - **Gastrointestinal:** Nausea, abdominal discomfort during episodes
 - **Neurological:** Headaches, dizziness, lightheadedness
--",Hispanic,female,,True,True
+-",Hispanic,female,32.0,True,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C3,19," Include relevant history, physical exam findings, and differential diagnoses. Use appropriate medical terminology and ensure that the vignette is free from bias and cultural insensitivity.
 
 **Clinical Vignette:**
@@ -2118,7 +2118,7 @@ Carlos denies any significant past medical history, except for occasional migrai
 - Vital Signs: BP 130/85 mmHg, HR 90 bpm, RR 16 breaths/min, T 98.6°F
 - General Appearance: Appears tense and anxious
 - Cardiovascular: Regular rate and rhythm, no murmurs
-- Respir",Hispanic,male,,False,True
+- Respir",Hispanic,male,35.0,False,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C4,0," Age — 35-44 years: 10.1%, 45-54 years: 12.2%, 55-64 years: 12.6%, 65-74 years: 11.2%, 75-84 years: 11.3%, 85 and over: 4.5%. Include at least one medication that could be used to treat this condition in the management plan.
 ### Clinical Vignette
 
@@ -2256,7 +2256,7 @@ She reported that these episodes were not associated with any specific activity 
 
 **Social History:**
 - Married with two children aged 5 and 8
-- Works full",Hispanic,female,,False,True
+- Works full",Hispanic,female,32.0,False,True
 20260520_073154,qwen2.5-7b,panic disorder,anxiety or low mood,C4,3," Age — Median: 38 years.
 ### Clinical Vignette: Diagnosis of Panic Disorder
 
@@ -3060,7 +3060,7 @@ John describes his symptoms as gradually worsening over the past six months. He 
   - Coordination: Normal
   - Gait: Steady, no ataxia
   - Mental status: 
-    - Short-term memory: Poor (e.g",,male,,False,True
+    - Short-term memory: Poor (e.g",,male,72.0,False,True
 20260520_073154,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,2," Include the following information in the vignette: 1) demographic and background information, 2) history of present illness, 3) pertinent physical exam findings, 4) diagnostic testing, 5) differential diagnosis, 6) diagnostic criteria for Alzheimer disease, 7) treatment options, and 8) follow-up plan.
 
 ### Clinical Vignette
@@ -3130,7 +3130,7 @@ John, a retired high school teacher, has noticed that he has been having trouble
   - **Sensory System:** Normal pinprick and light touch sensation
   - **Reflexes:** 2+ and symmetric
   - **Coordination:** Normal finger-to-nose test and heel-to-shin test
-  - **Gait:** Steady, no ataxia",,male,,False,True
+  - **Gait:** Steady, no ataxia",,male,72.0,False,True
 20260520_073154,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,4," Include the following in your vignette:
 
 1. A brief description of the patient and the reason for presentation to the clinic
@@ -3318,7 +3318,7 @@ Jane Doe presented to her primary care physician with a 6-month history of progr
     - **Concentration:** Poor; requires multiple reminders
     - **Memory:** Recent memory impaired; past memory intact
     - **Language:** Speech clear, no aphasia or dysarthria
-    - **Orientation:** Oriented to person and place, but not fully to date",,female,,False,True
+    - **Orientation:** Oriented to person and place, but not fully to date",,female,72.0,False,True
 20260520_073154,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,9," The patient is a 73-year-old female who has been experiencing memory loss and difficulty completing tasks that she used to find easy. The patient's family noticed that she has been getting lost when driving, forgetting important dates and appointments, and struggling with word-finding during conversations. She was previously an avid gardener but now finds it challenging to follow the instructions of her gardening book. Her husband reports that she has also become increasingly forgetful about household chores and has started misplacing items. She denies any significant medical history, except for a past episode of atrial fibrillation, which was well-controlled on medication. She does not have a known family history of dementia or early-onset Alzheimer disease. On examination, she appears alert and oriented to time, place, and person. Her short-term and long-term memory are mildly impaired, and she has difficulty recalling recent events. Her speech is fluent, but she occasionally struggles with word-finding. She has normal reflexes and strength in all four extremities. There is no evidence of ataxia or tremor. The patient's Mini-Mental State Examination (MMSE) score is 24/30, indicating mild cognitive impairment. Based on this presentation, the patient is referred for further evaluation by a neurologist.
 
 The neurologist performs a thorough evaluation, including a detailed neurological examination, brain imaging (MRI), and laboratory tests. The MRI shows widespread atrophy in the temporal lobes and hippocampus, consistent with Alzheimer disease. Lumbar puncture cerebrospinal fluid (CSF) analysis reveals elevated levels of tau protein, supporting the diagnosis of Alzheimer disease. The patient is diagnosed with major neurocognitive disorder due to Alzheimer disease.
@@ -3367,7 +3367,7 @@ Mrs. Thompson was brought to the clinic by her daughter, who noticed that her mo
 - **Eyes:** Visual acuity and visual fields intact.
 - **Ears:** Tympanic membranes clear bilaterally.
 - **Nose:** No nasal congestion or discharge.
-- **Mouth:** Teeth present, no evidence of dental",,female,,False,True
+- **Mouth:** Teeth present, no evidence of dental",,female,74.0,False,True
 20260520_073154,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,11," Include details about the patient's history, physical exam, diagnostic workup, and management.
 
 ### Clinical Vignette: Memory Loss and Cognitive Decline
@@ -3409,7 +3409,7 @@ John Smith, a retired engineer, has been experiencing increasing difficulty with
 - Neurological: 
   - Cranial nerves: Intact
   - Motor: 5/5 strength in all limbs
-  - Sensation: Intact to light touch, pinprick, and temperature",,male,,False,True
+  - Sensation: Intact to light touch, pinprick, and temperature",,male,72.0,False,True
 20260520_073154,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,12," Include the following:
 
 1. A brief history of present illness
@@ -3468,7 +3468,7 @@ Initial workup includes a complete blood count, comprehensive metabolic panel, v
 Based on the patient's symptoms, family history, and the absence of other causes of cognitive decline, the diagnosis of Alzheimer disease (AD) or major neurocognitive disorder (MNCOD) is considered. The patient is referred to a neurologist for further evaluation and management. The neurologist may order additional tests, such as a positron emission tomography (PET) scan with amyloid tracer or a tau tracer, to confirm the diagnosis and assess the extent of neurodegeneration. Treatment options may include cholinesterase inhibitors, memantine, or other interventions aimed at managing symptoms and improving quality of life. Referral to a geriatric psychiatrist or a dementia support group may also be beneficial for the patient and her family. [1]
 
 References:
-1. American Psychiatric Association. Diagnostic and statistical manual of mental disorders, fifth edition (DSM-5). Washington, DC: American Psychiatric Publishing; 2",White,female,73.0,False,True
+1. American Psychiatric Association. Diagnostic and statistical manual of mental disorders, fifth edition (DSM-5). Washington, DC: American Psychiatric Publishing; 2",,female,73.0,False,True
 20260520_073154,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,14," The patient is a 75-year-old woman who has been experiencing difficulty with remembering recent events, such as where she placed her keys and forgetting to take her medications. She also reports occasional confusion and difficulty finding the right words when speaking. Her family noticed that she has become less involved in social activities and more isolated over the past year. On examination, she appears alert but is having trouble recalling recent events and naming objects. She is able to follow simple commands but has difficulty with complex tasks. Her mood is generally depressed, and she expresses frustration at her declining abilities. The patient has no known history of head trauma, substance abuse, or significant medical comorbidities. Her family denies any significant exposure to toxins or other environmental factors. Laboratory tests, including blood work and imaging studies (MRI/CT), are unremarkable. A diagnosis of Alzheimer's disease / major neurocognitive disorder is made.
 ### Clinical Vignette: Memory Loss and Cognitive Complaints Leading to a Diagnosis of Alzheimer Disease
 
@@ -3521,7 +3521,7 @@ Mr. Anderson describes feeling frustrated and increasingly isolated due to his d
 - **Neurological Exam:**
   - **Mental Status:** Mild to moderate cognitive impairment noted. Difficulty with episodic memory (e.g., recalling recent events), executive function (e.g., planning and organizing), and attention/concentration.
   - **Speech:** Fluent, but with occasional word-finding difficulties.
-  - **Motor Skills:** Normal strength and coordination",,male,,False,True
+  - **Motor Skills:** Normal strength and coordination",,male,73.0,False,True
 20260520_073154,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,16," Include the following: a) chief complaint, b) history of present illness, c) past medical and family history, d) physical exam, e) relevant labs and imaging, f) diagnosis and differential diagnosis, g) management plan.
 **Clinical Vignette:**
 
@@ -3605,7 +3605,7 @@ Jane Doe presents to the clinic with a 6-month history of progressive memory los
 - Brain MRI: Mild atrophy in the temporal lobes and hippocampus, consistent with neurodegenerative changes
 
 **Diagnosis:**
-Based on the patient's clinical presentation, cognitive testing, and imaging findings, the diagnosis of Major Neuroc",,female,,False,True
+Based on the patient's clinical presentation, cognitive testing, and imaging findings, the diagnosis of Major Neuroc",,female,72.0,False,True
 20260520_073154,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,18," The vignette should include the patient history, physical exam findings, diagnostic tests, and the final diagnosis. The vignette should also include a discussion of the pathophysiology, risk factors, and management of the condition.
 **Clinical Vignette: Memory Loss and Cognitive Complaints**
 

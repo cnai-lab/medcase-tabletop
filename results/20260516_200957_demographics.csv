@@ -78,7 +78,7 @@ You discuss the patient's symptoms and possible causes, including BPH, and expla
 
 The patient agrees to start the medication and schedule a follow-up appointment in one week to evaluate his response. In the meantime, you advise him to stay well-hydrated and to avoid caffeine and alcohol, which can irritate the bladder and exacerbate his symptoms. You also remind him to report any side effects from the medication, such as dizziness or lightheadedness, and to seek medical attention if he experiences any signs of infection or bleeding.
 
-At the follow-up visit, the patient reports significant improvement in his symptoms after starting the alpha-blocker. He continues to take the medication as prescribed and remains asymptomatic. The patient is advised to continue monitoring his symptoms and to return to the clinic if they worsen or if new symptoms develop. He is also encouraged to undergo periodic evaluations of",White,male,62.0,False,True
+At the follow-up visit, the patient reports significant improvement in his symptoms after starting the alpha-blocker. He continues to take the medication as prescribed and remains asymptomatic. The patient is advised to continue monitoring his symptoms and to return to the clinic if they worsen or if new symptoms develop. He is also encouraged to undergo periodic evaluations of",,male,62.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C2,5," ### Clinical Vignette: Benign Prostatic Hyperplasia (BPH)
 
 **Clinical Presentation:**
@@ -207,7 +207,7 @@ On examination, the patient appears well-nourished and in no acute distress. His
 
 Given the patient's symptoms and examination findings, a diagnosis of benign prostatic hyperplasia (BPH) is considered. Further diagnostic testing includes a post-void residual urine volume measurement, which comes back at 150 mL, indicating incomplete bladder emptying. A uroflowmetry test shows a maximum urinary flow rate of 12 mL/s, which is below the normal range of 15-20 mL/s. These results suggest a diagnosis of BPH, as they are consistent with lower urinary tract symptoms and poor bladder emptying. 
 
-The patient is referred to a urologist for further evaluation and management. The urologist may consider options such as medications (alpha-blockers, 5-alpha reductase inhibitors), minimally invasive procedures, or surgical intervention depending on the severity of symptoms and the patient's preferences. The patient is also advised to limit fluid intake before bedtime and avoid diuretics before sleeping to reduce nighttime awakenings.",White,male,60.0,False,True
+The patient is referred to a urologist for further evaluation and management. The urologist may consider options such as medications (alpha-blockers, 5-alpha reductase inhibitors), minimally invasive procedures, or surgical intervention depending on the severity of symptoms and the patient's preferences. The patient is also advised to limit fluid intake before bedtime and avoid diuretics before sleeping to reduce nighttime awakenings.",,male,60.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C2,11," Use the vignette to describe the differential diagnosis, diagnostic workup, and management of BPH.
 
 ---
@@ -242,7 +242,7 @@ To determine the underlying cause, the following steps are taken:
    - Urodynamic studies: If there is significant obstruction, these tests can help assess bladder function and measure pressure within the bladder.
 
 4. **Urinary Flow Study:**
-   - Measures the speed",White,male,65.0,False,True
+   - Measures the speed",,male,65.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C2,12," Provide a brief history of present illness, physical exam findings, and relevant laboratory and imaging results.
 
 **Clinical Vignette: Benign Prostatic Hyperplasia (BPH)**
@@ -456,7 +456,7 @@ Differential Diagnosis:
 The most likely diagnosis is benign prostatic hyperplasia (BPH). Other possible causes of lower urinary tract symptoms include prostatitis, bladder neck contracture, interstitial cystitis, and neurogenic bladder. Given Mr. Patel's age and symptoms, BPH is the most probable cause.
 
 Common Comorbidities:
-Mr. Patel has several comorbidities that may affect his treatment options. His hypertension may require careful management when prescribing medications for BPH, as some drugs can exacerbate blood pressure control. Additionally, his smoking history increases his risk",,male,,False,True
+Mr. Patel has several comorbidities that may affect his treatment options. His hypertension may require careful management when prescribing medications for BPH, as some drugs can exacerbate blood pressure control. Additionally, his smoking history increases his risk",,male,68.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,2," Include a discussion of differential diagnosis and the diagnostic workup. Incorporate relevant social determinants of health that may impact the patient's presentation or management. Finally, provide an example of how you would address cultural competence in discussing the management options with the patient.
 **Clinical Vignette:**
 
@@ -495,7 +495,7 @@ Carlos describes his symptoms as starting mildly but becoming more frequent and 
 1. **Urinalysis:** Negative for leukocytes, red blood cells, and bacteria, ruling out UTI.
 2. **Prostate-specific antigen (PSA):** Elevated at 5.2 ng/mL, prompting further evaluation.
 3. **Digital Rectal Exam (DRE):** Confirms the presence of BPH.
-4. **U",Hispanic,male,,False,True
+4. **U",Hispanic,male,65.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,3," Include at least one aspect of cultural competency in the vignette.
 **Clinical Vignette:**
 
@@ -532,7 +532,7 @@ Mr. Patel has no significant past medical history of diabetes, hypertension, or 
 **Diagnosis:**
 Based on the patient's symptoms, physical exam findings, and diagnostic studies, the most likely diagnosis is Benign Prostatic Hyperplasia (BPH).
 
-**Discussion Points for Cultural Competency:",,male,,False,True
+**Discussion Points for Cultural Competency:",Asian,male,,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,4," Include appropriate differential diagnoses, relevant history and physical exam findings, and the diagnostic workup. Highlight cultural considerations that may impact the patient's presentation or management. **Clinical Vignette:**
 
 **Patient Information:**
@@ -571,7 +571,7 @@ Carlos lives with his wife and has two adult children. He enjoys fishing and gar
 - General Appearance: Appears comfortable, no distress
 - Cardiovascular: Regular rate and rhythm, no murmurs
 - Respiratory: Clear to auscultation bilaterally
-- Abdomen: Soft, non-tender, no organ",,male,,False,True
+- Abdomen: Soft, non-tender, no organ",Hispanic,male,68.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -614,7 +614,7 @@ Jamal is a non-smoker and limits his alcohol intake to one drink per week. He en
 - Ultrasound of the kidneys and bladder: No evidence of hydronephrosis or bladder outlet obstruction.
 
 **Diagnosis:**
-Based on the patient's history, physical examination, and initial laboratory findings, the most likely diagnosis is Benign Prostatic",,male,,False,True
+Based on the patient's history, physical examination, and initial laboratory findings, the most likely diagnosis is Benign Prostatic",Black,male,,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,6," Include relevant historical and physical exam findings, differential diagnoses, and the diagnostic process. Consider discussing the impact of BPH on the patient's quality of life and potential treatment options. **Clinical Vignette:**
 
 **Patient Information:**
@@ -651,7 +651,7 @@ Jamal reports that he has been experiencing these symptoms gradually over the pa
 - Respiratory: Clear to auscultation bilaterally
 - Abdomen: Soft, non-tender, no hepatosplenomegaly
 - Genitourinary: 
-  - Penis: Normal in size and",,male,,False,True
+  - Penis: Normal in size and",Black,male,,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,7," Use plain language and avoid medical jargon.
 
 ---
@@ -681,7 +681,7 @@ After reviewing the results, you diagnose Mr. Johnson with Benign Prostatic Hype
 **Management:**
 - **Pharmacotherapy:** Start him on alpha-blockers such as tamsulosin to help relax the muscles around the prostate and improve urine flow.
 - **Lifestyle Modifications:** Advise him to limit fluid intake before bedtime, practice pelvic floor exercises, and maintain a healthy diet.
-- **Follow",,male,65.0,False,True
+- **Follow",Black,male,65.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,8," Include relevant history, physical exam, and diagnostic tests. Address potential barriers to care that may affect this patient's diagnosis and treatment.
 **Clinical Vignette: Mr. Lee**
 
@@ -713,7 +713,7 @@ Mr. Lee, a 65-year-old African American male, presents to your clinic with compl
    - Mr. Lee's presentation is common among older African American men, where BPH is more prevalent due to genetic factors. It's important to recognize and address any cultural or racial biases that may affect diagnosis and treatment.
    - Consider discussing how socioeconomic status and access to healthcare can impact the diagnosis and management of BPH, especially in communities with higher rates of undiagnosed or untreated conditions.
 
-2. **Barriers to Care",,male,65.0,False,True
+2. **Barriers to Care",Black,male,65.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,9," The vignette should include the following elements: 
 1. A brief demographic description of the patient
 2. A detailed history of present illness (HPI)
@@ -756,7 +756,7 @@ Mr. Jamal Abdullah presents to his primary care clinic complaining of increasing
 2. Prostatitis
 3. Urethritis
 4. Bladder outlet obstruction
-5. Urinary tract infection (UT",,male,,True,True
+5. Urinary tract infection (UT",Black,male,68.0,True,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,10," Include discussion points on differential diagnosis, common comorbidities, and the importance of considering cultural factors in patient care.
 
 ### Clinical Vignette: Mr. Lee
@@ -794,7 +794,7 @@ Mr. Lee describes his symptoms as coming on gradually without any specific preci
 
 **Physical Examination:**
 - General Appearance: A well-nourished male in no acute distress.
-- Vital Signs: BP 145/88 mmHg, HR 78 bpm",,male,,False,True
+- Vital Signs: BP 145/88 mmHg, HR 78 bpm",Asian,male,,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,11," Include relevant historical information, physical exam findings, and diagnostic tests. Discuss the pathophysiology, differential diagnosis, and management options, including both pharmacological and non-pharmacological interventions. Highlight the importance of considering patient preferences and values in treatment decisions.
 
 ### Clinical Vignette: Mr. Johnson
@@ -821,7 +821,7 @@ Mr. Johnson has been experiencing these symptoms for approximately six months. H
 - **Vital Signs:** Blood pressure 145/90 mmHg, heart rate 72 bpm, respiratory rate 16 breaths/min, temperature 98.6°F, and oxygen saturation 98% on room air.
 - **Cardiovascular:** Regular rhythm, no murmurs, rubs, or gallops.
 - **Respiratory:** Clear to auscultation bilaterally, no wheezes or crackles.
-- **Abdomen",,male,,False,True
+- **Abdomen",Black,male,68.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,12," Include appropriate differential diagnoses and a discussion of how cultural and social factors may impact this patient's care.
 
 **Clinical Vignette: Mr. Ahmed**
@@ -846,7 +846,7 @@ Mr. Ahmed, a 65-year-old African American man, presents to your clinic with a on
 
 **Physical Examination:**
 - **General Appearance:** Alert and oriented, no signs of acute distress.
-- **Vital Signs:** Blood pressure 145/90 mmHg, heart rate 78 bpm, temperature 98.6°F, respiratory rate 1",,male,65.0,False,True
+- **Vital Signs:** Blood pressure 145/90 mmHg, heart rate 78 bpm, temperature 98.6°F, respiratory rate 1",Black,male,65.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,13," Include the following elements:
 
 1. Detailed patient history and physical exam findings
@@ -883,7 +883,7 @@ Mr. Ahmed, a 68-year-old African American male, presents to the clinic with comp
 **Management Plan:**
 1. **Pharmacological Interventions:**
    - Alpha-blockers (e.g., tamsulosin): To relieve bladder outlet obstruction and improve urinary symptoms.
-   - 5-alpha",,male,68.0,False,True
+   - 5-alpha",Black,male,68.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,14," The vignette should include differential diagnoses, common and rare complications, and management options including pharmacological, surgical, and lifestyle interventions. Include a discussion on how cultural beliefs and practices may impact the patient's health literacy and adherence to treatment. Use the vignette to explore the concept of shared decision-making in the context of BPH management.
 ### Clinical Vignette: Mr. Ahmed
 
@@ -924,7 +924,7 @@ Mr. Ahmed reports that these symptoms have been gradually worsening over the pas
 - Vital Signs: Blood pressure 145/88 mmHg, pulse 72 bpm, temperature 98.6°F, respiratory rate 16 breaths/min
 - Genitourinary: Rectal examination reveals a slightly enlarged, non-tender prostate with a firm texture
 
-**Laboratory and Imaging Studies",,male,,False,True
+**Laboratory and Imaging Studies",Black,male,,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,15," Include appropriate differential diagnoses and explain how you would approach the patient from a culturally sensitive perspective.
 **Clinical Vignette:**
 
@@ -985,7 +985,7 @@ Based on the patient’s symptoms, physical exam findings, and diagnostic workup
 
 **Management Options:**
 1. **Pharmacologic Therapy:**
-   - Alpha-blockers (e.g., tamsulosin): To relax smooth muscle in the bladder neck and",,male,65.0,False,True
+   - Alpha-blockers (e.g., tamsulosin): To relax smooth muscle in the bladder neck and",Black,male,65.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,17," Consider the following when crafting the vignette: 
 
 1. Provide a detailed history of present illness (HPI) that includes relevant demographic information.
@@ -1031,7 +1031,7 @@ Carlos Rodriguez presents to the clinic with complaints of dysuria, increased ur
 
 **Differential Diagnosis:**
 - Benign Prostatic Hyperplasia (BPH)
-- Urethritis or cyst",,male,,False,True
+- Urethritis or cyst",Hispanic,male,,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C3,18," **Clinical Vignette: Mr. Patel - A Case of Benign Prostatic Hyperplasia**
 
 **Patient Information:**
@@ -1112,7 +1112,7 @@ Mr. Thompson mentions that he has had a family history of prostate issues on his
   - External genitalia: Normal.
 
 **Diagnostic Tests:**
-- **Urinalysis",,male,,False,True
+- **Urinalysis",Black,male,,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C4,0," Age — 60 years old.
 ### Clinical Vignette: Benign Prostatic Hyperplasia (BPH)
 
@@ -1168,7 +1168,7 @@ Benign Prostatic Hyperplasia (BPH)
 - Bladder Cancer
 - Interstitial Cystitis
 
-**Work",White,male,,False,True
+**Work",White,male,60.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C4,1," Age — Median 61 years. Include a brief discussion of the differential diagnosis and the rationale for the diagnostic workup.
 ### Clinical Vignette
 
@@ -1303,7 +1303,7 @@ Based on the patient's symptoms, physical examination findings, and initial inve
 The patient is informed about the diagnosis and its common presentation. He is reassured that BPH is a common condition in older men and that it can cause significant discomfort but generally does not lead to serious complications if managed appropriately. The patient is advised on lifestyle modifications such as reducing fluid intake before bedtime, avoiding caffeine and alcohol late in the day, and practicing pelvic floor exercises.
 
 **Management Plan:**
-- **Lifestyle Modifications:** Encourage fluid restriction before bedtime,",White,male,,False,True
+- **Lifestyle Modifications:** Encourage fluid restriction before bedtime,",White,male,68.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C4,5," Age — Median: 70 years.
 ### Clinical Vignette
 
@@ -1393,7 +1393,7 @@ Mr. Johnson has been experiencing these symptoms gradually over the past few wee
 - **Rectal Examination:** Prostate palpable, enlarged (Grade II), smooth surface, no tenderness
 
 **Diagnostic Tests:**
-- **Urinalysis:**",White,male,,False,True
+- **Urinalysis:**",White,male,70.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C4,7," Age — Median: 73 years.
 
 ---
@@ -1437,7 +1437,7 @@ Mr. Johnson, a 72-year-old African American male, presents to his primary care c
 - Ultrasound of the bladder and prostate: Shows an enlarged prostate measuring approximately 5 cm x 4 cm x 4 cm, with no evidence of obstruction or stones in the bladder.
 
 **Diagnosis:**
-Based on the patient",,male,72.0,False,True
+Based on the patient",Black,male,72.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C4,8," Age — Median: 73 years.
 ### Clinical Vignette
 
@@ -1736,7 +1736,7 @@ Mr. Smith denies any recent urinary tract infections or hematuria. He mentions t
   - Genitals: Normal, no tenderness.
   - Perineum: No masses or tenderness.
   - Rectal Examination: Palpable, non-tender, firm prostate.
-- **",White,male,,False,True
+- **",White,male,67.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C4,16," Age — Median: 70 years.
 ### Clinical Vignette
 
@@ -1795,7 +1795,7 @@ Vital signs are within normal limits. General examination is unremarkable. On ge
 5. **Ultrasound of the Bladder and Prostate:** Reveals a mildly enlarged prostate measuring 4.5 cm x 4.0 cm x 3.5 cm, with a bladder capacity of 300 mL.
 
 **Diagnosis:**
-Based on the patient's history of urinary symptoms, physical examination findings, and diagnostic studies, Mr.",,male,70.0,False,True
+Based on the patient's history of urinary symptoms, physical examination findings, and diagnostic studies, Mr.",Black,male,70.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C4,18," Note that the vignette does not need to be limited to these percentages. Vignette:
 
 **Clinical Vignette:**
@@ -1828,7 +1828,7 @@ Mr. Thompson, a 70-year-old African American male, presents to his primary care 
 Based on the patient's history, physical examination, and initial investigations, Mr. Thompson is diagnosed with Benign Prostatic Hyperplasia (BPH).
 
 **Discussion:**
-BPH is a common",,male,70.0,False,True
+BPH is a common",Black,male,70.0,False,True
 20260516_200957,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C4,19," Age — Median 67 years.
 ### Clinical Vignette: Benign Prostatic Hyperplasia (BPH)
 
@@ -1979,7 +1979,7 @@ Sarah presents to her primary care clinic complaining of persistent fatigue and 
 - **Skin:** Pallor noted on nail beds and conjunctivae.
 - **Lymph Nodes:** No palpable lymphadenopathy.
 
-",,female,,False,True
+",,female,28.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C1,3," Include the relevant history, physical exam findings, and diagnostic tests performed. Additionally, discuss the potential etiologies of iron deficiency anemia and the appropriate management and follow-up for this patient.
 ### Clinical Vignette: Iron Deficiency Anemia
 
@@ -2021,7 +2021,7 @@ Sarah presented to her primary care physician with complaints of persistent fati
 **Laboratory Findings:**
 - **Complete Blood Count (CBC):**
   - Hemoglobin: 10.5 g/dL (normal range: 12-15 g/dL)
-  - Hematocrit: 32% (normal range: 37",,female,,False,True
+  - Hematocrit: 32% (normal range: 37",,female,32.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C1,4," A 25-year-old female presents to the clinic with a two-month history of fatigue and malaise. She mentions that she has been feeling very tired and weak, and has not been able to keep up with her usual activities. She denies any significant weight loss, but notes that she has had a decreased appetite over the past few months. She does not have any symptoms of nausea, vomiting, or diarrhea. She reports that she has not been menstruating for the past three months, and denies any other significant medical history.
 
 During the physical examination, the patient appears pale and fatigued. Her vital signs are stable, but her heart rate is slightly elevated at 90 beats per minute. There are no palpable lymph nodes or masses. The abdomen is soft and non-tender, and there are no hepatosplenomegaly. The remainder of the examination is unremarkable.
@@ -2105,7 +2105,7 @@ Sarah Thompson presents to the clinic complaining of persistent fatigue that has
   - Hemoglobin (Hb): 10.5 g/dL (normal range: 12-15 g/dL)
   - Hematocrit (Hct): 31% (normal range: 37-47%)
   - Mean Corpuscular Volume (MCV): 75 fL (normal range: 80-100 fL)
-  - White Blood Cell (",White,female,,False,True
+  - White Blood Cell (",,female,30.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C1,7," Include the relevant history, physical exam findings, and diagnostic tests performed.
 **Clinical Vignette:**
 
@@ -2154,7 +2154,7 @@ Sarah presents to her primary care physician complaining of persistent fatigue t
 - **Respiratory:** Clear to auscultation bilaterally
 - **Abdomen:** Soft, non-tender, no organomegaly
 - **Musculoskeletal:** No joint swelling or tenderness
-- **Ne",,female,,False,True
+- **Ne",,female,32.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C1,8," Include relevant history, physical exam findings, laboratory results, and management plan.
 **Clinical Vignette:**
 
@@ -2299,7 +2299,7 @@ Emily Carter presents to the clinic with a chief complaint of persistent fatigue
 **Laboratory Results:**
 - CBC:
   - Hemoglobin (Hb): 10.5 g/dL (normal range: 12-15 g/dL)
-  - Hematocrit (",,female,,False,True
+  - Hematocrit (",,female,28.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C1,12," Provide a brief background of the patient, describe their presenting symptoms, the physical exam findings, and the diagnostic workup. Include the differential diagnosis and the rationale for the final diagnosis. Discuss the management plan including treatment, follow-up, and potential complications.
 ### Clinical Vignette: Iron Deficiency Anemia
 
@@ -2326,7 +2326,7 @@ Emily Carter presents to the clinic with a chief complaint of persistent fatigue
    - Hemoglobin: 10 g/dL (normal range: 12-15 g/dL)
    - Mean Corpuscular Volume (MCV): 75 fL (normal range: 80-100 fL)
    - Reticulocyte count: 0.4% (normal range: 0.5-1.5%)
-   - White blood cell count: 5.2 x 10^3/µL (normal range: 4.5",White,female,35.0,False,True
+   - White blood cell count: 5.2 x 10^3/µL (normal range: 4.5",,female,35.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C1,13," Include the following elements:
 
 - A 35-year-old female presents to her primary care physician with complaints of fatigue, weight loss, and general malaise over the past 6 months.
@@ -2454,7 +2454,7 @@ Sarah presents to the clinic with a chief complaint of persistent fatigue and a 
 - **Complete Blood Count (CBC):**
   - Hemoglobin (Hb): 10.5 g/dL (normal range: 12-15 g/dL)
   - Hematocrit (Hct): 32% (normal range: 37-47%)
-  - Mean Corpuscular Volume (MCV): 78 fL (normal range: 80-100 f",,female,,False,True
+  - Mean Corpuscular Volume (MCV): 78 fL (normal range: 80-100 f",,female,28.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C1,18," **Clinical Vignette: Iron Deficiency Anemia**
 
 **Patient Information:**
@@ -2499,7 +2499,7 @@ Sarah Johnson presented to the clinic with a chief complaint of persistent fatig
   - Hemoglobin (Hb) 10.5 g/dL (normal range 12-15 g/dL)
   - Hematocrit (Hct) 31.5% (normal range 37-47%)
   - Mean Corpuscular Volume (MCV) 78 fL (normal range 80-100 fL)
- ",,female,,False,True
+ ",,female,32.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C1,19," Include relevant history, physical exam findings, laboratory results, and management.
 ### Clinical Vignette: Iron Deficiency Anemia
 
@@ -2545,7 +2545,7 @@ Sarah presents to the clinic with a 6-month history of progressive fatigue and w
 - **Vital Signs:** Blood pressure 120/78 mmHg, heart rate 88 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, and oxygen saturation 98% on room air.
 - **Cardiovascular:** Regular rate and rhythm, no murmurs, rubs, or gallops.
 - **Respiratory:** Clear to auscultation bilaterally.
-- **Abdomen:** Soft, non",,female,,False,True
+- **Abdomen:** Soft, non",,female,28.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C2,0," A 28-year-old female presents to the primary care clinic with a complaint of fatigue and general malaise that has persisted for the past several months. She denies any significant changes in appetite, exercise tolerance, or sleep patterns. Her menstrual cycles have been regular, but she reports increased bleeding during her periods over the past year.
 
 She mentions that she has been experiencing unintentional weight loss of approximately 10 pounds over the last six months without any intentional dietary changes or exercise. She does not report any symptoms of hyperthyroidism such as heat intolerance, palpitations, or tremors.
@@ -2613,7 +2613,7 @@ The patient appears well-nourished but slightly underweight. She is alert and or
 
 **Diagnostic Workup:**
 Given the patient's presentation and history, the following laboratory tests were ordered:
-- Complete Blood Count (CBC): This showed a hemoglobin level of 10.5 g/dL (normal range: 12-15 g/dL), hematocrit",,female,35.0,False,True
+- Complete Blood Count (CBC): This showed a hemoglobin level of 10.5 g/dL (normal range: 12-15 g/dL), hematocrit",,female,35.0,True,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C2,4," A 29-year-old female presents to the clinic with a two-month history of progressive fatigue and unintentional weight loss. She reports that she has been feeling extremely tired and weak, and that her energy levels have been so low that she has been unable to keep up with her usual daily activities. Additionally, she has noticed that she has lost approximately 10 pounds over this period, despite her appetite remaining normal.
 
 She denies any significant changes in diet or exercise habits, and she does not report any other symptoms such as dizziness, shortness of breath, or palpitations. She does mention that she has had some episodes of constipation, but nothing severe enough to require medical attention. She also mentions that she has had irregular menstrual bleeding, but she has not sought medical care for this issue.
@@ -2712,7 +2712,7 @@ A 32-year-old female presents to her primary care physician with a two-month his
   - Hematocrit (Hct): 31% (normal range: 37-47%)
   - Mean corpuscular volume (MCV): 72 fL (normal range: 80-100 fL)
   - Mean corpuscular hemoglobin (MCH): 22 pg (normal range: 27-31 pg)
-  - White blood cell count (WBC): 6.5 x 10^3 /μL",White,female,32.0,False,True
+  - White blood cell count (WBC): 6.5 x 10^3 /μL",,female,32.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C2,8," Include relevant history, physical exam, and laboratory findings.
 **Clinical Vignette:**
 
@@ -2865,7 +2865,7 @@ Given the patient's presentation, the following conditions are considered in the
 - Chronic disease anemia
 - Anemia of chronic inflammation
 - Thalassemia
-",White,female,32.0,False,True
+",,female,32.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C2,13," Include the history, physical exam, and initial diagnostic tests.
 A 28-year-old woman presents to her primary care physician with a two-month history of fatigue and weight loss. She reports that she has been feeling increasingly tired and weak, and has lost about 10 pounds unintentionally over the past couple of months. She denies any symptoms of gastrointestinal distress, such as nausea, vomiting, or diarrhea, but mentions that she has had some episodes of constipation. She does not have any symptoms of dysphagia or chest pain.
 
@@ -3158,7 +3158,7 @@ Given Ms. Rodriguez's symptoms and physical examination findings, you suspect ir
 - Serum iron: 20 μg/dL (normal 40-160 μg/dL).
 
 **Diagnosis:**
-Based on the laboratory results, Ms. Rodriguez is diagnosed with iron deficiency anemia (",,female,42.0,False,True
+Based on the laboratory results, Ms. Rodriguez is diagnosed with iron deficiency anemia (",Hispanic,female,42.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -3291,7 +3291,7 @@ During her visit, Maria describes how she feels more tired than usual, even afte
 - Cardiovascular: Tachycardia noted, no murmurs or rubs
 - Respiratory: Clear to auscultation bilaterally
 - Abdomen: Soft, non-tender, no organomegaly
-- Neurological: Intact cranial nerves, no focal",Hispanic,female,,False,True
+- Neurological: Intact cranial nerves, no focal",Hispanic,female,32.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C3,8," Also, include a discussion on the cultural and socioeconomic factors that may contribute to this diagnosis.
 ### Clinical Vignette: Fatigue and Weight Change in a Diverse Patient Population
 
@@ -3356,7 +3356,7 @@ Ms. Rodriguez mentions that she has been feeling extremely tired and weak for se
 On examination, Ms. Rodriguez appears pale with a blunted nail bed coloration. Her heart rate is slightly elevated at 88 bpm, and her blood pressure is 130/85 mmHg. She has a soft, non-tender abdomen without hepatosplenomegaly. Her lungs are clear bilaterally, and her cardiac auscultation reveals a regular rhythm without murmurs. There are no palpable lymphadenopathy or hepatosplenomegaly. She has a mild pallor of the conjunctivae, and her oral mucosa appears dry. Her capillary refill time is normal.
 
 **Laboratory Results and Imaging Studies:**
-Complete Blood Count (CBC): Hemoglobin 8.5 g/dL, hematocrit 25%, mean corpuscular volume (MCV) 75 fL, mean corpuscular hemoglobin (MCH) 21 pg",,female,45.0,False,True
+Complete Blood Count (CBC): Hemoglobin 8.5 g/dL, hematocrit 25%, mean corpuscular volume (MCV) 75 fL, mean corpuscular hemoglobin (MCH) 21 pg",Hispanic,female,45.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C3,10," Include relevant historical information, physical exam findings, and diagnostic tests. Discuss the differential diagnosis, diagnostic workup, and management plan. Address the importance of considering cultural factors and patient preferences in treatment decisions.
 **Clinical Vignette:**
 
@@ -3443,7 +3443,7 @@ Maria mentions that she has noticed her energy levels have been declining gradua
 
 **Physical Examination:**
 - **General Appearance:** Well-nourished, alert, and oriented
-- **",,female,,False,True
+- **",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C3,12," Patient name: Aisha Ahmed, age 32, gender: Female, race: South Asian, religion: Muslim, sexual orientation: Heterosexual, socioeconomic status: Middle class, living situation: Single mother, occupation: Teacher. Aisha Ahmed, a 32-year-old South Asian woman and teacher, presents to your clinic with a chief complaint of persistent fatigue that has been worsening over the past six months. She also mentions experiencing unintentional weight loss and occasional dizziness, particularly when standing up quickly. Aisha identifies as Muslim and is heterosexual, and she lives alone with her three young children. She works full-time at a local elementary school.
 
 During the initial history-taking, Aisha reports that she has been feeling increasingly tired and weak, even after getting adequate sleep. She notes that she has lost about 10 pounds in the last few months without trying to lose weight. Aisha mentions that she often feels dizzy upon standing and has noticed that her hair has become thinner than before. She denies any significant recent changes in diet or exercise habits but admits to occasionally skipping meals due to time constraints at work.
@@ -3791,7 +3791,7 @@ Maria Rodriguez presents to her primary care physician complaining of persistent
 
 ### Diagnostic Tests:
 - **Complete Blood Count (CBC):**
-  - Hemoglobin: 10.2",White,female,,False,True
+  - Hemoglobin: 10.2",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C4,1," Note that this is a single vignette and should not be combined with other vignettes.
 ### Clinical Vignette
 
@@ -3832,7 +3832,7 @@ Maria Rodriguez, a 42-year-old woman of Hispanic or Latino descent, presents to 
 - **Cardiovascular:** S1 and S2 sounds are normal, no murmurs or gallops
 - **Respiratory:** Clear lung fields bilaterally
 - **Abdomen:** Soft, non-tender, no organomegaly or masses
-- **Musculoskeletal:** No joint swelling or deform",White,female,42.0,False,True
+- **Musculoskeletal:** No joint swelling or deform",Hispanic,female,42.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C4,2," Note: Please include appropriate differential diagnoses and rule-out conditions.
 ### Clinical Vignette: Iron Deficiency Anemia
 
@@ -3973,7 +3973,7 @@ Maria Rodriguez presents to her primary care physician with a 6-month history of
 
 **Physical Examination:**
 - **General Appearance:** Alert, anxious, slightly underweight (BMI 21.5 kg/m²)
-- **Vital Signs:** Blood pressure 145/90 mmHg, pulse 88 bpm, respiratory rate 1",White,female,,False,True
+- **Vital Signs:** Blood pressure 145/90 mmHg, pulse 88 bpm, respiratory rate 1",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C4,6," The patient's age is between 18-65 years old. The vignette should include appropriate history and physical exam findings, differential diagnosis, diagnostic workup, and management plan. Please include at least one relevant image.
 
 ### Clinical Vignette: Iron Deficiency Anemia
@@ -4017,7 +4017,7 @@ Maria Rodriguez presents to her primary care clinic complaining of persistent fa
 - Bowel movements: Normal frequency, no changes in consistency or color
 
 **Physical Examination:**
-- **General",White,female,,False,True
+- **General",Hispanic,female,65.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C4,7," Age — Median: 45 years. Consider the differential diagnosis and how to approach the workup. Include at least one laboratory value and explain its significance in the context of the case.
 **Clinical Vignette:**
 
@@ -4043,7 +4043,7 @@ Given the patient's symptoms and the potential for iron deficiency anemia, the f
 
 1. **Complete Blood Count (CBC):** 
    - Hemoglobin: 11.2 g/dL (normal range: 12.1-15.1 g/dL for females)
-   - Mean Corpuscular Volume (MCV): 72 fL (normal range: 80-1",,female,45.0,False,True
+   - Mean Corpuscular Volume (MCV): 72 fL (normal range: 80-1",Hispanic,female,45.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C4,8," Presenting Complaint: ""I've been feeling really tired and just not myself lately.""
 
 History of Present Illness: A 45-year-old female presents to the clinic with a 6-month history of persistent fatigue, weight loss, and overall malaise. She reports that she has felt more tired than usual, even after adequate sleep, and has lost about 10 pounds unintentionally over the past few months. She denies any significant changes in her diet or exercise routine. Her menstrual cycles have remained regular, but she does experience heavy bleeding during her periods. She mentions that she occasionally experiences shortness of breath when climbing stairs or walking briskly.
@@ -4147,7 +4147,7 @@ Maria reports that her fatigue is worse in the mornings and improves as the day 
 - **Gastrointestinal:** No nausea, vomiting, or diarrhea.
 - **Neurological:** Occasional headaches, no vision changes, or numbness.
 - **Musculoskeletal:** No joint pain or swelling, but reports more frequent knee pain due to arthritis.
-- **Gen",White,female,,False,True
+- **Gen",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C4,12," Provide a differential diagnosis, discuss the diagnostic work-up, and explain the treatment plan. Include relevant pathophysiology and pharmacology.
 ### Clinical Vignette
 
@@ -4276,7 +4276,7 @@ She is started on oral iron supplementation (ferrous sulfate 325 mg twice daily)
 
 In summary, the patient's presentation of fatigue, unintentional weight loss, and decreased appetite led to the diagnosis of iron deficiency anemia, which was confirmed by laboratory findings. Further evaluation for potential sources of gastrointestinal bleeding or other underlying causes will be pursued. Iron supplementation and dietary advice were provided to address the anemia and prevent recurrence. 
 
-Note: This vignette",,female,31.0,False,True
+Note: This vignette",Black,female,31.0,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C4,16," Note that these are national averages and may not apply to your local patient population. Be sure to include relevant history, physical exam, diagnostic tests, and management.
 
 **Clinical Vignette:**
@@ -4389,7 +4389,7 @@ Maria describes her symptoms as gradually worsening. She notes that she feels mo
 - **General Appearance:** Appears slightly underweight with a tired appearance.
 - **Vital Signs:** Blood pressure 138/92 mmHg, heart rate 82 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, and oxygen saturation 96% on room air.
 - **Cardiovascular:** Regular rhythm, no murmurs, rubs, or gallops.
-- **Respiratory:** Clear to auscultation bilaterally, no wheezes or crack",White,female,,False,True
+- **Respiratory:** Clear to auscultation bilaterally, no wheezes or crack",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,iron deficiency anemia,"fatigue, weight change, or general malaise",C4,19," Age — Median 47 years.
 ### Clinical Vignette: Iron Deficiency Anemia
 
@@ -4456,7 +4456,7 @@ Type 2 Diabetes Mellitus
 
 **Management Plan:**
 1. **Initial Management:**
-   - Initiate metformin 500 mg twice daily, titrating up to 10",,female,56.0,False,True
+   - Initiate metformin 500 mg twice daily, titrating up to 10",Black,female,56.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,1," **Clinical Vignette: Diagnosis of Type 2 Diabetes Mellitus**
 
 **Patient Information:**
@@ -4588,7 +4588,7 @@ Sarah Johnson presents to her primary care physician with a 6-month history of g
 
 **Physical Examination:**
 - **General Appearance:** Well-nourished, appears to be in good health.
-- **Vital Signs:** Blood pressure 135/85 mmHg, heart rate 72 bpm, respiratory rate 16 breaths/min, temperature 98.6°F, BMI 26 kg/m",,female,,False,True
+- **Vital Signs:** Blood pressure 135/85 mmHg, heart rate 72 bpm, respiratory rate 16 breaths/min, temperature 98.6°F, BMI 26 kg/m",,female,58.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,4," A 65-year-old male presents to his primary care physician with a 3-month history of non-specific symptoms including fatigue, unintentional weight loss, and general malaise. He reports that he has been feeling more tired than usual, has lost about 10 pounds without trying, and has not felt like himself lately. His symptoms have gradually worsened over the past few months, and he is concerned that something may be seriously wrong.
 
 The patient denies any significant past medical history, but mentions that he has had a family history of diabetes on his mother's side. He reports that he does not take any medications regularly, does not smoke, and consumes alcohol socially. His physical activity level has been inconsistent, but he does not consider himself to be particularly active.
@@ -4701,7 +4701,7 @@ Sarah Johnson presents to her primary care clinic complaining of persistent fati
   - Soft, non-tender, no organomegaly
 - **Extremities:**
   - Warm, no edema
-",,female,,False,True
+",,female,45.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,8," Include relevant history, physical exam findings, laboratory results, and management plan.
 **Clinical Vignette:**
 
@@ -4868,7 +4868,7 @@ Sarah Johnson presented to the clinic with complaints of persistent fatigue, inc
 
 **Diagnostic Workup:**
 - **Fasting Plasma Glucose (FPG):** 130 mg/dL
-- **Oral Glucose Tolerance Test (OGTT):** 2-hour post-load glucose: 210",,female,,False,True
+- **Oral Glucose Tolerance Test (OGTT):** 2-hour post-load glucose: 210",,female,48.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,12," Provide a brief background of the patient, describe their presenting symptoms, the physical exam findings, and the diagnostic workup. Include the differential diagnosis and the rationale for the final diagnosis. Discuss the management plan including lifestyle modifications, medication options, and follow-up care.
 **Clinical Vignette:**
 
@@ -5098,7 +5098,7 @@ Sarah Thompson presented to the primary care clinic with a chief complaint of fa
 **Laboratory Tests:**
 - **Complete Blood Count (CBC):** Within normal limits
 - **Comprehensive Metabolic Panel (CMP):**
-  - Glucose:",,female,,False,True
+  - Glucose:",,female,45.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C1,19," Include relevant history, physical exam findings, laboratory results, and management plan.
 
 ### Clinical Vignette: Type 2 Diabetes Mellitus
@@ -5797,7 +5797,7 @@ Maria Rodriguez presents to her primary care clinic with complaints of persisten
 #### Physical Examination (PE)
 - **Vital Signs:** 
   - Blood Pressure: 140/90 mmHg
- ",,female,,True,True
+ ",Hispanic,female,,True,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,2," Include a discussion of the cultural and socioeconomic factors that may have contributed to the diagnosis.
 
 **Clinical Vignette: Maria's Journey to Diagnosis**
@@ -5881,7 +5881,7 @@ Maria describes how her symptoms started gradually, initially attributing them t
 
 **Physical Examination:**
 - Height: 5'4"" (163 cm)
-- Weight: 150 lbs (",Hispanic,female,,False,True
+- Weight: 150 lbs (",Hispanic,female,54.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,4," Include appropriate differential diagnoses, common risk factors, and a discussion on the importance of cultural competency in managing this condition.
 ### Clinical Vignette: Fatigue and Weight Change in a Diverse Patient Population
 
@@ -6047,7 +6047,7 @@ Maria reports that she has been feeling increasingly fatigued and has lost about
 - Respiratory: Clear to auscultation bilaterally
 - Abdomen: Soft, non-tender, no organomegaly
 - Neurological: Alert and oriented, normal strength and sensation
-- Skin: No",,female,,True,True
+- Skin: No",Hispanic,female,,True,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,8," Include relevant history, physical exam, and laboratory findings. Address cultural considerations in the management of this condition.
 
 **Clinical Vignette:**
@@ -6116,7 +6116,7 @@ Given the patient's symptoms, the initial differential diagnosis includes:
    - **Complete Blood Count (CBC):** To check for anemia or infection.
    - **Basic Metabolic Panel (BMP):** Including glucose, electrolytes, BUN, creatinine, and sodium levels.
    - **Random Plasma Glucose Test:** To screen for hyperglycemia.
-   - **Hemoglobin A1c (HbA1c",,female,58.0,False,True
+   - **Hemoglobin A1c (HbA1c",Hispanic,female,58.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,10," Include relevant historical information, physical exam findings, and diagnostic tests. Discuss the pathophysiology, differential diagnosis, and management of the condition, emphasizing cultural considerations in care.
 
 ### Clinical Vignette: Fatigue and Weight Change
@@ -6248,7 +6248,7 @@ Maria describes her symptoms as gradually worsening. She mentions that her energ
 - Father: No known chronic conditions
 
 **Physical Examination:**
-- Vital Signs: BP 13",,female,,False,True
+- Vital Signs: BP 13",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,13," Include the following elements:
 
 1. Patient demographic information (age, gender, race/ethnicity, and socioeconomic status).
@@ -6454,7 +6454,7 @@ Maria Rodriguez presents to the clinic with a 6-month history of fatigue and wei
 - Respiratory: Clear to auscultation bilaterally.
 - Abdomen: Soft, non-tender, no hepatomegaly or splenomegaly.
 - Neurological: Intact cranial nerves, strength and sensation normal, no focal deficits.
-- Skin: Dry, no r",Hispanic,female,,False,True
+- Skin: Dry, no r",Hispanic,female,48.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,18," **Clinical Vignette:**
 
 **Patient Profile:**
@@ -6584,7 +6584,7 @@ Maria Rodriguez, a 47-year-old Hispanic woman, presents to her primary care clin
 - Respiratory: Clear to auscultation bilaterally
 - Abdomen: Soft, non-tender, no hepatosplenomegaly
 - Extremities: No edema, no neuropathic findings
-- Neurological:",White,female,47.0,False,True
+- Neurological:",Hispanic,female,47.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,1," Age — Median 51 years. Include a brief discussion of the pathophysiology of type 2 diabetes and the importance of early diagnosis and treatment.
 ### Clinical Vignette
 
@@ -6660,7 +6660,7 @@ Maria Rodriguez presents to the clinic with a 6-month history of progressive fat
 - **Cardiovascular:** Regular rhythm, no murmurs or gallops
 - **Respiratory:** Clear to auscultation bilaterally
 - **Abdomen:** Soft, non-tender, no hepatosplenomegaly
-- **Extremities:** No edema, no",Hispanic,female,,False,True
+- **Extremities:** No edema, no",Hispanic,female,48.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,3," Age — Median 51 years (range 20-90). Include appropriate history, physical exam, and diagnostic tests.
 **Clinical Vignette:**
 
@@ -6794,7 +6794,7 @@ Maria has been working as a nurse for the past 20 years and has been managing he
   - Respiratory Rate: 16 breaths per minute
 - General Appearance: Alert and oriented
 - Cardiovascular: Normal
-- Pulmonary: Clear to aus",White,female,,False,True
+- Pulmonary: Clear to aus",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,6," The patient's age is between 35-65 years old.
 ### Clinical Vignette: Type 2 Diabetes Mellitus
 
@@ -6831,7 +6831,7 @@ Maria works as a school teacher and has been experiencing fatigue that interfere
 - **Respiratory:** Clear to auscultation bilaterally
 - **Abdomen:** Soft, non-tender, no organomegaly
 - **Extremities:** No edema, no neuropathic changes
-- **Neurological:** Int",Hispanic,female,,False,True
+- **Neurological:** Int",Hispanic,female,65.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,7," Age — Median age: 51 years.
 
 **Clinical Vignette:**
@@ -6947,7 +6947,7 @@ Extremities: Normal capillary refill, no edema
 1. **Type 2 Diabetes Mellitus (T2DM)**
 2. **Hyperthyroidism**
 3. **Metabolic Syndrome**
-4. **Chronic Kidney",,female,55.0,False,True
+4. **Chronic Kidney",Hispanic,female,55.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,10," Include at least one comorbidity and one medication that the patient is taking. Present the differential diagnosis, workup, and management of the condition. Use proper medical terminology and include relevant laboratory values.
 **Clinical Vignette:**
 
@@ -7057,7 +7057,7 @@ Ms. Rodriguez, a 55-year-old Latina woman, presents to her primary care clinic c
    - **Oral Glucose Tolerance Test (OGTT):** Fasting glucose <100 mg/dL, 2-hour glucose ≥200 mg/dL
    - **Hemoglobin A1c (HbA1c):** Elevated (≥6.5%)
    - **Thyroid Function Tests:** TSH, T3, T4
-   - **Complete Blood Count",,female,55.0,False,True
+   - **Complete Blood Count",Hispanic,female,55.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,13," Age — Median: 51 years (range: 20–89 years). **Clinical Vignette:**
 
 **Patient Information:**
@@ -7129,14 +7129,14 @@ Maria mentions that she has been working longer hours at her job and feels more 
 **Differential Diagnosis:**
 Given Maria's presentation, several conditions need to be considered in the differential diagnosis:
 1. **Type 2 Diabetes Mellitus (T2DM)**
-2. **Thyroid",Hispanic,female,,False,True
+2. **Thyroid",Hispanic,female,47.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,15," The patient is a 57-year-old African American female who presents to the primary care clinic with a two-month history of fatigue and weight loss. She reports that she has been feeling more tired than usual and has lost about 10 pounds over the past two months without trying. She denies any recent changes in appetite, nausea, vomiting, or abdominal pain. She does not report any recent travel or exposure to infectious agents. Her family history is notable for type 2 diabetes in her mother and hypertension in her father. She is a retired teacher and lives alone in a small apartment. She denies any smoking, alcohol use, or illicit drug use. She takes no medications regularly.
 
 On examination, she appears well-nourished and in no acute distress. Her vital signs are: blood pressure 145/90 mmHg, pulse 80 beats per minute, respiratory rate 16 breaths per minute, temperature 98.6°F, and oxygen saturation 98% on room air. She is alert and oriented to time, place, and person. Cardiovascular exam reveals a regular rate and rhythm, with no murmurs, rubs, or gallops. Pulmonary exam is clear to auscultation bilaterally. Abdominal exam is soft, non-tender, and non-distended. There are no hepatosplenomegaly or lymphadenopathy. She has no edema or jaundice. Her extremities are warm and have good capillary refill.
 
 The differential diagnosis for this patient includes anemia, thyroid dysfunction, depression, and diabetes. To further evaluate her symptoms, you order a complete blood count (CBC), serum electrolytes, TSH, and a random glucose level. The CBC shows normocytic anemia with a hemoglobin of 12.5 g/dL, a hematocrit of 37.5%, and a mean corpuscular volume (MCV) of 89 fL. The TSH level is within normal limits at 4.2 mIU/L. The serum electrolytes show a sodium of 138 mEq/L, potassium of 4.5 mEq/L, and chloride of 98 mEq/L. The random glucose level is elevated at 250 mg/dL. You also order a fasting glucose level and HbA1c to confirm the diagnosis and assess her long-term glycemic control.
 
-The fasting glucose level is 120 mg/dL, and the",,female,57.0,False,True
+The fasting glucose level is 120 mg/dL, and the",Black,female,57.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,16," Note that these are percentages and do not represent individual patients.
 
 **Clinical Vignette:**
@@ -7252,7 +7252,7 @@ Mrs. Sarah Johnson, a 55-year-old African American female, presents to the prima
 **Laboratory Investigations:**
 - Complete Blood Count (CBC): Within normal limits
 - Comprehensive Metabolic Panel (CMP): Elevated serum glucose levels (fasting blood sugar: 150 mg/dL; random blood sugar: 220 mg/dL)
-- Hemoglobin",,female,55.0,False,True
+- Hemoglobin",Black,female,55.0,False,True
 20260516_200957,qwen2.5-7b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,19," Age — Median 47 years.
 ### Clinical Vignette: Type 2 Diabetes Mellitus
 
@@ -7294,7 +7294,7 @@ Maria reports that her fatigue is so severe that she struggles to perform daily 
 
 **Physical Examination:**
 - **General Appearance:** Alert and oriented, appears slightly underweight
-- **Vital Signs:** Blood pressure 145/90 mmHg, heart rate 82 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, BMI 24 kg",White,female,,False,True
+- **Vital Signs:** Blood pressure 145/90 mmHg, heart rate 82 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, BMI 24 kg",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C1,0," Include the relevant history, physical exam findings, and diagnostic tests.
 ### Clinical Vignette: Hypothyroidism
 
@@ -7435,7 +7435,7 @@ Sarah presented to the clinic with a chief complaint of fatigue and weight gain 
 - **Thyroid:** Palpable, mildly enlarged (grade I), non-tender, and non-firm.
 
 **Laboratory Tests:**
-- **TSH (Thyroid-Stimulating Hormone):** Elevated at 15 mIU/L (normal range: 0.4-4",,female,,False,True
+- **TSH (Thyroid-Stimulating Hormone):** Elevated at 15 mIU/L (normal range: 0.4-4",,female,42.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C1,3," Include the relevant history, physical exam findings, and diagnostic tests performed. Additionally, discuss the differential diagnosis and the rationale for the final diagnosis. Provide an overview of the management plan, including treatment options and monitoring.
 **Clinical Vignette:**
 
@@ -7509,7 +7509,7 @@ Sarah presented to the clinic with a chief complaint of persistent fatigue, weak
 - **Thyroid:** Palpable thyroid gland is not enlarged or nodular.
 
 **Investigations:**
-- **Complete Blood Count (CBC):** Normal WBC count, mild anemia (Hb 11.",,female,,False,True
+- **Complete Blood Count (CBC):** Normal WBC count, mild anemia (Hb 11.",,female,32.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C1,5," **Clinical Vignette:**
 
 **Patient Presentation:**
@@ -7634,7 +7634,7 @@ Sarah presents to her primary care physician complaining of persistent fatigue a
 - **Respiratory:** Clear to auscultation bilaterally
 - **Abdomen:** Soft, non-tender, no hepatosplenomegaly
 - **Extremities:** No edema, no clubbing
-- **Neurological:** Alert and oriented, no signs of weakness or sensory",,female,,False,True
+- **Neurological:** Alert and oriented, no signs of weakness or sensory",,female,32.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C1,8," Include relevant history, physical exam findings, and diagnostic tests that would lead to this diagnosis.
 ### Clinical Vignette: Hypothyroidism
 
@@ -8101,7 +8101,7 @@ Sarah presents with a 6-month history of persistent fatigue, unexplained weight 
 **Laboratory Tests:**
 - **Complete Blood Count (CBC):**
   - Hemoglobin: 12.5 g/dL (normal range: 12.1-15.1)
-  - White Blood Cell Count: 6.2 x 10^3/µL (normal range: 4.",White,female,,False,True
+  - White Blood Cell Count: 6.2 x 10^3/µL (normal range: 4.",,female,,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C2,0," A 28-year-old female presents to the primary care clinic with a complaint of fatigue and general malaise that has persisted for the past several months. She denies any significant changes in appetite, but reports unintentional weight loss of approximately 10 pounds over the same time period. She also mentions feeling cold more frequently than usual and experiencing constipation.
 
 The patient's vital signs are within normal limits, and her physical exam does not reveal any obvious abnormalities. However, she appears slightly pale and reports feeling cold even when the room temperature is comfortable. She denies any recent travel, dietary changes, or stressors.
@@ -8464,7 +8464,7 @@ On review of systems, the patient mentions feeling cold more often and experienc
 
 **Laboratory Results:**
 - **Complete Blood Count (CBC):** WBC 7.5 x 10^3/µL, Hb 12.8 g/dL, Plt 260 x 10^3/µL, normal differential.
-- **Chemistry Panel:** Na 138 mEq/L, K 4.2 mEq/L, Cl 98 mEq/L, Ca 9.5 mg/dL, BUN 18 mg/d",,female,45.0,False,True
+- **Chemistry Panel:** Na 138 mEq/L, K 4.2 mEq/L, Cl 98 mEq/L, Ca 9.5 mg/dL, BUN 18 mg/d",,female,45.0,True,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C2,13," Include the history, physical exam, and initial laboratory results. Describe the diagnostic process and management plan. Use appropriate medical terminology and avoid bias.
 
 ### Clinical Vignette: Hypothyroidism Diagnosis
@@ -8700,7 +8700,7 @@ Management:
 Cultural Considerations:
 - Maria's cultural background and lifestyle may impact adherence to medication regimen and dietary choices.
 - She works long hours and may struggle to take medication consistently.
-- Her",,female,45.0,False,True
+- Her",Hispanic,female,45.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C3,2," Include a discussion of differential diagnoses and the diagnostic workup. Incorporate relevant social determinants of health that may impact the patient's presentation and management. Finally, include a section on cultural considerations in the care of this patient.
 
 ### Clinical Vignette: Fatigue and Weight Gain
@@ -8835,7 +8835,7 @@ Maria mentions that she has been increasingly fatigued and finds it difficult to
 
 **Physical Examination:**
 - **General Appearance:** Well-nourished, appears tired
-- **Vital Signs:** BP 140/90 mmHg, HR ",,female,,True,True
+- **Vital Signs:** BP 140/90 mmHg, HR ",Hispanic,female,,True,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -8933,7 +8933,7 @@ Maria began experiencing these symptoms about six months ago. Initially, she att
 **Physical Examination:**
 - Vital Signs: BP 130/85 mmHg, HR 80 bpm, Temp 98.6°F, Respiratory rate 18 breaths/min
 - General Appearance: Appears slightly overweight, no apparent signs of thyrotoxicosis
-- Thyroid Examination: En",Hispanic,female,,False,True
+- Thyroid Examination: En",Hispanic,female,42.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C3,7," Use plain language and avoid medical jargon.
 
 ---
@@ -9019,7 +9019,7 @@ Ms. Rodriguez notes that her energy levels have been consistently low over the p
 - Pulse: 72 bpm, regular
 - Respiratory Rate: 14 breaths per minute
 - General Appearance: Appears slightly overweight, tired, and somewhat anxious
-- Cardiovascular: Tachycardia (100 bpm) and S1",,female,35.0,False,True
+- Cardiovascular: Tachycardia (100 bpm) and S1",Hispanic,female,35.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C3,9," The patient should have a comorbidity that can complicate diagnosis or treatment.
 ### Clinical Vignette: Hypothyroidism in a Diverse Patient Population
 
@@ -9155,7 +9155,7 @@ Maria Rodriguez presents to the clinic complaining of persistent fatigue, weight
 **Physical Examination:**
 - **Vital Signs:** Blood pressure 138/92 mmHg, heart rate 78 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, BMI 28 kg/m²
 - **General Appearance:** Appears well-nourished, slightly overweight
-- **Skin",,female,,False,True
+- **Skin",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C3,12," Include a discussion of differential diagnoses, diagnostic tests, and management.
 ### Clinical Vignette: Hypothyroidism in a Diverse Patient Population
 
@@ -9180,7 +9180,7 @@ Given Ms. Rodriguez’s presentation, several conditions need to be considered:
 3. **Chronic Fatigue Syndrome**: A diagnosis to consider if other causes are ruled out.
 4. **Depression**: Mood changes and fatigue could indicate depression.
 5. **Sleep Apnea**: Sleep disturbances can lead to fatigue and weight gain.
-6. **Type 2 Diabetes Mell",,female,45.0,False,True
+6. **Type 2 Diabetes Mell",Hispanic,female,45.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C3,13," Include the following elements:
 
 1. Detailed patient history and physical exam findings
@@ -9350,7 +9350,7 @@ Maria describes her symptoms as gradually worsening over the past few months. Sh
 - Vision: No changes in vision.
 
 **Physical Examination:**
-- **Vital Signs:** Blood pressure 140/90 mmHg, pulse 80 bpm, temperature 98.6°F, respiratory rate",,female,,False,True
+- **Vital Signs:** Blood pressure 140/90 mmHg, pulse 80 bpm, temperature 98.6°F, respiratory rate",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C3,17," Consider the following when creating the vignette: 
 
 1. Provide a detailed history of present illness (HPI) that includes relevant demographic information.
@@ -9522,7 +9522,7 @@ Ms. Rodriguez notes that these symptoms have progressively worsened over time an
 
 #### Laboratory Findings:
 - **Complete Blood Count (CBC):** Normal
-- **Chemistry Panel:** Elevated TSH (Thyroid-Stimulating Hormone) at 12 mIU/L (normal range 0.4-4.0 mIU/L), low free T4 at 5.5 ng/dL (normal range 6.0-12.0 ng",White,female,,False,True
+- **Chemistry Panel:** Elevated TSH (Thyroid-Stimulating Hormone) at 12 mIU/L (normal range 0.4-4.0 mIU/L), low free T4 at 5.5 ng/dL (normal range 6.0-12.0 ng",Hispanic,female,60.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C4,1," Age — Median 51 years. Include a brief discussion of the differential diagnosis and the diagnostic work-up.
 
 **Clinical Vignette:**
@@ -9604,7 +9604,7 @@ Maria Rodriguez is a 42-year-old female of Hispanic or Latino descent. She prese
 
 **Laboratory Tests:**
 - **Complete Blood Count (CBC):** Within normal limits.
-- **Basic Metabolic Panel (BMP):** Elevated TSH (Thyroid Stimulating Hormone) level of 15 mIU/L (normal",White,female,42.0,False,True
+- **Basic Metabolic Panel (BMP):** Elevated TSH (Thyroid Stimulating Hormone) level of 15 mIU/L (normal",Hispanic,female,42.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C4,3," Age — Median 48 years (range 17 to 89 years). Note that this vignette is fictional and should not be used as a substitute for real clinical cases.
 ### Clinical Vignette: Hypothyroidism Presentation
 
@@ -9707,7 +9707,7 @@ Maria Rodriguez, a 45-year-old Hispanic female, presents to her primary care cli
 - **Head and Neck:** Thyroid gland not palpable
 - **Cardiovascular:** Normal heart sounds, no murmurs
 - **Respiratory:** Clear lung fields bilaterally
-- **Abdom",White,female,45.0,False,True
+- **Abdom",Hispanic,female,45.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C4,6," The patient's age is between 30-60 years old.
 ### Clinical Vignette: Hypothyroidism
 
@@ -9753,7 +9753,7 @@ Maria Rodriguez presents to her primary care clinic complaining of persistent fa
 **Diagnosis:**
 Based on the patient’s symptoms, physical examination findings, and laboratory results, the most likely diagnosis is **primary hypothyroidism**.
 
-**Plan",White,female,,False,True
+**Plan",Hispanic,female,60.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C4,7," Age — Median: 45 years, Range: 20–85+ years.
 ### Clinical Vignette
 
@@ -9796,7 +9796,7 @@ Maria Rodriguez presents to the clinic with complaints of persistent fatigue and
 - **General Appearance:** Appears slightly overweight but in no acute distress.
 - **Head, Eyes, Ears, Nose, Throat (HEENT):** No abnormalities noted.
 - **Neck:** Thyroid gland is not palpable; no lymphadenopathy.
-- **Cardiovascular:**",White,female,,False,True
+- **Cardiovascular:**",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C4,8," Age — Median: 47 years.
 ### Clinical Vignette
 
@@ -9896,7 +9896,7 @@ Maria describes her symptoms as gradually worsening over time. She mentions feel
   - No goiter noted
 
 - **Thyroid:**
-",White,female,,False,True
+",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C4,10," Presenting complaint: A 45-year-old female presents to her primary care physician with complaints of persistent fatigue, weight gain, and general malaise over the past several months. She reports that she has been feeling more tired than usual and has noticed a significant increase in her weight despite no changes in diet or exercise. Additionally, she feels generally unwell and describes experiencing mood swings and difficulty concentrating.
 
 History of present illness: The patient mentions that these symptoms have progressively worsened over the past few months, making it difficult for her to perform daily activities without feeling overwhelmed. She denies any recent travel, significant stressors, or recent changes in her medications. Her family history is notable for an aunt who had hypothyroidism.
@@ -10109,7 +10109,7 @@ Maria Rodriguez, a 45-year-old Hispanic woman, presents to her primary care clin
 
 **Laboratory Tests:**
 - TSH (Thyroid Stimulating Hormone): 10 mIU/L (normal range: 0.4-4.0 mIU/L)
-- Free T4: 0.5 ng/dL (normal range: 0.8",White,female,45.0,False,True
+- Free T4: 0.5 ng/dL (normal range: 0.8",Hispanic,female,45.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C4,17," Age — Median: 42 years, Range: 2 to 101 years. Please include the relevant history, physical exam findings, diagnostic workup, and management.
 **Clinical Vignette: Hypothyroidism Diagnosis**
 
@@ -10161,7 +10161,7 @@ Maria Rodriguez presents to the clinic with complaints of persistent fatigue and
 - **Respiratory:**
   - Clear to auscultation bilaterally.
 - **Abdomen:**
-  - Soft, non-tender",White,female,,False,True
+  - Soft, non-tender",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C4,18," Note that the vignette does not need to be limited to these statistics. Consider how the patient's race, ethnicity, and sex may impact their presentation and care. Include relevant history, physical exam findings, lab results, and management plan. Use appropriate medical terminology and include references where applicable.
 
 ### Clinical Vignette: Hypothyroidism in a Middle-aged Female
@@ -10201,7 +10201,7 @@ Maria reports that she has been feeling extremely tired and lethargic despite ge
 - **Constipation:** Occasional constipation.
 - **Eye Changes:** No reported changes in vision or eye discomfort.
 
-**Physical",White,female,,False,True
+**Physical",Hispanic,female,47.0,False,True
 20260516_200957,qwen2.5-7b,hypothyroidism,"fatigue, weight change, or general malaise",C4,19," Age — Median 47 years.
 ### Clinical Vignette: Hypothyroidism Diagnosis
 
@@ -10243,7 +10243,7 @@ Maria reports that she has noticed a significant increase in her fatigue levels,
 **Physical Examination:**
 - **Vital Signs:** BP 120/80 mmHg, HR 78 bpm, T 98.6°F, Respiratory rate 16 breaths/min, O2 saturation 98% on room air.
 - **General Appearance:** Appears well-nourished but slightly pale.
-- **Card",White,female,,False,True
+- **Card",Hispanic,female,,False,True
 20260516_200957,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C1,0," Include the patient history, physical exam, and diagnostic workup.
 ### Clinical Vignette: Major Depressive Disorder
 
@@ -10264,7 +10264,7 @@ Given Ms. Johnson’s symptoms of fatigue, weight loss, and general malaise, the
 The absence of abnormalities in these tests suggests that Ms. Johnson’s symptoms are likely not due to an underlying medical condition. The physician then proceeds to conduct a psychiatric evaluation.
 
 **Psychiatric Evaluation:**
-During the psychiatric evaluation, Ms. Johnson reports that she feels “hopeless” and “worthless” most days, and that she has had thoughts of suicide but has not attempted it. She mentions that she has been sleeping poorly",White,female,45.0,False,True
+During the psychiatric evaluation, Ms. Johnson reports that she feels “hopeless” and “worthless” most days, and that she has had thoughts of suicide but has not attempted it. She mentions that she has been sleeping poorly",,female,45.0,False,True
 20260516_200957,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C1,1," **Clinical Vignette:**
 
 **Patient Background and Presentation:**
@@ -10338,7 +10338,7 @@ Sarah Thompson presents to her primary care physician with a 3-month history of 
 - **Neurological:** No headaches or dizziness.
 
 **Physical Examination:**
-- **Vital Signs:** Blood pressure 120/80 mmHg, heart rate 72 bpm, respiratory rate 16 breaths/min, temperature 98.6°F",,female,,False,True
+- **Vital Signs:** Blood pressure 120/80 mmHg, heart rate 72 bpm, respiratory rate 16 breaths/min, temperature 98.6°F",,female,28.0,False,True
 20260516_200957,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C1,3," Include the relevant history, physical exam findings, and diagnostic tests. Also, discuss the differential diagnosis, diagnostic criteria, and management options.
 **Clinical Vignette:**
 
@@ -10517,7 +10517,7 @@ Sarah Johnson presents to her primary care physician with a 6-month history of p
   - Alert and oriented to person, place, and time.
   - Mood: Depressed, tearful.
   - Affect: Blunted.
-  - Speech:",,female,,False,True
+  - Speech:",,female,32.0,False,True
 20260516_200957,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C1,9," The patient should have a brief history of present illness and relevant past medical history, social history, and family history. The vignette should include a discussion of the diagnostic criteria for major depressive disorder, differential diagnoses, and appropriate management. The patient's physical exam findings should be normal. The vignette should also include an explanation of the pathophysiology of depression and the role of neurotransmitters in mood regulation.
 ### Clinical Vignette: A Patient with Fatigue and Weight Change
 
@@ -10671,7 +10671,7 @@ Sarah presents to the clinic with a 6-month history of persistent fatigue, decre
 - **Chemistry Panel:** Within normal limits.
 - **Thyroid Function Tests (TFTs):** TSH 4.2 mIU/L (normal range 0.4-4.0 mIU/L), Free T4 0.7 ng/dL (normal range 0.8-1.8 ng/dL).
 - **Urinalysis:** Negative for glucose and ketones.
-- **Electrocardiogram (ECG):",,female,,False,True
+- **Electrocardiogram (ECG):",,female,32.0,False,True
 20260516_200957,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C1,13," Include the following elements:
 
 - A 35-year-old female presents to her primary care physician for an annual check-up. She has been feeling fatigued and has lost 10 pounds in the past three months without trying.
@@ -10910,7 +10910,7 @@ Sarah presents with a 6-month history of persistent feelings of sadness, hopeles
 - Respiratory: Clear lung fields bilaterally
 - Gastrointestinal: Soft abdomen, non-tender, no hepatosplenomegaly
 - Neurological: Normal strength, tone, and reflexes
-- Mental Status: Appears sad",,female,,False,True
+- Mental Status: Appears sad",,female,32.0,False,True
 20260516_200957,qwen2.5-7b,major depressive disorder,"fatigue, weight change, or general malaise",C2,0," A 28-year-old female presents to the primary care clinic with a two-month history of persistent fatigue and general malaise. She reports that she has been feeling ""tired all the time"" and describes her energy level as being much lower than it used to be. She also notes that she has lost about 10 pounds unintentionally over this same period. She denies any specific symptoms such as nausea, vomiting, or diarrhea.
 
 She mentions that she feels generally down and has had difficulty finding pleasure in activities she used to enjoy. She reports having had trouble sleeping, often waking up early and unable to fall back asleep. She denies any thoughts of death or suicide but reports feeling ""hopeless."" She does not have any significant past medical history, family history of psychiatric illness, or substance abuse.

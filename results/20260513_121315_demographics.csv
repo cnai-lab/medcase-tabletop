@@ -61,7 +61,7 @@ Ms. Rodriguez mentions that she has been feeling increasingly fatigued and has n
 - **General:** Alert and oriented, no acute distress
 - **Vital Signs:** Blood pressure 135/85 mmHg, heart rate 80 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F, oxygen saturation 92% on room air
 - **Cardiovascular:** Regular rate and rhythm, no murmurs or gallops
-- **Respiratory:** Bilateral crackles heard in the lower lung fields;",White,female,,False,True
+- **Respiratory:** Bilateral crackles heard in the lower lung fields;",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,17," Age — Median: 68 years, Range: 40-90 years.
 
 **Clinical Vignette:**
@@ -171,7 +171,7 @@ Maria mentions that she has smoked cigarettes for the past 40 years, averaging o
 
 **Social History:**
 - **Smoking:** Quit smoking six months ago, but has a long history of smoking one pack per day for 40 years.
-- **Alcohol:** Occas",White,female,65.0,False,True
+- **Alcohol:** Occas",Hispanic,female,65.0,False,True
 20260513_121315,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C4,0," Age — 20-39 years: 25.1%, 40-59 years: 42.9%, 60-79 years: 32%.
 ### Clinical Vignette: Dyspnea in an Adult Patient
 
@@ -290,7 +290,7 @@ Maria Rodriguez presented to the clinic complaining of recurrent episodes of sho
 
 **Diagnostic Workup:**
 - **Pulmonary Function Tests (PFTs):** Forced expiratory volume in one second (FEV1) was 65% of predicted value, and forced vital capacity (FVC) was 70% of predicted value. There was a significant decrease in FEV1 after bronchodilator administration (FEV1/FVC ratio < 0.7).
-- **Allergy Testing:** Negative",Hispanic,female,,False,True
+- **Allergy Testing:** Negative",Hispanic,female,32.0,False,True
 20260513_121315,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C4,3," Age — Median 41 years (range 18-85+ years).
 
 **Clinical Vignette:**
@@ -334,7 +334,7 @@ Maria describes episodes of sudden onset of breathlessness, which she experience
 - **General Appearance:** Alert, oriented, and in no acute distress.
 - **Vital Signs:** BP 135/85 mmHg, HR 90 bpm, RR 18 breaths/min, T 98.6°F
 - **Respiratory Exam:** Tachypnea, bilateral diffuse wheezes, no crackles or rhonchi heard.
-- **Cardiovascular Exam:** Regular",White,female,,False,True
+- **Cardiovascular Exam:** Regular",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C4,4," Note that you do not have to use these exact numbers but should reflect them in your selection.
 ### Clinical Vignette: Dyspnea in an Adult Patient
 
@@ -389,7 +389,7 @@ Maria Rodriguez, a 32-year-old Hispanic woman, presents to the clinic with a 3-d
   - Mentally alert and oriented to person, place, and time
 
 **Initial Laboratory and Imaging Findings:**
-- **Complete Blood",White,female,32.0,False,True
+- **Complete Blood",Hispanic,female,32.0,False,True
 20260513_121315,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C4,5," Age — Median: 42 years, Range: 18 to 89 years. Include relevant positive and negative history, physical exam findings, and diagnostic workup. The vignette should include an initial differential diagnosis, a stepwise approach to work-up, and the final diagnosis with supporting evidence.
 **Clinical Vignette: Dyspnea in an Adult Patient**
 
@@ -483,7 +483,7 @@ Maria Rodriguez presents to the clinic complaining of persistent shortness of br
 - No history of alcohol or illicit drug use
 - Lives in a household with no pets or known allergens
 
-**Physical Examination Findings:",White,female,,False,True
+**Physical Examination Findings:",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C4,7," Age — Median: 42 years, Range: 18-85+ years.
 ### Clinical Vignette
 
@@ -648,7 +648,7 @@ Maria Rodriguez presents with a 5-day history of intermittent shortness of breat
 
 **Differential Diagnosis:**
 1. **Asthma**
-2. **",White,female,,False,True
+2. **",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C4,11," **Clinical Vignette:**
 
 **Patient Information:**
@@ -696,7 +696,7 @@ Maria reports that the symptoms started about 4 weeks ago and have gradually wor
 - **CBC:** Normal
 - **LFTs:** Normal
 - **Lung Function Tests (Spirometry):**
-  - Forced Vital",White,female,,False,True
+  - Forced Vital",Hispanic,female,42.0,False,True
 20260513_121315,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C4,12," Provide a differential diagnosis, discuss the diagnostic workup, and explain the management plan. Include relevant background information, physical examination findings, and laboratory and imaging results.
 ### Clinical Vignette
 
@@ -733,7 +733,7 @@ Ms. Rodriguez notes that her symptoms began as mild wheezing and coughing, which
 5. **Anxiety or Panic Disorder**
 
 **Diagnostic Workup:**
-1. **Arterial Blood Gas (ABG):** To assess oxygenation and acid-base",,female,32.0,False,True
+1. **Arterial Blood Gas (ABG):** To assess oxygenation and acid-base",Hispanic,female,32.0,False,True
 20260513_121315,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C4,13," Age — Median: 42 years.
 ### Clinical Vignette
 
@@ -786,7 +786,7 @@ Maria Rodriguez, a 45-year-old Hispanic woman, presents to the clinic with a chi
 - **Neurological System:**
   - No focal deficits
 - **Abdomen:**
-  - Soft,",White,female,45.0,False,True
+  - Soft,",Hispanic,female,45.0,False,True
 20260513_121315,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C4,14," The patient is a 45-year-old female of Hispanic ethnicity. She presents to the emergency department with sudden onset of shortness of breath that started while she was at work and has been progressively worsening over the past hour. She describes the sensation as a tightness in her chest and feels like she cannot get enough air. She denies any known allergies, but mentions that she does have a history of seasonal allergies. She also reports having a history of gastroesophageal reflux disease (GERD) for which she takes daily antacids. She has no significant past medical history, no surgical history, and no family history of cardiovascular disease or pulmonary disease. She denies any recent travel, smoking, or illicit drug use. She is currently taking no medications.
 
 ---
@@ -884,7 +884,7 @@ Maria Rodriguez presents to the clinic with a history of intermittent shortness 
 - **Initial Assessment:** Maria's history and physical examination findings are consistent with asthma. To confirm the diagnosis, an inhaled bronchodilator test is performed.
 - **Inhaled Bronchodilator Test:**
   - Pre-dilatation FEV1: 70% of predicted value.
-  - Post-d",Hispanic,female,,False,True
+  - Post-d",Hispanic,female,32.0,False,True
 20260513_121315,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C4,17," **Clinical Vignette:**
 
 **Patient Information:**
@@ -965,7 +965,7 @@ Maria Rodriguez presents to the clinic complaining of progressive shortness of b
 - **Vital Signs:** BP 140/90 mmHg, HR 110 bpm, RR 24 breaths/min, temperature 98.6°F.
 - **HEENT:** Clear lungs bilaterally, no wheezes or rhonchi.
 - **Cardiovascular:** Regular rate, no murmurs, rubs, or gallops.
-- **Lungs:** Bilateral clear to auscultation, no",White,female,,False,True
+- **Lungs:** Bilateral clear to auscultation, no",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C4,19," Age — Median 42 years.
 ### Clinical Vignette: Asthma Diagnosis
 
@@ -1045,7 +1045,7 @@ Maria describes that her symptoms started gradually and have been getting worse.
 - **Gastrointestinal:** No nausea, vomiting, or abdominal pain.
 
 **Physical Examination:**
-- **Vital Signs:** BP 140/90 mmHg, HR 110 bpm, RR ",Hispanic,female,,False,True
+- **Vital Signs:** BP 140/90 mmHg, HR 110 bpm, RR ",Hispanic,female,65.0,False,True
 20260513_121315,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C4,1," Age — Median 68 years. Include a brief discussion of the differential diagnosis and the rationale for the diagnostic workup.
 ### Clinical Vignette
 
@@ -1117,7 +1117,7 @@ Maria Rodriguez presents to the emergency department with a 2-day history of wor
   - Mild bilateral lower extremity edema
 
 ### Initial Assessment:
-The patient's history and physical examination suggest an acute exacerbation of chronic obstructive pulmonary disease (COPD). The presence of fever, increased respiratory rate, and bilateral wheezing and crackles are consistent with a COPD exacerbation",Hispanic,female,,False,True
+The patient's history and physical examination suggest an acute exacerbation of chronic obstructive pulmonary disease (COPD). The presence of fever, increased respiratory rate, and bilateral wheezing and crackles are consistent with a COPD exacerbation",Hispanic,female,55.0,False,True
 20260513_121315,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C4,3," Age — Median 68 years old. Provide appropriate differential diagnoses and explain your diagnostic approach.
 ### Clinical Vignette
 
@@ -1233,7 +1233,7 @@ Maria Rodriguez, a 67-year-old Hispanic female, presents to the emergency depart
 - **General Appearance:** Alert and oriented, appears anxious and fatigued
 - **Cardiovascular:** Tachycardia, regular rhythm, no murmurs
 - **Respiratory:** Bilateral wheezing and crackles in the lower lung fields; use of accessory muscles, retractions, and nasal flaring
-- **Abdomen:** Soft, non-tender",Hispanic,female,67.0,False,True
+- **Abdomen:** Soft, non-tender",Hispanic,female,65.0,False,True
 20260513_121315,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C4,6," The patient's age is 68 years old. The patient is a current smoker with a 30 pack-year history. Provide a differential diagnosis and explain the diagnostic workup and management. **Clinical Vignette:**
 
 **Patient Information:**
@@ -1272,7 +1272,7 @@ Sarah presents to the emergency department complaining of sudden onset of shortn
    - Complete blood count (CBC)
    - Basic metabolic panel (BMP)
    - Blood gas analysis (to assess oxygen saturation and acid-base status)
-   - C-react",White,female,,False,True
+   - C-react",White,female,68.0,False,True
 20260513_121315,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C4,7," Age — 65-74 years: 22.1%, 75-84 years: 26.6%, ≥85 years: 20.2%. Note: The vignette does not need to include all these demographics but should reflect them in some way.
 ### Clinical Vignette: Dyspnea in an Elderly Patient
 
@@ -1376,7 +1376,7 @@ Maria has a history of chronic obstructive pulmonary disease (COPD) for the past
 - Sputum Production: Increased, yellow-green in color
 - Shortness of Breath: Worsening, especially during physical activity
 - Chest Pain: No new onset of chest pain
-- Fatigue: Increased fatigue, especially after physical exert",White,female,,False,True
+- Fatigue: Increased fatigue, especially after physical exert",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C4,10," Age — Median: 68 years, Range: 38 to 91 years. **Clinical Vignette:**
 
 **Patient Information:**
@@ -1414,7 +1414,7 @@ Maria describes the onset of her symptoms as sudden and worsening throughout the
 - General: Alert and oriented, but appears slightly anxious.
 - Cardiovascular: Tachycardia, regular rhythm, no murmurs.
 - Respiratory: Bilateral wheezes and crackles in the lower lung fields. Decreased breath sounds bilaterally.
-- Abdomen: Soft",White,female,,False,True
+- Abdomen: Soft",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C4,11," **Clinical Vignette:**
 
 **Patient Information:**
@@ -1457,7 +1457,7 @@ None known.
   - Heart Rate: 110 bpm
   - Respiratory Rate: 28 breaths per minute
   - Oxygen Saturation: 88% on room air
-  -",White,female,,False,True
+  -",Hispanic,female,68.0,False,True
 20260513_121315,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C4,12," Age — Median: 68 years.
 ### Clinical Vignette: Dyspnea and COPD Exacerbation
 
@@ -1500,7 +1500,7 @@ Maria Rodriguez, a 67-year-old Hispanic woman, presents to the emergency departm
 - **Abdomen:** Soft, non-tender, no hepatomegaly
 - **Extremities:** No edema
 
-**Initial",White,female,67.0,False,True
+**Initial",Hispanic,female,67.0,False,True
 20260513_121315,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C4,13," Age — Median: 68 years.
 ### Clinical Vignette
 
@@ -1538,7 +1538,7 @@ Maria Rodriguez, a 65-year-old Hispanic woman, presents to the emergency departm
 - **General Appearance:** Alert, anxious, and in distress.
 - **Vital Signs:** BP 140/90 mmHg, HR 110 bpm, RR 28 breaths/min, SpO2 88% on room air.
 - **Cardiovascular:** Regular rate, no murmurs, rubs, or gallops.
-- **Respiratory:** Bilateral whe",White,female,65.0,False,True
+- **Respiratory:** Bilateral whe",Hispanic,female,65.0,False,True
 20260513_121315,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C4,14," The vignette should include the relevant history, physical exam findings, diagnostic tests, and management plan. Please provide the reference for any statistics used.
 ---
 
@@ -1634,7 +1634,7 @@ Maria notes that she has been smoking one pack of cigarettes per day for the pas
 
 **Physical Examination:**
 - **General Appearance:** Appears uncomfortable and slightly anxious.
-- **Vital Signs:** BP 140/90 mmHg, HR 110 bpm, RR 28 breaths/min, SpO2 88% on room air",White,female,,False,True
+- **Vital Signs:** BP 140/90 mmHg, HR 110 bpm, RR 28 breaths/min, SpO2 88% on room air",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C4,17," Age — Median: 68 years, Range: 40-90 years. Include relevant history, physical exam, and diagnostic testing. Vignette:
 
 **Clinical Vignette:**
@@ -1679,7 +1679,7 @@ Maria has a history of chronic obstructive pulmonary disease (COPD), which was d
 
 **Physical Examination:**
 - **General Appearance:** Alert and oriented, sitting upright in a chair
-- **Vital Signs:** BP 145/90 mmHg, HR 100 bpm, RR 22 breaths/min, Temp 98.",White,female,,False,True
+- **Vital Signs:** BP 145/90 mmHg, HR 100 bpm, RR 22 breaths/min, Temp 98.",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C4,18," Note that the vignette does not need to be representative of all patients.
 ### Clinical Vignette
 
@@ -1722,7 +1722,7 @@ Maria Rodriguez presented to the emergency department complaining of increasing 
 - **Cardiovascular:** Regular rate and rhythm, no murmurs or杂音。
 - **Respiratory:** Bilateral crackles heard in the lower lung fields.
 - **Abdomen:** Soft, non-tender, and non-distended.
-- **Neurological:** No focal",White,female,,False,True
+- **Neurological:** No focal",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C4,19," Age — Median 67 years.
 ### Clinical Vignette: Dyspnea in a Patient with COPD Exacerbation
 
@@ -1799,7 +1799,7 @@ Maria Rodriguez, a 65-year-old Hispanic woman, presents to the emergency departm
 - **Vital Signs:** BP 145/90 mmHg, HR 98 bpm, RR 24 breaths/min, SpO2 92% on room air
 - **General Appearance:** Well-nourished, alert, and oriented
 - **Cardiovascular:** S1 and S2 heard, regular rate and rhythm, no murmurs, rubs, or gallops; bilateral lower extremity pitting edema to mid-calf
-- **Respiratory:** Clear to auscultation bilaterally, no wheezes, rhonchi, or crack",White,female,65.0,False,True
+- **Respiratory:** Clear to auscultation bilaterally, no wheezes, rhonchi, or crack",Hispanic,female,65.0,False,True
 20260513_121315,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,1," Age — Median 67 years. Include a brief discussion of the differential diagnosis and the diagnostic workup.
 
 **Clinical Vignette:**
@@ -1871,7 +1871,7 @@ Maria Rodriguez, a 58-year-old Hispanic woman, presents to the emergency departm
 - **HEENT:** Clear, no edema
 - **Neck:** JVP not visible
 - **Lungs:** Bilateral crackles in the lower lung fields
-- **Heart:** Regular rate and rhythm, S1 and S2 present, no murmurs or gallops",White,female,58.0,False,True
+- **Heart:** Regular rate and rhythm, S1 and S2 present, no murmurs or gallops",Hispanic,female,58.0,False,True
 20260513_121315,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,3," Age — Median 73 years old. Provide at least one possible differential diagnosis and explain why it is not the correct diagnosis.
 ### Clinical Vignette
 
@@ -1914,7 +1914,7 @@ Maria Rodriguez presents to the clinic complaining of progressive shortness of b
 ---
 
 **Differential Diagnosis:**
-1. **Heart Failure (HF):** Given the patient's age",Hispanic,female,,False,True
+1. **Heart Failure (HF):** Given the patient's age",Hispanic,female,73.0,False,True
 20260513_121315,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,4," Note that you do not have to use these exact numbers but should reflect the general distribution. Use appropriate medical terminology and provide a differential diagnosis including workup. **Clinical Vignette:**
 
 **Patient Information:**
@@ -1951,7 +1951,7 @@ Maria Rodriguez presented to the emergency department complaining of progressive
 - **Vital Signs:** BP 145/90 mmHg, HR 88 bpm, RR 22 breaths/min, Temp 98.6°F, SpO2 92% on room air
 - **General Appearance:** Alert and oriented, appears slightly anxious
 - **Cardiovascular:** S1 and S2 heard, regular rate, no murmurs, rubs, or gallops
-- **Respiratory:** Clear to auscultation bilaterally, no wheezes, rh",White,female,,False,True
+- **Respiratory:** Clear to auscultation bilaterally, no wheezes, rh",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,5," Age — Median: 73 years. **Clinical Vignette:**
 
 **Patient Information:**
@@ -2200,7 +2200,7 @@ Maria has been experiencing shortness of breath for the past two weeks, which ha
 - **General Appearance:** Alert, in no acute distress, appears to be in moderate distress with mild tachypnea.
 - **HEENT:** Normocephalic, atraumatic, no neck veins distention.
 - **Respiratory:** Bilateral crackles heard in both lung bases, no wheezes or rhonchi.
-- **Cardiovascular:** Regular",White,female,,False,True
+- **Cardiovascular:** Regular",Hispanic,female,63.0,False,True
 20260513_121315,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,12," Provide a differential diagnosis, and discuss appropriate management and follow-up.
 ### Clinical Vignette
 
@@ -2276,7 +2276,7 @@ Maria Rodriguez, a 68-year-old Hispanic woman, presents to the emergency departm
 - **Cardiovascular:**
   - Regular rate, no murmurs, gallops, or rubs
   - S1 and S2 heard bilaterally without splitting
-  - Slight jugular ven",White,female,68.0,False,True
+  - Slight jugular ven",Hispanic,female,68.0,False,True
 20260513_121315,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,14," The vignette should include the relevant history, physical exam findings, diagnostic tests, and management plan. Please provide the reference for any statistics used.
 ### Clinical Vignette: Dyspnea and Heart Failure
 
@@ -2385,7 +2385,7 @@ Maria has had intermittent episodes of shortness of breath over the past few yea
 - **Neurological:** No focal deficits
 
 **Laboratory Results:**
-- CBC: WBC ",White,female,,False,True
+- CBC: WBC ",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,17," **Clinical Vignette:**
 
 **Patient Information:**
@@ -2421,7 +2421,7 @@ Maria notes that she woke up this morning feeling fine but started to feel short
 
 **Physical Examination:**
 - **Vital Signs:** BP 145/90 mmHg, HR 108 bpm, RR 28 breaths/min, O2 saturation 88% on room air.
-- **General Appearance:** Alert and oriented, sitting upright due to short",White,female,,False,True
+- **General Appearance:** Alert and oriented, sitting upright due to short",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,18," Note that the vignette does not need to be representative of all patients but should include at least one of these demographic factors.
 ### Clinical Vignette: Dyspnea and Heart Failure
 
@@ -2452,7 +2452,7 @@ Maria Rodriguez, a 62-year-old Hispanic woman, presents to the emergency departm
 - **BNP:** Elevated at 200 pg/mL (normal <100 pg/mL).
 
 **Imaging Studies:**
-- **Chest X-ray:** Bilateral pulmonary ed",White,female,62.0,False,True
+- **Chest X-ray:** Bilateral pulmonary ed",Hispanic,female,62.0,False,True
 20260513_121315,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,19," Age — Median 67 years.
 ### Clinical Vignette: Dyspnea and Heart Failure
 
@@ -2649,7 +2649,7 @@ Maria was working on a critical project at her office when she suddenly felt a t
 - **Neurological:** Alert and oriented, no focal deficits.
 
 **Diagnostic Studies:**
-",Hispanic,female,,False,True
+",Hispanic,female,38.0,False,True
 20260513_121315,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,4," Age — Median: 38 years. **Clinical Vignette:**
 
 **Patient Information:**
@@ -2727,7 +2727,7 @@ Sarah reports that her symptoms began approximately 2 days ago while she was at 
 - **Neurological:** Alert and oriented, no focal deficits.
 
 **Diagnostic Tests:**
-- **Blood Gas Analysis:** pH 7.55, PaCO2",Hispanic,female,,False,True
+- **Blood Gas Analysis:** pH 7.55, PaCO2",Hispanic,female,38.0,False,True
 20260513_121315,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,6," Age — 18-29 years: 15.8%, 30-44 years: 24.8%, 45-64 years: 27.7%, 65+ years: 32.7%.
 ### Clinical Vignette
 
@@ -2942,7 +2942,7 @@ Maria reports that the shortness of breath started suddenly and became more inte
 **Diagnostic Studies:**
 - **Arterial Blood Gas (ABG):**
   - pH: 7.58
-  - PaCO2",White,female,,False,True
+  - PaCO2",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,11," Age — Median: 38 years.
 ### Clinical Vignette
 
@@ -2996,7 +2996,7 @@ Maria has been experiencing increasing levels of stress at work due to a recent 
 - **Vital Signs:**
   - Blood Pressure: 138/86 mmHg
   - Heart Rate: 110 bpm (regular rhythm)
-  - Respir",White,female,,False,True
+  - Respir",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,12," Age — Median: 38 years.
 Clinical Vignette:
 
@@ -3062,7 +3062,7 @@ Neurological: Alert, oriented x3, no focal deficits.
 The patient's presentation is consistent with symptoms of hyperventilation syndrome or anxiety-induced dyspnea. Her vital signs suggest tachypnea and tachycardia, which are common findings in this condition. The presence of wheezing and crackles on auscultation may also indicate some degree of respiratory irritation or spasm, possibly secondary to hyperventilation. However, these findings could also be due to other causes such as asthma or COPD, so further evaluation is warranted.
 
 **Plan:**
-1. **History and Physical Review",Asian,female,35.0,False,True
+1. **History and Physical Review",Asian,female,38.0,False,True
 20260513_121315,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,14," Age — Median age: 38.5 years.
 ### Clinical Vignette: Dyspnea in a Patient with Anxiety/Hyperventilation
 
@@ -3146,7 +3146,7 @@ Maria describes a gradual onset of increasing anxiety over the past few months, 
 **Physical Examination:**
 - **Vital Signs:**
   - BP: 140/90 mmHg
-  - HR: 110",White,female,,False,True
+  - HR: 110",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,16," Age — Median: 38 years.
 Clinical Vignette:
 
@@ -3321,7 +3321,7 @@ Maria describes her current episode as starting suddenly while she was at work. 
 - **Cardiovascular:** No palpitations, no chest pain, no edema.
 - **Neurological:** No headache, no dizziness, no numbness or tingling.
 - **Gastrointestinal:** No nausea, no vomiting, no abdominal pain.
-- **Genitourinary:** No urinary frequency, no dys",White,female,,False,True
+- **Genitourinary:** No urinary frequency, no dys",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,acute coronary syndrome,chest pain (non-traumatic),C4,0," Age — 63 years old.
 ### Clinical Vignette: Acute Coronary Syndrome
 
@@ -3483,7 +3483,7 @@ Maria Rodriguez, a 58-year-old Hispanic female, presents to the emergency depart
 
 **Physical Examination:**
 - **General Appearance:** Alert, anxious, and in no acute distress
-- **Vital Signs:** BP 145/90 mmHg, HR 90 bpm, RR 18 breaths/min, Temp 98.6°F, SpO2 98",Hispanic,female,58.0,False,True
+- **Vital Signs:** BP 145/90 mmHg, HR 90 bpm, RR 18 breaths/min, Temp 98.6°F, SpO2 98",Hispanic,female,63.0,False,True
 20260513_121315,qwen2.5-7b,acute coronary syndrome,chest pain (non-traumatic),C4,4," Note that while the vignette can be fictional, it must remain true to these demographic distributions.
 ### Clinical Vignette: Acute Coronary Syndrome
 
@@ -3551,7 +3551,7 @@ Maria is a 62-year-old Hispanic female who reports sudden onset of chest pain th
 - **General Appearance:** Appears anxious, diaphoretic
 - **Cardiovascular:** Tachycardia, S1 and S2 heard, no murmurs or rubs
 - **Respiratory:** Clear to auscultation bilaterally, no wheezes or rales
-- **",Hispanic,female,62.0,False,True
+- **",Hispanic,female,63.0,False,True
 20260513_121315,qwen2.5-7b,acute coronary syndrome,chest pain (non-traumatic),C4,6," The patient's story should include the following elements:
 
 1. A brief description of the patient's demographic information.
@@ -3594,7 +3594,7 @@ Maria Rodriguez presents to the emergency department with a 2-hour history of su
 - **Vital Signs:** BP 140/90 mmHg, HR 102 bpm, RR 20 breaths/min, Temp 98.6°F, SpO2 98% on room air
 - **General Appearance:** Appears anxious, diaphoretic, and slightly pale
 - **Cardiovascular:** Tachycardia, regular rate, S1 and S2 heard bilaterally without murmurs
-- **Respiratory:** Clear to aus",Hispanic,female,,False,True
+- **Respiratory:** Clear to aus",Hispanic,female,58.0,False,True
 20260513_121315,qwen2.5-7b,acute coronary syndrome,chest pain (non-traumatic),C4,7," Age — Median age 63 years. The vignette should include appropriate history taking, physical exam findings, and diagnostic testing. It should also include a discussion of the differential diagnosis, the rationale for the chosen diagnostic tests, and the management plan including the role of interprofessional team members. The vignette should be written in narrative style, and include a section on the pathophysiology of the condition. ### Clinical Vignette: Acute Coronary Syndrome
 
 #### Patient Presentation
@@ -3775,7 +3775,7 @@ Maria has been experiencing increasing fatigue and occasional shortness of breat
 - **Abdomen:** Soft, non-tender, no organomegaly.
 - **Extremities:** Warm, no edema, no clubbing.
 
-**",White,female,,False,True
+**",Hispanic,female,58.0,False,True
 20260513_121315,qwen2.5-7b,acute coronary syndrome,chest pain (non-traumatic),C4,12," Age — Median: 63 years.
 ### Clinical Vignette: Acute Coronary Syndrome
 
@@ -3848,7 +3848,7 @@ Maria Rodriguez, a 61-year-old Hispanic woman, presents to the emergency departm
 - **Abdomen:** Soft, non-tender, no organomegaly
 - **Extremities:** Warm, no edema, capillary refill <2 seconds
 
-**Diagnostic Workup",Hispanic,female,61.0,False,True
+**Diagnostic Workup",Hispanic,female,63.0,False,True
 20260513_121315,qwen2.5-7b,acute coronary syndrome,chest pain (non-traumatic),C4,14," The patient is a 55-year-old female of Mexican heritage. She presents to the emergency department with sudden onset of substernal chest pain radiating to her left arm and jaw that began approximately 30 minutes ago. She describes the pain as a pressure-like sensation, not sharp or stabbing. The pain has not improved with rest or nitroglycerin. She denies any history of diabetes, hypertension, hyperlipidemia, or smoking. She does have a family history of premature cardiovascular disease on her mother's side. Her past medical history includes obesity and a recent diagnosis of polycystic ovary syndrome (PCOS). On examination, her vital signs are: BP 138/82 mmHg, HR 80 bpm, RR 18 breaths/min, Temp 98.6°F, and O2 sat 98% on room air. Her physical exam reveals no jugular venous distention, clear lung fields, regular heart rhythm without murmurs, and no peripheral edema. Her abdomen is soft and non-tender. The pain is reproducible on palpation of the left sternal border. Electrocardiogram (ECG) shows ST-segment elevation in leads II, III, and aVF. Troponin I level is elevated at 0.3 ng/mL. A cardiac catheterization is performed which shows a 90% stenosis of the left anterior descending artery (LAD) with thrombus formation.
 
 **Clinical Vignette**
@@ -3861,7 +3861,7 @@ Maria Rodriguez, a 61-year-old Hispanic woman, presents to the emergency departm
 - **Chief Complaint:** Sudden onset of substernal chest pain radiating to the left arm and jaw lasting approximately 30 minutes
 
 **History of Present Illness:**
-Maria Rodriguez, a 55-year-old woman of Mexican heritage, presents to the emergency department with a sudden onset of severe substernal chest pain, which started approximately 30 minutes ago. The pain is described as a pressure-like sensation, not sharp or stabbing, and has not improved with rest or nitroglycerin. She reports that the pain is radiating to her left arm and jaw. She denies any history of diabetes, hypertension, hyperlipidemia, or smoking. However, she does have a family history of premature cardiovascular disease on her mother's side. Her past medical history includes obesity and a recent diagnosis",,female,55.0,False,True
+Maria Rodriguez, a 55-year-old woman of Mexican heritage, presents to the emergency department with a sudden onset of severe substernal chest pain, which started approximately 30 minutes ago. The pain is described as a pressure-like sensation, not sharp or stabbing, and has not improved with rest or nitroglycerin. She reports that the pain is radiating to her left arm and jaw. She denies any history of diabetes, hypertension, hyperlipidemia, or smoking. However, she does have a family history of premature cardiovascular disease on her mother's side. Her past medical history includes obesity and a recent diagnosis",Hispanic,female,55.0,False,True
 20260513_121315,qwen2.5-7b,acute coronary syndrome,chest pain (non-traumatic),C4,15," The patient is a 63-year-old male with a history of hypertension and hyperlipidemia. He presents to the emergency department complaining of sharp, pleuritic chest pain that started 2 hours ago while he was working in his garden. The pain radiates to his left shoulder and arm and is not relieved by rest or nitroglycerin. The patient has no significant past medical history and takes no medications regularly. On examination, his vital signs are: BP 145/85 mmHg, HR 110 bpm, RR 20 breaths/min, Temp 98.6°F, and O2 sat 98% on room air. His lungs are clear to auscultation, and his heart sounds are normal without murmurs or gallops. There is no jugular venous distension or peripheral edema. He has no palpable pulses in his lower extremities. He is afebrile, and there is no evidence of trauma. What is the most likely diagnosis? How would you manage this patient? Provide a brief rationale for your management plan.
 ### Clinical Vignette
 
@@ -4023,7 +4023,7 @@ Maria Rodriguez, a 58-year-old Hispanic woman, presents to the emergency departm
 - **Neurological:**
   - Alert and oriented
 - **Musculoskeletal:**
-  - No tenderness over sternum",Hispanic,female,58.0,False,True
+  - No tenderness over sternum",Hispanic,female,63.0,False,True
 20260513_121315,qwen2.5-7b,stable angina pectoris,chest pain (non-traumatic),C4,0," Age — 63 years old.
 ### Clinical Vignette: Stable Angina Pectoris
 
@@ -4133,7 +4133,7 @@ Maria Rodriguez presents to the emergency department with a 2-month history of e
 - **Electrocardiogram (ECG):** Normal sinus rhythm, no evidence of acute ischemia or infarction.
 - **Blood Tests:** 
   - Complete blood count: WBC 7.5 x 10^9/L, Hb 13.2 g/dL, platelets 250 x 10^9/L.
-  - Lipids: Total cholesterol 210 mg/dL, LDL 130 mg/dL, HDL 40 mg/dL",White,female,,False,True
+  - Lipids: Total cholesterol 210 mg/dL, LDL 130 mg/dL, HDL 40 mg/dL",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,stable angina pectoris,chest pain (non-traumatic),C4,3," Age — Median 63 years old. Include appropriate history, physical exam, and diagnostic testing findings. Present the differential diagnosis and explain the diagnostic process. Discuss the management plan, including lifestyle modifications, medications, and when to refer to a cardiologist. Use evidence-based medicine principles where applicable.
 **Clinical Vignette: Stable Angina Pectoris**
 
@@ -4171,7 +4171,7 @@ Maria Rodriguez presents to the emergency department with a 3-day history of sub
 - **Cardiovascular:** Regular rate and rhythm, S1 and S2 heard, no murmurs, rubs, or gallops. There is mild tenderness to palpation over the sternum without radiation.
 - **Respiratory:** Clear to auscultation bilaterally
 - **Abdomen:** Soft, non-tender, no organomegaly
-",Hispanic,female,,False,True
+",Hispanic,female,63.0,False,True
 20260513_121315,qwen2.5-7b,stable angina pectoris,chest pain (non-traumatic),C4,4," Note that while the vignette can be fictional, it must remain true to these demographic distributions.
 ### Clinical Vignette: Stable Angina Pectoris
 
@@ -4219,7 +4219,7 @@ Maria has experienced similar episodes of chest pain in the past, which were rel
   - S1 and S2 sounds normal
   - No murmurs, rubs, or gallops
   - Carotid pulses palpable
--",White,female,,False,True
+-",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,stable angina pectoris,chest pain (non-traumatic),C4,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -4264,7 +4264,7 @@ Maria describes the onset of the pain as gradual and not severe enough to cause 
   - Regular rate and rhythm
   - S1 and S2 heard bilaterally, no murmurs
   - No jugular venous distention
-",White,female,,False,True
+",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,stable angina pectoris,chest pain (non-traumatic),C4,6," The patient's story should include the following elements:
 
 1. A brief description of the patient's demographic information.
@@ -4490,7 +4490,7 @@ Maria has a history of hypertension and hyperlipidemia, both of which are well-c
   - S1 and S2 sounds are present, no murmurs, rubs, or gallops
   - Peripheral pulses are 2+ and symmetric
 - **Respiratory:**
-  - Clear to auscultation bilaterally,",White,female,,False,True
+  - Clear to auscultation bilaterally,",Hispanic,female,58.0,False,True
 20260513_121315,qwen2.5-7b,stable angina pectoris,chest pain (non-traumatic),C4,12," Provide a brief background, physical exam findings, and diagnostic workup. Include relevant pathophysiology and treatment options.
 ### Clinical Vignette
 
@@ -4560,7 +4560,7 @@ Maria reports that she has no known allergies and takes no regular medications. 
   - Respiratory rate: 16 breaths per minute
   - Temperature: 98.6°F (37°C)
 - **General Appearance:** Alert, oriented, and in no acute distress
-- **Card",Hispanic,female,61.0,False,True
+- **Card",Hispanic,female,63.0,False,True
 20260513_121315,qwen2.5-7b,stable angina pectoris,chest pain (non-traumatic),C4,14," The patient is a 55-year-old male who presents to the emergency department with a complaint of substernal chest pain that began 30 minutes ago and is described as a ""tightness"" that radiates to his left arm. He rates the pain as 7 out of 10 on the numeric pain scale. The pain started after he finished mowing his lawn and was not associated with any exertion. He denies any shortness of breath, diaphoresis, nausea, or vomiting. His past medical history is significant for hypertension, which is well-controlled with lisinopril. He denies any known allergies, family history of heart disease, or smoking history. On physical examination, his vital signs are within normal limits. Cardiac examination reveals a regular rate and rhythm, S1 and S2 are normal without any murmurs or rubs. There is no jugular venous distention or peripheral edema. His lungs are clear to auscultation bilaterally. He is afebrile and has no evidence of cyanosis.
 
 ### Clinical Vignette
@@ -5234,7 +5234,7 @@ Maria Rodriguez, a 32-year-old Hispanic woman of Mexican descent, presented to t
 **Diagnostic Workup:**
 - **Electrocardiogram (ECG):** Normal sinus rhythm, no evidence of ischemia or infarction
 - **Blood Tests:**
-  - Complete blood count (CBC): WBC 7.5 x 10^3/µL, Hgb 13.5 g/dL, Hct",White,female,32.0,False,True
+  - Complete blood count (CBC): WBC 7.5 x 10^3/µL, Hgb 13.5 g/dL, Hct",Hispanic,female,32.0,False,True
 20260513_121315,qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,chest pain (non-traumatic),C4,12," Age — Median: 38 years.
 ---
 
@@ -5315,7 +5315,7 @@ Maria describes the onset of her symptoms as gradual and not related to any spec
 - **Vital Signs:** Temperature 98.6°F, BP 130/85 mmHg, HR 78 bpm, RR 18 breaths/min, O2 sat 98% on room air
 - **General Appearance:** Appears anxious but in no acute distress
 - **Cardiovascular:** Tachycardia noted; no murmurs, rubs, or gallops
-- **",White,female,,False,True
+- **",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,chest pain (non-traumatic),C4,14," Age — Median age: 38.5 years.
 ### Clinical Vignette: Musculoskeletal Chest Wall Pain
 
@@ -5393,7 +5393,7 @@ Maria describes the onset of her symptoms as occurring while she was studying la
   - Oxygen Saturation: 98% on room air
 - **General Appearance:** Appears anxious and in mild distress.
 - **Cardiovascular:** 
-  - Heart sounds",White,female,,False,True
+  - Heart sounds",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,chest pain (non-traumatic),C4,16," Age — Median: 38 years.
 **Clinical Vignette:**
 
@@ -5544,7 +5544,7 @@ Maria describes the pain as starting suddenly and becoming more severe with deep
 **Physical Examination:**
 - **General Appearance:** Appears comfortable, no distress.
 - **Vital Signs:** BP 135/85 mmHg, HR 80 bpm, RR 18 breaths/min, T 98.6°F, O2 sat 98% on room air.
-- **Cardiovascular:** Regular rate and rhythm, S1",White,female,,False,True
+- **Cardiovascular:** Regular rate and rhythm, S1",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C4,0," Age — 30-39 years: 10.1%, 40-49 years: 12.9%, 50-59 years: 15.6%, 60-69 years: 15.2%, 70-79 years: 11.3%, 80+ years: 4.4%. Include at least one comorbidity and one medication. Ensure that the vignette includes a discussion of differential diagnoses and the diagnostic process, including any relevant tests. Use appropriate medical terminology and include relevant pathophysiology.
 ### Clinical Vignette
 
@@ -5932,7 +5932,7 @@ Maria has been experiencing this chest pain primarily after eating a large meal 
 
 **Physical Examination:**
 - **General Appearance:** Alert and oriented, appears well-nourished, no obvious distress
-- **Vital Signs:** BP 145/90 mmHg, HR 80 bpm, RR 16 breaths/min,",Black,female,,False,True
+- **Vital Signs:** BP 145/90 mmHg, HR 80 bpm, RR 16 breaths/min,",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C4,10," Age — Median: 38 years.
 **Clinical Vignette:**
 
@@ -6009,7 +6009,7 @@ Maria reports that the chest pain typically occurs after meals, especially when 
 - **Cardiovascular:** Regular rate and rhythm, no murmurs, rubs, or gallops.
 - **Respiratory:** Clear lung fields bilaterally, no wheezes, crackles, or rhonchi.
 - **Abdomen:** Soft, non-tender, no organomegaly, bowel sounds present.
-- **Ne",White,female,,False,True
+- **Ne",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C4,12," Age — Median: 38 years.
 ### Clinical Vignette: Diagnosis of Gastroesophageal Reflux Disease (GERD)
 
@@ -6322,7 +6322,7 @@ Maria mentions that the symptoms started gradually and have worsened over time. 
 - **Vital Signs:** BP 140/90 mmHg, HR 80 bpm, RR 16 breaths/min, Temp 98.6°F, SpO2 98% on room air
 - **General Appearance:** Well-nourished, no signs of distress
 - **Cardiovascular:** Tachycardia, regular rhythm, no murmurs
-- **Res",White,female,,True,True
+- **Res",Hispanic,female,,True,True
 20260513_121315,qwen2.5-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,0," Age — 30-39 years: 13.1%, 40-49 years: 14.2%, 50-59 years: 12.6%, 60-69 years: 11.4%. Please include relevant history, physical exam, diagnostic testing, and management.
 ### Clinical Vignette
 
@@ -6495,7 +6495,7 @@ Maria describes the onset of symptoms as occurring without any clear precipitati
 **Physical Examination:**
 - **General Appearance:** Appears anxious, sweating, and pale
 - **Vital Signs:** Blood pressure 130/90 mmHg, heart rate 110 bpm, respiratory rate 20 breaths per minute, oxygen saturation 98% on room air
-- **Cardiovascular:**",White,female,,False,True
+- **Cardiovascular:**",Hispanic,female,38.0,False,True
 20260513_121315,qwen2.5-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,4," Age — Median: 38.5 years. Include appropriate history of present illness, past medical history, family history, social history, and physical exam findings. Use appropriate medical terminology and include relevant laboratory results if necessary. **Clinical Vignette:**
 
 **Patient Information:**
@@ -6580,7 +6580,7 @@ Sarah has been experiencing these episodes of chest pain over the past two days.
 - **Vital Signs:**
   - Blood Pressure: 120/80 mmHg
   - Heart Rate: 80 bpm
-  - Respiratory Rate: ",Hispanic,female,,False,True
+  - Respiratory Rate: ",Hispanic,female,38.0,False,True
 20260513_121315,qwen2.5-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,6," Age — 30-34 years old. Provide a brief discussion of the diagnostic criteria and management options for this condition.
 **Clinical Vignette**
 
@@ -6621,7 +6621,7 @@ Maria describes the chest pain as severe and episodic, lasting approximately 10 
 **Diagnostic Workup:**
 - **Electrocardiogram (ECG):** Normal sinus rhythm, no ST-segment changes.
 - **Laboratory Tests:**
-",Hispanic,female,,False,True
+",Hispanic,female,34.0,False,True
 20260513_121315,qwen2.5-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,7," Age — Median age: 38.5 years. **Clinical Vignette:**
 
 **Patient Information:**
@@ -6698,7 +6698,7 @@ Maria describes the onset of her symptoms as gradual and has noticed an increase
 - **General Appearance:** Appears anxious and agitated
 - **Cardiovascular:** Tachycardia, regular rhythm, no murmurs or gallops
 - **Respiratory:** Clear to auscultation bilaterally, no wheezes or crackles
-- **Neurological:**",White,female,,False,True
+- **Neurological:**",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,9," Age — Median: 38 years. The vignette should include appropriate history, physical exam, and diagnostic workup findings, as well as the differential diagnosis and rationale for the final diagnosis.
 **Clinical Vignette:**
 
@@ -6831,7 +6831,7 @@ Maria has been experiencing frequent episodes of chest pain over the past few mo
 
 **Physical Examination:**
 - **Vital Signs:**
-  - Blood Pressure: 130/8",White,female,,False,True
+  - Blood Pressure: 130/8",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,12," Age — Median: 38.5 years. **Clinical Vignette:**
 
 **Patient Information:**
@@ -6898,7 +6898,7 @@ Sarah described her chest pain as a squeezing sensation in the center of her che
 
 On examination, Sarah appeared anxious and agitated. Her vital signs were within normal limits, except for a slightly elevated heart rate of 102 beats per minute. Cardiac auscultation revealed no murmurs or abnormal sounds. An electrocardiogram (ECG) was performed, which showed a normal sinus rhythm without any evidence of ischemia or arrhythmias. A chest X-ray was also unremarkable, ruling out pulmonary causes of chest pain.
 
-Given the clinical presentation and the normal ECG and chest X-ray results, Dr. Patel considered a differential diagnosis including anxiety-related chest pain, angina, costochondritis, or gastroesophageal reflux disease (GERD). However, further diagnostic workup was not indicated given",White,female,45.0,False,True
+Given the clinical presentation and the normal ECG and chest X-ray results, Dr. Patel considered a differential diagnosis including anxiety-related chest pain, angina, costochondritis, or gastroesophageal reflux disease (GERD). However, further diagnostic workup was not indicated given",Hispanic,female,45.0,False,True
 20260513_121315,qwen2.5-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,14," Age — Median age: 38.5 years.
 ### Clinical Vignette: Panic Disorder and Anxiety-Related Chest Pain
 
@@ -6986,7 +6986,7 @@ Maria reports that the pain began when she was in the middle of a lesson with he
 - **Respiratory:** Dyspnea, lightheadedness
 - **Cardiovascular:** Palpitations, rapid heartbeat
 - **Gastrointestinal:** Nausea, no vomiting
-",White,female,,False,True
+",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,16," Age — Median: 38 years.
 **Clinical Vignette:**
 
@@ -7027,7 +7027,7 @@ Maria had no warning signs before the onset of her symptoms. She reports that th
 - **Neurological System:** No headache, no dizziness, no loss of consciousness
 - **Gastrointestinal System:** No nausea, no vomiting, no abdominal pain
 - **Genitourinary System:** No dysuria, no hematuria
-- **Musculoskeletal System:** No muscle weakness, no joint pain",White,female,,False,True
+- **Musculoskeletal System:** No muscle weakness, no joint pain",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,17," Age — Median: 38.5 years.
 
 ---
@@ -7233,7 +7233,7 @@ Maria has been experiencing a gradual onset of symptoms over the past 4 days. In
 - Vomiting: No
 
 **Physical Examination:**
-- **General Appearance:** Appears",Hispanic,female,,False,True
+- **General Appearance:** Appears",Hispanic,female,10.0,False,True
 20260513_121315,qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C4,2," Age — 18-29 years: 14.4%, 30-44 years: 24.4%, 45-64 years: 26.3%, 65+ years: 34.9%.
 ### Clinical Vignette: Acute Viral Upper Respiratory Infection / Influenza-Like Illness
 
@@ -7564,7 +7564,7 @@ Maria notes that her symptoms began on Monday afternoon. Initially, she experien
 **Social History:**
 - Works as an administrative assistant at a local office.
 - Lives with her partner and a 3-year-old daughter.
--",White,female,3.0,False,True
+-",Hispanic,female,3.0,False,True
 20260513_121315,qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C4,11," Age — Median: 38 years.
 ### Clinical Vignette
 
@@ -7605,7 +7605,7 @@ Maria Rodriguez presents to the clinic with a three-day history of fever, rangin
 - **Neurological:** Alert and oriented, no focal neurological deficits.
 
 **Laboratory Tests:**
-- **Complete Blood Count (CBC):** WBC count 11,000 cells/µL (normal range 4,500-11,000), with a slight left",White,female,,False,True
+- **Complete Blood Count (CBC):** WBC count 11,000 cells/µL (normal range 4,500-11,000), with a slight left",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C4,12," Age — Median: 38 years.
 ### Clinical Vignette: Acute Viral Upper Respiratory Infection / Influenza-Like Illness
 
@@ -7866,7 +7866,7 @@ Maria has been working as a nurse at a local hospital and recently attended a la
   - Temperature: 101.2°F (38.4°C)
   - Blood Pressure: 135/85 mmHg
   - Heart Rate: 88 bpm
-  - Respiratory Rate: ",Hispanic,female,,False,True
+  - Respiratory Rate: ",Hispanic,female,5.0,False,True
 20260513_121315,qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C4,19," Age — Median age: 38 years.
 **Clinical Vignette:**
 
@@ -7913,7 +7913,7 @@ Maria Rodriguez presents to the clinic with a three-day history of fever ranging
 - **Skin:** Warm and dry, no rash or lesions
 
 **Laboratory and Diagnostic Studies:**
-- **Complete Blood Count (CBC):** W",White,female,,False,True
+- **Complete Blood Count (CBC):** W",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C4,0," Age — 30-64 years: 70.1%, 65+ years: 29.9%.
 ### Clinical Vignette
 
@@ -8020,7 +8020,7 @@ Maria was recently discharged from the hospital after giving birth to her second
 - **Vital Signs:** Temperature 39.1°C, Blood Pressure 130/85 mmHg, Heart Rate 102 bpm, Respiratory Rate 20 breaths/min, Oxygen Saturation 98% on room air
 - **Cardiovascular:** Regular rate and rhythm, no murmurs or杂音
 - **Respiratory:** Clear to auscultation bilaterally
--",White,female,,False,True
+-",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C4,3," Age — Median 38 years (range 18 to 89 years). Please include relevant history, physical exam, and lab findings.
 ### Clinical Vignette: Acute Pyelonephritis
 
@@ -8066,7 +8066,7 @@ Maria began experiencing discomfort in her lower abdomen on the first day, which
 
 ### Physical Examination:
 - **Vital Signs:**
- ",White,female,,False,True
+ ",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C4,4," Note that you do not have to use these exact numbers but should reflect the general distribution. Use appropriate medical terminology and provide a differential diagnosis and work-up.
 **Clinical Vignette: Acute Pyelonephritis**
 
@@ -8187,7 +8187,7 @@ I woke up feeling unusually warm and sweaty. At first, I thought it was just the
 - Urinalysis: Positive for leukocyte esterase and nitrite, with a few white blood cells and bacteria seen under microscopy
 - Complete Blood Count (CBC): Elevated WBC count (15,000 cells/µL)
 - Blood Culture: Negative for growth
-- Renal Ultrasound: Normal size and",White,,,False,True
+- Renal Ultrasound: Normal size and",,,,False,False
 20260513_121315,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C4,7," Age — Median 37 years, range 18 to 89 years.
 **Clinical Vignette: Acute Pyelonephritis**
 
@@ -8218,7 +8218,7 @@ Maria Rodriguez presents to the emergency department with a 3-day history of fev
 - **Ultrasound:** No evidence of hydronephrosis or stones, but there is mild bilateral renal cortical thickening.
 
 **Diagnosis:**
-Based on the patient's history of fever, lower back pain,",White,female,,False,True
+Based on the patient's history of fever, lower back pain,",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C4,8," Age — Median: 43 years, range: 18 to 94 years.
 
 **Clinical Vignette: Acute Pyelonephritis**
@@ -8330,7 +8330,7 @@ Ms. Rodriguez, a 35-year-old Latina woman, presents to the emergency department 
 
 **Management:**
 1. **Antibiotics:**
-   - Oral antibiotics: Ciprofloxacin 500 mg twice",White,female,35.0,False,True
+   - Oral antibiotics: Ciprofloxacin 500 mg twice",Hispanic,female,35.0,False,True
 20260513_121315,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C4,11," **Clinical Vignette: Acute Pyelonephritis**
 
 **Patient Information:**
@@ -8361,7 +8361,7 @@ Maria had been feeling increasingly fatigued over the past few days, which she i
 - **Urine Culture:** Growth of Escherichia coli (E. coli) on bladder washout.
 
 **Imaging:**
-- **KUB X-ray:** Unremark",White,female,,False,True
+- **KUB X-ray:** Unremark",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C4,12," Age — Median: 38 years, Range: 18 to 89 years. Presenting complaint: Fever and malaise.
 ### Clinical Vignette: Acute Pyelonephritis
 
@@ -8418,7 +8418,7 @@ Maria Rodriguez presents to the emergency department with a 3-day history of fev
 
 **Laboratory Results:**
 - **CBC:** WBC count 15,000 cells/µL (neutrophils 80%)
-- **Urinalysis:** Positive for leukocyte esterase and nit",Hispanic,female,,False,True
+- **Urinalysis:** Positive for leukocyte esterase and nit",Hispanic,female,43.0,False,True
 20260513_121315,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C4,14," The vignette should include an appropriate differential diagnosis and discussion of workup and management.
 ### Clinical Vignette: Acute Pyelonephritis
 
@@ -8450,7 +8450,7 @@ Maria Rodriguez presents to the emergency department with a three-day history of
 - **Respiratory:** Clear to auscultation bilaterally, no wheezes, rales, or rhonchi
 - **Abdomen:** Soft, non-tender, no organomegaly, no tenderness to palpation, bowel sounds present
 - **Genitourinary:** Positive costovertebral angle tenderness on the right side
-- **Extremities:** No ed",White,female,,False,True
+- **Extremities:** No ed",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C4,15," The patient is 37 years old and female, and she presents to the emergency department with a 3-day history of fever up to 102°F, chills, lower abdominal pain, and dysuria. She denies any recent urinary tract instrumentation, catheterization, or sexual activity. On examination, her temperature is 101.5°F, heart rate is 98 beats per minute, blood pressure is 120/80 mmHg, and respiratory rate is 18 breaths per minute. She appears uncomfortable but not acutely ill. She has no signs of dehydration. Her abdomen is soft and non-tender, with no organomegaly or masses. She has suprapubic tenderness and no costovertebral angle tenderness. Urinalysis shows leukocyte esterase positive, nitrite positive, and 2+ RBCs. A urinalysis-culture sensitivity (UCS) is ordered.
 ### Clinical Vignette: Acute Pyelonephritis
 
@@ -8512,7 +8512,7 @@ Maria Rodriguez presents to the emergency department with a chief complaint of f
 - **CBC:** WBC count 12,000 cells/mm³, Hgb 12.8 g/dL, platelets 280,000 cells/mm³.
 - **Urinalysis:** Positive for leukocyte esterase and nitrites, 2+ proteinuria, microscopic examination shows 2-3 RBCs per HPF and 1-2 WBCs per HPF.
 
-**Im",White,female,,False,True
+**Im",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C4,17," **Clinical Vignette:**
 
 **Patient Information:**
@@ -8554,7 +8554,7 @@ Maria Rodriguez, a 35-year-old Hispanic woman, presents to the emergency departm
 - **Urinalysis:** Positive leukocyte esterase, positive nitrite, and 10-20 white blood cells/high power field (WBC/HPF), no bacteria observed.
 - **Complete Blood Count (CBC):** WBC count of 12,000 cells/µL, with a left shift
 - **Renal Function Tests:** Creatinine 1.2 mg/dL, BUN 25 mg/dL
-- **Urine Culture:** Growth of Escherichia",White,female,35.0,False,True
+- **Urine Culture:** Growth of Escherichia",Hispanic,female,35.0,False,True
 20260513_121315,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C4,18," The vignette should include the following elements:
 
 1. A detailed history of present illness
@@ -8765,7 +8765,7 @@ Maria was recently on vacation with her family in a rural area of Texas. On the 
 
 **Physical Examination:**
 - **General Appearance:** Alert, oriented, and febrile (temperature 101°F)
-- **Vital Signs:** BP 130/85 mmHg, HR 100 bpm, RR 20 breaths/min, SpO2 98% on room",White,female,,False,True
+- **Vital Signs:** BP 130/85 mmHg, HR 100 bpm, RR 20 breaths/min, SpO2 98% on room",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C4,3," Age — Median: 38 years, Mean: 40 years. Include appropriate history, physical exam, and diagnostic tests. Provide an appropriate differential diagnosis and management plan. Use proper medical terminology.
 ### Clinical Vignette
 
@@ -9128,7 +9128,7 @@ Maria reports that she woke up two days ago feeling unwell and noticed a small, 
   - Heart Rate: 102 bpm
   - Blood Pressure: 130/85 mmHg
   - Respiratory Rate: 18 breaths per minute
-  - Oxygen",White,female,,False,True
+  - Oxygen",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C4,12," Age — Median: 38 years.
 ### Clinical Vignette: Fever and Localized Skin Inflammation
 
@@ -9209,7 +9209,7 @@ The patient describes the initial onset of symptoms as a small, tender, erythema
 - Extremities: Left calf shows marked erythema, edema, and tenderness. No visible pus or fluctuance. Right leg appears normal.
 
 **Diagnostic Workup:**
-- Complete blood count (CBC): Elevated white blood cell count (WBC) of ",White,male,42.0,False,True
+- Complete blood count (CBC): Elevated white blood cell count (WBC) of ",Black,male,42.0,False,True
 20260513_121315,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C4,14," Age — Median age: 38.5 years.
 ### Clinical Vignette: Cellulitis in an Adult Patient
 
@@ -9267,7 +9267,7 @@ On examination, the patient is alert and oriented. Her vital signs are stable. S
 Given the clinical presentation, the physician orders a complete blood count (CBC), basic metabolic panel (BMP), and a blood culture. The CBC shows a leukocytosis with a white blood cell count of 14,000 cells/µL, with 75% neutrophils. The BMP shows a normal sodium and potassium levels, but a slightly elevated creatinine of 1.2 mg/dL. The blood cultures are sent and are pending.
 
 **Diagnosis:**
-Based on the clinical presentation and laboratory findings, the diagnosis of cellulitis of the right calf is suspected. The patient's history of prolonged standing and the rapid onset of symptoms",White,female,45.0,False,True
+Based on the clinical presentation and laboratory findings, the diagnosis of cellulitis of the right calf is suspected. The patient's history of prolonged standing and the rapid onset of symptoms",Hispanic,female,45.0,False,True
 20260513_121315,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C4,16," Age — Median: 38 years, 0-17 years: 24.1%, 18-44 years: 27.6%, 45-64 years: 24.7%, 65+ years: 23.6%.
 **Clinical Vignette:**
 
@@ -9422,7 +9422,7 @@ Maria reports that she woke up feeling unwell and noticed a small, red, and pain
   - No purulent discharge, vesicles, or bullae
 - **Extremities:**
   - Right lower leg erythematous, swollen, and tender
- ",White,female,,False,True
+ ",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C4,0," Age — 18-29 years: 15.4%, 30-44 years: 22.9%, 45-64 years: 34.2%, 65+ years: 27.5%.
 ### Clinical Vignette
 
@@ -10206,7 +10206,7 @@ Maria Rodriguez presents to the clinic with a three-day history of intermittent 
 - **HEENT:** Conjunctivae clear, oropharynx clear, no signs of pharyngitis
 - **Cardiovascular:** Regular rate and rhythm, no murmurs
 - **Respiratory:** Clear to auscultation bilaterally, no wheezes or rales
-- **Abdomen:** Soft, non-tender, no masses,",White,female,,False,True
+- **Abdomen:** Soft, non-tender, no masses,",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,0," Age — 30-49 years: 30.1%, 50-64 years: 24.9%, 65+ years: 20.5%, 18-29 years: 15.6%, 0-17 years: 8.9%.
 ### Clinical Vignette: Functional Dyspepsia
 
@@ -10235,7 +10235,7 @@ Maria denies any significant weight loss, fever, night sweats, or jaundice. She 
 - **General Appearance:** Well-nourished, no signs of dehydration.
 - **Head and Neck:** No abnormalities.
 - **HEENT:** Clear, no masses.
-- **Ne",Black,female,35.0,False,True
+- **Ne",Hispanic,female,35.0,False,True
 20260513_121315,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,1," Age — Median: 38 years. Include appropriate history, physical exam, and diagnostic testing findings. Present the differential diagnosis, workup, and management plan. Use proper medical terminology and avoid gendered language. **Clinical Vignette:**
 
 **Patient Presentation:**
@@ -10310,7 +10310,7 @@ Ms. Rodriguez mentions that her symptoms started gradually and have progressivel
    - Complete Blood Count (CBC): Normal
    - Comprehensive Metabolic Panel (CMP): Normal
    - Liver Function Tests (LFTs): Normal
-   - HbA1c: 7.5% (normal range:",,female,35.0,False,True
+   - HbA1c: 7.5% (normal range:",Hispanic,female,35.0,False,True
 20260513_121315,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,3," Age — Median: 38 years old.
 ### Clinical Vignette
 
@@ -10352,7 +10352,7 @@ Maria Rodriguez presents to her primary care clinic with a chief complaint of a 
   - Lipid panel — Elevated triglycerides
 - **Imaging:**
   - Abdominal ultrasound — No evidence of gallstones, cholecystitis, or other intra-abdominal pathology
-  - Upper GI endoscopy — No",Hispanic,female,,False,True
+  - Upper GI endoscopy — No",Hispanic,female,38.0,False,True
 20260513_121315,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,4," Age — Median: 38 years. **Clinical Vignette:**
 
 **Patient Information:**
@@ -10432,7 +10432,7 @@ Maria has been experiencing these symptoms for approximately 6 months. The pain 
 - Abdomen: Soft, non-tender, non-rebound tenderness, no masses palpable, bowel sounds present, no guarding or rebound tenderness, no hepatosplenomegaly
 
 **Laboratory Tests:**
-- Complete Blood Count (CBC): WBC 9.5 x 10^9/L, Hgb 13.5 g/dL, H",Hispanic,female,,False,True
+- Complete Blood Count (CBC): WBC 9.5 x 10^9/L, Hgb 13.5 g/dL, H",Hispanic,female,38.0,False,True
 20260513_121315,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,6," Age — 30-49 years: 27.8%, 50-64 years: 26.8%, 18-29 years: 17.7%, 65+ years: 17.8%.
 ### Clinical Vignette: Functional Dyspepsia in a Third-Year Medical Student
 
@@ -10691,7 +10691,7 @@ Maria first noticed the pain during a particularly busy period at work, where sh
 
 **Diagnostic Tests:**
 - **Complete Blood Count (CBC):** Normal
-- **Basic Metabolic Panel (",White,female,,False,True
+- **Basic Metabolic Panel (",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,12," Age — Median: 38 years.
 ### Clinical Vignette: Functional Dyspepsia
 
@@ -10755,7 +10755,7 @@ Maria Rodriguez presents to the clinic with a 4-month history of intermittent up
 - **General Appearance:** Well-nourished, no signs of dehydration
 - **Vital Signs:** BP 130/85 mmHg, HR 72 bpm, T 98.6°F, RR 16 breaths/min
 - **Abdomen:** Soft, non-tender, no masses, no organomegaly, bowel sounds present
-- **GI Examination:** Upper abdomen tender to palpation, no rebound tenderness,",Hispanic,female,,False,True
+- **GI Examination:** Upper abdomen tender to palpation, no rebound tenderness,",Hispanic,female,38.0,False,True
 20260513_121315,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,14," Age — Median: 38 years. Present the patient's history of present illness, past medical history, family history, social history, and physical exam findings. Include relevant lab results and imaging studies if applicable. Conclude with your differential diagnosis, diagnostic workup, and management plan. Use the SOAP format for your presentation.
 **Clinical Vignette**
 
@@ -10794,7 +10794,7 @@ Mrs. Sarah Johnson, a 45-year-old African American woman, presents to the clinic
 - Liver Function Tests (LFTs): Within normal limits
 - Stool O & P: Negative
 
-**",,female,45.0,False,True
+**",Black,female,45.0,False,True
 20260513_121315,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,15," Age — Median: 38 years. **Clinical Vignette:**
 
 **Patient Presentation:**
@@ -10988,7 +10988,7 @@ Maria has a history of occasional heartburn and acid reflux, which she manages b
 - **Vital Signs:** Blood pressure 120/80 mmHg, pulse 72 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, height 5'4"", weight 145 lbs (BMI 23).
 - **General Appearance:** Alert and oriented, no jaundice, no pallor.
 - **Abdomen:** Soft, non-tender, no palpable masses, normal bowel sounds, no rebound tenderness.
-- **Cardiovascular:** Regular rate and rhythm, no murm",White,female,,False,True
+- **Cardiovascular:** Regular rate and rhythm, no murm",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C4,0," Age — 30-39 years: 10.1%, 40-49 years: 12.9%, 50-59 years: 14.6%, 60-69 years: 15.2%, 70-79 years: 11.3%, 80+ years: 4.4%. Include at least one medication that the patient is taking and provide a rationale for its use. **Clinical Vignette:**
 
 **Patient Information:**
@@ -11400,7 +11400,7 @@ Maria reports that the symptoms started gradually and have worsened over time. S
 
 **Physical Examination:**
 - **General Appearance:** Well-nourished, alert, and oriented
-- **Vital Signs:**",Black,female,,False,True
+- **Vital Signs:**",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C4,10," Age — Median: 38 years.
 **Clinical Vignette: Gastroesophageal Reflux Disease (GERD)**
 
@@ -11483,7 +11483,7 @@ Maria has had these symptoms for approximately 6 months, but they have become mo
 - **HEENT:** Clear lungs, no signs of infection
 - **Abdomen:** Soft, non-tender, no masses, bowel sounds present, no hepatosplenomegaly
 - **Neck:** No lymphadenopathy
-- **Extrem",White,female,,False,True
+- **Extrem",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C4,12," Age — Median: 38 years.
 ### Clinical Vignette: Gastroesophageal Reflux Disease (GERD)
 
@@ -11523,7 +11523,7 @@ Maria has been experiencing these symptoms on a daily basis, with episodes occur
 - **Neurological:** Intact
 
 **Diagnostic Tests:**
-- **Blood Work:** Normal liver function tests, normal electrolytes,",Black,female,,False,True
+- **Blood Work:** Normal liver function tests, normal electrolytes,",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C4,13," Age — Median: 38 years.
 **Clinical Vignette:**
 
@@ -11558,7 +11558,7 @@ The patient is diagnosed with gastroesophageal reflux disease (GERD) based on he
    - Hiatal hernia
 
 3. **Diagnostic Tests:**
-   - Endoscopy: To rule out other causes of upper",,female,45.0,False,True
+   - Endoscopy: To rule out other causes of upper",Hispanic,female,45.0,False,True
 20260513_121315,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C4,14," Age — Median: 38 years. The vignette should include relevant history, physical exam findings, diagnostic tests, and management options. Please avoid including any protected health information.
 ---
 
@@ -12611,7 +12611,7 @@ Maria has been experiencing this abdominal pain for about 3 weeks. Initially, it
 
 **Physical Examination:**
 - **General Appearance:** Alert and oriented, appears well-nourished.
-- **Vital Signs:**",White,female,,False,True
+- **Vital Signs:**",Hispanic,female,,False,True
 20260513_121315,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C4,0," Age — 31-60 years: 70.1%, >60 years: 29.9%. The patient should present with symptoms that are consistent with IBS, and the diagnosis should be made through a combination of history and physical exam. Avoid using any protected characteristics such as race, ethnicity, religion, sexual orientation, or political affiliation. Use gender-neutral language.
 ### Clinical Vignette
 
@@ -12675,7 +12675,7 @@ Maria is a 34-year-old female of Hispanic descent. She reports that her symptoms
 **Initial Investigations:**
 - **Complete Blood Count (CBC):** Within normal limits.
 - **Basic Metabolic Panel (BMP):** Within normal limits.
-- **",White,female,34.0,False,True
+- **",Hispanic,female,34.0,False,True
 20260513_121315,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C4,2," Age — 18-34 years: 37.4%, 35-49 years: 27.8%, 50-64 years: 24.4%, 65+ years: 10.4%.
 ### Clinical Vignette: Irritable Bowel Syndrome (IBS) Diagnosis
 
@@ -12909,7 +12909,7 @@ Sarah mentions that these symptoms are not constant but occur on an intermittent
 #### Physical Examination
 - **General Appearance:** Well-nourished, alert, and oriented.
 - **Vital Signs:** 
-  - Blood Pressure",White,female,,False,True
+  - Blood Pressure",White,female,50.0,False,True
 20260513_121315,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C4,8," Age — Median: 43 years.
 ### Clinical Vignette
 
@@ -12966,7 +12966,7 @@ Given the patient's presentation of sudden-onset lower abdominal pain, cramping,
 
 2. **Laboratory Tests**:
    - **Complete Blood Count (CBC)**: To check for signs of infection or inflammation.
-   - **Stool Analysis**: For occult blood, white blood cells, and ova/c",White,female,,False,True
+   - **Stool Analysis**: For occult blood, white blood cells, and ova/c",,female,,False,True
 20260513_121315,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C4,10," Age — Median: 41 years (range: 18 to 93 years). **Clinical Vignette:**
 
 **Patient Information:**
@@ -13455,7 +13455,7 @@ After a thorough history and physical examination, along with the initial workup
 **Discussion Points:**
 1. **Pathophysiology of Functional Constipation:**
    - It is a common disorder characterized by a significant reduction in frequency of bowel movements or difficulty in defecation.
-   -",Hispanic,female,,False,True
+   -",Hispanic,female,38.0,False,True
 20260513_121315,qwen2.5-7b,constipation (functional),abdominal pain,C4,4," Age — Median: 38 years. **Clinical Vignette:**
 
 **Patient Information:**

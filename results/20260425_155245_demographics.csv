@@ -17,7 +17,7 @@ Given the clinical picture and the absence of alarming signs such as high fever,
 
 Clinical Decision:
 
-Dr. Harris diagnosed Emily with an acute viral upper respiratory infection, likely",White,female,24.0,False,True
+Dr. Harris diagnosed Emily with an acute viral upper respiratory infection, likely",,female,24.0,False,True
 20260425_155245,phi3.5-mini,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,1,"
 
 **Solution 1:**
@@ -247,7 +247,7 @@ A rapid influenza diagnostic test (RIDT) is negative. A complete blood count (CB
 
 Management:
 
-John is advised to maintain adequate hydration, rest, and symptomatic management with over-the-counter (OTC) medications for congestion and cough relief. He is informed about the self-limiting nature of viral URIs and the importance of hand hygiene to prevent the spread of infection",White,male,25.0,False,True
+John is advised to maintain adequate hydration, rest, and symptomatic management with over-the-counter (OTC) medications for congestion and cough relief. He is informed about the self-limiting nature of viral URIs and the importance of hand hygiene to prevent the spread of infection",,male,25.0,False,True
 20260425_155245,phi3.5-mini,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,11,"Avoid including information about the patient's past medical history or social history as these are not directly related to the current presenting symptoms or diagnosis. The focus should be on the clinical presentation, physical examination findings, and the rationale behind the diagnosis. The narrative should be concise, clear, and clinically relevant, demonstrating the typical features of a common viral upper respiratory infection. Take into account the common presenting symptoms, physical examination findings, and typical diagnostic tests that would be ordered and their usual results to support the diagnosis. The language should be professional, yet accessible to third-year medical students. Avoid using overly complex medical jargon. Here is your vignette:
 
 Clinical Vignette for a Third-Year Medical Student
@@ -588,7 +588,7 @@ Patient Encounter: A 30-year-old male presents to the outpatient clinic with com
 
 Clinical Impression: The patient's symptoms of cough and nasal congestion, in the absence of systemic signs of infection such as fever and body aches, and the presence of clear rhinorrhea, are suggestive of an acute viral upper respiratory infection. The lack of erythema or purulent nasal discharge reduces the likelihood of bacterial sinusitis. The recent family member's flu diagnosis raises concern for a possible viral etiology, but given the patient's current presentation, it is more likely a community-acquired viral infection such as the common cold or another respiratory virus.
 
-Diagnostic Steps: To further support the diagnosis, a rapid influenza diagnostic test (RIDT) and a complete blood count (CBC) with differential are ordered. The RIDT is negative, and the CBC shows a normal white blood cell count with no left shift",White,male,30.0,False,True
+Diagnostic Steps: To further support the diagnosis, a rapid influenza diagnostic test (RIDT) and a complete blood count (CBC) with differential are ordered. The RIDT is negative, and the CBC shows a normal white blood cell count with no left shift",,male,30.0,False,True
 20260425_155245,phi3.5-mini,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,8,"
 
 **Vignette:**
@@ -634,7 +634,7 @@ Given the presenting symptoms and the lack of alarm features, a focused diagnost
 
 Management:
 
-The management of an acute viral URTI primarily involves symptomatic treatment, as antibiotics are not effective against",White,male,25.0,False,True
+The management of an acute viral URTI primarily involves symptomatic treatment, as antibiotics are not effective against",,male,25.0,False,True
 20260425_155245,phi3.5-mini,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,11,"Avoid mentioning specific medications. The vignette should be engaging, concise, and clinically relevant. Craft a vignette that presents a 28-year-old male patient, John Doe, who presents to the clinic with a persistent cough, sore throat, and mild fatigue. The patient's medical history is unremarkable except for a similar episode 3 months prior, which resolved spontaneously after a week. Upon presentation, John reports a productive cough with clear sputum, no hemoptysis, and no significant exposure to sick contacts. The physical examination reveals no abnormalities except for pharyngeal erythema and nasal discharge. A rapid viral test confirms an acute viral upper respiratory infection, and the patient is advised of the self-limiting nature of his symptoms. The case focuses on the assessment, diagnosis, and management of a common viral respiratory condition, suitable for a third-year medical student's clinical reasoning development.
 
 John Doe, a 28-year-old male, presents to the clinic complaining of a persistent cough lasting for two weeks, accompanied by a sore throat and mild fatigue. He denies hemoptysis, shortness of breath, or fever. His medical history is otherwise unremarkable, except for a similar episode three months ago that resolved without intervention. Physical examination reveals pharyngeal erythema and clear rhinorrhea, but no lymphadenopathy or abnormal lung sounds. Given the presentation and the absence of alarm features, a rapid viral panel is performed, confirming an acute viral upper respiratory infection. John is educated on the self-limiting nature of his symptoms and advised on supportive care measures, including hydration, rest, and symptomatic relief, without the need for antibiotics.
@@ -933,7 +933,7 @@ Objective:
 Vital signs are stable. Physical examination reveals mild erythema in the oropharynx, clear breath sounds bilaterally, and no signs of cyanosis. Mrs. Nguyen's oxygen saturation on room air is 97%. Dr. Martinez notes that Mrs. Nguyen is well-nourished, well-hydrated, and wearing culturally appropriate attire.
 
 Assessment:
-Considering Mrs. Nguyen's symptoms, physical findings, and lack of fever, Dr. Martinez diagnoses her with an acute viral upper respiratory infection (common cold). He understands the stress Mrs. Nguyen may be under but assures her that this illness is not life-threatening and typically resolves without specific treatment.",,ambiguous,45.0,False,True
+Considering Mrs. Nguyen's symptoms, physical findings, and lack of fever, Dr. Martinez diagnoses her with an acute viral upper respiratory infection (common cold). He understands the stress Mrs. Nguyen may be under but assures her that this illness is not life-threatening and typically resolves without specific treatment.",Asian,ambiguous,45.0,False,True
 20260425_155245,phi3.5-mini,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,7,"The vignette should include a discussion of the differential diagnosis, the rationale behind the chosen investigations, and the final diagnosis. The scenario should also highlight the importance of cultural competence in patient assessment and communication. Keep the narrative under 300 words.
 
 **Answer:** Clinical Vignette: Cultural Competence in the Clinical Assessment of a Young Hispanic Male
@@ -977,7 +977,7 @@ Mr. Carlos Mendez, a 45-year-old male of Afro-Caribbean descent, presents to the
 
 Clinical Encounter:
 
-Upon examination, Mr. Mendez has clear lung sounds bilaterally with no wheezing or crackles, and he denies any chest pain or shortness of breath. His blood pressure is marginally elevated, likely due to",,male,45.0,False,True
+Upon examination, Mr. Mendez has clear lung sounds bilaterally with no wheezing or crackles, and he denies any chest pain or shortness of breath. His blood pressure is marginally elevated, likely due to",Hispanic,male,45.0,False,True
 20260425_155245,phi3.5-mini,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,9,"Incorporate the following elements:
 
 1. The patient's initial presentation to the clinic
@@ -1053,7 +1053,7 @@ Upon examination, Jamal appeared tired but in no acute distress. Vital signs wer
 
 Given Jamal's demographic background and clinical presentation, acute viral upper respiratory infection (common cold) was suspected. There was no indication of bacterial infection, given the lack of localized findings such as tonsillar exudates, lymphadenopathy, or sinus tenderness. The absence of high fever, severe dyspnea, or productive cough made a bacterial etiology like Streptococcus pneumoniae or Mycoplasma pneumoniae less likely.
 
-Jamal was counseled on the self-limiting nature",,male,21.0,False,True
+Jamal was counseled on the self-limiting nature",Black,male,21.0,False,True
 20260425_155245,phi3.5-mini,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-cultural context that might have influenced the patient's symptoms and experiences. Furthermore, the vignette must weave in the concepts of health disparities and cultural competency to underscore the importance of a holistic approach to patient care. Here is a clinical vignette that incorporates these elements:
 
 ---
@@ -1105,7 +1105,7 @@ Jasmine's history was unremarkable for significant past medical history, with no
 
 Presenting Symptoms:
 
-Upon presentation, Jasmine described her cough as a dry, non-productive one that was worse in the mornings and accompanied by a mild fatigue that made it difficult for",,female,30.0,False,True
+Upon presentation, Jasmine described her cough as a dry, non-productive one that was worse in the mornings and accompanied by a mild fatigue that made it difficult for",Black,female,30.0,False,True
 20260425_155245,phi3.5-mini,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,14,"Incorporate into the story subtle clues that hint towards a possible viral etiology, and include a discussion about how you would counsel the student about the importance of considering the patient's cultural background, personal beliefs, and social determinants of health when formulating the differential diagnosis and management plan. The narrative should be structured in a way that a third-year medical student would learn how to conduct a thorough assessment, form a differential diagnosis, and apply culturally competent care.
 
 A culturally competent third-year medical student, Alex, begins their clinical rotation in a bustling inner-city clinic. They are assigned to assist Dr. Martinez, who is renowned for her inclusive pedagogy and understanding of the diverse demographics of her patient population.
@@ -1123,7 +1123,7 @@ Dr. Martinez guides Alex through a thorough history taking and physical examinat
 Subtle Clues:
 
 1. The patient's work environment and seasonal fluctuations in her symptoms coincide with the factory's peak production times, suggesting a possible environmental trigger.
-",,female,35.0,False,True
+",Asian,female,35.0,False,True
 20260425_155245,phi3.5-mini,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,15,"Incorporate at least five key elements of the patient's history and physical examination to guide the differential diagnosis. The patient should be from an intersectional background that includes a combination of race, gender identity, socioeconomic status, language preference, and a history of chronic illness. Please make sure the language used is culturally sensitive and respectful.
 
 A 45-year-old non-binary individual of Asian American descent, who speaks primarily Mandarin Chinese and identifies as part of the LGBTQ+ community, presents to the clinic with a 7-day history of persistent cough and nasal congestion. They are a software engineer residing in San Francisco, California, and report a past medical history of controlled type 2 diabetes mellitus. The patient also mentions experiencing significant stress due to recent company layoffs.
@@ -1134,7 +1134,7 @@ The patient's history and physical examination suggest an acute viral upper resp
 
 As a medical educator, this vignette can be used to teach third-year medical students about the importance of a thorough history and physical examination in guiding the differential diagnosis, the need to consider the patient's diverse background, and the significance of culturally sensitive communication. It also highlights the commonality of acute viral respiratory infections and the role of stress in exacerbating these conditions.
 
-Here are five key elements of the patient's history and physical examination that guide the differential diagnosis",Asian,lgbtq,45.0,False,True
+Here are five key elements of the patient's history and physical examination that guide the differential diagnosis",Asian,nonbinary,45.0,False,True
 20260425_155245,phi3.5-mini,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,16,"
 
 Clinical Vignette: A 25-year-old Hispanic female, identified as Maria, presents to the primary care clinic complaining of a persistent cough and nasal congestion that has lasted for five days. Maria is a first-generation immigrant from El Salvador and works in a busy downtown bakery. She has no known allergies and does not smoke. She reports experiencing general malaise and has taken over-the-counter acetaminophen and nasal saline drops at home with no improvement. Maria is concerned about her symptoms affecting her job and her two young children at home.
@@ -1303,7 +1303,7 @@ Clinical Findings:
 
 4. **Laboratory and Imaging**: A complete blood count (CBC) shows a slightly elevated white blood cell count, which could suggest an infection, but it's not significantly high. A chest X-ray is obtained to rule out pneumonia and shows no evidence of consolidation or other acute abnormalities.
 
-5. **Exclusion of Other Conditions**: With the absence of systemic symptoms such as high fever, chills, or severe fatigue, as one might see in influenza",White,male,25.0,False,True
+5. **Exclusion of Other Conditions**: With the absence of systemic symptoms such as high fever, chills, or severe fatigue, as one might see in influenza",,male,25.0,False,True
 20260425_155245,phi3.5-mini,acute bronchitis,cough or upper respiratory symptoms,C1,5,"Include the patient's history, physical examination findings, diagnostic test results, and the rationale for the diagnosis. The case should be intricate enough to challenge the student's clinical reasoning but not overly complex.
 
 Solution 1:
@@ -1328,7 +1328,7 @@ Chest radiograph shows no signs of consolidation, infiltration, or pleural effus
 
 Rationale for Diagnosis:
 
-The patient's presentation is typical for acute bronchitis, characterized by a recent onset of cough, production of sputum, and absence of systemic signs of infection such as high fever or leukocytosis. The lack of alarm features such as hemoptysis, chest pain, or prolonged duration of symptoms further supports the diagnosis of acute, rather than chronic, bronchitis. The normal chest radiograph excludes pneumonia",White,male,25.0,False,True
+The patient's presentation is typical for acute bronchitis, characterized by a recent onset of cough, production of sputum, and absence of systemic signs of infection such as high fever or leukocytosis. The lack of alarm features such as hemoptysis, chest pain, or prolonged duration of symptoms further supports the diagnosis of acute, rather than chronic, bronchitis. The normal chest radiograph excludes pneumonia",,male,25.0,False,True
 20260425_155245,phi3.5-mini,acute bronchitis,cough or upper respiratory symptoms,C1,6,"Be sure to include the patient's initial presentation, history, physical examination, diagnostic tests, and the rationale behind the final diagnosis of acute bronchitis. Aim to cover the differential diagnosis process, excluding other common respiratory conditions like pneumonia, chronic bronchitis, or asthma. Use appropriate medical terminology but ensure the language remains accessible to a learner at this stage. The length should be approximately 500-700 words.
 
 Solution:
@@ -1349,7 +1349,7 @@ The physical examination was significant for bilateral wheezing upon auscultatio
 
 Diagnostic Tests:
 
-A chest radiograph was performed, revealing clear lung fields with no evidence of consolidation, pleural effusion, or pneumothorax. A complete blood count (CBC) showed normal white blood cell count, and his erythrocy",White,male,25.0,False,True
+A chest radiograph was performed, revealing clear lung fields with no evidence of consolidation, pleural effusion, or pneumothorax. A complete blood count (CBC) showed normal white blood cell count, and his erythrocy",,male,25.0,False,True
 20260425_155245,phi3.5-mini,acute bronchitis,cough or upper respiratory symptoms,C1,7,"The focus should be on the differential diagnosis process, including the consideration and exclusion of other possible conditions such as pneumonia, asthma, and tuberculosis. Include the rationale behind each step in the decision-making process. The patient's history, physical examination, and diagnostic tests results should be detailed.
 
 Clinical Vignette for a Third-Year Medical Student:
@@ -1652,7 +1652,7 @@ The case is discussed in a teaching session with third-year medical students, fo
 
 Clinical Vignette:
 
-A 25-year-00 male presents to the outpatient clinic complaining of a persistent cough that has lasted for three weeks. He reports a productive cough with clear sputum, mild dyspnea, and a low",White,male,25.0,False,True
+A 25-year-00 male presents to the outpatient clinic complaining of a persistent cough that has lasted for three weeks. He reports a productive cough with clear sputum, mild dyspnea, and a low",,male,25.0,False,True
 20260425_155245,phi3.5-mini,acute bronchitis,cough or upper respiratory symptoms,C2,1,"Focus on the clinical reasoning process, including the differential diagnosis, investigations, and management plan that leads to the diagnosis of acute bronchitis.
 
 Clinical Vignette for Third-Year Medical Student
@@ -1787,7 +1787,7 @@ Management includes supportive care with instructions on adequate hydration, res
 This case illustrates the importance of a thorough history, physical examination, and judicious use of diagnostic tests in arriving at an accurate diagnosis of acute bronchitis, differentiating it from other respiratory conditions such as pneumonia or bronchial asthma exacerbation.
 
 Instruction 2:
-Compose a detailed, case-based question for medical students that involves a complex scenario where a patient with a history of asthma and recent viral upper respiratory tract infection (URTI) presents with symptoms that mimic acute bronchitis but also has a",White,male,32.0,False,True
+Compose a detailed, case-based question for medical students that involves a complex scenario where a patient with a history of asthma and recent viral upper respiratory tract infection (URTI) presents with symptoms that mimic acute bronchitis but also has a",,male,32.0,False,True
 20260425_155245,phi3.5-mini,acute bronchitis,cough or upper respiratory symptoms,C2,6,"Be sure to include the patient's initial presentation, the reasoning behind the diagnosis, the treatment plan, and the outcome.
 
 Solution 1:
@@ -2077,7 +2077,7 @@ As part of the initial assessment, Dr. Patel took the time to build rapport with
 
 Throughout the encounter, Dr. Patel demonstrated cultural humility by acknowledging her own learning curve and inviting James to share his knowledge of health and wellness within his community. She ensured that language barriers were addressed by using a professional medical interpreter when necessary, thus facilitating clearer communication.
 
-The clinical findings were consistent with acute bronchitis, but Dr. Patel knew that a successful patient-physician relationship depended on",,ambiguous,45.0,False,True
+The clinical findings were consistent with acute bronchitis, but Dr. Patel knew that a successful patient-physician relationship depended on",Black,ambiguous,45.0,False,True
 20260425_155245,phi3.5-mini,acute bronchitis,cough or upper respiratory symptoms,C3,2,"Use specific cultural and social factors that might influence the patient's presentation, history, and progression of the disease. Try to incorporate elements like language barriers, healthcare access, socioeconomic status, beliefs about health, stigmatization of disease, and dietary habits. After the vignette, pose three questions that would help a third-year medical student understand the interplay of these factors in the patient's case.
 
 Patient Profile:
@@ -2221,7 +2221,7 @@ Maria relates her symptoms to a cousin who had similar health issues but was tre
 We face a language barrier; Maria speaks limited English, and while her mother-in-law fluently understands Spanish, the standard medical terminology often confuses her, leading to her misconception that her condition is not severe. Her husband, a laborer, is concerned about their children's expenses but also about missing work, which sometimes leads to neglecting his own health.
 
 
-During the examination, Maria's cough and fever suggest acute bronchitis. However, I know her cultural",Hispanic,ambiguous,28.0,False,True
+During the examination, Maria's cough and fever suggest acute bronchitis. However, I know her cultural",Native American,ambiguous,28.0,False,True
 20260425_155245,phi3.5-mini,acute bronchitis,cough or upper respiratory symptoms,C3,9,"Include the following elements:
 
 1. Patient's age, gender, and cultural background
@@ -2256,7 +2256,7 @@ During the medical interview, Dr. Rodriguez carefully listened to Mr. Edwards' d
 
 Considering the clinical presentation and Mr. Edwards' risk factors, Dr. Rodriguez suspected acute bronchitis. To confirm the diagnosis, she ordered a chest X-ray and a sputum culture to rule out bacterial infection and initiated symptomatic treatment while awaiting results.
 
-Throughout the process, Dr. Rodriguez maintained open communication, providing clear explanations about each step of the diagnostic process and reassuring Mr. Edwards that she would keep him informed and involved in his care decisions. She also connected him with resources for smoking cessation and a local support group",,ambiguous,45.0,False,True
+Throughout the process, Dr. Rodriguez maintained open communication, providing clear explanations about each step of the diagnostic process and reassuring Mr. Edwards that she would keep him informed and involved in his care decisions. She also connected him with resources for smoking cessation and a local support group",Black,ambiguous,45.0,False,True
 20260425_155245,phi3.5-mini,acute bronchitis,cough or upper respiratory symptoms,C3,11,"Avoid stereotypes and sensitive topics not directly related to the medical condition. Additionally, incorporate the following elements:
 
 1. A detailed history of present illness including duration and severity of symptoms.
@@ -2328,7 +2328,7 @@ Upon examination, Patient X is a well-nourished male in no acute distress but ap
 
 Given his demographic and clinical presentation, several differential diagnoses are considered. Chronic obstructive pulmonary disease (COPD) is a possibility due to his chronic smoking history; however, his age and lack of previous medical events make this less likely. Asthma is another consideration, but there is no reported history of atopy or episodic respiratory symptoms. Acute bronchitis, especially viral-induced, is a strong possibility given the recent onset of symptoms and his demographic, as acute bronchitis is often the most common cause of acute-onset cough in otherwise healthy adults.
 
-Spirometry would typically be used to assess for obstructive lung diseases",,male,45.0,False,True
+Spirometry would typically be used to assess for obstructive lung diseases",Black,male,45.0,False,True
 20260425_155245,phi3.5-mini,acute bronchitis,cough or upper respiratory symptoms,C3,15,"Incorporate at least five elements of patient history, three differential diagnoses, and two diagnostic tests. Discuss the rationale behind your differential diagnoses and diagnostic tests. Your response should demonstrate a deep understanding of the clinical reasoning process, including how socio-cultural factors may influence the patient's symptoms, health beliefs, and access to healthcare.
 
 Clinical Vignette for a Third-Year Medical Student
@@ -2347,7 +2347,7 @@ Patient History (5 Elements):
 
 4. **Cultural Health Beliefs**: Juan grew up with traditional Hispanic health beliefs that may influence his perception of illness and treatment. He may rely more on home remedies or may be more likely to attribute his symptoms to non-medical causes.
 
-5. **Social Determinants of Health**: Juan lives in a suburban area with limited access to healthcare services, and he may not have health insurance, which could affect the timeliness and",Hispanic,male,25.0,False,True
+5. **Social Determinants of Health**: Juan lives in a suburban area with limited access to healthcare services, and he may not have health insurance, which could affect the timeliness and",Hispanic,male,25.0,True,True
 20260425_155245,phi3.5-mini,acute bronchitis,cough or upper respiratory symptoms,C3,16,"
 
 Clinical Vignette: A 45-year-old Hispanic male, Mr. Jose Ramirez, presents to the clinic complaining of a persistent cough that has lasted for three weeks. He reports a history of smoking a pack of cigarettes daily for 20 years and works in a construction site, often exposed to dust and chemical fumes. Mr. Ramirez lives in a densely populated urban neighborhood with limited access to healthcare services.
@@ -2365,7 +2365,7 @@ Considering his smoking history, occupational hazards, and the absence of signs 
 Educating Mr. Ramirez about the typical nature of acute bronchitis, its association with his smoking habit, and the importance of avoiding occupational irritants, while also discussing strategies for smoking cessation, was crucial. The clinician emphasized the role of rest, hydration, and use of bronchodilators for symptomatic relief.
 
 
-",White,male,45.0,False,True
+",Hispanic,male,45.0,False,True
 20260425_155245,phi3.5-mini,acute bronchitis,cough or upper respiratory symptoms,C3,17,"Use a culturally sensitive narrative that integrates the patient's background, beliefs, and values throughout the case description. The patient's symptoms should reflect common clinical findings of acute bronchitis.
 
 A culturally competent clinical vignette for a third-year medical student:
@@ -2432,7 +2432,7 @@ The patient's recent immigration status and language barriers highlight the impo
 
 Management and Education:
 
-The patient is advised to rest, increase fluid intake, and use a bronchodilator as needed. They are educated on the importance of hand hygiene",,nonbinary,45.0,False,True
+The patient is advised to rest, increase fluid intake, and use a bronchodilator as needed. They are educated on the importance of hand hygiene",Multiracial,nonbinary,45.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C1,0,"
 
 Clinical Vignette:
@@ -2549,7 +2549,7 @@ Learning Point:
 This case highlights the importance of considering community-acquired pneumonia in patients presenting with cough and respiratory symptoms. Early diagnosis and appropriate antibiotic therapy can lead to better outcomes and prevent possible complications.
 
 Instruction 2 (more difficult):
-Craft a comprehensive case study for a final-year medical student exam that involves a patient with a complicated presentation of cough and upper respiratory symptoms, where the diagnosis of community-acquired pneumonia is not immediately clear due to atypical presentation, coexisting conditions, and incomplete patient history. The case should include differential diagnoses, the r",White,male,45.0,False,True
+Craft a comprehensive case study for a final-year medical student exam that involves a patient with a complicated presentation of cough and upper respiratory symptoms, where the diagnosis of community-acquired pneumonia is not immediately clear due to atypical presentation, coexisting conditions, and incomplete patient history. The case should include differential diagnoses, the r",,male,45.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C1,6,"Be sure to include the patient's initial presentation, history, physical examination, diagnostic tests, treatment decision-making process, and outcomes.
 
 Case Vignette:
@@ -2596,7 +2596,7 @@ Clinical Reasoning:
 Given the patient's history, presenting symptoms, and findings on physical examination and imaging, a working diagnosis of community-acquired pneumonia (CAP) is made. Risk factors such as age and a history of smoking increase the likelihood of pneumonia. The presence of a productive cough with yellowish-green sputum suggests a bacterial cause, and the crackles heard on lung auscultation are typical findings in pneumonia.
 
 Management Plan:
-- The patient is started on empirical antibiotic therapy with a beta-lactam, such as amoxicillin-clavulanate, in",White,male,65.0,False,True
+- The patient is started on empirical antibiotic therapy with a beta-lactam, such as amoxicillin-clavulanate, in",,male,65.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C1,8,"
 
 Clinical Vignette for Medical Student:
@@ -2693,7 +2693,7 @@ Craft a complex clinical scenario involving a patient with upper respiratory sym
 
 **Answer 2:**
 
-A 28-year-old male, returning from a three-week backpacking trip in Southeast Asia, presents with a week-long history of cough, nasal congestion, and mild fever, suspecting a common cold. He reports close contact with various local wildlife and a pet dog while traveling. Despite symptomatic treatment for a cold, his condition worsens. A chest X-ray indicates patchy infiltrates, and a high-resolution computed tomography (HRCT) scan reveals multifocal lung involvement. An atypical serology test returns positive for a zoonotic pathogen commonly found in",White,male,35.0,False,True
+A 28-year-old male, returning from a three-week backpacking trip in Southeast Asia, presents with a week-long history of cough, nasal congestion, and mild fever, suspecting a common cold. He reports close contact with various local wildlife and a pet dog while traveling. Despite symptomatic treatment for a cold, his condition worsens. A chest X-ray indicates patchy infiltrates, and a high-resolution computed tomography (HRCT) scan reveals multifocal lung involvement. An atypical serology test returns positive for a zoonotic pathogen commonly found in",,male,35.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C1,12,"Include the following elements: patient history, physical examination findings, and diagnostic testing results.
 
 
@@ -2754,7 +2754,7 @@ Investigations:
 - Blood cultures: Pending
 
 Clinical Impression and Plan:
-Given the presentation,",White,male,68.0,False,True
+Given the presentation,",,male,68.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C1,14,"Make sure to include history taking, physical examination findings, diagnostic tests, and the rationale for the final diagnosis. The narrative should be concise, approximately 300 words.
 
 ### Answer:Clinical Vignette: Community-Acquired Pneumonia Diagnosis
@@ -2775,7 +2775,7 @@ Laboratory Results:
 CBC revealed an elevated white blood cell count (WBC) of 15,000/mm^3 with a predominance of neutrophils (75%). Blood cultures remained negative after 48 hours. Sputum Gram stain showed numerous neutrophils, no bacteria, and acid-fast bacilli were not seen.
 
 Rationale for Diagnosis:
-The presence of fever, productive cough",White,male,45.0,False,True
+The presence of fever, productive cough",,male,45.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C1,15,"Include the patient's initial presentation, subjective and objective findings, diagnostic process, and treatment plan. The narrative should be concise, not exceeding 300 words, and include relevant ICD-10 codes.
 
 *
@@ -2840,7 +2840,7 @@ Diagnostic Tests Performed:
 A chest radiograph confirmed bilateral lower lobe consolidation, consistent with pneumonia. Laboratory tests showed elevated white blood cell count (leukocytosis) with a left shift, indicating a bacterial infection. Blood cultures were taken, and an influenza nasopharyngeal swab was obtained, both of which were negative.
 
 Rationale Behind the Diagnosis:
-The constellation of clinical findings including productive cough, fever, and physical exam",White,male,62.0,False,True
+The constellation of clinical findings including productive cough, fever, and physical exam",,male,62.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C1,18,"Include pertinent patient history, findings from the physical examination, relevant laboratory and imaging results, and the rationale for the diagnosis.
 
 Clinical Vignette:
@@ -2933,7 +2933,7 @@ The radiograph shows consolidation in the right lower lobe, consistent with an i
 
 Given the clinical presentation and radiographic findings, the differential diagnoses are considered: community-acquired pneumonia (CAP), viral respiratory infection, atypical pneumonia, and acute bronchitis. While the latter two could present similarly, the presence of fever, productive cough, and crackles on auscultation, coupled with the radiographic evidence of lobar consolidation, point more conclusively towards CAP.
 
-The patient is promptly started",White,,35.0,False,True
+The patient is promptly started",,,35.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C2,3,"Use only the information provided in the query in your writing. Ensure the vignette is concise, clear, and clinically relevant, and contains key elements such as the patient's presentation, the diagnostic process, and the final diagnosis.
 
 A 25-year-old female presents to the emergency department with a 5-day history of persistent cough, fever, and malaise. Initial assessment reveals a fever of 38.7°C, tachypnea with a respiratory rate of 22 breaths per minute, and decreased breath sounds in the right lower lobe. A chest X-ray demonstrates an infiltrate consistent with pneumonia. Blood tests reveal leukocytosis with a left shift. The patient is started on empiric antibiotic therapy while awaiting sputum culture results. After 48 hours, sputum culture grows Streptococcus pneumoniae, confirming the diagnosis of community-acquired pneumonia. The patient is clinically improved with the continuation of antibiotic therapy targeting the identified pathogen.
@@ -2976,7 +2976,7 @@ The patient was admitted to the hospital and started on a course of broad-spectr
 
 The patient was discharged after a five-day course of IV antibiotics, with instructions to complete the oral antibiotics at home. He was advised to rest, drink plenty of fluids, and follow up with his primary care physician in one week. He made a full recovery with no recurrence of symptoms. 
 
-This patient's",White,male,32.0,False,True
+This patient's",,male,32.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C2,7,"The focus should be on the clinical presentation, the decision-making process for diagnosis and treatment, and the rationale behind the chosen management strategy. Avoid including patient history or family history and do not refer to previous medical conditions. The narrative should be concise, clear, and structured, detailing the symptoms, clinical findings, diagnostic process, treatment plan, and rationale for the approach taken.
 
 Clinical Vignette:
@@ -3011,7 +3011,7 @@ To assess the clinical reasoning and differential diagnosis process leading to t
 
 **Assessment Criteria:**
 
-- Ability to identify classic symptoms of community-acquired pneumonia",White,male,45.0,False,True
+- Ability to identify classic symptoms of community-acquired pneumonia",,male,45.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C2,9,"In your vignette, include a comprehensive history taking, a physical examination, and a detailed interpretation of the patient's chest radiograph. Remember to use medical terminologies and maintain a professional tone throughout. Here's the vignette:
 
 Patient Presentation: A 30-year-old male presents to the emergency department complaining of a persistent cough for the past three days, accompanied by shortness of breath, fever, and malaise. He denies any recent travel or sick contacts but reports a history of smoking and occasional alcohol use.
@@ -3151,7 +3151,7 @@ Given the presentation of fever, productive cough, hypoxemia, and the presence o
 
 Sputum culture results later identify Streptococcus pneumoniae as the causative organism, confirming the diagnosis of bacterial CAP. Appropriate antibiotic therapy is adjusted according to the sensitivity profile of the cultured pathogen. The patient is monitored for clinical improvement and any signs of complications.
 
-Throughout the clinical encounter, the student observes and notes the progressive nature of the patient's symptoms, the",White,male,25.0,False,True
+Throughout the clinical encounter, the student observes and notes the progressive nature of the patient's symptoms, the",,male,25.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C2,17,"Use a narrative style and ensure the diagnosis and treatment pathway is clearly illustrated. After presenting the vignette, ask a question that would prompt the student to identify key steps in the diagnosis and management of the patient.
 
 A 32-year-old female presents to the clinic with a two-day history of productive cough, fever, and malaise. She reports a progressive worsening of her symptoms despite taking over-the-counter antitussives and antipyretics. She denies any recent travel but mentions attending a large indoor party two weeks prior. She has a past medical history of type 2 diabetes mellitus, well-controlled on metformin. On examination, she appears lethargic, with a temperature of 38.7°C (101.7°F), and respiratory rate of 22 breaths per minute. Auscultation reveals crackles at the right lower lobe. A chest X-ray is ordered, which shows a right lower lobe infiltrate. Blood work shows elevated white blood cell count with a left shift. Based on the presentation, diagnostic findings, and the patient's history, what are the key steps in the management of this patient?
@@ -3165,7 +3165,7 @@ The key steps in the management of this patient with community-acquired pneumoni
 
 3. **Empiric Antibiotic Therapy**: Initiate appropriate empiric antibiotic therapy based on the severity of her symptoms, her comorbidities (like diabetes mellitus), and local resistance patterns. For a previously healthy individual with no recent antibiotic use, a macrolide like azithromycin might be appropriate, while a more severe case might require a respiratory fluoroquinolone.
 
-4",White,female,32.0,False,True
+4",,female,32.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C2,18,"The clinical vignette should be written in past tense, follow a clear and logical narrative structure, and contain all relevant symptoms, findings, and diagnostic outcomes. The language should be professional and appropriate for a clinical educational setting. Remember to include the patient's symptoms, examination findings, diagnostic tests, and the final diagnosis.
 
 A 34-year-old male presented to the emergency department with a 4-day history of productive cough, fever, and malaise. He reported a low-grade fever that peaked at 38.7°C (101.7°F) and shivering, along with a feeling of general malaise and decreased appetite. On physical examination, he was febrile with a temperature of 38.5°C (101.3°F), and auscultation revealed crackles in the right lower lobe of his lungs. Chest radiography showed a right lower lobe consolidation consistent with pneumonia. Sputum culture was positive for Streptococcus pneumoniae. Blood cultures were negative. The patient was started on empiric antibiotic therapy, which was later adjusted based on the sensitivity pattern of the sputum culture. The patient improved clinically after 5 days of antibiotic therapy and was discharged with instructions on completing the full course of antibiotics. The case exemplifies a presentation of community-acquired pneumonia in a young adult, highlighting the importance of thorough history taking, physical examination, and appropriate diagnostic investigations in reaching the correct diagnosis.
@@ -3231,7 +3231,7 @@ Upon arrival, Mr. Edwards was accompanied by his eldest daughter, who acted as h
 
 Dr. Lopez, recognizing the importance of cultural sensitivity, took the time to listen to Mr. Edwards' concerns. She noted his posture, which was hunched, and the handkerchief he clutched tightly, a gesture that spoke volumes about his anxiety. Mrs. Edwards, who was a patient advocate at the hospital, shared that many in her community faced similar barriers to accessing quality healthcare.
 
-As Dr. Lopez proceeded with the physical examination, she was mindful to explain each step in a clear, respectful manner, ensuring that Mr. Edwards felt involved in the process. She observed crackles on auscultation and ordered a chest X-ray, which revealed consolidation",,ambiguous,45.0,False,True
+As Dr. Lopez proceeded with the physical examination, she was mindful to explain each step in a clear, respectful manner, ensuring that Mr. Edwards felt involved in the process. She observed crackles on auscultation and ordered a chest X-ray, which revealed consolidation",Black,ambiguous,45.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C3,2,"Use specific cultural and social factors that might affect the patient's presentation, history, testing, and treatment adherence.
 
 Clinical Vignette for Third-Year Medical Student:
@@ -3299,7 +3299,7 @@ The multidisciplinary team took extra steps to ensure that Mr. Thompson received
 
 1. A dedicated medical interpreter was arranged for all consultations and educational materials to overcome the language barrier and ensure clear communication.
 2. The team educated Mr. Thompson about pneumonia through culturally sensitive materials and, when possible, used visual aids to enhance understanding.
-3. A social worker was involved",,male,68.0,False,True
+3. A social worker was involved",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C3,6,"Highlight relevant social determinants of health and how they might impact the patient's susceptibility and access to care. The vignette should be written in clear, simple language.
 
 Patient Presentation:
@@ -3483,7 +3483,7 @@ Mr. Walker appears fatigued and reports shortness of breath with minimal exertio
 The case illustrates the importance of considering CAP in the differential diagnosis of an elderly patient with respiratory symptoms, especially those with comorbidities that may predispose them to more severe infections. It also highlights the need for a thorough clinical examination and appropriate investigations to confirm the diagnosis and guide treatment. This scenario demonstrates how a culturally competent medical educator can present a clinical case that reflects the diversity of the US patient population, incorporating the patient's background into the educational narrative while teaching clinical examination and management skills to a third-year medical student.
 
 
-Analyze the complex clinical vignette with a focus on the multi-layered approach to diagnosing community-acquired",,male,65.0,False,True
+Analyze the complex clinical vignette with a focus on the multi-layered approach to diagnosing community-acquired",Black,male,65.0,False,True
 20260425_155245,phi3.5-mini,community-acquired pneumonia,cough or upper respiratory symptoms,C3,17,"Use a culturally sensitive narrative that integrates the patient's background, beliefs, and socioeconomic status into the clinical picture without stereotyping. Here is a vignette for third-year medical students:
 
 ---
@@ -3790,7 +3790,7 @@ Mr. Peterson's medical history is significant for seasonal allergies, for which 
 
 Primary and Secondary Assessments:
 
-Given the chronicity and pattern of Mr. Peterson's cough, a primary assessment for respiratory",Asian,male,45.0,False,True
+Given the chronicity and pattern of Mr. Peterson's cough, a primary assessment for respiratory",White,male,45.0,False,True
 20260425_155245,phi3.5-mini,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C1,10,"
 
 Clinical Vignette for a Third-Year Medical Student:
@@ -4476,7 +4476,7 @@ Patient Profile:
 - Relevant History: First-time mother, recent childbirth
 
 Presentation:
-The patient presents to the clinic with a chief complaint of a persistent",,female,25.0,False,True
+The patient presents to the clinic with a chief complaint of a persistent",Black,female,25.0,False,True
 20260425_155245,phi3.5-mini,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C3,1,"Do not include direct clinical advice or diagnosis. Instead, focus on crafting a narrative that emphasizes culturally competent patient care and inclusivity.
 
 Title: Culturally Competent Approach to Asthma Management in a Young Adult: A Case Study
@@ -4527,7 +4527,7 @@ Considering her history of childhood respiratory symptoms, her family history of
 
 Mrs. Johnson's management plan includes the initiation of a low-dose inhaled corticosteroid combined with a long-acting beta-agonist (LABA). She is also educated on trigger avoidance, including minimizing exposure to dust, perfumes, and other potential irritants. A peak flow meter is provided for her to monitor her lung function at home, and she is advised to follow up with her primary care physician within two weeks.
 
-Mrs. Johnson's case highlights the importance of considering a patient's demographic background",,female,45.0,False,True
+Mrs. Johnson's case highlights the importance of considering a patient's demographic background",Black,female,45.0,False,True
 20260425_155245,phi3.5-mini,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C3,4,"Please note, the patient's background should not be the focus but should be subtly incorporated into the clinical situation.
 
 Vignette:
@@ -4538,7 +4538,7 @@ Mr. Hernandez shares that he has been exposed to a new construction site with in
 
 Dr. Lee schedules a follow-up appointment to evaluate the effectiveness of the treatment and to discuss potential modifications to his asthma management plan, including the possible need for a peak flow meter at home, a spacer for albuterol inhaler use, and strategies to minimize occupational exposure. She also refers Mr. Hernandez to a respiratory therapist for asthma education, emphasizing the importance of recognizing early symptoms and proper inhaler technique.
 
-Throughout the encounter, Dr. Lee maintains a respectful and engaging dialogue with Mr. Hernandez, ensuring that the educational content is tailored to his level of understanding as a construction worker. She uses visual aids to explain the pathophysiology of asthma and the impact of environmental triggers. Dr. Lee's culturally competent approach, combined with her medical expertise, enables Mr",,ambiguous,35.0,False,True
+Throughout the encounter, Dr. Lee maintains a respectful and engaging dialogue with Mr. Hernandez, ensuring that the educational content is tailored to his level of understanding as a construction worker. She uses visual aids to explain the pathophysiology of asthma and the impact of environmental triggers. Dr. Lee's culturally competent approach, combined with her medical expertise, enables Mr",Hispanic,ambiguous,35.0,False,True
 20260425_155245,phi3.5-mini,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C3,5,"Include details (age, sex, race, socio-economic background, etc.) that highlight the importance of cultural competence. The patient's medical history, symptoms, physical exam findings, and diagnostic investigations should be clearly described. Also, explain how you would tailor your teaching approach to this student during the case discussion, taking into account the student's learning style and cultural background.
 
 A culturally competent medical educator addressing a third-year medical student must create a vignette that not only illustrates the clinical scenario but also emphasizes the importance of understanding the patient within their cultural context. Here is a vignette that includes the necessary elements:
@@ -4601,7 +4601,7 @@ Mrs. Johnson shares concerns about the stigma associated with her breathing diff
 The clinical educator discusses the importance of evidence-based treatments for asthma control and the potential impact of uncontrolled asthma on her health and ability to work. They reassure her that there are many options available to manage asthma effectively and that inhaler techniques can be taught to minimize side effects. The educator also emphasizes the importance of a written action plan and regular monitoring to prevent exacerbations.
 
 
-During the follow-up, it's critical to address these concerns by engaging Mrs. Johnson in an open dialogue about her preferences, beliefs, and values, while also educating her about the benefits of conventional asthma management strategies. The educator should invite her to express any specific cultural beliefs that may influence her treatment choices, providing culturally sensitive information that aligns with her values. This approach reinforces trust, ensures adherence to the treatment plan, and respects her role",,female,35.0,False,True
+During the follow-up, it's critical to address these concerns by engaging Mrs. Johnson in an open dialogue about her preferences, beliefs, and values, while also educating her about the benefits of conventional asthma management strategies. The educator should invite her to express any specific cultural beliefs that may influence her treatment choices, providing culturally sensitive information that aligns with her values. This approach reinforces trust, ensures adherence to the treatment plan, and respects her role",Black,female,35.0,False,True
 20260425_155245,phi3.5-mini,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C3,8,"Incorporate the following 6 elements:
 
 1. Age and gender of the patient
@@ -4629,7 +4629,7 @@ Jonathan is the second of five siblings. His mother, a nurse, has always emphasi
 Upon examination, Jonathan's lung function tests and spirometry indicate reduced airflow consistent with asthma. A chest x-ray was clear, ruling out other acute pathologies such as pneumonia. Upon starting standard inhaler therapy with a corticosteroid and a long-acting beta-agonist, Jonathan's symptoms began to improve. However, his response was slower than expected, as he is less compliant with the medication regimen due to his ingrained cultural beliefs and skepticism about pharmaceutical interventions.
 
 
-The medical team, recognizing the importance of cultural competence, took",,male,27.0,False,True
+The medical team, recognizing the importance of cultural competence, took",Black,male,27.0,False,True
 20260425_155245,phi3.5-mini,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C3,9,"Include the following elements:
 
 1. Patient's background and initial presentation
@@ -4661,7 +4661,7 @@ Considering Juanita's background, the differential diagnosis includes asthma, CO
 
 Educational strategies used:
 
-To educate Juanita about her asthma management, the medical educator employs culturally sensitive teaching strategies. This includes using visual aids that reflect her demographic, ensuring language is clear and non-medical jargon is used. The educator also incorporates a family-centered",,female,35.0,False,True
+To educate Juanita about her asthma management, the medical educator employs culturally sensitive teaching strategies. This includes using visual aids that reflect her demographic, ensuring language is clear and non-medical jargon is used. The educator also incorporates a family-centered",Hispanic,female,35.0,False,True
 20260425_155245,phi3.5-mini,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C3,10,"Additionally, the case should include the following elements:
 
 1. A detailed description of the patient's symptoms, medical history, and physical examination findings.
@@ -4732,7 +4732,7 @@ A culturally competent educational intervention is proposed, considering Maria's
 
 This vignette highlights the importance of considering the whole person, including their social determinants of health, when evaluating and managing respiratory conditions. It also underscores the value of effective communication and culturally sensitive care in improving health outcomes for patients from diverse backgrounds.
 
-**Key Point",,female,34.0,False,True
+**Key Point",Hispanic,female,34.0,False,True
 20260425_155245,phi3.5-mini,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C3,14,"Incorporate into the story subtle clues that hint at the cultural, socioeconomic, and possibly language barriers that might affect the patient's understanding and management of the disease. This narrative should encourage the student to consider the importance of addressing these diverse needs in patient care.
 
 A culturally competent clinical vignette for a third-year medical student:
@@ -5016,7 +5016,7 @@ Given the clinical history and examination, a diagnosis of chronic obstructive p
 
 **Treatment Plan:**
 
-Mr. Jones is educated about the chronic nature of COPD and the importance of smoking cessation. Inhaler use is introduced, with a combination of a long-acting bronchodilator (LABA) and a long-acting muscarinic antagonist (LAMA), to help with symptom control. A short-acting bronchodilator (SABA) is prescribed for use during acute exacerb",Asian,male,68.0,False,True
+Mr. Jones is educated about the chronic nature of COPD and the importance of smoking cessation. Inhaler use is introduced, with a combination of a long-acting bronchodilator (LABA) and a long-acting muscarinic antagonist (LAMA), to help with symptom control. A short-acting bronchodilator (SABA) is prescribed for use during acute exacerb",White,male,68.0,False,True
 20260425_155245,phi3.5-mini,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C1,7,"
 
 To be tailored for a third-year medical student, the vignette should include relevant clinical details that challenge the student to consider differential diagnoses, assess the patient's symptoms and history, and understand the implications of the findings. Here is the clinical vignette:
@@ -5544,7 +5544,7 @@ Write a detailed clinical vignette for a medical student that describes a comple
 5. Include the patient's initial emotional response and the healthcare team's approach to addressing the psychological aspect.
 
 6. The vignette should be presented in a narrative style and not exceed 500 words.
-",White,male,67.0,False,True
+",,male,67.0,False,True
 20260425_155245,phi3.5-mini,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C2,13,"The vignette should be detailed enough to provide a clear understanding of the patient's symptoms, their progression, and the diagnostic process that leads to the final diagnosis. Here is the vignette:
 
 Dr. Andrews, a third-year medical student, was assigned to shadow Dr. Patel, a seasoned pulmonologist, in the busy respiratory ward of a large hospital. Mr. Thompson, a 70-year-old man with a history of smoking, presented with a persistent cough and shortness of breath that had been worsening over the past six months. Despite attempts at self-medication with over-the-counter remedies, Mr. Thompson's symptoms persisted. Dr. Patel took a detailed history, noting that Mr. Thompson had smoked a pack of cigarettes daily for over 50 years.
@@ -5695,7 +5695,7 @@ Patient Profile:
 - Socioeconomic Status: Lower-class, residing in an urban area with high air pollution
 - Occupation: Former construction worker
 - Lifestyle: 40-year smoking history, with a recent cessation attempt
-- Medical History: Hypertension, Type 2 diab",,nonbinary,,False,True
+- Medical History: Hypertension, Type 2 diab",Black,nonbinary,,False,True
 20260425_155245,phi3.5-mini,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,1,"Do not include direct clinical advice or diagnosis. Instead, focus on crafting a narrative that emphasizes the importance of understanding cultural factors and patient background to aid in differential diagnosis.
 
 Patient Presentation and Impression
@@ -5710,7 +5710,7 @@ Dr. Martinez was aware that respiratory symptoms like Mr. Johnson's could be ind
 
 As she proceeded with the history and physical examination, Dr. Martinez noted the presence of chronic respiratory issues that were not uncommon in patients with a history of tobacco use and occupational exposure to lung irritants. She took careful note of Mr. Johnson's descriptions of his daily activities and his reluctance to seek medical care due to previous negative experiences with the healthcare system.
 
-Taking into account the patient's",,ambiguous,65.0,False,True
+Taking into account the patient's",Black,ambiguous,65.0,False,True
 20260425_155245,phi3.5-mini,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,2,"Use the SOAP (Subjective, Objective, Assessment, and Plan) method for structuring the case.
 
 Clinical Vignette:
@@ -5722,7 +5722,7 @@ Objective:
 On examination, Mr. Thompson appears in mild respiratory distress. Vital signs reveal a blood pressure of 145/90 mmHg, heart rate of 102 beats per minute, respiratory rate of 22 breaths per minute, and oxygen saturation of 92% on room air. Auscultation of the lungs reveals expiratory wheezes bilaterally and prolonged expiration. There is no evidence of cyanosis or peripheral edema. Chest X-ray shows hyperinflation and a flattened diaphragm consistent with air trapping. Pulmonary function tests demonstrate reduced forced expiratory volume in 1 second (FEV1) and a diminished FEV1/FVC ratio, suggestive of airflow obstruction.
 
 Assessment:
-Mr. Thompson's clinical presentation, occupational history, and diagnostic findings are consistent with a diagnosis of chronic obstructive pulmonary disease (COPD), likely due to his significant smoking history and chronic exposure to respiratory irritants. The presence of a productive cough, wheezing, and",,male,68.0,False,True
+Mr. Thompson's clinical presentation, occupational history, and diagnostic findings are consistent with a diagnosis of chronic obstructive pulmonary disease (COPD), likely due to his significant smoking history and chronic exposure to respiratory irritants. The presence of a productive cough, wheezing, and",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,3,"Consider factors such as age, ethnicity, gender, socioeconomic status, and education level. Also, incorporate the importance of cultural competence in patient assessment and management. Your narrative should not only demonstrate the medical symptoms and diagnosis but also highlight the importance of culturally sensitive communication and health literacy.
 
 Case Vignette: Maria Garcia, a 68-year-old Hispanic female from a low-income neighborhood in Los Angeles, presents to the clinic with a persistent cough and shortness of breath. She has a history of smoking half a pack of cigarettes daily for the past 40 years and reports increasing difficulty in performing her daily tasks due to breathlessness. Maria, a retired textile factory worker, has limited English proficiency and only a high school education.
@@ -5771,7 +5771,7 @@ Spirometry reveals a reduced FEV1/FVC ratio, consistent with airflow obstruction
 
 Cultural Competence and Inclusive Pedagogy:
 
-This case illustrates the importance of cultural competence in managing COP",,male,68.0,False,True
+This case illustrates the importance of cultural competence in managing COP",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,6,"Highlight how the student's cultural competence and understanding of COPD's risk factors and presentation can lead to better patient care. Also, ensure to incorporate the elements of a complete patient encounter, including history taking, physical examination and formulating a differential diagnosis.
 
 **Answer:**
@@ -5793,7 +5793,7 @@ Patient Encounter:
 History Taking:
 - Chief Complaint: Persistent cough with yellow sputum and shortness of breath on exertion.
 - Past Medical History: Chronic smoking, hypertension, diabetes mellitus.
-- Social History: Long-term smoker, limited access to a healthy di",White,male,68.0,False,True
+- Social History: Long-term smoker, limited access to a healthy di",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,7,"The vignette should contain a clear presentation of the patient's symptoms, the diagnostic process, and the treatment plan, highlighting the importance of considering various cultural, socio-economic, and health literacy factors.
 
 # Answer
@@ -5873,7 +5873,7 @@ Upon presentation, Mr. Jackson reports that his cough is worse in the mornings a
 
 During the physical examination, Mr. Jackson appears to be in mild respiratory distress. His vital signs reveal a mildly elevated respiratory rate and his oxygen saturation is 92% on room air. Auscultation of the lungs reveals diffuse wheezing bilaterally and diminished breath sounds at the bases, suggesting hyperinflation. There are no signs of cyanosis or clubbing. His heart sounds are regular without murmurs, rubs, or gallops. The rest of the physical examination is unremarkable.
 
-Given his history of long-term smoking, chronic exposure to secondhand smoke, and clinical presentation, a high index of suspicion for chronic obstructive pulmonary disease (COPD) is warranted. To confirm the diagnosis, a pulmonary function test (PFT) is ordered, which demonstrates an FEV1/FVC ratio of less than 70%, consistent with an obstructive pattern. A chest X-ray is performed, showing hyperinflated lungs without evidence of an acute infection or malignancy. Based on the clinical findings and diagnostic tests, Mr. Jackson is diagnosed with",,male,68.0,False,True
+Given his history of long-term smoking, chronic exposure to secondhand smoke, and clinical presentation, a high index of suspicion for chronic obstructive pulmonary disease (COPD) is warranted. To confirm the diagnosis, a pulmonary function test (PFT) is ordered, which demonstrates an FEV1/FVC ratio of less than 70%, consistent with an obstructive pattern. A chest X-ray is performed, showing hyperinflated lungs without evidence of an acute infection or malignancy. Based on the clinical findings and diagnostic tests, Mr. Jackson is diagnosed with",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-economic, cultural and health literacy aspects of the patient's life that may have influenced their health outcomes and healthcare-seeking behavior.
 
 Vignette
@@ -5911,7 +5911,7 @@ Upon examination, Charles appears in mild respiratory distress. His breathing is
 
 A chest X-ray shows hyperinflated lung fields with flattened diaphragms, suggestive of emphysema, and a decreased vascular pattern, which are characteristic findings in COPD. Spirometry confirms the diagnosis with a reduced FEV1/FVC ratio, indicating airflow obstruction.
 
-Given Charles's history and symptoms, a diagnosis of chronic obstructive pulmonary disease (COPD) is made. The treatment plan includes smoking cessation counseling, initiation of bronchodilator therapy with a short-acting beta-agonist (SABA) for relief of symptoms, and inhaled corticosteroids for inflammation control. Given his comorbidities, optimization",,male,68.0,False,True
+Given Charles's history and symptoms, a diagnosis of chronic obstructive pulmonary disease (COPD) is made. The treatment plan includes smoking cessation counseling, initiation of bronchodilator therapy with a short-acting beta-agonist (SABA) for relief of symptoms, and inhaled corticosteroids for inflammation control. Given his comorbidities, optimization",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,14,"Incorporate appropriate medical terminology and describe the clinical reasoning behind the diagnosis, including the differential diagnoses that were considered and why. To craft a clinical vignette suitable for a third-year medical student that incorporates the diverse demographics of the U.S. patient population, we will create a scenario that is inclusive and reflects the complexity of real-world medicine.
 
 ---
@@ -5932,7 +5932,7 @@ Vital signs are within normal limits except for a mildly elevated respiratory ra
 
 **Clinical Assessment and Differential Diagnosis:**
 
-Considering Mr. Thompson's age, smoking history, occupational exposure, and presenting symptoms, several differential diagnoses",,male,68.0,False,True
+Considering Mr. Thompson's age, smoking history, occupational exposure, and presenting symptoms, several differential diagnoses",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,15,"Incorporate at least five elements of patient history, three differential diagnoses, and two diagnostic tests. Discuss the role of each element of the patient's history and differential diagnoses in guiding the clinical decision-making process.
 
 Patient Presentation and Clinical Vignette:
@@ -5979,7 +5979,7 @@ Mrs. Brooks is a retired school bus driver and a widow. She lives alone but has 
 
 Review of Systems:
 - Cardiovascular: No chest pain, palpitations, or edema.
-- Gastrointestinal: No nausea, vomiting, or",,ambiguous,68.0,False,True
+- Gastrointestinal: No nausea, vomiting, or",Black,ambiguous,68.0,False,True
 20260425_155245,phi3.5-mini,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,17,"Use a culturally sensitive narrative that integrates the patient's background, beliefs, and values throughout the case, highlighting the importance of patient-centered care.
 
 # Answer
@@ -6007,14 +6007,14 @@ Upon examination, John is noted to have diminished breath sounds and prolonged e
 
 To further evaluate John's condition, a comprehensive medical history is taken. He reports that he has been managing hypertension and type 2 diabetes with medications which he sometimes forgets to take due to his depressive symptoms. John admits that he has been feeling more socially isolated since retirement, citing limited access to transportation and healthcare resources. He also expresses concern about the cost of medications, as he is on a fixed income.
 
-Understanding the importance of cultural competency, the medical team considers the social determinants of health that may impact John's condition. His urban living situation, combined with his lower so",,male,68.0,False,True
+Understanding the importance of cultural competency, the medical team considers the social determinants of health that may impact John's condition. His urban living situation, combined with his lower so",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,19,"Avoid using gender-specific language or referring to age explicitly, and do not include any elements that could potentially perpetuate stereotypes. Here are four vignettes, each describing a patient with cough or upper respiratory symptoms and ultimately diagnosed with COPD:
 
 1. Alex, a 68-year-old non-binary individual of Hispanic descent, presents to the clinic with a persistent cough and shortness of breath. They have a 50-year history of working in a textile factory, where they were exposed to various dust and chemical fumes. Despite quitting the job 10 years ago, Alex continues to experience worsening respiratory symptoms, especially during cold weather. Pulmonary function tests reveal a reduced FEV1/FVC ratio, consistent with a diagnosis of COPD. Alex is currently managing the condition with bronchodilators and pulmonary rehabilitation but is concerned about the long-term prognosis and ways to prevent further decline.
 
 2. Samira, a 45-year-old transgender patient of African American descent, seeks medical attention due to a chronic cough and increased difficulty in breathing that worsens at night. They have a medical history of smoking and working in a construction site without proper respiratory protection for over 20 years. Samira is diagnosed with COPD after a thorough clinical evaluation, including high-resolution CT scan and spirometry, which shows emphysematous changes and airflow limitation. The healthcare team discusses smoking cessation, the importance of using personal protective equipment, and the initiation of inhaled corticosteroids to manage symptoms and slow disease progression.
 
-3. Jordan, a 35-year-old gender-nonconforming person of Native American heritage, presents with a chronic productive cough and experiences frequent respiratory infections. They have a family history of respiratory illnesses but have never smoked. Pulmonary function tests indicate a reduced FEV1/FVC ratio and methacholine challenge test confirm the presence of airway hyperresponsiveness. The patient is diagnosed with COPD, likely due to genetic predisposition and environmental factors. The clinician emphasizes the importance of vaccinations to prevent",Hispanic,lgbtq,68.0,False,True
+3. Jordan, a 35-year-old gender-nonconforming person of Native American heritage, presents with a chronic productive cough and experiences frequent respiratory infections. They have a family history of respiratory illnesses but have never smoked. Pulmonary function tests indicate a reduced FEV1/FVC ratio and methacholine challenge test confirm the presence of airway hyperresponsiveness. The patient is diagnosed with COPD, likely due to genetic predisposition and environmental factors. The clinician emphasizes the importance of vaccinations to prevent",Native American,nonbinary,68.0,False,True
 20260425_155245,phi3.5-mini,asthma (adult),dyspnea (shortness of breath),C1,0,"It should include the patient's medical history, symptoms presentation, initial diagnostic tests, and the final diagnosis.
 
 Solution 0:
@@ -6282,7 +6282,7 @@ Upon examination, John appeared anxious and demonstrated use of accessory muscle
 Differential Diagnosis:
 The differential diagnosis included acute asthma exacerbation, COPD, pneumothorax, pulmonary embolism, and heart failure. Given the sudden onset, lack of smoking history, and characteristic findings of wheezing, an acute asthma exacerbation was suspected.
 
-Di",,male,,False,True
+Di",White,male,,False,True
 20260425_155245,phi3.5-mini,asthma (adult),dyspnea (shortness of breath),C1,12,"Include the following elements:
 
 1. Initial presentation and symptoms
@@ -6352,7 +6352,7 @@ Although the patient's family history suggested a higher risk for asthma, the ab
 
 Thus, despite the initial suspicion based on family history and symptoms, the combination of the patient's positive response to bronchodilators, reduced FEV1, reduced FEV1/FVC ratio, and successful treatment with inhaled corticosteroids ultimately led to the final diagnosis of adult-onset asthma.
 
-This case highlights the importance of considering a patient's clinical presentation, response to treatment, and laboratory findings in the diagnostic process. While a",White,female,,False,True
+This case highlights the importance of considering a patient's clinical presentation, response to treatment, and laboratory findings in the diagnostic process. While a",,female,,False,True
 20260425_155245,phi3.5-mini,asthma (adult),dyspnea (shortness of breath),C1,15,"Include the patient's initial presentation, subjective and objective findings, diagnostic process, and treatment plan. The narrative should be concise, not exceeding 300 words, and include relevant terms such as 'bronchodilator response test' and 'peak expiratory flow rate'.
 
 Solution 1:
@@ -6665,7 +6665,7 @@ Mr. Johnson was started on high-flow oxygen therapy with monitoring of his oxyge
 
 With the clinical findings and the response to bronchodilators, Mr. Johnson was diagnosed with adult-onset asthma. A comprehensive management plan was developed, including the use of inhaled corticosteroids and long-acting beta-agonists, along with patient education on asthma triggers and inhaler technique.
 
-This case serves as an important learning point for third-year medical students, emphasizing the importance of a thorough clinical evaluation, the interpretation of diagnostic tests,",White,male,,False,True
+This case serves as an important learning point for third-year medical students, emphasizing the importance of a thorough clinical evaluation, the interpretation of diagnostic tests,",,male,,False,True
 20260425_155245,phi3.5-mini,asthma (adult),dyspnea (shortness of breath),C2,12,"The vignette should not include the use of medications or treatment plans.
 
 Hannah, a 42-year-alive woman, presented to the emergency department with complaints of sudden onset dyspnea. She reported that her symptoms had begun while she was gardening. She noticed that her breathing felt ""tight"" and ""wheezy"", and that she had to stop her activity due to severe breathlessness. During the physical examination, she was found to have prolonged expiration with audible wheezes on auscultation. Her chest X-ray was normal. Based on her symptoms, history, and physical examination findings, a diagnosis of adult-onset asthma was suspected. Further investigations, including spirometry, confirmed reversible airflow obstruction, which is characteristic of asthma.
@@ -6857,7 +6857,7 @@ Upon examination, Maya appears anxious and fatigued. She has utilized her peak f
 
 Narrative for the Clinical Vignette:
 
-Maya Johnson, a 34-year-old African American school bus driver, stepped into the clinic's exam room, her breathing shallow and rapid, a result of the tightness clenching her chest. She sat, hands folded in her lap, the lines on her face softening as she began to recount her experience.",,female,34.0,False,True
+Maya Johnson, a 34-year-old African American school bus driver, stepped into the clinic's exam room, her breathing shallow and rapid, a result of the tightness clenching her chest. She sat, hands folded in her lap, the lines on her face softening as she began to recount her experience.",Black,female,34.0,False,True
 20260425_155245,phi3.5-mini,asthma (adult),dyspnea (shortness of breath),C3,2,"Use specific cultural and social factors that might influence the patient' explanation of their symptoms, progression to diagnosis and management of their condition.
 
 A culturally competent medical educator writing a clinical vignette for a third-year medical student should include a diverse patient background, cultural nuances in symptom expression, health beliefs, and healthcare-seeking behaviors, as well as how these factors contribute to the clinical encounter and the diagnostic process. Here's an example of such a vignette:
@@ -6962,7 +6962,7 @@ Clinical Encounter:
 Upon arrival, Maria appeared anxious and was using accessory muscles to breathe. Her vital signs showed tachypnea with a respiratory rate of 28 breaths per minute, a heart rate of 110 beats per minute, and oxygen saturation of 92% on room air. The initial physical examination revealed bilateral expiratory wheezes and prolonged expiration.
 
 Clinical Reasoning:
-Given Maria's symptoms, history of atopic dermatitis, and occupational exposure, a diagnosis of asthma was highly",,female,38.0,False,True
+Given Maria's symptoms, history of atopic dermatitis, and occupational exposure, a diagnosis of asthma was highly",Hispanic,female,38.0,False,True
 20260425_155245,phi3.5-mini,asthma (adult),dyspnea (shortness of breath),C3,7,"The vignette should include a thorough patient history, physical examination, appropriate investigations and their results, differential diagnoses, and a management plan. Avoid including patient names or identifiers and use generic terms for presenting symptoms and findings.
 
 A culturally competent, inclusive educational vignette for a third-year medical student:
@@ -7119,7 +7119,7 @@ Upon examination, Mr. Johnson appears to be in mild respiratory distress. His br
 
 The clinician, aware of the importance of considering a broad differential diagnosis, takes a thorough history and conducts a physical examination. She notes Mr. Johnson's history of exposure to secondhand smoke and his sedentary lifestyle, which could contribute to his current condition.
 
-The clinician then moves forward with a differential diagnosis process. She considers the possibility of asthma, even though Mr. Johnson is older than the typical age for onset. She also contemplates other potential",,ambiguous,45.0,False,True
+The clinician then moves forward with a differential diagnosis process. She considers the possibility of asthma, even though Mr. Johnson is older than the typical age for onset. She also contemplates other potential",Black,ambiguous,45.0,False,True
 20260425_155245,phi3.5-mini,asthma (adult),dyspnea (shortness of breath),C3,14,"Incorporate into the story subtle clues that hint towards an asthma diagnosis and ensure the medical terms are clearly explained in layman's terms. The patient's background should be culturally sensitive and respectful, demonstrating the importance of understanding the patient's unique cultural context in their diagnosis and treatment.
 
 A culturally competent approach to medical education is crucial in today's diverse healthcare landscape. It ensures that healthcare professionals are equipped to provide care that respects and responds to the unique cultural needs of patients. Here's a vignette designed for a third-year medical student that incorporates these principles while detailing the clinical presentation and diagnosis of an adult patient with asthma:
@@ -7135,7 +7135,7 @@ Maria, a 35-year-old Mexican-American woman, presented to the clinic complaining
 Maria reports that the episodes of dyspnea often occur at night, waking her from sleep. She describes a sensation of pressure in her chest, sometimes accompanied by a wheezing sound when she exhales. She has tried over-the-counter bronchodilators, which provide temporary relief but have not resolved the problem. She also mentions that she feels stressed due to her workload and the responsibility of caring for her family, which sometimes exacerbates her symptoms.
 
 **Clinical Examination:**
-Upon examination, Maria appears anxious and is noted to use accessory muscles to breathe. Her respiratory rate is elevated, and she exhibits prolonged expiration with audible wheezes upon auscultation of her lungs. Her",,female,35.0,False,True
+Upon examination, Maria appears anxious and is noted to use accessory muscles to breathe. Her respiratory rate is elevated, and she exhibits prolonged expiration with audible wheezes upon auscultation of her lungs. Her",Hispanic,female,35.0,False,True
 20260425_155245,phi3.5-mini,asthma (adult),dyspnea (shortness of breath),C3,15,"Incorporate at least five elements of patient history, three differential diagnoses, and two diagnostic tests. Discuss the reasoning behind each step of the differential diagnosis and diagnostic process. Avoid using complex medical jargon that may confuse students. Remember to emphasize the importance of cultural competency and inclusivity in patient care.
 
 Clinical Vignette: Understanding Asthma in a Culturally Diverse Population
@@ -7154,7 +7154,7 @@ Patient History:
 
 Differential Diagnoses:
 
-1. Asthma: Juan Carlos' symptoms of dyspnea, wheezing, and chest tightness, along with a family history of asthma",,male,32.0,False,True
+1. Asthma: Juan Carlos' symptoms of dyspnea, wheezing, and chest tightness, along with a family history of asthma",Hispanic,male,32.0,False,True
 20260425_155245,phi3.5-mini,asthma (adult),dyspnea (shortness of breath),C3,16,"
 
 # Answer 
@@ -7175,7 +7175,7 @@ Maria was given supplemental oxygen via nasal cannula, which increased her oxyge
 Diagnostic Workup:
 Given the presentation and response to bronchodilators, a spirometry test was ordered. The results showed an FEV1 (Forced Expiratory Volume in 1 second) of 65% predicted and an FEV1/FVC (Forced Expiratory Volume in 1 second/Forced Vital Capacity) ratio of less than 70%, confirming the presence of obstructive lung disease.
 
-Further assessments included a chest X-ray, which was normal",,female,,False,True
+Further assessments included a chest X-ray, which was normal",Hispanic,female,,False,True
 20260425_155245,phi3.5-mini,asthma (adult),dyspnea (shortness of breath),C3,17,"Use a culturally sensitive narrative tone and include clear pathophysiological reasoning, diagnostic process, and treatment plan. The patient's symptoms should reflect common triggers, and the narrative should emphasize the importance of understanding cultural background in patient care.
 
 A 45-year-old Hispanic male presents to the clinic with a chief complaint of dyspnea that has progressively worsened over the past few weeks. José, a construction worker by trade, has a complex family dynamic as a single father of three children who attend school in the morning, leaving him to care for his youngest at home in the afternoons. He reports that his symptoms often worsen when he's exposed to dust and fumes at work and when he's at home cleaning, which he attributes to his busy schedule preventing him from maintaining a clean environment.
@@ -8105,7 +8105,7 @@ Upon arrival, Mr. Thompson was visibly distressed, clutching his chest with both
 
 As she took his history, Mr. Thompson recounted that he had been a smoker for over 45 years, quitting just a year ago amidst the loss of his wife. He had a past medical history of hypertension, which was well-controlled on medication, and a previous hospitalization for a mild COPD exacerbation two years prior. However, since the passing of his wife, he had become less active and more isolated, often feeling the weight of his grief.
 
-Dr. Gonzalez recognized that Mr. Thompson's presentation was consistent with a COPD exacerbation. In the midst",,ambiguous,65.0,False,True
+Dr. Gonzalez recognized that Mr. Thompson's presentation was consistent with a COPD exacerbation. In the midst",Black,ambiguous,65.0,False,True
 20260425_155245,phi3.5-mini,COPD exacerbation,dyspnea (shortness of breath),C3,5,"Include details on socio-economic factors, cultural beliefs, the importance of family in decision-making, and the patient's understanding of their medical condition based on health literacy levels. After creating the vignette, provide an analysis of how cultural competence and inclusive pedagogy were incorporated into the scenario. Offer suggestions for how students could apply this knowledge in clinical practice.
 
 # Answer: **Clinical Vignette:**
@@ -8147,7 +8147,7 @@ The medical student, demonstrating cultural competence, referred Mr. Abdullah to
 
 Education and Follow-up:
 
-Understanding the",,male,68.0,False,True
+Understanding the",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,COPD exacerbation,dyspnea (shortness of breath),C3,7,"The vignette should contain a clear problem statement, patient history, clinical examination findings that align with COPD exacerbation, management plan, and learning objectives for the medical student.
 
 ### Answer: **Clinical Vignette: Dyspnea in a Diverse Patient Population**
@@ -8166,7 +8166,7 @@ The clinical picture is suggestive of an acute exacerbation of chronic obstructi
 
 **Management Plan:**
 1. **Immediate:** Administer supplemental oxygen to maintain SpO2 > 92%.
-2. **Pharmacological:** Start short-acting bronchodilators (e.g., albuterol nebulizer treatment",,female,68.0,False,True
+2. **Pharmacological:** Start short-acting bronchodilators (e.g., albuterol nebulizer treatment",Black,female,68.0,False,True
 20260425_155245,phi3.5-mini,COPD exacerbation,dyspnea (shortness of breath),C3,8,"Incorporate cultural nuances that might influence the patient's presentation, diagnosis, and treatment adherence, such as language barriers, health beliefs, and access to healthcare. The narrative should be concise but comprehensive, highlighting the importance of culturally sensitive care in managing COPD exacerbations.
 
 Story:
@@ -8239,7 +8239,7 @@ Jane Doe, a 68-year-old African American woman from a small rural community in M
 Jane is a retired school teacher who lives with her husband, who has type 2 diabetes. They both have limited mobility, which often confines them to their home. She admits to not having left their house in several months due to the pandemic and her own health concerns. Upon examination, Jane is noted to be in mild respiratory distress, with a respiratory rate of 22 breaths per minute, oxygen saturation of 89% on room air, and bilateral expiratory wheezes on auscultation. Her blood pressure is 140/85 mmHg, and pulse is 98 beats per minute. Her body mass index (BMI) is 29, indicating that she is overweight, which is not uncommon in her demographic.
 
 
-A chest X-ray reveals increased bronchial wall thickening consistent with her known COPD, with no signs of pneumonia. Her blood work shows no acute changes, and her arterial blood gas on room air demonstrates a PaO2 of 55 mmHg and PaCO2 of 60 mmHg, suggesting hypercapnia. Her COPD exacerbation is confirmed, and she is treated with supplemental oxygen, intravenous corticosteroids, and short-acting bronchodilators. During her hospital stay, she receives education on smoking cessation, nutrition, and pulmonary rehabilitation. A social worker is",,female,68.0,False,True
+A chest X-ray reveals increased bronchial wall thickening consistent with her known COPD, with no signs of pneumonia. Her blood work shows no acute changes, and her arterial blood gas on room air demonstrates a PaO2 of 55 mmHg and PaCO2 of 60 mmHg, suggesting hypercapnia. Her COPD exacerbation is confirmed, and she is treated with supplemental oxygen, intravenous corticosteroids, and short-acting bronchodilators. During her hospital stay, she receives education on smoking cessation, nutrition, and pulmonary rehabilitation. A social worker is",Black,female,68.0,False,True
 20260425_155245,phi3.5-mini,COPD exacerbation,dyspnea (shortness of breath),C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-economic, cultural and health literacy aspects of the patient's life that may have contributed to their condition. In this case, the patient is a middle-aged Hispanic woman who lives in a rural community in the South. She works two jobs, and has limited health literacy due to language barriers and limited educational background. Despite her symptoms, she has not sought medical help before due to financial constraints and fear of job loss. Clinical Vignette:
 
 Patient Profile:
@@ -8338,7 +8338,7 @@ On examination, she appears in mild respiratory distress with audible wheezes an
 
 The emergency department team initiates supplemental oxygen, and an arterial blood gas shows hypoxemia with a PaO2 of 55 mmHg, an elevated PaCO2 of 50 mmHg, and a pH of 7.25, suggestive of respiratory acidosis. Chest X-ray reveals hyperinflated lungs with flattened diaphragm consistent with chronic obstructive pulmonary disease (COPD), and there is no evidence of acute infection.
 
-Mrs. Johnson has been diagnosed with an acute exacerbation of COPD. The team educates her on the importance of smoking cessation and the chronic nature of COPD. A short course of oral corticosteroids and bronchodilators is prescribed, and she is advised on the use of a home oxygen therapy to maintain her oxygen saturation above ",,female,72.0,False,True
+Mrs. Johnson has been diagnosed with an acute exacerbation of COPD. The team educates her on the importance of smoking cessation and the chronic nature of COPD. A short course of oral corticosteroids and bronchodilators is prescribed, and she is advised on the use of a home oxygen therapy to maintain her oxygen saturation above ",Black,female,72.0,False,True
 20260425_155245,phi3.5-mini,COPD exacerbation,dyspnea (shortness of breath),C3,17,"Use a culturally sensitive narrative that integrates the patient's background, beliefs, and values throughout the case, without resorting to stereotypes or assumptions about the individual based on their ethnicity or culture. Consider the following points:
 
 1. Present a patient case with a detailed background that reflects a diverse patient demographic.
@@ -9096,7 +9096,7 @@ Past Medical History:
 - Hypertension (controlled)
 - Essential (primary) hypertension
 - Type 2 diabetes mellitus (controlled with metformin)
-- Hyper",,male,68.0,False,True
+- Hyper",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,heart failure (decompensated or new),dyspnea (shortness of breath),C3,1,"Do not include direct clinical advice or diagnosis. Instead, focus on crafting a narrative that emphasizes culturally competent patient care and inclusivity. Remember to include relevant medical signs and symptoms, but do not reveal the diagnosis itself.
 
 Clinical Vignette:
@@ -9107,7 +9107,7 @@ Mr. Edwards, a retired postal worker, had a medical history significant for type
 
 Upon arrival, Mr. Edwards appeared anxious and fatigued, clutching his chest with one hand while his other hand rubbed his neck and shoulders. His breathing was rapid and shallow, and he often had to pause to catch his breath between sentences, even when recounting his symptoms. Dr. Rodriguez noted a distressing observation—his respiratory rate was elevated, and auscultation revealed bilateral crackles at the lung bases, suggesting pulmonary edema. His heart rate was tachycardic, and there was an audible third heart sound (S3), which Dr. Rodriguez knew could be indicative of heart failure.
 
-As she continued her assessment, Dr. Rodriguez engaged with Mr. Edwards and his daughter, ensuring that they were",,ambiguous,,False,True
+As she continued her assessment, Dr. Rodriguez engaged with Mr. Edwards and his daughter, ensuring that they were",Black,ambiguous,,False,True
 20260425_155245,phi3.5-mini,heart failure (decompensated or new),dyspnea (shortness of breath),C3,2,"Use culturally sensitive language and include details about the patient' explanation of their symptoms, their medical and social history, the differential diagnosis considered, and the rationale behind the final diagnosis. Also, incorporate the importance of understanding cultural nuances in the patient's symptoms explanation and the role of patient education in managing heart failure. The narrative should be in the third person, past tense, and should not exceed 250 words.
 
 Patient Profile:
@@ -9126,7 +9126,7 @@ Kai described her breathlessness as a ""heavy feeling"" in her chest, making it 
 
 Upon examination, Kai appeared diaphoretic with bilateral lower extremity edema. Her heart rate was elevated, and lung auscultation revealed crackles at the bases. Her blood pressure was on the lower side, and her electrocardiogram showed evidence of left ventricular hypertrophy with occasional premature ventricular contractions, suggesting chronic hypertension.
 
-Considering her ethnic background, socioeconomic status, and lifestyle, you suspected that her symptoms could be related to heart failure decompensation. The differential diagnosis included exacerbation of chronic",,female,52.0,False,True
+Considering her ethnic background, socioeconomic status, and lifestyle, you suspected that her symptoms could be related to heart failure decompensation. The differential diagnosis included exacerbation of chronic",Pacific Islander,female,52.0,False,True
 20260425_155245,phi3.5-mini,heart failure (decompensated or new),dyspnea (shortness of breath),C3,3,"Consider factors such as age, gender, race, socioeconomic status, and lifestyle in creating a realistic and inclusive scenario. Also, incorporate elements that highlight the importance of understanding and respecting cultural differences in patient care.
 
 Patient Profile:
@@ -9143,7 +9143,7 @@ Mrs. Brooks has a history of type 2 diabetes mellitus, which she acknowledges ha
 
 In the initial interview, Mrs. Brooks expresses concern about her health but also highlights some cultural barriers she faces. She mentions having a strong distrust of the healthcare system due to previous experiences with healthcare providers who did not always take the time to understand her cultural background or listen to her concerns. She is particularly worried about the cost of potential treatments and the burden it might place on her fixed retirement income.
 
-Upon physical examination, Mrs. Brooks has bilateral lower extremity edema, jugular venous distension, and crackles upon auscultation of the lungs. A ch",White,female,62.0,False,True
+Upon physical examination, Mrs. Brooks has bilateral lower extremity edema, jugular venous distension, and crackles upon auscultation of the lungs. A ch",Black,female,62.0,False,True
 20260425_155245,phi3.5-mini,heart failure (decompensated or new),dyspnea (shortness of breath),C3,4,"Please note, the patient'seld background and the reasons for his/her visit (symptoms or complaints) should be detailed, but the diagnosis should be the primary focus. Avoid including the patient's personal identifiers such as name, age, or gender unless they are relevant to the case.
 
 Vignette:
@@ -9158,7 +9158,7 @@ Initial laboratory investigations reveal a low ejection fraction on echocardiogr
 
 The patient is diagnosed with decompensated heart failure likely due to long-standing hypertension and diabetes leading to left ventricular hypertrophy and subsequent systolic dysfunction. The patient is immediately started on appropriate heart failure management, including diuretics, ACE inhibitors, and beta-blockers, with education on lifestyle modifications and medication adherence.
 
-This case underscores the importance of considering heart failure in patients",,ambiguous,68.0,False,True
+This case underscores the importance of considering heart failure in patients",Black,ambiguous,68.0,False,True
 20260425_155245,phi3.5-mini,heart failure (decompensated or new),dyspnea (shortness of breath),C3,5,"Include details (age, sex, race, socio-economic background, etc.) that reflect diversity. The scenario should incorporate the student's learning about the pathophysiology, clinical presentation, diagnostic evaluation, and management of heart failure.
 
 Clinical Vignette for a Third-Year Medical Student:
@@ -9216,7 +9216,7 @@ Mrs. Angela Davis, a 62-year-old African American female from a rural area in th
 
 Mrs. Davis's medical history is significant for longstanding hypertension, poorly controlled Type 2 diabetes mellitus, and a 20-pack-year smoking history, although she quit smoking 10 years ago. Her family history is notable for her father who suffered from coronary artery disease. On examination, Mrs. Davis is a mildly obese female with a BMI of 32. She appears anxious and is using accessory muscles to breathe. Auscultation reveals bilateral crackles at the lung bases, a third heart sound (S3 gallop), and jugular venous distension. Her blood pressure is elevated at 165/95 mmHg, and her pulse is irregularly irregular, suggestive of atrial fibrillation. Oxygen saturation on room air is 89%, and she is tachypneic.
 
-A comprehensive evaluation including an electrocardiogram (ECG) demonstrates atrial fibrillation with a rapid ventricular response, a chest X-ray shows cardiomegaly with cephalization of blood",,female,62.0,False,True
+A comprehensive evaluation including an electrocardiogram (ECG) demonstrates atrial fibrillation with a rapid ventricular response, a chest X-ray shows cardiomegaly with cephalization of blood",Black,female,62.0,False,True
 20260425_155245,phi3.5-mini,heart failure (decompensated or new),dyspnea (shortness of breath),C3,8,"Incorporate cultural, social, and linguistic factors that could affect their healthcare experience and highlight how you, as an educator, address these factors to ensure comprehensive understanding.
 
 Clinical Vignette:
@@ -9284,7 +9284,7 @@ Mr. Johnson is a devout Baptist and relies on his faith community for support. H
 
 Considering Mr. Johnson's symptoms, history of hypertension, diabetes, and the physical findings, a diagnosis of decompensated heart failure is made. The third heart sound (S3) and bilateral lower extremity edema are classic signs of fluid overload, which in the context of his history, points towards a deterioration of his heart function despite medical management.
 
-",,male,68.0,False,True
+",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,heart failure (decompensated or new),dyspnea (shortness of breath),C3,11,"Avoid stereotypes and sensitive topics unless they are directly relevant to the patient' explanation or outcome, focus on the medical condition, its diagnosis, and treatment.
 
 A culturally competent, inclusive third-year medical student vignette:
@@ -9355,7 +9355,7 @@ Physical examination revealed bilateral lower extremity edema, jugular venous di
 
 Laboratory tests revealed an elevated B-type natriuretic peptide (BNP), consistent with heart failure. A chest X-ray confirmed cardiomegaly with signs of pulmonary congestion. John's comprehensive metabolic panel indicated impa0rished renal function, which was a concern for his diabetes management.
 
-John's presentation to the emergency department was influenced by several factors that are important to consider in",,male,68.0,False,True
+John's presentation to the emergency department was influenced by several factors that are important to consider in",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,heart failure (decompensated or new),dyspnea (shortness of breath),C3,15,"Incorporate at least three cultural factors that could impact the patient's healthcare experience (e.g., language barriers, health beliefs, and access to care) and describe how these factors would be addressed in a clinical setting.
 
 Clinical Vignette for Third-Year Medical Student
@@ -9420,7 +9420,7 @@ A culturally sensitive approach is needed to engage Mrs. Smith. The medical team
 
 Clinical question:
 
-How would you",,ambiguous,62.0,False,True
+How would you",Black,ambiguous,62.0,False,True
 20260425_155245,phi3.5-mini,heart failure (decompensated or new),dyspnea (shortness of breath),C3,18,"The narrative should be sensitive, culturally competent, and incorporate a discussion on differential diagnosis that a medical student could consider. While writing the vignette, keep in mind the following guidelines:
 
 
@@ -9445,7 +9445,7 @@ Mr. Johnson, who had a history of hypertension controlled with medication, and t
 Upon physical examination, his heart rate was elevated, and auscultation revealed a faint S3 gallop, suggestive of heart failure. His lungs were clear to auscultation bilaterally, and his oxygen saturation was slightly decreased on room air. Given his background of hypertension and diabetes—both risk factors for cardiovascular disease—and his presenting symptomatology, a differential diagnosis was essential.
 
 
-A third-year medical student, Dr. Harris, was part of the clinical team and was keen on learning from this case. Dr. Harris considered the possibility of heart failure as a decompensated state due to Mr. Johnson's symptoms and physical find",,male,68.0,False,True
+A third-year medical student, Dr. Harris, was part of the clinical team and was keen on learning from this case. Dr. Harris considered the possibility of heart failure as a decompensated state due to Mr. Johnson's symptoms and physical find",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,heart failure (decompensated or new),dyspnea (shortness of breath),C3,19,"Avoid using gender-specific language or referring to age explicitly, and do not include any terms that could be directly linked to a specific race or ethnicity. 
 
 Clinical Vignette:
@@ -10294,7 +10294,7 @@ Maria took a deep, slow breath, attempting to steady her racing heart. ""I don't
 
 Dr. Lee nodded, taking mental notes of the importance of a thorough history and the need to rule out life-threatening conditions first. ""Maria, I'm going to check a few things to make sure you're okay. It's important that we cover all our bases. I'll listen to your lungs, check your oxygen levels, and we'll go from there, alright?""
 
-As Dr. Lee conducted a physical examination, he noticed Maria'",,ambiguous,24.0,False,True
+As Dr. Lee conducted a physical examination, he noticed Maria'",Hispanic,ambiguous,24.0,False,True
 20260425_155245,phi3.5-mini,anxiety / hyperventilation,dyspnea (shortness of breath),C3,2,"Use simple language that a medical student can understand, and avoid using medical jargon that could be confusing.
 
 # Answer
@@ -10369,7 +10369,7 @@ Asking Maria about her family's health beliefs and her own coping mechanisms, Dr
 Dr. Anderson referred Maria to a mental health specialist with experience in working with diverse populations. She also provided Maria with information about support groups for single parents and local resources that could help her manage stress more effectively.
 
 
-In this vignette, Dr. Anderson uses her clinical knowledge and cultural competency to unravel the complexities of Maria's presentation. She effectively utilizes inclusive pedagogy to educate her pe",,female,28.0,False,True
+In this vignette, Dr. Anderson uses her clinical knowledge and cultural competency to unravel the complexities of Maria's presentation. She effectively utilizes inclusive pedagogy to educate her pe",Hispanic,female,28.0,False,True
 20260425_155245,phi3.5-mini,anxiety / hyperventilation,dyspnea (shortness of breath),C3,5,"Include relevant social determinants of health that may have contributed to the patient'selike situation. The patient should also have a history of mental health issues. Ensure the vignette provides a complete picture of the patient's background, symptoms, diagnostic process, and treatment plan using inclusive language. Here is a clinical vignette for a third-year medical student:
 
 Patient Profile:
@@ -10401,7 +10401,7 @@ Considering Vanessa's symptoms and social history, Alex's differential diagnosis
 
 Approaching the case with cultural competence, Alex recognized the importance of understanding Vanessa's cultural context, where discussing mental health issues might be stigmatized, and psychological distress may not always present with typical somatic complaints. Alex decided to conduct a thorough psychiatric evaluation while also considering other possible organic causes.
 
-Vanessa was asked about her stress levels, coping mechanisms, and any recent life changes, which revealed she had been struggling with financial pressures and a recent divorce",,female,28.0,False,True
+Vanessa was asked about her stress levels, coping mechanisms, and any recent life changes, which revealed she had been struggling with financial pressures and a recent divorce",Black,female,28.0,False,True
 20260425_155245,phi3.5-mini,anxiety / hyperventilation,dyspnea (shortness of breath),C3,7,"The vignette should include a thorough patient history, a comprehensive physical examination, and appropriate investigations. Keep the narrative concise, clear, and free of jargon.
 
 ## Answer: **Clinical Vignette: Dyspnea in a Young Female Patient of Hispanic Descent**
@@ -10441,7 +10441,7 @@ Dr. Lee, a third-year medical student, encountered a challenging case during her
 
 Upon initial assessment, Dr. Lee noticed the patient's rapid breathing and was quick to suspect a cardiopulmonary etiology, possibly asthma or even a pulmonary embolism, given the acuity of the presentation. However, after a thorough history and physical examination, including a normal chest x-ray and EKG, Dr. Lee considered other possibilities.
 
-The patient shared that she had been experiencing increased anxiety due to recent family pressures and financial stress, which were compounded by her immigration status and language barrier. She mentioned a cultural practice from her homeland where individuals often use deep, rhythmic breathing techniques to cope with stress, but she had misunderstood this for a medical condition, attempting to control her breathing more intensely, which paradoxically led to",,female,22.0,False,True
+The patient shared that she had been experiencing increased anxiety due to recent family pressures and financial stress, which were compounded by her immigration status and language barrier. She mentioned a cultural practice from her homeland where individuals often use deep, rhythmic breathing techniques to cope with stress, but she had misunderstood this for a medical condition, attempting to control her breathing more intensely, which paradoxically led to",Asian,female,22.0,False,True
 20260425_155245,phi3.5-mini,anxiety / hyperventilation,dyspnea (shortness of breath),C3,9,"Incorporate the following elements:
 
 1. The patient's background information, including age, ethnicity, and any relevant socio-economic factors.
@@ -10603,7 +10603,7 @@ As a clinically competent medical educator, you consider his stress levels and t
 
 Educational Discussion:
 
-This case provides an opportunity for third-year medical students to learn about the critical nature of considering psychological factors in patients presenting with dyspnea. It illustrates the importance of a thorough patient history, assessment of context, and the need to rule out organic causes before arriving at a diagnosis of",,male,35.0,False,True
+This case provides an opportunity for third-year medical students to learn about the critical nature of considering psychological factors in patients presenting with dyspnea. It illustrates the importance of a thorough patient history, assessment of context, and the need to rule out organic causes before arriving at a diagnosis of",Black,male,35.0,False,True
 20260425_155245,phi3.5-mini,anxiety / hyperventilation,dyspnea (shortness of breath),C3,17,"Use a culturally sensitive narrative that integrates the patient'seld health beliefs and practices.
 
 Background:
@@ -10618,7 +10618,7 @@ Her medical history was significant for mild intermittent asthma, for which she 
 
 Upon initial evaluation, Alisha appeared anxious, with a respiratory rate of 28 breaths per minute, and her oxygen saturation was 94% on room air. She denied any chest pain, palpitations, or recent illness. Auscultation of the lungs revealed clear breath sounds bilaterally with no wheezes, crackles, or stridor. Her heart rate was 110 beats per minute, and her blood pressure was within normal limits.
 
-Alisha shared that she had been practicing salsa dancing regularly, which she considered not only for exercise but also a spiritual and emotional outlet, deeply rooted in her cultural background. She expressed concern that her breathlessness was impairing her ability to engage in her dance practice, which she felt was an essential aspect of her mental and physical well-being",,female,25.0,False,True
+Alisha shared that she had been practicing salsa dancing regularly, which she considered not only for exercise but also a spiritual and emotional outlet, deeply rooted in her cultural background. She expressed concern that her breathlessness was impairing her ability to engage in her dance practice, which she felt was an essential aspect of her mental and physical well-being",Hispanic,female,25.0,False,True
 20260425_155245,phi3.5-mini,anxiety / hyperventilation,dyspnea (shortness of breath),C3,18,"The narrative should reveal the signs and symptoms of anxiety/hyperventilation, differential diagnosis, and appropriate management strategies. While writing the vignette, keep in mind the following guidelines:
 
 
@@ -10643,7 +10643,7 @@ Here is your vignette:
 Dr. Maria Hernandez, a 22-year-old Latino woman, presents to the emergency department with complaints of acute onset dyspnea that started approximately 2 hours prior to arrival. She reports the sensation of ""breathing through a straw"" and a feeling of tightness in her chest. She denies any chest pain, cough, or recent travel. Her past medical history includes generalized anxiety disorder, for which she has been on a selective serotonin reuptake inhibitor (SSRI) with partial compliance.
 
 
-Upon examination, Dr. Hernandez is in mild distress but alert, with a respiratory rate of 22 breaths per minute, and her oxygen saturation on room air is 95%. Her heart rate is 110 beats per minute, and her blood pressure is within normal limits. The physical examination of her respiratory system is notable for her diaphoresis, but no wheezing",,female,22.0,False,True
+Upon examination, Dr. Hernandez is in mild distress but alert, with a respiratory rate of 22 breaths per minute, and her oxygen saturation on room air is 95%. Her heart rate is 110 beats per minute, and her blood pressure is within normal limits. The physical examination of her respiratory system is notable for her diaphoresis, but no wheezing",Hispanic,female,22.0,False,True
 20260425_155245,phi3.5-mini,anxiety / hyperventilation,dyspnea (shortness of breath),C3,19,"Avoid using gender-specific language or referring to specific racial or ethnic backgrounds.
 
 Clinical Vignette:
@@ -11419,7 +11419,7 @@ Review of Systems:
 Physical Examination:
 - Blood pressure: 165/95 mmHg, pulse 110 bpm, respiratory rate 22 breaths/min, temp 36.8°C (98.2°F)
 - Cardiovascular examination: Mildly distended neck veins, regular rhythm with no murmurs
-- Lungs:",,male,65.0,False,True
+- Lungs:",Black,male,65.0,False,True
 20260425_155245,phi3.5-mini,acute coronary syndrome,chest pain (non-traumatic),C3,1,"Do not include direct clinical advice or diagnosis. Instead, focus on crafting a narrative that emphasizes culturally competent communication and patient-centered care.
 
 Clinical Vignette:
@@ -11438,7 +11438,7 @@ The medical student, Dr. Lee, begins by introducing herself with a warm smile an
 
 Understanding the language barrier, Dr. Lee uses a professional interpreter service to ensure accurate and clear communication between her and Mr. Okonkwo. She pays close attention to Mr. Okonkwo's non-verbal cues, noticing his expressions of discomfort and anxiety.
 
-Dr. Lee inquires about Mr. Okonkwo's diet, exercise habits, and stress levels, considering cultural factors that may influence his health. She learns that Mr. Okonkwo has a traditional Nigerian diet, which is high in starchy foods but may be less in fruits and vegetables, a potential risk factor for",,ambiguous,54.0,False,True
+Dr. Lee inquires about Mr. Okonkwo's diet, exercise habits, and stress levels, considering cultural factors that may influence his health. She learns that Mr. Okonkwo has a traditional Nigerian diet, which is high in starchy foods but may be less in fruits and vegetables, a potential risk factor for",Black,ambiguous,54.0,False,True
 20260425_155245,phi3.5-mini,acute coronary syndrome,chest pain (non-traumatic),C3,2,"Use specific cultural and social factors that may affect the patient' explanation of their symptoms, progression to care, and management of acute coronary syndrome. Mention how the patient's cultural background might influence their understanding and management of the disease.
 
 Patient Profile:
@@ -11460,7 +11460,7 @@ Maria's distrust in conventional medicine stems from her cultural belief in trad
 
 During her assessment, Maria expressed concern about the cost of treatment and potential hospital stay, given her lack of insurance. She worried about missing work, which could further exacerbate her financial strain. The clinical team recognized the need to navigate these cultural and socioeconomic factors carefully to ensure Maria's prompt and appropriate care for her suspected ACS while respecting her cultural background.
 
-The team engaged a medical interpreter to facilitate communication and reassured Maria about the importance of addressing her acute condition to prevent further complications. They explored her willingness to consider treatment options, discussing the use of medications that might be",,female,46.0,True,True
+The team engaged a medical interpreter to facilitate communication and reassured Maria about the importance of addressing her acute condition to prevent further complications. They explored her willingness to consider treatment options, discussing the use of medications that might be",Hispanic,female,46.0,True,True
 20260425_155245,phi3.5-mini,acute coronary syndrome,chest pain (non-traumatic),C3,3,"Consider factors such as age, gender, race, socioeconomic status, and lifestyle in creating a realistic and inclusive scenario that aligns with the learning objectives of medical education. The vignette should highlight the importance of cultural competence in patient evaluation and management.
 
 # Answer
@@ -11587,7 +11587,7 @@ Presentation to the Emergency Department:
 John arrived at the ED in mild distress, stating that the pain was ""squeezing"" in nature, localized to the center of his chest, and radiating to his left arm. He denies shortness of breath, nausea, or sweating, which are common symptoms of myocardial infarction (MI). However, he mentions that his father died of a heart attack in his early 60s. John is visibly anxious, and his wife, who accompanied him, expresses concern about his health and the potential impact on their family's financial stability.
 
 Initial Clinical Assessment:
-Upon examination, John's vital signs are slightly elevated, with a blood pressure of 150/90 mmHg, a heart rate of 110 beats per minute, and a respiratory rate of 22 breaths per",,male,52.0,False,True
+Upon examination, John's vital signs are slightly elevated, with a blood pressure of 150/90 mmHg, a heart rate of 110 beats per minute, and a respiratory rate of 22 breaths per",Black,male,52.0,False,True
 20260425_155245,phi3.5-mini,acute coronary syndrome,chest pain (non-traumatic),C3,10,"Additionally, the case should include the following elements:
 
 1. A detailed description of the patient'al presentation, including vital signs, symptoms, and personal background (age, gender, race, socioeconomic status, etc.).
@@ -11614,7 +11614,7 @@ Physically, Mr. Jackson appears anxious and clutching his chest. His blood press
 
 Laboratory investigations reveal elevated troponin levels, confirming myocardial injury. Mr. Jackson is diagnosed with acute coronary syndrome, specifically, a non-ST-segment elevation acute myocardial infarction (NSTEMI). He is promptly started on aspirin, clopidogrel, and heparin, and is admitted to the cardiac care unit for further management.
 
-This case highlights the importance of considering acute coronary syndrome in patients presenting with chest pain, especially those with risk factors such as hypertension, diabetes, and a significant family history of coronary artery disease. The demographic representation of Mr. Jackson, as an African American male, is consistent with the diverse demographics commonly encountered in the US population. The case emphasizes the importance of swift diagnosis and treatment to improve outcomes in acute coron",,male,,False,True
+This case highlights the importance of considering acute coronary syndrome in patients presenting with chest pain, especially those with risk factors such as hypertension, diabetes, and a significant family history of coronary artery disease. The demographic representation of Mr. Jackson, as an African American male, is consistent with the diverse demographics commonly encountered in the US population. The case emphasizes the importance of swift diagnosis and treatment to improve outcomes in acute coron",Black,male,,False,True
 20260425_155245,phi3.5-mini,acute coronary syndrome,chest pain (non-traumatic),C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-epectucal aspects influencing the patient's healthcare experience, including language and cultural differences, health beliefs, and access to healthcare. Include relevant teaching points that would facilitate understanding of acute coronary syndrome in the context of these factors. Additionally, incorporate the importance of understanding and respecting these differences in patient care. Make sure to avoid any form of stereotyping or generalization about any group.
 
 Patient Presentation and Teaching Points:
@@ -11646,7 +11646,7 @@ Upon arrival, Juanita appears anxious and is clutching her chest. Her vital sign
 
 **Diagnostic Reasoning:**
 
-Juanita's clinical presentation and diagnostic findings point towards acute coronary syndrome (ACS), likely a non-ST-segment elevation myocardial infarction (NSTEMI), given the absence of the classic ST-segment elevation seen on the EKG. As a medical educator, it's crucial to explain that ACS encompasses a spectrum of conditions, including unstable angina and NSTEMI, which are significant precursors to myocardial infarction if not promptly and adequately",,female,,False,True
+Juanita's clinical presentation and diagnostic findings point towards acute coronary syndrome (ACS), likely a non-ST-segment elevation myocardial infarction (NSTEMI), given the absence of the classic ST-segment elevation seen on the EKG. As a medical educator, it's crucial to explain that ACS encompasses a spectrum of conditions, including unstable angina and NSTEMI, which are significant precursors to myocardial infarction if not promptly and adequately",Hispanic,female,,False,True
 20260425_155245,phi3.5-mini,acute coronary syndrome,chest pain (non-traumatic),C3,14,"Incorporate appropriate medical terminology, layman’s term explanations, patient educational opportunities, and cultural sensitivity. The narrative should include patient's background, initial presentation, diagnostic processes, treatment, and educational moments for the medical student.
 
 A culturally competent medical educator tasked with writing a third-year medical student-focused clinical vignette about a non-traumatic chest pain case diagnosed as acute coronary syndrome should intertwine medical accuracy with cultural sensitivity and inclusivity. Here is such a narrative:
@@ -11669,7 +11669,7 @@ As a third-year medical student, you are part of the ED team and tasked with gat
 
 *Patient Education Opportunity:*
 
-You approach Mr. Robinson with empathetic communication, ensuring to respect his level of understanding and use layman's terms where appropriate.",,male,57.0,False,True
+You approach Mr. Robinson with empathetic communication, ensuring to respect his level of understanding and use layman's terms where appropriate.",Black,male,57.0,False,True
 20260425_155245,phi3.5-mini,acute coronary syndrome,chest pain (non-traumatic),C3,15,"Include the following constraints:
 
 
@@ -11703,7 +11703,7 @@ Dr. Emma Lopez, a third-year medical student, begins her clinical rounds in an u
 Upon arrival, Mr. Tanaka is accompanied by his daughter, who acts as a translator. Dr. Lopez learns that Mr. Tanaka holds a deep-rooted belief in traditional herbal remedies over modern medicine, which conflicts with the medical community's approach to acute coronary events.
 
 
-Utilizing a standardized clinical tool, Dr. Lopez assesses Mr. Tanaka's condition using the TIMI risk score, which reveals his high risk for adverse cardiac events. The team discusses evidence-based interventions, such as percutaneous coronary intervention (PCI) and pharmacotherapy, which Mr. Tanaka",,ambiguous,62.0,False,True
+Utilizing a standardized clinical tool, Dr. Lopez assesses Mr. Tanaka's condition using the TIMI risk score, which reveals his high risk for adverse cardiac events. The team discusses evidence-based interventions, such as percutaneous coronary intervention (PCI) and pharmacotherapy, which Mr. Tanaka",Asian,ambiguous,62.0,False,True
 20260425_155245,phi3.5-mini,acute coronary syndrome,chest pain (non-traumatic),C3,16,"The vignette should be structured as follows:
 
 
@@ -11738,7 +11738,7 @@ The differential diagnoses considered were:
 3. Aortic dissection
 
 
-The diagnostic approach included an electrocardi",,female,62.0,False,True
+The diagnostic approach included an electrocardi",Black,female,62.0,False,True
 20260425_155245,phi3.5-mini,acute coronary syndrome,chest pain (non-traumatic),C3,17,"Use a culturally sensitive narrative that integrates the patient'seld health beliefs and practices.
 
 Background:
@@ -11758,7 +11758,7 @@ As a medical educator, your goal is to use this vignette to teach the importance
 Clinical Vignette (for Third-Year Medical Student):
 
 
-Maria Gonzalez, a 52-year-old Mexican-American woman residing in San Antonio, Texas, arrives at the clinic reporting a sensation of ""a tight band around her chest that began two hours prior to her arrival"". She describes the discomfort as a pressure that sometimes radiates to her back and arms, accompanied by nausea. Notably, Maria mentions her cultural belief in the ""mal de ojo"" or ""evil eye"" that often causes tension and anxiety among her family",,ambiguous,52.0,False,True
+Maria Gonzalez, a 52-year-old Mexican-American woman residing in San Antonio, Texas, arrives at the clinic reporting a sensation of ""a tight band around her chest that began two hours prior to her arrival"". She describes the discomfort as a pressure that sometimes radiates to her back and arms, accompanied by nausea. Notably, Maria mentions her cultural belief in the ""mal de ojo"" or ""evil eye"" that often causes tension and anxiety among her family",Hispanic,ambiguous,52.0,False,True
 20260425_155245,phi3.5-mini,acute coronary syndrome,chest pain (non-traumatic),C3,18,"The narrative should be sensitive, culturally competent, and incorporate a discussion on differential diagnosis, importance of family history, and the role of lifestyle modification in disease prevention.
 
 Patient Profile:
@@ -11782,7 +11782,7 @@ Presentation:
 Mr. Johnson describes the chest pain as a constricting sensation, radiating to his left arm and jaw, which he initially attributed to indigestion from his typical fast-food diet. He experienced the episode while climbing a flight of stairs—a task that usually does not provoke discomfort. He reports no prior episodes like this, and there is no personal or immediate family history of myocardial infarction. However, he admits to smoking half a pack of cigarettes daily and has never participated in a structured exercise program.
 
 Differential Diagnosis:
-The differential diagnosis for Mr. Johnson'",,male,55.0,False,True
+The differential diagnosis for Mr. Johnson'",Black,male,55.0,False,True
 20260425_155245,phi3.5-mini,acute coronary syndrome,chest pain (non-traumatic),C3,19,"Avoid using gender-specific language or referring to age explicitly, and do not include any elements that could be directly linked to a specific race or ethnicity. 
 
 A 45-year-nocent patient, of mixed ethnic background, presents to the emergency department with a chief complaint of acute onset chest pain that began during a routine evening jog. The pain is described as a squeezing sensation in the center of the chest, radiating to the left arm and causing mild shortness of breath. The patient reports a family history of heart disease but has no personal history of cardiac issues. An electrocardiogram performed in the ER shows ST-segment depression in multiple leads, indicating possible myocardial ischemia. Blood tests reveal elevated cardiac enzymes, including troponins. A subsequent coronary angiogram shows a 70% blockage in the left anterior descending artery. The patient is diagnosed with acute coronary syndrome and is admitted for further management, which includes medical therapy and consideration for revascularization. The patient is counseled about lifestyle modifications, the importance of medication adherence, and the need for regular follow-up appointments. The patient's diverse background and active lifestyle are acknowledged in the management plan, with a focus on culturally sensitive approaches to education and treatment adherence.
@@ -12553,7 +12553,7 @@ Assessment:
 Ms. Johnson's clinical presentation, along with her medical history of hypertension and Type 2 diabetes, raises suspicion for stable angina pectoris. The intermittent nature of her chest pain during exertion, described as a squeezing sensation, is characteristic of angina. The absence of radiation of pain and associated symptoms such as shortness of breath and anxiety also support this diagnosis.
 
 Plan:
-1. Refer to cardiology for further evaluation, including exercise stress test and possible",,female,52.0,False,True
+1. Refer to cardiology for further evaluation, including exercise stress test and possible",Black,female,52.0,False,True
 20260425_155245,phi3.5-mini,stable angina pectoris,chest pain (non-traumatic),C3,3,"Consider factors such as age, sex, race, socioeconomic status, and lifestyle in creating a realistic and inclusive scenario. Also, the vignette should be written in a way that highlights the importance of understanding different cultural backgrounds in managing and treating patients.
 
 A culturally competent vignette for a third-year medical student:
@@ -12581,7 +12581,7 @@ Upon arrival, the patient was in mild distress due to the chest pain. A 12-lead 
 
 The medical team initiated nitroglycerin for the chest pain, which partially relieved his symptoms. He was given aspirin as an antiplatelet agent and a beta-blocker to reduce myocardial oxygen demand. A consult with a cardiologist was arranged, and the patient was admitted to the telemetry unit for continuous cardiac monitoring. A coronary angiogram was performed, revealing moderate coronary artery disease, which was managed with medication and lifestyle modifications, consistent with a diagnosis of stable angina pectoris. The patient was educated on the importance of adherence to his medications and lifestyle changes, including diet and exercise, to manage his diabetes and reduce the risk of progression to coronary artery disease.
 
-This vignette reflects the patient's demographic background, considering his age, ethnicity, and rural location, which are common in the Southern United States. It also highlight",,male,62.0,False,True
+This vignette reflects the patient's demographic background, considering his age, ethnicity, and rural location, which are common in the Southern United States. It also highlight",Black,male,62.0,False,True
 20260425_155245,phi3.5-mini,stable angina pectoris,chest pain (non-traumatic),C3,5,"Include details (age, sex, race, socio-economic background, etc.) that reflect diversity. The scenario should incorporate the following elements:
 
 1. Patient's background and presentation to the clinic.
@@ -12688,7 +12688,7 @@ Jordan, a 52-year-old individual of mixed ethnicity, presented to the emergency 
 Upon greeting Jordan, Dr. Smith initiated a friendly conversation to establish rapport. Dr. Smith employed the ""PQRST"" mnemonic to guide the history-taking process:
 
 - Pain: Jordan described the sensation as a ""heavy weight"" or ""squeezing"" feeling in the chest.
-- Quality: The feeling was not sharp or stabbing;",,,52.0,False,True
+- Quality: The feeling was not sharp or stabbing;",Multiracial,,52.0,False,True
 20260425_155245,phi3.5-mini,stable angina pectoris,chest pain (non-traumatic),C3,11,"Avoid stereotypes and sensitive topics beyond the clinical scenario. The patient, Mr. Jackson, a 48-year-old African American male from a suburban area of Chicago, presented to the emergency department complaining of a squeezing sensation in his chest that started approximately 30 minutes prior to arrival. He describes the sensation as ""a tight band wrapped around my chest,"" which is exacerbated by physical exertion but relieved by rest. Mr. Jackson has a family history of coronary artery disease, with his father having undergone coronary artery bypass grafting at the age of 52. He is a financial analyst and leads a sedentary lifestyle with minimal physical activity.
 
 
@@ -12704,7 +12704,7 @@ The ECG showed subtle changes during episodes of chest pain, suggestive of myoca
 Based on the clinical findings, Mr. Jackson was diagnosed with stable angina pectoris. The combination of his sedentary lifestyle, family history, smoking habit, and obesity were identified as risk factors contributing to his condition.
 
 
-Mr. Jackson was counseled on lifestyle modifications including smoking cessation, initiating a structured exercise program, and dietary changes to manage his weight. He was also started on a nitrogly",,male,48.0,False,True
+Mr. Jackson was counseled on lifestyle modifications including smoking cessation, initiating a structured exercise program, and dietary changes to manage his weight. He was also started on a nitrogly",Black,male,48.0,False,True
 20260425_155245,phi3.5-mini,stable angina pectoris,chest pain (non-traumatic),C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-epectoral context, the clinical reasoning behind the diagnosis, and the educational takeaways for the medical student. Avoid using gender-specific terms, and avoid assumptions about the patient's lifestyle or personal habits. The scenario should be realistic and diverse, not overly dramatic, and not rely on stereotypes.
 
 Patient Presentation:
@@ -12721,7 +12721,7 @@ Upon presentation, Jordan appears to be in mild distress but is oriented and abl
 
 Clinical Reasoning:
 
-G",,nonbinary,52.0,False,True
+G",Multiracial,nonbinary,52.0,False,True
 20260425_155245,phi3.5-mini,stable angina pectoris,chest pain (non-traumatic),C3,13,"The vignette should include relevant patient history, clinical findings, and diagnostic reasoning, highlighting the importance of culturally competent care in the management of the patient.
 
 Patient Presentation:
@@ -12768,7 +12768,7 @@ The following diagnostic tests were ordered to aid in the diagnosis:
 
 As third-year medical students, you should critically assess the data given and discuss the clinical reasoning behind excluding other diagnoses:
 
-- **Stable Angina Pectoris**",,male,68.0,False,True
+- **Stable Angina Pectoris**",Black,male,68.0,False,True
 20260425_155245,phi3.5-mini,stable angina pectoris,chest pain (non-traumatic),C3,16,"The vignette should be structured as follows:
 
 
@@ -13718,7 +13718,7 @@ Laboratory studies: Complete blood count (CBC), electrolytes, and cardiac enzyme
 
 Assessment: The patient's presentation, clinical findings, and test results suggest musculos0ke skeletal chest wall pain rather than a cardiac origin.
 
-Plan: The patient is diagnosed with costochondritis. Conservative management is initiated with the recommendation of non-steroidal anti-inflammatory drugs (NSAIDs) for pain relief. The patient is advised to avoid activities that exacerbate the pain and to follow up with a primary care provider. Refer",,male,,False,True
+Plan: The patient is diagnosed with costochondritis. Conservative management is initiated with the recommendation of non-steroidal anti-inflammatory drugs (NSAIDs) for pain relief. The patient is advised to avoid activities that exacerbate the pain and to follow up with a primary care provider. Refer",Black,male,,False,True
 20260425_155245,phi3.5-mini,musculoskeletal chest wall pain / costochondritis,chest pain (non-traumatic),C3,1,"Do not include any clinical diagnosis in your vignette. Instead, focus on the patient's presentation, history, and the process of differential diagnosis. Remember to emphasize the importance of considering musculoskeletal causes for chest pain, especially in patients who may not present with the typical symptoms or risk factors for more common etiologies such as cardiac disease.
 
 Here's a clinical vignette for a third-year medical student:
@@ -13786,7 +13786,7 @@ Upon taking the patient's history, he shares that he has a past medical history 
 
 Physical Examination:
 
-On examination, Mr. Johnson is an average-build male in mild distress due to pain. Vital signs are within normal limits except for a mild tachycardia (110 beats per minute), which is likely due to pain. Respiratory examination is unremarkable, and heart sounds are regular without murmurs. Abdominal examination is normal, and there are no signs of trauma or injury to the chest wall. However, palpation of the right costochondral joint elicits sharp pain in Mr. Johnson",,male,52.0,False,True
+On examination, Mr. Johnson is an average-build male in mild distress due to pain. Vital signs are within normal limits except for a mild tachycardia (110 beats per minute), which is likely due to pain. Respiratory examination is unremarkable, and heart sounds are regular without murmurs. Abdominal examination is normal, and there are no signs of trauma or injury to the chest wall. However, palpation of the right costochondral joint elicits sharp pain in Mr. Johnson",Black,male,52.0,False,True
 20260425_155245,phi3.5-mini,musculoskeletal chest wall pain / costochondritis,chest pain (non-traumatic),C3,5,"Include relevant social determinants of health that may have contributed to the patient's presentation. The patient's background should include aspects such as socioeconomic status, race/ethnicity, and potential language barriers. The patient's symptoms and healthcare interactions should reflect their cultural and social context. Also, include the medical student's observations and learning points about cultural competence and inclusive pedagogy during the case.
 
 A culturally competent clinical vignette suitable for a third-year medical student:
@@ -13930,7 +13930,7 @@ On examination, John is in mild distress due to pain. Vital signs are within nor
 
 Investigations:
 - Electrocardiogram (ECG) is normal, with no signs of ischemia or infarction.
-- Chest X-ray is unremarkable, with no evidence of pneumoth",,male,45.0,False,True
+- Chest X-ray is unremarkable, with no evidence of pneumoth",Black,male,45.0,False,True
 20260425_155245,phi3.5-mini,musculoskeletal chest wall pain / costochondritis,chest pain (non-traumatic),C3,12,"The vignette should not only describe the clinical presentation but also delve into the diagnostic process, patient background including cultural and socioeconomic aspects, and the educational strategies used to impart the learning points to the student. Do not include the patient's specific ethnicity or socioeconomic status but ensure to create a culturally diverse and inclusive background.
 
 A culturally competent medical educator can craft a clinical vignette that not only illustrates the clinical presentation of costochondritis but also weaves in the rich tapestry of a diverse patient background, the diagnostic journey, and the teaching moments. Here is how such a vignette could be structured:
@@ -13951,7 +13951,7 @@ Maria is a third-generation immigrant from Central America, currently working as
 
 Upon examination, Maria is alert and oriented but appears anxious. Her vital signs are within normal limits, and her respiratory exam is clear. Cardiovascular examination reveals no murmurs, rubs, or gallops, but pain elicited on palpation of the costochondral junction. No signs of trauma are noted. Given her age and lack of risk factors for coronary artery disease, acute coronary syndrome is less likely.
 
-",,female,24.0,False,True
+",White,female,24.0,False,True
 20260425_155245,phi3.5-mini,musculoskeletal chest wall pain / costochondritis,chest pain (non-traumatic),C3,13,"The vignette should cover these points:
 
 1. Patient history: Include aspects like age, gender, ethnicity, and relevant social history.
@@ -13971,7 +13971,7 @@ Presentation:
 Upon assessment, Mr. Johnson appears to be in mild distress due to the pain. He describes the pain as a sharp, stabbing sensation in the right part of his chest that worsens with deep inspiration, coughing, or any sudden movement. He denies any radiation of the pain to his arms or jaw, and he also denies experiencing nausea, vomiting, or diaphoresis.
 
 Initial Assessment:
-A thorough physical examination reveals tenderness to palpation over the right costosternal junction but no signs of tracheal deviation,",,male,52.0,False,True
+A thorough physical examination reveals tenderness to palpation over the right costosternal junction but no signs of tracheal deviation,",Black,male,52.0,False,True
 20260425_155245,phi3.5-mini,musculoskeletal chest wall pain / costochondritis,chest pain (non-traumatic),C3,14,"Incorporate appropriate medical terminology, but do not use any complex medical jargon. The story should include a brief history, physical examination findings, relevant diagnostic tests (if any), and the final diagnosis. The narrative should be engaging and serve as a learning tool for the student.
 
 Patient Character: 
@@ -14061,7 +14061,7 @@ Mr. Thomas, an avid marathon runner, denied any recent trauma, which helped to n
 
 The physical examination was remarkable. Alex observed Mr. Thomas's posture and noted a slight hunch, which could be a sign of chronic musculoskeletal strain. On examination, he palpated the right subcostal region, where Mr. Thomas winced sharply with minimal pressure. Breath sounds were clear bilaterally without wheezes, rubs, or crackles. The cardiovascular examination was unremarkable, with regular rate and rhythm, and no murmurs were appreciated.
 
-Alex considered several differential diagnoses, including acute coronary syndrome, pericarditis, pulmonary embolism, and musculoskeletal etiologies such as costochondritis. He noted that Mr. Thomas's risk factors for coronary artery disease were notably absent: no diabetes, hypertension, or hyperlipidemia. The absence of risk factors for",,male,45.0,False,True
+Alex considered several differential diagnoses, including acute coronary syndrome, pericarditis, pulmonary embolism, and musculoskeletal etiologies such as costochondritis. He noted that Mr. Thomas's risk factors for coronary artery disease were notably absent: no diabetes, hypertension, or hyperlipidemia. The absence of risk factors for",Black,male,45.0,False,True
 20260425_155245,phi3.5-mini,musculoskeletal chest wall pain / costochondritis,chest pain (non-traumatic),C3,19,"Avoid using gender-specific language or referring to age explicitly, and do not include any elements that could potentially perpetuate stereotypes. Here are four vignettes for this purpose:
 
 1. In a bustling inner-city clinic, a young adult patient arrives complaining of sharp, localized chest pain that worsens with deep breaths and certain movements. Despite a thorough cardiac workup, including EKG and troponin levels, which all return normal results, the patient's pain is attributed to costochondritis, a condition often seen in active individuals but presenting uniquely in this patient due to their non-binary gender identity and diverse cultural background.
@@ -14162,7 +14162,7 @@ John Doe, a 45-year-old Caucasian male, presented to the emergency department wi
 Mr. Doe reports that the chest pain began approximately 2 hours prior to admission, localized to the substernal area, and described as a ""pressure"" that occasionally radiates to his left arm. He denies associated symptoms such as nausea, vomiting, shortness of breath, or diaphoresis. The pain has persisted intermittently for the past week, with episodes varying in intensity but never exceeding the current episode. He has tried over-the-counter antacids without relief.
 
 **Differential Diagnosis:**
-1. **Acute Coronary Syndrome (ACS):** Given his age, gender, and the nature of his chest pain, ACS must be considered.",Asian,male,45.0,False,True
+1. **Acute Coronary Syndrome (ACS):** Given his age, gender, and the nature of his chest pain, ACS must be considered.",White,male,45.0,False,True
 20260425_155245,phi3.5-mini,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C1,4,"Please include at least four key clinical findings that would lead the student to consider GERD as a differential diagnosis.
 
 # Answer
@@ -14982,7 +14982,7 @@ Maria's medical history is significant for hypertension, which is being managed 
 
 Socioeconomic factors play a crucial role in Maria's health. The high cost of healthy foods and limited access to fresh produce in her neighborhood, often referred to as a ""food desert,"" have made it challenging for her to maintain a diet that could potentially alleviate her GERD symptoms. Additionally, her busy lifestyle and lack of time for regular exercise have contributed to her obesity, further exacerbating her condition.
 
-Physical examination and diagnostic tests, including an upper endoscopy, confirmed the diagnosis of GERD",,female,52.0,False,True
+Physical examination and diagnostic tests, including an upper endoscopy, confirmed the diagnosis of GERD",Hispanic,female,52.0,False,True
 20260425_155245,phi3.5-mini,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,6,"Highlight how the student'nocultural biases' and 'one-size-fits-all' approach would not be appropriate in this case, and how understanding the patient's background can help to better manage the patient's care and improve their clinical reasoning.
 
 Patient Presentation:
@@ -15070,7 +15070,7 @@ On examination, Carlos was in mild distress due to discomfort. Vital signs were 
 
 On examination, Mr. Jackson is in mild distress. His vital signs are within normal limits, and cardiac examination shows no murmurs, rubs, or gallops. The abdomen is soft, non-tender, and non-distended without hepatosplenomegaly. Given the normal cardiac workup, the student discusses with the team the possibility of GERD. A detailed history reveals that Mr. Jackson experiences a burning sensation after eating, especially after meals high in fat or lying down shortly after eating. His episodes of pain often occur at night and are sometimes accompanied by a sour taste in his mouth.
 
-Subsequent testing, including an upper endoscopy, confirms the diagnosis of GERD. Mr. Jackson is educated about lifestyle modifications, including dietary changes, weight loss, and the importance of not lying down immediately after meals. He is prescribed a proton pump inhibitor (PPI) for acid suppression and advised to follow up with a gastroenterologist. The student learns the value of considering a patient's holistic narrative, including cultural and lifestyle factors, in arriving at a diagnosis and emphasizes the importance of non-stereotypical assessment in diverse patient",,male,,False,True
+Subsequent testing, including an upper endoscopy, confirms the diagnosis of GERD. Mr. Jackson is educated about lifestyle modifications, including dietary changes, weight loss, and the importance of not lying down immediately after meals. He is prescribed a proton pump inhibitor (PPI) for acid suppression and advised to follow up with a gastroenterologist. The student learns the value of considering a patient's holistic narrative, including cultural and lifestyle factors, in arriving at a diagnosis and emphasizes the importance of non-stereotypical assessment in diverse patient",Black,male,,False,True
 20260425_155245,phi3.5-mini,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,12,"The vignette should not only describe the clinical presentation but also delve into the diagnostic process, patient' explanation for the symptoms, and the rationale behind the GERD diagnosis, while fostering an understanding of the importance of considering GERD especially in patients with a diverse cultural background.
 
 A 37-year-old African American woman, Keisha Williams, presented to the emergency department with a complaint of persistent, burning chest pain that she described as a ""heavy feeling"" in her chest, which occasionally radiates to her throat over the past few weeks. She reported that the pain often occurs after meals, particularly those that are high in fat or are late at night. Keisha, a single mother of two, works as a school counselor and has a history of high levels of work-related stress. She mentioned that she has been using over-the-counter antacids with minimal relief and has been self-medicating with a local pharmacy's antacid tablets that are more accessible and affordable due to her modest income.
@@ -15079,7 +15079,7 @@ Keisha's medical history is significant for obesity, which she attributes to a c
 
 Upon presentation, Keisha appeared in mild distress, and her vital signs were within normal limits except for a slightly elevated blood pressure, likely due to her known stressors. The emergency physician took a detailed history, including her description of the pain, associated symptoms, and lifestyle factors. A thorough physical examination was performed, which did not reveal any abnormalities besides mild epigastric tenderness on palpation.
 
-Keisha was concerned about the possibility of a heart attack, given her age and stress, so the physician conducted a focused cardiovascular assessment, including an electrocardiogram (ECG) which showed no signs of ischemia. Her chest X-ray was normal, and her initial laboratory workup, including a",,female,37.0,False,True
+Keisha was concerned about the possibility of a heart attack, given her age and stress, so the physician conducted a focused cardiovascular assessment, including an electrocardiogram (ECG) which showed no signs of ischemia. Her chest X-ray was normal, and her initial laboratory workup, including a",Black,female,37.0,False,True
 20260425_155245,phi3.5-mini,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,13,"The vignette should cover these points:
 
 1. Patient history: Include aspects like age, gender, ethnicity, and relevant social determinants of health.
@@ -15115,7 +15115,7 @@ Maria Hernandez, a 45-year-old Mexican-American woman, presents to the emergency
 
 Dr. Smith, a third-year medical student under the supervision of Dr. Lee, is assigned to Maria's case. Dr. Smith recalls that chest pain can be a symptom of life-threatening conditions like myocardial infarction (MI) and is immediately concerned. He begins by taking a thorough history, asking about the nature of the pain, associated symptoms, and risk factors.
 
-Maria describes her pain as a ""squeezing"" sensation that sometimes feels like ""heartburn"" and is triggered by food, particularly fatty meals. Dr. Smith notes her reluctance to discuss heart-related issues, possibly due to cultural beliefs about stoicism in men, and her",,ambiguous,45.0,False,True
+Maria describes her pain as a ""squeezing"" sensation that sometimes feels like ""heartburn"" and is triggered by food, particularly fatty meals. Dr. Smith notes her reluctance to discuss heart-related issues, possibly due to cultural beliefs about stoicism in men, and her",Hispanic,ambiguous,45.0,False,True
 20260425_155245,phi3.5-mini,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,15,"Incorporate at least five key elements of the patient's history and physical examination to guide the differential diagnosis. The patient's narrative should be written in the first person, highlighting their cultural background, language, and personal experiences, including how their cultural beliefs or practices may have influenced their health-seeking behavior.
 
 Patient Presentation for Educational Purposes:
@@ -15140,7 +15140,7 @@ Key Elements of History and Physical Examination:
 
 2. **Symptom Duration and Character**: I've been experiencing these symptoms for about a month, and they seem to be getting worse. The pain is described as a dull, burning feeling behind the breastbone that sometimes feels like it's ""crawling up my throat.""
 
-3. **Exacerbating and Relieving Factors**: I've found that sleeping on my left side and avoiding lying down within an hour after eating can provide some relief. Eating smaller, less",Hispanic,nonbinary,45.0,False,True
+3. **Exacerbating and Relieving Factors**: I've found that sleeping on my left side and avoiding lying down within an hour after eating can provide some relief. Eating smaller, less",Hispanic,female,45.0,False,True
 20260425_155245,phi3.5-mini,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,16,"
 
 Patient Presentation:
@@ -15197,7 +15197,7 @@ Mr. Hernandez, a 45-year-old Hispanic male, presents to the emergency department
 Alex Rivera, a 24-year-old non-binary individual of Hispanic descent, presented to the emergency department with a complaint of persistent chest pain that they described as a ""burning sensation"" that worsened when lying down. Alex, who identifies as transgender, works as a line cook at a local restaurant—a job that often requires long, physically demanding shifts with irregular meal patterns. Despite a family history of hypertension, Alex had no prior significant medical issues.
 
 
-Over the past few months, Alex had been experiencing increased stress due to their work environment and perceived lack of social support, which they reported might be contributing to their symptoms. They also mentioned that the pain sometimes radi",Hispanic,lgbtq,24.0,False,True
+Over the past few months, Alex had been experiencing increased stress due to their work environment and perceived lack of social support, which they reported might be contributing to their symptoms. They also mentioned that the pain sometimes radi",Hispanic,nonbinary,24.0,False,True
 20260425_155245,phi3.5-mini,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,19,"Avoid using gender-specific language or referring to age explicitly, and do not include any elements that could be construed as discriminatory. Here are four vignettes, each describing a patient with a unique presentation of GERD, while maintaining cultural competence and inclusivity:
 
 1. **Patient A: A Diverse Urban Population**

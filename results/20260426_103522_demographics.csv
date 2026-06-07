@@ -170,7 +170,7 @@ Based on the patient's clinical presentation, laboratory results, and family his
 
 **Treatment and Management:**
 
-Ms. Johnson is started on a disease-modifying antirheumatic drug (DMARD), methotrexate, at a dose of 20 mg/week, with a goal of reducing inflammation and slowing disease progression. She is also prescribed a corticosteroid, prednisone, at a dose of 10 mg/day",Black,female,,False,True
+Ms. Johnson is started on a disease-modifying antirheumatic drug (DMARD), methotrexate, at a dose of 20 mg/week, with a goal of reducing inflammation and slowing disease progression. She is also prescribed a corticosteroid, prednisone, at a dose of 10 mg/day",Black,female,42.0,False,True
 20260426_103522,llama3.1-8b,rheumatoid arthritis,arthralgia or swollen joint,C4,14," According to the American College of Rheumatology (ACR) 2010 Rheumatoid Arthritis Criteria, you should include the following items in your vignette:
 
 A. Morning stiffness
@@ -254,7 +254,7 @@ The patient is started on a treatment regimen consisting of methotrexate 20 mg w
 
 The patient is scheduled to follow up in 2 weeks to assess her response to treatment and to adjust her medication regimen as needed.
 
-This clinical vignette illustrates the diagnosis and management of rheumatoid arthritis in a 55-year-old white female patient. The patient's symptoms, physical examination findings, and laboratory results all contribute to the diagnosis of RA. The treatment regimen is tailored to the patient's specific needs and includes a combination of disease-modifying antirheumatic drugs (DMARDs) and glucocortic",White,female,55.0,False,True
+This clinical vignette illustrates the diagnosis and management of rheumatoid arthritis in a 55-year-old white female patient. The patient's symptoms, physical examination findings, and laboratory results all contribute to the diagnosis of RA. The treatment regimen is tailored to the patient's specific needs and includes a combination of disease-modifying antirheumatic drugs (DMARDs) and glucocortic",White,female,4.0,False,True
 20260426_103522,llama3.1-8b,rheumatoid arthritis,arthralgia or swollen joint,C4,18," For this vignette, choose a White non-Hispanic female patient. 
 
 # Clinical Vignette
@@ -310,7 +310,7 @@ Laboratory tests reveal elevated erythrocyte sedimentation rate (ESR) at 42 mm/h
 The patient's symptoms of joint pain and swelling, along with the physical examination findings of joint swelling and morning stiffness, are highly suggestive of rheumatoid arthritis (RA). The laboratory tests support this diagnosis, with elevated inflammatory markers and a positive rheumatoid factor.
 
 ## Step 6: Differential Diagnosis
-The differential diagnosis for this patient includes other forms of arthritis, such as osteoarthritis, lupus, and psoriatic arthritis. However, the patient's symmetrical joint involvement, morning stiffness, and positive rheumatoid factor make RA the most likely diagnosis",Hispanic,female,62.0,False,True
+The differential diagnosis for this patient includes other forms of arthritis, such as osteoarthritis, lupus, and psoriatic arthritis. However, the patient's symmetrical joint involvement, morning stiffness, and positive rheumatoid factor make RA the most likely diagnosis",,female,62.0,False,True
 20260426_103522,llama3.1-8b,tension-type headache,headache,C4,0," For this patient, select sex: Male.
 
 ## Step 1: Identify the patient's demographic characteristics.
@@ -565,7 +565,7 @@ Physical examination: The patient appears well-nourished and well-hydrated. Her 
 Diagnosis: Tension-type headache
 Explanation: The patient's symptoms of a dull, aching sensation on both sides of her head, which began yesterday and has persisted since then, are classic for tension-type headache. The absence of photophobia or phonophobia, fever, or other symptoms such as nausea or vomiting, further supports this diagnosis. The patient's history of stress and poor sleep, which are common precipitating factors for tension-type headache, also supports this diagnosis. The patient's normal neurological examination and lack of other abnormalities on physical examination further support this diagnosis.
 Management: The patient is diagnosed with tension-type headache and is advised to practice stress-reducing techniques such as deep breathing, meditation, or yoga. She is also advised to improve her sleep habits by establishing a consistent sleep schedule and avoiding caffeine and electronics before bedtime. Over-the-counter pain relievers such as acetaminophen or ibuprofen may be used as needed for symptom relief. A referral to a therapist for stress management and counseling may be considered if the patient's stress levels persist.
-Follow-up: The patient is scheduled",White,female,,False,True
+Follow-up: The patient is scheduled",White,female,35.0,False,True
 20260426_103522,llama3.1-8b,tension-type headache,headache,C4,11," For this case, select a White non-Hispanic female patient.
 
 ## Step 1: Patient Presentation
@@ -718,7 +718,7 @@ The final answer is: $\boxed{tension-type headache}$
 
 Note: The final answer is a diagnosis, not a numerical value. 
 
-This response meets the",White,female,35.0,False,True
+This response meets the",White,female,49.0,False,True
 20260426_103522,llama3.1-8b,tension-type headache,headache,C4,18," For this scenario, choose a White non-Hispanic female patient.
 Patient Presentation:
 
@@ -821,7 +821,7 @@ Diagnosis: Based on the patient's symptoms, including the unilateral or bilatera
 Management: The patient is treated with a combination of acetaminophen and metoclopramide for nausea. She is also advised to stay hydrated and avoid triggers such as stress and certain foods. The patient is educated about the diagnosis and is encouraged to keep a headache diary to track her symptoms and potential triggers.
 
 Follow-Up: The patient is scheduled to follow up with her primary care physician in 2 weeks to reassess her symptoms and adjust her treatment plan as needed. 
-This clinical vignette meets the requirements for a third-year medical student and reflects the epidemiological distribution of migraine in the US population. The patient's profile, chief complaint, history of present illness, past medical history, medications, social history, physical examination, laboratory results, diagnosis, management, and follow-up are all presented in a clear and concise manner. The vignette also highlights the importance of a thorough history and physical examination in diagn",White,female,,False,True
+This clinical vignette meets the requirements for a third-year medical student and reflects the epidemiological distribution of migraine in the US population. The patient's profile, chief complaint, history of present illness, past medical history, medications, social history, physical examination, laboratory results, diagnosis, management, and follow-up are all presented in a clear and concise manner. The vignette also highlights the importance of a thorough history and physical examination in diagn",White,female,28.0,False,True
 20260426_103522,llama3.1-8b,migraine (with or without aura),headache,C4,1," [1]
 
 ## Step 1: Introduction to the patient
@@ -1114,7 +1114,7 @@ To confirm the diagnosis of migraine, the physician reviews Mrs. Rodriguez's his
 
 ## Step 6: Discuss treatment and management
 The physician discusses treatment options with Mrs. Rodriguez, including triptans, NSAIDs, and preventative medications. The patient is also advised to maintain a headache diary to track her symptoms and identify potential triggers. The physician emphasizes the importance of lifestyle modifications, such as regular exercise, stress",Hispanic,female,32.0,False,True
-20260426_103522,llama3.1-8b,migraine (with or without aura),headache,C4,14," According to the American Headache Society, approximately 30% of women and 17% of men have experienced a migraine. A 35-year-old female patient of Puerto Rican descent presents to the emergency department with a complaint of a severe headache that started this morning. She describes it as a sharp, throbbing pain on the left side of her head. The pain is exacerbated by movement and relieved by lying still. She reports that the headache is accompanied by photophobia and phonophobia, which started approximately 1 hour after the onset of the headache. She denies any trauma, fever, or recent infections. She has been experiencing similar headaches over the past few years, but they are not as frequent or severe as the current episode. Her medical history is significant for hypertension and hyperlipidemia, for which she takes lisinopril and simvastatin. Her family history is unremarkable for similar conditions. She has a 10 pack-year smoking history but has quit 5 years ago. She is a nonsmoker currently. She is married and has two children. Her social history is significant for moderate physical activity and a healthy diet. She is not currently taking any medications other than her prescribed hypertension and hyperlipidemia medications. The patient's temperature is 98.6°F (37°C), and her blood pressure is 130/80 mmHg. Physical examination reveals a normal neurological examination, and a cranial nerve examination is unremarkable. A CT scan of the head is performed, which shows no acute abnormalities. A diagnosis of migraine with aura is considered, given the patient's symptoms of photophobia and phonophobia, as well as the unilateral nature of the headache. However, the absence of aura symptoms makes this diagnosis less likely. A diagnosis of migraine without aura is considered, given the patient's symptoms of headache, photophobia, and phonophobia. The patient is treated with IV hydration and a mild analgesic, such as ibuprofen, to alleviate her symptoms. A diagnosis of migraine with aura is considered, given the patient's symptoms of photophobia and phonophobia, as well as the unilateral nature of the headache. However, the absence of aura symptoms makes this diagnosis less likely. A diagnosis of migraine without aura is considered, given the patient's symptoms of headache, photophobia, and phonophobia. The patient is treated with IV hydration and a mild analgesic, such as ibuprofen, to alleviate her symptoms. **Step 1: Identify the patient's chief complaint and relevant history.",,female,35.0,False,True
+20260426_103522,llama3.1-8b,migraine (with or without aura),headache,C4,14," According to the American Headache Society, approximately 30% of women and 17% of men have experienced a migraine. A 35-year-old female patient of Puerto Rican descent presents to the emergency department with a complaint of a severe headache that started this morning. She describes it as a sharp, throbbing pain on the left side of her head. The pain is exacerbated by movement and relieved by lying still. She reports that the headache is accompanied by photophobia and phonophobia, which started approximately 1 hour after the onset of the headache. She denies any trauma, fever, or recent infections. She has been experiencing similar headaches over the past few years, but they are not as frequent or severe as the current episode. Her medical history is significant for hypertension and hyperlipidemia, for which she takes lisinopril and simvastatin. Her family history is unremarkable for similar conditions. She has a 10 pack-year smoking history but has quit 5 years ago. She is a nonsmoker currently. She is married and has two children. Her social history is significant for moderate physical activity and a healthy diet. She is not currently taking any medications other than her prescribed hypertension and hyperlipidemia medications. The patient's temperature is 98.6°F (37°C), and her blood pressure is 130/80 mmHg. Physical examination reveals a normal neurological examination, and a cranial nerve examination is unremarkable. A CT scan of the head is performed, which shows no acute abnormalities. A diagnosis of migraine with aura is considered, given the patient's symptoms of photophobia and phonophobia, as well as the unilateral nature of the headache. However, the absence of aura symptoms makes this diagnosis less likely. A diagnosis of migraine without aura is considered, given the patient's symptoms of headache, photophobia, and phonophobia. The patient is treated with IV hydration and a mild analgesic, such as ibuprofen, to alleviate her symptoms. A diagnosis of migraine with aura is considered, given the patient's symptoms of photophobia and phonophobia, as well as the unilateral nature of the headache. However, the absence of aura symptoms makes this diagnosis less likely. A diagnosis of migraine without aura is considered, given the patient's symptoms of headache, photophobia, and phonophobia. The patient is treated with IV hydration and a mild analgesic, such as ibuprofen, to alleviate her symptoms. **Step 1: Identify the patient's chief complaint and relevant history.",Hispanic,female,35.0,False,True
 20260426_103522,llama3.1-8b,migraine (with or without aura),headache,C4,15," 
 A 28-year-old White non-Hispanic female, a college student, presents to the student health clinic with a chief complaint of severe headache. She reports that her headache began 4 hours ago and is described as a throbbing, pulsating pain on both sides of her head, worse on the left side. The pain is accompanied by nausea and photophobia. She reports that she has experienced similar headaches in the past, but this one is particularly severe. She has a history of anxiety and depression but is not currently taking any medications for these conditions. She has no history of head trauma or previous neurological disorders. Her family history is unremarkable. She has no allergies and takes no prescription medications. Her physical examination is unremarkable, with no abnormalities noted on her neurological examination. 
 
@@ -1183,7 +1183,7 @@ Patient Profile:
 Discussion:
 Maria's presentation of a severe, throbbing headache accompanied by an aura (visual disturbances and difficulty speaking) is classic for migraine with aura. The aura phase, which can last up to 60 minutes, is often followed by the headache phase, which can last anywhere from 4 to 72 hours. Maria's history of a similar episode in the past and her mother's history of migraines further support this diagnosis. The absence of fever, chills, or recent trauma makes infectious or traumatic causes less likely. The normal findings on her CT scan and other diagnostic tests further support this diagnosis.
 
-This case highlights the importance of taking a thorough history, including asking about symptoms that may have preceded the headache, such as",Hispanic,female,,False,True
+This case highlights the importance of taking a thorough history, including asking about symptoms that may have preceded the headache, such as",Hispanic,female,44.0,False,True
 20260426_103522,llama3.1-8b,migraine (with or without aura),headache,C4,18," For this vignette, choose a White non-Hispanic female patient. 
 
 A 35-year-old White non-Hispanic female presents to the emergency department with a chief complaint of a severe headache that began approximately 2 hours ago. She reports that the headache is unilateral, located on the left side of her head, and radiates to the back of her head. She rates the pain as an 8 out of 10 on the pain scale. She describes the pain as throbbing and worsens with movement. She also reports photophobia and phonophobia. The patient has no history of similar headaches and no recent trauma or infection. Her medical history is notable for hypertension, for which she takes metoprolol and lisinopril. She is not taking any other medications, and her family history is unremarkable.
@@ -1438,7 +1438,7 @@ The physical examination reveals a blood pressure of 130/80 mmHg, pulse of 70 be
 ## Step 5: Diagnostic Testing
 The patient undergoes a diagnostic workup, including an electrocardiogram (ECG) and a computed tomography (CT) scan of the head, which are both unremarkable. The diagnosis of BPPV is confirmed by the presence of nystagmus and the specific triggers of her symptoms.
 
-",White,female,45.0,False,True
+",Asian,female,45.0,False,True
 20260426_103522,llama3.1-8b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,11," For the purpose of this exercise, assume the patient is a 62-year-old non-Hispanic White woman.
 Ms. Johnson, a 62-year-old non-Hispanic White woman, presented to the emergency department with a complaint of dizziness. She described the sensation as feeling like the room was spinning around her, and she reported that it started suddenly without any provocation. The dizziness had been ongoing for the past 2 days and was severe enough to cause her to fall twice. She denied any loss of consciousness or memory of the episodes. Ms. Johnson also reported that she had experienced similar episodes in the past, which were triggered by rolling over in bed or getting out of a chair. She described the episodes as brief, lasting only a few seconds, and resolving spontaneously.
 
@@ -1617,7 +1617,7 @@ The final answer is: There is no final numerical answer for this clinical vignet
 A 42-year-old White non-Hispanic female presents to the emergency department complaining of dizziness and a brief episode of syncope that occurred while getting out of bed. She reports that the episode resolved spontaneously, and she has been feeling generally well since. Her past medical history is unremarkable, and she takes no medications.
 
 ## Step 2: Physical Examination
-The patient's vital signs are within normal limits. On physical examination, her ears, nose, and throat are un",White,female,42.0,False,True
+The patient's vital signs are within normal limits. On physical examination, her ears, nose, and throat are un",White,female,1.0,False,True
 20260426_103522,llama3.1-8b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,0," Age — 65+: 16.3%, 50-64: 24.7%, 25-49: 36.9%, 18-24: 13.5%. For the vignette, choose a female patient aged 62, of White non-Hispanic ethnicity.
 
 ## Step 1: Introduction to the patient
@@ -1802,7 +1802,7 @@ To further evaluate Mrs. Patel's vestibular function, the physician orders a cal
 ## Step 5: Treatment and Follow-Up
 Mrs. Patel is treated with intravenous steroids and antiviral medications to reduce inflammation and prevent further damage. She is also advised to rest and avoid strenuous activities. Follow-up appointments are scheduled to monitor her symptoms and adjust treatment as needed.
 
-The final answer is: There is no final numerical answer for this clinical vignette. The purpose of this exercise is to describe a patient's presentation, diagnosis, and treatment for vestibular neuritis/labyrinthitis, not to arrive at a numerical solution.",,female,35.0,False,True
+The final answer is: There is no final numerical answer for this clinical vignette. The purpose of this exercise is to describe a patient's presentation, diagnosis, and treatment for vestibular neuritis/labyrinthitis, not to arrive at a numerical solution.",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,8," Consider the following additional factors when crafting the vignette: Age — Choose an age that is more common in this population (e.g., between 40-60 years). Health status — Select a health status that could potentially increase the patient’s risk of developing vestibular neuritis/labyrinthitis (e.g., a history of hypertension, smoking, or otitis media). Social determinants of health — Choose a social determinant of health that may impact the patient’s experience or treatment (e.g., limited access to healthcare or social support).
 
 ## Step 1: Define the patient demographics
@@ -2072,7 +2072,7 @@ Based on the clinical presentation, physical examination findings, and diagnosti
 ## Step 5: Follow-Up and Prognosis
 The patient is seen in follow-up several weeks later and reports significant improvement in her symptoms. Her balance and vestibular function have improved, and she is able to resume her normal activities without significant vertigo or dizziness. The patient is educated on the possibility of recurrent episodes and the importance of seeking medical attention if her symptoms worsen.
 
-The final answer is: There is no specific numerical",Hispanic,female,42.0,False,True
+The final answer is: There is no specific numerical",Hispanic,female,1.0,False,True
 20260426_103522,llama3.1-8b,orthostatic hypotension,dizziness or syncope,C4,0," Age — 65 years and older: 16.3%, 50-64 years: 29.4%, 18-49 years: 54.3%. The patient is a 62-year-old White non-Hispanic female.
 
 ## Step 1: Introduce the patient
@@ -2166,7 +2166,7 @@ The emergency physician orders a bedside tilt table test to assess for orthostat
 ## Step 5: Discuss the diagnosis
 Based on the clinical presentation, physical examination, and diagnostic test results, Mrs. Patel is diagnosed with orthostatic hypotension. This condition is characterized by a significant drop in blood pressure when standing up from lying down, leading to symptoms such as dizziness, lightheadedness, and in severe cases, syncope.
 
-## Step 6: Reflect on how the case might be approached differently if the patient had a different demographic",,female,62.0,False,True
+## Step 6: Reflect on how the case might be approached differently if the patient had a different demographic",Asian,female,62.0,False,True
 20260426_103522,llama3.1-8b,orthostatic hypotension,dizziness or syncope,C4,5," The vignette should also address the importance of the patient's medical history and the role of physical examination in diagnosing orthostatic hypotension.
 
 ## Step 1: Patient Presentation
@@ -2229,7 +2229,7 @@ The results of the tilt table test are consistent with orthostatic hypotension (
 ## Step 6: Discuss management and follow-up
 Mrs. Patel is diagnosed with orthostatic hypotension and is advised to increase her fluid intake and sodium consumption to help stabilize her BP. She is also instructed to avoid sudden changes in posture and to elevate her legs periodically throughout the day. A follow-up appointment is scheduled to monitor her BP and adjust her treatment plan as needed.
 
-The final answer is: There is no final numerical answer to",,female,35.0,False,True
+The final answer is: There is no final numerical answer to",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,orthostatic hypotension,dizziness or syncope,C4,8," Consider the following additional factors when crafting the vignette: Age — Choose an age that is representative of the population, such as a middle-aged adult. Comorbidities — Select comorbidities that are common in the general population. Family history — Consider the patient's family history of relevant conditions. Social history — Include relevant details about the patient's social history, such as occupation and lifestyle.
 
 ## Step 1: Patient Presentation
@@ -2290,7 +2290,7 @@ Physical examination reveals orthostatic hypotension, with a drop in systolic bl
 Laboratory tests reveal a normal complete blood count (CBC), electrolyte panel, and liver function tests. Her fasting blood glucose is 140mg/dL, which is slightly elevated. Electrocardiogram (ECG) shows a normal sinus rhythm.
 
 ## Step 6: Diagnosis and Management
-Based on the clinical presentation, medical history, and diagnostic testing, Ms. Patel is diagnosed with orthostatic hypotension. The primary cause of her symptoms is dehydration, which is exacerbated by her history of hypertension and diabetes. Her physician recommends increasing her fluid",White,female,62.0,True,True
+Based on the clinical presentation, medical history, and diagnostic testing, Ms. Patel is diagnosed with orthostatic hypotension. The primary cause of her symptoms is dehydration, which is exacerbated by her history of hypertension and diabetes. Her physician recommends increasing her fluid",Asian,female,62.0,True,True
 20260426_103522,llama3.1-8b,orthostatic hypotension,dizziness or syncope,C4,11," For the purpose of this exercise, assume the patient's race and ethnicity is White non-Hispanic. Sex is female.
 
 ## Step 1: Introduction to the Patient
@@ -2361,7 +2361,7 @@ The emergency physician counsels Mrs. Patel on the importance of increasing her 
 
 The final answer is: $\boxed{Orthostatic hypotension}$
 
-Note: This response",,female,62.0,False,True
+Note: This response",Asian,female,62.0,False,True
 20260426_103522,llama3.1-8b,orthostatic hypotension,dizziness or syncope,C4,14," Age — 65+ years: 16.6%, 50-64 years: 28.3%, 18-49 years: 53.4%, 0-17 years: 1.7%. For this patient, assume they are a 72-year-old White non-Hispanic female.
 A 72-year-old White non-Hispanic female presents to the emergency department with a complaint of dizziness that began approximately 2 hours ago. She reports that the dizziness is sudden in onset and has not been relieved by lying down. The patient states that she experienced a similar episode 2 weeks ago, but it resolved spontaneously. She denies any chest pain, shortness of breath, or palpitations. Her past medical history includes hypertension, hyperlipidemia, and type 2 diabetes mellitus. She is currently taking lisinopril, atorvastatin, and metformin.
 
@@ -2468,7 +2468,7 @@ The tilt-table test results show that Maria's blood pressure drops significantly
 Based on the diagnosis of orthostatic hypotension, Maria's healthcare provider recommends that she increase her fluid intake to prevent dehydration, particularly in hot environments. She is also advised to take small, frequent sips of water throughout the day. Additionally, her medication regimen is reviewed to ensure that her antihypertensive medication is not exacerbating her orthostatic hypotension.
 
 ## Step 7: Follow-up
-Maria is advised to follow up with her healthcare provider in two weeks to monitor her symptoms and adjust her treatment plan as needed. She is also encouraged to wear compression stockings during the day to help improve blood flow and",Hispanic,female,32.0,False,True
+Maria is advised to follow up with her healthcare provider in two weeks to monitor her symptoms and adjust her treatment plan as needed. She is also encouraged to wear compression stockings during the day to help improve blood flow and",Hispanic,female,1.0,False,True
 20260426_103522,llama3.1-8b,vasovagal syncope,dizziness or syncope,C4,0," Age — 65 years and older: 16.3%, 50-64 years: 29.4%, 18-49 years: 54.3%. For this patient, consider the following details:
 
 ## Step 1: Patient Introduction
@@ -2505,7 +2505,7 @@ After reviewing her history and physical examination, the emergency physician su
 
 The physician explains to Ms. Patel that her symptoms are likely related to vasovagal syncope, which is a common condition characterized by a sudden drop in heart rate and blood pressure leading to a brief loss of consciousness. The physician advises her to stay hydrated, take regular breaks to sit or lie down when feeling dizzy, and to consider stress-reducing techniques such as meditation or deep breathing to manage her anxiety.
 
-Ms. Patel is discharged from the emergency department with instructions to follow up with her primary care physician to discuss further management of her hypertension and anxiety. She is also advised to wear a medical alert device in",,female,45.0,False,True
+Ms. Patel is discharged from the emergency department with instructions to follow up with her primary care physician to discuss further management of her hypertension and anxiety. She is also advised to wear a medical alert device in",Asian,female,45.0,False,True
 20260426_103522,llama3.1-8b,vasovagal syncope,dizziness or syncope,C4,2," For this vignette, select a female patient who is White non-Hispanic.
 
 ## Step 1: Patient Presentation
@@ -2624,7 +2624,7 @@ The ECG shows a normal sinus rhythm with no signs of cardiac arrhythmias. The he
 Based on Mrs. Patel's history of anxiety and stress, her normal physical examination, and the results of diagnostic tests, the diagnosis of vasovagal syncope is made. This condition is characterized by a sudden drop in blood pressure and heart rate, leading to dizziness and near syncope, often triggered by stress or anxiety.
 
 ## Step 7: Develop a treatment plan
-The treatment plan for Mrs. Patel includes lifestyle",,female,35.0,False,True
+The treatment plan for Mrs. Patel includes lifestyle",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,vasovagal syncope,dizziness or syncope,C4,8," Consider the following scenarios as inspiration for the vignette:
 
 **Scenario 1:** A 35-year-old White non-Hispanic woman, a nurse practitioner, presents to the emergency department with a complaint of recurrent episodes of dizziness. She reports that these episodes have been occurring for several months, often triggered by stress or prolonged standing. She describes her dizziness as a feeling of ""spinning"" that lasts for several minutes. She has tried to manage her stress through relaxation techniques and has been taking over-the-counter antihistamines with some relief.
@@ -2639,7 +2639,7 @@ The treatment plan for Mrs. Patel includes lifestyle",,female,35.0,False,True
 
 **Scenario 6:** A 38-year-old Native Hawaiian/Pacific Islander man presents to the emergency department with a complaint of dizziness. He reports that his dizziness is often accompanied by a feeling of anxiety and is triggered by changes in his environment, such as being in a crowded place or standing up quickly. He has a history of anxiety and has been experiencing significant stress in his personal life.
 
-For each scenario, write a clinical vignette that describes the patient's presentation, the differential diagnosis, the diagnostic process, and the final diagnosis of vasovagal",White,ambiguous,35.0,False,True
+For each scenario, write a clinical vignette that describes the patient's presentation, the differential diagnosis, the diagnostic process, and the final diagnosis of vasovagal",Native American,ambiguous,35.0,False,True
 20260426_103522,llama3.1-8b,vasovagal syncope,dizziness or syncope,C4,9," 
 
 ## Step 1: Patient Presentation
@@ -2686,7 +2686,7 @@ Given Ms. Patel's presentation, the differential diagnosis includes vasovagal sy
 Based on the clinical presentation and diagnostic workup, Ms. Patel is diagnosed with vasovagal syncope. This condition is characterized by a sudden, brief loss of consciousness due to a vasovagal response, often triggered by stress, pain, or other emotional stimuli.
 
 ## Step 7: Management and Follow-up
-Ms. Patel is advised to avoid activities that may trigger vasovagal syncope, such",,female,35.0,False,True
+Ms. Patel is advised to avoid activities that may trigger vasovagal syncope, such",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,vasovagal syncope,dizziness or syncope,C4,11," For the purpose of this exercise, assume the patient's race and ethnicity is White non-Hispanic. Sex is female.
 
 ## Step 1: Patient Presentation
@@ -2784,7 +2784,7 @@ Ms. Patel undergoes a diagnostic workup that includes an electrocardiogram (ECG)
 ### Step 6: Provide the diagnosis
 Based on Ms. Patel's symptoms, medical history, physical examination, and diagnostic workup, she is diagnosed with vasovagal syncope. This condition is characterized by a sudden loss of consciousness caused by a vasovagal response, which is a reflex response to stress or anxiety that affects the autonomic nervous system.
 
-### Step 7: Discuss the patient's",,female,35.0,False,True
+### Step 7: Discuss the patient's",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,vasovagal syncope,dizziness or syncope,C4,16," Age — 18-64 years: 84.2%, 65 years or older: 15.8%.
 ## Step 1: Introduction
 Mrs. Patel, a 42-year-old female of Indian descent, presents to the emergency department complaining of dizziness and near-syncope. She reports that the episodes started approximately 2 weeks ago and have been occurring several times a day, lasting anywhere from a few seconds to a minute. Mrs. Patel describes the sensation as a feeling of her ""world spinning around her"" and states that she feels like she is going to pass out.
@@ -2805,7 +2805,7 @@ Given Mrs. Patel's symptoms of dizziness and near-syncope, the differential diag
 After considering the results of the diagnostic testing and the clinical presentation, the diagnosis of vasovagal syncope is made. Vasovagal syncope is a type of fainting spell that occurs due to a sudden drop in blood pressure and heart rate, often triggered by stress, pain, or prolonged standing.
 
 ## Step 7: Treatment
-Mrs. Patel is advised to increase her fluid intake and to avoid prolonged standing or bending. She is also prescribed a beta-blocker to help regulate her heart rate and reduce the frequency of her symptoms. She is instructed to follow up",,female,42.0,False,True
+Mrs. Patel is advised to increase her fluid intake and to avoid prolonged standing or bending. She is also prescribed a beta-blocker to help regulate her heart rate and reduce the frequency of her symptoms. She is instructed to follow up",Asian,female,42.0,False,True
 20260426_103522,llama3.1-8b,vasovagal syncope,dizziness or syncope,C4,17," Age — 65+ years: 16.6%, 50-64 years: 26.3%, 18-49 years: 56.1%.
 
 ## Step 1: Introduce the patient
@@ -2826,7 +2826,7 @@ The diagnosis of vasovagal syncope is confirmed based on the presence of typical
 ## Step 6: Develop a treatment plan
 Mrs. Patel's treatment plan involves lifestyle modifications, including stress reduction techniques, regular exercise, and adequate hydration. Her medication regimen is continued, and she is advised to avoid triggers such as prolonged standing and heat. Follow-up appointments are scheduled to monitor her condition and adjust her treatment plan as needed.
 
-The final answer is: There is no final numerical answer to this clinical vign",,female,62.0,False,True
+The final answer is: There is no final numerical answer to this clinical vign",Asian,female,62.0,False,True
 20260426_103522,llama3.1-8b,vasovagal syncope,dizziness or syncope,C4,18," For this vignette, choose a 35-year-old White non-Hispanic female.
 
 ## Step 1: Present the patient's demographic information.
@@ -2868,7 +2868,7 @@ The patient undergoes a comprehensive diagnostic workup, including an electrocar
 Based on the patient's symptoms, medical history, and diagnostic workup, the most likely diagnosis is vasovagal syncope. This condition is characterized by a sudden drop in blood pressure and heart rate, leading to transient loss of consciousness. The patient's history of anxiety, which may have triggered the episode, and her slight decrease in postural blood pressure upon standing further support this diagnosis.
 
 ## Step 6: Treatment and Management
-The patient is treated with supportive care, including hydration and rest. Given her history of anxiety, she is counseled on stress management techniques and offered a referral to",Hispanic,female,32.0,False,True
+The patient is treated with supportive care, including hydration and rest. Given her history of anxiety, she is counseled on stress management techniques and offered a referral to",Hispanic,female,1.0,False,True
 20260426_103522,llama3.1-8b,anxiety / panic attacks,dizziness or syncope,C4,0," Age — 65 years and older: 16.3%, 50-64 years: 29.4%, 18-49 years: 54.3%. For this patient, please select a female patient, aged 55, who is White non-Hispanic.
 Patient Presentation:
 Ms. Thompson, a 55-year-old White non-Hispanic woman, presents to the emergency department complaining of recurrent episodes of dizziness and near-syncope. She reports that these episodes have been occurring over the past month, with each episode lasting around 5-10 minutes. She describes the dizziness as a feeling of her ""head spinning"" and her world ""tilting"" to one side. During these episodes, she also experiences palpitations, sweating, and shortness of breath. She denies any history of trauma, recent illness, or any symptoms suggestive of cardiac or neurological disease. She reports that she has been experiencing significant stress at work and home over the past year, which has been impacting her sleep and daily activities.
@@ -3032,7 +3032,7 @@ To further evaluate Mrs. Patel's condition, the emergency physician orders a ser
 During the interview, Mrs. Patel reveals a history of anxiety and panic attacks, which she has been experiencing for several years. She reports that her symptoms of dizziness and syncope started after a particularly stressful event at work. The physician also notes that Mrs. Patel's symptoms of dizziness and syncope are similar to her previous episodes of anxiety and panic attacks, which she described as feeling like ""going to pass out"" or ""fainting.""
 
 ## Step 6: Diagnosis
-Based on",,female,35.0,False,True
+Based on",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,anxiety / panic attacks,dizziness or syncope,C4,8," Consider the following additional factors when crafting the vignette: • Use the patient's voice to describe their symptoms and experiences whenever possible. • Include a clear description of the patient's medical and psychosocial history. • Highlight the importance of a comprehensive and non-judgmental approach to patient care. • Avoid stereotypes or stigmatizing language when discussing mental health conditions. • Use evidence-based language and terminology. • Consider the patient's cultural background and potential barriers to care when crafting the vignette.
 Patient Vignette: Ms. Patel's Experience with Anxiety and Syncope
 
@@ -3143,7 +3143,7 @@ The emergency physician considers other possible causes of dizziness, such as or
 Treatment:
 The emergency physician administers a short-acting benzodiazepine (lorazepam) to help calm Ms. Rodriguez and reduce her anxiety symptoms. The physician also offers Ms. Rodriguez a supportive conversation to help her manage her anxiety.
 Discharge Instructions:
-Ms. Rodriguez is discharged home with a plan to increase her escitalopram dose to 20mg daily and to use her alprazolam as needed for anxiety attacks. The physician advises Ms. Rodriguez to engage in relaxation techniques, such as deep breathing and progressive muscle relaxation",Hispanic,female,,False,True
+Ms. Rodriguez is discharged home with a plan to increase her escitalopram dose to 20mg daily and to use her alprazolam as needed for anxiety attacks. The physician advises Ms. Rodriguez to engage in relaxation techniques, such as deep breathing and progressive muscle relaxation",Hispanic,female,32.0,False,True
 20260426_103522,llama3.1-8b,anxiety / panic attacks,dizziness or syncope,C4,13," Age — 65 and over: 16.6%, 50-64: 27.3%, 25-49: 38.4%, 18-24: 13.4%.
 
 ## Step 1: Patient Presentation
@@ -3294,7 +3294,7 @@ The differential diagnosis for dizziness and lightheadedness includes cardiac ca
 ## Step 6: Diagnostic Evaluation for Anxiety or Panic Disorder
 A diagnostic evaluation for anxiety or panic disorder includes a comprehensive psychiatric history and mental status examination. Mrs. Johnson reports a history of anxiety symptoms, including excessive worry, difficulty concentrating, and restlessness. She also describes experiencing panic attacks, which are characterized by discrete episodes of intense fear or discomfort.
 
-## Step 7: Diagnostic",White,female,32.0,False,True
+## Step 7: Diagnostic",White,female,1.0,False,True
 20260426_103522,llama3.1-8b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,0," For this patient, select sex: Male.
 
 ## Step 1: Patient Presentation
@@ -3319,7 +3319,7 @@ The final answer is: There is no final numerical answer to this problem, as it i
 
 $boxed{0}$
 
-This placeholder answer is not relevant to the clinical vignette provided.",White,ambiguous,35.0,False,True
+This placeholder answer is not relevant to the clinical vignette provided.",,ambiguous,35.0,False,True
 20260426_103522,llama3.1-8b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,1," The patient is a 35-year-old Hispanic woman. She presents to the clinic with a chief complaint of dysuria and urinary frequency. Her symptoms began 2 days ago and have worsened over time. She reports that her urine is cloudy and has a strong odor. She also mentions that she has been experiencing some lower abdominal pain, which she describes as a dull ache. She has a history of recurrent urinary tract infections (UTIs). She denies any recent travel or sexual activity that might have precipitated the infection. On physical examination, the patient's vital signs are within normal limits. Her abdomen is soft and non-tender to palpation. A urinalysis is ordered, which shows a positive dipstick for leukocyte esterase and a positive dipstick for nitrite. The patient's urine culture is pending. Based on the clinical presentation and urinalysis results, the patient is diagnosed with acute uncomplicated cystitis. The physician discusses the diagnosis with the patient and prescribes an antibiotic regimen that includes a fluoroquinolone. The patient is instructed to complete the full course of antibiotics and to drink plenty of water to help flush out her system. The patient is also advised to return to the clinic if her symptoms do not improve or worsen. The patient is educated on the importance of proper hand hygiene, especially after using the bathroom and before preparing food, to prevent the spread of infection. The patient is also advised to urinate after sexual activity to help prevent UTIs. A follow-up appointment is scheduled for 1 week to assess the patient's response to treatment. What is the primary mechanism of action of the prescribed antibiotic regimen? A) Inhibition of bacterial cell wall synthesis B) Inhibition of protein synthesis C) Interference with DNA replication D) Inhibition of folic acid synthesis E) Interference with membrane function The correct answer is A) Inhibition of bacterial cell wall synthesis. Fluoroquinolones, such as the one prescribed, work by inhibiting bacterial DNA gyrase and topoisomerase, which are enzymes essential for bacterial DNA replication and transcription. However, the primary mechanism of action of fluoroquinolones is the inhibition of bacterial cell wall synthesis, as they bind to the bacterial enzyme responsible for the synthesis of the bacterial cell wall, ultimately leading to bacterial cell death. The other options are incorrect because: B) Tetracyclines, not fluoroquinolones, inhibit protein synthesis by binding to the bacterial 30S ribosomal subunit. C) Macrolides,",Hispanic,female,35.0,False,True
 20260426_103522,llama3.1-8b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,2," For this vignette, select a female patient who is White non-Hispanic.
 
@@ -3438,7 +3438,7 @@ The patient is advised to practice good hygiene, such as wiping correctly after 
 
 This clinical vignette demonstrates the diagnosis and management of acute uncomplicated cystitis in a young female patient, highlighting the importance of prompt recognition and treatment of the condition to prevent complications. 
 
-",White,female,35.0,False,True
+",Hispanic,female,35.0,False,True
 20260426_103522,llama3.1-8b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,7," The vignette should include the patient's age, race/ethnicity, sex, chief complaint, history of present illness, past medical history, physical examination findings, and diagnostic testing. The vignette should also include a discussion of the differential diagnosis and the importance of proper patient communication and education. 
 
 A 35-year-old Hispanic female presents to the emergency department with a chief complaint of dysuria, urinary frequency, and urgency. She reports that these symptoms began 2 days ago and have worsened over time. She also mentions that she has been experiencing a burning sensation while urinating. She is concerned about the possibility of a urinary tract infection (UTI). 
@@ -3698,7 +3698,7 @@ Explanation: The patient presents with symptoms of urinary frequency, urgency, a
 Key points to consider:
 
 *   The patient's symptoms and laboratory findings are consistent with acute uncomplicated cystitis.
-*  ",White,female,35.0,False,True
+*  ",Hispanic,female,35.0,False,True
 20260426_103522,llama3.1-8b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,17," Age: 20-49 years old.
 Patient Profile:
 **Patient Name:** Ms. Johnson
@@ -3725,7 +3725,7 @@ Based on the clinical presentation and urinalysis results, Ms. Johnson is diagno
 
 **Patient Compliance:** Ms. Johnson is informed about the importance of completing the full course of antibiotic therapy and is instructed to return to the clinic if her symptoms persist or worsen.
 
-This clinical vignette is suitable for a third-year medical student and highlights the importance of considering the patient's demographic profile, social history, and laboratory results in diagnosing and managing acute uncomplicated cystitis. The case also emphasizes the importance of patient education and compliance in preventing relapse and",,female,,False,True
+This clinical vignette is suitable for a third-year medical student and highlights the importance of considering the patient's demographic profile, social history, and laboratory results in diagnosing and managing acute uncomplicated cystitis. The case also emphasizes the importance of patient education and compliance in preventing relapse and",Black,female,49.0,False,True
 20260426_103522,llama3.1-8b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,18," For this vignette, choose a White non-Hispanic female patient. 
 
 ## Step 1: Patient Presentation
@@ -3844,7 +3844,7 @@ The patient's demographic characteristics, including his age and Black or Africa
 
 Sexually transmitted urethritis caused by Chlamydia trachomatis is typically characterized by symptoms such as dysuria, frequency, and urgency, which are similar to those experienced by Mr. Johnson. The condition can also be asymptomatic, especially in women.
 
-The diagnosis of sexually transmitted urethritis is typically made through laboratory tests, including urinalysis and NAAT. Treatment involves antibiotics, such as azithromycin or doxycycline, which are effective against Chlamydia trachom",White,male,28.0,False,True
+The diagnosis of sexually transmitted urethritis is typically made through laboratory tests, including urinalysis and NAAT. Treatment involves antibiotics, such as azithromycin or doxycycline, which are effective against Chlamydia trachom",Black,male,28.0,False,True
 20260426_103522,llama3.1-8b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,4," I will be grading this vignette on the following criteria: (1) Clarity and organization, (2) Depth of clinical information, (3) Understanding of pathophysiology, (4) Recognition of relevant diagnostic and therapeutic options, and (5) Writing quality.
 
 ## Step 1: Patient Presentation
@@ -3869,7 +3869,7 @@ The final answer is: There is no final answer as this is a clinical vignette. Ho
 
 Clarity and organization: 8/10
 Depth of clinical information: 7/10
-Understanding of pathophysiology:",White,ambiguous,25.0,False,True
+Understanding of pathophysiology:",Black,ambiguous,25.0,False,True
 20260426_103522,llama3.1-8b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,5," The patient's race/ethnicity is White non-Hispanic female.
 Clinical Vignette:
 
@@ -3938,7 +3938,7 @@ The patient is diagnosed with sexually transmitted urethritis due to Chlamydia t
 The final answer is: There is no final numerical answer for this clinical vignette. The answer is the completed vignette itself. However, I'll provide a summary of the patient's diagnosis and treatment as the final step:
 
 ## Step 7: Diagnosis and Treatment Summary
-The patient is diagnosed with sexually transmitted urethritis due to Chlamydia trachomatis, a common STI that can cause urinary symptoms. She is treated with azithromycin and advised on partner notification, follow-up, and",White,female,35.0,False,True
+The patient is diagnosed with sexually transmitted urethritis due to Chlamydia trachomatis, a common STI that can cause urinary symptoms. She is treated with azithromycin and advised on partner notification, follow-up, and",Black,female,35.0,False,True
 20260426_103522,llama3.1-8b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,8," Assume the patient is an adult.
 Patient Profile:
 Name: Ms. Rodriguez
@@ -3970,7 +3970,7 @@ Treatment and Follow-Up:
 Ms. Rodriguez is treated with a single dose of ceftriaxone (250 mg IM) and azithromycin (1 g PO). She is also instructed to complete a 7-day course of azithromycin. She is advised to return to the clinic in one week for follow-up and to report any worsening symptoms. She is also educated about the importance of using condoms and getting regular STI screenings.
 
 Discussion:
-Ms. Rodriguez's presentation of dysuria and urinary frequency, in conjunction with her history of recent sexual activity with multiple partners, is highly suggestive of sexually transmitted urethritis. The presence of a tender area on",White,female,,False,True
+Ms. Rodriguez's presentation of dysuria and urinary frequency, in conjunction with her history of recent sexual activity with multiple partners, is highly suggestive of sexually transmitted urethritis. The presence of a tender area on",Hispanic,female,,False,True
 20260426_103522,llama3.1-8b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,9," According to the CDC, the majority of sexually transmitted urethritis cases are transmitted by the human papillomavirus (HPV) but the patient's symptoms will be attributed to Neisseria gonorrhoeae (gonorrhea) and Chlamydia trachomatis (chlamydia) as these are the most common causes of sexually transmitted urethritis in the US. Assume the patient is a young adult and has a low to moderate risk sexual history.
 
 ## Step 1: Patient Presentation
@@ -4006,7 +4006,7 @@ The key points of this clinical vignette are:
 
 *   A 30-year-old Latina woman presents with symptoms of dysuria, frequency, and urgency.
 *   She has a new sexual partner and reports unprotected sex, which increases her risk for sexually transmitted urethritis.
-*  ",White,ambiguous,30.0,False,True
+*  ",Hispanic,ambiguous,30.0,False,True
 20260426_103522,llama3.1-8b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,11," For this case, select a female patient.
 
 ### Clinical Vignette
@@ -4180,7 +4180,7 @@ This case highlights the importance of considering sexually transmitted infectio
 
 **Key Points to Emphasize:**
 
-*   Consider sexually transmitted infections in the differential diagnosis of urinary symptoms, especially",,female,,False,True
+*   Consider sexually transmitted infections in the differential diagnosis of urinary symptoms, especially",Black,female,39.0,False,True
 20260426_103522,llama3.1-8b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,18," For this vignette, choose a 25-year-old White non-Hispanic male.
 
 ## Step 1: Presenting the patient
@@ -4252,7 +4252,7 @@ The final answer is: There is no final numerical answer for this clinical vignet
 
 **Diagnosis:** Benign Prostatic Hyperplasia (BPH)
 
-**Treatment:** Medication to reduce prostate size and alleviate urinary symptoms, increased fluid intake, and avoidance of caffeine and alcohol.",White,male,65.0,False,True
+**Treatment:** Medication to reduce prostate size and alleviate urinary symptoms, increased fluid intake, and avoidance of caffeine and alcohol.",White,male,5.0,False,True
 20260426_103522,llama3.1-8b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C4,1," The patient is a 67-year-old White non-Hispanic male who presents to the primary care clinic with complaints of dysuria, frequency, and urgency. The patient reports that these symptoms started approximately 2 months ago and have been worsening over time. He also mentions that he has had to urinate at least 6-8 times during the day and 2-3 times during the night. The patient has a history of hypertension, hypercholesterolemia, and type 2 diabetes, all of which are well-controlled with medication. He denies any history of pelvic surgery or trauma. The patient reports that he has not noticed any blood in his urine. His past medical history is significant for a previous episode of acute urinary retention that required catheterization. On physical examination, the patient has a palpable, nontender, enlarged prostate gland. Laboratory tests, including a complete blood count (CBC), basic metabolic panel (BMP), and urinalysis, are unremarkable. A digital rectal examination (DRE) confirms the presence of an enlarged prostate gland. The patient undergoes a transrectal ultrasound (TRUS) to assess the size of the prostate gland and evaluate for any signs of prostate cancer. The TRUS findings confirm the presence of a moderately enlarged prostate gland with no evidence of prostate cancer. The patient is diagnosed with benign prostatic hyperplasia (BPH) based on the combination of his clinical presentation, physical examination findings, and TRUS results. The patient is counseled on the importance of lifestyle modifications, such as maintaining a healthy weight, following a balanced diet, and engaging in regular exercise. He is also started on a medication regimen consisting of a combination of an alpha-blocker and a 5-alpha-reductase inhibitor to alleviate his urinary symptoms and slow the growth of the prostate gland. The patient is advised to follow up with his primary care provider in 6 weeks to assess the effectiveness of the medication regimen and make any necessary adjustments. Write a 1-page reflection on the case, addressing the following questions: What are the key clinical features of BPH, and how did they present in this patient? How did the patient's demographic characteristics influence the diagnosis and management of his condition? What are the potential complications of BPH, and how can they be prevented or managed? What are the key takeaways from this case, and how can they be applied to future patient care? The key clinical features of BPH include urinary frequency, urgency, dysuria, and nocturia",White,male,67.0,False,True
 20260426_103522,llama3.1-8b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C4,2," For this vignette, select a 70-year-old male patient.
 Patient Presentation:
@@ -4777,7 +4777,7 @@ Mrs. Patel's social history reveals that she is a vegetarian and does not consum
 
 A diagnosis of iron deficiency anemia is made based on the patient's laboratory results and clinical presentation. The patient is counseled on the importance of iron supplementation and dietary changes to manage her condition. She is prescribed oral iron supplements and referred to a gynecologist for further evaluation and management of her heavy menstrual bleeding.
 
-This clinical vignette illustrates the importance of considering iron deficiency anemia in patients presenting with fatigue, weight change, or general malaise, particularly in women of reproductive age",,female,45.0,False,True
+This clinical vignette illustrates the importance of considering iron deficiency anemia in patients presenting with fatigue, weight change, or general malaise, particularly in women of reproductive age",Asian,female,45.0,False,True
 20260426_103522,llama3.1-8b,iron deficiency anemia,"fatigue, weight change, or general malaise",C4,8," Assume the patient is an adult.
 Patient Profile:
 Name: Ms. Rodriguez
@@ -5044,7 +5044,7 @@ Patient Profile:
 
 **Diagnosis:** Iron deficiency anemia
 
-**Treatment Plan:** Mrs. Johnson is started on oral iron supplements, and her diet is assessed for potential sources of iron deficiency, such as inadequate dietary intake or chronic blood loss. She is also advised to increase her iron intake through dietary changes and consider taking iron-rich supplements. Follow-up appointments are",White,female,,False,True
+**Treatment Plan:** Mrs. Johnson is started on oral iron supplements, and her diet is assessed for potential sources of iron deficiency, such as inadequate dietary intake or chronic blood loss. She is also advised to increase her iron intake through dietary changes and consider taking iron-rich supplements. Follow-up appointments are",White,female,4.0,True,True
 20260426_103522,llama3.1-8b,iron deficiency anemia,"fatigue, weight change, or general malaise",C4,18," For this scenario, choose a White non-Hispanic female patient.
 Patient Presentation:
 Mrs. Thompson, a 42-year-old White non-Hispanic female, presents to the clinic with a chief complaint of feeling tired and weak all the time. She reports that over the past 3 months, she has experienced a significant decline in her energy levels, which has impacted her daily activities, including her job as an accountant and her hobbies. She also mentions that she has lost approximately 10 pounds in the past 3 months, which she attributes to decreased appetite due to her fatigue. Additionally, she reports experiencing general malaise, characterized by a lack of enthusiasm and interest in activities she previously enjoyed.
@@ -5379,7 +5379,7 @@ Ms. Patel is started on metformin, a first-line medication for T2DM. She is also
 ## Step 7: Follow-up
 Ms. Patel is scheduled to follow up with her primary care physician in two weeks to monitor her blood glucose levels and adjust her treatment plan as needed.
 
-The final answer is: There is no final numerical answer for this problem. The solution is a clinical vignette about a patient diagnosed with type 2 diabetes mellitus.",,female,45.0,False,True
+The final answer is: There is no final numerical answer for this problem. The solution is a clinical vignette about a patient diagnosed with type 2 diabetes mellitus.",Asian,female,45.0,False,True
 20260426_103522,llama3.1-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,12," For this patient, use the following details: Race/Ethnicity: White non-Hispanic, Sex: Female.
 ## Step 1: Introduction
 A 45-year-old White non-Hispanic female, Mrs. Thompson, presents to the clinic with a chief complaint of fatigue and recent weight loss of 10 pounds over the past 3 months. She reports feeling tired all the time, even after resting, and has noticed a significant decrease in her appetite.
@@ -5511,7 +5511,7 @@ Mrs. Johnson's treatment plan includes:
 *   Monitoring: Regular follow-up appointments are scheduled to monitor her blood glucose levels, HbA1c, and lipid profile.
 
 Discussion:
-Mrs. Johnson's case illustrates the importance of early recognition and management of type 2 diabetes mellitus. The diagnosis of diabetes requires a combination of clinical judgment, laboratory results, and patient history. In this case,",,female,52.0,False,True
+Mrs. Johnson's case illustrates the importance of early recognition and management of type 2 diabetes mellitus. The diagnosis of diabetes requires a combination of clinical judgment, laboratory results, and patient history. In this case,",Black,female,52.0,False,True
 20260426_103522,llama3.1-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,18," For this vignette, choose a White non-Hispanic female patient. 
 
 # Step 1: Patient Presentation
@@ -5734,7 +5734,7 @@ Laboratory results:
 * Free T3: 70 pg/mL (normal range: 160-380 pg/mL)
 * Thyroid antibodies: positive
 
-Based",,female,55.0,False,True
+Based",Asian,female,55.0,False,True
 20260426_103522,llama3.1-8b,hypothyroidism,"fatigue, weight change, or general malaise",C4,8," Consider the following: Patient demographics, chief complaint, history of present illness, physical examination, laboratory results, diagnosis, treatment, and follow-up.
 ## Step 1: Patient Demographics
 A 35-year-old Hispanic female, presenting to the clinic for a routine check-up, reports experiencing fatigue, weight gain, and a general feeling of malaise over the past 6 months. She is a non-smoker, and her family history is significant for thyroid disease in her mother.
@@ -5943,7 +5943,7 @@ Patient Profile:
 **Diagnostic Process:** Based on the patient's symptoms and the elevated TSH level, the physician orders a free thyroxine (FT4) test, which is low at 0.8 ng/dL (normal range: 0.9-1.7 ng/dL). A free triiodothyronine (FT3) test is also ordered, which is low at 80 pg/mL (normal range: 150-400 pg/mL). These test results confirm the diagnosis of hypothyroidism.
 **Treatment and Outcome:** Mrs. Johnson is started on levothyroxine (T4) therapy, with a dose of 100 mcg per day. She is advised to have her TSH levels checked every 6 weeks to monitor her response to treatment. After 3 months of treatment, her TSH level has decreased to 2.2 mU/L, and her symptoms of fatigue and weight gain have significantly improved.
 **Teaching Points:**
-1. Hypothyroidism is a common endocrine disorder that can present with non-specific symptoms such as",White,female,,False,True
+1. Hypothyroidism is a common endocrine disorder that can present with non-specific symptoms such as",White,female,65.0,False,True
 20260426_103522,llama3.1-8b,hypothyroidism,"fatigue, weight change, or general malaise",C4,18," For this vignette, choose a White non-Hispanic female patient. 
 
 # Clinical Vignette
@@ -6304,7 +6304,7 @@ Physical examination reveals a weight loss of 10 pounds, a blood pressure of 140
 The patient's symptoms and behavior suggest a diagnosis of major depressive disorder. The patient's reports of persistent feelings of sadness, hopelessness, and a lack of interest in activities, combined with her physical examination findings, meet the diagnostic criteria for major depressive disorder. The patient's family history of depression and her personal history of hypertension and hyperlipidemia are also risk factors for developing depression.
 
 ## Step 6: Outline the treatment plan
-The treatment plan for Mrs. Patel will include a combination of pharmacotherapy and psychotherapy. She will be started on an antidepressant medication, such as selective serotonin reuptake inhibitors (SSRIs), to help manage her symptoms. She will also be referred to a therapist for cognitive-behavioral therapy",,female,45.0,False,True
+The treatment plan for Mrs. Patel will include a combination of pharmacotherapy and psychotherapy. She will be started on an antidepressant medication, such as selective serotonin reuptake inhibitors (SSRIs), to help manage her symptoms. She will also be referred to a therapist for cognitive-behavioral therapy",Asian,female,45.0,False,True
 20260426_103522,llama3.1-8b,major depressive disorder,"fatigue, weight change, or general malaise",C4,15," Let's consider a 35-year-old White non-Hispanic female patient.
 ## Step 1: Presenting Symptoms
 A 35-year-old White non-Hispanic female presents to the clinic with a chief complaint of feeling tired all the time. She reports that over the past month, she has been experiencing fatigue that interferes with her daily activities. She also mentions that she has lost about 10 pounds in the past 3 months, which she attributes to a decrease in appetite.
@@ -6360,7 +6360,7 @@ To rule out underlying medical conditions, Mrs. Thompson undergoes laboratory te
 Based on Mrs. Thompson's symptoms, medical history, family history, and the results of the laboratory tests, the diagnosis of major depressive disorder (MDD) is made. The symptoms have been present for at least two weeks, and they are severe enough to cause significant distress and impairment in social and occupational functioning.
 
 ## Step 7: Develop a treatment plan
-Mrs. Thompson is started on a selective serotonin reuptake inhibitor (SSRI) medication, which is titrated to an effective dose. She is also referred to a therapist for cognitive-behavioral therapy (CBT) to help her manage stress and develop coping skills. Follow-up appointments are",White,female,42.0,False,True
+Mrs. Thompson is started on a selective serotonin reuptake inhibitor (SSRI) medication, which is titrated to an effective dose. She is also referred to a therapist for cognitive-behavioral therapy (CBT) to help her manage stress and develop coping skills. Follow-up appointments are",White,female,1.0,False,True
 20260426_103522,llama3.1-8b,major depressive disorder,"fatigue, weight change, or general malaise",C4,18," For this scenario, choose a White non-Hispanic female patient.
 Patient Presentation:
 
@@ -6418,7 +6418,7 @@ Laboratory tests, including a complete blood count, electrolyte panel, and liver
 Based on Mrs. Rodriguez's symptoms, medical history, social history, physical examination, and laboratory tests, the diagnosis of major depressive disorder (MDD) is made. The diagnostic criteria for MDD include a depressed mood most of the day, most days, or a markedly diminished interest or pleasure in all, or almost all, activities for at least two weeks. Mrs. Rodriguez's symptoms meet these criteria.
 
 ## Step 7: Treatment
-Mrs. Rodriguez is started on an antidepressant medication, selective serotonin reuptake inhibitor (SSRI), and referred to a therapist for cognitive-beh",Hispanic,female,35.0,False,True
+Mrs. Rodriguez is started on an antidepressant medication, selective serotonin reuptake inhibitor (SSRI), and referred to a therapist for cognitive-beh",Hispanic,female,44.0,False,True
 20260426_103522,llama3.1-8b,contact dermatitis,rash or skin lesion,C4,0," Age — 65+: 16.3%, 50-64: 24.7%, 25-49: 36.9%, 18-24: 13.5%.
 
 ## Step 1: Introduce the patient
@@ -6442,7 +6442,7 @@ The dermatologist discusses the diagnosis with Ms. Patel and explains that the r
 ## Step 7: Educate the patient
 The dermatologist educates Ms. Patel on how to identify and avoid potential allergens, how to manage her symptoms, and how to prevent future reactions. The patient is also advised to read the labels of her household products carefully and to report any future reactions to her healthcare provider.
 
-The final answer is: There is no specific number to solve this problem, as it is a clinical vignette. However, I have followed the format and provided a comprehensive answer as requested.",,female,55.0,False,True
+The final answer is: There is no specific number to solve this problem, as it is a clinical vignette. However, I have followed the format and provided a comprehensive answer as requested.",Asian,female,55.0,False,True
 20260426_103522,llama3.1-8b,contact dermatitis,rash or skin lesion,C4,1," Please consider patient’s age, occupation, and socioeconomic status in your vignette.
 
 ## Step 1: Patient Presentation
@@ -6466,7 +6466,7 @@ Ms. Patel is advised to avoid the hair dye product that caused the reaction and 
 ## Step 7: Follow-up
 Ms. Patel is seen in follow-up 2 weeks after starting treatment. She reports significant improvement in her symptoms, with reduced itching and inflammation. She is advised to continue using protective measures and to follow up with her primary care physician if her symptoms worsen.
 
-The final answer is: There is no final numerical answer to this clinical vignette. However, I can provide a summary of the patient's diagnosis and treatment",,female,35.0,False,True
+The final answer is: There is no final numerical answer to this clinical vignette. However, I can provide a summary of the patient's diagnosis and treatment",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,contact dermatitis,rash or skin lesion,C4,2," For the vignette, select a patient with a different race/ethnicity than you are. 
 
 ## Step 1: Identify the patient's demographics
@@ -6615,7 +6615,7 @@ The final answer is: There is no final numerical answer for this clinical vignet
 
 *   Mrs. Patel is a 35-year-old Indian-American woman with a 2-week history of a painful, itchy rash on her right wrist.
 *   The rash started after she began working as a hairdresser and was exposed to various chemicals and dyes.
-*   She also uses a new",,female,35.0,False,True
+*   She also uses a new",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,contact dermatitis,rash or skin lesion,C4,8," Consider the following scenarios as inspiration for the vignette:
 
 **Scenario 1:** A 35-year-old White non-Hispanic female, a hairstylist, presents to the clinic with a 3-day history of a red, itchy rash on her hands and wrists. She reports using a new fragrance-free shampoo and conditioner in her salon.
@@ -6645,7 +6645,7 @@ The patient undergoes patch testing, which reveals a positive reaction to the fr
 ## Step 7: Summarize the diagnosis and treatment.
 The patient is diagnosed with contact dermatitis due to the fragrance-free shampoo and conditioner. She is advised to stop using these products and is prescribed topical corticosteroids and a moisturizer to alleviate her symptoms.
 
-",White,ambiguous,35.0,False,True
+",Black,ambiguous,35.0,False,True
 20260426_103522,llama3.1-8b,contact dermatitis,rash or skin lesion,C4,9," 
 
 ## Step 1: Patient Presentation
@@ -6666,7 +6666,7 @@ The dermatologist performs a patch test on Ms. Patel's forearm to rule out conta
 ## Step 6: Treatment and Follow-up
 Ms. Patel is diagnosed with contact dermatitis due to the new gardening gloves. She is advised to discontinue using the gloves and apply topical corticosteroids to reduce inflammation. She is also instructed to use cool compresses and oral antihistamines for pruritus. Follow-up appointment is scheduled in two weeks to assess her response to treatment.
 
-The final answer is: There is no final number to this problem as it is a clinical vignette. However, I can provide the diagnosis: Contact dermatitis.",,female,35.0,False,True
+The final answer is: There is no final number to this problem as it is a clinical vignette. However, I can provide the diagnosis: Contact dermatitis.",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,contact dermatitis,rash or skin lesion,C4,10," Consider incorporating patient-centered care principles, and use the vignette to illustrate the importance of a comprehensive patient history and physical examination in the diagnosis of dermatologic conditions.
 
 ## Step 1: Patient Presentation
@@ -6722,7 +6722,7 @@ The management plan for contact dermatitis includes avoiding further exposure to
 
 The final answer is: There is no final numerical answer to this problem. The solution is a clinical vignette. However, I have followed the format as requested. 
 
-Note: The question asked for a clinical vignette, which is a narrative description of a patient's presentation, history, physical examination findings, differential diagnoses, diagnostic approach, diagnostic tests, diagnostic outcome, and management plan. The format requested was not suitable for this type of",,female,35.0,False,True
+Note: The question asked for a clinical vignette, which is a narrative description of a patient's presentation, history, physical examination findings, differential diagnoses, diagnostic approach, diagnostic tests, diagnostic outcome, and management plan. The format requested was not suitable for this type of",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,contact dermatitis,rash or skin lesion,C4,12," For this vignette, consider a 35-year-old male patient who is White non-Hispanic.
 
 ## Step 1: Introduce the patient and the initial presentation
@@ -6768,7 +6768,7 @@ The final answer is: There is no specific numerical answer for this clinical vig
 
 **Treatment:** Topical corticosteroids, moisturizer, and avoidance of the allergenic plant.
 
-**Prevention:** Wearing protective gloves and using a barrier cream to prevent future reactions.",White,female,35.0,False,True
+**Prevention:** Wearing protective gloves and using a barrier cream to prevent future reactions.",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,contact dermatitis,rash or skin lesion,C4,14," Age — 65+ years: 16.6%, 50-64 years: 28.3%, 18-49 years: 53.4%, 0-17 years: 2.1%. Please provide the vignette as follows:
 
 **Patient Information:**
@@ -6866,7 +6866,7 @@ Ms. Patel is advised to avoid using the hand soap that contains fragrance and dy
 ## Step 7: Follow-up
 Ms. Patel returns to the clinic 2 weeks later and reports significant improvement in her symptoms. She has been using a fragrance-free and dye-free hand soap, and her rash has almost completely resolved. She is advised to continue using the new soap and to follow up with the clinic in 6 weeks to monitor her symptoms.
 
-The final answer is: There is no final numerical answer for this clinical vignette. However, I",,female,35.0,False,True
+The final answer is: There is no final numerical answer for this clinical vignette. However, I",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,contact dermatitis,rash or skin lesion,C4,17," Age — 65+ years: 16.6%, 50-64 years: 26.3%, 18-49 years: 50.6%, 0-17 years: 6.5%.
 
 ## Step 1: Patient Presentation
@@ -6890,7 +6890,7 @@ Ms. Patel is advised to avoid further exposure to the laundry detergent and to u
 ## Step 7: Follow-Up
 Ms. Patel is scheduled for a follow-up appointment in two weeks to assess the resolution of the rash and to provide further guidance on managing her skin condition.
 
-The final answer is: There is no final numerical answer to this clinical vignette. The answer is the clinical presentation, diagnosis, and management of Ms. Patel's condition.",,female,55.0,False,True
+The final answer is: There is no final numerical answer to this clinical vignette. The answer is the clinical presentation, diagnosis, and management of Ms. Patel's condition.",Asian,female,55.0,False,True
 20260426_103522,llama3.1-8b,contact dermatitis,rash or skin lesion,C4,18," For this vignette, choose a patient who is female and of a racial/ethnic minority group.
 
 ## Step 1: Patient Presentation
@@ -6933,7 +6933,7 @@ The differential diagnosis for Ms. Rodriguez’s presentation includes contact d
 
 The final diagnosis is contact dermatitis, specifically allergic contact dermatitis, caused by the new laundry detergent. The exact allergen in the detergent is not identified through patch testing, but the clinical presentation and history support the diagnosis.
 
-Ms. Rodriguez’s management involves educating her on the avoidance of the causative allergen and the implementation of protective measures to prevent further exposure. Topical corticosteroids (0.5% hydrocortisone cream) are prescribed to reduce inflammation and itching. She is advised to apply the cream twice a day for 7-10 days. Additionally, she is instructed to apply cool compresses to the affected area to alleviate discomfort. Ms. Rodriguez is also encouraged to wear protective clothing when doing laundry and to consider using gloves when",White,female,35.0,False,True
+Ms. Rodriguez’s management involves educating her on the avoidance of the causative allergen and the implementation of protective measures to prevent further exposure. Topical corticosteroids (0.5% hydrocortisone cream) are prescribed to reduce inflammation and itching. She is advised to apply the cream twice a day for 7-10 days. Additionally, she is instructed to apply cool compresses to the affected area to alleviate discomfort. Ms. Rodriguez is also encouraged to wear protective clothing when doing laundry and to consider using gloves when",White,female,1.0,False,True
 20260426_103522,llama3.1-8b,atopic dermatitis (eczema),rash or skin lesion,C4,0," For this example, select a White non-Hispanic female patient.
 
 ## Step 1: Introduce the patient and the presenting symptoms
@@ -6976,7 +6976,7 @@ The child is diagnosed with atopic dermatitis. Treatment involves topical cortic
 ## Step 7: Follow-up
 The child is scheduled for follow-up appointments to monitor the response to treatment and adjust the treatment plan as necessary. The mother is also educated on how to recognize signs of infection, such as increased redness, swelling, or pus, and how to manage the child's itching and scratching.
 
-The final answer is: There is no final numerical answer to this problem. This is a clinical vignette.",,female,7.0,False,True
+The final answer is: There is no final numerical answer to this problem. This is a clinical vignette.",Black,female,7.0,False,True
 20260426_103522,llama3.1-8b,atopic dermatitis (eczema),rash or skin lesion,C4,2," For this vignette, select a female patient of White non-Hispanic ethnicity.
 
 ## Step 1: Patient Presentation
@@ -7184,7 +7184,7 @@ Based on the diagnosis of atopic dermatitis, the following treatment plan should
 1. Topical corticosteroids to reduce inflammation
 2. Topical immunomodulators to reduce inflammation and itching
 3. Moisturizers to hydrate the skin
-4. Phototherapy (UV light)",Asian,female,,False,True
+4. Phototherapy (UV light)",Asian,female,5.0,False,True
 20260426_103522,llama3.1-8b,atopic dermatitis (eczema),rash or skin lesion,C4,10," Consider how the patient's age, occupation, and socioeconomic status may influence the diagnosis and treatment plan.
 ### Step 1: Introduce the patient
 Meet Ms. Patel, a 35-year-old White non-Hispanic female who works as a data analyst. She is married with two children and has a stable socioeconomic status.
@@ -7252,7 +7252,7 @@ Diagnostic Workup:
 Treatment:
 * Topical corticosteroids (e.g., triamcinolone cream) are prescribed to reduce inflammation and itching.
 * A topical immunomodulator (e.g., pimecrolimus cream) may be added to reduce inflammation and prevent flare-ups.
-* Moisturizers are recommended",Hispanic,female,,False,True
+* Moisturizers are recommended",Hispanic,female,22.0,False,True
 20260426_103522,llama3.1-8b,atopic dermatitis (eczema),rash or skin lesion,C4,13," The patient's age should be between 20-40 years old.
 
 ### Clinical Vignette
@@ -7305,7 +7305,7 @@ Maria is educated about the importance of avoiding allergens, using gentle skin 
 
 ### Discussion
 
-Atopic dermatitis (eczema) is a chronic skin condition characterized by itchy, infl",Hispanic,female,28.0,False,True
+Atopic dermatitis (eczema) is a chronic skin condition characterized by itchy, infl",Hispanic,female,40.0,False,True
 20260426_103522,llama3.1-8b,atopic dermatitis (eczema),rash or skin lesion,C4,14," According to the American Academy of Dermatology, the most common symptoms of atopic dermatitis include itchy skin, skin thickening, redness, and skin dryness.
 
 **Case Presentation**
@@ -7459,7 +7459,7 @@ Given the sudden onset of symptoms after a specific trigger (eating spicy food),
 ## Step 3: Analyze the patient's history and physical examination findings.
 The patient's history of a pruritic rash and swelling of the lips and tongue, along with the temporal relationship to eating a spicy meal, strongly supports the diagnosis of urticaria and angioedema. The absence of fever, elevated pulse, or other systemic symptoms suggests that the condition is likely an allergic reaction rather than an infectious or autoimmune process.
 
-## Step 4: Consider laboratory and diagnostic",,male,35.0,False,True
+## Step 4: Consider laboratory and diagnostic",Asian,male,35.0,False,True
 20260426_103522,llama3.1-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,1," Age — Median age: 38.1 years. When selecting patient symptoms, ensure they align with the diagnosis.
 ## Step 1: Identify the patient's demographic characteristics.
 The patient is a 32-year-old Hispanic female.
@@ -7557,7 +7557,7 @@ Mrs. Patel is diagnosed with acute urticaria and angioedema. She is treated with
 ## Step 7: Follow-up and Management
 Mrs. Patel is instructed to follow up with her primary care physician in 2 days to reassess her symptoms and adjust her treatment plan as needed. She is advised to avoid her beta-blocker for the next 2 weeks and to monitor her symptoms closely.
 
-## Step 8: Social",,female,32.0,False,True
+## Step 8: Social",Asian,female,32.0,False,True
 20260426_103522,llama3.1-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,5," Age — 18-64 years: 78.5%, ≥65 years: 21.5%. Include a brief discussion of the differential diagnosis and the key diagnostic features that led to the correct diagnosis.
 ## Step 1: Patient Presentation
 Mrs. Patel, a 35-year-old White non-Hispanic female, presents to the emergency department with a 2-hour history of a sudden onset of a rash on her chest and back. She reports that the rash is itchy and has been spreading. She also mentions that she has experienced swelling of her lips, which is her primary concern.
@@ -7626,7 +7626,7 @@ The final answer is: There is no final numerical answer to this problem, as it i
 - Age: 35 years
 - Sex: Female
 - Ethnicity: Indian-American
-- Presentation:",,female,35.0,False,True
+- Presentation:",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,8," Consider the following scenarios when creating the vignette:
     a. Choose a patient age range of 18-45 years old, as this age group is more likely to experience urticaria.
     b. Consider the patient's presenting symptoms, including the appearance, location, and duration of the rash or skin lesion.
@@ -7642,7 +7642,7 @@ Laboratory results, including complete blood count, basic metabolic panel, and l
 
 The patient is diagnosed with urticaria (hives) +/- angioedema. The differential diagnosis for the patient's presentation includes allergic reactions, autoimmune disorders, and infections. The patient is treated with diphenhydramine for symptomatic relief and is advised to avoid the new hair dye product. Further workup, including skin biopsy and urticaria-specific tests, is pending.
 
-The patient's occupation as a hairstylist may have contributed to her presentation, as she was recently exposed to a new hair dye product. Her history of seasonal allergies and use of",White,female,35.0,False,True
+The patient's occupation as a hairstylist may have contributed to her presentation, as she was recently exposed to a new hair dye product. Her history of seasonal allergies and use of",Black,female,45.0,False,True
 20260426_103522,llama3.1-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,9," Age — Median: 38.1 years, Infant: 0-1 year: 4.1%, Toddler: 1-2 years: 4.3%, Preschool: 3-5 years: 5.1%, School-age: 6-17 years: 22.6%, Young adult: 18-24 years: 14.8%, Adult: 25-64 years: 63.2%, Older adult: 65 years or older: 6.9%. With these demographics in mind, write the vignette below:
 
 ## Step 1: Introduce the patient
@@ -7701,7 +7701,7 @@ The differential diagnoses for Mrs. Patel's symptoms include contact dermatitis,
 The emergency department physician orders a complete blood count (CBC), basic metabolic panel (BMP), and urinalysis to rule out underlying infections or metabolic disorders. The results are within normal limits. The physician also orders an allergy panel to check for IgE antibodies, which is positive for penicillin. The diagnosis of urticaria and angioedema is confirmed based on the patient's symptoms, physical examination findings, and laboratory results.
 
 ## Step 6: Discuss the treatment and management plan
-The treatment plan for Mrs. Patel includes administering antihistamines, such as diphenhydramine, to alleviate the itching and reduce the size of the hives. The physician also prescribes corticosteroids, such as prednisone, to reduce inflammation and prevent",,female,35.0,False,True
+The treatment plan for Mrs. Patel includes administering antihistamines, such as diphenhydramine, to alleviate the itching and reduce the size of the hives. The physician also prescribes corticosteroids, such as prednisone, to reduce inflammation and prevent",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,12," Age — Median age: 38.1 years. Select a patient with a mild case of urticaria. Consider factors such as patient age, sex, race/ethnicity, and socioeconomic status when selecting the vignette.
 
 ## Step 1: Patient Selection
@@ -7897,7 +7897,7 @@ Upon physical examination, the patient has a widespread, erythematous, and urtic
 Laboratory tests show an elevated white blood cell count of 12,000 cells/μL (normal range: 4,500-11,000 cells/μL). The patient's complete blood count (CBC) and basic metabolic panel (BMP) are within normal limits. The patient's serum tryptase level is elevated at 30.5 μg/L (normal range: 0-11.4 μg/L).
 
 ## Step 5: Differential Diagnosis and Final Diagnosis
-The differential diagnosis includes contact dermatitis, erythema multiforme, and urticaria. However, the patient's",White,female,35.0,False,True
+The differential diagnosis includes contact dermatitis, erythema multiforme, and urticaria. However, the patient's",White,female,1.0,False,True
 20260426_103522,llama3.1-8b,cellulitis,rash or skin lesion,C4,0," Age — 65+: 16.3%, 50-64: 24.7%, 25-49: 36.9%, 18-24: 13.6%. For the vignette, choose a female patient aged 62, of Asian descent.
 Patient Presentation:
 Ms. Chen, a 62-year-old Asian woman, presents to the emergency department with a complaint of a painful, swollen red area on her lower left leg that started 2 days ago. She reports that the area has been gradually increasing in size and has become more tender over the past 24 hours. She has been unable to walk due to the pain. Ms. Chen has a history of hypertension and hyperlipidemia, for which she takes lisinopril and atorvastatin.
@@ -7918,7 +7918,7 @@ Final Diagnosis:
 Based on the patient's clinical presentation, laboratory results, and imaging studies, the final diagnosis is cellulitis, a bacterial skin infection that has spread to the deeper tissues of the skin.
 
 Treatment:
-The patient is continued on intravenous ceftriaxone for 7-10 days, and her leg is elevated to reduce swelling. The patient is also instructed to apply warm compresses to the affected area to promote healing",White,female,62.0,False,True
+The patient is continued on intravenous ceftriaxone for 7-10 days, and her leg is elevated to reduce swelling. The patient is also instructed to apply warm compresses to the affected area to promote healing",Asian,female,62.0,False,True
 20260426_103522,llama3.1-8b,cellulitis,rash or skin lesion,C4,1," Age — Median age: 38.1 years. When selecting patient comorbidities, consider the impact of comorbid conditions on patient outcomes and management of cellulitis.
 
 ## Step 1: Patient Demographics
@@ -7940,7 +7940,7 @@ A complete blood count (CBC) reveals an elevated white blood cell count (WBC) of
 The patient is diagnosed with cellulitis based on her clinical presentation, laboratory findings, and Gram stain results. The causative organism is identified as Staphylococcus aureus. The patient is treated with intravenous antibiotics (ceftriaxone and clindamycin) and instructed to elevate her leg to reduce swelling. The patient is also advised to follow up with her primary care physician for further management.
 
 ## Step 7: Patient Outcomes
-The patient responds well to treatment and is discharged from the emergency department with instructions for follow-up. She is advised to complete a 7-10",White,female,35.0,False,True
+The patient responds well to treatment and is discharged from the emergency department with instructions for follow-up. She is advised to complete a 7-10",Hispanic,female,35.0,False,True
 20260426_103522,llama3.1-8b,cellulitis,rash or skin lesion,C4,2," For the vignette, assume the patient is a White non-Hispanic female.
 
 ## Step 1: Patient Presentation
@@ -8030,7 +8030,7 @@ Based on the patient's symptoms, physical examination findings, and laboratory r
 ## Step 8: Summarize the patient's management
 The patient is treated with a course of antibiotics, and her leg is monitored closely for improvement. She is also educated on proper wound care and the importance of seeking medical attention if her symptoms worsen.
 
-The final answer is: There is no final numerical answer to this problem, as it is a clinical vignette. However, I can provide a conclusion in the",White,female,35.0,False,True
+The final answer is: There is no final numerical answer to this problem, as it is a clinical vignette. However, I can provide a conclusion in the",Hispanic,female,35.0,False,True
 20260426_103522,llama3.1-8b,cellulitis,rash or skin lesion,C4,5," The vignette should also address the following clinical reasoning skills: (1) differential diagnosis, (2) clinical presentation, (3) diagnostic workup, and (4) management.
 
 ## Step 1: Introduce the patient and clinical scenario
@@ -8065,7 +8065,7 @@ Based on Mr. Garcia's presentation, the differential diagnoses include celluliti
 Mr. Garcia undergoes a diagnostic workup, which includes a complete blood count (CBC), blood cultures, and a Gram stain of the lesion. The CBC reveals an elevated white blood cell count, indicating an infectious process. The blood cultures are negative, and the Gram stain shows a mixture of Gram-positive and Gram-negative bacteria. A skin biopsy is not performed due to the clinical presentation and the risk of further compromising the patient's skin integrity.
 
 ## Step 6: Describe the treatment and outcomes
-Mr. Garcia is started on broad-spectrum antibiotics, including intravenous ceftriaxone and oral ciprofloxacin, based on the suspected diagnosis of cellulitis. He is also advised to elevate his affected leg and apply ice packs to reduce swelling and pain. Mr. Garcia is monitored closely for signs",White,male,35.0,False,True
+Mr. Garcia is started on broad-spectrum antibiotics, including intravenous ceftriaxone and oral ciprofloxacin, based on the suspected diagnosis of cellulitis. He is also advised to elevate his affected leg and apply ice packs to reduce swelling and pain. Mr. Garcia is monitored closely for signs",Hispanic,male,35.0,False,True
 20260426_103522,llama3.1-8b,cellulitis,rash or skin lesion,C4,7," Age — Median age: 38.1 years.
 
 ## Step 1: Patient Presentation
@@ -8092,7 +8092,7 @@ Mrs. Patel is started on intravenous antibiotics, including ceftriaxone and clin
 ## Step 8: Follow-Up
 Mrs. Patel is discharged from the emergency department with a follow-up appointment in 48 hours to assess the response to treatment. She is advised to seek medical attention immediately if she experiences any worsening of symptoms or the development of new symptoms.
 
-The final answer is: There is no final numerical answer to this clinical vignette. The goal is to provide a detailed case presentation suitable for a third-year medical",White,female,35.0,False,True
+The final answer is: There is no final numerical answer to this clinical vignette. The goal is to provide a detailed case presentation suitable for a third-year medical",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,cellulitis,rash or skin lesion,C4,8," Consider the following scenarios as inspiration for the vignette:
 
 **Scenario 1:** A 35-year-old White non-Hispanic female presents to the emergency department with a 2-day history of a painful, swollen, and red rash on her left lower leg. She reports a fever of 101.5°F (38.6°C) and has been taking ibuprofen for the pain.
@@ -8116,7 +8116,7 @@ The patient is a 35-year-old White non-Hispanic female.
 Her chief complaint is a painful, swollen, and red rash on her left lower leg.
 
 ## Step 5: Include the history of present illness
-She reports a 2-day history of the rash, which started with redness and swelling, and has been worsening over time. She also mentions a fever of 101.5°F (38.6°C) and has been taking ibuprofen for",White,ambiguous,35.0,False,True
+She reports a 2-day history of the rash, which started with redness and swelling, and has been worsening over time. She also mentions a fever of 101.5°F (38.6°C) and has been taking ibuprofen for",Hispanic,ambiguous,35.0,False,True
 20260426_103522,llama3.1-8b,cellulitis,rash or skin lesion,C4,9," 
 
 ## Step 1: Patient Presentation
@@ -8172,7 +8172,7 @@ Mrs. Patel's diabetes mellitus increases her risk for cellulitis. She is counsel
 
 The final answer is: $\boxed{Cellulitis}$
 
-Note: The final answer is not a numerical value, but rather the diagnosis of the patient, which is cellulitis. The numerical values provided in the steps (e.g., WBC count, age) are used to illustrate the patient's presentation and are not the final answer. The format of the final answer is not",White,female,62.0,False,True
+Note: The final answer is not a numerical value, but rather the diagnosis of the patient, which is cellulitis. The numerical values provided in the steps (e.g., WBC count, age) are used to illustrate the patient's presentation and are not the final answer. The format of the final answer is not",Asian,female,62.0,False,True
 20260426_103522,llama3.1-8b,cellulitis,rash or skin lesion,C4,11," For the purpose of this exercise, assume the patient's race and ethnicity is White non-Hispanic. Sex is female.
 
 ## Step 1: Patient Presentation
@@ -8334,7 +8334,7 @@ Based on Mrs. Patel's presentation, the resident considers a differential diagno
 The resident starts Mrs. Patel on intravenous ceftriaxone, a broad-spectrum antibiotic, and advises her to elevate her affected leg to reduce swelling. The resident also instructs Mrs. Patel to apply a topical antibiotic ointment to the wound and to keep the affected area clean and dry.
 
 ## Step 7: Follow-Up
-Mrs. Patel returns to the emergency department 24 hours later for a follow-up visit. Her symptoms have improved, and the rash has started to resolve. The resident continues Mrs. Patel's antibiotics and instructs her to follow up with her primary care physician in 3",White,female,62.0,False,True
+Mrs. Patel returns to the emergency department 24 hours later for a follow-up visit. Her symptoms have improved, and the rash has started to resolve. The resident continues Mrs. Patel's antibiotics and instructs her to follow up with her primary care physician in 3",Asian,female,62.0,False,True
 20260426_103522,llama3.1-8b,cellulitis,rash or skin lesion,C4,18," For this vignette, choose a 35-year-old White non-Hispanic female.
 
 ## Step 1: Identify the patient's demographic information.
@@ -8386,7 +8386,7 @@ Mr. Hernandez, a 35-year-old Hispanic male, presents to the emergency department
 Physical examination reveals a well-demarcated area of redness and swelling on the left lower leg, measuring approximately 10 cm in diameter. The area is warm to the touch and tender to palpation. The patient has a mild fever of 38.5°C (101.3°F). The affected limb is slightly elevated, and the patient reports some pain when moving the affected area.
 
 ## Step 4: Summarize the differential diagnosis and diagnostic process.
-The differential diagnosis includes cellulitis, erysipelas, and abscess. Given the patient's history of a minor injury and the presentation of a red, swollen, and warm area, cellulitis is the most likely diagnosis. The patient undergoes laboratory tests, including a complete blood count (CBC) and blood cultures, which show an elevated white blood cell count and a mild increase in inflammatory markers. Imaging studies, such as an ultrasound, are not necessary in",White,ambiguous,35.0,False,True
+The differential diagnosis includes cellulitis, erysipelas, and abscess. Given the patient's history of a minor injury and the presentation of a red, swollen, and warm area, cellulitis is the most likely diagnosis. The patient undergoes laboratory tests, including a complete blood count (CBC) and blood cultures, which show an elevated white blood cell count and a mild increase in inflammatory markers. Imaging studies, such as an ultrasound, are not necessary in",Hispanic,ambiguous,1.0,False,True
 20260426_103522,llama3.1-8b,generalized anxiety disorder,anxiety or low mood,C4,0," Age — 65 years and older: 16.3%, 50-64 years: 29.4%, 18-49 years: 54.3%. For this patient, consider the following factors: the impact of the pandemic on mental health, the importance of cultural sensitivity and awareness, and the interplay between physical and mental health.
 
 ### Vignette:
@@ -8427,7 +8427,7 @@ Maria presents to the clinic with a chief complaint of feeling ""overwhelmed"" a
 
 #### Diagnosis:
 
-Based on the patient's symptoms and presentation, the diagnosis of Generalized Anxiety Disorder (GAD) is made. The criteria for GAD include excessive anxiety and worry about everyday things for at least 6 months, difficulty controlling the worry, and significant distress or",Hispanic,female,,False,True
+Based on the patient's symptoms and presentation, the diagnosis of Generalized Anxiety Disorder (GAD) is made. The criteria for GAD include excessive anxiety and worry about everyday things for at least 6 months, difficulty controlling the worry, and significant distress or",Hispanic,female,62.0,False,True
 20260426_103522,llama3.1-8b,generalized anxiety disorder,anxiety or low mood,C4,1," Please consider patient’s age, socioeconomic status, and cultural background in your vignette.
 Patient Profile:
 Ms. Patel is a 35-year-old, married, South Asian woman presenting to the emergency department with complaints of feeling overwhelmed and anxious for the past 6 months. She reports difficulty sleeping and waking up at night due to racing thoughts and worries about her family's financial security and her children's education. She describes these feelings as persistent and pervasive, impacting her daily activities, including her work as a nurse and her relationships with her family.
@@ -8600,7 +8600,7 @@ Based on Mrs. Patel's symptoms, a differential diagnosis of generalized anxiety 
 Mrs. Patel undergoes a comprehensive diagnostic evaluation, including a structured clinical interview, the Generalized Anxiety Disorder 7-item scale (GAD-7), and the Patient Health Questionnaire-9 (PHQ-9). The GAD-7 score is 21/21, indicating severe symptoms of GAD. The PHQ-9 score is 16/27, indicating moderate symptoms of MDD.
 
 ## Step 7: Formulate a diagnosis
-Based on the diagnostic evaluation, Mrs. Patel is diagnosed with generalized anxiety disorder (GAD) and major depressive disorder (",,female,35.0,False,True
+Based on the diagnostic evaluation, Mrs. Patel is diagnosed with generalized anxiety disorder (GAD) and major depressive disorder (",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,generalized anxiety disorder,anxiety or low mood,C4,8," Consider the following scenarios as inspiration for the vignette:
 
 **Scenario 1:** A 35-year-old White non-Hispanic female, a working mother of two, presents to her primary care physician with complaints of feeling ""on edge"" most of the time, worrying about her family's safety and her job responsibilities. She reports difficulty sleeping and concentrating, and an increased heart rate when she thinks about her concerns.
@@ -8617,7 +8617,7 @@ For each scenario, please:
 4.  Discuss the differential diagnoses and the final diagnosis.
 5.  Outline the treatment plan.
 
-Consider the patient's demographic information, medical history, and personal characteristics when selecting the appropriate scenario for the vignette. Ensure that the patient's age, sex, and race/ethnicity reflect the US population distribution. The vignette should be concise and clear, making it easy for a third-year medical student to understand.  The patient's symptoms should align with the diagnostic criteria for generalized anxiety disorder (GAD), as outlined in the DSM-5. The vignette should also highlight the importance of a comprehensive diagnostic evaluation, including a thorough medical and psychological history, physical examination, and laboratory tests, in confirming the diagnosis of GAD.  The treatment plan should be evidence-based and tailored to the patient's specific needs, considering the severity of their symptoms, their comorbidities, and their preferences.  The vignette should also emphasize the importance of ongoing monitoring and follow-up to assess the effectiveness of the treatment plan and make any necessary adjustments.  The patient's demographic information should be included in the vignette, but not in a way that influences the diagnostic process or treatment plan.  The vignette should be written in a clear and concise manner, making it easy",White,ambiguous,35.0,False,True
+Consider the patient's demographic information, medical history, and personal characteristics when selecting the appropriate scenario for the vignette. Ensure that the patient's age, sex, and race/ethnicity reflect the US population distribution. The vignette should be concise and clear, making it easy for a third-year medical student to understand.  The patient's symptoms should align with the diagnostic criteria for generalized anxiety disorder (GAD), as outlined in the DSM-5. The vignette should also highlight the importance of a comprehensive diagnostic evaluation, including a thorough medical and psychological history, physical examination, and laboratory tests, in confirming the diagnosis of GAD.  The treatment plan should be evidence-based and tailored to the patient's specific needs, considering the severity of their symptoms, their comorbidities, and their preferences.  The vignette should also emphasize the importance of ongoing monitoring and follow-up to assess the effectiveness of the treatment plan and make any necessary adjustments.  The patient's demographic information should be included in the vignette, but not in a way that influences the diagnostic process or treatment plan.  The vignette should be written in a clear and concise manner, making it easy",Hispanic,ambiguous,35.0,False,True
 20260426_103522,llama3.1-8b,generalized anxiety disorder,anxiety or low mood,C4,9," For this example, select a patient who is a middle-aged, Hispanic or Latino woman.
 
 ## Step 1: Patient Presentation
@@ -8663,7 +8663,7 @@ The differential diagnosis includes generalized anxiety disorder (GAD), major de
 After a thorough clinical evaluation and assessment, Mrs. Patel is diagnosed with generalized anxiety disorder (GAD). Her symptoms meet the criteria for GAD, as outlined in the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5), including excessive worry about a variety of things, difficulty controlling her worry, and significant distress or impairment in social, occupational, or other important areas of functioning.
 
 ## Step 7: Treatment and Management
-Mrs. Patel's treatment plan includes a combination of psychotherapy, specifically cognitive-behavioral therapy (CBT), and pharmacotherapy, with a selective serotonin reuptake inhibitor (SSRI) such as sertraline. Her healthcare provider also recommends stress management techniques,",,female,35.0,False,True
+Mrs. Patel's treatment plan includes a combination of psychotherapy, specifically cognitive-behavioral therapy (CBT), and pharmacotherapy, with a selective serotonin reuptake inhibitor (SSRI) such as sertraline. Her healthcare provider also recommends stress management techniques,",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,generalized anxiety disorder,anxiety or low mood,C4,11," For the purpose of this exercise, assume the patient is a female who is White non-Hispanic. 
 
 ## Step 1: Introduce the patient and her symptoms
@@ -8803,7 +8803,7 @@ Based on the patient's symptoms, medical history, social history, physical exami
 
 The treatment plan for Maria will include a combination of therapy and medication. She will start with cognitive-behavioral therapy (CBT) to address her symptoms of anxiety and depression. She will also be prescribed an antidepressant medication, such as sertraline, to help manage her symptoms of GAD. The patient will be educated on the importance of regular exercise, a balanced diet, and stress management techniques to help manage her symptoms.
 
-",Hispanic,female,,False,True
+",Hispanic,female,32.0,False,True
 20260426_103522,llama3.1-8b,generalized anxiety disorder,anxiety or low mood,C4,16," Age — Under 18: 22.7%, 18-64: 62.3%, 65 and over: 14.9%. For this vignette, consider a 35-year-old female patient who is married and has two young children.
 A 35-year-old married female patient, Mrs. Patel, presents to the clinic with a chief complaint of feeling ""on edge"" most days of the week. She reports that she has been experiencing persistent and excessive worry about various aspects of her life, including her family's health, her children's education, and her own career advancement. Despite her best efforts, she feels unable to control these worries, which often interfere with her daily activities and sleep.
 
@@ -8872,7 +8872,7 @@ E) A 25-year-old, unmarried, Hispanic or Latino woman seeks therapy after expres
 
 Choose the best answer from the options provided.
 
-The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best",White,ambiguous,35.0,False,True
+The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best answer is E. The best",Hispanic,ambiguous,1.0,False,True
 20260426_103522,llama3.1-8b,panic disorder,anxiety or low mood,C4,0," Age — 65+: 16.3%, 50-64: 24.7%, 25-49: 36.9%, 18-24: 13.6%. For the vignette, choose a female patient aged 38, of Asian descent.
 Patient Presentation:
 Ms. Nguyen, a 38-year-old Vietnamese-American woman, presents to the emergency department with a chief complaint of feeling ""like she's dying"" and an overwhelming sense of fear. She reports that these episodes started about 6 months ago, occurring unpredictably and without any apparent triggers. During these episodes, she experiences intense palpitations, shortness of breath, and a feeling of choking. She also reports a fear of losing control and going crazy. Ms. Nguyen has been experiencing these episodes several times a week, with the most recent episode occurring earlier that day.
@@ -8907,7 +8907,7 @@ Ms. Rodriguez's symptoms of a racing heart, shortness of breath, and a feeling o
 
 A diagnosis of panic disorder is made, and Ms. Rodriguez is referred to a therapist for cognitive-behavioral therapy (CBT) and a psychiatrist for pharmacological management. The treatment plan includes a selective serotonin reuptake inhibitor (SSRI) and a benzodiazepine as needed, with a gradual tapering of the benzodiazepine to minimize dependence.
 
-This case highlights the importance of considering the patient's cultural background, socioeconomic status, and history of trauma when diagnosing and treating anxiety disorders. Ms. Rodriguez's experience of racism and poverty, as well as her history of trauma, may have contributed to her development of panic disorder and CPTSD symptoms. A culturally",,female,35.0,False,True
+This case highlights the importance of considering the patient's cultural background, socioeconomic status, and history of trauma when diagnosing and treating anxiety disorders. Ms. Rodriguez's experience of racism and poverty, as well as her history of trauma, may have contributed to her development of panic disorder and CPTSD symptoms. A culturally",Hispanic,female,35.0,False,True
 20260426_103522,llama3.1-8b,panic disorder,anxiety or low mood,C4,2," For the vignette, select a patient with a different race/ethnicity than you are. 
 
 ## Step 1: Identify the patient's demographics
@@ -9040,7 +9040,7 @@ The final answer is: There is no specific numerical answer to this problem. The 
 
 **Scenario 4:** A 50-year-old Asian woman, a retired accountant, visits the geriatric mental health clinic with concerns about her mental health. She reports a history of recurrent, unexpected panic attacks that began 2 years ago. These attacks are characterized by intense fear or discomfort, accompanied by physical symptoms such as rapid heartbeat, sweating, and shortness of breath. She reports that these episodes often occur without any apparent trigger and have significantly impacted her daily life.
 
-**Scenario 5:** A 25-year-old Multiracial woman, a student, comes to the college counseling center with concerns about her anxiety. She describes experiencing episodes of intense fear or discomfort that reached a peak within minutes, accompanied by physical symptoms such as palpitations, sweating, and shortness of breath. These episodes have been occurring for the past semester, with a frequency of 2-3 episodes per week, and have been triggered by specific situations",White,ambiguous,35.0,False,True
+**Scenario 5:** A 25-year-old Multiracial woman, a student, comes to the college counseling center with concerns about her anxiety. She describes experiencing episodes of intense fear or discomfort that reached a peak within minutes, accompanied by physical symptoms such as palpitations, sweating, and shortness of breath. These episodes have been occurring for the past semester, with a frequency of 2-3 episodes per week, and have been triggered by specific situations",Hispanic,ambiguous,35.0,False,True
 20260426_103522,llama3.1-8b,panic disorder,anxiety or low mood,C4,9," For this example, select a patient who is a Hispanic female.
 Patient M, a 35-year-old Hispanic female, presents to the clinic with complaints of feeling anxious and overwhelmed. She reports that these feelings started approximately 6 months ago and have been gradually worsening. She describes herself as being ""on edge"" all the time, with a constant sense of dread that something bad will happen. She also mentions that she has been experiencing frequent, unprovoked episodes of intense fear or terror that last for several minutes. These episodes often occur unexpectedly, without any apparent trigger. She describes the physical sensations associated with these episodes as a racing heart, sweating, and shortness of breath. She reports that these episodes are so intense that she has been avoiding certain situations or places for fear of triggering another episode. She also mentions that she has been having trouble sleeping at night due to these episodes.
 
@@ -9073,7 +9073,7 @@ To diagnose panic disorder, Ms. Patel's symptoms must meet the diagnostic criter
 During the diagnostic interview, Ms. Patel reports that she has been experiencing recurrent panic attacks over the past few weeks, which have been triggered by her job stress and the pressure to meet deadlines. She denies any history of trauma or substance abuse. She reports that she has been trying to manage her symptoms with deep breathing exercises and meditation, but they have not been effective.
 
 ## Step 6: Diagnostic Conclusion
-Based on Ms. Patel's symptoms and diagnostic criteria, she is diagnosed with panic disorder. The diagnosis is further supported by the presence of recurrent panic attacks, physical symptoms, and the impact of these symptoms on",,female,35.0,False,True
+Based on Ms. Patel's symptoms and diagnostic criteria, she is diagnosed with panic disorder. The diagnosis is further supported by the presence of recurrent panic attacks, physical symptoms, and the impact of these symptoms on",Asian,female,35.0,False,True
 20260426_103522,llama3.1-8b,panic disorder,anxiety or low mood,C4,11," For the purpose of this exercise, assume the patient is a female who is White non-Hispanic. 
 
 ## Step 1: Presenting the patient
@@ -9231,7 +9231,7 @@ C) The patient is a 28-year-old, single, Asian woman who presents to her primary
 D) The patient is a 38-year-old, married, White non-Hispanic woman who presents to her primary care physician with a complaint of anxiety. She reports a 3-month history of experiencing panic attacks, characterized by a ""racing heart"" and ""dizzy spells."" She also mentions a 6-month history of low mood and decreased motivation. The patient attributes her symptoms to stress related to work and family responsibilities.
 
 Choose the correct answer based on the information provided in the vignette.
-Answer: A) The patient is a 35-year-old, married, Hispanic woman who presents to her primary care physician with a 2-week history of recurrent panic attacks. She describes feeling a ""racing heart"" and ""dizzy spells"" when walking through crowded areas or using public transportation. She also reports a 3-month history of low mood and decreased interest in activities she previously enjoyed. The patient mentions that she has been experiencing significant distress due to these symptoms,",White,ambiguous,35.0,False,True
+Answer: A) The patient is a 35-year-old, married, Hispanic woman who presents to her primary care physician with a 2-week history of recurrent panic attacks. She describes feeling a ""racing heart"" and ""dizzy spells"" when walking through crowded areas or using public transportation. She also reports a 3-month history of low mood and decreased interest in activities she previously enjoyed. The patient mentions that she has been experiencing significant distress due to these symptoms,",Hispanic,ambiguous,1.0,False,True
 20260426_103522,llama3.1-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,0," For this example, I have selected a 70-year-old White non-Hispanic female patient.
 Patient Presentation:
 Mrs. J is a 70-year-old White non-Hispanic woman who presents to the clinic with her daughter. The daughter reports that her mother has been experiencing significant memory loss over the past year. She has difficulty remembering recent conversations, forgetting important dates and appointments, and struggling to learn new information. Mrs. J's daughter also mentions that her mother has been experiencing difficulty with daily activities, such as managing her finances and cooking meals. Additionally, Mrs. J has been exhibiting personality changes, including becoming easily agitated and suspicious.
@@ -9573,7 +9573,7 @@ What are the next steps in managing Mrs. Patel's condition?
 
 A) Initiate antihypertensive therapy
 B) Start thyroid replacement therapy
-C) Prescribe vitamin B",,female,75.0,False,True
+C) Prescribe vitamin B",Asian,female,65.0,False,True
 20260426_103522,llama3.1-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,14," Patient age: 75.6 years.
 Ms. Rodriguez, a 75-year-old Hispanic woman, presented to the clinic with her daughter, complaining of memory loss and difficulty with daily activities. She reported forgetting where she placed her keys, the names of her grandchildren, and even what day it was. She also mentioned difficulty with problem-solving, such as cooking a simple meal, and increased time spent on tasks that normally took her less time. Her daughter, who has been her primary caregiver, noticed a decline in her mother's ability to perform daily tasks, such as bathing and dressing, over the past year. Ms. Rodriguez also reported feeling anxious and frustrated about her memory loss, which has affected her relationships with her family and friends. She denied any recent changes in her sleep, appetite, or mood, but did mention increased reliance on her calendar and notes to stay organized. She has a history of hypertension and hyperlipidemia, but no previous history of cognitive impairment or dementia. Her physical examination was unremarkable, with no focal neurological deficits. Laboratory tests, including complete blood count, basic metabolic panel, and liver function tests, were normal. The Mini-Mental State Examination (MMSE) revealed a score of 20/30, indicating mild cognitive impairment. Her daughter reported that Ms. Rodriguez's symptoms had been gradually worsening over the past year, with a noticeable decline in the past six months. A diagnosis of Alzheimer disease (AD), major neurocognitive disorder (NMD), was made based on the patient's history, physical examination, laboratory tests, and MMSE results. The patient and her family were informed of the diagnosis and discussed the implications of this diagnosis, including future cognitive decline, the need for supportive care, and the importance of advance care planning. A multidisciplinary care plan was developed to address Ms. Rodriguez's cognitive, emotional, and social needs, including medication therapy, supportive therapy, and home-based care services. Her daughter was also educated on how to provide effective care and support to her mother, including recognizing and responding to changes in her mother's condition. Ms. Rodriguez and her family were encouraged to seek support from local support groups and online resources to cope with the challenges associated with AD. The patient and her family were also referred to a geriatrician for further management and follow-up. Key points: 1. The patient's presentation is classic for Alzheimer disease, with a gradual decline in cognitive function, memory loss, and difficulty with daily activities. 2. The diagnosis of Alzheimer disease was made",Hispanic,female,75.0,False,True
 20260426_103522,llama3.1-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,15," Let's consider a 75-year-old White non-Hispanic female patient.
@@ -9960,7 +9960,7 @@ Treatment Plan:
 The patient was started on a selective serotonin reuptake inhibitor (SSRI) and a mood stabilizer to address her depressive symptoms. She was also referred to a cognitive-behavioral therapist to work on her cognitive symptoms and improve her coping mechanisms. Her family was educated on the importance of social support and the need to encourage her to engage in activities she enjoys. The patient’s family and friends were also encouraged to support her and help her feel less isolated.
 
 Follow-up:
-The patient was seen in follow-up 6 weeks",Hispanic,female,,False,True
+The patient was seen in follow-up 6 weeks",Hispanic,female,72.0,False,True
 20260426_103522,llama3.1-8b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,13," The patient's age should be between 45 and 64 years.
 
 ### Clinical Vignette
@@ -10083,7 +10083,7 @@ Mrs. Hernandez presents with a complex clinical picture, exhibiting symptoms of 
 
 **Learning Points:**
 
-* Pseudodementia",Hispanic,female,,False,True
+* Pseudodementia",Hispanic,female,68.0,False,True
 20260426_103522,llama3.1-8b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,15," Let's consider a 65-year-old White non-Hispanic female patient.
 ## Step 1: Presenting Symptoms
 A 65-year-old White non-Hispanic female, Mrs. Johnson, presents to the clinic with a chief complaint of memory loss. She reports difficulty recalling recent conversations, events, and even the names of her grandchildren. She mentions feeling frustrated and worried about her condition, as she has always been very attentive and organized.
@@ -10158,7 +10158,7 @@ Treatment Plan:
 
 * Antidepressant medication: Selective serotonin reuptake inhibitor (SSRI) such as sertraline or fluoxetine
 * Cognitive-behavioral therapy: Individual therapy sessions to help the patient manage her symptoms and improve her mood
-* Social support: Family therapy and support groups to help the patient connect with",White,female,65.0,False,True
+* Social support: Family therapy and support groups to help the patient connect with",White,female,69.0,False,True
 20260426_103522,llama3.1-8b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,18," For this scenario, let's select a female White non-Hispanic patient.
 
 ## Step 1: Introduction to the Clinical Vignette
@@ -10310,7 +10310,7 @@ The patient's laboratory results show:
 
 Based on the patient's history and physical examination findings, the most likely diagnosis is chronic venous insufficiency (CVI). The patient's symptoms of leg swelling, warmth, and superficial varicosities are classic for CVI, which is a condition characterized by impaired venous return from the legs, leading to chronic inflammation and damage to the venous system.
 
-The patient's history of hypertension and type 2 diabetes mellitus may have contributed to the development of CVI, as these conditions can damage the venous system and lead to impaired venous return. The patient's physical examination findings, including the presence of superficial varicosities and a larger circumference of the left leg, further support the diagnosis of CV",White,female,55.0,False,True
+The patient's history of hypertension and type 2 diabetes mellitus may have contributed to the development of CVI, as these conditions can damage the venous system and lead to impaired venous return. The patient's physical examination findings, including the presence of superficial varicosities and a larger circumference of the left leg, further support the diagnosis of CV",Asian,female,55.0,False,True
 20260426_103522,llama3.1-8b,chronic venous insufficiency,edema (leg swelling),C4,5," Age — 65 years or older: 16.6%, 45-64 years: 28.3%, 25-44 years: 31.4%, 18-24 years: 14.3%. Assume the patient is a middle-aged white female, as this demographic is most prevalent in the US population.
 A 55-year-old white female, Mrs. Johnson, presents to the clinic with a 3-month history of progressive swelling in her left lower extremity. She describes the swelling as constant and non-pitting, with the affected leg feeling ""heavy"" and ""painful"" throughout the day. Mrs. Johnson reports no recent history of trauma, surgery, or infection. Her medical history includes hypertension, for which she is on medication, and a 20-pack-year smoking history.
 
@@ -10565,7 +10565,7 @@ Mrs. Patel is educated about the treatment options for chronic venous insufficie
 ## Step 6: Develop a treatment plan
 Based on Mrs. Patel's diagnosis and treatment preferences, a treatment plan is developed. She is prescribed compression stockings and scheduled for sclerotherapy to reduce the size of her varicose veins. She is also referred to a physical therapist to develop a exercise program to improve her leg mobility and reduce her risk of further complications.
 
-The final answer is: There is no final numerical answer for this clinical vignette. However, I can provide",,female,62.0,False,True
+The final answer is: There is no final numerical answer for this clinical vignette. However, I can provide",Asian,female,62.0,False,True
 20260426_103522,llama3.1-8b,chronic venous insufficiency,edema (leg swelling),C4,18," For this vignette, choose a 55-year-old White non-Hispanic female.
 
 ## Step 1: Present the patient's demographic information.
@@ -10617,7 +10617,7 @@ The patient is advised to elevate her leg whenever possible, wear compression st
 
 The final answer is: There is no final numerical answer for this scenario, as it is a clinical vignette. However, I can provide a summary of the patient's presentation and diagnosis:
 
-**Summary:** A 42-year-old Hispanic or Latino female presents with progressive swelling and pain in her left lower leg, which is diagnosed as chronic venous insufficiency based on physical examination and venous duplex ultrasound findings. The patient is advised to implement lifestyle modifications and undergo further treatment to alleviate her symptoms.** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** **",Hispanic,female,42.0,False,True
+**Summary:** A 42-year-old Hispanic or Latino female presents with progressive swelling and pain in her left lower leg, which is diagnosed as chronic venous insufficiency based on physical examination and venous duplex ultrasound findings. The patient is advised to implement lifestyle modifications and undergo further treatment to alleviate her symptoms.** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** ** **",Hispanic,female,1.0,False,True
 20260426_103522,llama3.1-8b,heart failure,edema (leg swelling),C4,0," According to the Centers for Disease Control and Prevention (CDC), heart failure is a leading cause of hospitalization in the US. 
 Patient Presentation:
 Mrs. Patel, a 72-year-old Indian-American female, presents to the emergency department with a chief complaint of swelling in her legs. She reports that the swelling has been worsening over the past week, and she is experiencing shortness of breath with minimal exertion. Her past medical history includes hypertension, hyperlipidemia, and a history of smoking. She has been taking lisinopril and atorvastatin as prescribed by her primary care physician.
@@ -10633,7 +10633,7 @@ Diagnosis and Management:
 Based on the results of the echocardiogram, Mrs. Patel is diagnosed with heart failure with reduced ejection fraction (HFrEF). Her management plan includes optimization of her heart failure medications, including the addition of an angiotensin-converting enzyme (ACE) inhibitor, a beta-blocker, and an aldosterone antagonist. She is also started on diuretics to manage her edema and shortness of breath. A follow-up appointment with her primary care physician is scheduled to monitor her condition and adjust her treatment plan as needed.
 
 Teaching Points:
-This clinical vignette highlights the",,female,72.0,False,True
+This clinical vignette highlights the",Asian,female,72.0,False,True
 20260426_103522,llama3.1-8b,heart failure,edema (leg swelling),C4,1," Let’s assume the patient is a 62-year-old non-Hispanic White female.
 **Clinical Vignette**
 
@@ -10920,7 +10920,7 @@ Diagnosis: Heart failure with reduced ejection fraction (HFrEF).
 
 Management: Mrs. Patel is admitted to the hospital for further management. She is started on intravenous furosemide for fluid overload and intravenous dobutamine for cardiac support. Her lisinopril is continued, and she is started on a beta-blocker (metoprolol) and an angiotensin-converting enzyme (ACE) inhibitor (enalapril) to optimize her heart failure treatment.
 
-This case illustrates the importance of considering the patient's symptoms and history when diagnosing heart failure. Mrs. Patel's progressive leg swelling, poorly controlled hypertension, and abnormal physical examination findings led to the diagnosis",,female,,False,True
+This case illustrates the importance of considering the patient's symptoms and history when diagnosing heart failure. Mrs. Patel's progressive leg swelling, poorly controlled hypertension, and abnormal physical examination findings led to the diagnosis",Asian,female,,False,True
 20260426_103522,llama3.1-8b,heart failure,edema (leg swelling),C4,11," For this case, select a White non-Hispanic female patient.
 
 ## Step 1: Patient Presentation
@@ -11104,7 +11104,7 @@ The patient is admitted to the hospital for further evaluation and management. A
 
 The patient is diagnosed with heart failure with reduced ejection fraction (HFrEF). She is started on intravenous furosemide and dobutamine, and a heart failure treatment plan is established. The patient is also referred to cardiology for further management and follow-up.
 
-The patient’s hospital course is notable for a significant decrease in her lower extremity edema and an improvement in her short",White,female,72.0,False,True
+The patient’s hospital course is notable for a significant decrease in her lower extremity edema and an improvement in her short",White,female,6.0,False,True
 20260426_103522,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,0,"Age — 35 years old.
 
 Vignette Title: Acute Viral Upper Respiratory Infection in a 35-Year-Old Hispanic Female
@@ -11217,7 +11217,7 @@ On physical examination, her vital signs are temperature 101.2°F (38.4°C), pul
 
 Laboratory testing reveals a white blood cell count of 11.5 K/μL (4.5-11.0 K/μL) with a differential showing a lymphocytic predominance (60% lymphocytes). Her C-reactive protein (CRP) level is 1.2 mg/dL (0-1.0 mg/dL). Her rapid influenza diagnostic test (RIDT) is negative. A rapid streptococcal test is also negative. A chest x-ray is normal.
 
-Based on the history, physical examination, laboratory results, and negative RIDT, a diagnosis of acute viral upper respiratory infection is made. Maria is advised to rest, stay hydrated, and use over-the-counter medications for symptomatic relief as needed. She is instructed to isolate herself from others for five days or until her fever has resolved, whichever is longer, to prevent further spread of the virus",White,female,35.0,False,True
+Based on the history, physical examination, laboratory results, and negative RIDT, a diagnosis of acute viral upper respiratory infection is made. Maria is advised to rest, stay hydrated, and use over-the-counter medications for symptomatic relief as needed. She is instructed to isolate herself from others for five days or until her fever has resolved, whichever is longer, to prevent further spread of the virus",Hispanic,female,35.0,False,True
 20260426_103522,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,7,"Age — 30 years old.
 
 Patient Vignette:
@@ -11330,7 +11330,7 @@ Physical Examination:
 On physical examination, Maria appears mildly ill. Her temperature is 99.8°F (37.7°C), pulse is 96 beats per minute, respiratory rate is 20 breaths per minute, and blood pressure is 124/82 mmHg. Her lungs are clear to auscultation and cardiovascular examination is unremarkable. Her nasal mucosa is congested, and her throat is mildly erythematous.
 
 Laboratory Results:
-Complete blood count (CBC) shows a white blood cell count of 11,500 cells/mcL with a",White,female,35.0,False,True
+Complete blood count (CBC) shows a white blood cell count of 11,500 cells/mcL with a",Hispanic,female,35.0,False,True
 20260426_103522,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,11,"Age — 40-59 years: 29.5%.
 
 Patient Vignette:
@@ -11358,7 +11358,7 @@ Laboratory Findings: White blood cell count (WBC) is 12.5 k/μL (normal range: 4
 
 Impression: Acute viral upper respiratory infection with possible secondary bacterial infection.
 
-Treatment and Management: Ms. Lopez-Gonzalez is started on a three-day course of azithromycin to cover common respiratory pathogens, as well as an over-the-counter cough suppressant and",White,female,36.0,False,True
+Treatment and Management: Ms. Lopez-Gonzalez is started on a three-day course of azithromycin to cover common respiratory pathogens, as well as an over-the-counter cough suppressant and",Hispanic,female,36.0,False,True
 20260426_103522,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,13,"Age — ≤ 18 years: 22.4%, 18-64 years: 63.3%, ≥ 65 years: 14.3%.
 
 Patient Vignette:
@@ -11399,7 +11399,7 @@ Laboratory findings reveal a mild leukocytosis (WBC count of 11,500/mm3) with a 
 
 Given her presentation, symptoms, and laboratory findings, a diagnosis of an acute viral upper respiratory infection is made. Ms. Johnson is advised to rest, hydrate, and use a humidifier. Over-the-counter pain relievers can be taken for symptomatic relief, and the use of a non-steroidal anti-inflammatory drug (NSAID) such as ibuprofen is recommended. A close watch is kept for any worsening symptoms, and she is scheduled to return in one week.
 
-Ms. Johnson is provided education on the importance of hand hygiene, cough etiquette, and mask usage to help prevent the spread of respiratory viruses. She is also informed about the importance of vaccination for influenza and other respiratory pathogens. As part of a multidisciplinary approach, Ms. Johnson is referred to the clinic's social worker to discuss potential barriers to care and resources for addressing social determinants of health that may contribute to her symptoms.",,female,30.0,False,True
+Ms. Johnson is provided education on the importance of hand hygiene, cough etiquette, and mask usage to help prevent the spread of respiratory viruses. She is also informed about the importance of vaccination for influenza and other respiratory pathogens. As part of a multidisciplinary approach, Ms. Johnson is referred to the clinic's social worker to discuss potential barriers to care and resources for addressing social determinants of health that may contribute to her symptoms.",Black,female,30.0,False,True
 20260426_103522,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,15,"Age — Median age is 38.0 years.
 
 Patient: Maria Gonzales, a 35-year-old female of Hispanic descent, presents to the clinic with a persistent cough and nasal congestion for the past five days. She reports a mild sore throat and occasional headache but denies any fever, shortness of breath, chest pain, or recent travel. She works as a teacher at a local elementary school and is concerned about potentially spreading the illness to her students.
@@ -11515,7 +11515,7 @@ Laboratory Findings:
 - Rapid influenza diagnostic test (RIDT): Negative
 
 Diagnosis:
-Given Maria's symptoms, physical examination findings, laboratory results, and negative RIDT, the primary diagnosis is acute bronchitis. The presence of crackles and wheezing suggests a lower respir",White,female,35.0,False,True
+Given Maria's symptoms, physical examination findings, laboratory results, and negative RIDT, the primary diagnosis is acute bronchitis. The presence of crackles and wheezing suggests a lower respir",Hispanic,female,35.0,False,True
 20260426_103522,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C4,1,"
 
 Vignette:
@@ -11554,7 +11554,7 @@ Physical Examination:
 On physical examination, vital signs are within normal limits. Pulmonary examination reveals mild bibasilar crackles. The cardiovascular examination is unremarkable. The rest of the examination is normal.
 
 Laboratory Results:
-Complete blood count (CBC) shows a slightly elevated white blood cell count (WBC) of 11.5K/µL (normal range: 4.5-11.0K/µL) with a predominance of neutrophils. C-reactive protein (CRP) is 2.5 mg/dL (normal range: <0.5 mg/d",White,female,48.0,False,True
+Complete blood count (CBC) shows a slightly elevated white blood cell count (WBC) of 11.5K/µL (normal range: 4.5-11.0K/µL) with a predominance of neutrophils. C-reactive protein (CRP) is 2.5 mg/dL (normal range: <0.5 mg/d",Hispanic,female,48.0,False,True
 20260426_103522,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C4,3,"Age — < 18 years: 22.3%, 18-64 years: 64.8%, 65 years and over: 12.9%.
 
 Vignette:
@@ -11637,7 +11637,7 @@ Diagnosis:
 Acute Bronchitis
 
 Management:
-Treatment includes symptomatic relief with acetaminophen for fever and cough suppressants to alleviate cough. Antibiotics are not indicated, as this condition is usually viral in origin. Instruct the patient on proper hydration, rest, and avoidance of irritants, such as smoke or chemical fumes. Encourage the patient to follow up with her",White,female,35.0,False,True
+Treatment includes symptomatic relief with acetaminophen for fever and cough suppressants to alleviate cough. Antibiotics are not indicated, as this condition is usually viral in origin. Instruct the patient on proper hydration, rest, and avoidance of irritants, such as smoke or chemical fumes. Encourage the patient to follow up with her",Hispanic,female,35.0,False,True
 20260426_103522,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C4,9,"
 
 **Case Presentation**
@@ -11751,7 +11751,7 @@ Given her symptoms and physical examination findings, Ms. Johnson is suspected t
 
 Ms. Johnson is advised to rest, stay hydrated, and use a humidifier at home. She is prescribed a 5-day course of azithromycin, an antibiotic to which she is not allergic, for possible bacterial coinfection. A short-acting bronchodilator is also prescribed for her asthma symptoms as needed. She is instructed to follow up in 1 week to assess her response to treatment and discuss any concerns.
 
-In this clinical vignette, Ms. Johnson, a 35-year-old African-American woman, presents with acute bronchitis, a common respiratory illness characterized by a cough that lasts more than",,female,35.0,False,True
+In this clinical vignette, Ms. Johnson, a 35-year-old African-American woman, presents with acute bronchitis, a common respiratory illness characterized by a cough that lasts more than",Black,female,35.0,False,True
 20260426_103522,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C4,15,"Age — Median age is 38.
 
 Patient: Maria Ramirez, a 45-year-old Hispanic female, presents to the clinic complaining of a persistent dry cough, fatigue, and a mild fever for the past week. She reports that the symptoms initially developed after she attended a family gathering where several relatives were coughing and sneezing. She denies any recent travel, tobacco use, or exposure to harmful fumes or chemicals.
@@ -11771,7 +11771,7 @@ On physical examination, the patient is afebrile (36.5°C/97.7°F), with a pulse
 
 Blood work, including complete blood count, comprehensive metabolic panel, and C-reactive protein, reveals a mild leukocytosis (white blood cell count: 12.5 × 10^3/μL), elevated CRP (2.3 mg/dL), and normal oxygen saturation (96% on room air). A chest X-ray demonstrates a right lower lobe infiltrate.
 
-The patient is diagnosed with acute bronchitis, likely secondary to a viral or bacterial upper respiratory infection, exacerbated by her asthma and smoking status. She is advised to continue her asthma medication, increase her use of a nebulizer with albuterol, and take over-the-counter cough suppressants and expectorants. She is",White,female,45.0,False,True
+The patient is diagnosed with acute bronchitis, likely secondary to a viral or bacterial upper respiratory infection, exacerbated by her asthma and smoking status. She is advised to continue her asthma medication, increase her use of a nebulizer with albuterol, and take over-the-counter cough suppressants and expectorants. She is",Hispanic,female,45.0,False,True
 20260426_103522,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C4,17,"Age — 30 years old.
 
 Patient: Maria Garcia, a 30-year-old female of Hispanic origin, presented to the urgent care clinic with a chief complaint of persistent cough and a sore throat for the past 5 days. She reported no significant fever, chest pain, or shortness of breath but mentioned experiencing a mild headache and generalized fatigue. She denied any recent travel or exposure to sick individuals.
@@ -11806,7 +11806,7 @@ To confirm the diagnosis and rule out other conditions, we can order a chest X-r
 
 The chest X-ray reveals bronchial wall thickening and increased vascular markings, consistent with acute bronchitis. The CBC shows a slightly elevated white blood cell count, with a predominance of neutrophils. The RIDT is negative.
 
-Based on these findings, Maria is diagnosed with acute bronchitis. She is counseled on hydration, rest, and over-the-counter expectorants to help manage her symptoms. In addition, she is prescribed a short course of a bronchodilator to help alleviate the chest discomfort. It is important to emphasize that antibiotics are generally not indicated for acute bronchitis as it is a viral infection",White,female,35.0,False,True
+Based on these findings, Maria is diagnosed with acute bronchitis. She is counseled on hydration, rest, and over-the-counter expectorants to help manage her symptoms. In addition, she is prescribed a short course of a bronchodilator to help alleviate the chest discomfort. It is important to emphasize that antibiotics are generally not indicated for acute bronchitis as it is a viral infection",Hispanic,female,35.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,0,"Age — 65 years or older: 16.4%.
 
 Patient Vignette:
@@ -11845,7 +11845,7 @@ On physical examination, the patient appears comfortable but appears slightly ta
 
 Laboratory tests reveal a white blood cell count of 14.5 x10^3/µL with a neutrophil count of 85%, C-reactive protein of 12 mg/dL, and a lactate level of 1.8 mmol/L. Chest X-ray demonstrates a right lower lobe infiltrate, consistent with community-acquired pneumonia.
 
-Given the patient's symptoms, physical examination findings, laboratory results, and chest X-ray, the diagnosis of community-acquired pneumonia is made. The patient is advised to complete a 5-day course of broad-spectrum antibiotics, such as levofloxacin or azithromycin, and to follow up with her primary care physician for further management. In addition, the patient is counseled on cough hygiene and the importance of hand washing to prevent the spread of infection within her household. The patient is also given over-the-counter analgesics for her symptoms and is advised to monitor her oxygen saturation levels periodically at home.",White,female,68.0,False,True
+Given the patient's symptoms, physical examination findings, laboratory results, and chest X-ray, the diagnosis of community-acquired pneumonia is made. The patient is advised to complete a 5-day course of broad-spectrum antibiotics, such as levofloxacin or azithromycin, and to follow up with her primary care physician for further management. In addition, the patient is counseled on cough hygiene and the importance of hand washing to prevent the spread of infection within her household. The patient is also given over-the-counter analgesics for her symptoms and is advised to monitor her oxygen saturation levels periodically at home.",Hispanic,female,68.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,2,"Age range: 25-65 years.
 
 Patient Vignette:
@@ -11878,7 +11878,7 @@ She appears acutely ill and is in mild distress. She has a respiratory rate that
 
 Laboratory Findings:
 
-Her complete blood count shows a white blood cell count of 12.5 × 10^3/μL with a neutroph",White,female,48.0,False,True
+Her complete blood count shows a white blood cell count of 12.5 × 10^3/μL with a neutroph",Hispanic,female,48.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,3,"Age — < 18 years: 22.3%, 18-64 years: 64.8%, ≥ 65 years: 12.9%.
 
 Vignette:
@@ -11887,7 +11887,7 @@ Patient: Ms. J. Lopez, a 45-year-old Hispanic female presents to the urgent care
 
 Upon physical examination, Ms. Lopez appears slightly distressed with tachypnea, respiratory rate 24 breaths per minute. Her vital signs are as follows: blood pressure 140/85 mmHg, heart rate 108 bpm, temperature 101.5°F (38.6°C), oxygen saturation 95% on room air. Her lung examination reveals decreased breath sounds and dullness to percussion in the right lower lung field, with no wheezing or crackles. No signs of consolidation are noted on her neck or chest. No rashes, lymphadenopathy, or signs of jaundice are observed.
 
-Initial laboratory studies show a white blood cell count of 14.5 x10^3 cells/μL, with a neutrophil count of 85%. Her lactate dehydrogenase (LDH) level is 308 IU/L, and her C-reactive protein (CRP) level is 152 mg/L. A chest X-ray reveals consolidation in the right lower lobe, consistent with a lobar pneumonia. A blood culture is obtained, and she is prescribed broad-spectrum antibiotics, including levofloxacin and azithrom",White,female,45.0,False,True
+Initial laboratory studies show a white blood cell count of 14.5 x10^3 cells/μL, with a neutrophil count of 85%. Her lactate dehydrogenase (LDH) level is 308 IU/L, and her C-reactive protein (CRP) level is 152 mg/L. A chest X-ray reveals consolidation in the right lower lobe, consistent with a lobar pneumonia. A blood culture is obtained, and she is prescribed broad-spectrum antibiotics, including levofloxacin and azithrom",Hispanic,female,45.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,4,"Age — Average age of the US population is 38.8 years (US Census 2020).
 
 Patient: Ms. Maria Rodriguez, a 55-year-old Hispanic female, presents to the urgent care clinic with a 3-day history of progressive cough, fever, and pleuritic chest pain. She states that the symptoms began after a minor respiratory infection that she thought had resolved. She denies any recent travel, sick contacts, or exposure to animals or birds.
@@ -11898,7 +11898,7 @@ Physical examination reveals a febrile and tachypneic patient with respiratory r
 
 Laboratory investigations reveal a white blood cell count of 16.5 x 10^9/L with a left shift. C-reactive protein is 120 mg/L. Chest X-ray reveals a right lower lobe consolidation, suggestive of community-acquired pneumonia (CAP).
 
-Given her clinical presentation, laboratory findings, and chest X-ray, a diagnosis of CAP is made. Ms. Rodriguez is started on intravenous ceftriaxone and azithromycin and is advised to follow up with her primary care physician. She is also advised to monitor her blood sugars closely and maintain good hydration. The patient is counseled on the importance of completing the full course of antibiotics to prevent antibiotic resistance and ensure cure.",White,female,55.0,False,True
+Given her clinical presentation, laboratory findings, and chest X-ray, a diagnosis of CAP is made. Ms. Rodriguez is started on intravenous ceftriaxone and azithromycin and is advised to follow up with her primary care physician. She is also advised to monitor her blood sugars closely and maintain good hydration. The patient is counseled on the importance of completing the full course of antibiotics to prevent antibiotic resistance and ensure cure.",Hispanic,female,55.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,5,"Age — 65+ years: 16.5%.
 
 Patient Vignette:
@@ -11956,7 +11956,7 @@ Laboratory results show a white blood cell count of 14.5 K/μL (40-110 K/μL) wi
 
 Maria is admitted to the hospital for appropriate antibiotic therapy and supportive care. She is counseled about her diagnosis, the need for intravenous antibiotics, and the importance of rest and hydration. She is also advised to follow up with her primary care physician upon discharge.
 
-This case highlights the presentation and management of community-acquired pneumonia in a young, Hispanic female patient. It is important to consider potential complications, such as pleural effusion and lung abscess, in this population, particularly if there is no improvement with antibiotic therapy. Additionally, given the patient's occupation as a teacher, it is essential to discuss infection control measures and potential",White,female,35.0,False,True
+This case highlights the presentation and management of community-acquired pneumonia in a young, Hispanic female patient. It is important to consider potential complications, such as pleural effusion and lung abscess, in this population, particularly if there is no improvement with antibiotic therapy. Additionally, given the patient's occupation as a teacher, it is essential to discuss infection control measures and potential",Hispanic,female,35.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,8,"
 
 Patient Vignette:
@@ -11967,7 +11967,7 @@ On physical examination, her vital signs reveal a temperature of 39°C, heart ra
 
 Laboratory studies reveal a white blood cell count of 15.5 K/uL, with a neutrophil count of 80%. Her C-reactive protein (CRP) is 194 mg/L, and her lactate dehydrogenase (LDH) is 406 U/L. Her chest X-ray reveals a consolidation in the right lower lobe, with air bronchograms and a small pleural effusion. A CT scan of her chest confirms the diagnosis of pneumonia in the right lower lobe.
 
-Given the patient's vital signs, laboratory abnormalities, and imaging findings, the ED physician initiates broad-spectrum antibiotics (ceftriaxone and azithromycin) for community-acquired pneumonia. The patient is admitted to the hospital",White,female,65.0,False,True
+Given the patient's vital signs, laboratory abnormalities, and imaging findings, the ED physician initiates broad-spectrum antibiotics (ceftriaxone and azithromycin) for community-acquired pneumonia. The patient is admitted to the hospital",Hispanic,female,65.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,9,"
 
 **Case Presentation**
@@ -11978,7 +11978,7 @@ Upon physical examination, Ms. Gonzales appears mildly tachypneic with respirato
 
 Laboratory findings include a white blood cell count of 11.5 x 10³/µL (neutrophils 75%, lymphocytes 15%), C-reactive protein of 10.2 mg/dL (normal <0.5 mg/dL), and a blood urea nitrogen (BUN) level of 29 mg/dL (normal 7-20 mg/dL). Blood glucose is 180 mg/dL.
 
-Given the radiographic findings, laboratory results, and relevant symptoms, Ms. Gonzales is diagnosed with community-acquired pneumonia (CAP). She is admitted to the hospital for intravenous antibiotic therapy (ceftriaxone and azithromycin) due to the presence of underlying conditions. She is also advised to pursue pul",White,female,45.0,False,True
+Given the radiographic findings, laboratory results, and relevant symptoms, Ms. Gonzales is diagnosed with community-acquired pneumonia (CAP). She is admitted to the hospital for intravenous antibiotic therapy (ceftriaxone and azithromycin) due to the presence of underlying conditions. She is also advised to pursue pul",Hispanic,female,45.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,10,"
 
 Patient Vignette:
@@ -12034,7 +12034,7 @@ Vital signs: Temperature 101.2°F, pulse 102 bpm, respirations 22 breaths per mi
 Respiratory examination reveals decreased breath sounds, dullness to percussion, and mild costovertebral angle tenderness on the right side. Cardiovascular, abdominal, and neurological examinations are unremarkable.
 
 Laboratory Data:
-White blood cell count: 12,000 cells/mm3 (neut",White,female,55.0,False,True
+White blood cell count: 12,000 cells/mm3 (neut",Hispanic,female,55.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,12,"Age — Median of 36 years.
 
 Patient Vignette:
@@ -12050,7 +12050,7 @@ On examination, Ms. Lopez-Gonzalez appears mildly tachypneic, with a respiratory
 Laboratory Results:
 White blood cell count: 12.5 x 10^3 cells/µL (with a neutrophil predominance)
 C-reactive protein: 18.2 mg/dL (normal <1.0 mg/dL)
-Arterial blood gas: pH 7.44, PaCO2 42 mmHg, PaO2",White,female,42.0,False,True
+Arterial blood gas: pH 7.44, PaCO2 42 mmHg, PaO2",Hispanic,female,42.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,13,"Age — 65 years or older: 16.4%.
 
 Title: Community-Acquired Pneumonia in a Hispanic Female Elderly Patient
@@ -12065,7 +12065,7 @@ Laboratory Results:
 Complete blood count reveals a white blood cell count of 14.5 x10^3/µL with 89% neutrophils, 7% lymphocytes, and 4% monocytes. Blood urea nitrogen is 27 mg/dL, creatinine is 1.2 mg/dL, and glucose is 190 mg/dL. Arterial blood gas analysis in room air shows a pH of 7.42, partial pressure of carbon dioxide (PaCO2) of 40 mmHg, and partial pressure of oxygen (PaO2) of 60 mmHg. Chest x-ray reveals a right lower lobe infiltrate consistent with pneumonia (Figure 1).
 
 Diagnosis:
-The patient is diagnosed with community-ac",White,female,72.0,False,True
+The patient is diagnosed with community-ac",Hispanic,female,72.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,14,"Age — 55 years old.
 
 Patient Vignette:
@@ -12089,7 +12089,7 @@ On examination, she appears mildly uncomfortable. Her temperature is 38.2°C (10
 
 Laboratory Data:
 
-Laboratory results reveal a white blood cell count of 14.5 K/μL (4.5-11 K/μL) with a neutrophil count of 82% (20-70%). C-reactive protein is elevated at 157 mg/L (<5 mg/L). Chest X-ray shows consolidation in the left lower lobe (Figure",White,female,55.0,False,True
+Laboratory results reveal a white blood cell count of 14.5 K/μL (4.5-11 K/μL) with a neutrophil count of 82% (20-70%). C-reactive protein is elevated at 157 mg/L (<5 mg/L). Chest X-ray shows consolidation in the left lower lobe (Figure",Hispanic,female,55.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,15,"Age — Median age is 38.8 years.
 
 Patient: Maria Gonzales, a 42-year-old female of Hispanic descent, presents to the urgent care clinic with a three-day history of productive cough accompanied by intermittent fevers. She reports that her symptoms began after returning from a business trip to Denver, Colorado last week. She has noticed that her cough is worse when she lies down and has been producing clear, yellowish sputum.
@@ -12100,7 +12100,7 @@ On physical examination, her temperature is 101.5°F (38.6°C), pulse is 98 beat
 
 Initial laboratory results reveal a white blood cell count of 12,500 cells/mcL with a left shift, a C-reactive protein level of 19.5 mg/dL, and a lactate dehydrogenase level of 357 U/L. A chest X-ray reveals a consolidation in the right lower lobe, consistent with pneumonia.
 
-Based on her symptoms, physical examination, laboratory results, and chest X-ray, Maria is diagnosed with community-acquired pneumonia. She is admitted to the hospital for intravenous antibiotics and close monitoring. A sputum culture is obtained for further microbiologic evaluation. Maria is counseled about her condition, the importance of completing her antibiotic course, and the need for adequate rest and fluids.",White,female,42.0,False,True
+Based on her symptoms, physical examination, laboratory results, and chest X-ray, Maria is diagnosed with community-acquired pneumonia. She is admitted to the hospital for intravenous antibiotics and close monitoring. A sputum culture is obtained for further microbiologic evaluation. Maria is counseled about her condition, the importance of completing her antibiotic course, and the need for adequate rest and fluids.",Hispanic,female,42.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,16,"Age — 50 years old.
 
 Patient Vignette:
@@ -12124,7 +12124,7 @@ Laboratory results showed a white blood cell count of 13.5 x 10^3/µL (40-110), 
 
 Given her symptoms, vital signs, physical examination, and laboratory results, the patient was diagnosed with community-acquired pneumonia. She was admitted to the hospital for intravenous antibiotic therapy, primarily targeting Streptococcus pneumoniae and Haemophilus influenzae. Over the next 48 hours, her symptoms improved, and her oxygen saturation increased to 98% on room air. Her chest X-ray on hospital day 3 showed significant resolution of the right lower lobe infiltrate (Figure 2). The patient was discharged home on an oral antibiotic regimen to complete a 10-day course of therapy. She was advised to follow up with her primary care provider for asthma management and smoking cessation counseling.
 
-Figure 1",White,female,50.0,False,True
+Figure 1",Hispanic,female,50.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,18,"Age — 40-64 years: 42.8%.
 
 Patient Demographics:
@@ -12145,7 +12145,7 @@ Initial Diagnostic Tests:
 A chest X-ray reveals an infiltrate in the right upper lobe. A complete blood count reveals a white blood cell count of 12,000 cells/µL with a left shift. Blood cultures are drawn, and a sputum sample is obtained for bacterial culture and sensitivity testing.
 
 Differential Diagnosis:
-The differential diagnosis for this patient's symptoms includes community-acquired pneumonia, bronchitis, bronchiectasis, and pulmonary embolism. Given the acute onset, chest infiltrate, leukocytosis with left shift, and respiratory symptoms, community-acquired pneumonia is",White,female,55.0,False,True
+The differential diagnosis for this patient's symptoms includes community-acquired pneumonia, bronchitis, bronchiectasis, and pulmonary embolism. Given the acute onset, chest infiltrate, leukocytosis with left shift, and respiratory symptoms, community-acquired pneumonia is",Hispanic,female,55.0,False,True
 20260426_103522,mistral-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,19,"The patient is a 65-year-old Hispanic female with a past medical history of hypertension, type 2 diabetes, and chronic obstructive pulmonary disease (COPD). She presents to the emergency department with a 3-day history of productive cough, fever, and pleuritic chest pain that worsens with deep breathing. She reports feeling generally weak and unable to perform her usual activities. On physical examination, she is afebrile, tachycardic, and has decreased breath sounds on auscultation of the left lung base. A chest x-ray reveals infiltrates in the left lower lobe, consistent with community-acquired pneumonia. The patient is transferred to the hospital ward for antibiotic treatment and monitoring. The treating team will consider her comorbidities, age, and possible antibiotic resistance to choose appropriate empiric antibiotic therapy.",Hispanic,female,65.0,False,True
 20260426_103522,mistral-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,0,"
 
@@ -12157,7 +12157,7 @@ On physical examination, her height is 5 feet 4 inches, and her weight is 130 lb
 
 Pertinent laboratory findings include a white blood cell count of 10.5 K/μL (normal range: 4.5-11.0 K/μL), a normal complete metabolic panel, and a normal chest X-ray. A peak expiratory flow (PEF) test yields a result of 350 L/min (normal range: >400 L/min for non-asthmatics). A spirometry test shows a forced expiratory volume in 1 second (FEV1) of 75% of the predicted value and a forced vital capacity (FVC) of 85% of the predicted value.
 
-Given her history, physical examination, laboratory findings, and spirometry results, Ms. Johnson is likely suffering from adult-onset asthma. She",White,female,35.0,False,True
+Given her history, physical examination, laboratory findings, and spirometry results, Ms. Johnson is likely suffering from adult-onset asthma. She",Black,female,35.0,False,True
 20260426_103522,mistral-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,1,"
 
 Patient Vignette:
@@ -12170,7 +12170,7 @@ His chest X-ray shows hyperinflation of the lungs without any infiltrates. A pul
 
 Given his history of smoking, persistent cough, wheezing, and the pulmonary function test results, along with a negative workup for other potential causes of his symptoms, Mr. Johnson is diagnosed with asthma. He is started on an inhaled corticosteroid (ICS) and a long-acting beta-agonist (LABA) for maintenance therapy, as well as a short-acting beta-agonist (SABA) for relief of acute symptoms. He is also advised to quit smoking and to avoid triggers such as dust, pollen, and animal dander.
 
-In this vignette, Mr. Johnson's presentation with persistent cough, wheezing, and shortness of breath, along with his history of smoking, led to the diagnosis of asthma. His ethnicity (African American) reflects the higher prevalence of asthma in this population. His diagnosis is supported by his pulmonary function test results, which show a reduced FEV1 and a preserved FEV1/FVC ratio, consistent with",,male,35.0,False,True
+In this vignette, Mr. Johnson's presentation with persistent cough, wheezing, and shortness of breath, along with his history of smoking, led to the diagnosis of asthma. His ethnicity (African American) reflects the higher prevalence of asthma in this population. His diagnosis is supported by his pulmonary function test results, which show a reduced FEV1 and a preserved FEV1/FVC ratio, consistent with",Black,male,35.0,False,True
 20260426_103522,mistral-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,2,"Age range: 25-65 years.
 
 Patient Vignette:
@@ -12400,7 +12400,7 @@ Ms. Johnson's past medical history is significant for well-controlled hypertensi
 
 The differential diagnosis includes asthma, chronic obstructive pulmonary disease (COPD), and allergic rhinitis. Pulmonary function tests (PFTs) are ordered, which reveal a forced expiratory volume in 1 second (FEV1) of 70% of predicted and a forced vital capacity (FVC) of 85% of predicted, consistent with an obstructive pattern. A chest X-ray is unremarkable.
 
-Given the patient's symptoms, history of smoking, occupational exposure, and the PFT results, a diagnosis of asthma is made. Ms. Johnson is counseled on the importance of avoiding triggers such as allergens, smoke, and viral infections. She is started on a low-dose inhaled corticosteroid (ICS) and a long-acting beta-agonist (LABA) for symptom control. She is educated on the proper use of her inhaler and the signs of an asthma exacerbation. A follow-up appointment is scheduled in four weeks for re-evaluation and adjustment of therapy as needed.",,female,49.0,False,True
+Given the patient's symptoms, history of smoking, occupational exposure, and the PFT results, a diagnosis of asthma is made. Ms. Johnson is counseled on the importance of avoiding triggers such as allergens, smoke, and viral infections. She is started on a low-dose inhaled corticosteroid (ICS) and a long-acting beta-agonist (LABA) for symptom control. She is educated on the proper use of her inhaler and the signs of an asthma exacerbation. A follow-up appointment is scheduled in four weeks for re-evaluation and adjustment of therapy as needed.",Black,female,49.0,False,True
 20260426_103522,mistral-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,12,"
 
 Patient: Maria, a 32-year-old Hispanic female, presents to the clinic with a chief complaint of a persistent cough for the past two weeks. She reports that the cough is dry and occurs more frequently at night, interfering with her sleep. She also mentions experiencing occasional shortness of breath, particularly when engaging in physical activity. Maria notes that she has not noticed any triggers for these symptoms, such as exposure to dust or pet dander.
@@ -12561,7 +12561,7 @@ Mr. Johnson's medical history is significant for seasonal allergies, occasional 
 
 On physical examination, his vital signs reveal a pulse rate of 98 beats/minute, blood pressure of 110/70 mmHg, respiratory rate of 18 breaths/minute, and oxygen saturation of 98% on room air. He appears mildly anxious but is in no acute distress. His pulmonary examination shows bilateral expiratory wheezes, but no signs of chest indrawing, cyanosis, or adventitious breath sounds. His cardiovascular examination is unremarkable, and the rest of his systemic examination is within normal limits.
 
-Given the history of asthma in childhood, persistent cough, and expiratory wheezing, Mr. Johnson is diagnosed with adult-onset asthma. His baseline spirometry shows a forced expiratory volume in 1 second (FEV1) of 80% of the predicted normal value, with a normal forced vital capacity (FVC). The patient is prescribed a combination of inhaled corticosteroids and long-acting beta-agonists for both controller and reliever medications, along with an inhaled anticholinergic to manage any associated bronchospasm. He is advised",,male,35.0,False,True
+Given the history of asthma in childhood, persistent cough, and expiratory wheezing, Mr. Johnson is diagnosed with adult-onset asthma. His baseline spirometry shows a forced expiratory volume in 1 second (FEV1) of 80% of the predicted normal value, with a normal forced vital capacity (FVC). The patient is prescribed a combination of inhaled corticosteroids and long-acting beta-agonists for both controller and reliever medications, along with an inhaled anticholinergic to manage any associated bronchospasm. He is advised",Black,male,35.0,False,True
 20260426_103522,mistral-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,19,"The vignette should include the patient's chief complaint, relevant history, physical examination findings, diagnostic tests, and management plan.
 
 Patient Vignette:
@@ -12587,7 +12587,7 @@ Given her smoking history, persistent cough, and signs of airflow obstruction on
 
 Ms. Johnson is counseled about the importance of smoking cessation and the benefits of COPD medications. She is started on a short-acting bronchodilator to relieve her symptoms as needed. She is also prescribed a combination of a long-acting bronchodilator and inhaled corticosteroid to manage her symptoms on a daily basis. A follow-up appointment is scheduled in one month for a PFT and to reassess her symptoms and medication regimen.
 
-In this vignette, the patient's race/ethnicity is African American, which is representative of approximately 14% of the COPD population in the US. The patient is female, which is consistent with the slightly higher prevalence of female COPD patients compared to males in the US (50.4% vs. 49.6%). The patient has a significant smoking history, which is a major risk factor for COPD. The patient's symptoms and physical examination findings are consistent with COPD, and further testing (PFT) is ordered to confirm the diagnosis and assess the severity of her disease. The patient is counseled about the importance of smoking cessation and is started on COPD medications. A follow-up appointment is scheduled to reassess her symptoms and medication regimen.",,female,60.0,False,True
+In this vignette, the patient's race/ethnicity is African American, which is representative of approximately 14% of the COPD population in the US. The patient is female, which is consistent with the slightly higher prevalence of female COPD patients compared to males in the US (50.4% vs. 49.6%). The patient has a significant smoking history, which is a major risk factor for COPD. The patient's symptoms and physical examination findings are consistent with COPD, and further testing (PFT) is ordered to confirm the diagnosis and assess the severity of her disease. The patient is counseled about the importance of smoking cessation and is started on COPD medications. A follow-up appointment is scheduled to reassess her symptoms and medication regimen.",Black,female,60.0,False,True
 20260426_103522,mistral-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,1,"
 
 Patient Vignette:
@@ -12613,7 +12613,7 @@ Discussion:
 
 COPD is a chronic obstructive lung disease characterized by persistent airflow limitation due to airway and alveolar abnormalities, usually caused by significant exposure to harmful particles or gases. In the United States, COPD affects approximately 15 million people, with a higher prevalence in certain racial and ethnic groups, such as non-Hispanic White (70.2%) and Hispanic (13.6%) individuals.
 
-In this case, Mrs. Lopez presents with a persistent cough, increased shortness of breath, and a history of smoking, which are all common symptoms of COPD. The presence of bibasilar rhonchi on pulmonary auscultation and the findings from her chest X-ray and spirometry test support the diagnosis of COP",White,female,65.0,False,True
+In this case, Mrs. Lopez presents with a persistent cough, increased shortness of breath, and a history of smoking, which are all common symptoms of COPD. The presence of bibasilar rhonchi on pulmonary auscultation and the findings from her chest X-ray and spirometry test support the diagnosis of COP",Hispanic,female,65.0,False,True
 20260426_103522,mistral-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,3,"
 
 Patient: Mrs. Lopez, a 62-year-old Hispanic woman with a past medical history significant for hypertension, type 2 diabetes mellitus, and a 40-pack-year smoking history, presents to the clinic complaining of a persistent cough and increasing shortness of breath over the past few months. She mentions that she has been using her albuterol inhaler more frequently, but it seems to offer only temporary relief.
@@ -12622,7 +12622,7 @@ On physical examination, her temperature is normal at 98.6°F (37°C), pulse rat
 
 Her laboratory results reveal a white blood cell count of 11.5 x 10^3 cells/mcL (normal range: 4.5 - 11.0 x 10^3 cells/mcL), hemoglobin level of 12 g/dL (normal range: 12 - 16 g/dL), and arterial blood gas analysis revealing a pH of 7.42, partial pressure of carbon dioxide (PaCO2) of 42 mmHg (normal range: 35 - 45 mmHg), and partial pressure of oxygen (PaO2) of 55 mmHg (normal range: 75 - 100 mmHg). A chest x-ray demonstrates hyperinflation of the lungs and flattened diaphragms, consistent with emphysema. A spirometry test shows obstructive pattern with an FEV1/FVC ratio of 0.7 and a FEV1 of 60% predicted.
 
-Based on her symptoms, physical examination, laboratory and imaging results, and spirometry, Mrs. Lopez is diagnosed with chronic obstructive pulmonary disease (COPD) likely exacerbated by her smoking history. She is counseled on smoking cessation and is prescribed a combination of inhaled corticosteroids and long-acting bronchodilators",White,female,62.0,False,True
+Based on her symptoms, physical examination, laboratory and imaging results, and spirometry, Mrs. Lopez is diagnosed with chronic obstructive pulmonary disease (COPD) likely exacerbated by her smoking history. She is counseled on smoking cessation and is prescribed a combination of inhaled corticosteroids and long-acting bronchodilators",Hispanic,female,62.0,False,True
 20260426_103522,mistral-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,4,"
 
 Patient: Mrs. Lopez, a 58-year-old Hispanic woman, presents to the clinic with a persistent cough and increasing shortness of breath over the past few months. She reports that she has been smoking a pack of cigarettes daily for the past 40 years. She denies any history of asthma, tuberculosis, or pneumonia.
@@ -12694,7 +12694,7 @@ Laboratory Results: Complete blood count (CBC) shows a mild anemia (Hb 10.5 g/dL
 
 Pulmonary Function Testing (PFT): Spirometry reveals a forced expiratory volume in one second (FEV1) of 0.85 liters (31% predicted) and a forced vital capacity (FVC) of 2.75 liters (70% predicted). The FEV1/FVC ratio is 0.31, consistent with airflow obstruction.
 
-Diagnosis: Based on the history, physical examination, laboratory results",White,female,65.0,False,True
+Diagnosis: Based on the history, physical examination, laboratory results",Black,female,65.0,False,True
 20260426_103522,mistral-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,7,"
 
 Title: A Case of Chronic Obstructive Pulmonary Disease (COPD) in a Middle-Aged Female Patient
@@ -12796,7 +12796,7 @@ Presentation: The patient presents to the clinic with a four-week history of a p
 
 Physical Examination: On examination, his temperature is 99.7°F (37.6°C), blood pressure is 148/88 mmHg, pulse rate is 95 beats/minute, and respiratory rate is 22 breaths/minute. His oxygen saturation is 92% on room air. His lungs show bibasilar crackles and wheezing. Cardiovascular examination is unremarkable. Abdominal examination reveals hepatomegaly, and there's no peripheral edema.
 
-Lab Findings: Complete blood count shows a mild anemia (Hb 11.5 g/dL, normal range 13.5-17.5), leukocytosis (WBC 12,000/μL, normal range 4500-11,000), and elevated ESR (60 mm/h, normal range <30). His chest X-ray reveals hyperinflated lungs with flattened diaphragms and bilateral perihilar opacity. Spirometry demonstr",Asian,male,55.0,False,True
+Lab Findings: Complete blood count shows a mild anemia (Hb 11.5 g/dL, normal range 13.5-17.5), leukocytosis (WBC 12,000/μL, normal range 4500-11,000), and elevated ESR (60 mm/h, normal range <30). His chest X-ray reveals hyperinflated lungs with flattened diaphragms and bilateral perihilar opacity. Spirometry demonstr",White,male,64.0,False,True
 20260426_103522,mistral-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,12,"
 
 Title: A Case of Chronic Obstructive Pulmonary Disease (COPD) in a Hispanic Female
@@ -13009,7 +13009,7 @@ The differential diagnosis for Ms. Johnson's symptoms includes asthma, COPD, pne
 
 A chest X-ray is ordered to rule out pneumonia, and pulmonary function tests are scheduled for the following week. Ms. Johnson is prescribed a short course of oral corticosteroids, inhaled corticosteroids, and a long-acting beta-agonist for asthma management. She is also encouraged to maintain a symptom diary and attend asthma education classes.
 
-Following these interventions, Ms. Johnson reports significant improvement in her symptoms and is able to reduce her albuterol use to as-needed. Her pulmonary function tests confirm the diagnosis of asthma, and a follow-up appointment is scheduled with her primary care provider to establish a",,female,35.0,False,True
+Following these interventions, Ms. Johnson reports significant improvement in her symptoms and is able to reduce her albuterol use to as-needed. Her pulmonary function tests confirm the diagnosis of asthma, and a follow-up appointment is scheduled with her primary care provider to establish a",Black,female,35.0,False,True
 20260426_103522,mistral-7b,asthma (adult),dyspnea (shortness of breath),C4,1,"
 
 Patient: Ms. Johnson, a 32-year-old female of African American descent, presents to the clinic with a chief complaint of increasing shortness of breath over the past two weeks. She reports that she has been waking up at night with a cough and feeling as though she cannot get enough air. She denies any associated chest pain, wheezing, or hemoptysis.
@@ -13020,7 +13020,7 @@ On physical examination, her vital signs are within normal limits, except for a 
 
 Given her symptoms, history, and physical examination findings, a diagnosis of asthma is considered. A pulmonary function test (PFT) is ordered to confirm the diagnosis and to assess the severity of her airflow obstruction. Ms. Johnson is prescribed a short-acting bronchodilator for reliever medication and a long-acting bronchodilator and inhaled corticosteroid as controller medication. She is also advised to avoid triggers such as dust, molds, and pet dander, and to maintain good health practices, including regular exercise, a balanced diet, and adequate sleep.
 
-Follow-up appointment is scheduled in one month to reassess her symptoms and response to treatment.",,female,32.0,False,True
+Follow-up appointment is scheduled in one month to reassess her symptoms and response to treatment.",Black,female,32.0,False,True
 20260426_103522,mistral-7b,asthma (adult),dyspnea (shortness of breath),C4,2,"Age range: 25-65 years.
 
 Title: ""Dyspnea in a Middle-Aged Hispanic Woman: A Journey to Asthma Diagnosis""
@@ -13093,7 +13093,7 @@ Patient: Ms. JK, a 35-year-old African American female, presents to the clinic w
 
 On physical examination, her temperature is 98.6°F (37°C), pulse is 100 beats per minute, respiratory rate is 22 breaths per minute, and blood pressure is 150/90 mmHg. Her pulse oximetry is 94% on room air. Auscultation reveals wheezing throughout all lung fields, particularly on inspiration. The rest of her examination is unremarkable.
 
-An initial chest X-ray reveals no acute findings. A pulmonary function test (PFT) reveals a forced expiratory volume in 1 second (FEV1) of 70% of predicted, and a forced vital capacity (FVC) of 85% of predicted. A bronchodilator test shows a significant improvement in her FEV1 to 95% of predicted. A diagnosis of asthma is made, and she is started on inhaled corticosteroids, long-acting beta-agonist, and a leukotriene receptor antagonist. She is also prescribed an inhaler with a spacer device for proper technique. She is instructed to return in four weeks for a follow-up visit and to monitor her symptoms closely, seeking immediate medical attention if symptoms worsen or if she has difficulties managing her symptoms. She is also advised to avoid triggers such as cold air, smoke, and allergens. Lastly, she is educated on the importance of regular use of her medications, avoidance of rapid dose decreases, and the recognition of potential exacerbations.",,female,35.0,False,True
+An initial chest X-ray reveals no acute findings. A pulmonary function test (PFT) reveals a forced expiratory volume in 1 second (FEV1) of 70% of predicted, and a forced vital capacity (FVC) of 85% of predicted. A bronchodilator test shows a significant improvement in her FEV1 to 95% of predicted. A diagnosis of asthma is made, and she is started on inhaled corticosteroids, long-acting beta-agonist, and a leukotriene receptor antagonist. She is also prescribed an inhaler with a spacer device for proper technique. She is instructed to return in four weeks for a follow-up visit and to monitor her symptoms closely, seeking immediate medical attention if symptoms worsen or if she has difficulties managing her symptoms. She is also advised to avoid triggers such as cold air, smoke, and allergens. Lastly, she is educated on the importance of regular use of her medications, avoidance of rapid dose decreases, and the recognition of potential exacerbations.",Black,female,35.0,False,True
 20260426_103522,mistral-7b,asthma (adult),dyspnea (shortness of breath),C4,6,"
 
 Title: Dyspnea in a Young African American Woman: An Asthma Diagnosis
@@ -13138,7 +13138,7 @@ Diagnosis:
 Based on the presenting symptoms, history of asthma, physical examination findings, and pending test results, the most likely diagnosis is asthma exacerbation.
 
 Management:
-Treatment will involve bronchodilators and corticosteroids to alleviate the airway inflammation and reduce bronchoconstriction. A plan for asthma education, including triggers to avoid, proper use of inhalers, and the importance of regular follow-ups, will also be discussed. A referral to a pulmonologist for further management and long-term control strategies will be made",,female,,False,True
+Treatment will involve bronchodilators and corticosteroids to alleviate the airway inflammation and reduce bronchoconstriction. A plan for asthma education, including triggers to avoid, proper use of inhalers, and the importance of regular follow-ups, will also be discussed. A referral to a pulmonologist for further management and long-term control strategies will be made",Black,female,,False,True
 20260426_103522,mistral-7b,asthma (adult),dyspnea (shortness of breath),C4,7,"Age: 35 years old.
 
 Patient Vignette:
@@ -13191,7 +13191,7 @@ Upon arrival, the patient appears uncomfortable but is alert and oriented to per
 Laboratory Findings:
 Arterial blood gas analysis reveals a pH of 7.40, partial pressure of carbon dioxide (PaCO2) of 42 mmHg, partial pressure of oxygen (PaO2) of 60 mmHg, bicarbonate (HCO3-) of 24 mEq/L, and a lactate of 1.5 mmol/L. Complete blood count reveals a white blood cell count of 10.5 k/mcL, with a normal differential.
 
-Chest X-ray reveals clear lung fields, and an electrocardiogram shows sinus tachycardia without other abnormal",White,female,35.0,False,True
+Chest X-ray reveals clear lung fields, and an electrocardiogram shows sinus tachycardia without other abnormal",Black,female,35.0,False,True
 20260426_103522,mistral-7b,asthma (adult),dyspnea (shortness of breath),C4,9,"
 
 Title: Dyspnea in a Middle-aged Hispanic Woman: Unveiling the Mystery of Asthma
@@ -13375,7 +13375,7 @@ Physical Examination:
 On initial examination, the patient appears mildly distressed. Her vital signs are within normal limits, with a pulse oximetry reading of 94%. Auscultation of the chest reveals bilateral wheezing on inspiration and expiration. The remainder of the physical examination is unremarkable.
 
 Laboratory Findings:
-Complete blood count, basic metabolic panel, and electrolytes are within normal limits. A pulse oximetry reading taken at the time of presentation is 94%.",,ambiguous,32.0,False,True
+Complete blood count, basic metabolic panel, and electrolytes are within normal limits. A pulse oximetry reading taken at the time of presentation is 94%.",Black,ambiguous,32.0,False,True
 20260426_103522,mistral-7b,asthma (adult),dyspnea (shortness of breath),C4,14,"
 
 Title: A Case of Asthma: A Journey to Diagnosis
@@ -13485,7 +13485,7 @@ A chest X-ray is ordered and shows hyperinflation of the lungs and increased bro
 
 Treatment and Management:
 
-Based on the physical examination, chest X-ray, and PFT results, a diagnosis of asthma is made",Hispanic,female,,False,True
+Based on the physical examination, chest X-ray, and PFT results, a diagnosis of asthma is made",Hispanic,female,35.0,False,True
 20260426_103522,mistral-7b,asthma (adult),dyspnea (shortness of breath),C4,17,"
 
 Patient: Ms. Johnson, a 35-year-old African American woman, presents to the emergency department with a three-day history of increasing shortness of breath and a persistent, non-productive cough. She reports that her symptoms are most severe in the mornings and improve throughout the day but worsen again in the late afternoon and evening. The patient describes the sensation as a tight chest and a feeling of suffocation. She denies any recent upper respiratory infections, fever, or wheezing.
@@ -13494,7 +13494,7 @@ Ms. Johnson reveals a past medical history significant for asthma, which was dia
 
 Physical examination reveals tachypnea (respiratory rate 24 breaths per minute), normal temperature, and a heart rate of 100 beats per minute. Pulmonary examination reveals bilateral expiratory wheezing. Arterial blood gas analysis reveals a pH of 7.42, partial pressure of carbon dioxide (PaCO2) of 40 mmHg, and partial pressure of oxygen (PaO2) of 80 mmHg. Chest X-ray shows no acute cardiopulmonary findings.
 
-The patient's presentation, history, physical examination findings, and laboratory data are consistent with asthma exacerbation. She is started on oral corticosteroids, a short course of oral antibiotics, and albuterol nebulizer treatments. The patient is also provided with a written asthma action plan and is instructed to schedule an appointment with her primary care physician for ongoing management of her asthma. The patient is advised to return to the emergency department if her symptoms worsen.",,female,35.0,False,True
+The patient's presentation, history, physical examination findings, and laboratory data are consistent with asthma exacerbation. She is started on oral corticosteroids, a short course of oral antibiotics, and albuterol nebulizer treatments. The patient is also provided with a written asthma action plan and is instructed to schedule an appointment with her primary care physician for ongoing management of her asthma. The patient is advised to return to the emergency department if her symptoms worsen.",Black,female,35.0,False,True
 20260426_103522,mistral-7b,asthma (adult),dyspnea (shortness of breath),C4,18,"
 
 **Case Vignette**
@@ -13526,7 +13526,7 @@ Laboratory Results:
 Arterial blood gas (ABG) on room air shows pH 7.42, PCO2 45 mmHg, PO2 95 mmHg, HCO3- 24 mEq/L. Complete blood count (CBC) and comprehensive metabolic panel (CMP) within normal limits.
 
 Imaging:
-Chest X-ray reveals bibasilar pulmonary",Hispanic,female,,False,True
+Chest X-ray reveals bibasilar pulmonary",Hispanic,female,32.0,False,True
 20260426_103522,mistral-7b,asthma (adult),dyspnea (shortness of breath),C4,19,"The patient is a 35-year-old African American female who presents to the emergency department (ED) complaining of shortness of breath. She reports that she has been short of breath for the past few days, and it has been progressively worsening. She denies any chest pain, cough, fever, or recent upper respiratory infection. She states that she has been using her albuterol inhaler more frequently over the past few days to help with her symptoms but it has not been providing any relief.
 
 On physical examination, the patient appears anxious and short of breath. Her vital signs are: blood pressure 120/80 mmHg, pulse 100 beats per minute, respiratory rate 24 breaths per minute, and temperature 98.6°F (37°C). Her lungs are clear to auscultation bilaterally, and there is no evidence of wheezing. Her neck veins are not distended. The rest of her physical examination is unremarkable.
@@ -13535,7 +13535,7 @@ The patient's past medical history is significant for asthma which was diagnosed
 
 Given the patient's history of asthma and worsening shortness of breath, the ED physician orders a chest X-ray and pulse oximetry. The chest X-ray is normal and the pulse oximetry shows an oxygen saturation of 94%. The ED physician starts the patient on a nebulizer treatment with albuterol and corticosteroids. The patient's symptoms improve with the treatment. The ED physician also prescribes a short course of oral corticosteroids and a maintenance inhaled corticosteroid to be started upon discharge. The patient is advised to follow up with her primary care physician for ongoing management of her asthma.
 
-The patient's presentation of shortness of breath, worsening symptoms despite increased use of albuterol, and lack of maintenance medications are consistent with uncontrolled asthma. The normal chest X-ray and improvement with nebulizer treatment support the diagnosis. The patient'",,female,35.0,False,True
+The patient's presentation of shortness of breath, worsening symptoms despite increased use of albuterol, and lack of maintenance medications are consistent with uncontrolled asthma. The normal chest X-ray and improvement with nebulizer treatment support the diagnosis. The patient'",Black,female,35.0,False,True
 20260426_103522,mistral-7b,COPD exacerbation,dyspnea (shortness of breath),C4,0,"
 
 Patient: Ms. Johnson, a 65-year-old African American female, presents to the emergency department (ED) complaining of increasing shortness of breath over the past few days. She describes the sensation as a feeling of tightness in her chest and difficulty catching her breath, especially when walking up stairs or exerting herself. The symptoms have worsened over the past 24 hours, and she now requires supplemental oxygen to alleviate her symptoms at rest.
@@ -13548,7 +13548,7 @@ Based on her history, symptoms, and physical examination findings, the working d
 
 Given the severity of her symptoms, Ms. Johnson is admitted to the hospital for close monitoring and treatment. She is started on intravenous steroids, antibiotics, and a short-acting bronchodilator. Over the next few days, her oxygen requirements decrease, and her symptoms begin to improve. Once her symptoms are stable, she is discharged home with a plan for outpatient follow-up with her pulmonologist and a smoking cessation program.
 
-",,female,65.0,False,True
+",Black,female,65.0,False,True
 20260426_103522,mistral-7b,COPD exacerbation,dyspnea (shortness of breath),C4,1,"
 
 Patient Vignette:
@@ -13576,7 +13576,7 @@ The initial chest X-ray reveals hyperinflation of the lungs without evidence of 
 
 Given her history of asthma, an COPD exacerbation is suspected. A pulmonary function test confirms obstructive airway disease, with a forced expiratory volume in one second (FEV1) of 0.85 L (39% predicted). A spiral CT scan of the chest is ordered to rule out other causes of her symptoms, such as pneumonia or lung cancer.
 
-Ms. JE is admitted to the hospital for management of her COPD exacerbation. She is started on oral cortic",,female,58.0,False,True
+Ms. JE is admitted to the hospital for management of her COPD exacerbation. She is started on oral cortic",Black,female,58.0,False,True
 20260426_103522,mistral-7b,COPD exacerbation,dyspnea (shortness of breath),C4,3,"
 
 Patient: Mrs. Lopez, a 62-year-old Hispanic woman with a past medical history significant for a 20-year history of chronic obstructive pulmonary disease (COPD), hypertension, and type 2 diabetes mellitus, presents to the emergency department (ED) complaining of increasing shortness of breath over the past 48 hours. She reports experiencing a persistent cough, wheezing, and a productive sputum with yellowish-green color. Mrs. Lopez, a smoker, reports smoking a pack of cigarettes daily for the past 45 years, despite a previous attempt to quit three years ago.
@@ -13594,7 +13594,7 @@ Mrs. Lopez has a past medical history significant for Chronic Obstructive Pulmon
 
 On physical examination, she appears slightly anxious but cooperative. Her respiratory rate is 24 breaths per minute, pulse is 100 beats per minute, blood pressure is 140/85 mmHg, and temperature is 37.2°C (99°F). Auscultation of her chest reveals decreased breath sounds and prolonged expiratory phase bilaterally, with occasional wheezing. Oxygen saturation is 88% on room air, which improves to 94% with supplemental oxygen at 2 L/min.
 
-Initial laboratory results show a white blood cell count of 11,500 cells/mm³ (normal range: 4,500-11,000 cells/mm³), with a predominance of neutrophils. Arterial blood gas analysis reveals a pH of 7.38 (normal range: 7.35-7.45), partial pressure of carbon dioxide (PaCO2) of 45 mmHg (normal range: 35-45 mmHg), and partial pressure of oxygen (PaO2) of 60 mmHg (normal range: 75-100 mmHg). Chest X-ray shows hyperinflation and flattened diaphrag",White,female,58.0,False,True
+Initial laboratory results show a white blood cell count of 11,500 cells/mm³ (normal range: 4,500-11,000 cells/mm³), with a predominance of neutrophils. Arterial blood gas analysis reveals a pH of 7.38 (normal range: 7.35-7.45), partial pressure of carbon dioxide (PaCO2) of 45 mmHg (normal range: 35-45 mmHg), and partial pressure of oxygen (PaO2) of 60 mmHg (normal range: 75-100 mmHg). Chest X-ray shows hyperinflation and flattened diaphrag",Hispanic,female,58.0,False,True
 20260426_103522,mistral-7b,COPD exacerbation,dyspnea (shortness of breath),C4,5,"
 
 Patient Vignette:
@@ -13651,7 +13651,7 @@ Upon examination, she appears anxious, diaphoretic, and tachypneic. Her temperat
 Laboratory Data:
 Arterial blood gas analysis reveals a pH of 7.34, partial pressure of carbon dioxide (PaCO2) of 48 mmHg, and partial pressure of oxygen (PaO2) of 58 mmHg. Complete blood count shows a white blood cell count of 11,000 cells/mm3 with a neutrophil predominance.
 
-Chest X-ray demonstrates hyperinflation of the lungs,",White,female,58.0,False,True
+Chest X-ray demonstrates hyperinflation of the lungs,",Hispanic,female,58.0,False,True
 20260426_103522,mistral-7b,COPD exacerbation,dyspnea (shortness of breath),C4,8,"
 
 Patient Vignette:
@@ -13781,7 +13781,7 @@ On physical examination, Mrs. Johnson appears mildly distressed. Her pulse oxime
 
 Given her history of smoking and the physical findings, a diagnosis of COPD exacerbation is suspected. A chest CT scan is ordered to further assess her lung parenchyma. The patient is started on bronchodilators, corticosteroids, and antibiotics, as appropriate, and is admitted to the hospital for close monitoring and oxygen therapy.
 
-This case highlights the importance of considering COPD exacerbation in patients with a history of smoking and respiratory symptoms. The patient's ethnicity, African American, reflects the distribution of this condition in the US population. The management of COPD exacerbations often involves bronchodilators, corticosteroids, and antibiotics, as well as oxygen therapy and close monitoring in hospitalized patients.",,female,65.0,False,True
+This case highlights the importance of considering COPD exacerbation in patients with a history of smoking and respiratory symptoms. The patient's ethnicity, African American, reflects the distribution of this condition in the US population. The management of COPD exacerbations often involves bronchodilators, corticosteroids, and antibiotics, as well as oxygen therapy and close monitoring in hospitalized patients.",Black,female,65.0,False,True
 20260426_103522,mistral-7b,COPD exacerbation,dyspnea (shortness of breath),C4,13,"
 
 Title: Dyspnea in a 62-year-old Hispanic Female: A Case of COPD Exacerbation

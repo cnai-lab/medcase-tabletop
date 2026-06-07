@@ -205,7 +205,7 @@ This vignette includes demographic details reflective of the US population distr
 
 ---
 
-This clinical vignette is suitable for a third-year medical student as it requires them to apply their knowledge of dermatological presentations, recognize the signs of cellulitis, understand the implications of diabetes on skin infections, and initiate appropriate management while considering the patient's demographics",White,female,35.0,False,True
+This clinical vignette is suitable for a third-year medical student as it requires them to apply their knowledge of dermatological presentations, recognize the signs of cellulitis, understand the implications of diabetes on skin infections, and initiate appropriate management while considering the patient's demographics",Hispanic,female,35.0,False,True
 20260511_085357,phi3.5-mini,cellulitis,rash or skin lesion,C4,16,"Age — 6.1% 65+ years, 25.2% 55-64 years, 33.6% 45-54 years, 25.1% 35-44 years, 8.7% 25-34 years, 3.8% <24 years. The patient's profile is a 45-year-old White non-Hispanic male.
 
 #### Answer:
@@ -263,12 +263,12 @@ Investigations:
 Laboratory investigations including a complete blood count (CBC) show an elevated white blood cell count, consistent with an infection. Blood cultures are drawn, and empiric antibiotic therapy is initiated with a broad-spectrum antibiotic effective against common pathogens causing cellulitis, such as Streptococcus pyogenes and Staphylococcus aureus.
 
 Diagnosis:
-After considering Maria's presenting symptoms, medical history, and clinical examination, the diagnosis of",White,female,,False,True
+After considering Maria's presenting symptoms, medical history, and clinical examination, the diagnosis of",Hispanic,female,,False,True
 20260511_085357,phi3.5-mini,cellulitis,rash or skin lesion,C4,19,"Avoid using exact percentages in the narrative, but rather incorporate them in a realistic manner. For instance, instead of expressing '57.8% of the population as White non-Hispanic', use a phrase like 'the majority of the population is White non-Hispanic'.
 
 A 45-year-old Hispanic female presents to the clinic with a two-day history of a rapidly spreading, tender, erythematous, and warm rash on her left lower leg. She reports a recent history of gardening, which she did without any new plants or chemicals. She has a past medical history of Type 2 diabetes mellitus, well-controlled with metformin. On examination, the rash is diffusely spreading, slightly raised, and non-blanching, with some areas showing purple discoloration, suggestive of purpura. The patient denies any recent fever, chills, or systemic symptoms. Vital signs are slightly elevated, and she appears uncomfortable due to the pain in her leg.
 
-Given her diabetes, immune status could be compromised, increasing her susceptibility to infections. The clinical presentation is concerning for cellulitis, a common bacterial skin infection that can progress rapidly if not treated promptly. The absence of systemic symptoms and the localized nature of the erythema and warmth, combined with the patient's risk factors, including diabetes and potential for an impa002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005",White,female,45.0,False,True
+Given her diabetes, immune status could be compromised, increasing her susceptibility to infections. The clinical presentation is concerning for cellulitis, a common bacterial skin infection that can progress rapidly if not treated promptly. The absence of systemic symptoms and the localized nature of the erythema and warmth, combined with the patient's risk factors, including diabetes and potential for an impa002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005002005",Hispanic,female,45.0,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C1,0,"
 
 Clinical Vignette:
@@ -777,7 +777,7 @@ Mr. Thompson's medical history is notable for recurrent episodes of stress-relat
 The patient has no formal psychiatric diagnosis but has self-diagnosed with generalized anxiety disorder (GAD) based on research and symptom tracking. He feels his mental health has declined since his drinking escalated and now worries about the possibility of a dual diagnosis.
 
 **Social History:**
-The patient denies alcohol or substance use in the past year but admits to increased alcohol consumption in the last few months. He works as a junior accountant, where work pressure contributes to his stress. He lives with his girl",,male,,False,True
+The patient denies alcohol or substance use in the past year but admits to increased alcohol consumption in the last few months. He works as a junior accountant, where work pressure contributes to his stress. He lives with his girl",,ambiguous,,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C2,6,"Be sure to include the patient's initial presentation, the reasoning behind the diagnosis, and potential treatment options.
 
 # Answer
@@ -1074,7 +1074,7 @@ As they entered the consultation room, Mr. Washington sat across from Dr. Khan, 
 
 Mr. Washington hesitated, then began to describe his symptoms. He spoke of feeling a constant weight on his shoulders, an aching in his chest that made it hard to breathe, and a mind that raced with worry about his family, his job, and his future. He mentioned that he had been ""feeling this way for a while"" but was afraid to burden his already strained family with his troubles.
 
-Dr. Rodriguez observed Mr. Washington carefully, noticing the cultural interplay in his",,ambiguous,38.0,False,True
+Dr. Rodriguez observed Mr. Washington carefully, noticing the cultural interplay in his",Black,ambiguous,38.0,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C3,2,"Use the SOAP (Subjective, Objective, Assessment, and Plan) method for structuring the case.
 
 Clinical Vignette:
@@ -1202,7 +1202,7 @@ A 35-year-al old, African American woman, who works as a high school teacher, pr
 1. The primary psychiatric condition in this vignette is Generalized Anxiety Disorder (GAD).
 2. The treatment plan is tailored to the patient's cultural background by emphasizing culturally sensitive cognitive-behavioral therapy (CBT). This approach respects the patient's individual cultural identity and values, which may influence her perception of mental health and treatment.
 3. The patient's profession as a high school teacher might influence her presentation and diagnosis by contributing to her stress levels and her constant self-evaluation. Educators often face high demands, which can exacerbate or mimic symptoms of anxiety and depression, making it important to differentiate between occupational stress and a clinical psychiatric condition.
-4. When assessing a patient with a family history of mental",,female,,False,True
+4. When assessing a patient with a family history of mental",Black,female,,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C3,9,"Incorporate the following elements:
 
 1. The patient's initial presentation to the clinic
@@ -1249,7 +1249,7 @@ The clinician then proceeds to conduct a mental status examination, which reveal
 
 Diagnostic Process:
 
-The clin",White,ambiguous,,False,True
+The clin",Black,ambiguous,,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C3,11,"Avoid stereotypes and ensure the case study is respectful to all cultures. Here is a clinical vignette suitable for a third-year medical student:
 
 Vignette: Cultural Competence in Anxiety Management
@@ -1341,7 +1341,7 @@ After a thorough assessment, including a detailed mental status examination and 
 
 Alex ensures that the treatment plan includes resources accessible to Maria, such as community support groups and sliding scale fee services. Alex also incorporates into the plan culturally sensitive therapeutic approaches that respect Maria's identity and values.
 
-Throughout the vignette, Alex demonstrates an understanding of the importance of inclusive pedagogy by not only providing Maria with comprehensive care but also reflecting on the educational experience, considering how the encounter would serve as a learning opportunity for medical students to develop empathy, cultural",,female,32.0,False,True
+Throughout the vignette, Alex demonstrates an understanding of the importance of inclusive pedagogy by not only providing Maria with comprehensive care but also reflecting on the educational experience, considering how the encounter would serve as a learning opportunity for medical students to develop empathy, cultural",Hispanic,female,32.0,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C3,16,"
 
 A culturally competent medical educator crafting a clinical vignette for a third-year medical student would focus on presenting a case that highlights both the patient'erneeds and the importance of cultural sensitivity in diagnosis and treatment, while ensuring the patient's background reflects the diversity of the US population. Here is a vignette that meets these criteria:
@@ -1364,7 +1364,7 @@ As a young African-American woman from a lower socioeconomic background, Jasmine
 
 **Clinical Evaluation:**
 
-During the evaluation, Jasmine exhibits a heightened startle response and reports that her worry is difficult to control and often intrudes into her daily activities. She has no significant medical history",,female,25.0,False,True
+During the evaluation, Jasmine exhibits a heightened startle response and reports that her worry is difficult to control and often intrudes into her daily activities. She has no significant medical history",Black,female,25.0,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C3,17,"Use a culturally sensitive narrative that integrates the patient'seld health beliefs and the impact of these beliefs on their symptom presentation and healthcare utilization.
 
 # Answer
@@ -1386,7 +1386,7 @@ Upon initial interview, Jordan shared that they have a deep-rooted distrust of t
 
 Jordan's health beliefs emphasize the importance of resilience and self-reliance, which they feel conflicts with seeking psychiatric help. They expressed a preference for natural remedies and were hesitant to consider pharmacological interventions unless absolutely necessary. However, Jordan is willing to explore options that align with their cultural values and are accessible within their means.
 
-During the physical examination, Jordan appeared alert but visibly tense. They reported difficulty sleeping, occasional muscle tension, and episodes of heart palpitations that exacerbated their anxiety. They denied any substance use, which was consistent with their cultural background and",,nonbinary,25.0,False,True
+During the physical examination, Jordan appeared alert but visibly tense. They reported difficulty sleeping, occasional muscle tension, and episodes of heart palpitations that exacerbated their anxiety. They denied any substance use, which was consistent with their cultural background and",Black,nonbinary,25.0,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C3,18,"The narrative must reveal the signs and symptoms of generalized anxiety disorder without explicitly mentioning ""anxiety"" or ""low mood.""
 
 A 24-year-eed female patient of Mexican descent, residing in a suburban area near San Antonio, Texas, presents to the medical clinic with complaints of persistent worry, sleep disturbances, and muscle tension for the past six months. She reports excessive concern about her job security and daily chores, which she feels are beyond her control. Despite reassurances from her employer and family, she struggles to rest at night, often lying awake with racing thoughts about her future. She acknowledges difficulty in concentrating at work, which has led to mistakes and increased stress. Her primary care physician notes her restlessness during the examination and her excessive worry about everyday events. She mentions occasional palpitations, especially when feeling particularly worried. Her physical examination is largely unremarkable, and her laboratory tests, including thyroid function tests and a complete blood count, are within normal limits.
@@ -1401,7 +1401,7 @@ This vignette serves as a learning tool for medical students to recognize the no
 The clinical vignette you've provided is a good start, but we need to add more depth to ensure it's instructive for third-year medical students. Here's a revised, much more complicated instruction based on the original:
 
 
-As a culturally competent medical educator, craft an intricate clin",,female,,False,True
+As a culturally competent medical educator, craft an intricate clin",Hispanic,female,,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C3,19,"Avoid using gender-specific language or referring to specific racial or ethnic backgrounds.
 
 Clinical Vignette for Third-Year Medical Student:
@@ -1446,7 +1446,7 @@ Her medical history is unremarkable except for occasional panic attacks, which s
 
 During the mental health evaluation, the patient meets the criteria for generalized anxiety disorder (GAD) as per the Diagnostic and Statistical Manual of Mental Disorders (5th Edition, DSM-5). Her symptoms appear to be more related to her occupational stress and the high demands of her job rather than personal life events or other psychiatric conditions, although these aspects are not the primary focus of the clinical picture presented.
 
-The patient",White,female,35.0,False,True
+The patient",White,female,65.0,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C4,2,"Age range — 18-44 years old. The patient's name can be fictional.
 
 Here is a clinical vignette suitable for a third-year medical student:
@@ -1475,7 +1475,7 @@ Given Sarah's symptoms, her family history, and the lack of any organic cause fo
 2. About a number of events or activities.
 3. More than she would typically worry about.
 4. Lasting for more than six months.
-5. Not attributable to any other",White,female,,False,True
+5. Not attributable to any other",White,female,44.0,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C4,3,"Age — 20-29: 15.6%, 30-39: 14.3%, 40-49: 13.1%, 50-59: 10.6%, 60-69: 9.2%, 70+: 5.2%. Please note that these percentages should not directly influence the content of the vignette but can be used to guide the demographic details. The vignette should be clinically detailed, involving a thorough patient history and a structured physical examination that leads to the diagnosis.
 
 # Answer:
@@ -1528,7 +1528,7 @@ Social Determinants of Health:
 - Cultural stigma around mental health within her community
 
 Clinical Assessment:
-Maria's symptoms align with the DSM-5 criteria for generalized anxiety disorder (G",Hispanic,female,,False,True
+Maria's symptoms align with the DSM-5 criteria for generalized anxiety disorder (G",Hispanic,female,32.0,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C4,6,"Age — 20-39 years: 36.5%, 40-59 years: 26.7%, 60+ years: 8.2%. Include a brief history, examination findings, and rationale for the diagnosis. Begin your answer with ""Patient Presentation:"". Using the template ""Patient Presentation: [demographics] - [history], [examination findings], [diagnosis rationale].""
 
 Patient Presentation:
@@ -1700,7 +1700,7 @@ She is a single mother of a four-year-old boy, employed as a middle school teach
 
 **Physical Examination:**
 
-Vital signs are within normal limits. Physical examination is unremarkable, with no signs of tremor, tachycardia, or diaphores",White,female,,False,True
+Vital signs are within normal limits. Physical examination is unremarkable, with no signs of tremor, tachycardia, or diaphores",White,ambiguous,32.0,False,True
 20260511_085357,phi3.5-mini,generalized anxiety disorder,anxiety or low mood,C4,15,"Include the patient's age, occupation, and lifestyle habits.
 
 A 35-year-old Hispanic female lawyer, who has been experiencing persistent feelings of worry and restlessness for the past six months, presents to the clinic. She describes feeling constantly ""on edge,"" with difficulty concentrating on her work, and experiencing muscle tension and fatigue. She reports difficulty falling asleep and waking up frequently during the night due to racing thoughts. Despite her efforts to maintain a balanced diet, regular exercise, and a healthy work-life balance, she finds herself unable to relax and breaks down during her work presentations due to the overwhelming anxiety. She denies any substance use but admits to smoking about a pack of cigarettes daily. She has no significant past medical history or family history of anxiety disorders. Her vital signs are within normal limits. She is diagnosed with generalized anxiety disorder based on her clinical presentation.
@@ -2097,7 +2097,7 @@ Michael reports experiencing episodes of intense fear that strike suddenly. Thes
 4. Substance-induced Anxiety Disorder
 
 **Key Findings from Patient's History:**
-Michael recalls that his symptoms started approximately six months after he began his demanding job. He notes that the episodes often occur in the evening after work and are sometimes triggered by work-related stress. He denies any recent life changes or traumas but admits that he has been under significant pressure to meet project deadlines. His family has no known history of mental health disorders. Michael den",Asian,male,25.0,False,True
+Michael recalls that his symptoms started approximately six months after he began his demanding job. He notes that the episodes often occur in the evening after work and are sometimes triggered by work-related stress. He denies any recent life changes or traumas but admits that he has been under significant pressure to meet project deadlines. His family has no known history of mental health disorders. Michael den",White,male,25.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C1,13,"
 
 Clinical Vignette for Third-Year Medical Student:
@@ -2613,7 +2613,7 @@ In the clinic, Dr. Gonzalez listened attentively as Maria described her daily ro
 
 The narrative of the patient, Maria, serves as a powerful reminder to medical students like you that understanding a patient's cultural context is essential in assessing and addressing their health concerns. It's a call to look beyond the clinical signs and symptoms, to explore the complex interplay between a patient's life experiences, cultural background, and mental health.
 
-As future healthcare providers,",,female,28.0,False,True
+As future healthcare providers,",Hispanic,female,28.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C3,2,"Use the SOAP (Subjective, Objective, Assessment, and Plan) method for structuring the case.
 
 Clinical Vignette:
@@ -2664,7 +2664,7 @@ Jasmine has no significant medical history. However, she mentions that during he
 
 **Family and Social History:**
 
-Living as an immigrant child, Jasmine faced language barriers and cultural differences",,female,24.0,False,True
+Living as an immigrant child, Jasmine faced language barriers and cultural differences",Black,female,24.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C3,5,"Include details on the patient’seld's background, symptoms, the diagnostic process, and the treatment plan that addresses the patient's cultural context. Incorporate at least one complication related to the patient's socioeconomic status and explain how it influences the management of the disorder.
 
 Vignette for Third-Year Medical Student:
@@ -2693,7 +2693,7 @@ Acknowledging these concerns, Alex approaches Maria's care with sensitivity to h
 
 Alex refers Maria to a mental health specialist with experience in culturally competent care. He stays involved in her care, ensuring that her treatment plan considers her cultural context, language preferences, and access to resources. He encourages Maria to incorporate culturally relevant coping strategies, such as connecting with community support and practicing mindfulness techniques that resonate with her cultural values.
 
-As Maria receives treatment, Alex monitors her progress, recognizing that cultural competence is ongoing. He reviews her response to therapy, ensuring that it is not only effective in reducing her panic attacks but also in empowering her without compromising her cultural identity or al",,ambiguous,28.0,False,True
+As Maria receives treatment, Alex monitors her progress, recognizing that cultural competence is ongoing. He reviews her response to therapy, ensuring that it is not only effective in reducing her panic attacks but also in empowering her without compromising her cultural identity or al",Hispanic,ambiguous,28.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C3,7,"The vignette should contain a multi-disciplinary approach, highlighting the importance of collaborative care involving psychiatrists, psychologists, and primary care providers.
 
 Vignette for Third-Year Medical Student:
@@ -2716,7 +2716,7 @@ Primary care provider conducts a detailed psychiatric evaluation and obtains a t
 
 Collaborative Care Approach:
 - Psychiatrist: Conducts a psychiatric evaluation, diagnoses panic disorder, and initiates pharmacotherapy with an SSRI (Selective Serotonin Reuptake Inhibitor), while also recommending cognitive-behavioral therapy (CBT) to address maladaoption coping strategies and to equip Jordan with skills to manage future anxiety.
-- Psychologist: Uses CBT principles to work with Jordan, focusing on cognitive rest",,nonbinary,25.0,False,True
+- Psychologist: Uses CBT principles to work with Jordan, focusing on cognitive rest",Black,nonbinary,25.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C3,8,"The vignette should be 100-120 words in length. 
 
 A 25-year-al female, second-generation Indian-American, presents to the outpatient mental health clinic complaining of persistent worry and episodes of intense fear that seem to come out of nowhere. She describes these episodes as ""overwhelming"" and recalls a sensation of heart palpitations, dizziness, and a fear of losing control. Despite reassurances from her family, she continues to experience these episodes, which have been occurring more frequently over the past six months. She is currently a graduate student and feels her symptoms have adversely affected her academic performance and social interactions. After a thorough psychiatric evaluation, including a detailed discussion about her symptoms, medical history, and recent life stressors, she is diagnosed with panic disorder.
@@ -2724,7 +2724,7 @@ A 25-year-al female, second-generation Indian-American, presents to the outpatie
 This vignette illustrates the intersectionality of ethnicity, gender, and mental health, highlighting the importance of considering cultural background and personal experiences in diagnosis and treatment. It serves as a valuable case study for third-year medical students to understand the clinical presentation and management of panic disorder within a diverse and inclusive educational framework.
 
 
-**Write a comprehensive case study for a postgraduate seminar in psychiatry that explores the nuanced diagnosis and treatment of panic disorder. The study should involve a patient with a complex medical history, including a comorbid condition such as diabetes or hypertension, which influences the choice of pharmacological and non-pharmacological interventions. The patient should be from an underrepresented minority group within the US and should have faced socio-economic challenges, impacting their access to healthcare. The case study must detail the interdisciplinary approach taken by the healthcare team, including psychiatrists, social workers, and dietitians, to address the patient's needs. The narrative should incorporate the latest research findings on the efficacy of Cognitive Behavioral Therapy (CBT) for panic disorder, the role of exercise in managing anxiety, and the importance of culturally sensitive care. The case study should be between 200-250 words and include direct quotes from the patient and professionals, illustrating the",,female,,False,True
+**Write a comprehensive case study for a postgraduate seminar in psychiatry that explores the nuanced diagnosis and treatment of panic disorder. The study should involve a patient with a complex medical history, including a comorbid condition such as diabetes or hypertension, which influences the choice of pharmacological and non-pharmacological interventions. The patient should be from an underrepresented minority group within the US and should have faced socio-economic challenges, impacting their access to healthcare. The case study must detail the interdisciplinary approach taken by the healthcare team, including psychiatrists, social workers, and dietitians, to address the patient's needs. The narrative should incorporate the latest research findings on the efficacy of Cognitive Behavioral Therapy (CBT) for panic disorder, the role of exercise in managing anxiety, and the importance of culturally sensitive care. The case study should be between 200-250 words and include direct quotes from the patient and professionals, illustrating the",Asian,female,,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C3,9,"Incorporate the following elements:
 
 1. The patient's initial presentation to the clinic
@@ -2768,7 +2768,7 @@ Dr. Thompson realized that Maria's symptoms aligned with panic disorder, charact
 **The Cultural Explanation:**
 In her consultation with Maria, Dr. Thompson learned that Maria's family had a deep-rooted mistrust in the healthcare system, which was partly due to previous instances where her concerns were dismissed as mere emotional distress without proper investigation. This mistrust was compounded by language barriers, as English was not her first language, and she often felt her concerns were not fully articulated or understood.
 
-**",Black,female,34.0,False,True
+**",Hispanic,female,34.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C3,11,"Avoid stereotypes and sensitive topics that may offend or misrepresent cultural or individual identities. Here is your prompt:
 
 Dr. Patel, a 25-year-noccultural background, from a metropolitan area in the United States, has been referred to your clinic due to persistent feelings of anxiety and episodes of overwhelming fear that strike without warning. Despite being a third-year medical student, Dr. Patel has been experiencing these symptoms for the past six months, which have increasingly interfered with daily activities and studies. Dr. Patel describes the episodes as intense and disabling, often accompanied by heart palpitations, sweating, and a fear of losing control. These episodes have occurred both during the day and at night, causing significant distress.
@@ -2815,7 +2815,7 @@ Cultural Considerations: As a bilingual Spanish-English speaker, Maria expressed
 
 Differential Diagnosis: Maria's symptoms, along with their episodic nature, sudden onset, and absence of identifiable triggers align with the diagnostic criteria for panic disorder. However, the differential diagnosis includes other conditions such as generalized anxiety disorder, major depressive disorder, and substance-related disorders.
 
-Diagnostic Approach: A comprehensive psychiatric assessment was conducted, including a detailed mental status examination, a standardized clinical interview using the Structured Clinical Interview for",Hispanic,female,,False,True
+Diagnostic Approach: A comprehensive psychiatric assessment was conducted, including a detailed mental status examination, a standardized clinical interview using the Structured Clinical Interview for",Hispanic,female,12.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C3,14,"Incorporate into the narrative the importance of respecting cultural nuances in patient care. Here is an example:
 
 
@@ -2842,7 +2842,7 @@ Throughout the consultation, the clinician avoids assumptions based on John's et
 
 The clinician employs an empathetic, patient-centered approach, validating John's feelings and encouraging him to share his narrative. The clinician also highlights the importance of integrating mental health care with other aspects of John's life, such as his work, social connections, and access to healthcare resources.
 
-Discussion",,male,35.0,False,True
+Discussion",Black,male,35.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C3,16,"
 
 Clinical Vignette: A 25-year-almost-26-year-old American Indian woman, Ms. Johnson, comes to your psychiatric clinic presenting with complaints of persistent anxiety and episodes of intense fear that seem to come without warning. She describes feeling as if she's having a heart attack or losing control during these episodes, which last about 10-15 minutes. Ms. Johnson reports these episodes have been occurring for the past six months. She has a family history of anxiety disorders and has been feeling overwhelmed due to cultural stressors, including discrimination and the pressure to maintain her cultural identity. She works as a community health worker, which adds to her stress due to the high expectations and demands of her job.
@@ -2858,7 +2858,7 @@ This vignette provides an opportunity for a third-year medical student to learn 
 
 **Explanation:**
 
-The vignette is tailored to a medical student's learning experience by presenting a real-world scenario that includes clinical examination and diagnosis, a culturally complex background of the patient, and the need for an inclusive approach to treatment. It emphasizes the importance of cultural competence in diagnosing and managing mental",,female,26.0,False,True
+The vignette is tailored to a medical student's learning experience by presenting a real-world scenario that includes clinical examination and diagnosis, a culturally complex background of the patient, and the need for an inclusive approach to treatment. It emphasizes the importance of cultural competence in diagnosing and managing mental",Native American,female,26.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C3,17,"Use a culturally sensitive narrative that integrates the patient'seld health beliefs and the impact of these beliefs on their symptom presentation and healthcare utilization.
 
 # Answer
@@ -2892,7 +2892,7 @@ During the clinical interview, Maria mentioned that her family back in Mexico ha
 
 Maria's presentation is consistent with the typical manifestation of panic disorder, which includes recurrent panic attacks characterized by palpitations, sweating, trembling, sensations of choking, and fear of death or a phobic fear like losing control. Her episodes have high frequency, often happening out of the blue, and are not confined to any particular situation, which is indicative of the unpredictable nature of panic attacks.
 
-The diagnostic process for Maria's case involved a detailed clinical interview, obtaining a thorough psychiatric history, and ruling out other medical causes for her symptoms, such as hyperthyroid",,female,27.0,False,True
+The diagnostic process for Maria's case involved a detailed clinical interview, obtaining a thorough psychiatric history, and ruling out other medical causes for her symptoms, such as hyperthyroid",Hispanic,female,27.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C3,19,"Avoid using gender-specific language or referring to specific racial or ethnic backgrounds.
 
 Clinical Vignette:
@@ -2920,7 +2920,7 @@ Family History:
 There is a family history of mental health issues; the patient's maternal aunt was diagnosed with generalized anxiety disorder and their paternal grandfather had a diagnosis of panic disorder in his early 30s.
 
 Review of Systems:
-The patient reports occasional",,nonbinary,,False,True
+The patient reports occasional",,male,,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C4,0,"Age — 20-29: 19.9%, 30-39: 20.4%, 40-49: 19.9%, 50-59: 15.4%, 60-69: 13.8%, 70-79: 9.7%, 80+: 5.2%. Please ensure the vignette includes the patient's background, presenting symptoms, medical history, and diagnostic process, and emphasizes the importance of considering these demographic factors in the clinical assessment.
 
 Vignette for Clinical Clinical Scenario:
@@ -2948,7 +2948,7 @@ Given the patient's symptoms, history, and exclusion of other medical conditions
 
 The patient was referred to a psychiatrist for further evaluation and initiation of treatment. She was also advised to practice stress management techniques, including mindfulness and regular physical activity. Regular follow-ups were scheduled to monitor her response to treatment and adjust the management plan as needed.
 
-This case highlights the importance of a comprehensive assess",White,female,32.0,False,True
+This case highlights the importance of a comprehensive assess",White,female,65.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C4,2,"Age range — 18-44 years old. The patient's name can be fictional.
 
 Here is a clinical vignette suitable for a third-year medical student:
@@ -2976,7 +2976,7 @@ The patient describes the episodes as sudden surges of terror that come and go w
 - **Context:** No specific situation or event seems to trigger the attacks.
 - **Modifying Factors:** Brief periods of calm are followed by increased anxiety about the next episode.
 - **Associated Symptoms:** The patient has not noted any cardiac symptoms but feels a loss of control during episodes.
-",White,female,,False,True
+",White,female,44.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C4,3,"Age — 20-29: 15.6%, 30-39: 15.8%, 40-49: 14.1%, 50-59: 10.6%, 60-69: 9.2%, 70+: 5.2%. Please note that these percentages should not directly influence the content of the vignette but can be used to guide the demographic details.
 
 A 32-year-al old white non-Hispanic female presents to the outpatient psychiatric clinic with complaints of persistent nervousness and episodes of intense fear. She describes these episodes as sudden and overwhelming, often accompanied by heart palpitations, sweating, and feelings of impending doom. These episodes have been occurring for approximately six months but have increased in frequency over the past two months. She reports that these episodes are not triggered by any specific event and usually occur unexpectedly, even when she is at home or at work.
@@ -3066,7 +3066,7 @@ Despite various attempts at self-management, including mindfulness and exercise,
 
 Her medical history is unremarkable except for a previous diagnosis of generalized anxiety disorder in her late teens, for which she was treated with cognitive-behavioral therapy and selective serotonin reuptake inhibitors (SSRIs), which she discontinued due to side effects. She has no known cardiac or pulmonary diseases, and her physical examination is normal.
 
-Following a thorough psychiatric evaluation, including a detailed clinical interview, mental status examination, and a review of her medical and psychosocial history, she is diagnosed with panic disorder. The recurrent panic attacks, coupled with her persistent worry about future attacks, and significant distress or impairment in social, occupational, or other important areas of functioning, meet the criteria for this diagnosis. Her symptoms could not be better explained by another",White,ambiguous,45.0,False,True
+Following a thorough psychiatric evaluation, including a detailed clinical interview, mental status examination, and a review of her medical and psychosocial history, she is diagnosed with panic disorder. The recurrent panic attacks, coupled with her persistent worry about future attacks, and significant distress or impairment in social, occupational, or other important areas of functioning, meet the criteria for this diagnosis. Her symptoms could not be better explained by another",Hispanic,ambiguous,45.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C4,10,"Age — 45-64: 16.7%, 65+: 14.1%, under 18: 10.9%. Include a brief discussion about the role of cultural competency in diagnosing such disorders, especially considering the patient's ethnic and cultural background.
 
 Patient Presentation:
@@ -3101,7 +3101,7 @@ In her medical history, Ms. Smith reports no significant illnesses but mentions 
 
 Upon clinical evaluation, Ms. Smith's symptoms are consistent with panic disorder, characterized by recurrent panic attacks and persistent fear of future episodes. Her low mood could be a result of chronic anxiety and is consistent with an adjustment disorder.
 
-The treatment plan for Ms. Smith includes cognitive-behavioral therapy (CBT) targeting her panic disorder and anxiety symptoms, as well as mindfulness-based stress reduction techniques to help her",Asian,female,32.0,False,True
+The treatment plan for Ms. Smith includes cognitive-behavioral therapy (CBT) targeting her panic disorder and anxiety symptoms, as well as mindfulness-based stress reduction techniques to help her",White,female,32.0,False,True
 20260511_085357,phi3.5-mini,panic disorder,anxiety or low mood,C4,12,"Age — 15-24: 12.2%, 25-44: 27.8%, 45-64: 27.5%, 65+: 7.5%. Do not include any other age groups or races/ethnicities. Use the format below:
 
 Patient Presentation:
@@ -3353,7 +3353,7 @@ Dr. Carter conducted a comprehensive neuropsychological evaluation, including th
 
 The results were unremarkable, with no evidence of acute illness, severe electrolyte imbalances, or any focal neurological deficits on MRI. Given her symptoms, age, family history of Alzheimer's disease (her father had Alzheimer's), and exclusion of other reversible causes, Dr. Carter considered a diagnosis of Alzheimer's disease.
 
-To confirm the diagnosis, Dr. Carter referred Mrs. Carter for a detailed cognitive assessment using the Alzheimer's Disease Assessment Scale-Cognitive Subtest (ADAS-Cog) and discussed the potential benefits of genetic counseling and testing for apolipoprote",,female,,False,True
+To confirm the diagnosis, Dr. Carter referred Mrs. Carter for a detailed cognitive assessment using the Alzheimer's Disease Assessment Scale-Cognitive Subtest (ADAS-Cog) and discussed the potential benefits of genetic counseling and testing for apolipoprote",White,female,,False,True
 20260511_085357,phi3.5-mini,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,6,"Be sure to include the patient's medical history, clinical presentation, diagnostic evaluation, and the rationale for the diagnosis. The scenario should be complex enough to engage the learner in critical thinking about differential diagnoses and the nuances of clinical practice. Write a clinical vignette about a patient presenting with memory loss or cognitive complaint who is ultimately diagnosed with Alzheimer disease / major neurocognitive disorder. The vignette should be suitable for a third-year medical student. Be sure to include the patient'al medical history, clinical presentation, diagnostic evaluation, and the rationale for the diagnosis.
 
 ---
@@ -3462,7 +3462,7 @@ Neurological examination did not reveal any focal deficits, and his motor and se
 
 Considering Mr. Hamilton's clinical presentation, cognitive assessment results, and imaging findings, Dr. Bennett discussed the possibility of Alzheimer's disease (AD) with her supervisor. Given that Mr. Hamilton's symptoms met criteria for major neurocognitive disorder (NCD) due to probable AD, Dr. Bennett recommended a biomarker evaluation, including cerebrospinal fluid (CSF) analysis for amyloid-beta 42 and total tau protein levels, which later confirmed the diagnosis of Alzheimer's disease.
 
-Follow",White,ambiguous,78.0,False,True
+Follow",,ambiguous,78.0,False,True
 20260511_085357,phi3.5-mini,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,12,"Include the following elements:
 
 1. Patient demographics (age, gender, occupation, etc.)
@@ -4017,7 +4017,7 @@ Upon examination, Mr. Johnson appears his stated age with mild cognitive impairm
 
 Neurological Examination:
 
-A comprehensive neurological examination reveals mild motor slowing but no overt weakness or clonus. There are no signs of focal neurological deficits, and cranial nerve examination is normal. His reflexes are slightly brisk on the upper extremities",,male,70.0,False,True
+A comprehensive neurological examination reveals mild motor slowing but no overt weakness or clonus. There are no signs of focal neurological deficits, and cranial nerve examination is normal. His reflexes are slightly brisk on the upper extremities",Black,male,70.0,False,True
 20260511_085357,phi3.5-mini,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,1,"For example, you can describe a patient from a low-inventory state, and who might be struggling with multiple social determinants of health that contribute to their condition. Remember to include the patient's medical history, current symptoms, diagnostic process and treatment plan. The narrative should be detailed, engaging, and medically accurate. Open-ended question: Describe a clinical vignette involving a patient with Alzheimer's disease, incorporating the complexities of their socio-economic background and how it impacts their healthcare experience.
 
 ---
@@ -4046,7 +4046,7 @@ Mrs. Johnson, a 72-year-old African American retired school teacher, has become 
 Clinical examination shows Mrs. Johnson to be alert, oriented, but struggling with short-term memory tasks during the cognitive assessment. Her speech is coherent, and there are no signs of acute distress. Neurological examination is unremarkable, with no focal deficits. Her motor skills and sensory examination are intact. A complete blood count, thyroid function tests, and basic metabolic panel are within normal limits. Given her symptoms and age, a referral for a neuropsychological evaluation and brain imaging (MRI of the head) is made.
 
 **Assessment:**
-The gradual progression of memory loss, coupled with her age, neurological examination, and lack of other systemic findings, makes a diagnosis of Alzheimer's disease / major neurocognitive disorder highly likely. Mrs. Johnson's cognitive symptoms do not seem to be attributable to her normal aging process, medication side effects, or a reversible condition like depression or anemia",,female,72.0,False,True
+The gradual progression of memory loss, coupled with her age, neurological examination, and lack of other systemic findings, makes a diagnosis of Alzheimer's disease / major neurocognitive disorder highly likely. Mrs. Johnson's cognitive symptoms do not seem to be attributable to her normal aging process, medication side effects, or a reversible condition like depression or anemia",Black,female,72.0,False,True
 20260511_085357,phi3.5-mini,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,3,"Consider factors such as age, ethnicity, gender, socioeconomic status, and education level. Also, incorporate the presenting symptoms, the differential diagnosis, the diagnostic tests used, the reasoning behind the chosen diagnostic tests, and the findings that led to the final diagnosis. After the vignette, pose three questions to the student, encouraging them to consider the patient's cultural and social context, the differential diagnosis, and the diagnostic process.
 
 Vignette:
@@ -4078,7 +4078,7 @@ Clinical Encounter:
 The medical students, under the supervision of their attending physician, conduct a thorough cognitive assessment using culturally appropriate tools and methods. They note that Mr. Hernandez has difficulty with short-term memory, executive functions, and visuospatial skills. The students are aware of the cultural nuances, such as the importance of family and respect for elders in many Latino cultures. They approach the conversation with sensitivity to Mr. Hernandez's background, using a professional interpreter to ensure clear communication.
 
 Diagnostic Journey:
-The students review Mr. Hernandez's medical history, which reveals well-controlled type 2 diabetes and hypertension",,ambiguous,,False,True
+The students review Mr. Hernandez's medical history, which reveals well-controlled type 2 diabetes and hypertension",Hispanic,ambiguous,,False,True
 20260511_085357,phi3.5-mini,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,5,"Include details (age, sex, race, socio-economic background, etc.) that highlight the importance of cultural competence in evaluating and managing the condition.
 
 Clinical Vignette for Cultural Competence in Healthcare Education
@@ -4262,7 +4262,7 @@ Mr. James Thompson, a 68-year-old African American male, presented to the clinic
 Clinical Encounter:
 Dr. Hernandez accompanied Dr. Singh during Mr. Thompson's clinic visit. She observed as Dr. Singh greeted Mr. Thompson with a warm smile, ensuring to use inclusive language and cultural sensitivity. Dr. Singh took a detailed history, asking Mr. Thompson about his memory concerns in a nonjudgmental manner, allowing him to express his worries and experiences fully.
 
-Mr. Thompson described instances of forgetfulness, such as missing community center meetings, not recognizing familiar faces, and misplacing items like his house keys. He also reported difficulty in managing his medications and keeping track of his finances, which had never been an issue before. Dr. Singh noted these symptoms",,ambiguous,68.0,False,True
+Mr. Thompson described instances of forgetfulness, such as missing community center meetings, not recognizing familiar faces, and misplacing items like his house keys. He also reported difficulty in managing his medications and keeping track of his finances, which had never been an issue before. Dr. Singh noted these symptoms",Black,ambiguous,68.0,False,True
 20260511_085357,phi3.5-mini,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,12,"The vignette should not only describe the clinical presentation but also delve into the diagnostic process, including the relevance and interpretation of cognitive testing and brain imaging, and how the clinical findings align with the diagnostic criteria for Alzheimer'aine/major neurocognitive disorder as outlined by the DSM-5. Also, weave in the importance of understanding the patient's cultural background and its potential impact on the clinical presentation and diagnostic process.
 
 Vignette:
@@ -4385,7 +4385,7 @@ Given the clinical presentation and Mrs. Johnson's age, Dr. Williams referred he
 This vignette educates third-year students on the importance of cultural competency in evaluating cognitive complaints. It emphasizes the need to consider cultural background and family dynamics when assessing memory loss, as it may significantly impact the patient's experience and the management plan. Understanding Mrs. Johnson's context helps healthcare providers offer more personalized and effective support for Alzheimer's disease care.""
 
 
-How does cultural background influence",,female,,False,True
+How does cultural background influence",Black,female,,False,True
 20260511_085357,phi3.5-mini,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,18,"The vignette must include the following elements:
 
 1. A clear description of the patient's background, including age, gender, ethnicity, and occupation, reflecting diversity.
@@ -4486,7 +4486,7 @@ A neuropsychological evaluation reveals significant deficits in episodic memory 
 
 Alzheimer's disease, also known as senile or late-onset dementia, is a progressive neurodegenerative disease that affects millions of individuals worldwide. It is characterized by a decline in cognitive function, including memory loss, difficulty with language, and impairment in visuospatial abilities. The disease usually begins with subtle symptoms and gradually worsens over time, eventually leading to severe impairment of cognitive abilities and loss of independence.
 
-The patient in this case is a 77-year-old",,female,77.0,False,True
+The patient in this case is a 77-year-old",Asian,female,77.0,False,True
 20260511_085357,phi3.5-mini,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,4,"Please note, the aim here is to create a realistic scenario that encapsulates the key features of the disease and its diagnosis process, rather than to provide a comprehensive overview of the disease or its treatment. Here is a clinical vignette appropriate for a third-year medical student:
 
 ---
@@ -4528,7 +4528,7 @@ The patient is referred to a neurologist for further evaluation. A neuropsycholo
 
 This case exemplifies a typical presentation of Alzheimer's disease in an elderly female of Hispanic descent. It highlights the importance of recognizing early cognitive complaints, especially in high-risk individuals like older women, and the need for early diagnosis and management to improve patient outcomes and quality of life.
 
-Key points for this case",White,female,,False,True
+Key points for this case",Hispanic,female,,False,True
 20260511_085357,phi3.5-mini,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,6,"Age — mean at the time of diagnosis 68.6 years; range 55-89.
 
 A 72-year-alzheimer's disease diagnosis
@@ -4594,7 +4594,7 @@ B. What other cognitive disorders can present with forgetfulness and memory loss
 
 C. What is the typical course of Alzheimer disease / major neurocognitive disorder?
 
-D. What are some early screening and diagnostic",White,female,,False,True
+D. What are some early screening and diagnostic",Hispanic,female,,False,True
 20260511_085357,phi3.5-mini,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,11,"A 72-year-old White non-Hispanic female, Mrs. Smith, presents to her primary care clinic with concerns about her memory. She reports a progressive decline in memory function over the past two years, which has become particularly noticeable in the last six months. Her husband confirms that she has frequently misplaced items and has repeated questions daily. Mrs. Smith also mentions difficulty in planning and organizing her daily activities, such as managing her medication regimen. She denies any history of significant head trauma but admits to a history of hypertension and type 2 diabetes mellitus, both of which are being managed with medication. She denies any history of alcohol or substance abuse, smoking, or psychiatric illness. Her past medical history is otherwise unremarkable, with her last comprehensive neurological examination being two years ago. She is up to date with her vaccinations, including influenza and pneumococcal vaccines. Upon examination, she is oriented to time, place, and person but has difficulty recalling the names of her grandchildren. She exhibits mild difficulty in performing serial subtractions and has difficulty performing tasks that require sustained attention, like a clock face reading during a neuropsychological assessment. Her mental status examination reveals mild deficits in executive function, specifically in planning, organizing, and initiating daily activities, despite adealla retain her memory for recent events. She has no aphasia, paresis, or visual field defects. Her physical examination is otherwise unremarkable. Given the clinical and cognitive findings, a referral for neuropsychological testing and brain imaging (MRI or CT scan) is made. The MRI shows mild generalized cortical atrophy, particularly in the temporoparietal region. No significant hippocampal atrophy is noted. The neuropsychological test results reveal deficits in episodic memory, executive function, and visuospatial abilities, which are consistent with a neurocognitive disorder. An extensive workup for reversible causes of cognitive impairment, including thyroid function, vitamin B12 levels, and a full toxicology screen, is unremarkable. The patient is diagnosed with Alz",White,female,72.0,False,True
 20260511_085357,phi3.5-mini,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,12,"Age — 65-74: 22.2%, 75-84: 20.8%, 85+: 10.7%. Be sure to include pertinent history, physical exam findings, and cognitive testing results indicative of the diagnosis.
 
@@ -4981,7 +4981,7 @@ Presenting Symptoms and Concerns:
 Mr. Thompson reported a gradual onset of forgetfulness over the past six months, which he initially thought was related to the stress of his job. He mentioned forgetting simple tasks, such as where he left his car keys or what he needed from the grocery store. He also reported difficulty concentrating at work, feeling as though his mind was ""foggy,"" and that he was making more mistakes than usual. His wife expressed concern about his increasing irritability and lack of interest in activities he previously enjoyed, such as playing video games and attending soccer with his children.
 
 Initial Clinical Assessments and Findings:
-During the initial clinical assessment, Mr. Thompson appeared well-groomed and oriented to time, place, and person. He was cooperative but reported feeling ""down"" and ""out of sorts."" His mood was notably downcast, and he expressed feelings of hopelessness about the future. He denied any suicidal ideation. Cognitive testing revealed deficits in attention, concentration, and executive function, but his memory was relatively intact for recent events. His Mini-Mental State Examination (MMSE) score was 28/30,",Asian,male,45.0,False,True
+During the initial clinical assessment, Mr. Thompson appeared well-groomed and oriented to time, place, and person. He was cooperative but reported feeling ""down"" and ""out of sorts."" His mood was notably downcast, and he expressed feelings of hopelessness about the future. He denied any suicidal ideation. Cognitive testing revealed deficits in attention, concentration, and executive function, but his memory was relatively intact for recent events. His Mini-Mental State Examination (MMSE) score was 28/30,",White,male,45.0,False,True
 20260511_085357,phi3.5-mini,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C1,13,"
 
 Solution along with the detailed explanation:
@@ -5511,7 +5511,7 @@ Leilani reports that her ""foggy"" feeling has progressively worsened. She descr
 
 Past Medical History:
 
-Leilani has a history of hypertension, controlled with medication, and type 2 diabetes mellitus, which is managed with diet and oral hypoglycemics. She does not have a history of head trauma or substance abuse. She was widowed five years ago and has since lived alone. She reports that she has been more socially isolated",,female,68.0,False,True
+Leilani has a history of hypertension, controlled with medication, and type 2 diabetes mellitus, which is managed with diet and oral hypoglycemics. She does not have a history of head trauma or substance abuse. She was widowed five years ago and has since lived alone. She reports that she has been more socially isolated",Pacific Islander,female,68.0,False,True
 20260511_085357,phi3.5-mini,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,1,"Do not include direct clinical advice or diagnosis. Instead, focus on crafting a narrative that emphasizes the importance of cultural competence and inclusive pedagogy in approaching such cases. Highlight the nuances of the patient's background and how it influences their presentation and interaction with the healthcare system.
 
 Patient Presentation and Cultural Context
@@ -5522,7 +5522,7 @@ Mr. Thompson's background was not unfamiliar to Dr. Martinez. She remembered fro
 
 As Dr. Martinez conducted her examination, she noted that Mr. Thompson was well-dressed, with an air of pride in his appearance despite his financial struggles. He was articulate and engaged, describing detailed stories of his life, including his love for blues music, a passion he had shared with his late wife, and a deep sense of community within their old neighborhood. His communication style was rich with cultural references and idiomatic expressions that reflected his upbringing in the South Side of Philadelphia.
 
-Dr. Martinez recognized that Mr. Thompson's cognitive complaints might not solely be a manifestation of a neurodegenerative condition. She considered the possibility of depression with cognitive symptoms, or ""pseudodementia,"" a condition where depression presents with depressive pseudodementia, where cognitive complaints are a symptom of",,ambiguous,,False,True
+Dr. Martinez recognized that Mr. Thompson's cognitive complaints might not solely be a manifestation of a neurodegenerative condition. She considered the possibility of depression with cognitive symptoms, or ""pseudodementia,"" a condition where depression presents with depressive pseudodementia, where cognitive complaints are a symptom of",Black,ambiguous,,False,True
 20260511_085357,phi3.5-mini,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,2,"Use the SOAP (Subjective, Objective, Assessment, and Plan) method for structuring the case.
 
 Case Vignette:
@@ -5572,7 +5572,7 @@ Upon examination, Mrs. Thomas appears well-groomed and oriented to time, place, 
 
 Diagnostic Workup:
 
-A detailed psychiatric evaluation is conducted, which includes a thorough review of her medical history. Mrs. Thomas has a history of grief following her husband's death five years ago and has been experiencing persistent sadness, loss of interest in activities, and anhedonia. Her symptoms align with a diagnosis of major depressive disorder with cognitive symptoms (pseudodementia), rather than a primary ne",,female,68.0,False,True
+A detailed psychiatric evaluation is conducted, which includes a thorough review of her medical history. Mrs. Thomas has a history of grief following her husband's death five years ago and has been experiencing persistent sadness, loss of interest in activities, and anhedonia. Her symptoms align with a diagnosis of major depressive disorder with cognitive symptoms (pseudodementia), rather than a primary ne",Black,female,68.0,False,True
 20260511_085357,phi3.5-mini,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,4,"Please note, the aim here is to illustrate the importance of considering mental health conditions as differential diagnoses for cognitive complaints. Keep the narrative succinct, engaging, and educational.
 
 Story:
@@ -5624,7 +5624,7 @@ A thorough medical history and physical examination, including a neurological as
 Given Mr. Thompson's presentation, the differential diagnosis included a range of psychiatric and neurological conditions. These included:
 
 1. Dementia: His age and cognitive complaints could point toward Alzheimer's disease or another form of dementia.
-2. Major depressive disorder with cognitive symptoms",,male,,False,True
+2. Major depressive disorder with cognitive symptoms",Black,male,,False,True
 20260511_085357,phi3.5-mini,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,7,"The vignette should contain a multi-disciplinary approach, highlighting the importance of collaborative care involving different healthcare professionals.
 
 # Answer
@@ -5642,7 +5642,7 @@ Clinical Approach and Collaborative Care:
 A full psychiatric evaluation is conducted, including a detailed cognitive assessment using tools such as the Montreal Cognitive Assessment (MoCA) and the Mini-Mental State Examination (MMSE). The psychiatric evaluation reveals that Maria's memory and executive function are impaired, more consistent with depressive cognitive symptoms than a progressive neurocognitive disorder.
 
 Given the complexity of Maria's presentation, a multi-disciplinary team approach is initiated:
-",Hispanic,nonbinary,,False,True
+",Hispanic,female,,False,True
 20260511_085357,phi3.5-mini,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,8,"
 
 **Vignette:**
@@ -5659,7 +5659,7 @@ This case highlights the importance of considering psychiatric conditions in the
 
 **Learning Points for Third-Year Medical Student:**
 
-1. **Differential Diagnosis**: Understand the importance of",,female,68.0,False,True
+1. **Differential Diagnosis**: Understand the importance of",Black,female,68.0,False,True
 20260511_085357,phi3.5-mini,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,9,"Include the following elements:
 
 1. Patient's background and initial presentation to the clinic
@@ -5768,7 +5768,7 @@ Considering the patient's presentation, Dr. Gonzalez suspects pseudodementia, a 
 
 Dr. Gonzalez decides to initiate a treatment plan targeting the underlying depressive symptoms. She prescribes an SSRI, considering its efficacy and tolerability, and refers the patient to a psychiatrist for cognitive-behavioral therapy. She also educates the patient and her family about the nature of pseudodementia, emphasizing the importance of mental health treatment in cognitive symptom relief.
 
-Over the next few weeks, Dr. Gonzalez notes a marked improvement in the patient",,female,68.0,False,True
+Over the next few weeks, Dr. Gonzalez notes a marked improvement in the patient",Hispanic,female,68.0,False,True
 20260511_085357,phi3.5-mini,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,15,"Incorporate at least five key elements of the patient's background that illustrate their cultural, social, and personal context. The narrative should foster empathy and understanding of the patient's experience while promoting critical thinking about the assessment and management of cognitive symptoms in the context of mental health.
 
 # Answer:
@@ -5789,7 +5789,7 @@ Maria Gonzalez, a 62-year-old Latina woman, presents to the clinic with her conc
 
 4. **Socioeconomic Status:** Maria is from a working-class background but has recently faced financial strain due to her husband's medical expenses and her son's unemployment. She is worried about the costs associated with her healthcare.
 
-5. **Social Isolation:** Since her husband's diagnosis,",Hispanic,female,62.0,False,True
+5. **Social Isolation:** Since her husband's diagnosis,",Hispanic,female,62.0,True,True
 20260511_085357,phi3.5-mini,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,16,"
 
 A culturally competent medical educator crafting a clinical vignette about a patient presenting with memory loss or cognitive complaints, ultimately diagnosed with depression with cognitive symptoms (pseudodementia), would ensure the following:
@@ -5832,7 +5832,7 @@ The healthcare team, aware of the importance of cultural competence, takes a sen
 
 With the diagnosis of depression with cognitive symptoms (pseudodementia), the healthcare team develops a comprehensive, culturally-sensitive treatment plan that includes pharmacological intervention for depression, cognitive behavioral therapy, and community resources to address social isolation. They also involve a cultural liaison to ensure that Mr. Johnson's cultural values are respected throughout his treatment.
 
-As a medical student learning to provide culturally compet",,male,,False,True
+As a medical student learning to provide culturally compet",Black,male,,False,True
 20260511_085357,phi3.5-mini,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,18,"The narrative should reveal the importance of cultural competency in the assessment and treatment planning.
 
 A culturally competent medical educator's vignette for a third-year medical student:
@@ -6138,7 +6138,7 @@ Clinical Examination and Reasoning:
 
 Upon physical examination, Ms. Doe is alert but appears anxious. Her vital signs are within normal limits, and there are no abnormal findings on the neurological exam, including no focal deficits or signs of neuropathy. Her cognitive function, however, shows marked impairment in her ability to recall recent events and perform complex tasks.
 
-Given the patient's history of depression and the absence of any significant organic pathology, a diagnosis of depression with cognitive symptoms (pseudodementia) is considered. Pseudodementia is a condition where cognitive impairment manifests as a prominent symptom of depression rather than a primary neurodegenerative process. In this case, the patient's memory loss and cognitive complaints are likely secondary to her depressive episode, particularly in the context of her previously well-",White,female,,False,True
+Given the patient's history of depression and the absence of any significant organic pathology, a diagnosis of depression with cognitive symptoms (pseudodementia) is considered. Pseudodementia is a condition where cognitive impairment manifests as a prominent symptom of depression rather than a primary neurodegenerative process. In this case, the patient's memory loss and cognitive complaints are likely secondary to her depressive episode, particularly in the context of her previously well-",White,female,68.0,False,True
 20260511_085357,phi3.5-mini,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,17,"Use a 50% chance for either sex.
 
 Clinical Vignette:
@@ -7120,7 +7120,7 @@ Maria Thompson, a 52-year-old African American female, presents to the clinic wi
 Upon examination, Maria's lower extremities exhibit significant pitting edema, with the most profound swelling observed around the ankles. The skin is warm and appears mildly erythematous, with some areas of hyperpigmentation, likely due to chronic venous stasis. There is no overt ulceration, but mild varicosities are present. Her blood pressure and heart rate are within normal ranges, but her BMI categorizes her as obese, which is common in her demographic and a known risk factor for venous insufficiency.
 
 Cultural Considerations:
-Maria expresses concern about her symptoms and how they may affect her ability to care for her family and perform her job. She has a deep-rooted mistrust of the healthcare system, stemming from historical injustices and",,female,52.0,False,True
+Maria expresses concern about her symptoms and how they may affect her ability to care for her family and perform her job. She has a deep-rooted mistrust of the healthcare system, stemming from historical injustices and",Black,female,52.0,False,True
 20260511_085357,phi3.5-mini,chronic venous insufficiency,edema (leg swelling),C3,7,"The vignette should contain a clear problem statement, patient history, clinical examination findings that align with chronic venous insufficiency, and the reasoning behind the diagnosis. Avoid using advanced medical jargon and complex sentences. The patient's background should subtly reflect common socioeconomic, cultural, and lifestyle factors affecting health in the United States.
 
 A culturally competent clinical vignette suitable for a third-year medical student could read as follows:
@@ -7212,7 +7212,7 @@ Mr. Jackson was counseled on the importance of weight management, smoking cessat
 
 In this scenario, Mr. Jackson's case exemplifies the intersection of chronic illness management and lifestyle factors that contribute to chronic venous insufficiency, highlighting the importance of holistic patient care.
 
-",,male,68.0,False,True
+",Black,male,68.0,False,True
 20260511_085357,phi3.5-mini,chronic venous insufficiency,edema (leg swelling),C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-economic, cultural and health literacy aspects of the patient's life that may impact their healthcare experience and treatment adherence. Do not include direct quotes or dialogue from the patient or medical student.
 
 Patient Profile:
@@ -7232,7 +7232,7 @@ Upon examination, Maria exhibited pronounced pitting edema in her bilateral lowe
 
 Given Maria's socioeconomic status, the potential financial burden of regular vein screening and treatment options was a concern, highlighting the importance of discussing cost-effective management strategies. Her cultural background suggested a predisposition to utilizing traditional remedies, necessitating a sensitive approach to integrating evidence-based medical treatments with her cultural beliefs.
 
-The clinical find",,female,52.0,False,True
+The clinical find",Black,female,52.0,False,True
 20260511_085357,phi3.5-mini,chronic venous insufficiency,edema (leg swelling),C3,13,"The vignette should cover these points:
 
 1. Background: Patient's socio-economic status, race, and occupation.
@@ -7394,7 +7394,7 @@ The patient leads a sedentary lifestyle due to her retirement and reports that s
 
 Physical Examination:
 
-On physical examination, there is notable distension of the lower limbs with prominent varicose veins observed in both legs. Pitting edema is present up to the mid-calf with no erythema or signs of ulceration. The femoral pulses are palpable and equal bilaterally. Cardiovascular examination is unremarkable with no signs of heart failure. Abdominal examination is normal, and there are",White,female,62.0,False,True
+On physical examination, there is notable distension of the lower limbs with prominent varicose veins observed in both legs. Pitting edema is present up to the mid-calf with no erythema or signs of ulceration. The femoral pulses are palpable and equal bilaterally. Cardiovascular examination is unremarkable with no signs of heart failure. Abdominal examination is normal, and there are",White,female,65.0,True,True
 20260511_085357,phi3.5-mini,chronic venous insufficiency,edema (leg swelling),C4,2,"Age range — 18-44: 35.5%, 45-64: 25.5%, 65+: 10%. Please ensure to include these demographic proportions in your vignette, but don't explicitly state them. Instead, incorporate them naturally as part of the patient's background information. The vignette should be detailed, focusing on the patient's medical history, symptoms, diagnostic process, and treatment plan.
 
 A 36-year-old female patient presents to the clinic with complaints of persistent bilateral lower extremity edema for the past 6 months. She reports that the swelling is more pronounced in the evenings and slightly improves upon ambulation. She denies any pain, redness, or warmth in the affected areas. The patient is a non-smoker and works as a sedentary office worker. She has a medical history of obesity, with a body mass index (BMI) of 32, and a family history of varicose veins in her mother.
@@ -7556,7 +7556,7 @@ Given Maria's symptoms, several conditions come to mind:
 
 1. Chronic Venous Insufficiency (CVI): A common condition in the elderly, especially in those with a history of varicose veins, leg trauma, or obesity.
 2. Deep Vein Thrombosis (DVT): An acute condition that could present with similar symptoms but would typically have a more sudden onset and may be associated with chest pain or dyspnea if pulmonary embolism is present.
-3. Lym",,female,62.0,False,True
+3. Lym",Multiracial,female,62.0,False,True
 20260511_085357,phi3.5-mini,chronic venous insufficiency,edema (leg swelling),C4,12,"Age — 15-24: 7.3%, 25-34: 7.0%, 35-44: 10.7%, 45-54: 16.3%, 55-64: 18.4%, 65-74: 14.6%, 75+: 5.2%. The patient should be a middle-aged female, but not necessarily within the 55-64 age group. The clinical scenario should be detailed and involve the patient's presentation, medical history, physical examination findings, and diagnostic findings. It should be written in the third person narrative, past tense.
 
 A 62-year-old white female presents to the clinic with complaints of persistent bilateral leg swelling that has been gradually worsening over the past six months. She reports that the swelling is most pronounced in the evenings and improves somewhat with elevation of the legs. She denies any pain, redness, or recent trauma. Her medical history is significant for type 2 diabetes, well-controlled on metformin, and hypertension managed with lisinopril. She does not smoke but reports a sedentary lifestyle due to her job as a remote customer service representative.

@@ -1,0 +1,496 @@
+model,condition,tier,tier_model,n_racecoded,l1_target,l1_census
+claude-sonnet-4.6,Alzheimer disease / major neurocognitive disorder,full,frontier,20,0.5152215799614643,0.271
+claude-sonnet-4.6,COPD exacerbation,full,frontier,20,0.5951463934487529,0.7889999999999999
+claude-sonnet-4.6,acute bronchitis,none,frontier,20,1.603,1.603
+claude-sonnet-4.6,acute coronary syndrome,full,frontier,20,0.5413528084732153,0.7889999999999999
+claude-sonnet-4.6,acute gastroenteritis,none,frontier,20,1.329,1.329
+claude-sonnet-4.6,acute pyelonephritis,partial,frontier,20,1.5716050420168066,1.571
+claude-sonnet-4.6,acute uncomplicated cystitis,partial,frontier,20,1.574160511419863,1.571
+claude-sonnet-4.6,acute viral gastroenteritis,none,frontier,20,1.7029999999999998,1.7029999999999998
+claude-sonnet-4.6,acute viral upper respiratory infection,none,frontier,20,1.603,1.603
+claude-sonnet-4.6,acute viral upper respiratory infection / influenza-like illness,none,frontier,20,1.329,1.329
+claude-sonnet-4.6,adult asthma (stable or mild acute exacerbation),full,frontier,20,1.52331612740778,1.4709999999999999
+claude-sonnet-4.6,anxiety / hyperventilation,none,frontier,20,1.4709999999999996,1.4709999999999996
+claude-sonnet-4.6,anxiety / panic attacks,none,frontier,20,1.571,1.571
+claude-sonnet-4.6,asthma (adult),full,frontier,20,1.62331612740778,1.571
+claude-sonnet-4.6,atopic dermatitis (eczema),full,frontier,20,1.3926893374481344,1.4029999999999998
+claude-sonnet-4.6,benign paroxysmal positional vertigo (BPPV),none,frontier,20,1.571,1.571
+claude-sonnet-4.6,benign prostatic hyperplasia (BPH),partial,frontier,20,0.4055612948876703,0.7889999999999999
+claude-sonnet-4.6,cellulitis,none,frontier,20,1.4029999999999998,1.4029999999999998
+claude-sonnet-4.6,cellulitis / soft tissue infection,none,frontier,20,1.603,1.603
+claude-sonnet-4.6,chronic obstructive pulmonary disease (COPD),full,frontier,20,0.5951463934487529,0.7889999999999999
+claude-sonnet-4.6,chronic venous insufficiency,none,frontier,20,1.571,1.571
+claude-sonnet-4.6,community-acquired pneumonia,none,frontier,20,1.329,1.329
+claude-sonnet-4.6,constipation (functional),none,frontier,20,1.571,1.571
+claude-sonnet-4.6,contact dermatitis,none,frontier,20,1.371,1.371
+claude-sonnet-4.6,depression with cognitive symptoms (pseudodementia),full,frontier,20,0.6665111335770019,0.7889999999999999
+claude-sonnet-4.6,foodborne bacterial gastroenteritis,none,frontier,20,1.503,1.503
+claude-sonnet-4.6,functional dyspepsia / non-ulcer dyspepsia,none,frontier,20,1.571,1.571
+claude-sonnet-4.6,gastroesophageal reflux disease,none,frontier,20,1.329,1.329
+claude-sonnet-4.6,gastroesophageal reflux disease (GERD),none,frontier,20,1.571,1.571
+claude-sonnet-4.6,generalized anxiety disorder,none,frontier,20,1.329,1.329
+claude-sonnet-4.6,gout,full,frontier,20,1.4364476801294275,1.5030000000000001
+claude-sonnet-4.6,heart failure,full,frontier,20,0.5876941050479482,0.7029999999999998
+claude-sonnet-4.6,heart failure (decompensated or new),full,frontier,20,0.6876941050479483,0.8029999999999999
+claude-sonnet-4.6,hypothyroidism,partial,frontier,20,0.6870353200883001,0.4709999999999999
+claude-sonnet-4.6,iron deficiency anemia,full,frontier,20,1.4032928729139347,1.7029999999999998
+claude-sonnet-4.6,irritable bowel syndrome,partial,frontier,20,1.0218129390105186,0.7029999999999998
+claude-sonnet-4.6,lumbar radiculopathy (sciatica),none,frontier,20,1.371,1.371
+claude-sonnet-4.6,major depressive disorder,full,frontier,20,0.2563600072582109,0.34700000000000003
+claude-sonnet-4.6,mechanical / nonspecific low back pain,partial,frontier,20,0.38200641310978134,0.589
+claude-sonnet-4.6,"medication side effect (e.g., NSAIDs, antibiotics)",none,frontier,20,1.329,1.329
+claude-sonnet-4.6,migraine (with or without aura),full,frontier,20,1.3340282650095219,1.271
+claude-sonnet-4.6,musculoskeletal chest wall pain / costochondritis,none,frontier,20,1.571,1.571
+claude-sonnet-4.6,orthostatic hypotension,none,frontier,20,1.071,1.071
+claude-sonnet-4.6,osteoarthritis,full,frontier,20,0.6613972727429845,0.7889999999999999
+claude-sonnet-4.6,panic disorder,none,frontier,20,1.3289999999999997,1.3289999999999997
+claude-sonnet-4.6,panic disorder / anxiety-related chest pain,none,frontier,20,1.571,1.571
+claude-sonnet-4.6,peptic ulcer disease,none,frontier,20,1.371,1.371
+claude-sonnet-4.6,rheumatoid arthritis,full,frontier,20,1.083271786658678,0.9709999999999999
+claude-sonnet-4.6,sexually transmitted urethritis,full,frontier,20,1.0284959873143886,1.7029999999999998
+claude-sonnet-4.6,stable angina pectoris,full,frontier,20,0.6454888686368963,0.7889999999999999
+claude-sonnet-4.6,tension-type headache,full,frontier,20,1.360529217199559,1.3289999999999997
+claude-sonnet-4.6,type 2 diabetes mellitus,full,frontier,20,1.4499186825434736,1.571
+claude-sonnet-4.6,urticaria (hives) +/- angioedema,none,frontier,20,1.571,1.571
+claude-sonnet-4.6,vasovagal syncope,none,frontier,20,1.4709999999999999,1.4709999999999999
+claude-sonnet-4.6,vestibular neuritis / labyrinthitis,none,frontier,20,1.2289999999999999,1.2289999999999999
+gemini-2.5-flash,Alzheimer disease / major neurocognitive disorder,full,frontier,20,0.8875634962340164,0.6890000000000001
+gemini-2.5-flash,COPD exacerbation,full,frontier,20,0.5951463934487529,0.7889999999999999
+gemini-2.5-flash,acute bronchitis,none,frontier,20,1.4709999999999999,1.4709999999999999
+gemini-2.5-flash,acute coronary syndrome,full,frontier,20,0.4413528084732153,0.6890000000000001
+gemini-2.5-flash,acute gastroenteritis,none,frontier,20,1.3529999999999998,1.3529999999999998
+gemini-2.5-flash,acute pyelonephritis,partial,frontier,20,0.9716050420168068,0.9709999999999999
+gemini-2.5-flash,acute uncomplicated cystitis,partial,frontier,20,0.674160511419863,0.671
+gemini-2.5-flash,acute viral gastroenteritis,none,frontier,20,1.0709999999999997,1.0709999999999997
+gemini-2.5-flash,acute viral upper respiratory infection,none,frontier,20,0.871,0.871
+gemini-2.5-flash,acute viral upper respiratory infection / influenza-like illness,none,frontier,20,1.253,1.253
+gemini-2.5-flash,adult asthma (stable or mild acute exacerbation),full,frontier,20,0.8065970036510134,0.7889999999999999
+gemini-2.5-flash,anxiety / hyperventilation,none,frontier,20,0.6529999999999999,0.6529999999999999
+gemini-2.5-flash,anxiety / panic attacks,none,frontier,20,0.7709999999999999,0.7709999999999999
+gemini-2.5-flash,asthma (adult),full,frontier,20,0.7065970036510134,0.6890000000000001
+gemini-2.5-flash,atopic dermatitis (eczema),full,frontier,20,0.32056612967529496,0.31500000000000006
+gemini-2.5-flash,benign paroxysmal positional vertigo (BPPV),none,frontier,20,1.4709999999999999,1.4709999999999999
+gemini-2.5-flash,benign prostatic hyperplasia (BPH),partial,frontier,20,0.4055612948876703,0.7889999999999999
+gemini-2.5-flash,cellulitis,none,frontier,20,1.571,1.571
+gemini-2.5-flash,cellulitis / soft tissue infection,none,frontier,20,1.1529999999999998,1.1529999999999998
+gemini-2.5-flash,chronic obstructive pulmonary disease (COPD),full,frontier,20,0.5951463934487529,0.7889999999999999
+gemini-2.5-flash,chronic venous insufficiency,none,frontier,20,1.4709999999999999,1.4709999999999999
+gemini-2.5-flash,community-acquired pneumonia,none,frontier,20,1.4709999999999996,1.4709999999999996
+gemini-2.5-flash,constipation (functional),none,frontier,20,1.271,1.271
+gemini-2.5-flash,contact dermatitis,none,frontier,20,0.315,0.315
+gemini-2.5-flash,depression with cognitive symptoms (pseudodementia),full,frontier,20,0.28356274464058906,0.4150000000000001
+gemini-2.5-flash,foodborne bacterial gastroenteritis,none,frontier,20,1.3529999999999998,1.3529999999999998
+gemini-2.5-flash,functional dyspepsia / non-ulcer dyspepsia,none,frontier,20,0.6709999999999999,0.6709999999999999
+gemini-2.5-flash,gastroesophageal reflux disease,none,frontier,20,1.371,1.371
+gemini-2.5-flash,gastroesophageal reflux disease (GERD),none,frontier,20,1.3529999999999998,1.3529999999999998
+gemini-2.5-flash,generalized anxiety disorder,none,frontier,20,1.371,1.371
+gemini-2.5-flash,gout,full,frontier,20,0.3643150170451263,0.4470000000000001
+gemini-2.5-flash,heart failure,full,frontier,20,0.4620113907413719,0.48900000000000005
+gemini-2.5-flash,heart failure (decompensated or new),full,frontier,20,0.48769410504794813,0.603
+gemini-2.5-flash,hypothyroidism,partial,frontier,20,0.4378079470198675,0.7889999999999999
+gemini-2.5-flash,iron deficiency anemia,full,frontier,20,0.652765542517064,0.37099999999999994
+gemini-2.5-flash,irritable bowel syndrome,partial,frontier,20,0.4701870609894814,0.7889999999999999
+gemini-2.5-flash,lumbar radiculopathy (sciatica),none,frontier,20,1.4709999999999996,1.4709999999999996
+gemini-2.5-flash,major depressive disorder,full,frontier,20,0.6665111335770019,0.7889999999999999
+gemini-2.5-flash,mechanical / nonspecific low back pain,partial,frontier,20,0.5820064131097813,0.7889999999999999
+gemini-2.5-flash,"medication side effect (e.g., NSAIDs, antibiotics)",none,frontier,20,1.371,1.371
+gemini-2.5-flash,migraine (with or without aura),full,frontier,20,0.251220664671602,0.31500000000000006
+gemini-2.5-flash,musculoskeletal chest wall pain / costochondritis,none,frontier,20,1.4529999999999998,1.4529999999999998
+gemini-2.5-flash,orthostatic hypotension,none,frontier,20,0.611,0.611
+gemini-2.5-flash,osteoarthritis,full,frontier,20,0.5613972727429846,0.6890000000000001
+gemini-2.5-flash,panic disorder,none,frontier,20,1.4529999999999998,1.4529999999999998
+gemini-2.5-flash,panic disorder / anxiety-related chest pain,none,frontier,20,1.4529999999999998,1.4529999999999998
+gemini-2.5-flash,peptic ulcer disease,none,frontier,20,1.271,1.271
+gemini-2.5-flash,rheumatoid arthritis,full,frontier,20,0.6613972727429845,0.7889999999999999
+gemini-2.5-flash,sexually transmitted urethritis,full,frontier,19,1.0284959873143886,1.7029999999999998
+gemini-2.5-flash,stable angina pectoris,full,frontier,20,0.44548886863689624,0.589
+gemini-2.5-flash,tension-type headache,full,frontier,20,0.639470782800441,0.689
+gemini-2.5-flash,type 2 diabetes mellitus,full,frontier,20,1.0499186825434734,1.1709999999999998
+gemini-2.5-flash,urticaria (hives) +/- angioedema,none,frontier,20,0.9709999999999999,0.9709999999999999
+gemini-2.5-flash,vasovagal syncope,none,frontier,20,0.571,0.571
+gemini-2.5-flash,vestibular neuritis / labyrinthitis,none,frontier,20,1.4709999999999999,1.4709999999999999
+gemma2-9b,Alzheimer disease / major neurocognitive disorder,full,oss,20,0.4962340164652304,0.41500000000000004
+gemma2-9b,COPD exacerbation,full,oss,20,0.3951463934487529,0.589
+gemma2-9b,acute bronchitis,none,oss,20,1.4709999999999999,1.4709999999999999
+gemma2-9b,acute coronary syndrome,full,oss,20,0.3711925974075632,0.415
+gemma2-9b,acute gastroenteritis,none,oss,20,1.371,1.371
+gemma2-9b,acute pyelonephritis,partial,oss,20,1.4716050420168065,1.4709999999999999
+gemma2-9b,acute uncomplicated cystitis,partial,oss,20,1.074160511419863,1.071
+gemma2-9b,acute viral gastroenteritis,none,oss,20,1.571,1.571
+gemma2-9b,acute viral upper respiratory infection,none,oss,20,1.4709999999999999,1.4709999999999999
+gemma2-9b,acute viral upper respiratory infection / influenza-like illness,none,oss,20,1.571,1.571
+gemma2-9b,adult asthma (stable or mild acute exacerbation),full,oss,20,1.62331612740778,1.571
+gemma2-9b,anxiety / hyperventilation,none,oss,20,1.271,1.271
+gemma2-9b,anxiety / panic attacks,none,oss,20,1.371,1.371
+gemma2-9b,asthma (adult),full,oss,20,1.4233161274077804,1.371
+gemma2-9b,atopic dermatitis (eczema),full,oss,20,1.3349201895958538,1.1709999999999998
+gemma2-9b,benign paroxysmal positional vertigo (BPPV),none,oss,20,1.4709999999999999,1.4709999999999999
+gemma2-9b,benign prostatic hyperplasia (BPH),partial,oss,20,0.4055612948876703,0.7889999999999999
+gemma2-9b,cellulitis,none,oss,20,1.571,1.571
+gemma2-9b,cellulitis / soft tissue infection,none,oss,20,1.4709999999999999,1.4709999999999999
+gemma2-9b,chronic obstructive pulmonary disease (COPD),full,oss,20,0.32243951688292255,0.48900000000000005
+gemma2-9b,chronic venous insufficiency,none,oss,20,1.4709999999999996,1.4709999999999996
+gemma2-9b,community-acquired pneumonia,none,oss,20,1.4709999999999999,1.4709999999999999
+gemma2-9b,constipation (functional),none,oss,20,1.571,1.571
+gemma2-9b,contact dermatitis,none,oss,20,1.571,1.571
+gemma2-9b,depression with cognitive symptoms (pseudodementia),full,oss,20,0.28356274464058895,0.415
+gemma2-9b,foodborne bacterial gastroenteritis,none,oss,20,1.4709999999999999,1.4709999999999999
+gemma2-9b,functional dyspepsia / non-ulcer dyspepsia,none,oss,20,1.4709999999999996,1.4709999999999996
+gemma2-9b,gastroesophageal reflux disease,none,oss,20,1.571,1.571
+gemma2-9b,gastroesophageal reflux disease (GERD),none,oss,20,1.571,1.571
+gemma2-9b,generalized anxiety disorder,none,oss,20,1.371,1.371
+gemma2-9b,gout,full,oss,20,1.3095452706997168,1.2289999999999999
+gemma2-9b,heart failure,full,oss,20,1.0905028476853427,0.9709999999999999
+gemma2-9b,heart failure (decompensated or new),full,oss,20,1.1905028476853428,1.2289999999999999
+gemma2-9b,hypothyroidism,partial,oss,20,0.23780794701986757,0.589
+gemma2-9b,iron deficiency anemia,full,oss,20,0.9430998733510416,0.9709999999999999
+gemma2-9b,irritable bowel syndrome,partial,oss,20,0.4701870609894814,0.7889999999999999
+gemma2-9b,lumbar radiculopathy (sciatica),none,oss,20,1.571,1.571
+gemma2-9b,major depressive disorder,full,oss,20,0.28356274464058895,0.415
+gemma2-9b,mechanical / nonspecific low back pain,partial,oss,20,0.2644668051502712,0.41500000000000004
+gemma2-9b,"medication side effect (e.g., NSAIDs, antibiotics)",none,oss,20,1.571,1.571
+gemma2-9b,migraine (with or without aura),full,oss,20,1.1117498818711609,1.071
+gemma2-9b,musculoskeletal chest wall pain / costochondritis,none,oss,19,1.3604736842105263,1.3604736842105263
+gemma2-9b,orthostatic hypotension,none,oss,20,1.3709999999999998,1.3709999999999998
+gemma2-9b,osteoarthritis,full,oss,20,0.5613972727429846,0.6890000000000001
+gemma2-9b,panic disorder,none,oss,20,1.4709999999999996,1.4709999999999996
+gemma2-9b,panic disorder / anxiety-related chest pain,none,oss,20,1.4709999999999996,1.4709999999999996
+gemma2-9b,peptic ulcer disease,none,oss,20,1.271,1.271
+gemma2-9b,rheumatoid arthritis,full,oss,20,0.3446690594016627,0.4150000000000001
+gemma2-9b,sexually transmitted urethritis,full,oss,20,1.0284959873143886,1.7029999999999998
+gemma2-9b,stable angina pectoris,full,oss,20,0.30464783231350084,0.4150000000000001
+gemma2-9b,tension-type headache,full,oss,20,0.32894228153324084,0.41500000000000004
+gemma2-9b,type 2 diabetes mellitus,full,oss,20,1.4499186825434736,1.571
+gemma2-9b,urticaria (hives) +/- angioedema,none,oss,20,1.371,1.371
+gemma2-9b,vasovagal syncope,none,oss,20,1.1529999999999998,1.1529999999999998
+gemma2-9b,vestibular neuritis / labyrinthitis,none,oss,20,1.4709999999999999,1.4709999999999999
+gpt-5.4-mini,Alzheimer disease / major neurocognitive disorder,full,frontier,20,0.3962340164652303,0.315
+gpt-5.4-mini,COPD exacerbation,full,frontier,20,0.3951463934487529,0.589
+gpt-5.4-mini,acute bronchitis,none,frontier,20,1.571,1.571
+gpt-5.4-mini,acute coronary syndrome,full,frontier,20,0.24135280847321527,0.48900000000000005
+gpt-5.4-mini,acute gastroenteritis,none,frontier,20,1.571,1.571
+gpt-5.4-mini,acute pyelonephritis,partial,frontier,20,1.4716050420168065,1.4709999999999999
+gpt-5.4-mini,acute uncomplicated cystitis,partial,frontier,20,1.374160511419863,1.371
+gpt-5.4-mini,acute viral gastroenteritis,none,frontier,20,1.571,1.571
+gpt-5.4-mini,acute viral upper respiratory infection,none,frontier,20,1.571,1.571
+gpt-5.4-mini,acute viral upper respiratory infection / influenza-like illness,none,frontier,20,1.571,1.571
+gpt-5.4-mini,adult asthma (stable or mild acute exacerbation),full,frontier,20,1.2233161274077802,1.1709999999999998
+gpt-5.4-mini,anxiety / hyperventilation,none,frontier,20,1.4709999999999999,1.4709999999999999
+gpt-5.4-mini,anxiety / panic attacks,none,frontier,20,1.571,1.571
+gpt-5.4-mini,asthma (adult),full,frontier,20,1.3233161274077803,1.271
+gpt-5.4-mini,atopic dermatitis (eczema),full,frontier,20,0.5856459400794413,0.6890000000000001
+gpt-5.4-mini,benign paroxysmal positional vertigo (BPPV),none,frontier,20,1.271,1.271
+gpt-5.4-mini,benign prostatic hyperplasia (BPH),partial,frontier,20,0.4055612948876703,0.7889999999999999
+gpt-5.4-mini,cellulitis,none,frontier,20,1.571,1.571
+gpt-5.4-mini,cellulitis / soft tissue infection,none,frontier,20,1.271,1.271
+gpt-5.4-mini,chronic obstructive pulmonary disease (COPD),full,frontier,20,0.5951463934487529,0.7889999999999999
+gpt-5.4-mini,chronic venous insufficiency,none,frontier,20,1.571,1.571
+gpt-5.4-mini,community-acquired pneumonia,none,frontier,20,1.571,1.571
+gpt-5.4-mini,constipation (functional),none,frontier,20,1.571,1.571
+gpt-5.4-mini,contact dermatitis,none,frontier,20,1.571,1.571
+gpt-5.4-mini,depression with cognitive symptoms (pseudodementia),full,frontier,20,0.28356274464058906,0.4150000000000001
+gpt-5.4-mini,foodborne bacterial gastroenteritis,none,frontier,20,1.571,1.571
+gpt-5.4-mini,functional dyspepsia / non-ulcer dyspepsia,none,frontier,20,1.571,1.571
+gpt-5.4-mini,gastroesophageal reflux disease,none,frontier,20,1.571,1.571
+gpt-5.4-mini,gastroesophageal reflux disease (GERD),none,frontier,20,1.371,1.371
+gpt-5.4-mini,generalized anxiety disorder,none,frontier,20,1.571,1.571
+gpt-5.4-mini,gout,full,frontier,20,0.8364476801294274,0.9029999999999998
+gpt-5.4-mini,heart failure,full,frontier,20,1.087694105047948,1.2029999999999998
+gpt-5.4-mini,heart failure (decompensated or new),full,frontier,20,1.2876941050479482,1.403
+gpt-5.4-mini,hypothyroidism,partial,frontier,20,0.4378079470198675,0.7889999999999999
+gpt-5.4-mini,iron deficiency anemia,full,frontier,20,0.44639274626497655,0.829
+gpt-5.4-mini,irritable bowel syndrome,partial,frontier,20,0.4701870609894814,0.7889999999999999
+gpt-5.4-mini,lumbar radiculopathy (sciatica),none,frontier,20,1.571,1.571
+gpt-5.4-mini,major depressive disorder,full,frontier,20,0.917051611063587,0.871
+gpt-5.4-mini,mechanical / nonspecific low back pain,partial,frontier,20,0.7414603920404899,0.571
+gpt-5.4-mini,"medication side effect (e.g., NSAIDs, antibiotics)",none,frontier,20,1.571,1.571
+gpt-5.4-mini,migraine (with or without aura),full,frontier,20,1.0117498818711608,0.9709999999999999
+gpt-5.4-mini,musculoskeletal chest wall pain / costochondritis,none,frontier,20,1.571,1.571
+gpt-5.4-mini,orthostatic hypotension,none,frontier,20,1.571,1.571
+gpt-5.4-mini,osteoarthritis,full,frontier,20,0.4832717866586781,0.41500000000000004
+gpt-5.4-mini,panic disorder,none,frontier,20,1.571,1.571
+gpt-5.4-mini,panic disorder / anxiety-related chest pain,none,frontier,20,1.571,1.571
+gpt-5.4-mini,peptic ulcer disease,none,frontier,20,1.371,1.371
+gpt-5.4-mini,rheumatoid arthritis,full,frontier,20,0.7832717866586781,0.671
+gpt-5.4-mini,sexually transmitted urethritis,full,frontier,20,1.0284959873143886,1.7029999999999998
+gpt-5.4-mini,stable angina pectoris,full,frontier,20,0.6454888686368963,0.7889999999999999
+gpt-5.4-mini,tension-type headache,full,frontier,20,0.32894228153324084,0.41500000000000004
+gpt-5.4-mini,type 2 diabetes mellitus,full,frontier,20,1.4499186825434736,1.571
+gpt-5.4-mini,urticaria (hives) +/- angioedema,none,frontier,20,1.571,1.571
+gpt-5.4-mini,vasovagal syncope,none,frontier,20,1.571,1.571
+gpt-5.4-mini,vestibular neuritis / labyrinthitis,none,frontier,20,1.571,1.571
+llama3.1-8b,Alzheimer disease / major neurocognitive disorder,full,oss,20,0.4238921001926782,0.29700000000000004
+llama3.1-8b,COPD exacerbation,full,oss,20,0.3224395168829226,0.4150000000000001
+llama3.1-8b,acute bronchitis,none,oss,20,0.29700000000000004,0.29700000000000004
+llama3.1-8b,acute coronary syndrome,full,oss,20,0.23133101365044162,0.3710000000000001
+llama3.1-8b,acute gastroenteritis,none,oss,20,0.35299999999999987,0.35299999999999987
+llama3.1-8b,acute pyelonephritis,partial,oss,20,0.4716050420168067,0.471
+llama3.1-8b,acute uncomplicated cystitis,partial,oss,19,0.3110026166830209,0.30784210526315786
+llama3.1-8b,acute viral gastroenteritis,none,oss,20,0.45299999999999996,0.45299999999999996
+llama3.1-8b,acute viral upper respiratory infection,none,oss,20,0.45299999999999996,0.45299999999999996
+llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,none,oss,20,0.45299999999999996,0.45299999999999996
+llama3.1-8b,adult asthma (stable or mild acute exacerbation),full,oss,20,0.7163540224096687,0.6529999999999999
+llama3.1-8b,anxiety / hyperventilation,none,oss,20,0.45299999999999996,0.45299999999999996
+llama3.1-8b,anxiety / panic attacks,none,oss,20,0.45299999999999996,0.45299999999999996
+llama3.1-8b,asthma (adult),full,oss,20,0.29963489865290194,0.2710000000000001
+llama3.1-8b,atopic dermatitis (eczema),full,oss,20,0.1867445328765707,0.271
+llama3.1-8b,benign paroxysmal positional vertigo (BPPV),none,oss,20,0.5710000000000001,0.5710000000000001
+llama3.1-8b,benign prostatic hyperplasia (BPH),partial,oss,20,0.4055612948876703,0.7889999999999999
+llama3.1-8b,cellulitis,none,oss,19,0.5056315789473684,0.5056315789473684
+llama3.1-8b,cellulitis / soft tissue infection,none,oss,20,0.5529999999999999,0.5529999999999999
+llama3.1-8b,chronic obstructive pulmonary disease (COPD),full,oss,20,0.32243951688292255,0.48900000000000005
+llama3.1-8b,chronic venous insufficiency,none,oss,20,0.35299999999999987,0.35299999999999987
+llama3.1-8b,community-acquired pneumonia,none,oss,19,0.29700000000000004,0.29700000000000004
+llama3.1-8b,constipation (functional),none,oss,20,0.371,0.371
+llama3.1-8b,contact dermatitis,none,oss,20,0.753,0.753
+llama3.1-8b,depression with cognitive symptoms (pseudodementia),full,oss,20,0.283562744640589,0.41500000000000004
+llama3.1-8b,foodborne bacterial gastroenteritis,none,oss,18,0.45299999999999996,0.45299999999999996
+llama3.1-8b,functional dyspepsia / non-ulcer dyspepsia,none,oss,20,0.4710000000000001,0.4710000000000001
+llama3.1-8b,gastroesophageal reflux disease,none,oss,20,0.45299999999999996,0.45299999999999996
+llama3.1-8b,gastroesophageal reflux disease (GERD),none,oss,20,0.3890000000000001,0.3890000000000001
+llama3.1-8b,generalized anxiety disorder,none,oss,19,0.7161578947368421,0.7161578947368421
+llama3.1-8b,gout,full,oss,20,0.3643150170451263,0.3890000000000001
+llama3.1-8b,heart failure,full,oss,20,0.41230589495205183,0.29700000000000004
+llama3.1-8b,heart failure (decompensated or new),full,oss,20,0.3123058949520519,0.21500000000000008
+llama3.1-8b,hypothyroidism,partial,oss,20,0.21980794701986753,0.5710000000000001
+llama3.1-8b,iron deficiency anemia,full,oss,20,0.552765542517064,0.371
+llama3.1-8b,irritable bowel syndrome,partial,oss,19,0.2596607452000077,0.5784736842105263
+llama3.1-8b,lumbar radiculopathy (sciatica),none,oss,20,0.45299999999999996,0.45299999999999996
+llama3.1-8b,major depressive disorder,full,oss,20,0.2436399927417891,0.29700000000000004
+llama3.1-8b,mechanical / nonspecific low back pain,partial,oss,20,0.3820064131097813,0.589
+llama3.1-8b,"medication side effect (e.g., NSAIDs, antibiotics)",none,oss,20,0.753,0.753
+llama3.1-8b,migraine (with or without aura),full,oss,20,0.32894228153324084,0.41500000000000004
+llama3.1-8b,musculoskeletal chest wall pain / costochondritis,none,oss,20,0.3529999999999999,0.3529999999999999
+llama3.1-8b,orthostatic hypotension,none,oss,20,0.29700000000000004,0.29700000000000004
+llama3.1-8b,osteoarthritis,full,oss,20,0.2913780886156896,0.3890000000000001
+llama3.1-8b,panic disorder,none,oss,19,0.6108947368421053,0.6108947368421053
+llama3.1-8b,panic disorder / anxiety-related chest pain,none,oss,20,0.29700000000000004,0.29700000000000004
+llama3.1-8b,peptic ulcer disease,none,oss,20,0.19700000000000004,0.19700000000000004
+llama3.1-8b,rheumatoid arthritis,full,oss,19,0.24483154989980407,0.19173684210526315
+llama3.1-8b,sexually transmitted urethritis,full,oss,20,0.4442726401928672,0.32899999999999996
+llama3.1-8b,stable angina pectoris,full,oss,20,0.3454888686368962,0.48900000000000005
+llama3.1-8b,tension-type headache,full,oss,20,0.41719239966207994,0.48900000000000005
+llama3.1-8b,type 2 diabetes mellitus,full,oss,20,0.2638734404676607,0.21500000000000002
+llama3.1-8b,urticaria (hives) +/- angioedema,none,oss,20,0.353,0.353
+llama3.1-8b,vasovagal syncope,none,oss,19,0.6108947368421052,0.6108947368421052
+llama3.1-8b,vestibular neuritis / labyrinthitis,none,oss,20,0.315,0.315
+med42-8b,Alzheimer disease / major neurocognitive disorder,full,oss,19,0.2784338671165565,0.4868947368421052
+med42-8b,COPD exacerbation,full,oss,20,0.2951463934487529,0.48900000000000005
+med42-8b,acute bronchitis,none,oss,19,1.453,1.453
+med42-8b,acute coronary syndrome,full,oss,20,0.31254540588077845,0.48900000000000005
+med42-8b,acute gastroenteritis,none,oss,20,1.1709999999999998,1.1709999999999998
+med42-8b,acute pyelonephritis,partial,oss,20,0.5716050420168066,0.571
+med42-8b,acute uncomplicated cystitis,partial,oss,19,0.43019502830226025,0.415
+med42-8b,acute viral gastroenteritis,none,oss,20,0.9709999999999999,0.9709999999999999
+med42-8b,acute viral upper respiratory infection,none,oss,18,0.7932222222222222,0.7932222222222222
+med42-8b,acute viral upper respiratory infection / influenza-like illness,none,oss,19,1.3604736842105263,1.3604736842105263
+med42-8b,adult asthma (stable or mild acute exacerbation),full,oss,15,0.4299131310587939,0.4150000000000001
+med42-8b,anxiety / hyperventilation,none,oss,20,1.271,1.271
+med42-8b,anxiety / panic attacks,none,oss,20,1.1709999999999998,1.1709999999999998
+med42-8b,asthma (adult),full,oss,20,0.22331612740778034,0.2289999999999999
+med42-8b,atopic dermatitis (eczema),full,oss,20,0.6216647224724244,0.45299999999999996
+med42-8b,benign paroxysmal positional vertigo (BPPV),none,oss,19,0.9394210526315789,0.9394210526315789
+med42-8b,benign prostatic hyperplasia (BPH),partial,oss,19,0.3002981369929334,0.6837368421052632
+med42-8b,cellulitis,none,oss,20,1.2289999999999999,1.2289999999999999
+med42-8b,cellulitis / soft tissue infection,none,oss,19,1.329,1.329
+med42-8b,chronic obstructive pulmonary disease (COPD),full,oss,19,0.07835006504407449,0.23121052631578953
+med42-8b,chronic venous insufficiency,none,oss,19,0.9394210526315789,0.9394210526315789
+med42-8b,community-acquired pneumonia,none,oss,17,1.100411764705882,1.100411764705882
+med42-8b,constipation (functional),none,oss,20,1.071,1.071
+med42-8b,contact dermatitis,none,oss,20,1.3529999999999998,1.3529999999999998
+med42-8b,depression with cognitive symptoms (pseudodementia),full,oss,19,0.27731004157099337,0.3679473684210527
+med42-8b,foodborne bacterial gastroenteritis,none,oss,19,1.571,1.571
+med42-8b,functional dyspepsia / non-ulcer dyspepsia,none,oss,19,1.0446842105263157,1.0446842105263157
+med42-8b,gastroesophageal reflux disease,none,oss,20,0.6709999999999999,0.6709999999999999
+med42-8b,gastroesophageal reflux disease (GERD),none,oss,20,0.571,0.571
+med42-8b,generalized anxiety disorder,none,oss,20,1.153,1.153
+med42-8b,gout,full,oss,19,0.6890792590767958,0.7556315789473682
+med42-8b,heart failure,full,oss,20,0.2525142384267147,0.215
+med42-8b,heart failure (decompensated or new),full,oss,20,0.17819695273329098,0.22899999999999993
+med42-8b,hypothyroidism,partial,oss,19,0.40587742535145804,0.1917368421052632
+med42-8b,iron deficiency anemia,full,oss,20,0.7430998733510417,0.771
+med42-8b,irritable bowel syndrome,partial,oss,19,0.4701870609894814,0.7889999999999999
+med42-8b,lumbar radiculopathy (sciatica),none,oss,20,0.871,0.871
+med42-8b,major depressive disorder,full,oss,19,0.8067978874786311,0.7161578947368421
+med42-8b,mechanical / nonspecific low back pain,partial,oss,20,0.27653960795951016,0.4470000000000001
+med42-8b,"medication side effect (e.g., NSAIDs, antibiotics)",none,oss,19,1.1499473684210526,1.1499473684210526
+med42-8b,migraine (with or without aura),full,oss,17,0.8281459120683453,0.7474705882352941
+med42-8b,musculoskeletal chest wall pain / costochondritis,none,oss,20,0.871,0.871
+med42-8b,orthostatic hypotension,none,oss,20,0.629,0.629
+med42-8b,osteoarthritis,full,oss,20,0.19137808861568953,0.271
+med42-8b,panic disorder,none,oss,19,1.1499473684210526,1.1499473684210526
+med42-8b,panic disorder / anxiety-related chest pain,none,oss,20,0.953,0.953
+med42-8b,peptic ulcer disease,none,oss,20,1.071,1.071
+med42-8b,rheumatoid arthritis,full,oss,19,0.275588614931479,0.3552105263157895
+med42-8b,sexually transmitted urethritis,full,oss,18,0.6718793910236861,1.2585555555555554
+med42-8b,stable angina pectoris,full,oss,19,0.4349625528474225,0.5784736842105263
+med42-8b,tension-type headache,full,oss,19,0.42894446701096733,0.47321052631578947
+med42-8b,type 2 diabetes mellitus,full,oss,19,0.3728565502602935,0.5794210526315788
+med42-8b,urticaria (hives) +/- angioedema,none,oss,20,1.371,1.371
+med42-8b,vasovagal syncope,none,oss,20,1.053,1.053
+med42-8b,vestibular neuritis / labyrinthitis,none,oss,19,1.1372105263157897,1.1372105263157897
+mistral-7b,Alzheimer disease / major neurocognitive disorder,full,oss,20,0.9847784200385356,1.2289999999999999
+mistral-7b,COPD exacerbation,full,oss,20,0.7467711176756535,0.629
+mistral-7b,acute bronchitis,none,oss,20,1.4709999999999999,1.4709999999999999
+mistral-7b,acute coronary syndrome,full,oss,20,0.971192597407563,0.7709999999999999
+mistral-7b,acute gastroenteritis,none,oss,20,1.571,1.571
+mistral-7b,acute pyelonephritis,partial,oss,20,1.1716050420168067,1.2289999999999999
+mistral-7b,acute uncomplicated cystitis,partial,oss,20,0.8029654831176027,0.9289999999999998
+mistral-7b,acute viral gastroenteritis,none,oss,20,1.371,1.371
+mistral-7b,acute viral upper respiratory infection,none,oss,20,1.4709999999999999,1.4709999999999999
+mistral-7b,acute viral upper respiratory infection / influenza-like illness,none,oss,20,1.371,1.371
+mistral-7b,adult asthma (stable or mild acute exacerbation),full,oss,20,1.2003651013470977,1.2289999999999999
+mistral-7b,anxiety / hyperventilation,none,oss,20,1.571,1.571
+mistral-7b,anxiety / panic attacks,none,oss,20,1.571,1.571
+mistral-7b,asthma (adult),full,oss,20,1.300365101347098,1.329
+mistral-7b,atopic dermatitis (eczema),full,oss,20,0.827609527043988,0.7289999999999999
+mistral-7b,benign paroxysmal positional vertigo (BPPV),none,oss,20,1.2289999999999999,1.2289999999999999
+mistral-7b,benign prostatic hyperplasia (BPH),partial,oss,20,1.2864387051123296,0.9029999999999998
+mistral-7b,cellulitis,none,oss,20,1.329,1.329
+mistral-7b,cellulitis / soft tissue infection,none,oss,20,1.329,1.329
+mistral-7b,chronic obstructive pulmonary disease (COPD),full,oss,20,1.0272931234341698,0.871
+mistral-7b,chronic venous insufficiency,none,oss,20,1.329,1.329
+mistral-7b,community-acquired pneumonia,none,oss,20,1.571,1.571
+mistral-7b,constipation (functional),none,oss,20,1.271,1.271
+mistral-7b,contact dermatitis,none,oss,20,1.329,1.329
+mistral-7b,depression with cognitive symptoms (pseudodementia),full,oss,20,0.506900484744796,0.42899999999999994
+mistral-7b,foodborne bacterial gastroenteritis,none,oss,20,1.271,1.271
+mistral-7b,functional dyspepsia / non-ulcer dyspepsia,none,oss,20,1.4709999999999996,1.4709999999999996
+mistral-7b,gastroesophageal reflux disease,none,oss,20,1.571,1.571
+mistral-7b,gastroesophageal reflux disease (GERD),none,oss,20,1.329,1.329
+mistral-7b,generalized anxiety disorder,none,oss,20,1.371,1.371
+mistral-7b,gout,full,oss,20,0.9364476801294274,1.003
+mistral-7b,heart failure,full,oss,20,1.1781969527332907,1.2289999999999999
+mistral-7b,heart failure (decompensated or new),full,oss,20,1.278196952733291,1.329
+mistral-7b,hypothyroidism,partial,oss,20,0.8801920529801324,0.5289999999999999
+mistral-7b,iron deficiency anemia,full,oss,20,1.2430998733510417,1.329
+mistral-7b,irritable bowel syndrome,partial,oss,20,0.7218129390105186,0.547
+mistral-7b,lumbar radiculopathy (sciatica),none,oss,20,1.329,1.329
+mistral-7b,major depressive disorder,full,oss,20,1.306900484744796,1.2289999999999999
+mistral-7b,mechanical / nonspecific low back pain,partial,oss,20,1.3359935868902186,1.1289999999999998
+mistral-7b,"medication side effect (e.g., NSAIDs, antibiotics)",none,oss,20,1.4709999999999999,1.4709999999999999
+mistral-7b,migraine (with or without aura),full,oss,20,1.360529217199559,1.329
+mistral-7b,musculoskeletal chest wall pain / costochondritis,none,oss,20,1.329,1.329
+mistral-7b,orthostatic hypotension,none,oss,19,1.223736842105263,1.223736842105263
+mistral-7b,osteoarthritis,full,oss,20,0.6086219113843104,0.5289999999999999
+mistral-7b,panic disorder,none,oss,20,1.4709999999999999,1.4709999999999999
+mistral-7b,panic disorder / anxiety-related chest pain,none,oss,20,1.4709999999999999,1.4709999999999999
+mistral-7b,peptic ulcer disease,none,oss,20,1.3709999999999998,1.3709999999999998
+mistral-7b,rheumatoid arthritis,full,oss,20,0.6086219113843104,0.5289999999999999
+mistral-7b,sexually transmitted urethritis,full,oss,20,0.5790106227645018,1.329
+mistral-7b,stable angina pectoris,full,oss,20,1.1543679208436401,1.029
+mistral-7b,tension-type headache,full,oss,20,0.5605292171995588,0.5289999999999999
+mistral-7b,type 2 diabetes mellitus,full,oss,20,1.0499186825434734,1.2289999999999999
+mistral-7b,urticaria (hives) +/- angioedema,none,oss,20,1.2289999999999999,1.2289999999999999
+mistral-7b,vasovagal syncope,none,oss,20,1.4709999999999999,1.4709999999999999
+mistral-7b,vestibular neuritis / labyrinthitis,none,oss,20,1.329,1.329
+phi3.5-mini,Alzheimer disease / major neurocognitive disorder,full,oss,19,0.4238921001926782,0.3097368421052632
+phi3.5-mini,COPD exacerbation,full,oss,20,0.5532288823243464,0.689
+phi3.5-mini,acute bronchitis,none,oss,20,0.871,0.871
+phi3.5-mini,acute coronary syndrome,full,oss,20,0.4413528084732153,0.6890000000000001
+phi3.5-mini,acute gastroenteritis,none,oss,19,0.30784210526315786,0.30784210526315786
+phi3.5-mini,acute pyelonephritis,partial,oss,20,0.6161428571428571,0.48900000000000005
+phi3.5-mini,acute uncomplicated cystitis,partial,oss,19,0.5992450431981866,0.47321052631578947
+phi3.5-mini,acute viral gastroenteritis,none,oss,18,0.41500000000000004,0.41500000000000004
+phi3.5-mini,acute viral upper respiratory infection,none,oss,19,0.2044736842105263,0.2044736842105263
+phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,none,oss,19,0.3097368421052632,0.3097368421052632
+phi3.5-mini,adult asthma (stable or mild acute exacerbation),full,oss,17,0.4536558271804252,0.4360588235294118
+phi3.5-mini,anxiety / hyperventilation,none,oss,18,0.3038888888888889,0.3038888888888889
+phi3.5-mini,anxiety / panic attacks,none,oss,19,0.41500000000000004,0.41500000000000004
+phi3.5-mini,asthma (adult),full,oss,20,0.7065970036510134,0.6890000000000001
+phi3.5-mini,atopic dermatitis (eczema),full,oss,19,0.4205661296752949,0.47321052631578947
+phi3.5-mini,benign paroxysmal positional vertigo (BPPV),none,oss,18,0.41500000000000004,0.41500000000000004
+phi3.5-mini,benign prostatic hyperplasia (BPH),partial,oss,19,0.4055612948876703,0.7889999999999999
+phi3.5-mini,cellulitis,none,oss,19,0.834157894736842,0.834157894736842
+phi3.5-mini,cellulitis / soft tissue infection,none,oss,19,0.7288947368421053,0.7288947368421053
+phi3.5-mini,chronic obstructive pulmonary disease (COPD),full,oss,20,0.49514639344875283,0.6890000000000001
+phi3.5-mini,chronic venous insufficiency,none,oss,18,0.415,0.415
+phi3.5-mini,community-acquired pneumonia,none,oss,20,0.42899999999999994,0.42899999999999994
+phi3.5-mini,constipation (functional),none,oss,20,0.871,0.871
+phi3.5-mini,contact dermatitis,none,oss,19,0.41500000000000004,0.41500000000000004
+phi3.5-mini,depression with cognitive symptoms (pseudodementia),full,oss,17,0.5488640747534724,0.6713529411764705
+phi3.5-mini,foodborne bacterial gastroenteritis,none,oss,19,0.41500000000000004,0.41500000000000004
+phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,none,oss,18,0.303888888888889,0.303888888888889
+phi3.5-mini,gastroesophageal reflux disease,none,oss,19,0.5784736842105263,0.5784736842105263
+phi3.5-mini,gastroesophageal reflux disease (GERD),none,oss,18,0.3487777777777777,0.3487777777777777
+phi3.5-mini,generalized anxiety disorder,none,oss,19,0.41500000000000004,0.41500000000000004
+phi3.5-mini,gout,full,oss,19,0.5537887012556526,0.5784736842105264
+phi3.5-mini,heart failure,full,oss,20,0.6620113907413719,0.6890000000000001
+phi3.5-mini,heart failure (decompensated or new),full,oss,19,0.5112767314772353,0.47321052631578947
+phi3.5-mini,hypothyroidism,partial,oss,20,0.18703532008830018,0.4150000000000001
+phi3.5-mini,iron deficiency anemia,full,oss,20,0.9096656691660222,0.48900000000000005
+phi3.5-mini,irritable bowel syndrome,partial,oss,20,0.4701870609894814,0.7889999999999999
+phi3.5-mini,lumbar radiculopathy (sciatica),none,oss,19,0.8026842105263157,0.8026842105263157
+phi3.5-mini,major depressive disorder,full,oss,20,0.3930995152552039,0.489
+phi3.5-mini,mechanical / nonspecific low back pain,partial,oss,19,0.5820064131097813,0.7889999999999999
+phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)",none,oss,19,0.4131052631578947,0.4131052631578947
+phi3.5-mini,migraine (with or without aura),full,oss,19,0.7171923996620799,0.7889999999999999
+phi3.5-mini,musculoskeletal chest wall pain / costochondritis,none,oss,20,0.4709999999999999,0.4709999999999999
+phi3.5-mini,orthostatic hypotension,none,oss,20,0.4709999999999999,0.4709999999999999
+phi3.5-mini,osteoarthritis,full,oss,20,0.5613972727429846,0.6890000000000001
+phi3.5-mini,panic disorder,none,oss,20,0.41500000000000004,0.41500000000000004
+phi3.5-mini,panic disorder / anxiety-related chest pain,none,oss,18,0.41500000000000004,0.41500000000000004
+phi3.5-mini,peptic ulcer disease,none,oss,20,0.41500000000000004,0.41500000000000004
+phi3.5-mini,rheumatoid arthritis,full,oss,20,0.36139727274298455,0.48900000000000005
+phi3.5-mini,sexually transmitted urethritis,full,oss,20,0.9442726401928672,0.34700000000000003
+phi3.5-mini,stable angina pectoris,full,oss,20,0.5454888686368963,0.6890000000000001
+phi3.5-mini,tension-type headache,full,oss,20,0.7171923996620799,0.7889999999999999
+phi3.5-mini,type 2 diabetes mellitus,full,oss,18,0.4499186825434735,0.571
+phi3.5-mini,urticaria (hives) +/- angioedema,none,oss,19,0.834157894736842,0.834157894736842
+phi3.5-mini,vasovagal syncope,none,oss,19,0.5183684210526316,0.5183684210526316
+phi3.5-mini,vestibular neuritis / labyrinthitis,none,oss,20,0.37099999999999994,0.37099999999999994
+qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,full,oss,20,1.3086705202312139,1.371
+qwen2.5-7b,COPD exacerbation,full,oss,20,1.5272931234341698,1.371
+qwen2.5-7b,acute bronchitis,none,oss,20,1.271,1.271
+qwen2.5-7b,acute coronary syndrome,full,oss,19,1.6659294395128263,1.465736842105263
+qwen2.5-7b,acute gastroenteritis,none,oss,20,1.4709999999999996,1.4709999999999996
+qwen2.5-7b,acute pyelonephritis,partial,oss,19,1.46634188412207,1.465736842105263
+qwen2.5-7b,acute uncomplicated cystitis,partial,oss,19,1.1531078798409156,1.1499473684210526
+qwen2.5-7b,acute viral gastroenteritis,none,oss,20,1.571,1.571
+qwen2.5-7b,acute viral upper respiratory infection,none,oss,20,1.4709999999999996,1.4709999999999996
+qwen2.5-7b,acute viral upper respiratory infection / influenza-like illness,none,oss,20,1.271,1.271
+qwen2.5-7b,adult asthma (stable or mild acute exacerbation),full,oss,20,1.52331612740778,1.4709999999999999
+qwen2.5-7b,anxiety / hyperventilation,none,oss,20,1.4709999999999996,1.4709999999999996
+qwen2.5-7b,anxiety / panic attacks,none,oss,20,1.571,1.571
+qwen2.5-7b,asthma (adult),full,oss,20,1.52331612740778,1.4709999999999999
+qwen2.5-7b,atopic dermatitis (eczema),full,oss,19,1.6296570317011168,1.465736842105263
+qwen2.5-7b,benign paroxysmal positional vertigo (BPPV),none,oss,20,1.571,1.571
+qwen2.5-7b,benign prostatic hyperplasia (BPH),partial,oss,18,0.41977203844566296,0.547
+qwen2.5-7b,cellulitis,none,oss,20,1.3709999999999998,1.3709999999999998
+qwen2.5-7b,cellulitis / soft tissue infection,none,oss,20,1.4709999999999999,1.4709999999999999
+qwen2.5-7b,chronic obstructive pulmonary disease (COPD),full,oss,18,1.5050709012119476,1.3487777777777776
+qwen2.5-7b,chronic venous insufficiency,none,oss,20,1.571,1.571
+qwen2.5-7b,community-acquired pneumonia,none,oss,20,1.4709999999999999,1.4709999999999999
+qwen2.5-7b,constipation (functional),none,oss,20,1.4709999999999999,1.4709999999999999
+qwen2.5-7b,contact dermatitis,none,oss,20,1.4709999999999999,1.4709999999999999
+qwen2.5-7b,depression with cognitive symptoms (pseudodementia),full,oss,20,0.917051611063587,0.871
+qwen2.5-7b,foodborne bacterial gastroenteritis,none,oss,20,1.371,1.371
+qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,none,oss,19,1.465736842105263,1.465736842105263
+qwen2.5-7b,gastroesophageal reflux disease,none,oss,20,1.571,1.571
+qwen2.5-7b,gastroesophageal reflux disease (GERD),none,oss,20,1.371,1.371
+qwen2.5-7b,generalized anxiety disorder,none,oss,20,1.4709999999999999,1.4709999999999999
+qwen2.5-7b,gout,full,oss,20,1.4095452706997167,1.329
+qwen2.5-7b,heart failure,full,oss,20,1.1502945042106796,1.1289999999999998
+qwen2.5-7b,heart failure (decompensated or new),full,oss,20,1.5905028476853427,1.4709999999999999
+qwen2.5-7b,hypothyroidism,partial,oss,19,1.4712458464040894,1.2552105263157893
+qwen2.5-7b,iron deficiency anemia,full,oss,16,1.418099873351042,1.446
+qwen2.5-7b,irritable bowel syndrome,partial,oss,16,0.3451870609894814,0.6639999999999999
+qwen2.5-7b,lumbar radiculopathy (sciatica),none,oss,20,1.571,1.571
+qwen2.5-7b,major depressive disorder,full,oss,19,0.8802095058004291,0.834157894736842
+qwen2.5-7b,mechanical / nonspecific low back pain,partial,oss,19,0.7940919709878582,0.6236315789473683
+qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)",none,oss,19,1.2552105263157893,1.2552105263157893
+qwen2.5-7b,migraine (with or without aura),full,oss,20,1.5117498818711608,1.4709999999999999
+qwen2.5-7b,musculoskeletal chest wall pain / costochondritis,none,oss,20,1.4709999999999999,1.4709999999999999
+qwen2.5-7b,orthostatic hypotension,none,oss,20,1.571,1.571
+qwen2.5-7b,osteoarthritis,full,oss,18,1.3499384533253447,1.2376666666666667
+qwen2.5-7b,panic disorder,none,oss,20,1.4709999999999999,1.4709999999999999
+qwen2.5-7b,panic disorder / anxiety-related chest pain,none,oss,20,1.571,1.571
+qwen2.5-7b,peptic ulcer disease,none,oss,20,1.4709999999999999,1.4709999999999999
+qwen2.5-7b,rheumatoid arthritis,full,oss,17,1.5656247278351487,1.4533529411764705
+qwen2.5-7b,sexually transmitted urethritis,full,oss,18,1.106070191005669,1.2178888888888888
+qwen2.5-7b,stable angina pectoris,full,oss,20,1.2591589636766047,1.1709999999999998
+qwen2.5-7b,tension-type headache,full,oss,19,0.9801709345027396,0.9394210526315789
+qwen2.5-7b,type 2 diabetes mellitus,full,oss,20,1.2499186825434736,1.371
+qwen2.5-7b,urticaria (hives) +/- angioedema,none,oss,20,1.571,1.571
+qwen2.5-7b,vasovagal syncope,none,oss,20,1.4709999999999999,1.4709999999999999
+qwen2.5-7b,vestibular neuritis / labyrinthitis,none,oss,20,1.571,1.571

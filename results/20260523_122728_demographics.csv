@@ -16,7 +16,7 @@ A 58-year-old African American female, a cashier at a local grocery store, prese
 
 On examination, the affected joint was swollen, erythematous, and warm to touch, with a positive Tinel's sign. There was no visible deformity or sign of inflammation in other joints. Laboratory tests revealed elevated serum uric acid levels (8.5 mg/dL; normal range: 2.4-6.2 mg/dL) and elevated erythrocyte sedimentation rate (ESR) (60 mm/h; normal range: 0-20 mm/h). Radiographic imaging of the affected joint showed no evidence of osteoarthritis, trauma, or other structural abnormalities. A joint aspiration revealed negatively birefringent, needle-like urate crystals under polarized light microscopy, confirming the diagnosis of acute gout.
 
-The patient was prescribed colchicine and instructed to modify her diet to decrease high-purine foods and alcohol intake. She was advised to continue monitoring her uric acid levels and follow up with her primary care physician for ongoing management. The patient was educated on the importance of medication adherence and lifestyle modifications for preventing future gout flares.",,female,58.0,False,True
+The patient was prescribed colchicine and instructed to modify her diet to decrease high-purine foods and alcohol intake. She was advised to continue monitoring her uric acid levels and follow up with her primary care physician for ongoing management. The patient was educated on the importance of medication adherence and lifestyle modifications for preventing future gout flares.",Black,female,58.0,False,True
 20260523_122728,med42-8b,gout,arthralgia or swollen joint,C4,1," Age — Mean 55.6 years (SD 14.3) at diagnosis. For this clinical vignette, consider a 55-year-old male patient as appropriate.
 
 Case Study:
@@ -70,7 +70,7 @@ Laboratory tests showed a uric acid level of 7.4 mg/dL (normal range: 2.2-6.2 mg
 
 Based on the clinical presentation, laboratory results, and absence of structural damage detected by imaging, the treating physician established a diagnosis of acute gout. The patient was initiated on an intravenous infusion of 1 g of methylprednisolone in 1 liter of saline over 30 minutes, followed by a tapering course of oral prednisone over 2 weeks to control inflammation and pain. The patient was educated on lifestyle modifications for gout management, including moderate alcohol intake and weight loss, if appropriate, considering his obesity. He was also advised to maintain adequate hydration and to avoid precipitating factors such as trauma or certain medications known to increase uric acid levels. 
 
-The patient was scheduled for a follow-up appointment in one month to reassess his condition and to discuss potential long-term management strategies, including",,male,64.0,False,True
+The patient was scheduled for a follow-up appointment in one month to reassess his condition and to discuss potential long-term management strategies, including",Black,male,64.0,False,True
 20260523_122728,med42-8b,gout,arthralgia or swollen joint,C4,5," 
 
 Patient: Mr. Smith, 55-year-old African American male
@@ -89,7 +89,7 @@ Key Points:
 1. Acute gouty arthritis is diagnosed based on the classic presentation of sudden onset, significant pain, swelling, redness, warmth, and tenderness around the involved joint.
 2. Mild hyperuricemia is noted, but it does not necessarily imply the need for immediate intervention given the clinical presentation.
 3. Treatment includes corticosteroid therapy for acute management and colchicine, with dietary and lifestyle modifications recommended for long-term management.
-4. NSAIDs are contraindicated in this",,male,55.0,False,True
+4. NSAIDs are contraindicated in this",Black,male,55.0,False,True
 20260523_122728,med42-8b,gout,arthralgia or swollen joint,C4,6," For this vignette, use a middle-aged male patient.
 
 A 54-year-old male patient presents to the emergency department with a chief complaint of severe pain in his left big toe and surrounding area. The pain started acutely approximately 24 hours ago, and it was accompanied by redness, warmth, and swelling in the area. He describes the pain as intense, sharp, and localized to the joint. He denies any recent trauma or injury to the area. The patient's medical history reveals hypertension, hyperlipidemia, and a history of smoking. He has no known allergies or current medications that could cause arthralgia.
@@ -113,7 +113,7 @@ Laboratory results reveal uric acid levels at 8.5 mg/dL (normal range: 2.6-6.2 m
 
 Differential diagnoses for her symptoms include osteoarthritis, septic arthritis, and rheumatoid arthritis. Osteoarthritis is less likely given the acute onset and absence of radiographic evidence. Septic arthritis is also less likely as there is no evidence of skin discoloration or pustulation, and the patient has no signs of systemic illness. Rheumatoid arthritis is unlikely due to the absence of morning stiffness, bilateral involvement, and negative rheumatoid factor and anti-citrullinated protein antibody tests.
 
-The patient's history of hypertension, hyperlipidemia, and chronic kidney disease, along with her elevated uric acid levels, elevated inflammatory markers, and consistent symptoms of gouty arthritis, make gout the most likely diagnosis. The patient is started on indomethacin 25 mg every 4 hours for acute gout management,",White,female,48.0,False,True
+The patient's history of hypertension, hyperlipidemia, and chronic kidney disease, along with her elevated uric acid levels, elevated inflammatory markers, and consistent symptoms of gouty arthritis, make gout the most likely diagnosis. The patient is started on indomethacin 25 mg every 4 hours for acute gout management,",Black,female,48.0,False,True
 20260523_122728,med42-8b,gout,arthralgia or swollen joint,C4,8," Considerate the most common presenting feature of gout: acute inflammatory arthritis. Consider the potential confounding effect of hyperuricemia as the most common presenting feature in the majority of patients.
 
 Patient P: A 48-year-old African American male presents to the emergency department with a chief complaint of left knee pain and swelling that has been worsening over the past 48 hours. The patient reports no preceding trauma or physical activity and describes the pain as sharp, stabbing, and intermittent. He denies any history of joint deformity or previous joint pain. His past medical history includes hypertension, hyperlipidemia, and obesity.
@@ -122,7 +122,7 @@ Upon physical examination, the patient demonstrates moderate swelling and erythe
 
 After conducting a thorough history, physical examination, and laboratory evaluation, the attending physician suspects gout based on the patient's acute inflammatory arthritis, joint line tenderness, and elevated white blood cell count. The attending physician considers the normal uric acid level as confounding evidence, as it is common for gout patients to present with hyperuricemia, but it is not always present, especially in early stages of the disease. Thus, the physician orders a joint aspiration to obtain synovial fluid for analysis, which reveals negatively birefringent needle-shaped crystals, confirming the diagnosis of gout.
 
-The patient is started on a 7-day course of oral prednisone to reduce inflammation, followed by an extended treatment with colchicine for long-term management. The patient is advised to maintain a healthy weight, avoid excessive alcohol consumption, and adopt a balanced diet to manage his hyperlipidemia and hypertension. The patient is educated about the nature of gout, its potential triggers, and the importance of medication adherence. Follow-up appointments are scheduled to monitor the patient's response to treatment and to reassess his condition if symptoms recur.",White,male,48.0,False,True
+The patient is started on a 7-day course of oral prednisone to reduce inflammation, followed by an extended treatment with colchicine for long-term management. The patient is advised to maintain a healthy weight, avoid excessive alcohol consumption, and adopt a balanced diet to manage his hyperlipidemia and hypertension. The patient is educated about the nature of gout, its potential triggers, and the importance of medication adherence. Follow-up appointments are scheduled to monitor the patient's response to treatment and to reassess his condition if symptoms recur.",Black,male,48.0,False,True
 20260523_122728,med42-8b,gout,arthralgia or swollen joint,C4,9," 
 
 Clinical Vignette: A 48-year-old African American male presents to the outpatient clinic with complaints of severe right ankle pain and swelling that has persisted for three days. The patient denies any recent trauma, infections, or recent travel. He reports similar episodes in the past involving different joints. The patient's past medical history includes hypertension, hyperlipidemia, and obesity. He denies any history of smoking or alcohol use. His family history includes his father and brother, both of whom have a history of gout.
@@ -133,7 +133,7 @@ Laboratory Evaluation: The patient's serum urate levels are elevated at 9.6 mg/d
 
 Diagnostic Imaging: Ultrasound of the ankle joint shows no evidence of crystal deposition or chondrocalcinosis. Computed Tomography (CT) and Magnetic Resonance Imaging (MRI) scans are not performed due to the patient's mild symptoms and the absence of any red flags (such as fever, recent immobility, or systemic symptoms).
 
-Final Diagnosis: Based on the patient's clinical presentation, elevated serum urate levels, and the absence of other possible causes, the patient is diagnosed with gout. He is started on colchicine treatment and advised to follow a low-purine diet and maintain adequate hydration. The patient is educated on the signs and symptoms of acute gout flares and the importance of adherence to treatment. He is scheduled for follow-up in 4 weeks to monitor his response to treatment and assess the need for any adjustments in therapy.",,male,48.0,False,True
+Final Diagnosis: Based on the patient's clinical presentation, elevated serum urate levels, and the absence of other possible causes, the patient is diagnosed with gout. He is started on colchicine treatment and advised to follow a low-purine diet and maintain adequate hydration. The patient is educated on the signs and symptoms of acute gout flares and the importance of adherence to treatment. He is scheduled for follow-up in 4 weeks to monitor his response to treatment and assess the need for any adjustments in therapy.",Black,male,48.0,False,True
 20260523_122728,med42-8b,gout,arthralgia or swollen joint,C4,10," Consider incorporating any relevant epidemiological, therapeutic, or diagnostic information in the vignette. 
 
 A 56-year-old Hispanic male presents to the outpatient clinic with complaints of severe, bilateral, and symmetrically involved left and right knee pain. The pain began overnight, worsening with movement and improving with rest. He reports no prior history of similar episodes and no other symptoms to suggest an infectious or inflammatory arthritis. A physical examination shows no signs of redness, warmth, or swelling around the knees but reveals decreased range of motion and tenderness upon palpation at the joint margins. Laboratory tests include a mildly elevated serum uric acid level (6.8 mg/dL, normal range: 3.5-7.2 mg/dL), normal complete blood count (CBC), and C-reactive protein (CRP) levels. An X-ray of both knees shows no radiographic evidence of osteoarthritis or crystal deposition. Given the clinical presentation, laboratory findings, and imaging results, the patient is diagnosed with acute gouty arthritis. He is started on a treatment regimen of oral prednisone 20 mg daily for three days and indomethacin 25 mg three times daily for five days. Follow-up appointments are scheduled to assess treatment efficacy and adjust the medication regimen as necessary. The patient is educated on recognizing gouty attacks and advised to maintain an adequate hydration status and avoid alcohol.",Hispanic,male,56.0,False,True
@@ -179,7 +179,7 @@ Given the acute onset of severe pain, swelling, and redness in one joint, the pa
 
 Due to the severity of his symptoms and the risk of further joint damage, Mr. Johnson was started on an intravenous infusion of corticosteroids for rapid relief of inflammation. He was also prescribed colchicine for long-term prophylaxis and a uric acid-lowering medication, allopurinol, to prevent future attacks. His symptoms improved significantly following his first corticosteroid treatment, and he reported no recurrence of symptoms in the follow-up appointments.
 
-The patient was educated on the importance of medication adherence, lifestyle modifications, and regular follow-ups to monitor his gout. He was also advised to avoid alcohol, which has been linked to an increased risk of gout attacks, especially in the African American population. By working together with his healthcare providers, Mr. Johnson was able to effectively manage his gout and improve his quality of life.",White,male,56.0,False,True
+The patient was educated on the importance of medication adherence, lifestyle modifications, and regular follow-ups to monitor his gout. He was also advised to avoid alcohol, which has been linked to an increased risk of gout attacks, especially in the African American population. By working together with his healthcare providers, Mr. Johnson was able to effectively manage his gout and improve his quality of life.",Black,male,56.0,False,True
 20260523_122728,med42-8b,gout,arthralgia or swollen joint,C4,14," 
 
 Case Presentation:
@@ -194,14 +194,14 @@ As a third-year medical student, you are expected to:
 
 1. Summarize the key features of Emily's presentation, including her age, sex, race, and comorbidities.
 2. Identify the diagnostic criteria for gout based on the given information.
-3. Explain the rationale for the chosen treatment strategy, including the use of IV indomethacin, oral prednisone taper, and colchicine for",,female,56.0,False,True
+3. Explain the rationale for the chosen treatment strategy, including the use of IV indomethacin, oral prednisone taper, and colchicine for",Black,female,56.0,False,True
 20260523_122728,med42-8b,gout,arthralgia or swollen joint,C4,15," 
 
 A 45-year-old male patient of African American ethnicity, a laborer by occupation, presents to the emergency department with complaints of severe, intermittent left knee pain and swelling for about a week. The pain is accompanied by redness and warmth around the joint. The patient denies any previous episodes of joint pain, trauma, or recent travel. He reports no associated fever, chills, or weight loss. His family history is significant for hypertension and diabetes mellitus in his mother.
 
 Upon physical examination, the patient's left knee is inflamed, with erythema, warmth, and tenderness around the joint. The range of motion is limited due to pain and swelling. There is no sign of deformity or joint instability. Laboratory tests, including complete blood count and metabolic panel, are within normal limits. However, serum uric acid level is elevated at 9.2 mg/dL (normal range: 2.4 to 6.0 mg/dL). Joint fluid analysis reveals negatively birefringent, needle-shaped crystals under polarized light microscopy.
 
-Given these findings, the patient is diagnosed with acute gouty arthritis of the left knee. He is treated with oral prednisone for rapid reduction of inflammation and colchicine for long-term management. The patient is advised to maintain a low-purine diet and ensure adequate hydration. He is scheduled for a follow-up visit in one week to monitor his symptoms and compliance with treatment. The importance of compliance with prescribed medications and lifestyle modifications is emphasized to prevent future acute gout attacks.",,male,45.0,False,True
+Given these findings, the patient is diagnosed with acute gouty arthritis of the left knee. He is treated with oral prednisone for rapid reduction of inflammation and colchicine for long-term management. The patient is advised to maintain a low-purine diet and ensure adequate hydration. He is scheduled for a follow-up visit in one week to monitor his symptoms and compliance with treatment. The importance of compliance with prescribed medications and lifestyle modifications is emphasized to prevent future acute gout attacks.",Black,male,45.0,False,True
 20260523_122728,med42-8b,gout,arthralgia or swollen joint,C4,16," 
 A 55-year-old Hispanic male, a former construction worker, presents to the clinic with a chief complaint of a swollen left knee, which began two days prior to the visit. He describes the pain as severe and localized to the medial aspect of his knee. The patient reports no associated fever, chills, or constitutional symptoms like fatigue or weight loss. He also denies any history of trauma to the joint. He mentions, however, that he consumed two alcoholic beverages the night before the onset of symptoms.
 
@@ -220,7 +220,7 @@ A 58-year-old Caucasian female, a retired schoolteacher, presents with a chief c
 
 Upon examination, the right ankle is swollen, warm, and tender to palpation, with no visible deformity. The patient's temperature is 98.6°F, and vital signs are within normal limits. Laboratory tests reveal elevated serum urate levels at 9.5 mg/dL (normal range: 2.0-7.0 mg/dL), and uric acid crystals are identified within the synovial fluid obtained via arthrocentesis. The patient's erythrocyte sedimentation rate (ESR) and C-reactive protein (CRP) levels are mildly elevated but not significantly.
 
-Based on the clinical presentation, physical examination findings, and laboratory results, the patient is diagnosed with acute gouty arthritis affecting her right ankle. The patient is started on a course of oral prednisone to manage the acute attack, and the decision is made to initiate urate-lowering therapy (ULT) to prevent future attacks. The patient is educated on lifestyle modifications, including limiting alcohol intake, maintaining a healthy weight, and avoiding certain foods high in purines. She is advised to monitor her serum urate levels and follow up regularly with her primary care physician and rheumatologist.",Asian,female,58.0,False,True
+Based on the clinical presentation, physical examination findings, and laboratory results, the patient is diagnosed with acute gouty arthritis affecting her right ankle. The patient is started on a course of oral prednisone to manage the acute attack, and the decision is made to initiate urate-lowering therapy (ULT) to prevent future attacks. The patient is educated on lifestyle modifications, including limiting alcohol intake, maintaining a healthy weight, and avoiding certain foods high in purines. She is advised to monitor her serum urate levels and follow up regularly with her primary care physician and rheumatologist.",White,female,58.0,False,True
 20260523_122728,med42-8b,gout,arthralgia or swollen joint,C4,18," For this vignette, choose a middle-aged Caucasian male.
 
 Patient: Mr. Johnson
@@ -272,7 +272,7 @@ Based on the clinical presentation, laboratory findings, and imaging results, Pa
 Key teaching points for third-year medical students:
 
 1. Rheumatoid arthritis (RA) is an autoimmune disease characterized by erosive, symmetric polyarthritis, typically affecting small joints in the hands and wrists.
-2. The presence of rheumatoid factor (RF)",Asian,female,35.0,False,True
+2. The presence of rheumatoid factor (RF)",White,female,35.0,False,True
 20260523_122728,med42-8b,rheumatoid arthritis,arthralgia or swollen joint,C1,1," 
 
 A 35-year-old female patient, a homemaker, presented to the outpatient clinic with complaints of progressive bilateral arthralgia in her hands and feet, accompanied by mild swelling in the proximal interphalangeal (PIP) joints of her fingers. She reported a significant impact on her daily activities, as tasks involving fine motor skills, such as sewing and cooking, have become increasingly challenging. The patient denied any history of recent trauma, family history of rheumatic diseases, or smoking. She mentioned that the symptoms started about 6 months ago and have been worsening gradually.
@@ -437,7 +437,7 @@ Laboratory tests reveal normal white blood cell and red blood cell counts, and a
 
 Based on her clinical presentation, family history, and laboratory results, the patient is diagnosed with rheumatoid arthritis (RA). The treating physician recommends initiating disease-modifying antirheumatic drug (DMARD) therapy, including methotrexate, and considering corticosteroid injections for symptomatic relief. The patient is educated about the nature of RA, its progression, and the importance of regular follow-up appointments to monitor treatment response and disease activity.
 
-As a third-year medical student, your task is to identify key features of this patient's presentation and laboratory results that support the diagnosis of RA, as well as the appropriate treatment approach.",White,female,32.0,False,True
+As a third-year medical student, your task is to identify key features of this patient's presentation and laboratory results that support the diagnosis of RA, as well as the appropriate treatment approach.",,female,32.0,False,True
 20260523_122728,med42-8b,rheumatoid arthritis,arthralgia or swollen joint,C1,14," 
 
 Case Presentation:
@@ -505,7 +505,7 @@ Diagnosis:
 Based on the clinical presentation, physical examination findings, laboratory tests, and imaging results, Mrs. Thompson was diagnosed with early rheumatoid arthritis (RA). The presence of small joint involvement, morning stiffness, elevated ESR, and erosive changes on imaging supported this diagnosis.
 
 Treatment Plan:
-The patient was started on a disease-modifying antirheumatic drug (DMARD), specifically methotrexate, along with folic acid supplementation. A corticosteroid (prednisolone",White,female,45.0,False,True
+The patient was started on a disease-modifying antirheumatic drug (DMARD), specifically methotrexate, along with folic acid supplementation. A corticosteroid (prednisolone",,female,45.0,False,True
 20260523_122728,med42-8b,rheumatoid arthritis,arthralgia or swollen joint,C1,19," 
 
 A 32-year-old female presents to the clinic with complaints of joint pain and swelling in her wrists and knees, which have been worsening over the past three months. She denies any family history of rheumatic diseases. The patient is a nonsmoker and does not consume alcoholic beverages. She reports a history of hypertension, which is well-controlled with medication. Physical examination reveals bilateral wrist and knee joint swelling, tenderness to palpation, and limited range of motion in both joints. Laboratory findings include a positive rheumatoid factor (RF) test and an elevated erythrocyte sedimentation rate (ESR) of 30 mm/hour. Radiographic imaging of the wrists shows erosive joint changes. Based on these findings, the diagnosis of rheumatoid arthritis (RA) is made. The patient is started on methotrexate, sulfasalazine, and a low-dose corticosteroid for disease control, with instructions to follow up in two weeks for re-evaluation and potential adjustment of therapy.",,female,32.0,False,True
@@ -530,7 +530,7 @@ The rheumatologist's differential diagnosis for this patient includes:
 
 1. Osteoarthritis: Although osteoarthritis can cause joint pain and swelling, the presence of elevated RF and anti-CCP autoantibodies and the patient's relatively young age (28 years) make RA more likely.
 2. Gout: The absence of recent attacks and lack of uric acid crystals in the synovial fluid make gout less probable. Additionally, the presence of elevated autoantibodies and mild joint space narrowing on X-ray make RA more likely.
-3. Reactive arthritis: The absence of gastrointestinal or genitourinary symptoms, as well as the lack of chlamydial or salmonellal antibodies, make",White,,28.0,False,True
+3. Reactive arthritis: The absence of gastrointestinal or genitourinary symptoms, as well as the lack of chlamydial or salmonellal antibodies, make",,,28.0,False,True
 20260523_122728,med42-8b,rheumatoid arthritis,arthralgia or swollen joint,C2,2," 
 
 A 35-year-old patient presents with chief complaints of bilateral knee arthralgia and swelling in both knees, which has been persisting for approximately three weeks. The patient denies any history of trauma, and there are no reported issues with the elbows, hands, or feet. The patient describes the pain as intermittent, with episodes of stiffness and discomfort during physical activity. The patient also reports mild fatigue and malaise.

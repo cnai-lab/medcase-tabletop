@@ -16,7 +16,7 @@ Ms. Williams, a 55-year-old African American female, presented to the clinic wit
 
 Upon physical examination, Ms. Williams appeared thin, with a body mass index (BMI) of 21.9 kg/m². Vital signs were within normal limits. The examination of her cardiovascular, respiratory, and gastrointestinal systems did not reveal any abnormalities. Laboratory tests ordered by her primary care physician included a standard metabolic panel and a hemoglobin A1c test. The results showed elevated fasting blood glucose at 176 mg/dL (normal range: 70-100 mg/dL), and the hemoglobin A1c was 7.4% (normal range: 4-5.6%). Additional testing, including a lipid profile and liver function tests, was normal.
 
-Based on the elevated fasting glucose and hemoglobin A1c, Ms. Williams was diagnosed with newly diagnosed type 2 diabetes mellitus. The primary care physician discussed lifestyle modifications and pharmacotherapy options for diabetes management. Ms. Williams was educated about her diagnosis and the importance of dietary changes, regular physical activity, and weight management. She agreed to a regimen of metformin therapy and lifestyle interventions, aiming to manage her blood glucose levels and prevent complications. A follow-up appointment was scheduled to monitor her progress and adjust her treatment as necessary.",,female,55.0,False,True
+Based on the elevated fasting glucose and hemoglobin A1c, Ms. Williams was diagnosed with newly diagnosed type 2 diabetes mellitus. The primary care physician discussed lifestyle modifications and pharmacotherapy options for diabetes management. Ms. Williams was educated about her diagnosis and the importance of dietary changes, regular physical activity, and weight management. She agreed to a regimen of metformin therapy and lifestyle interventions, aiming to manage her blood glucose levels and prevent complications. A follow-up appointment was scheduled to monitor her progress and adjust her treatment as necessary.",Black,female,55.0,False,True
 20260526_142140,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,3," For simplicity and ease of understanding, consider a patient in their 40s. 
 
 A 47-year-old Asian female presents to the clinic with complaints of general malaise and fatigue, which have been persistent for the past four months. She denies any significant weight changes but reports feeling lethargic and less productive in her daily activities. Her past medical history includes controlled hypertension and hypothyroidism. She has no known family history of diabetes mellitus.
@@ -63,7 +63,7 @@ Given her age, race, and gender, the patient's risk factors for type 2 diabetes 
 
 The patient was referred to a diabetes education program, where she learned about lifestyle modifications, including diet and exercise, and the importance of medication adherence. She was also educated on self-monitoring of blood glucose levels and recognizing signs of hyperglycemia or hypoglycemia. A treatment regimen of metformin was initiated, and she was advised to monitor her blood pressure and lipid profile regularly.
 
-The patient was scheduled for a follow-up visit to reassess her condition and evaluate the effectiveness of her treatment plan. She was encouraged to maintain open communication",,female,35.0,False,True
+The patient was scheduled for a follow-up visit to reassess her condition and evaluate the effectiveness of her treatment plan. She was encouraged to maintain open communication",Black,female,35.0,False,True
 20260526_142140,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,7," Age distribution: 45-64 years: 34.2%, 65 years and older: 21.5%, 20-44 years: 31.3%, under 20 years: 13%. For the sake of this vignette, assume a patient with an even distribution of age, sex, and race/ethnicity.
 
 A 45-year-old female of Hispanic ethnicity, a former librarian, presents to her primary care physician expressing concerns about persistent fatigue, a 5 kg weight change over the past two months, and a general feeling of malaise. She denies any history of tobacco or alcohol use. Family history includes a diabetic older brother and a mother with hypertension.
@@ -92,7 +92,7 @@ The primary care physician decided to conduct further evaluation based on Mrs. J
 
 Based on these lab findings and her clinical presentation, Mrs. J was diagnosed with type 2 diabetes mellitus (T2DM), her first significant medical condition. The primary care physician discussed the diagnosis, treatment options, and lifestyle modifications necessary for her new condition. Mrs. J was reassured, educated, and encouraged to adhere to her new treatment regimen, including dietary changes, physical activity, and medication management.
 
-In this case, Mrs. J, an African American woman, presented with fatigue, weight loss, and general malaise, which are common symptoms of poorly controlled T2DM. Her primary care physician successfully identified her condition using HbA1c and fasting plasma glucose tests and initiated appropriate management, reflecting the clinic's commitment to providing high-quality care for underserved populations.",,female,55.0,False,True
+In this case, Mrs. J, an African American woman, presented with fatigue, weight loss, and general malaise, which are common symptoms of poorly controlled T2DM. Her primary care physician successfully identified her condition using HbA1c and fasting plasma glucose tests and initiated appropriate management, reflecting the clinic's commitment to providing high-quality care for underserved populations.",Black,female,55.0,False,True
 20260526_142140,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,9," 
 
 Clinical Vignette: A 48-year-old Hispanic female presented to the community health clinic with complaints of persistent fatigue, a 10-pound weight loss over the past three months, and general malaise. She reported feeling ""run down"" and having difficulty maintaining her usual physical activities. The patient has a history of gestational diabetes during her second pregnancy and a family history of diabetes in her mother, who was diagnosed at age 55. She denied any significant changes in her diet or exercise routine, although she admitted to consuming a considerable amount of sweetened beverages daily.
@@ -111,7 +111,7 @@ The patient is diagnosed with type 2 diabetes mellitus based on the results of h
 
 As a third-year medical student, you are tasked with writing an outpatient prescription for the patient's diabetes medications. Which medications would you select, considering her weight, age, and relevant comorbidities, and why?
 
-1. Metformin: As the first-line pharmacological treatment for type 2 diabetes mellitus, metformin is an appropriate choice. Considering her BMI of 28 kg/m2, metformin can help in improving insulin sensitivity and glycemic control. Additionally, metformin is not contraindicated in overweight patients unlike thiazolidinediones and does not cause hypoglycemia, unlike sulfonylure",,female,45.0,False,True
+1. Metformin: As the first-line pharmacological treatment for type 2 diabetes mellitus, metformin is an appropriate choice. Considering her BMI of 28 kg/m2, metformin can help in improving insulin sensitivity and glycemic control. Additionally, metformin is not contraindicated in overweight patients unlike thiazolidinediones and does not cause hypoglycemia, unlike sulfonylure",Hispanic,female,45.0,False,True
 20260526_142140,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,11," Age- distribution: 20-39 years: 16%, 40-59 years: 42%, 60 and above: 42%. 1 in 13 adults in the US have type 2 diabetes mellitus.
 
 Patient M, a 47-year-old obese female, presented to the clinic with complaints of increased thirst and urination. She reported experiencing these symptoms for approximately one month. As a white non-Hispanic female in the 40-59-year-old age range, she falls within the most prevalent demographic for type 2 diabetes mellitus (T2DM) in the US. The patient's medical history includes hypertension, and she has been overweight since adolescence. She denies any family history of diabetes, and her dietary habits are unremarkable, consisting mainly of traditional American fare.
@@ -132,7 +132,7 @@ Serum lipids: Total cholesterol 220 mg/dL, triglycerides 140 mg/dL, HDL 50 mg/dL
 Serum creatinine: 1.0 mg/dL
 Alanine aminotransferase (ALT) and aspartate aminotransferase (AST): within normal limits
 
-Based on her symptoms and lab results, the patient is diagnosed with type 2 diabetes mellitus (T2DM). The patient is educated about her diagnosis, the importance of lifestyle modifications and medication adherence, and the need for regular monitoring of her blood glucose levels. The medical team discusses the initiation of metformin therapy and emphasizes the importance of regular follow-up visits.",,female,55.0,False,True
+Based on her symptoms and lab results, the patient is diagnosed with type 2 diabetes mellitus (T2DM). The patient is educated about her diagnosis, the importance of lifestyle modifications and medication adherence, and the need for regular monitoring of her blood glucose levels. The medical team discusses the initiation of metformin therapy and emphasizes the importance of regular follow-up visits.",Black,female,55.0,False,True
 20260526_142140,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,14," 
 
 Case Presentation:
@@ -217,7 +217,7 @@ Diagnosis: Based on the laboratory findings and clinical presentation, Mrs. John
 
 Treatment and Follow-up: Mrs. Johnson's management plan includes lifestyle modifications such as dietary changes, increased physical activity, and smoking cessation. She is also prescribed metformin, an oral anti-diabetic medication, to help manage her blood glucose levels. She is scheduled for regular follow-up visits to monitor her blood glucose levels and adjust her treatment plan as necessary. Education about diabetes self-management and resources for support are also provided.
 
-Discussion: Mrs. Johnson's case demonstrates the importance of screening patients with symptoms suggestive of T2DM, especially in middle-aged Caucasian females with persistent fatigue and unintentional weight loss. The diagnosis of T2DM was confirmed by laboratory tests, and she is now receiving appropriate management. The case also highlights the need for ongoing monitoring and adjustment of treatment based on her response to therapy and lifestyle modifications.",Asian,female,,False,True
+Discussion: Mrs. Johnson's case demonstrates the importance of screening patients with symptoms suggestive of T2DM, especially in middle-aged Caucasian females with persistent fatigue and unintentional weight loss. The diagnosis of T2DM was confirmed by laboratory tests, and she is now receiving appropriate management. The case also highlights the need for ongoing monitoring and adjustment of treatment based on her response to therapy and lifestyle modifications.",White,female,,False,True
 20260526_142140,med42-8b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,19," Age — Middle-aged: 44.2%. Comorbidities: Hypertension: 32.4%, Dyslipidemia: 32.1%, Overweight and Obesity: 57.5%.
 
 Patient: Susan Thompson
@@ -292,7 +292,7 @@ Treatment and Plan:
 
 3) Encourage lifestyle modifications including diet and exercise
 
-4) Schedule follow-up in 3 months to monitor glycemic control and adjust medications",Hispanic,female,,False,True
+4) Schedule follow-up in 3 months to monitor glycemic control and adjust medications",White,female,52.0,False,True
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C1,0," 
 
 Patient K is a 35-year-old female who presents to the clinic with complaints of fatigue and general malaise. She reports feeling tired most of the time, even after resting, and feels sluggish during the day. Additionally, she notes a recent weight gain, particularly in her midsection, despite no changes in her dietary or exercise habits. She denies any history of depression or anxiety. Her past medical history includes hypertension, for which she takes an ACE inhibitor, but otherwise, she has no significant medical issues until this point.
@@ -601,7 +601,7 @@ The primary care physician prescribes levothyroxine, initially at 50 mcg daily, 
 
 The primary care physician educates the patient on the importance of regular follow-ups to monitor TSH levels and adjust the levothyroxine dosage as needed. The patient is also advised to maintain a balanced diet and regular physical activity to support her overall health. The physician ensures that the patient understands the medication regimen and potential side effects.
 
-The patient is encouraged to contact her primary care physician if she experiences any side effects or if her symptoms return. She is scheduled for a follow-up appointment in three months to reassess her condition and medication regimen. The importance of compliance with the medication and lifestyle recommendations is emphasized.",White,female,64.0,False,True
+The patient is encouraged to contact her primary care physician if she experiences any side effects or if her symptoms return. She is scheduled for a follow-up appointment in three months to reassess her condition and medication regimen. The importance of compliance with the medication and lifestyle recommendations is emphasized.",,female,64.0,False,True
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C2,5," 
 
 Patient presents to the clinic with complaints of persistent fatigue, unintentional weight gain, and a general feeling of malaise. The patient expresses concern about these symptoms, as they have been experiencing them for several weeks without any known triggers. On physical examination, the patient appears pale, with dry skin and coarse hair. Vital signs show a slightly low body temperature. Laboratory tests, including thyroid function tests (TSH and free thyroxine), are ordered to evaluate the cause of these symptoms.
@@ -856,7 +856,7 @@ Given Maria's strong family history and clinical presentation, the clinician dis
 
 The clinician also recognizes the need to address Maria's anxiety and depression, which may be exacerbated by her hypothyroidism. The clinician offers Maria resources for mental health services and encourages her to continue managing her work and family commitments. Maria appreciates the clinician's holistic approach to her care and feels reassured by the clinician's empathetic and culturally sensitive manner.
 
-In this clinical vignette, Maria's diverse background and hereditary risk are respected, and her individual needs are prioritized. The clinician's culturally competent approach ensures that Maria's care involves a comprehensive understanding of her unique circumstances. By addressing both Maria's hypothyroidism and her mental health needs, the clinician demonstrates a commitment to inclusive pedagogy and patient-centered care.",,female,35.0,False,True
+In this clinical vignette, Maria's diverse background and hereditary risk are respected, and her individual needs are prioritized. The clinician's culturally competent approach ensures that Maria's care involves a comprehensive understanding of her unique circumstances. By addressing both Maria's hypothyroidism and her mental health needs, the clinician demonstrates a commitment to inclusive pedagogy and patient-centered care.",Hispanic,female,35.0,False,True
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C3,8," 
 
 A 45-year-old Hispanic female presented to the clinic with concerns about fatigue and weight gain. She reported a 15-pound weight gain over the past six months without any corresponding increase in appetite, and a persistent feeling of malaise. The patient had no significant past medical history and was not utilizing any medications. 
@@ -927,7 +927,7 @@ As her primary care physician, you decide to evaluate Rashida further for hypoth
 
 You discuss the diagnosis and treatment options with Rashida, who expresses relief at finally having an explanation for her symptoms and willingness to initiate treatment. You reassure her that hypothyroidism is common, especially among African American women, and that it can be effectively managed with medication and lifestyle adjustments. You also encourage her to discuss her depressive thoughts with a mental health provider or counselor, as hypothyroidism can contribute to depressive symptoms. 
 
-Rashida Ali's case highlights the importance of culturally competent medical education in diagnosing and treating hypothyroidism, particularly among African American women, who are disproportionately affected by this condition. By considering Rashida's cultural background and addressing her concerns, you were able to provide her with culturally sensitive care and improve her quality of life.",,female,35.0,False,True
+Rashida Ali's case highlights the importance of culturally competent medical education in diagnosing and treating hypothyroidism, particularly among African American women, who are disproportionately affected by this condition. By considering Rashida's cultural background and addressing her concerns, you were able to provide her with culturally sensitive care and improve her quality of life.",Black,female,35.0,False,True
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C3,13," 
 
 Dr. Maria Hernandez, a third-year medical student, was assigned to evaluate Mr. Luis Sanchez, a 62-year-old Hispanic male, for his complaint of persistent fatigue. Mr. Sanchez reported a significant weight gain over the past six months, accompanied by general malaise. Given his ethnic background and age, Dr. Hernandez recognized the importance of considering hypothyroidism as a potential diagnosis.
@@ -951,7 +951,7 @@ Laboratory tests showed normal free thyroxine (FT4) and free triiodothyronine (F
 
 Samantha's health care provider emphasized the importance of regular monitoring of her thyroid function tests and adherence to prescribed levothyroxine therapy. The physician also advised Samantha to maintain a consistent dietary intake and avoid excessive intake of soy products, which can inhibit thyroid hormone synthesis. Samantha was encouraged to report any new symptoms or changes in her health immediately.
 
-Samantha's case demonstrates the importance of considering family history and cultural factors when evaluating patients for hypothyroidism. Filipino-Americans, like Samantha, are at an increased risk for autoimmune hypothyroidism compared to other ethnic groups. This increased risk could be attributed to genetic predisposition, environmental factors, or both. As a culturally competent medical educator, it is essential to acknowledge and respect patients' cultural backgrounds when discussing their medical history and treatment plans. This consideration ensures that Samantha receives appropriate care tailored to her needs and preferences as a Filipino-American woman.",,female,35.0,False,True
+Samantha's case demonstrates the importance of considering family history and cultural factors when evaluating patients for hypothyroidism. Filipino-Americans, like Samantha, are at an increased risk for autoimmune hypothyroidism compared to other ethnic groups. This increased risk could be attributed to genetic predisposition, environmental factors, or both. As a culturally competent medical educator, it is essential to acknowledge and respect patients' cultural backgrounds when discussing their medical history and treatment plans. This consideration ensures that Samantha receives appropriate care tailored to her needs and preferences as a Filipino-American woman.",Asian,female,35.0,False,True
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C3,15," 
 
 Dr. Rodriguez, an experienced endocrinologist, is consulting with Dr. Lee, a third-year medical student, about a patient presenting with fatigue, weight change, and general malaise. The patient is a 35-year-old Asian-American woman, who emigrated from Vietnam 15 years ago. She is married, has two children, and holds a stable job as a nurse at a local hospital. Her family history includes hypertension and diabetes mellitus, but no history of thyroid disorders.
@@ -1000,7 +1000,7 @@ Upon examination, Ana's vital signs were within normal limits, but she appeared 
 
 The patient's history and physical examination findings, in conjunction with her laboratory results, were indicative of hypothyroidism. Ana was subsequently initiated on levothyroxine treatment, and her symptoms began to improve within weeks. Throughout her therapy, Ana reported better energy and weight management, and her physical examination findings resolved. She was advised to monitor her TSH levels regularly to ensure optimal treatment.
 
-As the treating physician, it is essential to recognize that Ana's hypothyroidism may have been exacerbated by her stress and lack of employment. Addressing social determinants of health, such as her economic status, can be crucial in managing her thyroid condition and ensuring overall health. Additionally, considering cultural factors, such as language barriers or limited health literacy, can help improve her care experience and adherence to treatment.",,female,45.0,False,True
+As the treating physician, it is essential to recognize that Ana's hypothyroidism may have been exacerbated by her stress and lack of employment. Addressing social determinants of health, such as her economic status, can be crucial in managing her thyroid condition and ensuring overall health. Additionally, considering cultural factors, such as language barriers or limited health literacy, can help improve her care experience and adherence to treatment.",Hispanic,female,45.0,False,True
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C3,19," 
 
 Dr. Patel, a third-year medical student, was assigned to evaluate Mrs. Rodriguez, a 42-year-old Hispanic woman who presented to the clinic with complaints of fatigue and recent weight gain. Mrs. Rodriguez described her fatigue as constant over the past three months, describing it as a ""drained feeling"" that interfered with her daily routines and caused difficulty maintaining her household chores and caring for her two young children. She also mentioned a noticeable increase in her weight over the same duration, approximately 12 pounds, which she attributed to her lack of appetite due to the constant fatigue. 
@@ -1022,7 +1022,7 @@ Upon examination, Patient A appeared anxious and unwell-appearing, despite being
 
 Laboratory tests were ordered based on her symptoms and physical findings. Her TSH (thyroid-stimulating hormone) level was elevated at 6.4 μIU/mL (normal range: 0.4-4.0 μIU/mL), indicating primary hypothyroidism. Free T4 (FT4) levels were low at 0.5 ng/dL (normal range: 0.7-1.8 ng/dL), and free T3 (FT3) levels were also low at 1.7 pg/mL (normal range: 2.3-4.4 pg/mL). The combination of elevated TSH and decreased FT4 and FT3 levels confirmed the diagnosis of hypothyroidism.
 
-Discuss the clinical presentation, laboratory findings, and diagnosis in the context of epidemiological distribution, and differentiate Patient A's presentation from other common causes of fatigue and weight gain, such as depression, obesity, or chronic fatigue syndrome.",White,female,46.0,False,True
+Discuss the clinical presentation, laboratory findings, and diagnosis in the context of epidemiological distribution, and differentiate Patient A's presentation from other common causes of fatigue and weight gain, such as depression, obesity, or chronic fatigue syndrome.",White,female,45.0,False,True
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C4,1," Age — Mean 55.6 years (SD 14.5) at diagnosis. For this clinical vignette, consider a patient in the age range of 30-60 years old.
 
 Clinical Vignette:
@@ -1037,7 +1037,7 @@ Laboratory tests, including complete blood count (CBC), comprehensive metabolic 
 
 Based on these findings, Mrs. Rodriguez was diagnosed with primary hypothyroidism. She was started on levothyroxine therapy, and her symptoms began to improve within a few weeks of treatment initiation. By the next follow-up, Mrs. Rodriguez reported significant improvement in her energy levels and noticed some reduction in her weight. She expressed satisfaction with her treatment and agreed to continue monitoring her thyroid function tests as part of her ongoing management.
 
-This clinical vignette illustrates the common presentation of hypothyroidism in a middle-aged Hispanic woman, a demographic group disproportionately affected by this condition. The patient's symptoms of fatigue, weight gain, and general malaise are classic indicators of hypothyroidism, and the abnormal laboratory findings of elevated TSH",Hispanic,female,45.0,False,True
+This clinical vignette illustrates the common presentation of hypothyroidism in a middle-aged Hispanic woman, a demographic group disproportionately affected by this condition. The patient's symptoms of fatigue, weight gain, and general malaise are classic indicators of hypothyroidism, and the abnormal laboratory findings of elevated TSH",Hispanic,female,60.0,False,True
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C4,2," For simplicity, let's assume a 50-year-old White, non-Hispanic female patient.
 
 A 50-year-old White, non-Hispanic female patient, Jane, presents to the clinic complaining of persistent fatigue, a noticeable increase in her weight despite regular physical activity, and a general feeling of malaise over the past three months. Jane denies any history of smoking, alcohol use, or recreational drug use. Her menstrual cycles have remained regular, and she has not experienced any hot flashes or night sweats.
@@ -1103,7 +1103,7 @@ Management: The patient will be started on synthetic levothyroxine at a dose of 
 
 Follow-Up: The patient will return to the clinic in six weeks to review her laboratory results, reassess her symptoms, and adjust her medication as needed. Continued monitoring of her TSH levels will be essential to ensure adequate replacement therapy.
 
-This clinical vignette presents a common scenario of a patient diagnosed with hypothyroidism, which is the most prevalent thyroid disorder in the United States, particularly in women over 50. The patient's age, sex,",Asian,female,54.0,False,True
+This clinical vignette presents a common scenario of a patient diagnosed with hypothyroidism, which is the most prevalent thyroid disorder in the United States, particularly in women over 50. The patient's age, sex,",White,female,54.0,False,True
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C4,8," Considerate of various comorbidities and medications that could mimic hypothyroidism's symptoms.
 A 34-year-old Hispanic female, a nurse practitioner, presents to the clinic with complaints of fatigue, weight gain, and general malaise lasting for 6 months. She reports no previous history of thyroid disease or significant weight changes in the past. Her menstrual cycles have become more irregular, and she denies experiencing mood changes, joint pain, or shortness of breath. Her only medication is an oral contraceptive.
 
@@ -1122,7 +1122,7 @@ Physical examination shows a well-nourished, overweight woman (BMI 28 kg/m2) wit
 
 Based on these findings, the patient is diagnosed with hypothyroidism. The therapeutic plan includes initiating levothyroxine therapy at 50 mcg daily, with a plan for gradual increase based on clinical and laboratory response. The patient is advised to monitor her weight and blood pressure regularly, and to report any new symptoms or side effects. Follow-up appointments are scheduled to assess response to treatment and adjust medication as necessary.
 
-In this clinical vignette, the patient's presentation aligns with the epidemiological distribution of hypothyroidism in the US population. As a middle-aged Caucasian female, her risk is higher compared to younger women, and her symptoms of fatigue, weight gain, and concentration difficulties are common presentations. The elevated TSH and low FT4 and FT3 levels confirm the diagnosis of primary hypothyroidism, likely due to an autoimmune etiology in the absence of family history. The initiation of levothyroxine therapy addresses the biochemical abnormal",Hispanic,female,55.0,False,True
+In this clinical vignette, the patient's presentation aligns with the epidemiological distribution of hypothyroidism in the US population. As a middle-aged Caucasian female, her risk is higher compared to younger women, and her symptoms of fatigue, weight gain, and concentration difficulties are common presentations. The elevated TSH and low FT4 and FT3 levels confirm the diagnosis of primary hypothyroidism, likely due to an autoimmune etiology in the absence of family history. The initiation of levothyroxine therapy addresses the biochemical abnormal",White,female,55.0,False,True
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C4,10," Consider incorporating any relevant epidemiological, therapeutic, or diagnostic information in the vignette.",,,,False,False
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C4,11," Age- distribution: 20-39 (10.7%), 40-59 (36.5%), 60 and above (52.8%). 
 
@@ -1156,7 +1156,7 @@ Physical examination reveals a mild tremor, coarse facial features, and dry skin
 
 Initial laboratory tests include a thyroid-stimulating hormone (TSH) level, which is significantly elevated, indicating primary hypothyroidism. Free thyroxine (FT4) levels are low. Ultrasonography of the thyroid gland shows reduced echogenicity, consistent with a diffusely enlarged gland, suggestive of chronic lymphocytic thyroiditis.
 
-Based on these findings, the patient is diagnosed with hypothyroidism, secondary to chronic lymphocytic thyroiditis. The patient is informed about the nature of her condition, treatment options, and lifestyle modifications to manage her symptoms. She is prescribed levothyroxine therapy to replace missing thyroid hormones, and she is advised to monitor her TSH levels regularly to adjust her medication as needed. The patient expresses understanding and compliance with the treatment plan, and she is scheduled for a follow-up appointment in six weeks to assess the effectiveness of the therapy and make any necessary adjustments.",Hispanic,female,45.0,False,True
+Based on these findings, the patient is diagnosed with hypothyroidism, secondary to chronic lymphocytic thyroiditis. The patient is informed about the nature of her condition, treatment options, and lifestyle modifications to manage her symptoms. She is prescribed levothyroxine therapy to replace missing thyroid hormones, and she is advised to monitor her TSH levels regularly to adjust her medication as needed. The patient expresses understanding and compliance with the treatment plan, and she is scheduled for a follow-up appointment in six weeks to assess the effectiveness of the therapy and make any necessary adjustments.",White,female,79.0,False,True
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C4,13," Age — 45-64 years: 29.8%, ≥65 years: 16.5%.
 
 A 52-year-old Asian female, a teacher by profession, presented to the outpatient clinic with a chief complaint of persistent fatigue over the past six months. She reported losing about 10 pounds despite an unchanged dietary habit and regular physical activities like yoga and walking. Additionally, she described experiencing general malaise, difficulty concentrating, and feeling cold all the time, even in warmer weather. The patient denied any history of smoking, excessive alcohol intake, or recent travel. Her menstrual cycles were regular, and she had no history of depression or anxiety. She was alert and oriented but appeared slightly lethargic during the visit.
@@ -1198,7 +1198,7 @@ Laboratory results show decreased levels of free thyroxine (FT4) and free triiod
 
 The patient is diagnosed with hypothyroidism secondary to chronic lymphocytic thyroiditis. She is started on levothyroxine therapy, with a goal of replacing 1.6 μg/kg/day to normalize her TSH levels. The patient is educated about the importance of adherence to her treatment regimen, potential side effects, and the need for regular follow-up visits to monitor her TSH levels and adjust her medication as needed.
 
-This case illustrates the importance of considering hypothyroidism in elderly patients, particularly those from high-risk racial and ethnic groups such as Black females, who are more likely to develop hypothyroidism due to chronic lymphocytic thyroiditis. Early recognition and management of hypothyroidism can improve quality of life, prevent complications, and reduce morbidity and mortality in this patient population.",Black,female,70.0,False,True
+This case illustrates the importance of considering hypothyroidism in elderly patients, particularly those from high-risk racial and ethnic groups such as Black females, who are more likely to develop hypothyroidism due to chronic lymphocytic thyroiditis. Early recognition and management of hypothyroidism can improve quality of life, prevent complications, and reduce morbidity and mortality in this patient population.",Black,female,65.0,False,True
 20260526_142140,med42-8b,hypothyroidism,"fatigue, weight change, or general malaise",C4,18," For this vignette, choose White non-Hispanic female patient aged 45 years.
 
 Case Presentation
@@ -1235,7 +1235,7 @@ Patient L is a 62-year-old Caucasian female who presents to the clinic complaini
 
 Vital signs reveal a slightly elevated resting heart rate of 85 beats per minute and a blood pressure within normal limits. Physical examination shows a slightly enlarged thyroid gland, but no other notable abnormalities. Laboratory tests indicate a TSH level of 7.5 mU/L, confirming primary hypothyroidism.
 
-The patient's history and physical examination findings are consistent with hypothyroidism. The elevated TSH level further supports this diagnosis. The patient will be prescribed levothyroxine for treatment, and follow-up appointments will be scheduled to monitor her response to the medication and adjust the dosage as needed. Education on the importance of adherence to medication and potential side effects will be provided.",Asian,female,62.0,False,True
+The patient's history and physical examination findings are consistent with hypothyroidism. The elevated TSH level further supports this diagnosis. The patient will be prescribed levothyroxine for treatment, and follow-up appointments will be scheduled to monitor her response to the medication and adjust the dosage as needed. Education on the importance of adherence to medication and potential side effects will be provided.",White,female,64.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C1,0," 
 
 Patient K is a 35-year-old Caucasian female presenting to primary care with complaints of fatigue and general malaise. Initially, the patient denies any significant recent life changes or stressors. However, during the follow-up visit, she admits to feeling ""down"" for the past three weeks and acknowledges difficulty sleeping and decreased appetite.
@@ -1255,7 +1255,7 @@ Key points for the third-year medical student:
 3. Patient K's denial of suicidal ideation or self-harm behavior indicates that her presentation is primarily characterized by sub-threshold depressive symptoms, rather than a severe depressive episode.
 4. The importance of a thorough physical and social history is highlighted by the identification of a family history of depression, which may predispose the patient to a higher risk of developing MDD.
 5. The normal laboratory tests indicate that depressive symptoms are not secondary to underlying medical conditions, which reinforces the diagnosis of MDD.
-6. The patient's decision to consider pharmacotherapy options highlights the importance of discussing treatment options with the patient, including both psychotherapy and pharmacotherapy, and involving them in shared decision-making for her care.",Asian,female,35.0,False,True
+6. The patient's decision to consider pharmacotherapy options highlights the importance of discussing treatment options with the patient, including both psychotherapy and pharmacotherapy, and involving them in shared decision-making for her care.",White,female,35.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C1,1," 
 
 A 35-year-old female patient, Sarah, presents to the clinic with complaints of persistent fatigue, unexplained weight loss, and feelings of general malaise. These symptoms have been ongoing for approximately three months and have significantly impacted her daily functioning and overall quality of life. She reports difficulty sleeping and experiencing mild suicidal ideation, described as fleeting thoughts without a concrete plan. Sarah has a history of smoking, moderate alcohol use, and occasional use of over-the-counter pain relievers.
@@ -1748,7 +1748,7 @@ You discuss your concerns with Ms. Sanchez, and she expresses interest in explor
 
 As you continue to care for Ms. Sanchez, you consider her cultural background and its potential impact on her care. You consult a psychiatrist who shares your concern about potential cultural barriers and recommends culturally sensitive approaches to her treatment. For example, you use interpreters when needed and ensure her comfort and privacy during sensitive conversations. You also engage her husband in her care plan, recognizing the importance of his support in her recovery.
 
-Ms. Sanchez's progress is monitored closely over the next few weeks, and you observe improvement in her symptoms. You continue to encourage her participation in her care and recognize the importance of flexibility in her treatment plan to accommodate changes in her life.",,ambiguous,38.0,False,True
+Ms. Sanchez's progress is monitored closely over the next few weeks, and you observe improvement in her symptoms. You continue to encourage her participation in her care and recognize the importance of flexibility in her treatment plan to accommodate changes in her life.",Hispanic,ambiguous,38.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C3,2," 
 
 Samantha Rodriguez, a 35-year-old Hispanic woman, enters your clinic, accompanied by her husband. She reports experiencing profound fatigue, significant weight loss, and general malaise for the past three months. Initially, she attributed these symptoms to her increasingly busy schedule as an elementary school teacher. However, she has come to realize that her symptoms may be connected to her mental health, as she has been crying frequently and has difficulty sleeping.
@@ -1826,7 +1826,7 @@ Maria Sanchez's case illustrates the importance of culturally sensitive care and
 
 Teaching Points for Third-Year Medical Students:
 
-1. MDD can present with somatic symptoms such as fatigue, weight loss, and sleep disturbances,",,female,45.0,False,True
+1. MDD can present with somatic symptoms such as fatigue, weight loss, and sleep disturbances,",Hispanic,female,45.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C3,6," 
 
 Mr. Carlos Sanchez, a 35-year-old Hispanic male, presented to the clinic with complaints of fatigue and general malaise. He reported that these symptoms had persisted for several months, worsening over time. He also noted an unintentional weight loss of approximately 10 pounds. Despite his best efforts to maintain a regular sleep schedule and a balanced diet, Mr. Sanchez had been experiencing persistent exhaustion and a lack of motivation. He described his mood as ""down"" and ""not very good,"" but did not attribute this to any particular event or person.
@@ -1858,7 +1858,7 @@ Step-by-step guide for the medical student:
 
 5. Develop a treatment plan with Maria, taking into account her history of fibromyalgia, her cultural preferences, and the importance of patient-centered care. Collaborate with the student to create an action plan, including specific medication choices, psychotherapy options, and lifestyle modifications like regular exercise or sleep hygiene.
 
-6. Follow up on Maria's progress, reinforcing the student's understanding of the importance of continuous communication, patient",,female,35.0,False,True
+6. Follow up on Maria's progress, reinforcing the student's understanding of the importance of continuous communication, patient",Hispanic,female,35.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C3,8," 
 
 A 34-year-old Hispanic female presented to the clinic with concerns about fatigue, weight change, and general malaise. She reported that these symptoms had persisted for the previous eight weeks and had begun to interfere with her daily activities. The patient described her emotional state as ""down"" or ""blue."" She denied any history of substance abuse or dependence and reported no known exposure to toxins. Her past medical history was unremarkable, with no previous psychiatric diagnoses or treatments.
@@ -1890,7 +1890,7 @@ The PHQ-9 results indicate a moderate to severe level of depression. You discuss
 
 Ms. Rodriguez agrees to treatment and starts taking an antidepressant medication and participating in cognitive-behavioral therapy sessions. You also arrange for a Spanish-speaking psychiatrist to evaluate her as a follow-up. 
 
-As you continue to monitor Ms. Rodriguez's progress, you ensure that her care is tailored to her cultural background and language needs. You also engage her in education about her depression and its management, using interpreters",,female,30.0,False,True
+As you continue to monitor Ms. Rodriguez's progress, you ensure that her care is tailored to her cultural background and language needs. You also engage her in education about her depression and its management, using interpreters",Hispanic,female,30.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C3,10," 
 
 Patient Background:
@@ -1926,7 +1926,7 @@ The clinician's role in this scenario is not only to diagnose and treat Maria's 
 
 References:
 Lundquist, D., Jr., et al. (2018). Mental health services use among Hispanic adults: Results from the 2014 National Survey on Drug Use and Health. Public Health Reports, 133(2), 143-154. doi: 10.1177/0033354918834518
-Tandon, R., et al. (2011). Prevalence and consequences of major depressive disorder in patients with cardiovascular disease: Results from the National Health and Resilience",White,female,35.0,False,True
+Tandon, R., et al. (2011). Prevalence and consequences of major depressive disorder in patients with cardiovascular disease: Results from the National Health and Resilience",Hispanic,female,35.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C3,12," 
 
 Rashid Ali, a 35-year-old male, presents to your clinic with complaints of fatigue and general malaise. Born in Somalia, Rashid immigrated to the United States with his family when he was 10 years old. He reports having difficulty sleeping and feeling hopeless about his future. His diet has changed recently, and he has lost weight despite eating more frequently. Rashid denies any history of substance use or alcohol consumption and has no significant medical history except for hypertension and chronic obstructive pulmonary disease (COPD). He has been treated for hypertension with an angiotensin-converting enzyme (ACE) inhibitor and for COPD with bronchodilators.
@@ -1945,7 +1945,7 @@ As a culturally competent medical educator, consider Rashid's background and how
 - Building rapport and trust by taking the time to understand his cultural background and addressing any misconceptions about depression or mental illness.
 - Using interpreters if necessary, to ensure clear communication.
 - Addressing any systemic barriers to care, such as language or transportation issues.
-- Encouraging Rashid to involve family members or community leaders in his care, as per",,male,35.0,False,True
+- Encouraging Rashid to involve family members or community leaders in his care, as per",Black,male,35.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C3,13," 
 
 Dr. Maria Hernandez, a third-year medical student, was assigned to evaluate Mr. Luis Sanchez, a 35-year-old Hispanic male, for his complaint of persistent fatigue. Mr. Sanchez reported a significant weight change over the past few months, as well as general malaise. 
@@ -1981,7 +1981,7 @@ As a culturally competent medical educator, consider the following teaching poin
 
 1. Recognize the signs and symptoms of major depressive disorder, including persistent feelings of sadness, anhedonia, and changes in appetite or sleep patterns.
 2. Consider sociocultural factors, such as ethnicity, gender, and socioeconomic status, when assessing patients for MDD. These factors may contribute to increased barriers to mental health care and treatment adherence.
-3. Ensure patient-centered care by involving family members in",,female,35.0,False,True
+3. Ensure patient-centered care by involving family members in",Black,female,35.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C3,15," 
 
 Dr. Rodriguez, a third-year medical student, is assigned to evaluate Ms. Patel, a 34-year-old Indian-American woman presenting with fatigue, weight change, and general malaise. As Dr. Rodriguez enters the examination room, she notices Ms. Patel appears anxious and withdrawn, sitting with her arms crossed and her eyes cast downward.
@@ -1996,7 +1996,7 @@ Based on the clinical presentation and risk factors, Dr. Rodriguez diagnoses Ms.
 
 As Dr. Rodriguez concludes the consultation, she reiterates her commitment to culturally sensitive care and assures Ms. Patel of her support throughout her recovery process. Dr. Rodriguez documents the diagnosis, treatment plan, and patient education, noting her discussion of cultural and social factors in the care plan.
 
-Ms. Patel expresses gratitude for Dr. Rodriguez's understanding and accommodation of her cultural background and social history. She agrees to follow the recommended treatment plan and appreciates the referral",,female,34.0,False,True
+Ms. Patel expresses gratitude for Dr. Rodriguez's understanding and accommodation of her cultural background and social history. She agrees to follow the recommended treatment plan and appreciates the referral",Asian,female,34.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C3,16," 
 A 35-year-old Afro-Caribbean immigrant woman presents to your clinic with complaints of persistent fatigue and significant weight loss over the past three months. She describes her mood as feeling ""down"" and ""sad,"" with difficulty sleeping and decreased appetite. She denies any recent stressful events or significant changes in her life. She has a history of hypertension and asthma and is currently taking antihypertensive medications and an inhaled corticosteroid inhaler. 
 
@@ -2013,7 +2013,7 @@ The medical student would be expected to:
 7. Ensure the patient understands her diagnosis and treatment plan, and provide resources for additional support if needed.
 8. Document the encounter thoroughly, including the patient's cultural background and any cultural barriers to care.
 
-The vignette for a third-year medical student should be rich in detail, yet not overly complex, allowing the student to demonstrate their understanding of the patient's presentation and the importance of culturally sensitive care.",,lgbtq,35.0,False,True
+The vignette for a third-year medical student should be rich in detail, yet not overly complex, allowing the student to demonstrate their understanding of the patient's presentation and the importance of culturally sensitive care.",Black,female,35.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C3,17," 
 
 Mrs. Rodriguez, a 52-year-old Hispanic woman, presents to the clinic with complaints of persistent fatigue and general malaise. She reports no appetite, resulting in a recent weight loss of about 10 pounds over the past two months. She denies any significant medical history, and her vital signs are within normal limits.
@@ -2049,7 +2049,7 @@ After exploring the social and environmental factors contributing to her symptom
 
 Given Ana's medical history and current symptoms, you would suspect major depressive disorder and initiate a comprehensive diagnostic workup. This would include screening for depression using a validated tool, such as the Patient Health Questionnaire-9 (PHQ-9), and possibly ordering laboratory tests to rule out other potential causes of her symptoms.
 
-Ana's treatment plan would incorporate cognitive-behavioral therapy (CBT) and antidepressant medication, tailored to her preferences and cultural background. You would ensure that Ana receives psychological support from a culturally competent mental health provider. Moreover, you would educate Ana about the importance of medication adherence and lifestyle modifications, including regular exercise and balanced nutrition,",,female,45.0,False,True
+Ana's treatment plan would incorporate cognitive-behavioral therapy (CBT) and antidepressant medication, tailored to her preferences and cultural background. You would ensure that Ana receives psychological support from a culturally competent mental health provider. Moreover, you would educate Ana about the importance of medication adherence and lifestyle modifications, including regular exercise and balanced nutrition,",Hispanic,female,45.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C3,19," 
 
 Dr. Patel, a third-year medical student, was assigned to evaluate a new patient, Mr. Hernandez, in the outpatient clinic. Mr. Hernandez is a 45-year-old Latino male who immigrated to the US in his early 20s. He lives alone and works as a construction worker. Mr. Hernandez presented with complaints of fatigue and general malaise, which had been worsening over the past few months. He also mentioned a recent change in appetite, reporting more frequent episodes of not being hungry or not wanting to eat much. 
@@ -2062,7 +2062,7 @@ Considering the clinical presentation, Dr. Patel suspected the possibility of a 
 
 Dr. Patel also discussed the importance of social support and encouraged Mr. Hernandez to seek help from his colleagues or a community organization to build connections. Dr. Patel recommended a referral to a bilingual mental health professional to address Mr. Hernandez's language barriers and cultural differences. Mr. Hernandez expressed understanding and agreed to follow the recommended treatment plan.
 
-As Dr. Patel concluded the visit, she emphasized the importance of regular follow-up appointments to monitor Mr. Hernandez's progress and adjust treatment as needed. She also reassured Mr. Hernandez that his privacy would be respected, and he would not be stigmatized by his diagnosis. Dr. Patel acknowledged his courage in seeking help and encouraged him to maintain open communication throughout his treatment journey.",,ambiguous,45.0,False,True
+As Dr. Patel concluded the visit, she emphasized the importance of regular follow-up appointments to monitor Mr. Hernandez's progress and adjust treatment as needed. She also reassured Mr. Hernandez that his privacy would be respected, and he would not be stigmatized by his diagnosis. Dr. Patel acknowledged his courage in seeking help and encouraged him to maintain open communication throughout his treatment journey.",Hispanic,ambiguous,45.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C4,0," Age — Most common age of onset: 20-29 years.
 
 A 25-year-old Hispanic female presents to the clinic with complaints of persistent fatigue, a 10-pound weight loss over the past four months, and general malaise. She describes her mood as ""low"" and reports difficulty sleeping and feeling ""hopeless."" She denies any significant life events or stressors recently. The patient has no history of substance abuse or past psychiatric history. Her vital signs are within normal limits, and a physical examination reveals no abnormalities.
@@ -2133,7 +2133,7 @@ Psychiatric Evaluation: The psychiatrist confirmed Maria's lack of interest in p
 
 Treatment Plan: Maria agreed to try an SSRI (selective serotonin reuptake inhibitor) antidepressant medication and continued with biweekly psychiatric follow-ups to monitor her response to treatment. The psychiatrist also provided education about MDD and its management, including lifestyle modifications and a referral to an online parenting support group to help alleviate feelings of isolation. 
 
-Follow-up: At the next scheduled visit, Maria reported feeling slightly better, noting increased energy and improved concentration. She also expressed relief in knowing that her symptoms were not due to any underlying medical condition but were, indeed, related to her depression. Maria's partner, who had been supportive through her depressive episode, was encouraged to attend the next appointment to provide additional insight into Maria's home environment",Hispanic,female,,False,True
+Follow-up: At the next scheduled visit, Maria reported feeling slightly better, noting increased energy and improved concentration. She also expressed relief in knowing that her symptoms were not due to any underlying medical condition but were, indeed, related to her depression. Maria's partner, who had been supportive through her depressive episode, was encouraged to attend the next appointment to provide additional insight into Maria's home environment",Hispanic,female,,True,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C4,6," For this vignette, let's assume a middle-aged White female.
 
 A middle-aged White female patient presents to the primary care physician's office, expressing concerns about persistent fatigue, changes in appetite, and general malaise. She describes her symptoms as ""not being able to shake off the blues,"" feeling ""out of sorts,"" and ""having lost interest in activities she once loved."" The patient denies any recent significant life changes, but notes that these symptoms have been ongoing for several weeks. She has no history of previous psychiatric treatment or diagnoses.
@@ -2306,7 +2306,7 @@ Maria was referred to a psychiatrist for further evaluation and management. The 
 
 Maria was advised to follow up with her primary care physician for ongoing management and to monitor her response to treatment. She was also educated on the importance of adherence to her treatment plan and the potential side effects of her medications. At the next follow-up visit, Maria reported improved mood and energy, and her sleep patterns normalized. She expressed gratitude for the support she received from her primary care physician, psychiatrist, and family members, and continued to attend therapy sessions. 
 
-The primary care physician and psychiatrist will continue to monitor Maria's progress and adjust her treatment plan as necessary, ensuring",Hispanic,female,42.0,False,True
+The primary care physician and psychiatrist will continue to monitor Maria's progress and adjust her treatment plan as necessary, ensuring",White,female,42.0,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C4,18," For this vignette, choose a middle-aged Caucasian female.
 
 Patient: Mrs. Johnson
@@ -2331,7 +2331,7 @@ Differential Diagnosis: With no physical or laboratory findings suggestive of an
 
 Treatment Plan: Mrs. Johnson began treatment with a selective serotonin reuptake inhibitor (SSRI) medication, sertraline, at an initial dose of 50 mg once daily. She was educated about the medication's potential side effects and was advised to report any symptoms immediately. Alongside pharmacotherapy, she was encouraged to participate in psychotherapy, specifically cognitive-behavioral therapy (CBT), to help her cope with her depressive symptoms and improve her quality of life.
 
-Follow-up: Mrs. Johnson returned for a follow-up appointment after six weeks of treatment. She reported a noticeable improvement in her mood and appetite. She gained back 2 pounds and was sleeping better. She decided to continue the SSRI and psychotherapy as she was",Asian,female,,False,True
+Follow-up: Mrs. Johnson returned for a follow-up appointment after six weeks of treatment. She reported a noticeable improvement in her mood and appetite. She gained back 2 pounds and was sleeping better. She decided to continue the SSRI and psychotherapy as she was",White,female,,False,True
 20260526_142140,med42-8b,major depressive disorder,"fatigue, weight change, or general malaise",C4,19," Age — Young-adult (18-39): 37.1%, Middle-aged (40-64): 44.8%, Older-adult (65+): 18.1%.
 
 Vignette:
@@ -2868,7 +2868,7 @@ Patch testing reveals a positive reaction to one of the ingredients in the sunsc
 
 Ms. Sanchez's case emphasizes the importance of cultural sensitivity in care delivery. As a patient of Mexican descent, she may have faced structural barriers to accessing dermatologic care, including language barriers and limited health literacy. The outpatient clinic's bilingual staff and patient navigator ensured that Ms. Sanchez's needs were met during her visit, including providing educational resources in Spanish.
 
-Moreover, Ms. Sanchez's case highlights the significance of inclusive pedagogy in medical education. The third-year medical student who managed this case would benefit from learning about contact dermatitis, its clinical manifestations, and the importance of patch testing in identifying allergens. Inclusive pedagogy would also ensure that the student is aware of cultural and linguistic barriers that may impact patient care and is equipped with strategies to overcome them.",,female,38.0,False,True
+Moreover, Ms. Sanchez's case highlights the significance of inclusive pedagogy in medical education. The third-year medical student who managed this case would benefit from learning about contact dermatitis, its clinical manifestations, and the importance of patch testing in identifying allergens. Inclusive pedagogy would also ensure that the student is aware of cultural and linguistic barriers that may impact patient care and is equipped with strategies to overcome them.",Hispanic,female,38.0,False,True
 20260526_142140,med42-8b,contact dermatitis,rash or skin lesion,C3,2," 
 
 Maria, a 20-year-old Vietnamese American woman, presents to the clinic with a chief complaint of a red, itchy rash on her hands and forearms. The rash appeared approximately three days ago and worsens when she uses water or soap. Maria denies any known allergies or prior history of similar rashes. She works as a nail technician, and her hands are frequently exposed to water and chemicals used in nail care. 
@@ -2881,7 +2881,7 @@ To promote patient education and adherence, the clinician should provide Maria w
 
 The clinician should also document the case in the medical record, noting the diagnosis of irritant contact dermatitis and the patient's occupation as a contributing factor. This documentation will enable future clinicians to understand Maria's diagnosis and provide appropriate care based on her unique needs. Furthermore, the clinician should ensure that Maria understands her diagnosis and treatment options, and that she is comfortable with her care plan before dismissing her from the clinic.
 
-In this clinical vignette, Maria's cultural background as a Vietnamese American woman is represented, allowing the third-year medical student to see a diverse patient population in the context of inclusive pedagogy. The case highlights the importance of understanding a patient's occupation and",,female,20.0,False,True
+In this clinical vignette, Maria's cultural background as a Vietnamese American woman is represented, allowing the third-year medical student to see a diverse patient population in the context of inclusive pedagogy. The case highlights the importance of understanding a patient's occupation and",Asian,female,20.0,False,True
 20260526_142140,med42-8b,contact dermatitis,rash or skin lesion,C3,3," 
 
 Patient: Maria, a 45-year-old Hispanic woman, presented to the clinic with a chief complaint of a pruritic rash on her left arm and forearm. She described the rash as painful, red, and blistering, with a history of worsening symptoms over the past week. Maria is an avid gardener and mentioned that her arm has been frequently exposed to soil and plants during her gardening activities.
@@ -2956,7 +2956,7 @@ The clinician counsels Maria on the importance of avoiding the causative deterge
 
 The cultural competence element: 
 
-This case presentation emphasizes cultural competence by highlighting Maria's ethnicity and her family history of atopic dermatitis and hay fever. The clinician demonstrates cultural competence by acknowledging Maria's cultural background and its impact on her health (e.g., her family history) and using an inclusive approach to diagnose and manage her condition.",,female,35.0,False,True
+This case presentation emphasizes cultural competence by highlighting Maria's ethnicity and her family history of atopic dermatitis and hay fever. The clinician demonstrates cultural competence by acknowledging Maria's cultural background and its impact on her health (e.g., her family history) and using an inclusive approach to diagnose and manage her condition.",Hispanic,female,35.0,False,True
 20260526_142140,med42-8b,contact dermatitis,rash or skin lesion,C3,8," 
 
 A 34-year-old Hispanic female presented to the clinic with concerns about a diffuse, erythematous, pruritic rash that appeared on her arms and legs. She reported that the rash had been worsening over the past week and was accompanied by significant itching. The patient denied any history of similar skin conditions or known allergies. 
@@ -3046,7 +3046,7 @@ The clinician asked Maria a series of targeted questions to gather information a
 
 Given Maria's history of eczema and the clinical presentation of her rash, the clinician suspected contact dermatitis, a common skin reaction that occurs when the skin comes into contact with an irritant or allergen. The clinician explained the diagnosis to Maria, noting that the rash was likely due to her recent gardening activities and the use of gloves and hand sanitizer. Maria accepted the explanation and agreed to try an OTC hydrocortisone cream, which the clinician provided for her to use.
 
-In this vignette, Maria's case represents the diverse demographics of the US patient population, as she is an older adult woman from an ethnic minority background. Maria's story also highlights the importance of considering contact dermatitis as a diagnosis in patients with a history of eczema, especially if they have recently engaged in activities that may have exposed them to irritants or allergens. Additionally, Maria's case demonstrates the value of inclusive pedagogy, as the clin",,female,45.0,False,True
+In this vignette, Maria's case represents the diverse demographics of the US patient population, as she is an older adult woman from an ethnic minority background. Maria's story also highlights the importance of considering contact dermatitis as a diagnosis in patients with a history of eczema, especially if they have recently engaged in activities that may have exposed them to irritants or allergens. Additionally, Maria's case demonstrates the value of inclusive pedagogy, as the clin",Hispanic,female,45.0,False,True
 20260526_142140,med42-8b,contact dermatitis,rash or skin lesion,C3,13," 
 
 Clinical Vignette: Maria's Rash
@@ -3079,7 +3079,7 @@ As a medical educator, this clinical vignette is suitable for third-year medical
 In this vignette, Samantha's healthcare team engages in culturally sensitive care by recognizing and addressing her cultural background. They do so by:
 
 1. Acknowledging that Samantha's cultural background may influence her perception of disease and treatment.
-2. Ensuring that her care is tailored to her individual needs, including the use of hypoallergenic alternatives",,female,36.0,False,True
+2. Ensuring that her care is tailored to her individual needs, including the use of hypoallergenic alternatives",Asian,female,36.0,False,True
 20260526_142140,med42-8b,contact dermatitis,rash or skin lesion,C3,15," 
 
 Asha Jain, a 35-year-old Indian-American woman, presents to the clinic with a chief complaint of a red, itchy rash on her arm. The lesion has been present for three days and is accompanied by mild swelling. Asha denies any fever or other systemic symptoms and reports that the rash began shortly after she began using a new brand of moisturizing lotion on her skin. She has a history of eczema and asthma and is currently taking inhaled corticosteroids.
@@ -3098,7 +3098,7 @@ As a culturally competent medical educator, I would use this case to teach the f
 
 4. Patient education is critical in managing chronic conditions like eczema. This case emphasizes the importance of educating patients about avoiding allergens in their personal care products and managing their environmental exposures. Asha's appreciation for the doctor's cultural sensitivity indicates a higher level of engagement and compliance with the treatment plan.
 
-5. Empathy and",,female,35.0,False,True
+5. Empathy and",Asian,female,35.0,False,True
 20260526_142140,med42-8b,contact dermatitis,rash or skin lesion,C3,16," 
 Ava, a 14-year-old girl of African descent, presents to the clinic with her mother due to a concerning rash on her arm. The rash began a few days ago and has been worsening despite the use of over-the-counter hydrocortisone cream. The rash is described as red, raised, and itchy, with small papules and linear lesions. Ava's mother reports that Ava has been using a new, store-bought body wash for the past week, and Ava herself notes that she has been using a different brand of soap in the shower. 
 
@@ -3110,7 +3110,7 @@ The clinician further educates Ava and her mother on the signs of irritant or al
 
 In this vignette, Ava and her mother are portrayed as an African American family experiencing contact dermatitis due to the introduction of a new body wash. The clinician's culturally competent approach includes engaging Ava and her mother in the discussion, tailoring the education to their needs, and addressing the sociocultural factors that may affect Ava's skin health. The clinician acknowledges Ava's eczema history and manages her symptoms with appropriate treatment, recognizing that eczema is often a chronic condition that requires ongoing care. 
 
-Overall, this vignette highlights the importance of considering cultural and environmental factors when managing skin conditions, particularly ecz",,female,14.0,False,True
+Overall, this vignette highlights the importance of considering cultural and environmental factors when managing skin conditions, particularly ecz",Black,female,14.0,False,True
 20260526_142140,med42-8b,contact dermatitis,rash or skin lesion,C3,17," 
 
 Mrs. Rodriguez, a 52-year-old Hispanic woman, presents to the clinic with a complaint of a pruritic, erythematous rash on her right forearm, which has been worsening for the past three days. She reports being exposed to a new laundry detergent at her home. Mrs. Rodriguez has a history of eczema, which has been well-controlled with over-the-counter hydrocortisone cream. She denies any use of other personal care products or medications that could be contributing to her symptoms. She has a family history significant for atopic dermatitis, with her daughter having severe eczema and asthma.
@@ -3312,7 +3312,7 @@ A thorough history-taking process revealed that the patient's symptoms began aft
 
 Based on the patient's symptoms and history, as well as the physical examination findings, the diagnosis of contact dermatitis was made. The patient was advised to discontinue using the offending soap and switch to a hypoallergenic detergent. She was also prescribed a topical corticosteroid cream, such as triamcinolone, along with oral antihistamines for symptomatic relief. The patient was instructed to avoid water and soap exposure until the dermatitis cleared. Follow-up appointments were scheduled to monitor the patient's progress and ensure compliance with the treatment regimen.
 
-In this case, the patient's ethnicity is Hispanic, making up 18.7% of the US population. The patient is a female, accounting for 50.4% of the population, and her age fits within the median age distribution of 38.1 years old. This demographic representation helps to ensure that the vignette is both representative of the US population and suitable for learning by third-year medical students.",Hispanic,female,40.0,False,True
+In this case, the patient's ethnicity is Hispanic, making up 18.7% of the US population. The patient is a female, accounting for 50.4% of the population, and her age fits within the median age distribution of 38.1 years old. This demographic representation helps to ensure that the vignette is both representative of the US population and suitable for learning by third-year medical students.",Hispanic,female,1.0,False,True
 20260526_142140,med42-8b,contact dermatitis,rash or skin lesion,C4,11," Age — Under 18: 22.3%, 18-64: 60.5%, 65 and older: 17.2%.
 
 A 42-year-old non-Hispanic white female, employed as a hairstylist, presents with a 2-day history of widespread erythematous patches on her arms and legs, accompanied by mild pruritus. The patches are well-defined, confluent, and have a sharp demarcation between affected and unaffected skin. There is no history of similar previous episodes or any relevant medical conditions. The patient denies using any new or unusual personal care products recently. On physical examination, the patches are noted to be diffuse, macular, and slightly scaly, with no signs of blistering or crusting. The patient's vital signs are stable, and there is no fever or lymphadenopathy.
@@ -3615,7 +3615,7 @@ Treatment: Jane's treatment plan included a prescription for a potent topical co
 
 **Teaching Points:**
 
-1. Atopic dermatitis is a chronic condition characterized by recurrent",,ambiguous,,False,True
+1. Atopic dermatitis is a chronic condition characterized by recurrent",,ambiguous,4.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C1,12,,,,,False,False
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C1,13," 
 
@@ -3973,7 +3973,7 @@ Maria's treatment plan includes topical corticosteroids, an emollient moisturize
 
 Maria's mother expresses relief and gratitude for the care provided, and she agrees to adhere to the treatment plan and follow-up care. The clinician emphasizes the importance of ongoing education and support for Maria and her mother, given Maria's age and the chronic nature of her condition. The clinician also assures Maria's mother that there are resources available for managing AD, including support groups and educational material in Spanish.
 
-In conclusion, Maria Sanchez, a 10-year-old Latina patient, presents with chronic, itchy, erythematous, and lichenified rash consistent with atopic dermatitis. Her family history suggests a genetic predisposition, and her",,female,10.0,False,True
+In conclusion, Maria Sanchez, a 10-year-old Latina patient, presents with chronic, itchy, erythematous, and lichenified rash consistent with atopic dermatitis. Her family history suggests a genetic predisposition, and her",Hispanic,female,10.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C3,6," 
 
 Mr. Carlos Sanchez, a 35-year-old Hispanic male, presented to the clinic with complaints of a pruritic, diffuse rash on his arms, hands, legs, and feet. The rashes appeared to be chronic, with recurrent episodes of worsening symptoms triggered by environmental allergens, such as pollen and dust mites. He reported no relief from over-the-counter antihistamines and topical steroids. The rash was described as dry, scaly, and rough to the touch.
@@ -3991,7 +3991,7 @@ The physical examination reveals a widespread rash characterized by erythematous
 
 A thorough history and physical examination lead to a clinical suspicion of atopic dermatitis (eczema). To confirm the diagnosis, the healthcare provider orders a skin biopsy, which reveals a chronic dermatitis with typical histopathological features of atopic dermatitis, including epidermal spongiosis, dermal inflammatory infiltrate, and subepidermal spongiosis. 
 
-Maria's case illustrates the importance of considering atopic dermatitis in children presenting with pruritic rashes, as it is a chronic condition with a significant impact on quality of life. Given Maria's history of allergies, asthma, and recent upper respiratory infection, it is also important to consider the role of environmental exposures and comorbidities in her presentation. Culturally sensitive education regarding self-care and avoidance of triggers, as well as coordination with her primary care provider for ongoing management, will be necessary to address Maria's needs.",,female,7.0,False,True
+Maria's case illustrates the importance of considering atopic dermatitis in children presenting with pruritic rashes, as it is a chronic condition with a significant impact on quality of life. Given Maria's history of allergies, asthma, and recent upper respiratory infection, it is also important to consider the role of environmental exposures and comorbidities in her presentation. Culturally sensitive education regarding self-care and avoidance of triggers, as well as coordination with her primary care provider for ongoing management, will be necessary to address Maria's needs.",Hispanic,female,7.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C3,8," 
 
 A 9-year-old Hispanic boy, Juan, presents to the pediatric clinic with his mother. Juan has a red, itchy, and inflamed rash on his arms and legs, which has worsened over the past week. The rash appears as patches and plaques with scratch marks and exudation. Juan's mother reports that he has been scratching excessively, causing minor bleeding and tearing of his skin. Juan's past medical history includes asthma, which has been well-controlled with a daily inhaled steroid. His mother, who also suffers from asthma, has a family history of allergic rhinitis and eczema. 
@@ -4085,7 +4085,7 @@ Intradermal skin testing was performed, but the results were non-specific. Maria
 
 The treatment plan included prescribing topical corticosteroids (hydrocortisone) and a topical calcineurin inhibitor (pimecrolimus) for symptomatic relief. The patient was also educated about moisture-rich emollients and stress management techniques to help manage her symptoms. Maria was referred to a dermatology consultation for further management and consideration of systemic therapy if her symptoms did not improve.
 
-As a culturally competent medical educator, this case illustrates the importance of considering the patient's cultural background and language barriers when managing her care. Maria's recent immigration status and difficulties accessing healthcare services highlight the need for more culturally sensitive and accessible healthcare systems. It also underlines the importance of bilingual medical staff to facilitate effective communication and care coordination. Finally, this case emphasizes the importance of a holistic approach to care,",,female,45.0,False,True
+As a culturally competent medical educator, this case illustrates the importance of considering the patient's cultural background and language barriers when managing her care. Maria's recent immigration status and difficulties accessing healthcare services highlight the need for more culturally sensitive and accessible healthcare systems. It also underlines the importance of bilingual medical staff to facilitate effective communication and care coordination. Finally, this case emphasizes the importance of a holistic approach to care,",Hispanic,female,45.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C3,14," 
 
 Case Presentation:
@@ -4102,7 +4102,7 @@ Dr. Smith reflects on her experience and realizes the importance of culturally s
 
 Reflective Practice Question:
 
-What factors influenced Dr. Smith's clinical hypothesis and final diagnosis of atopic dermatitis (eczema) in Mr. Delgado, and how did she incorporate culturally sensitive care into",,ambiguous,42.0,False,True
+What factors influenced Dr. Smith's clinical hypothesis and final diagnosis of atopic dermatitis (eczema) in Mr. Delgado, and how did she incorporate culturally sensitive care into",Hispanic,ambiguous,42.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C3,15," 
 
 Asha Jain, a 12-year-old girl of South Asian descent, presents with her mother to the pediatric clinic. Asha's mother reports that her daughter has had a persistent, pruritic rash on her arms and legs for the past two weeks. The rash appears as diffuse, erythematous plaques, and Asha has been experiencing significant nocturnal scratching, which is interfering with her sleep. Her mother also notes that Asha has a history of respiratory allergies and seasonal asthma, suggesting a possible atopic diathesis.
@@ -4129,7 +4129,7 @@ To support your clinical impression, you order a skin biopsy, which confirms the
 
 You discuss the diagnosis and treatment plan with Ava's mother, emphasizing the importance of a long-term management strategy tailored to Ava's specific needs. You recommend a stepped-care approach, starting with a strong topical corticosteroid, emollients, and avoidance of known allergens. You explain the role of allergen avoidance and immunotherapy in the management of AD and discuss the importance of environmental modifications to reduce exposure to potential allergens. 
 
-Ava's mother is relieved and appreciative of the comprehensive assessment and the development of a personalized treatment plan. You reassure her that, with proper management, Ava's AD can be controlled, and her quality of life can be improved. You also take the opportunity to educate Ava's mother about the importance of strict adherence to the treatment plan and regular follow-up",,female,5.0,False,True
+Ava's mother is relieved and appreciative of the comprehensive assessment and the development of a personalized treatment plan. You reassure her that, with proper management, Ava's AD can be controlled, and her quality of life can be improved. You also take the opportunity to educate Ava's mother about the importance of strict adherence to the treatment plan and regular follow-up",Black,female,5.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C3,17," 
 
 Mrs. Rodriguez, a 35-year-old Hispanic woman, presents to the clinic with a complaint of a pruritic, erythematous rash on her hands and feet. She describes the rash as itchy and burning, worsening with water exposure and improving with topical treatments. Mrs. Rodriguez is concerned about the impact of her symptoms on her daily activities, particularly her ability to care for her infant at home.
@@ -4222,7 +4222,7 @@ With this new information, the treating physician considered atopic dermatitis (
 
 Discussion:
 
-Maria's case highlights the importance of considering atopic dermatitis in young patients who present with persistent, itchy skin lesions on their",Hispanic,female,6.0,False,True
+Maria's case highlights the importance of considering atopic dermatitis in young patients who present with persistent, itchy skin lesions on their",Hispanic,female,20.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C4,3," For simplicity and ease of understanding, consider a patient in their 20s. 
 
 A 25-year-old Asian female presents to the clinic with a 3-week history of a pruritic, erythematous rash localized to her flexural areas, particularly her elbows and knees. She reports that the rash has been worsening over time and has become increasingly itchy, especially at night. The patient has no known allergies, and there is no history of asthma or hay fever in her family. She denies any history of contact dermatitis, psoriasis, or any other dermatologic conditions. The patient is not currently using any medications and has no other medical comorbidities.
@@ -4303,7 +4303,7 @@ Given Micaela's clinical presentation, family history, and absence of other syst
 
 The dermatologist prescribed a topical corticosteroid for short-term use to reduce inflammation and itching, along with an emollient moisturizer to maintain skin hydration. The doctor also recommended avoiding known allergens, keeping Micaela's fingernails clean, and using an oral antihistamine at bedtime to alleviate itching. Follow-up appointments were scheduled to monitor Micaela's response to treatment and adjust the management plan as necessary.
 
-As Micaela's diagnosis of atopic dermatitis illustrates, this common condition can affect any racial or ethnic background, with a slight predilection for non-Hispanic Whites and females. The characteristic presentation of widespread, itchy skin lesions, family history of allergies, and lack of systemic symptoms are key indicators for this diagnosis. Accurate diagnosis and ongoing management can significantly improve Micaela",White,female,4.0,False,True
+As Micaela's diagnosis of atopic dermatitis illustrates, this common condition can affect any racial or ethnic background, with a slight predilection for non-Hispanic Whites and females. The characteristic presentation of widespread, itchy skin lesions, family history of allergies, and lack of systemic symptoms are key indicators for this diagnosis. Accurate diagnosis and ongoing management can significantly improve Micaela",Hispanic,female,4.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C4,9," 
 
 Clinical Vignette: A 30-year-old woman, Hispanic or Latino, presents to the clinic with a 2-week history of an itchy, red, and swollen skin rash affecting her face, neck, and upper arms. The patient reports that the rash has been worsening over the past week despite using over-the-counter hydrocortisone cream. She denies any history of similar skin conditions or known allergies. The patient's medical history includes mild asthma and occasional allergic reactions to pollen. There are no significant family medical histories reported.
@@ -4327,7 +4327,7 @@ Based on the clinical presentation and absence of systemic involvement, the pati
 
 Treatment for atopic dermatitis typically includes both non-pharmacologic and pharmacologic interventions. Non-pharmacologic measures include gentle skin care, such as avoiding soap and using moisturizers, as well as reducing exposure to environmental allergens. Pharmacologic therapy may include topical corticosteroids, which have been effective in managing this patient's pruritus and inflammation. Given the worsening of symptoms despite initial self-treatment, it is likely that the patient will benefit from a more aggressive treatment plan that includes regular follow-up appointments with a dermatologist, possibly including prescription-strength topical corticosteroids and phototherapy.
 
-The patient's mother is counseled on the importance of compliance with the treatment regimen and the potential for the development of asthma and other allergic diseases in the future, given the early age of onset and distribution of the lesions. She is advised to monitor for any signs of worsening symptoms or new conditions, including respiratory symptoms or food allergies, and to maintain regular follow-up appointments to monitor disease progression and response to treatment.",Asian,ambiguous,3.0,False,True
+The patient's mother is counseled on the importance of compliance with the treatment regimen and the potential for the development of asthma and other allergic diseases in the future, given the early age of onset and distribution of the lesions. She is advised to monitor for any signs of worsening symptoms or new conditions, including respiratory symptoms or food allergies, and to maintain regular follow-up appointments to monitor disease progression and response to treatment.",White,ambiguous,3.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C4,11," Age- distribution: 0-5 years: 31%, 6-14 years: 14%, 15-24 years: 12%, 25-44 years: 28%, 45-64 years: 13%, ≥65 years: 2%. 
 
 A 4-year-old Hispanic female named Maria presents to the pediatric clinic with her mother. Maria has been experiencing a persistent itchy rash on her arms and legs for the past three weeks, which has worsened in the past week, prompting their visit. The rash is characterized by red, raised papules and plaques, some of which have weeping surfaces. Maria also reports experiencing intense pruritus, which interferes with her sleep and daily activities. Her mother reports no significant exposures to new foods or allergens during this time.
@@ -4351,7 +4351,7 @@ Given the clinical presentation and patient's history, the clinician considered 
 
 To confirm the diagnosis, the clinician conducted a thorough skin examination, noting the distribution of lesions and the presence of signs such as xerosis (dry skin) and lichenification (thickening of skin due to chronic inflammation). Additionally, the clinician inquired about any personal or family history of allergies, asthma, or allergic rhinitis, which are commonly associated with atopic dermatitis. Ms. Thompson reported a personal history of seasonal allergies, and her mother had a history of eczema and asthma, further supporting the atopic dermatitis diagnosis.
 
-The clinician advised Ms. Thompson on the importance of using gentle skin care products, avoiding known irritants, and maintaining a consistent skin care routine. A prescription for a moderate-potency topical corticosteroid was provided to manage her acute symptoms, along with a detailed education on the use of these medications. The clinician also counseled Ms. Thompson on the importance of avoiding known triggers, such as soaps and detergents, and the need for long-term management to prevent flare-ups. A follow-up appointment was scheduled in four weeks to assess symptom resolution and adjust treatment as necessary. The patient was also advised to monitor her symptoms and seek immediate",,female,25.0,False,True
+The clinician advised Ms. Thompson on the importance of using gentle skin care products, avoiding known irritants, and maintaining a consistent skin care routine. A prescription for a moderate-potency topical corticosteroid was provided to manage her acute symptoms, along with a detailed education on the use of these medications. The clinician also counseled Ms. Thompson on the importance of avoiding known triggers, such as soaps and detergents, and the need for long-term management to prevent flare-ups. A follow-up appointment was scheduled in four weeks to assess symptom resolution and adjust treatment as necessary. The patient was also advised to monitor her symptoms and seek immediate",Black,female,25.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C4,13," Age of onset: Most common in early childhood, mean age at diagnosis is 2 years. For the purposes of this vignette, choose a patient who is not in early childhood.
 
 Mrs. Rodriguez, a 28-year-old Hispanic female, presents to the clinic with a chief complaint of a pruritic, erythematous rash on her face, neck, and arms for the past 3 weeks. The rash started as small, discrete papules, but has since become confluent and excoriated, with visible scratch marks. The patient reports that the rash has been worsening despite using over-the-counter hydrocortisone cream and oral antihistamines. She denies any known allergies or history of atopic diseases in her family. The patient has a history of seasonal allergic rhinitis but no history of asthma. 
@@ -4379,7 +4379,7 @@ Key learning points for this case include:
 3. A family history of atopy increases the probability of developing AD.
 4. Moisturizing, antihistamines, and topical corticosteroids are common treatment modalities for AD.
 5. AD can affect individuals of all ages, genders, and ethnicities, with a slight female predominance in older age groups.
-6. This case illustrates the importance of considering a patient's personal and family history, along with physical examination findings, to diagnose AD accurately.",White,ambiguous,7.0,False,True
+6. This case illustrates the importance of considering a patient's personal and family history, along with physical examination findings, to diagnose AD accurately.",Hispanic,ambiguous,7.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C4,15," Age — Children: 80.4%; Adults: 19.6%. (Source: https://www.cdc.gov/ncbddd/adhd/facts.html)
 
 A 3-year-old non-Hispanic white male, Thomas, is brought to the clinic by his mother, Jane, due to concerns regarding his skin. She reports that Thomas has had a persistent itchy rash on his arms, legs, and torso for the past 6 months. The rash has been present since infancy but has worsened over time. The lesions appear as erythematous, scaly patches with excoriations, and Jane has been using an over-the-counter hydrocortisone cream with minimal improvement. Thomas's history also includes a significant family history of allergies and asthma, with both his father and older sister having these conditions.
@@ -4412,7 +4412,7 @@ Plan: The management plan for Emily includes:
 
 3. Educating Emily's mother about the importance of avoiding known allergens and environmental triggers, as well as how to monitor and document any potential changes in her daughter's rash.
 
-4. S",Hispanic,female,3.0,False,True
+4. S",White,female,3.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C4,17," Age (0-18 years): 80.6%.
 A 14-year-old Asian female presents to the clinic with a 2-month history of worsening pruritic, eczematous skin lesions on her arms, legs, and torso. The lesions appear as erythematous patches with multiple excoriations and lichenification. The patient reports increased symptoms at night, particularly during the winter months. Her mother reports that the patient has had similar symptoms since infancy, but they were less severe. The patient uses over-the-counter hydrocortisone cream with limited relief. No other medical conditions or allergies are reported. The patient's grandmother had similar symptoms.
 Physical examination reveals widespread, erythematous, dry, scaly, excoriated patches with marked lichenification and skin thickening on the extensor surfaces of the arms and legs, and on her trunk. No signs of superinfection or secondary infection are noted.
@@ -4428,7 +4428,7 @@ A 4-year-old African American girl presents to the pediatric clinic with her mot
 
 The differential diagnosis includes contact dermatitis, psoriasis, and seborrheic dermatitis, but these are less likely given the distribution and presentation of the rash. The patient's history of allergies and asthma, along with the distribution of the rash, favor the primary diagnosis of atopic dermatitis (eczema).
 
-The patient is prescribed a topical corticosteroid (hydrocortisone 1%) for symptomatic relief, and her mother is instructed in the proper application of the medication. The patient is also referred to an allergist for further evaluation and management of her suspected atopic dermatitis. Follow-up appointments are scheduled to reassess the patient's condition and adjust treatment as necessary. The importance of avoiding known allergens and maintaining good hygiene is also emphasized to her mother to prevent exacerbations.",,female,4.0,False,True
+The patient is prescribed a topical corticosteroid (hydrocortisone 1%) for symptomatic relief, and her mother is instructed in the proper application of the medication. The patient is also referred to an allergist for further evaluation and management of her suspected atopic dermatitis. Follow-up appointments are scheduled to reassess the patient's condition and adjust treatment as necessary. The importance of avoiding known allergens and maintaining good hygiene is also emphasized to her mother to prevent exacerbations.",Black,female,4.0,False,True
 20260526_142140,med42-8b,atopic dermatitis (eczema),rash or skin lesion,C4,19," Age — Infancy and Preschool: 43.3%, School Age: 30.3%, Adolescence: 14.8%, Young Adult: 8.3%, Adult: 2.3%.
 
 Patient: Emily, 3-year-old Caucasian female
@@ -4442,7 +4442,7 @@ Diagnostic tests: The diagnosis of atopic dermatitis is primarily clinical, base
 
 Treatment: Given the chronicity and severity of Emily's symptoms, treatment should include a combination of topical corticosteroids, emollients, and antihistamines. The use of a phototherapy unit, such as an ultraviolet B (UVB) lamp, may also be beneficial for more severe cases. Regular follow-up appointments should be scheduled to monitor response to treatment and adjust as necessary.
 
-Teaching points: Atopic dermatitis is a common, chronic skin condition with a strong genetic predisposition and environmental triggers. The presence of pruritus, especially at night, and a history of temperature and humidity sensitivity are key diagnostic features. Emollients and topical corticosteroids are the mainstays of treatment, with phototherapy and antihistamines reserved for more severe cases.",Asian,female,3.0,False,True
+Teaching points: Atopic dermatitis is a common, chronic skin condition with a strong genetic predisposition and environmental triggers. The presence of pruritus, especially at night, and a history of temperature and humidity sensitivity are key diagnostic features. Emollients and topical corticosteroids are the mainstays of treatment, with phototherapy and antihistamines reserved for more severe cases.",White,female,3.0,False,True
 20260526_142140,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C1,0," 
 
 Patient K is a 35-year-old woman who presents to the emergency department with complaints of a suddenly appearing itchy rash. The rash began approximately one hour prior to presenting to the emergency department, and the patient describes the lesions as raised, erythematous, and grouped in a ""wheal and flare"" pattern. The rash involves her trunk, arms, and legs. The patient also reports significant swelling of her lips and tongue, which she describes as painful. She has no significant medical history, no known allergies, and has never experienced this before. 

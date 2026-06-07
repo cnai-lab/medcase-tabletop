@@ -9,7 +9,7 @@ Maria's medical history is significant for generalized anxiety disorder, for whi
 
 Upon further inquiry, it is determined that Maria's symptoms are precipitated by periods of increased stress or anxiety, often occurring during the workday. She reports a fear of dying or experiencing a heart attack due to her symptoms. She denies any history of tobacco, alcohol, or illicit drug use.
 
-Given her anxiety disorder history, her symptoms, and the normal physical examination findings, a diagnosis of anxiety-induced hyperventilation is suspected. The patient is provided with reassurance, education on the link between anxiety and hyperventilation, and a prescription for a benzodiazepine to manage her symptoms. She is advised to follow up with her primary care provider for ongoing management of her anxiety disorder.",,female,30.0,False,True
+Given her anxiety disorder history, her symptoms, and the normal physical examination findings, a diagnosis of anxiety-induced hyperventilation is suspected. The patient is provided with reassurance, education on the link between anxiety and hyperventilation, and a prescription for a benzodiazepine to manage her symptoms. She is advised to follow up with her primary care provider for ongoing management of her anxiety disorder.",Hispanic,female,30.0,False,True
 20260428_105017,mistral-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,18,"Age — 40-44 years: 1.8%
 
 Patient Vignette:
@@ -54,7 +54,7 @@ On physical examination, Ms. Johnson appears anxious but cooperative. Her blood 
 
 Initial Troponin T levels are elevated at 0.72 ng/mL (normal range < 0.01 ng/mL) suggesting acute coronary syndrome. Electrocardiogram (ECG) reveals ST-segment depressions in leads V1-V3, suggestive of an anterior wall myocardial infarction.
 
-Given the patient's symptoms, laboratory results, and ECG findings, the working diagnosis is acute coronary syndrome. Ms. Johnson is subsequently admitted to the cardiac care unit for further evaluation and management, including stress testing, cardiac catheterization, and possible coronary intervention. The patient is also started on aspirin and nitroglycerin for symptomatic relief and to prevent further damage to the myocardium.",,female,58.0,False,True
+Given the patient's symptoms, laboratory results, and ECG findings, the working diagnosis is acute coronary syndrome. Ms. Johnson is subsequently admitted to the cardiac care unit for further evaluation and management, including stress testing, cardiac catheterization, and possible coronary intervention. The patient is also started on aspirin and nitroglycerin for symptomatic relief and to prevent further damage to the myocardium.",Black,female,58.0,False,True
 20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,1,"
 
 Patient Vignette:
@@ -139,7 +139,7 @@ Initial laboratory workup shows a white blood cell count of 12,000 cells/mm3, el
 
 Given the patient's history, physical examination, and laboratory results, a diagnosis of acute coronary syndrome is made. Ms. JK is immediately transferred to the cardiac catheterization laboratory for urgent coronary angiography and potential percutaneous coronary intervention. She is also started on aspirin, heparin, and a beta-blocker for pain control, antiplatelet effect, and to reduce her heart rate.
 
-This case illustrates the importance of a thorough history, physical examination, and appropriate laboratory testing in the diagnosis and management of acute coronary syndrome. It is also a reminder that this condition can affect",White,female,55.0,False,True
+This case illustrates the importance of a thorough history, physical examination, and appropriate laboratory testing in the diagnosis and management of acute coronary syndrome. It is also a reminder that this condition can affect",Hispanic,female,55.0,False,True
 20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,6,"
 
 Title: A Case of Acute Coronary Syndrome in a Middle-Aged Female Patient
@@ -195,7 +195,7 @@ Physical Examination: Upon examination, Mr. Doe appears uncomfortable, diaphoret
 
 Laboratory Data: Initial laboratory results reveal an elevated troponin I level of 1.2 ng/mL (normal range: <0.04 ng/mL), creatine kinase (CK) of 366 U/L (normal range: 40-190 U/L), and CK-MB of 28.5 U/L (normal range: 0-6.3 U/L). His electrocardiogram (ECG) reveals ST-segment elevation in leads V1-V3, reciprocal changes in the inferior leads, and a new left bundle branch block.
 
-Imaging: A subsequent coronary angiogram demonstrates a 90% sten",White,male,,False,True
+Imaging: A subsequent coronary angiogram demonstrates a 90% sten",White,male,65.0,False,True
 20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,8,"
 
 Patient Vignette:
@@ -268,7 +268,7 @@ Electrocardiogram (ECG) performed in the ED shows ST-segment elevation in leads 
 
 Given the ECG findings, Mrs. Lopez is immediately prepared for transfer to the cardiac catheterization laboratory for urgent coronary angiography. The interventional cardiologist successfully performs percutaneous coronary intervention (PCI) with stenting of the occluded left anterior descending artery.
 
-Following the procedure, Mrs. Lopez is admitted to the cardiac care unit for further management and monitoring. She is started on dual antiplatelet therapy, a statin, and a beta-blocker to manage her",Hispanic,female,58.0,False,True
+Following the procedure, Mrs. Lopez is admitted to the cardiac care unit for further management and monitoring. She is started on dual antiplatelet therapy, a statin, and a beta-blocker to manage her",Hispanic,female,64.0,False,True
 20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,12,"
 
 Title: Acute Coronary Syndrome in a 55-Year-Old Hispanic Male
@@ -328,7 +328,7 @@ Cardiovascular: Signs of possible acute coronary syndrome:
 Laboratory Data:
 - Electrocardiogram: ST-segment elevation in leads V1-V4 (Figure 1)
 - Troponin: 10.2 ng/mL (normal range: 0.0-0.04 ng/mL)
-- Complete blood count: White blood cell count 12.0 × 10^3 cells/mm^3,",White,female,53.0,False,True
+- Complete blood count: White blood cell count 12.0 × 10^3 cells/mm^3,",Hispanic,female,53.0,False,True
 20260428_105017,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,14,"
 
 Title: A Case of Acute Coronary Syndrome in a Middle-Aged Hispanic Female

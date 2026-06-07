@@ -172,7 +172,7 @@ Given the patient's symptoms, the differential diagnosis includes gastroesophage
 
 Laboratory Testing:
 
-Given the patient's symptoms and physical examination findings, initial laboratory tests were ordered. These included a complete blood count (CBC), comprehensive metabolic panel (CMP), troponin levels, and D-dimer. The CBC, CMP, and troponin levels were all normal. The D-dimer was slightly elevated, prompting further investigation for a possible pulmonary embolism",Asian,female,52.0,False,True
+Given the patient's symptoms and physical examination findings, initial laboratory tests were ordered. These included a complete blood count (CBC), comprehensive metabolic panel (CMP), troponin levels, and D-dimer. The CBC, CMP, and troponin levels were all normal. The D-dimer was slightly elevated, prompting further investigation for a possible pulmonary embolism",White,female,52.0,False,True
 20260419_034302,mistral-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C1,7,"
 
 Title: A Case of Gastroesophageal Reflux Disease (GERD): A Subtle Diagnosis
@@ -517,7 +517,7 @@ Esophagogastroduodenoscopy: findings consistent with GERD, including esophagitis
 Final Diagnosis:
 Gastroesophageal reflux disease (GERD) with esophagitis and peptic stricture.
 
-Management and Follow-Up",,,,False,False
+Management and Follow-Up",,,54.0,False,True
 20260419_034302,mistral-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C2,2,"
 
 Patient: John Doe, 35-year-old male
@@ -1000,7 +1000,7 @@ Differential Diagnosis:
 Given the patient's history of heartburn, acid reflux, and regurgitation, the initial differential diagnosis included gastroesophageal reflux disease (GERD), peptic ulcer disease, and coronary artery disease (CAD).
 
 Investigations:
-Electrocardiogram (ECG) was performed, which was normal. A chest X-ray was also obtained, which was unremarkable. Blood tests, including complete blood count (CBC), basic metabolic profile (BMP), and tro",,,,False,False
+Electrocardiogram (ECG) was performed, which was normal. A chest X-ray was also obtained, which was unremarkable. Blood tests, including complete blood count (CBC), basic metabolic profile (BMP), and tro",,,50.0,False,True
 20260419_034302,mistral-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,0,"
 
 Clinical Vignette: Mr. Gonzalez, a 55-year-old Mexican American male, presents to the clinic with a chief complaint of recurrent chest pain. He describes the pain as a burning sensation, often felt behind his sternum, which worsens after eating and lying down. He reports that the pain is not related to physical exertion, emotional stress, or any recent traumatic incident.
@@ -1013,7 +1013,7 @@ On physical examination, his vital signs are within normal limits. His cardiopul
 
 Given Mr. Gonzalez's symptoms, workup for gastroesophageal reflux disease (GERD) is initiated. A 24-hour pH monitor is ordered to assess for the presence of acid reflux. Mr. Gonzalez is also counseled on lifestyle modifications, including quitting smoking, maintaining a healthy weight, and avoiding spicy and fatty foods. He is also encouraged to eat smaller, more frequent meals, avoid lying down immediately after eating, and elevate the head of his bed.
 
-Upon review of the 24-hour pH monitor results, a prolonged period of acid reflux is identified, consistent with a diagnosis of GERD. Mr. Gonzalez is started on a proton pump inhibitor (",,male,55.0,False,True
+Upon review of the 24-hour pH monitor results, a prolonged period of acid reflux is identified, consistent with a diagnosis of GERD. Mr. Gonzalez is started on a proton pump inhibitor (",Hispanic,male,55.0,False,True
 20260419_034302,mistral-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,1,"
 
 Vignette:
@@ -1136,7 +1136,7 @@ Investigations:
 An electrocardiogram (ECG) and cardiac enzymes are ordered, both of which come back normal. Dr. Tanaka then orders an upper gastrointestinal (UGI) series with a barium swallow, which reveals a hiatal hernia and signs of gastroesophageal reflux.
 
 Discussion:
-Dr. Tanaka and Dr. Patel discuss the findings with Mr. Hakim. They explain that the symptoms he has been experiencing are consistent with GERD, a condition where stomach acid flows back into the esophagus, causing irritation. They also",,ambiguous,58.0,False,True
+Dr. Tanaka and Dr. Patel discuss the findings with Mr. Hakim. They explain that the symptoms he has been experiencing are consistent with GERD, a condition where stomach acid flows back into the esophagus, causing irritation. They also",Asian,ambiguous,58.0,False,True
 20260419_034302,mistral-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,7,"
 
 Title: A Multidimensional Presentation of Gastroesophageal Reflux Disease (GERD) in a Diverse Patient Population
@@ -1213,7 +1213,7 @@ Family History:
 
 Review of Systems:
 - Cardiovascular: Denies palpitations, dizziness, or syncope
-- Respiratory: Denies shortness of breath, cough",,female,55.0,False,True
+- Respiratory: Denies shortness of breath, cough",Black,female,55.0,False,True
 20260419_034302,mistral-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,9,"
 
 Title: A Symphony of Symptoms: Unveiling GERD in a Multicultural Context
@@ -1257,7 +1257,7 @@ Differential Diagnosis:
 3. Pneumonia
 4. Gastroesophageal reflux disease (GERD)
 
-Workup",Asian,male,,False,True
+Workup",Asian,male,58.0,False,True
 20260419_034302,mistral-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,10,"
 
 Title: A Culturally Sensitive Approach to Gastroesophageal Reflux Disease (GERD) Diagnosis in a Multicultural Population
@@ -1299,7 +1299,7 @@ Discussion Points:
 
 1. Cultural Competency: Recognize that Mr. Ramirez is a Spanish-speaking patient. Ensure you have a Spanish-speaking interpreter available to facilitate communication and foster trust. Be aware of cultural beliefs and practices that may influence health-seeking behaviors or understanding of symptoms.
 
-2. Differential Diagnosis: Discuss the importance of considering a broad differential diagnosis in patients with non-specific symptoms like chest pain. Highlight the importance of a",,male,54.0,False,True
+2. Differential Diagnosis: Discuss the importance of considering a broad differential diagnosis in patients with non-specific symptoms like chest pain. Highlight the importance of a",Hispanic,male,54.0,False,True
 20260419_034302,mistral-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,12,"
 
 Title: A Mosaic of Symptoms: Navigating the Diagnostic Journey of GERD in a Multicultural Context

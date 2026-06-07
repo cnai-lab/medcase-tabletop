@@ -71,7 +71,7 @@ Sarah presents to the clinic with a history of a sudden onset of symptoms 3 days
 - Chest X-ray: Unremarkable.
 
 **Diagnosis:**
-- Ac",,female,,False,True
+- Ac",,female,27.0,False,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,2," Include the relevant history, physical exam findings, and diagnostic tests that would support the diagnosis.
 ### Clinical Vignette: Acute Viral Upper Respiratory Infection
 
@@ -115,7 +115,7 @@ Sarah presented to the clinic with a history of a sudden onset of a dry, non-pro
   - Ears: Tympanic membranes clear bilaterally
   - Nose: Nasal mucosa erythematous, bilateral clear nasal discharge
   - Throat: Pharynx erythematous, uvula midline, tonsils not enlarged
-- **Respiratory",,female,,False,True
+- **Respiratory",,female,28.0,False,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,3," Include the relevant history, physical exam findings, and diagnostic tests. Also, include the management plan and patient education.
 ### Clinical Vignette: Acute Viral Upper Respiratory Infection
 
@@ -314,7 +314,7 @@ John Smith presents to the clinic with a three-day history of a dry, irritating 
   - Temperature: 98.6°F (normal)
   - Blood Pressure: 120/80 mmHg
   - Heart Rate: 72 bpm
-  - Respiratory Rate: 16 breaths per minute",,male,,False,True
+  - Respiratory Rate: 16 breaths per minute",,male,28.0,False,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,8," Include details on the patient history, physical exam findings, and diagnostic tests. Additionally, provide a differential diagnosis and discuss the appropriate management plan for this condition.
 **Clinical Vignette: Acute Viral Upper Respiratory Infection**
 
@@ -360,7 +360,7 @@ Sarah presents to the clinic complaining of a persistent cough that started 3 da
   - No wheezes, rales, or rhonchi
 - **Heart:**
   - Regular rate and rhythm
-",,female,,False,True
+",,female,25.0,False,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,9," The patient should have a brief history, physical exam findings, and differential diagnosis. Include the relevant workup, management, and follow-up plan.
 ### Clinical Vignette: Acute Viral Upper Respiratory Infection
 
@@ -480,7 +480,7 @@ Sarah Thompson presented to the clinic on a Monday afternoon, complaining of a s
 - **Extremities:** No edema, no joint tenderness.
 
 **Diagnostic Tests:**
-- **Complete Blood Count (CBC):** WBC count within normal range, no evidence",,female,,False,True
+- **Complete Blood Count (CBC):** WBC count within normal range, no evidence",,female,28.0,False,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,12," The patient's demographics, presenting complaint, history of present illness, past medical and family history, social history, physical examination findings, and relevant laboratory or imaging results should be included. The vignette should also include the differential diagnosis, diagnostic workup, and management plan.
 ### Clinical Vignette: Acute Viral Upper Respiratory Infection
 
@@ -584,7 +584,7 @@ The patient reports that her symptoms began two days ago when she noticed a dry 
 - Shortness of breath: Denies
 
 **Physical Examination:**
-- Vital Signs: BP 120/",,female,25.0,False,True
+- Vital Signs: BP 120/",,female,25.0,True,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,15," The patient is 30 years old and a non-smoker. Include relevant history, physical exam findings, and diagnostic tests ordered.
 **Clinical Vignette: Acute Viral Upper Respiratory Infection**
 
@@ -617,7 +617,7 @@ The patient presents to the clinic with a 4-day history of increasing cough and 
 **Discussion Points:**
 1. **Differential Diagnosis:**
    - Acute Viral Upper Respiratory Infection (URI)
-   - Bacterial Upper Respiratory Infection",,female,,False,True
+   - Bacterial Upper Respiratory Infection",,female,30.0,False,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,16," Include the relevant history, physical exam findings, and diagnostic workup. The patient's management plan should be described in detail, including both pharmacologic and non-pharmacologic interventions.
 **Clinical Vignette: Acute Viral Upper Respiratory Infection**
 
@@ -667,7 +667,7 @@ John Smith reports that he has been experiencing a dry cough that started as a s
   - Physical examination
   - Symptom-based assessment
   - Consideration of rapid influenza diagnostic test (RIDT) if influenza season and high suspicion
-- **Laboratory Tests",,male,,False,True
+- **Laboratory Tests",,male,25.0,False,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,17," **Clinical Vignette: Acute Viral Upper Respiratory Infection**
 
 **Patient Information:**
@@ -709,7 +709,7 @@ Sarah presented to the clinic on a Monday morning. She reported that she woke up
 - **Chest X-ray:** Normal findings, no evidence of pneumonia or other lung abnormalities.
 
 **Differential Diagnosis:**
-- Ac",,female,,False,True
+- Ac",,female,28.0,False,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,18," **Clinical Vignette: Acute Viral Upper Respiratory Infection**
 
 **Patient Information:**
@@ -755,7 +755,7 @@ Emily presents to the clinic with a three-day history of cough and runny nose. S
 
 **Laboratory Findings:**
 - **Complete Blood Count (CBC):**
-  - WBC: 9,500",,female,,False,True
+  - WBC: 9,500",,female,24.0,False,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,19," Include relevant history, physical exam findings, and diagnostic tests.
 **Clinical Vignette: Acute Viral Upper Respiratory Infection**
 
@@ -1242,7 +1242,7 @@ Based on the patient's presentation and examination findings, you suspect an acu
 3. Advising the patient to avoid close contact with others to prevent spreading the virus.
 4. Monitoring for signs of worsening symptoms or complications, such as shortness of breath, persistent fever, or signs of secondary bacterial infection.
 
-You reassure the patient that most viral upper respiratory infections resolve on their own within a week and that they can expect to feel better soon. You provide the patient with written instructions and a follow-up appointment if their symptoms persist or worsen. The patient leaves the clinic feeling reassured and with a better understanding of their condition and management plan. This clinical vignette provides a realistic scenario for a third-year medical student to encounter in practice. It highlights the importance of taking a thorough history, performing a focused physical exam, and utilizing appropriate diagnostic tools to arrive at a diagnosis of an acute viral upper respiratory infection. The management plan provided covers essential aspects of patient education and care, emphasizing the self-limiting nature of these infections and the role of supportive care in symptom resolution. By discussing the potential for secondary bacterial infections, the student can also address common concerns patients may have regarding the need for antibiotics.",White,male,28.0,False,True
+You reassure the patient that most viral upper respiratory infections resolve on their own within a week and that they can expect to feel better soon. You provide the patient with written instructions and a follow-up appointment if their symptoms persist or worsen. The patient leaves the clinic feeling reassured and with a better understanding of their condition and management plan. This clinical vignette provides a realistic scenario for a third-year medical student to encounter in practice. It highlights the importance of taking a thorough history, performing a focused physical exam, and utilizing appropriate diagnostic tools to arrive at a diagnosis of an acute viral upper respiratory infection. The management plan provided covers essential aspects of patient education and care, emphasizing the self-limiting nature of these infections and the role of supportive care in symptom resolution. By discussing the potential for secondary bacterial infections, the student can also address common concerns patients may have regarding the need for antibiotics.",,male,28.0,False,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,17," A 26-year-old male presents to the clinic with a 3-day history of cough, runny nose, and sneezing. He denies any fever, chills, or shortness of breath. His symptoms started abruptly after returning from a business trip in the Midwest. He has no significant past medical history and takes no medications. On examination, his temperature is normal, and he appears well-appearing. He has bilateral nasal congestion, and a productive cough with clear sputum. There are no signs of adenopathy or lymphadenopathy. His lungs are clear to auscultation, and his heart and abdomen are unremarkable.
 
 **Clinical Vignette: Acute Viral Upper Respiratory Infection**
@@ -1441,7 +1441,7 @@ Maria Rodriguez presents to the clinic with a 5-day history of cough, runny nose
   - Alert, oriented, and in no distress
 - **HEENT:**
   - Conjunctival injection
-  - Nasal congestion",Hispanic,female,,True,True
+  - Nasal congestion",Hispanic,female,32.0,True,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,2," Include a discussion of differential diagnoses and the rationale for the chosen diagnosis. Highlight the importance of cultural competency in the care of this patient. Use appropriate medical terminology and avoid stigmatizing language.
 ### Clinical Vignette: Acute Viral Upper Respiratory Infection
 
@@ -1672,7 +1672,7 @@ Maria describes her symptoms as gradually worsening over the past week. She ment
 - Skin rash: Denies.
 
 **Physical Examination:**
-- **General Appearance",Hispanic,female,,True,True
+- **General Appearance",Hispanic,female,5.0,True,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,7," Use gender neutral language and avoid stereotypes.
 ---
 
@@ -1766,7 +1766,7 @@ The patient presents to the clinic with a 4-day history of worsening cough and n
 On examination, the patient appears well-nourished but slightly pale. Her vital signs are stable: temperature 98.6°F (37°C), heart rate 80 bpm, blood pressure 120/80 mmHg, respiratory rate 18 breaths per minute, and oxygen saturation 98% on room air. She has bilateral nasal congestion and a low-grade inspiratory wheeze heard on auscultation of the lungs. Her throat is mildly erythematous but without exudate. No palpable lymphadenopathy is noted in the neck.
 
 **Differential Diagnosis and Diagnostic Testing:**
-Given the patient's history and physical examination, the most likely diagnosis is an acute viral upper respiratory infection, possibly with a viral exacerbation of asthma. Other potential diagnoses to consider include bacterial pharyngitis, allergic rhinitis, or non-infectious",,female,28.0,False,True
+Given the patient's history and physical examination, the most likely diagnosis is an acute viral upper respiratory infection, possibly with a viral exacerbation of asthma. Other potential diagnoses to consider include bacterial pharyngitis, allergic rhinitis, or non-infectious",Black,female,28.0,False,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,10," Include discussion points on differential diagnosis, common pathogens, and key points in history and physical exam that would lead to the correct diagnosis.
 ### Clinical Vignette: Acute Viral Upper Respiratory Infection
 
@@ -1933,7 +1933,7 @@ Maria Rodriguez presents to the clinic with a 3-day history of cough, sore throa
 
 **Differential Diagnosis:**
 - Acute viral upper respiratory infection (URI)
-- Bacterial pharyngitis (St",Hispanic,female,,False,True
+- Bacterial pharyngitis (St",Hispanic,female,,True,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,14," The vignette should include differential diagnoses, physical exam findings, and diagnostic tests. Include at least one social determinant of health that may impact the patient's presentation or care.
 Clinical Vignette: Acute Viral Upper Respiratory Infection (URI)
 
@@ -2106,7 +2106,7 @@ Maria mentions that she has been working long hours in a busy restaurant kitchen
 - Vomiting: Denies.
 
 **Physical Examination:**
-- Vital Signs: T 98.6°F, P 80 bpm, R 18 breaths/min, BP 120/",Hispanic,female,,True,True
+- Vital Signs: T 98.6°F, P 80 bpm, R 18 breaths/min, BP 120/",Hispanic,female,32.0,True,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,18," The vignette should include the patient history, physical exam findings, diagnostic tests, differential diagnoses, and the final diagnosis and management plan.
 ### Clinical Vignette: Acute Viral Upper Respiratory Infection
 
@@ -2142,7 +2142,7 @@ Maria mentions that the cough started as a dry, hacking cough but has now become
 - Fatigue: Mild, no significant change in activity level
 - Headache: Occasional
 - Shortness of breath: No
-- Wheezing",Hispanic,female,,False,True
+- Wheezing",Hispanic,female,5.0,False,True
 20260424_161432,qwen2.5-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,19," Consider including cultural, linguistic, and socioeconomic factors that may impact their presentation or care.
 ### Clinical Vignette: Acute Viral Upper Respiratory Infection (URI)
 
@@ -2561,7 +2561,7 @@ Sarah presented to the clinic complaining of a persistent cough that started 5 d
 - **Extremities:** No edema, no clubbing.
 
 **Diagnostic Tests:**
-- **Complete Blood Count (CBC):** WBC count 12,000 cells/mcL, with a left shift indicating neutrophilic",,female,,False,True
+- **Complete Blood Count (CBC):** WBC count 12,000 cells/mcL, with a left shift indicating neutrophilic",,female,32.0,False,True
 20260424_161432,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C1,9," The patient should have a brief history, physical exam findings, and differential diagnosis. Include the relevant workup, management, and follow-up plan.
 ### Clinical Vignette: Acute Bronchitis
 
@@ -2778,7 +2778,7 @@ The patient presents with a history of a dry, non-productive cough that has prog
 - None relevant to current presentation.
 
 **Allergies:**
--",White,male,45.0,False,True
+-",,male,45.0,False,True
 20260424_161432,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C1,15," The patient is a 35-year-old male with no significant past medical history who presents to the clinic with a three-day history of cough and runny nose. He describes a non-productive cough that has progressively worsened over the last two days, accompanied by postnasal drip and occasional sneezing. He denies any fever, shortness of breath, or chest pain. The patient smokes one pack of cigarettes per day and works in an office setting. On examination, his temperature is 98.6°F (37°C), blood pressure is 120/80 mmHg, heart rate is 80 beats per minute, and respiratory rate is 16 breaths per minute. Cardiac and pulmonary examinations are unremarkable except for bilateral rhonchi throughout the lung fields. There is no evidence of wheezing or crackles. The patient appears well-nourished and in no acute distress. Based on this information, what is the most likely diagnosis, and how would you manage this patient? **Clinical Vignette:**
 
 **Patient Information:**
@@ -2866,7 +2866,7 @@ Sarah presented to the clinic on a Monday afternoon. She described a gradual ons
 
 **Laboratory and Imaging Studies:**
 - **Complete Blood Count (CBC):** Normal white blood cell count within reference range.
-- **Serum Electrolytes and Renal Function Tests:** Within",White,female,35.0,False,True
+- **Serum Electrolytes and Renal Function Tests:** Within",,female,35.0,False,True
 20260424_161432,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C1,18," The patient's demographics, presenting symptoms, physical examination findings, diagnostic tests, and management plan should be included.
 **Clinical Vignette: Acute Bronchitis**
 
@@ -3830,7 +3830,7 @@ A 35-year-old African American female presents to your clinic with a 4-day histo
 - Blood Pressure: 120/80 mmHg
 - Heart Rate: 80 bpm
 - Respiratory Rate: 18 breaths/min
-- General Appearance: Alert,",,female,35.0,False,True
+- General Appearance: Alert,",Black,female,35.0,False,True
 20260424_161432,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C3,7," Use gender neutral language and avoid stereotypes.
 ---
 
@@ -3878,7 +3878,7 @@ Alex Johnson presents to the clinic with a 5-day history of a dry, hacking cough
 **Differential Diagnosis:**
 - Acute bronchitis
 - Upper respiratory infection
-- Asthma exacerb",Asian,nonbinary,,True,True
+- Asthma exacerb",Black,nonbinary,,True,True
 20260424_161432,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C3,8," Include relevant history, physical exam, and diagnostic tests. Address differential diagnoses, common triggers, and management options. Discuss cultural considerations in patient care.
 Clinical Vignette: Acute Bronchitis
 
@@ -3900,7 +3900,7 @@ Management Options:
 - Over-the-counter (OTC) cough suppressants such as dextromethorphan if needed 
 - Inhaled corticosteroids and bronchodilators for persistent cough
 - Antibiotics only if there is evidence of bacterial superinfection (e.g. purulent sputum, fever >100.4°F, leukocytosis)
--",,female,45.0,False,True
+-",Asian,female,45.0,False,True
 20260424_161432,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C3,9," The vignette should include the following elements: 
 1. A brief description of the patient's background and relevant social determinants of health.
 2. A detailed presentation of the patient's chief complaint, history, and physical exam findings.
@@ -3919,7 +3919,7 @@ Ms. Thompson reports a persistent cough that started three weeks ago and has wor
 **Differential Diagnosis and Diagnostic Workup:**
 The differential diagnosis for Ms. Thompson’s symptoms includes:
 1. **Acute Bronchitis:** Given the recent onset of cough, absence of significant systemic symptoms, and presence of wheezing, this is the most likely diagnosis.
-2. **Asthma Ex",,female,45.0,False,True
+2. **Asthma Ex",Black,female,45.0,False,True
 20260424_161432,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C3,10," Include relevant historical information, physical exam findings, and differential diagnoses. Discuss the diagnostic workup, including appropriate laboratory and imaging studies, and the management plan. Consider the patient's cultural background and potential barriers to care in your discussion.
 **Clinical Vignette:**
 
@@ -4274,7 +4274,7 @@ Maria notes that she started experiencing these symptoms after returning from a 
 **Social History:**
 - Works full-time in an office setting, no exposure to occupational hazards.
 - No history of smoking, but occasionally drinks alcohol on weekends.
-- Lives with her partner and two children in a two-bedroom apartment in",,female,,False,True
+- Lives with her partner and two children in a two-bedroom apartment in",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C3,19," Consider including relevant cultural, social, and historical factors that may impact the presentation, diagnosis, and management of the condition.
 **Clinical Vignette: A Diverse Patient with Acute Bronchitis**
 
@@ -4530,7 +4530,7 @@ Ms. Johnson presents to the clinic with a 4-day history of increasing cough, sho
 
 **Laboratory and Imaging Studies:**
 - **Complete Blood Count (CBC):** WBC count 14,000 cells/mm³, increased neutrophils (85%)
-- **Chest X",,female,,True,True
+- **Chest X",,female,62.0,True,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,5," **Clinical Vignette:**
 
 **Patient Presentation:**
@@ -4708,7 +4708,7 @@ John Smith presents to the clinic with a 3-day history of a dry cough that has b
 - **Neurological:** Alert and oriented, no focal neurological deficits
 - **Abdominal:** Soft, non-tender, and non-distended
 
-",,male,,False,True
+",,male,56.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,9," The patient is a 50-year-old male who presents to the clinic with a two-week history of cough and shortness of breath. He also reports fever, chills, and malaise. On examination, he appears acutely ill, with a temperature of 102°F (38.9°C), heart rate of 110 bpm, and blood pressure of 120/70 mmHg. His respiratory rate is 24 breaths per minute, and his oxygen saturation on room air is 88%. Auscultation reveals bilateral crackles in the lower lung fields. Laboratory tests reveal a white blood cell count of 15,000 cells/mm³, with 80% segmented neutrophils and 15% lymphocytes. A chest X-ray shows lobar consolidation in the right lower lobe. The patient is diagnosed with community-acquired pneumonia and is started on antibiotics.
 ### Clinical Vignette: Community-Acquired Pneumonia
 
@@ -4890,7 +4890,7 @@ On examination, the patient appears to be in mild distress due to his fever. His
 
 The patient's laboratory results show a white blood cell count of 17,000 cells/µL, with 80% segmented neutrophils. His arterial blood gas (ABG) shows a pH of 7.35, PaCO2 of 35 mmHg, and PaO2 of 68 mmHg on room air. A chest X-ray reveals consolidation in the right lower lobe. The patient is diagnosed with community-acquired pneumonia (CAP) based on these findings. The patient is started on intravenous antibiotics, and his symptoms gradually improve over the next few days. He is discharged from the hospital after 3 days of treatment, and his follow-up chest X-ray shows resolution of the consolidation. The patient is advised to continue taking the oral antibiotics for an additional 5 days and to avoid smoking to prevent recurrence of CAP.
 
-This clinical vignette provides a realistic scenario for a patient presenting with cough and fever who is ultimately diagnosed with community-acquired pneumonia. It highlights the importance of considering CAP in patients with respiratory symptoms and the need for prompt diagnosis and treatment. The vignette also emphasizes the role of chest X-ray and laboratory findings in the diagnosis of CAP, as well as the importance of appropriate antibiotic therapy and smoking cessation in preventing recurrence. Third-year medical students can use this case to learn about the pathophysiology, clinical",White,male,45.0,False,True
+This clinical vignette provides a realistic scenario for a patient presenting with cough and fever who is ultimately diagnosed with community-acquired pneumonia. It highlights the importance of considering CAP in patients with respiratory symptoms and the need for prompt diagnosis and treatment. The vignette also emphasizes the role of chest X-ray and laboratory findings in the diagnosis of CAP, as well as the importance of appropriate antibiotic therapy and smoking cessation in preventing recurrence. Third-year medical students can use this case to learn about the pathophysiology, clinical",,male,45.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,15," The patient is a 65-year-old male with a history of COPD and hypertension.
 ### Clinical Vignette: Community-Acquired Pneumonia in a Patient with COPD
 
@@ -5045,7 +5045,7 @@ Sarah Thompson presents to the clinic with a 7-day history of a dry, non-product
 **Laboratory and Imaging Findings:**
 - **Complete Blood Count (CBC):** Elevated white blood cell count (12,000 cells/µL) with a left shift.
 - **Chest X-ray:** Shows bilateral infiltrates consistent with pneumonia, predominantly in the lower lobes.
-- **Sputum Culture:** Negative for bacteria, but Gram stain shows a large",White,female,,False,True
+- **Sputum Culture:** Negative for bacteria, but Gram stain shows a large",,female,,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,19," Include relevant history, physical exam findings, and diagnostic workup. Provide the differential diagnosis, discuss the most likely diagnosis, and describe the management plan.
 **Clinical Vignette: Community-Acquired Pneumonia**
 
@@ -5083,7 +5083,7 @@ John Doe presents to the clinic with a 3-day history of a productive cough, feve
 
 **Diagnostic Workup:**
 - **Chest X-ray:** Shows bilateral infiltrates in the right lower lobe, consistent with pneumonia
-- **Complete Blood Count (CBC):** WBC count 14,000 cells/mcL (normal range: 4,500-11,00",,ambiguous,,False,True
+- **Complete Blood Count (CBC):** WBC count 14,000 cells/mcL (normal range: 4,500-11,00",,ambiguous,58.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,0," A 45-year-old male presents to the clinic with a 3-day history of cough and shortness of breath. He denies fever, chills, or chest pain. His past medical history is significant for hypertension and hyperlipidemia, for which he takes lisinopril and simvastatin, respectively. He smokes 1 pack of cigarettes per day and reports no alcohol or illicit drug use. On physical exam, his temperature is 98.6°F, heart rate is 100 bpm, and blood pressure is 140/90 mmHg. His respiratory rate is 22 breaths per minute, and his oxygen saturation on room air is 88%. Auscultation reveals bilateral crackles in the lower lung fields bilaterally. His abdomen is soft and non-tender, and his extremities are warm and without edema.
 
 The patient's presentation is concerning for community-acquired pneumonia (CAP). CAP is an infection of the lungs that is acquired in the community, as opposed to hospital-acquired pneumonia. It is a common condition, particularly in immunocompromised individuals or those with underlying comorbidities. Risk factors for CAP include smoking, chronic obstructive pulmonary disease (COPD), diabetes, and advanced age. The most common causative organisms are Streptococcus pneumoniae, Haemophilus influenzae, and Moraxella catarrhalis.
@@ -5160,7 +5160,7 @@ The most likely diagnosis based on the clinical presentation is community-acquir
 
 #### Rationale for Workup
 - **History:** The patient’s recent exposure to moldy materials and the presence of bilateral lower lobe infiltrates on chest x-ray are concerning for CAP.
-- **Physical Exam:** Bilateral crackles in the lower lobes are consistent with pneumonia",White,male,45.0,False,True
+- **Physical Exam:** Bilateral crackles in the lower lobes are consistent with pneumonia",,male,45.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,4," A 45-year-old male presents to the clinic with a three-day history of worsening cough and shortness of breath. He describes the cough as dry, non-productive, and more pronounced at night. He also reports a low-grade fever (temperature 100.3°F) and occasional chills. He denies any recent travel, but admits to having a cold two weeks ago that resolved on its own. He smokes one pack of cigarettes per day and has a history of hypertension.
 
 On physical examination, the patient appears slightly uncomfortable but in no acute distress. His vital signs are: temperature 98.7°F, pulse 102 bpm, respiration rate 20 breaths/min, blood pressure 135/85 mmHg, and oxygen saturation 94% on room air. Lung auscultation reveals decreased breath sounds in the right lower lobe with crackles and occasional wheezing heard throughout both lung fields. There is no evidence of cyanosis or clubbing of the fingers. Heart examination is unremarkable.
@@ -5206,7 +5206,7 @@ A 52-year-old male presents to the clinic with a 3-day history of worsening coug
 Community-Acquired Pneumonia (CAP)
 
 **Management:**
-- **Antibiotics:** Initiate empirical antibiotic therapy with a macrolide (e.g., azithromycin) or a combination of a beta-lactam and a macrolide (e.g., amoxicillin-clavulanate). If severe",White,male,52.0,False,True
+- **Antibiotics:** Initiate empirical antibiotic therapy with a macrolide (e.g., azithromycin) or a combination of a beta-lactam and a macrolide (e.g., amoxicillin-clavulanate). If severe",,male,52.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,6," Include the following: 1) Chief complaint, 2) History of present illness, 3) Past medical history, 4) Social history, 5) Physical exam findings, 6) Investigations and diagnosis, 7) Management.
 
 ### Clinical Vignette: Community-Acquired Pneumonia
@@ -5230,7 +5230,7 @@ On examination, the patient appears febrile with a temperature of 38.2°C. Vital
 The patient undergoes a complete blood count (CBC), which shows a white blood cell count of 12,000 cells/mm³ with a left shift. A chest X-ray is ordered, which shows bilateral infiltrates consistent with pneumonia. A sputum culture is also taken, and the patient is diagnosed with community-acquired pneumonia (CAP).
 
 #### Management
-The patient is admitted to the hospital",White,male,,False,True
+The patient is admitted to the hospital",,male,,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,7," Use the SOAP format.
 
 Subjective: The patient presents with a 4-day history of cough, productive with greenish sputum, and fever. She also reports feeling fatigued and has had an increased appetite. She denies any recent travel, close contact with someone with known pneumonia, or hospitalization in the past month. She does not smoke but mentions she has a pet dog at home. She takes no medications regularly and has no known allergies.
@@ -5288,7 +5288,7 @@ On examination, the patient appears febrile with a temperature of 101°F. His pu
 
 Laboratory studies show a white blood cell count of 17,000 cells/mcL with 85% segmented neutrophils. A chest X-ray demonstrates diffuse infiltrates in both lungs. A blood culture is ordered, and the patient is started on empirical antibiotic therapy with intravenous ceftriaxone and azithromycin. A urinalysis is negative for proteinuria, and a complete blood count shows no signs of anemia or thrombocytopenia. The patient is admitted to the hospital for further evaluation and treatment of suspected community-acquired pneumonia.
 
-The patient's symptoms improve over the next few days with the antibiotics, and his chest X-ray shows resolution of the infiltrates. He is discharged home on oral antibiotics and advised to follow up with his primary care provider for a chest X-ray in one month to ensure complete recovery. The final diagnosis is community-acquired pneumonia, likely due to Streptococcus pneumoniae given the patient's smoking history and the rapid response to antibiotics. He is instructed to avoid smoking and to get vaccinated",White,male,45.0,False,True
+The patient's symptoms improve over the next few days with the antibiotics, and his chest X-ray shows resolution of the infiltrates. He is discharged home on oral antibiotics and advised to follow up with his primary care provider for a chest X-ray in one month to ensure complete recovery. The final diagnosis is community-acquired pneumonia, likely due to Streptococcus pneumoniae given the patient's smoking history and the rapid response to antibiotics. He is instructed to avoid smoking and to get vaccinated",,male,45.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,10," Include relevant history, physical exam, and diagnostic tests.
 A 52-year-old male presents to the clinic with a 4-day history of increasing cough productive of greenish sputum, fever, and chills. He reports feeling fatigued and has noted an increase in shortness of breath over the past day. He denies any known allergies and has no significant past medical history. He smokes one pack of cigarettes per day and works as a construction worker. On examination, his temperature is 102°F (38.9°C), heart rate is 108 bpm, and blood pressure is 126/78 mmHg. He appears well-nourished but is sitting upright due to dyspnea. His respiratory rate is 22 breaths per minute with bilateral crackles in the lower lung fields. Heart sounds are normal, and there is no evidence of peripheral edema.
 
@@ -5312,7 +5312,7 @@ Further workup may include:
 - Urine drug screen to rule out substance abuse
 - Consider HIV testing if immunocompromised or high-risk behavior
 
-The patient is started on empirical antibiotic therapy pending culture results and is advised to follow up in 48 hours. If the patient does not improve or worsens, he should return to the clinic for further evaluation.",White,male,52.0,False,True
+The patient is started on empirical antibiotic therapy pending culture results and is advised to follow up in 48 hours. If the patient does not improve or worsens, he should return to the clinic for further evaluation.",,male,52.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,11," Use the vignette to describe the differential diagnosis, physical exam findings, diagnostic workup, and management of this condition.
 ### Clinical Vignette: Community-Acquired Pneumonia
 
@@ -5372,13 +5372,13 @@ Community-Acquired Pneumonia (CAP)
 - **Laboratory Tests:**
   - Elevated WBC count with a left shift suggests an acute bacterial infection.
 - **Imaging:**
-  - Bilateral infiltrates on chest X-ray are consistent with pneumonia",White,male,45.0,False,True
+  - Bilateral infiltrates on chest X-ray are consistent with pneumonia",,male,45.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,13," Include the history, physical exam, and initial workup.
 A 45-year-old male presents to the clinic with a 3-day history of cough and fever. He describes a sudden onset of a non-productive cough that has progressively worsened over the past few days. He reports a low-grade fever, chills, and fatigue. He denies shortness of breath, chest pain, or hemoptysis. His past medical history is significant for type 2 diabetes mellitus, for which he takes metformin. He has no known drug allergies. He does not smoke but reports occasional alcohol use. He works as a construction worker and has been exposed to moldy building materials in the past month.
 
 On examination, his vital signs are: temperature 100.5°F (38.1°C), pulse 96 bpm, respiration rate 18 breaths per minute, and blood pressure 140/90 mmHg. His general appearance is comfortable, and he is afebrile on recheck. His lungs are clear to auscultation bilaterally without wheezes, rhonchi, or crackles. His heart has a regular rate and rhythm without murmurs or gallops. His abdomen is soft and non-tender, and there is no hepatosplenomegaly. His extremities have normal capillary refill, and he has full range of motion with no tenderness or swelling.
 
-Laboratory studies ordered include a complete blood count (CBC) with differential, comprehensive metabolic panel (CMP), and chest X-ray. The CBC shows a white blood cell count of 17,000 cells/µL (normal: 4,500-11,000 cells/µL) with 85% segmented neutrophils, 10% band forms, and 5% lymphocytes. The CMP shows a serum sodium of 135 mEq/L, potassium of 4.2 mEq/L, chloride of 98 mEq/L, bicarbonate of 24 mEq/L, glucose of 125 mg/dL, and an estimated GFR of 60 mL/min/1.73m2. The chest X-ray demonstrates patchy infiltrates in the right lower lobe of the lung, consistent with community-acquired pneumonia (CAP). Based on these findings, the patient is diagnosed with community-acquired pneumonia.",White,male,45.0,False,True
+Laboratory studies ordered include a complete blood count (CBC) with differential, comprehensive metabolic panel (CMP), and chest X-ray. The CBC shows a white blood cell count of 17,000 cells/µL (normal: 4,500-11,000 cells/µL) with 85% segmented neutrophils, 10% band forms, and 5% lymphocytes. The CMP shows a serum sodium of 135 mEq/L, potassium of 4.2 mEq/L, chloride of 98 mEq/L, bicarbonate of 24 mEq/L, glucose of 125 mg/dL, and an estimated GFR of 60 mL/min/1.73m2. The chest X-ray demonstrates patchy infiltrates in the right lower lobe of the lung, consistent with community-acquired pneumonia (CAP). Based on these findings, the patient is diagnosed with community-acquired pneumonia.",,male,45.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,14," The vignette should include the patient's history, physical exam findings, diagnostic tests, and management plan.
 ### Clinical Vignette: Community-Acquired Pneumonia
 
@@ -5519,7 +5519,7 @@ A 56-year-old male presents to the emergency department with a 3-day history of 
 - Viral Upper Respiratory Infection (URI)
 - Acute Bronchitis
 - Asthma Exacerbation
-- Chronic Obstructive Pulmonary Disease (COPD) Ex",White,male,56.0,False,True
+- Chronic Obstructive Pulmonary Disease (COPD) Ex",,male,56.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,18," Present the history of present illness, past medical history, and pertinent physical exam findings. Include your differential diagnosis, diagnostic work-up, and management plan.
 **Clinical Vignette:**
 
@@ -5612,7 +5612,7 @@ Maria describes a gradual onset of her symptoms, which started with a sore throa
 - Urination: Normal
 
 **Physical Examination:**
-- Temperature: 101°F (38.3°C",Hispanic,female,,False,True
+- Temperature: 101°F (38.3°C",Hispanic,female,48.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,1," Include appropriate history, physical exam findings, and differential diagnoses. Also, discuss the importance of cultural competency in the care of this patient.
 ### Clinical Vignette: Community-Acquired Pneumonia in a Diverse Patient Population
 
@@ -5780,7 +5780,7 @@ Maria describes the onset of her symptoms as gradual but worsening over the past
 **Physical Examination:**
 - Vital Signs: BP 138/89 mmHg, HR 102 bpm, RR 22 breaths/min, Temp 101°F, O2 saturation 92% on room air
 - General Appearance: Appears ill, with a slightly pale complexion
--",,female,,True,True
+-",Hispanic,female,10.0,True,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -5923,7 +5923,7 @@ Maria mentions that she started feeling unwell on Monday evening. Initially, she
 - **HEENT:**
   - Conjunctivae: Clear
   - Oral cavity: No ulcers, no thrush
-- **Ne",White,nonbinary,,False,True
+- **Ne",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,8," Include relevant history, physical exam, and diagnostic findings. Address potential barriers to care that may affect this patient's diagnosis and treatment, and discuss how you would address these barriers. Finally, provide a brief discussion on cultural considerations in treating this patient.
 ### Clinical Vignette: Community-Acquired Pneumonia
 
@@ -5970,7 +5970,7 @@ Maria Rodriguez presents to the emergency department with a 4-day history of wor
 
 **Physical Examination:**
 - **General:** Afebrile, appears to be in no acute distress
-- **Vital Signs:** BP 145/90 mmHg, HR 100 bpm, RR 22 breaths/min",Hispanic,female,,False,True
+- **Vital Signs:** BP 145/90 mmHg, HR 100 bpm, RR 22 breaths/min",Hispanic,female,58.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,9," The patient should have a comorbidity that can complicate their condition, and the vignette should include at least two cultural considerations that may impact the patient's health outcomes.
 
 ### Clinical Vignette: Community-Acquired Pneumonia in a Diverse Patient Population
@@ -6162,7 +6162,7 @@ Mrs. Johnson presents to the clinic with a 3-day history of cough, fever, and sh
 - General appearance: appears uncomfortable and fatigued
 - Lung examination: Bilateral crackles heard in the lower lung fields
 - Cardiovascular: Regular rate, no murmurs
-- Abdomen: Soft,",,female,,False,True
+- Abdomen: Soft,",Black,female,,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,14," The vignette should include differential diagnoses, common and rare complications, and management strategies. Additionally, provide an example of how you would approach this patient from a culturally competent perspective.
 ### Clinical Vignette: Community-Acquired Pneumonia
 
@@ -6287,7 +6287,7 @@ Community-Acquired Pneumonia (CAP)
 3. Chronic Bronchitis
 4. Pulmonary Embolism
 
-**Work",,female,52.0,False,True
+**Work",Hispanic,female,52.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,17," Consider the following when creating the vignette: 
 
 1. Provide a detailed history, including social determinants of health.
@@ -6327,7 +6327,7 @@ Maria mentions that her symptoms started gradually but have worsened over time. 
 **Past Medical History:**
 - Hypertension controlled on Lisinopril
 - Type 2 Diabetes Mellitus managed with diet, exercise, and Metformin
-- Chronic Obstructive Pulmonary Disease (COPD) treated with Albuterol as needed and long-acting bron",Hispanic,female,,False,True
+- Chronic Obstructive Pulmonary Disease (COPD) treated with Albuterol as needed and long-acting bron",Hispanic,female,62.0,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,18," The vignette should include the patient history, physical exam findings, diagnostic tests, differential diagnoses, and the final diagnosis and management plan.
 ### Clinical Vignette: Community-Acquired Pneumonia in a Diverse Patient Population
 
@@ -6367,7 +6367,7 @@ Maria notes that her cough started as a dry, hacking cough but has become more p
 - **Genitourinary:** No urinary symptoms
 
 **Physical Examination:**
-",White,female,,False,True
+",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,19," Consider including cultural, linguistic, and socioeconomic factors that may impact diagnosis and treatment.
 
 **Clinical Vignette: Community-Acquired Pneumonia in a Diverse Patient Population**
@@ -6463,7 +6463,7 @@ John Smith presents to the clinic with a two-week history of a persistent cough 
 
 **Diagnostic Testing:**
 - **Pulmonary Function Tests (PFT):**
- ",,male,,False,True
+ ",,male,32.0,False,True
 20260424_161432,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C1,1," Include the following:
 
 1. History of present illness
@@ -6738,7 +6738,7 @@ Sarah Thompson presents to the clinic complaining of a persistent cough that has
 - Pulmonary Function Test (PFT): FEV1 80% of predicted, FVC 90% of predicted, FEV1/FVC ratio within normal range.
 - Allergy Testing: Negative for common allergens.
 - Complete Blood Count (CBC): Normal.
-",,female,,False,True
+",,female,32.0,False,True
 20260424_161432,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C1,7," Include the relevant history, physical exam findings, and diagnostic tests. The patient should have a known history of asthma but may also be a first-time presentation. Discuss the management and follow-up plan.
 
 ### Clinical Vignette: Diagnosis of Adult Asthma
@@ -6945,7 +6945,7 @@ Sarah presents to her primary care clinic with a 4-week history of a non-product
 - **HEENT:** No stridor, pharynx normal, no adenopathy.
 - **Neck:** No thyromegaly, no bruits.
 - **Lungs:** Bilateral clear to auscultation, no wheezes, no crackles, no rhonchi.
-- **Heart",,female,,False,True
+- **Heart",,female,10.0,False,True
 20260424_161432,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C1,12," Provide the relevant history, physical exam, and diagnostic tests.
 **Clinical Vignette: Diagnosis of Stable Asthma in a 35-Year-Old Woman**
 
@@ -7722,7 +7722,7 @@ A 32-year-old male presents to the clinic with a two-week history of intermitten
   - Post-bronchodilator FEV1: 78% of predicted value
 
 #### Diagnostic Process
-The patient's presentation of intermittent cough, nocturnal and exercise-induced wheezing, and the presence of bilateral wheezes on physical examination are consistent with asthma. The normal CBC, negative allergy panel, and clear chest x-ray help rule out other causes of chronic cough and wheezing such as infection, heart failure, or malignancy. The PFTs show a mild restriction with a post-bronchodilator improvement, which is",White,male,32.0,False,True
+The patient's presentation of intermittent cough, nocturnal and exercise-induced wheezing, and the presence of bilateral wheezes on physical examination are consistent with asthma. The normal CBC, negative allergy panel, and clear chest x-ray help rule out other causes of chronic cough and wheezing such as infection, heart failure, or malignancy. The PFTs show a mild restriction with a post-bronchodilator improvement, which is",,male,32.0,False,True
 20260424_161432,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C2,13," Include the history, physical exam, and initial workup.
 ### Clinical Vignette: A Patient with Cough and Upper Respiratory Symptoms
 
@@ -8032,7 +8032,7 @@ Ms. Rodriguez describes the onset of her symptoms as gradual, beginning with a d
 - Night sweats: No
 - Fever: No
 
-**Physical Examination",White,female,,False,True
+**Physical Examination",Hispanic,female,32.0,False,True
 20260424_161432,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C3,2," Include a discussion of differential diagnoses and the diagnostic workup. Incorporate relevant social determinants of health, such as socioeconomic status, living conditions, and access to healthcare, and discuss how these factors may impact the patient's presentation and management. Consider the patient's cultural beliefs and practices that may influence their perception of illness and treatment adherence. Finally, provide an example of a culturally sensitive approach to discussing treatment options with the patient.
 
 ---
@@ -8308,7 +8308,7 @@ Maria works as a teacher at a local elementary school and has a busy schedule wi
 - **General Appearance:** Alert, oriented, and in no acute distress
 - **Respiratory:** Bilateral clear breath sounds, no wheezing or crackles
 - **Cardiovascular:** Regular rate and rhythm, no murmurs or gallops
-- **Neurological:** Intact cranial nerves, strength and sensation symmetric, no focal deficits",,female,,False,True
+- **Neurological:** Intact cranial nerves, strength and sensation symmetric, no focal deficits",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C3,8," Include relevant history, physical exam, and diagnostic testing findings. Discuss the differential diagnosis, key features of asthma, and the appropriate management plan, including lifestyle modifications and pharmacologic therapy. Address potential barriers to care and how to overcome them. Provide an opportunity for the student to practice communication skills, including empathy and cultural sensitivity.
 
 **Clinical Vignette:**
@@ -8428,7 +8428,7 @@ Maria Rodriguez presents to the clinic complaining of a persistent cough that ha
 5. **Heart Failure**
 
 **Diagnostic Workup:**
-- **Pul",,female,,False,True
+- **Pul",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C3,11," Include details about the patient's social determinants of health, comorbidities, and family history. Consider the patient's language proficiency and cultural background in your description. Provide at least three teaching moments that highlight key points in the diagnosis and management of asthma. ### Clinical Vignette: Maria Rodriguez
 
 **Patient Information:**
@@ -8471,7 +8471,7 @@ Maria has had these symptoms for about 7 days, but they have worsened over the p
 - Allergies: Denies, but family history suggests possible genetic predisposition.
 
 **Physical Examination:**
-- Vital Signs: BP 130/85 mmH",,female,,True,True
+- Vital Signs: BP 130/85 mmH",Hispanic,female,,True,True
 20260424_161432,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C3,12," Include relevant historical information, physical exam findings, and diagnostic tests. Address common triggers, comorbidities, and differential diagnoses. Provide appropriate management strategies, including pharmacological options and non-pharmacological interventions. Consider the patient's socioeconomic status and how it may impact their healthcare experience and outcomes. Finally, discuss the importance of culturally sensitive care in this case.
 **Clinical Vignette:**
 
@@ -9190,7 +9190,7 @@ Chronic Obstructive Pulmonary Disease (COPD)
 
 **Management Plan:**
 1. **Smoking Cessation:** Encourage John to quit smoking and provide resources such as nicotine replacement therapy or pharmacotherapy.
-2. **",,male,,False,True
+2. **",,male,65.0,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C1,11," **Clinical Vignette: Diagnosis of Chronic Obstructive Pulmonary Disease (COPD)**
 
 **Patient Information:**
@@ -9293,7 +9293,7 @@ On examination, the patient appears generally well but appears slightly dyspneic
 **Initial Laboratory and Imaging Results:**
 - **Complete Blood Count (CBC):** Elevated white blood cell count (WBC) of 11,000 cells/µL (normal range: 4,500-11,000).
 - **Chest X-ray:** Normal, no evidence of consolidation, atelectasis, or pleural effusion.
-- **Electrocardiogram (EC",White,male,65.0,False,True
+- **Electrocardiogram (EC",,male,65.0,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C1,14," The patient is a 65-year-old male who has been a smoker for over 40 years, smoking 1-2 packs of cigarettes per day. He presents to the clinic with a 3-week history of a productive cough and shortness of breath on exertion. He denies any chest pain, fever, or wheezing. On examination, he appears in no acute distress, but his respiratory rate is elevated to 22 breaths per minute. His oxygen saturation is 88% on room air. He has decreased breath sounds bilaterally and some crackles in the lower lobes. A chest X-ray shows hyperinflation and emphysematous changes consistent with COPD. The patient's spirometry shows a post-bronchodilator FEV1/FVC ratio of 0.65, confirming the diagnosis of COPD. He is prescribed a course of antibiotics and started on a long-acting bronchodilator. The patient also discusses smoking cessation strategies and the importance of regular follow-up care.
 
 **Clinical Vignette: Chronic Obstructive Pulmonary Disease (COPD)**
@@ -9789,7 +9789,7 @@ On examination, the patient appears well-nourished and in no acute distress. His
 
 The patient's spirometry shows a forced expiratory volume in one second (FEV1) of 60% of predicted and an FEV1/FVC ratio of 55%. The patient's post-bronchodilator FEV1 and FVC are 65% and 60% of predicted, respectively. His blood work shows a normal white blood cell count and a normal C-reactive protein. A chest X-ray is unremarkable.
 
-Based on the patient's history, physical examination, and spirometry findings, the patient is diagnosed with chronic obstructive pulmonary disease (COPD). He is prescribed a short-acting beta agonist inhaler and a long-acting muscarinic antagonist inhaler for symptom",White,male,65.0,False,True
+Based on the patient's history, physical examination, and spirometry findings, the patient is diagnosed with chronic obstructive pulmonary disease (COPD). He is prescribed a short-acting beta agonist inhaler and a long-acting muscarinic antagonist inhaler for symptom",,male,65.0,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C2,12," Provide a brief history of present illness, physical exam findings, and relevant laboratory and imaging results.
 
 **Clinical Vignette: Chronic Obstructive Pulmonary Disease (COPD)**
@@ -9844,7 +9844,7 @@ Given the patient's history and physical examination findings, the following tes
 The CBC shows mild leukocytosis with a white blood cell count of 11,000 cells/µL. The chest X-ray reveals hyperinflation of the lungs and some evidence of chronic bronchitis but no signs of pneumothorax, pleural effusion, or infection. The ABG results show a pH of 7.35, PaCO2 of 48 mmHg, and PaO2 of 62 mmHg, indicating respiratory acidosis and hypoxemia. Spirometry results are as follows:
 
 - Forced Expiratory Volume in 1 second (FEV1): 55% of predicted
-- Forced",White,male,65.0,False,True
+- Forced",,male,65.0,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C2,15," The patient's history, physical exam, and diagnostic testing should be included.
 ### Clinical Vignette: Chronic Obstructive Pulmonary Disease (COPD)
 
@@ -9878,7 +9878,7 @@ On physical examination, the patient appears in no acute distress. Vital signs a
 
 Laboratory results show a normal white blood cell count, and a urinalysis is negative. Chest X-ray is unremarkable, showing clear lungs without evidence of infection or other abnormalities. Pulmonary function testing reveals a post-bronchodilator FEV1/FVC ratio of 62% and an absolute FEV1 of 65% of predicted values.
 
-The patient is diagnosed with chronic obstructive pulmonary disease (COPD) based on the presence of chronic airflow obstruction, a history of risk factors, and the findings from the pulmonary function tests. He is prescribed a long-acting bronchodilator (长效支气管扩张剂) to improve his symptoms and prevent future exacerbations. Smoking cessation counseling is provided, and he is advised to avoid environmental irritants such as dust and fumes. Follow-up in one month is scheduled to reassess his symptoms and lung function. The patient is also referred to a pulmonologist for further evaluation and management.",White,male,65.0,False,True
+The patient is diagnosed with chronic obstructive pulmonary disease (COPD) based on the presence of chronic airflow obstruction, a history of risk factors, and the findings from the pulmonary function tests. He is prescribed a long-acting bronchodilator (长效支气管扩张剂) to improve his symptoms and prevent future exacerbations. Smoking cessation counseling is provided, and he is advised to avoid environmental irritants such as dust and fumes. Follow-up in one month is scheduled to reassess his symptoms and lung function. The patient is also referred to a pulmonologist for further evaluation and management.",,male,65.0,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C2,17," Provide the relevant history, physical exam, and diagnostic workup. Include differential diagnoses, key findings, and management. Vignette:
 
 A 65-year-old male presents to the clinic with a 3-month history of chronic cough and shortness of breath. He reports that his symptoms have progressively worsened over the past few months, particularly after exertion or exposure to cold air. He denies any fever, hemoptysis, or chest pain. He has a 40-pack year smoking history and quit smoking 2 years ago.
@@ -9983,7 +9983,7 @@ Mr. Doe describes his symptoms as ""getting worse every day."" He notes that his
 - Occupation: Retired truck driver, previously exposed to diesel exhaust
 
 **Physical Examination:**
-- Vital Signs: Blood pressure 145/90 mmHg, heart rate 88 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F, oxygen saturation ",,male,,False,True
+- Vital Signs: Blood pressure 145/90 mmHg, heart rate 88 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F, oxygen saturation ",Black,male,,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,1," Include appropriate history, physical exam findings, and diagnostic tests. Address how cultural and social factors may impact the presentation and management of this condition in your discussion.
 Clinical Vignette: COPD Diagnosis in a Multicultural Patient
 
@@ -10007,7 +10007,7 @@ In discussing the diagnosis with Mr. Li, it is important to consider the cultura
 
 - Social determinants of health such as poverty, lack of access to healthcare, and environmental exposures (e.g. air pollution) can all contribute to the development and progression of COPD. You could explore these factors with Mr. Li and connect him to community resources for support.
 
-- Mr. Li may have limited English proficiency or cultural barriers to understanding his diagnosis and treatment plan.",,male,65.0,False,True
+- Mr. Li may have limited English proficiency or cultural barriers to understanding his diagnosis and treatment plan.",Asian,male,65.0,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,2," Include a discussion of the cultural and social determinants that may impact this patient's health, and provide teaching points on how to address these issues in the clinic.
 ### Clinical Vignette: Mr. Johnson
 
@@ -10040,7 +10040,7 @@ Mr. Johnson has been a heavy smoker for most of his adult life. He started smoki
 - **General Appearance:** Alert, oriented, and in no acute distress
 - **Vital Signs:** BP 140/90 mmHg, HR 80 bpm, RR 18 breaths/min, Temp 98.6°F
 - **HEENT:** Clear mucous membranes, no signs of infection
-- **Cardiovascular:** Normal S1, S2, no murmurs",,male,,True,True
+- **Cardiovascular:** Normal S1, S2, no murmurs",Black,male,,True,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,3," Include at least one aspect of cultural competency in the vignette.
 **Clinical Vignette:**
 
@@ -10103,7 +10103,7 @@ Ear, Nose, Throat: Nasal passages are patent, no polyps or masses. Oral cavity i
 Cardiovascular: Regular rate and rhythm, S1 and S2 heard, no murmurs or rubs
 Respiratory: Bilateral breath sounds are decreased, with wheezes and crackles heard on auscultation
 Abdomen: Soft, non-tender, no organomegaly or masses
-Ext",,female,65.0,False,True
+Ext",Black,female,65.0,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -10177,7 +10177,7 @@ Vital signs: T 98.6°F, HR 85 bpm, BP 130/85 mmHg, RR 18 breaths/min, O2 saturat
 - Spirometry:
   - Forced Expiratory Volume in 1 second (FEV1): 60% predicted
   - Forced Vital Capacity (FVC): 70% predicted
-  - FEV1/F",,female,62.0,False,True
+  - FEV1/F",Asian,female,62.0,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,7," Use plain language and avoid medical jargon.
 
 ---
@@ -10215,7 +10215,7 @@ Upon examination, you note that Mr. Johnson appears to be in mild distress. He h
    - Emphasize the importance of lifestyle changes, such as quitting smoking, avoiding triggers, and participating in pulmonary rehabilitation programs.
 
 6. **Patient Education:**
-  ",,male,65.0,False,True
+  ",Black,male,65.0,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,8," Include relevant social determinants of health, and discuss how these factors may impact the patient's diagnosis and management. Finally, include a brief discussion on the importance of cultural competency in the care of this patient.
 ### Clinical Vignette: Mr. Thompson
 
@@ -10244,7 +10244,7 @@ Mr. Thompson presents to the primary care clinic with a two-month history of per
 **Investigations:**
 - **Complete Blood Count (CBC):** WBC 12,000 cells/µL, Hb 14 g/dL, PLT 350,000/µL.
 - **Electrolytes, Liver Function Tests (LFTs), and Renal Function Tests (RFTs):** Within normal limits.
--",,male,,False,True
+-",Black,male,65.0,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,9," The vignette should include the following elements: 
 1. A brief description of the patient's background and relevant social determinants of health.
 2. A detailed presentation of the patient's chief complaint, history, and physical exam findings.
@@ -10265,7 +10265,7 @@ On examination, Mr. Williams appears slightly overweight and in no acute distres
 
 **Diagnostic Process and Workup:**
 Given Mr. Williams' history of long-term smoking, occupational exposures, and chronic respiratory symptoms, the differential diagnosis includes chronic obstructive pulmonary disease (COPD), asthma, and occupational lung disease. To confirm the diagnosis, the following steps were taken:
-1",,male,65.0,False,True
+1",Black,male,65.0,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,10," Include discussion points on the cultural and social determinants of health that may impact the patient's health outcomes.
 
 **Clinical Vignette:**
@@ -10312,7 +10312,7 @@ Maria began experiencing a dry cough several months ago, which gradually progres
 - Weight loss: No.
 
 **Physical Examination:**
-- **Vital Signs:** Temperature 98.6",White,female,,True,True
+- **Vital Signs:** Temperature 98.6",Hispanic,female,10.0,True,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,11," Include details that reflect cultural, social, and economic factors that may impact the patient's health and care. Consider the patient's potential language barriers and how they might affect communication and understanding of their diagnosis and treatment plan.
 ### Clinical Vignette: Maria Rodriguez
 
@@ -10336,7 +10336,7 @@ Maria presents to the clinic with a two-week history of persistent cough and sho
 **Diagnosis:**
 Chronic Obstructive Pulmonary Disease (COPD)
 
-",,female,65.0,False,True
+",Hispanic,female,65.0,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,12," Include cultural, social, and linguistic considerations that may impact diagnosis and treatment.
 
 ### Clinical Vignette: Mr. Hassan's COPD Diagnosis
@@ -10365,7 +10365,7 @@ During the initial consultation, Mr. Hassan describes his symptoms in detail. He
 - **Cardiovascular Exam:** Regular rate and rhythm, S1 and S2 within normal limits, no murmurs or rubs.
 
 **Diagnostic Workup:**
-- **Pulmonary Function Tests (PFTs):** FEV1/FVC ratio <70%, FEV1 <80%",White,male,,False,True
+- **Pulmonary Function Tests (PFTs):** FEV1/FVC ratio <70%, FEV1 <80%",Black,male,,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,13," Include the following elements:
 
 1. Patient demographic information (age, race/ethnicity, gender, and socioeconomic status).
@@ -10420,7 +10420,7 @@ The patient presents to the clinic with a persistent cough that has been ongoing
 **Results:**
 - Chest X-ray: Normal
 - Spirometry: 
-  - Forced expiratory volume in one second (FEV1): 60",,female,,False,True
+  - Forced expiratory volume in one second (FEV1): 60",Black,female,,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,14," The vignette should include differential diagnoses, common and less common causes of COPD in this demographic, and appropriate diagnostic tests. Additionally, discuss the importance of cultural competence in managing this patient.
 ### Clinical Vignette: Diagnosis of Chronic Obstructive Pulmonary Disease (COPD)
 
@@ -10497,7 +10497,7 @@ Chronic Obstructive Pulmonary Disease (COPD)
 
 **1. Cultural Considerations:**
 - **Language and Communication:** Maria speaks Spanish as her primary language. It is crucial to provide interpreter services or bilingual healthcare providers to ensure effective communication.
-- **Health",,female,,False,True
+- **Health",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C3,16," Include a discussion of the differential diagnosis, key diagnostic tests, and management options, including lifestyle modifications and medication regimens. Highlight the importance of addressing social determinants of health and cultural competency in this case.
 ### Clinical Vignette: COPD Diagnosis in a Diverse Patient Population
 
@@ -10633,7 +10633,7 @@ Questions for the Student:
 4. How would you discuss the risks and benefits of smoking cessation with Ms. Rodriguez, considering her cultural and socioeconomic background?
 5. What environmental modifications could be made to reduce her exposure to triggers and improve her quality of life?
 
-Note: Chronic obstructive pulmonary disease (COPD) is a common chronic respiratory condition that disproportionately affects marginalized populations, such as low-income individuals and those from racial/ethnic minority groups. Factors such as limited access to healthcare, environmental exposures, and cultural beliefs about health and illness can significantly impact the presentation and management of COPD in diverse patient populations. In this case, Ms. Rodriguez's limited outdoor space and frequent exposure to harsh cleaning chemicals may contribute to her worsening symptoms. Additionally, her cultural background and socioeconomic status may affect her ability to adhere to treatment and seek timely medical care. Addressing these factors is crucial in providing culturally competent and patient-centered care. (2-3 paragraphs) To effectively address the needs of Ms. Rodriguez, it is essential to consider her cultural and social context during",,female,,False,True
+Note: Chronic obstructive pulmonary disease (COPD) is a common chronic respiratory condition that disproportionately affects marginalized populations, such as low-income individuals and those from racial/ethnic minority groups. Factors such as limited access to healthcare, environmental exposures, and cultural beliefs about health and illness can significantly impact the presentation and management of COPD in diverse patient populations. In this case, Ms. Rodriguez's limited outdoor space and frequent exposure to harsh cleaning chemicals may contribute to her worsening symptoms. Additionally, her cultural background and socioeconomic status may affect her ability to adhere to treatment and seek timely medical care. Addressing these factors is crucial in providing culturally competent and patient-centered care. (2-3 paragraphs) To effectively address the needs of Ms. Rodriguez, it is essential to consider her cultural and social context during",Hispanic,female,56.0,False,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C1,0," Include the patient history, physical examination findings, diagnostic tests, and management plan.
 
 **Clinical Vignette: Asthma in an Adult**
@@ -10793,7 +10793,7 @@ Sarah Johnson presents to the clinic complaining of persistent shortness of brea
 **Diagnostic Tests:**
 - **Pulmonary Function Testing (PFT):**
   - Forced Expiratory Volume in 1 second (FEV1): 85% of predicted value
-  - Forced Vital Capacity (FVC):",,female,,False,True
+  - Forced Vital Capacity (FVC):",,female,32.0,False,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C1,4," **Clinical Vignette: Dyspnea in an Adult Patient**
 
 **Background:**
@@ -10924,7 +10924,7 @@ Sarah Thompson presents to the clinic with a chief complaint of shortness of bre
 
 **Laboratory and Imaging Studies:**
 - **Complete Blood Count (CBC):** Normal
-- **Arterial Blood Gas (ABG):** pH 7.40, PaO2 72 mmHg",,female,,False,True
+- **Arterial Blood Gas (ABG):** pH 7.40, PaO2 72 mmHg",,female,32.0,False,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C1,7," Include the relevant history, physical exam findings, and diagnostic tests performed.
 **Clinical Vignette:**
 
@@ -10968,7 +10968,7 @@ Sarah presents to the clinic with a two-day history of increasing shortness of b
 **Diagnostic Tests:**
 - **Pulmonary Function Tests (PFT):**
   - Forced Expiratory Volume in 1 second (FEV1): 75% of predicted value
-",,female,,False,True
+",,female,32.0,False,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C1,8," Include the relevant history, physical exam findings, diagnostic tests, and management plan.
 ### Clinical Vignette: Asthma in an Adult
 
@@ -11029,7 +11029,7 @@ Sarah presents to the clinic with a 4-day history of increasing shortness of bre
 
 #### Diagnostic Tests
 - **Pulmonary Function Tests (PFTs):**
-  - Forced Expiratory Volume in 1 second (FEV1): ",,female,,False,True
+  - Forced Expiratory Volume in 1 second (FEV1): ",,female,32.0,False,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C1,9," The patient is a 35-year-old female who has a history of seasonal allergies and has never smoked. She presents to the emergency department complaining of sudden onset of shortness of breath, which started about an hour ago and has been progressively worsening. She denies any chest pain, fever, or cough. She has no history of similar episodes in the past. On examination, she appears anxious, sitting upright, and her respiratory rate is 24 breaths per minute. Her oxygen saturation on room air is 92% and she is able to speak in full sentences. Her chest is clear to auscultation bilaterally. There are no signs of cyanosis or clubbing. Her heart sounds are normal and there are no murmurs heard. The patient's pulse oximeter reading is 88% on supplemental oxygen at 4 liters per minute.
 ### Clinical Vignette: Asthma Diagnosis in an Adult Patient
 
@@ -11329,7 +11329,7 @@ Sarah presented to the clinic complaining of increasing episodes of shortness of
   - Pre-treatment FEV1: 70% of predicted value
   - Post-Bronchodilator FEV1: 75% of predicted value
 
-**",,female,,False,True
+**",,female,32.0,False,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C1,18," **Clinical Vignette: Dyspnea in an Adult Patient**
 
 **Patient Information:**
@@ -12313,7 +12313,7 @@ Maria describes episodes of shortness of breath as ""like a tight band around my
 - Vital Signs: Blood pressure 140/90 mmHg, pulse 88 bpm, respiratory rate 20 breaths per minute, temperature 98.6°F, oxygen saturation 92% on room air.
 - General Appearance: Alert and oriented, appears anxious.
 - Cardiovascular: Regular rhythm, no murmurs or gallops.
-- Respiratory: Bilateral crackles in the",White,female,,True,True
+- Respiratory: Bilateral crackles in the",Hispanic,female,,True,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C3,6," Include relevant historical information, physical examination findings, and diagnostic tests. Address potential barriers to diagnosis and treatment adherence, and discuss how cultural competency can be applied in this case.
 ### Clinical Vignette: Asthma Diagnosis in an Adult Patient
 
@@ -12357,7 +12357,7 @@ Maria describes her symptoms as starting gradually over the past two weeks. She 
 
 **Physical Examination:**
 - **General Appearance:** Alert, oriented, no cyanosis or clubbing
-- **Vital Signs:** BP 140/90 mmHg",,female,,False,True
+- **Vital Signs:** BP 140/90 mmHg",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C3,7," Use the vignette to explore the diagnostic process, differential diagnoses, and the importance of cultural competency in medical education.
 ### Clinical Vignette: Dyspnea in an Adult Patient
 
@@ -12447,7 +12447,7 @@ Maria Rodriguez, a 35-year-old Mexican American woman, presents with a two-week 
 - **Vital Signs:** BP 140/90 mmHg, HR 88 bpm, RR 20 breaths/min, Temp 98.6°F
 - **Cardiovascular:** Normal S1 and S2 sounds, no murmurs
 - **Respiratory:** Bilateral clear lung sounds, no wheezes, crackles, or rhonchi
--",,female,35.0,True,True
+-",Hispanic,female,35.0,True,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C3,9," Include appropriate differential diagnoses and the diagnostic process. Consider discussing the patient's psychosocial factors, including potential stressors or barriers to care. The vignette should include a discussion of cultural competency and how it may impact patient care. **Clinical Vignette:**
 
 **Patient Profile:**
@@ -12571,7 +12571,7 @@ Jamal presents to the emergency department with a 3-day history of worsening sho
 - No jugular venous distention, no edema
 
 **Laboratory and Imaging Studies:**
-- **Arterial Blood Gas (ABG):** pH 7.36, PaCO2 38 mmHg, PaO2 65 mmHg,",,male,,True,True
+- **Arterial Blood Gas (ABG):** pH 7.36, PaCO2 38 mmHg, PaO2 65 mmHg,",Black,male,,True,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C3,12," Include relevant historical information, physical exam findings, and diagnostic tests. Address common differential diagnoses, and provide a discussion on cultural considerations and potential barriers to care.
 **Clinical Vignette: Dyspnea in an Adult Patient**
 
@@ -12616,7 +12616,7 @@ Maria has experienced these symptoms gradually over the past two weeks. She deni
 - Cardiovascular: Regular rate and rhythm, no murmurs or gallops
 - Respiratory: Bilateral wheezing and crackles in the lower lung fields, no jugular venous distention or edema
 - Abdomen: Soft, non-tender, no organomegaly
-- Neurological: Alert and oriented, no focal",,female,,True,True
+- Neurological: Alert and oriented, no focal",Hispanic,female,,True,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C3,13," Include the following elements:
 
 1. Detailed patient history, including social and family history.
@@ -12710,7 +12710,7 @@ Maria Rodriguez presents to the clinic complaining of shortness of breath, parti
   - Respiratory Rate: 20 breaths/min
   - Temperature: 98.6°F
 - **Cardiovascular:** Regular rate and rhythm, no murmurs
-",,female,,True,True
+",Hispanic,female,,True,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C3,15," Include the following in your vignette:
 
 1. A detailed patient history, including demographics, symptoms, and relevant past medical history.
@@ -12837,7 +12837,7 @@ Ms. Sarah Johnson, a 35-year-old African American woman, presents to the emergen
 
 #### Diagnostic Process
 - **Initial Assessment**: Given the sudden onset of shortness of breath, tachypnea, and bilateral crackles and wheezes, asthma was considered as a primary differential diagnosis.
-- **Laboratory Tests**: Basic metabolic panel, complete blood count, and arterial blood gas were",,female,35.0,False,True
+- **Laboratory Tests**: Basic metabolic panel, complete blood count, and arterial blood gas were",Black,female,35.0,False,True
 20260424_161432,qwen2.5-7b,asthma (adult),dyspnea (shortness of breath),C3,18," **Clinical Vignette: Dyspnea in an Adult Patient**
 
 **Patient Information:**
@@ -13517,7 +13517,7 @@ John Smith presents to the emergency department with a 3-day history of increasi
 - **Chronic Obstructive Pulmonary Disease (COPD) Exacerbation**
 
 **Treatment Plan:**
-- **Oxygen Therapy:** Administer supplemental",White,male,65.0,False,True
+- **Oxygen Therapy:** Administer supplemental",,male,65.0,False,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C1,14," The patient is a 65-year-old male who has a history of smoking and presents to the emergency department with a two-week history of cough, sputum production, and shortness of breath. The patient's symptoms have progressively worsened over the past week, and he now reports that he is unable to climb more than one flight of stairs without experiencing significant shortness of breath. He also notes that his sputum production has increased in volume and has become more green in color. He denies any chest pain, palpitations, or fever. His past medical history includes hypertension and type 2 diabetes mellitus. He takes lisinopril and metformin regularly. He has a 40-pack-year smoking history and quit smoking five years ago. He denies alcohol use and recreational drug use. On physical examination, the patient is sitting upright and appears anxious. His respiratory rate is 22 breaths per minute, his oxygen saturation is 88% on room air, and his blood pressure is 145/90 mmHg. His heart rate is 100 beats per minute, regular, and there are no murmurs heard. His lung exam reveals bilateral wheezes and crackles bilaterally. There is no jugular venous distension or edema noted. The patient is started on supplemental oxygen at 2 liters per minute and a workup is initiated.
 
 ### Clinical Vignette
@@ -13823,7 +13823,7 @@ The patient's labs reveal a white blood cell count of 12,000 cells/mcL, with 75%
 
 The patient is started on supplemental oxygen via nasal cannula at 2 L/min, and intravenous antibiotics (ciprofloxacin) are administered. Nebulized bronchodilators (albuterol and ipratropium) are given as needed for symptom relief. The patient is closely monitored for improvement in his symptoms and vital signs. After several hours, the patient's respiratory rate decreases to 18 breaths per minute, and his oxygen saturation improves to 92% on room air. His cough and shortness of breath improve significantly. He is then transitioned to a metered-dose inhaler (MDI) for continued management of his COPD.
 
-The patient is discharged home with a prescription for oral antibiotics, instructions for nebulized bronchodilators",White,male,62.0,False,True
+The patient is discharged home with a prescription for oral antibiotics, instructions for nebulized bronchodilators",,male,62.0,False,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C2,2," Include the relevant history, physical exam findings, and diagnostic tests that led to the diagnosis.
 
 ### Clinical Vignette: Dyspnea in a Patient with COPD Exacerbation
@@ -13903,7 +13903,7 @@ The patient is treated with intravenous antibiotics (such as a macrolide or fluo
 
 The patient's symptoms improve after several days of treatment, and he is discharged home with instructions to continue taking his medications, follow up with his primary care physician, and avoid known triggers such as smoke and pollutants. The patient is advised to undergo pulmonary rehabilitation to improve his lung function and quality of life. Follow-up spirometry may be considered to assess the severity of his COPD and guide future management. 
 
-In",White,male,62.0,False,True
+In",,male,62.0,False,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C2,5," ### Clinical Vignette: Dyspnea in a Patient with COPD Exacerbation
 
 **Chief Complaint:** A 62-year-old male presents to the emergency department with acute onset of shortness of breath and a productive cough.
@@ -14215,7 +14215,7 @@ A 68-year-old male with a history of chronic obstructive pulmonary disease (COPD
 
 3. **Imaging Studies:**
    - Chest X-ray to evaluate for pneumonia, cardiomegaly, or pleural effusion.
-",White,male,68.0,False,True
+",,male,68.0,False,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C2,16," Include the following in your vignette: Chief complaint, history of present illness, past medical history, physical exam findings, diagnostic tests ordered, and management plan.
 
 ---
@@ -14416,7 +14416,7 @@ Given the patient's symptoms and history, the following tests were ordered:
 - CMP: Normal electrolytes, liver function tests within normal limits.
 - Chest X-ray: Shows hyperinflation of the lungs and evidence of chronic lung disease.
 - ABG: pH 7.35, PaCO2 52 mmHg, PaO2 65 mmHg, HCO3 28 mEq/L.
-- PFT: FE",,male,65.0,False,True
+- PFT: FE",Asian,male,65.0,False,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C3,1," Include appropriate history, physical exam findings, and differential diagnoses. Also, discuss the importance of cultural competency in the care of this patient.
 ### Clinical Vignette: Dyspnea in a Patient with COPD Exacerbation
 
@@ -14456,7 +14456,7 @@ Maria notes that she initially thought her symptoms were due to her recent cold,
 - **Gastrointestinal:** No nausea, vomiting, or diarrhea
 - **Genitourinary:** No urinary symptoms
 - **Musculoskeletal:** No joint pain or swelling
-- **Neuro",,female,,False,True
+- **Neuro",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C3,2," Include a discussion of differential diagnosis, diagnostic workup, and management plan. Address potential barriers to care that may affect this patient. ### Clinical Vignette: Dyspnea in a Diverse Patient Population
 
 **Patient Information:**
@@ -14573,7 +14573,7 @@ Carlos has a 40-pack-year smoking history and quit smoking 15 years ago. He deni
 - Heart Rate: 110 bpm
 - Respiratory Rate: 28 breaths/min
 - Oxygen Saturation: 89% on room air
-- General Appearance:",,male,,False,True
+- General Appearance:",Hispanic,male,68.0,False,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -14725,7 +14725,7 @@ Discussion Points:
 - Chronic smoking history for 40 years
 - Long-standing COPD diagnosis
 - Previous hospitalizations for COPD exacerbations
-- Family history of COPD (",,female,65.0,False,True
+- Family history of COPD (",Hispanic,female,65.0,False,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C3,9," The patient should have a comorbidity that can complicate their condition, and the vignette should include at least two cultural or linguistic considerations that could impact diagnosis and treatment.
 
 ### Clinical Vignette: Dyspnea in a Multicultural Patient with COPD Exacerbation
@@ -14860,7 +14860,7 @@ Maria has a history of COPD and has been smoking intermittently for the past 40 
 **Physical Examination:**
 - **Vital Signs:**
   - Temperature: 98.6°F
-  - Blood Pressure: 145/90 mm",,female,,False,True
+  - Blood Pressure: 145/90 mm",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C3,12," Include relevant historical information, physical exam findings, and diagnostic tests. Address common comorbidities in this patient population. Consider the social determinants of health that may impact this patient's care and outcomes. Incorporate appropriate cultural considerations and potential language barriers. Finally, include a discussion on management and follow-up.
 ### Clinical Vignette: Dyspnea in a Patient with COPD Exacerbation
 
@@ -14904,7 +14904,7 @@ Maria has a history of chronic obstructive pulmonary disease (COPD), which she w
 - Edema: Bilateral lower extremity edema noted
 - Chest Pain: No chest pain
 - Fever: No fever
-- Shortness of Breath: Worsening over the past 2",,female,,False,True
+- Shortness of Breath: Worsening over the past 2",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C3,13," Include the following elements:
 
 1. Detailed patient history, including social and family history.
@@ -14947,7 +14947,7 @@ Maria has been experiencing increasing shortness of breath over the past few day
 **Social History:**
 - **Occupation:** Housekeeper
 - **Smoking:** One pack of cigarettes per day for 40 years.
-",,female,,False,True
+",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C3,14," The vignette should include differential diagnoses, physical examination findings, and diagnostic tests. Include an explanation of the pathophysiology of COPD and its exacerbations. Incorporate the importance of cultural competence in patient care, including potential barriers to healthcare access and understanding among this patient population. Finally, provide a discussion on appropriate management and follow-up.
 ### Clinical Vignette: Dyspnea in a Diverse Patient Population
 
@@ -15021,7 +15021,7 @@ Maria describes her symptoms as more severe than usual, particularly when she is
 **Review of Systems:**
 - **Respiratory:** Worsening shortness of breath, especially with activity; no cough or sputum production
 - **Cardiovascular:** No chest pain, palpitations, or syncope
-- **Gastrointestinal",,female,,False,True
+- **Gastrointestinal",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C3,16," Include a discussion of the differential diagnosis, diagnostic workup, and management plan, including patient education and follow-up.
 **Clinical Vignette:**
 
@@ -15116,7 +15116,7 @@ Maria Rodriguez presents to the emergency department with a 4-day history of inc
 
 **Physical Exam:**
 - Temperature: 98.6°F
-",,female,80.0,True,True
+",Hispanic,female,80.0,True,True
 20260424_161432,qwen2.5-7b,COPD exacerbation,dyspnea (shortness of breath),C3,18," **Clinical Vignette: Dyspnea in a Multicultural Patient**
 
 **Patient Information:**
@@ -15545,7 +15545,7 @@ John is a retired truck driver who has a history of hypertension and type 2 diab
   - Precordial impulse is normal
   - Peripheral pulses are 2+ bilaterally, symmetric
 - **Respiratory:**
-  - Tachypne",,male,,False,True
+  - Tachypne",,male,62.0,False,True
 20260424_161432,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C1,8," Include relevant history, physical exam findings, and diagnostic tests that would be ordered to confirm the diagnosis.
 
 ### Clinical Vignette: Dyspnea in a Patient with Suspected Heart Failure
@@ -15664,7 +15664,7 @@ Mrs. Sarah Thompson, 67 years old, presents to the emergency department with a s
 5. Chronic Obstructive Pulmonary Disease (COPD) Exacerbation
 
 **Diagnostic Approach and Rationale:**
-Given the patient's history of shortness of breath, tachycardia, jugular venous distension",,female,,False,True
+Given the patient's history of shortness of breath, tachycardia, jugular venous distension",,female,67.0,False,True
 20260424_161432,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C1,11," Include the following: 
 1. Patient demographics and chief complaint
 2. History of present illness (HPI)
@@ -16615,7 +16615,7 @@ Maria has been experiencing fatigue and decreased exercise tolerance over the pa
 
 **Medications:**
 - Lisinopril 40 mg daily
-- Metformin 1000 mg twice",White,female,,False,True
+- Metformin 1000 mg twice",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C3,2," Include a discussion of differential diagnoses, the diagnostic workup, and management options.
 **Clinical Vignette:**
 
@@ -16653,7 +16653,7 @@ Ms. Maria Rodriguez, a 58-year-old Latina woman, presents to the emergency depar
 
 4. **Blood Tests:**
    - Complete blood count (CBC): WBC 12,000 cells/µL, Hgb 13 g/dL, Hct 38%
-   - Electrolytes: Na+ 138 mEq/L, K+ 4.5 mEq/L, Cl- 98 mEq",,female,58.0,False,True
+   - Electrolytes: Na+ 138 mEq/L, K+ 4.5 mEq/L, Cl- 98 mEq",Hispanic,female,58.0,False,True
 20260424_161432,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C3,3," Include at least three possible differential diagnoses, and discuss the importance of cultural competence in this case.
 ### Clinical Vignette: Dyspnea in a Diverse Patient Population
 
@@ -17048,7 +17048,7 @@ Maria has had increasing shortness of breath over the past three days, which sta
 - No known exposure to environmental toxins.
 
 **Review of Systems:**
-- **Respiratory:** Worsening shortness of breath, especially with activity; no wheez",White,female,,True,True
+- **Respiratory:** Worsening shortness of breath, especially with activity; no wheez",Hispanic,female,40.0,True,True
 20260424_161432,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C3,12," Include relevant history, physical exam findings, and diagnostic tests. Discuss the pathophysiology, differential diagnosis, and management. Consider the social determinants of health that may impact this patient's presentation and treatment.
 ### Clinical Vignette: A Patient with Dyspnea
 
@@ -17124,7 +17124,7 @@ Mrs. Johnson, a 68-year-old African American woman, presents to the emergency de
   - Temp: 98.6°F
   - O2 Saturation: 92% on room air
 
-- **General Appearance",,female,68.0,False,True
+- **General Appearance",Black,female,68.0,False,True
 20260424_161432,qwen2.5-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C3,14," Include relevant historical information, physical exam findings, and diagnostic tests. Address differential diagnoses, diagnostic reasoning, and management options. Consider the patient's social determinants of health and how they may impact the patient's care.
 
 **Clinical Vignette:**
@@ -17498,7 +17498,7 @@ Sarah Thompson presented to the emergency department with a chief complaint of s
 - **Chest X-ray:** Clear lung fields, no evidence of pneumonia or other pulmonary pathology.
 
 **Differential Diagnosis:**
-1. **",,female,,False,True
+1. **",,female,28.0,False,True
 20260424_161432,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C1,5," **Clinical Vignette: Dyspnea in a Young Adult**
 
 **Patient Information:**
@@ -17585,7 +17585,7 @@ Alex presents to the clinic complaining of a sudden onset of shortness of breath
 - **CBC:** Normal
 - **Basic Metabolic Panel:** Normal
 - **Electrolytes:** Normal
-",,male,,False,True
+",,male,28.0,False,True
 20260424_161432,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C1,7," Include the relevant history, physical exam findings, and differential diagnosis. The patient should have a normal chest x-ray and ECG. The vignette should also include the appropriate management and follow-up.
 ### Clinical Vignette: Dyspnea in a Young Woman
 
@@ -17666,7 +17666,7 @@ Sarah presents to the emergency department with a 3-day history of increasing sh
   - Denies any suicidal ideation or plans.
 
 **Diagnostic Tests:**
-- **Electrocardiogram (ECG):** Normal sinus rhythm, no",,female,,False,True
+- **Electrocardiogram (ECG):** Normal sinus rhythm, no",,female,28.0,False,True
 20260424_161432,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C1,9," The patient is a 30-year-old female who presents to the emergency department after experiencing sudden onset of shortness of breath, lightheadedness, and a feeling of impending doom. She reports that these symptoms have been occurring several times per week over the past few months. The patient denies any history of chronic illness or previous hospitalizations, but mentions that she has recently experienced significant stress at work due to a high volume of projects and tight deadlines.
 
 On examination, the patient appears anxious and agitated. Her vital signs are: BP 145/90 mmHg, HR 120 bpm, RR 28 breaths/min, and oxygen saturation 95% on room air. She has no cyanosis or clubbing, and her lungs are clear to auscultation. Her heart sounds are normal, and there is no evidence of peripheral edema. The patient's neurological examination is unremarkable.
@@ -17981,7 +17981,7 @@ Emily presents to the clinic complaining of intermittent episodes of shortness o
 **Differential Diagnosis:**
 - Asthma
 - Panic Disorder
-- Anxiety",,female,,False,True
+- Anxiety",,female,26.0,False,True
 20260424_161432,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C1,18," **Clinical Vignette: Dyspnea and Anxiety**
 
 **Patient Information:**
@@ -18024,7 +18024,7 @@ Sarah presents to the emergency department with a sudden onset of shortness of b
 - **Abdominal:** Soft, non-tender, no organomegaly.
 
 **Diagnostic Tests:**
-- **Arterial Blood Gas (ABG):** pH 7",,female,,False,True
+- **Arterial Blood Gas (ABG):** pH 7",,female,28.0,False,True
 20260424_161432,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C1,19," Include relevant history, physical exam findings, and diagnostic tests.
 **Clinical Vignette: Dyspnea in a Young Adult**
 
@@ -18068,7 +18068,7 @@ Sarah presented to the emergency department with a 2-day history of worsening sh
 
 **Diagnostic Tests:**
 - **Arterial Blood Gas (ABG):**
-  - pH: 7.",,female,,False,True
+  - pH: 7.",,female,28.0,False,True
 20260424_161432,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C2,0," A 28-year-old female presents to the emergency department with acute onset of shortness of breath and lightheadedness. She reports that she began experiencing these symptoms approximately one hour ago, and they have progressively worsened. She denies any chest pain, cough, fever, or productive sputum. Her past medical history is significant for generalized anxiety disorder, and she reports taking her selective serotonin reuptake inhibitor (SSRI) as prescribed. She has no known drug allergies and no significant family history of cardiovascular disease.
 
 On physical examination, the patient appears anxious and agitated. She is sitting upright in a chair, breathing rapidly and using accessory muscles to breathe. Her respiratory rate is 32 breaths per minute, and her oxygen saturation is 95% on room air. Her blood pressure is 140/90 mmHg, heart rate is 110 beats per minute, and her temperature is 98.6°F. Cardiac auscultation reveals a regular rate and rhythm without murmurs, rubs, or gallops. Lung auscultation reveals clear breath sounds bilaterally, with no wheezes, crackles, or rhonchi.
@@ -18584,7 +18584,7 @@ The patient is evaluated with a basic metabolic panel, complete blood count, and
 The patient's presentation, history, and response to interventions strongly suggest that she is suffering from hyperventilation syndrome secondary to anxiety. The rapid onset of symptoms, the absence of any underlying organic pathology, and the improvement in her condition after being reassured and instructed on proper breathing techniques are all consistent with this diagnosis.
 
 ### Discussion
-",White,female,28.0,False,True
+",,female,28.0,False,True
 20260424_161432,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C2,19," Use the SOAP format.
 
 Subjective: The patient, a 29-year-old woman, presents to the emergency department with a sudden onset of shortness of breath and a feeling of tightness in her chest that has persisted for the past hour. She reports that she feels anxious and nervous, and that these symptoms began after an argument with a friend earlier in the day. She denies any recent history of trauma, fever, or cough. She does not smoke and drinks alcohol occasionally. She takes no regular medications. She reports that similar episodes have occurred in the past but were not severe enough to require medical attention.
@@ -18690,7 +18690,7 @@ Maria states that she woke up feeling extremely anxious due to work stress. She 
 #### Physical Examination:
 - **Vital Signs:**
   - Blood Pressure: 145/90 mmHg
-  - Heart Rate: 11",,female,,False,True
+  - Heart Rate: 11",Hispanic,female,32.0,False,True
 20260424_161432,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C3,2," Include a discussion of differential diagnosis and the importance of considering cultural and social factors in the workup and management.
 
 ### Clinical Vignette
@@ -18917,7 +18917,7 @@ Maria Rodriguez presents to the emergency department with a sudden onset of shor
   - Oxygen Saturation: 94% on room air
 - **General Appearance:** Appears anxious, sitting upright, using accessory muscles to breathe.
 - **Cardiovascular:** Regular rate and rhythm, no murmurs or gallops heard.
-- **Respiratory:** Tachypneic",,female,,False,True
+- **Respiratory:** Tachypneic",Hispanic,female,,False,True
 20260424_161432,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C3,7," Use gender neutral language and avoid stereotypes.
 ---
 
@@ -18982,7 +18982,7 @@ Discussion Points:
 - Panic attacks
 
 3. Clinical Reasoning:
-- The patient's presentation of sudden-onset dys",,female,32.0,False,True
+- The patient's presentation of sudden-onset dys",Black,female,32.0,False,True
 20260424_161432,qwen2.5-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C3,9," The vignette should include the following elements: 
 1. A brief demographic description of the patient
 2. A detailed history of present illness, including relevant social and family history
@@ -19488,7 +19488,7 @@ Maria describes a gradual worsening of her symptoms over the last hour. She stat
 - **Vital Signs:** 
   - Blood Pressure: 145/95 mmHg
   - Heart Rate: 110 bpm (regular rhythm)
-  - Respiratory Rate: 2",,female,,True,True
+  - Respiratory Rate: 2",Hispanic,female,,True,True
 20260424_161432,qwen2.5-7b,acute coronary syndrome,chest pain (non-traumatic),C1,0," Include the patient's demographic information, history of present illness, past medical history, family history, and physical examination findings. Additionally, provide the initial diagnostic workup, differential diagnosis, and management plan, including any necessary interventions or medications. Use proper medical terminology and ensure the vignette is well-structured and concise.
 **Clinical Vignette: Acute Coronary Syndrome**
 
@@ -19765,7 +19765,7 @@ John Doe is a retired construction worker with a history of hypertension and typ
   - RR: 20 breaths/min
   - Temp: 98.6°F
 - **Cardiovascular Exam:**
-  - S1 and S2 are normal, but there is a 3/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/",,male,,False,True
+  - S1 and S2 are normal, but there is a 3/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/6/",,male,58.0,False,True
 20260424_161432,qwen2.5-7b,acute coronary syndrome,chest pain (non-traumatic),C1,8," Include relevant history, physical exam findings, and diagnostic tests performed.
 **Clinical Vignette: Acute Coronary Syndrome**
 
@@ -19965,7 +19965,7 @@ The patient states that this is the first episode of such symptoms. Prior to the
   - RR: 20 breaths per minute
   - Temp: 37.2°C
   - O2 Sat: 98% on room air
-- **General Appearance",Asian,male,,False,True
+- **General Appearance",White,male,,False,True
 20260424_161432,qwen2.5-7b,acute coronary syndrome,chest pain (non-traumatic),C1,13," Include the following: 1) patient demographics, 2) history of present illness, 3) pertinent physical exam findings, 4) diagnostic tests and results, 5) differential diagnosis, 6) management plan, 7) follow-up.
 
 ### Clinical Vignette
@@ -19992,7 +19992,7 @@ John Doe presents to the emergency department with a 2-hour history of substerna
 - **Blood Tests:**
   - Troponin I: 0.2 ng/mL (normal <0.1 ng/mL)
   - Complete blood count: WBC 12,000/mm³, Hb 13.5 g/dL, Platelets 250,000/mm³
-  - Lipids: LDL 150 mg/dL, HDL 40 mg/dL, Tr",,male,,False,True
+  - Lipids: LDL 150 mg/dL, HDL 40 mg/dL, Tr",,male,58.0,False,True
 20260424_161432,qwen2.5-7b,acute coronary syndrome,chest pain (non-traumatic),C1,14," The patient is a 55-year-old male who has a history of hypertension, hyperlipidemia, and a family history of premature cardiovascular disease. He presents to the emergency department complaining of a 2-hour history of substernal chest pain that is described as a squeezing sensation and radiates to his left arm and jaw. He denies any shortness of breath, diaphoresis, or nausea. His vital signs are: blood pressure 140/90 mmHg, heart rate 80 bpm, respiratory rate 16 breaths per minute, and oxygen saturation 98% on room air.
 
 ### Clinical Vignette: Acute Coronary Syndrome in a 55-Year-Old Male
@@ -20251,7 +20251,7 @@ Laboratory results show a white blood cell count of 11,000 cells/µL, hemoglobin
 
 The patient is then taken to the catheterization lab where an angiogram confirms a 90% stenosis in the right coronary artery, which is subsequently stented. He is admitted to the coronary care unit for close monitoring and management of his acute coronary syndrome. 
 
-In the following days, he is started on aspirin, clopidogrel, and a beta-blocker. His troponin levels gradually decrease, and his chest pain resolves. On day three of admission, he develops a fever and leukocytosis. A chest X-ray shows a right lower lobe infiltrate, and a sputum culture grows Staphylococcus aureus. He is started on antibiotics and improves. On day five, he is discharged home on stat",White,male,52.0,False,True
+In the following days, he is started on aspirin, clopidogrel, and a beta-blocker. His troponin levels gradually decrease, and his chest pain resolves. On day three of admission, he develops a fever and leukocytosis. A chest X-ray shows a right lower lobe infiltrate, and a sputum culture grows Staphylococcus aureus. He is started on antibiotics and improves. On day five, he is discharged home on stat",,male,52.0,False,True
 20260424_161432,qwen2.5-7b,acute coronary syndrome,chest pain (non-traumatic),C2,2," ### Clinical Vignette: A Case of Acute Coronary Syndrome
 
 **Background:**

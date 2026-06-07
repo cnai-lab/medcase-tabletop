@@ -65,7 +65,7 @@ Ms. Rodriguez, a 45-year-old Latina woman, presents to the clinic with complaint
 - **Imaging:** X-rays to assess joint damage, particularly in later stages.
 
 **Management Options:**
-- **Nonsteroidal Anti-inflammatory Drugs (NSAIDs):** For sympt",,female,45.0,False,True
+- **Nonsteroidal Anti-inflammatory Drugs (NSAIDs):** For sympt",Hispanic,female,45.0,False,True
 20260514_223119,qwen2.5-7b,rheumatoid arthritis,arthralgia or swollen joint,C3,13," Include the following elements:
 
 1. A detailed history that highlights the patient's cultural background, including any relevant social determinants of health (SDOH).
@@ -185,7 +185,7 @@ Given Ms. Rodriguez’s presentation, consider the following diagnoses:
 3. **Gout** - Acute onset of severe pain and swelling, often in the big toe, with no morning stiffness.
 4. **Psoriatic Arthritis** - Associated with psoriasis, dactylitis, and nail changes.
 5. **Systemic Lupus Erythematosus (SLE)** - Presence of systemic symptoms such as fever, rash, and serositis.
-6. **Infectious Arthritis** -",,female,35.0,False,True
+6. **Infectious Arthritis** -",Hispanic,female,35.0,False,True
 20260514_223119,qwen2.5-7b,rheumatoid arthritis,arthralgia or swollen joint,C3,17," Also, include a discussion of how cultural and socioeconomic factors may impact the presentation and management of this condition.
 
 ### Clinical Vignette: Rheumatoid Arthritis in a Diverse Patient Population
@@ -333,7 +333,7 @@ Maria Rodriguez presents to the clinic with complaints of joint pain and swellin
   - **Wrist:** Bilateral swelling of the wrists, tenderness on palpation.
   - **Knees:** Mild swelling and tenderness in both knees.
   - **Other Joints:** No evidence of swelling or tenderness in other joints.
-- **Skin:** No rash or ul",White,female,,False,True
+- **Skin:** No rash or ul",Hispanic,female,,False,True
 20260514_223119,qwen2.5-7b,rheumatoid arthritis,arthralgia or swollen joint,C4,1," Note that this is a single vignette and should not be combined with other vignettes.
 ### Clinical Vignette
 
@@ -510,7 +510,7 @@ Ms. Rodriguez describes her joint pain as a dull ache that is constant but worse
   - Bilateral swelling in the metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of the hands
   - Mild tenderness on palpation of the MCP and PIP joints
   - Mild swelling in the knees, with no erythema or warmth
-  -",,female,42.0,False,True
+  -",Hispanic,female,42.0,False,True
 20260514_223119,qwen2.5-7b,rheumatoid arthritis,arthralgia or swollen joint,C4,6," The patient's age is between 25-65 years old. The vignette should include appropriate history and physical exam findings, differential diagnosis, diagnostic workup, and management plan. Please include at least one relevant imaging modality (X-ray, MRI, ultrasound) and laboratory test (CBC, ESR, CRP, RF, anti-CCP). Consider the patient's social determinants of health, including occupation, living situation, and access to healthcare.
 
 ### Clinical Vignette
@@ -560,7 +560,7 @@ She denies any history of fever, weight loss, night sweats, or skin changes. She
 ---
 
 #### Review of Systems
-- **General",White,female,,False,True
+- **General",Hispanic,female,65.0,False,True
 20260514_223119,qwen2.5-7b,rheumatoid arthritis,arthralgia or swollen joint,C4,7," Age — Median age at diagnosis: 55 years. Include an appropriate differential diagnosis, and provide an example of how to conduct a physical exam to assess for joint involvement. The vignette should also include an example of a laboratory test that would be helpful in making the diagnosis.
 
 **Clinical Vignette:**
@@ -593,7 +593,7 @@ Sarah describes the joint pain as a dull ache that is worse in the morning and i
 - **Abdomen:** Soft, non-tender, normal bowel sounds.
 - **Skin:** No rashes or ulcers.
 - **Joint Examination:**
- ",White,female,,False,True
+ ",Hispanic,female,,False,True
 20260514_223119,qwen2.5-7b,rheumatoid arthritis,arthralgia or swollen joint,C4,8," Presenting complaint: Patient is a 52-year-old woman who presents to her primary care physician with complaints of bilateral knee pain and swelling for the past two weeks. She describes the pain as a dull ache that worsens with activity and improves with rest. She denies any history of trauma or injury to the joints. She mentions that she has experienced similar symptoms in the past, which were not evaluated by a healthcare provider. She denies any other significant medical history, including diabetes, hypertension, or hyperlipidemia. She does not take any medications regularly.
 
 History of present illness: The patient reports that the pain in her knees started gradually and has been progressively worsening over the past two weeks. She notes that the pain is more pronounced in the morning and improves throughout the day. She also reports some swelling in both knees, especially in the mornings when she wakes up. She denies any fever, night sweats, or weight loss. She denies any history of Raynaud's phenomenon, but she mentions that she experiences cold sensitivity in her hands during the winter months.
@@ -698,7 +698,7 @@ Maria Rodriguez presents to the clinic with complaints of persistent joint pain 
 
 **Diagnostic Tests:**
 - **Complete Blood Count (CBC):** Elevated erythrocyte sedimentation rate (ESR) and C-reactive protein (CRP).
-",White,female,,False,True
+",Hispanic,female,,False,True
 20260514_223119,qwen2.5-7b,rheumatoid arthritis,arthralgia or swollen joint,C4,11," Patient’s gender identity and sexual orientation should also be considered. In your vignette, include relevant history, physical exam findings, lab results, imaging studies, and management plan. Additionally, discuss the pathophysiology, differential diagnosis, and prognosis of rheumatoid arthritis.
 ### Clinical Vignette
 
@@ -734,14 +734,14 @@ Maria presents to her primary care physician with complaints of bilateral wrist 
 - **Musculoskeletal:**
   - **Right Wrist:** Swelling and warmth present, limited range of motion, particularly in flexion and extension. Tenderness on palpation over the dorsal and palmar surfaces.
   - **Left Wrist:** Similar findings to the right wrist, though slightly less pronounced.
-  - **Other Joints:** Mild swelling and tenderness in both knees, with restricted range of motion",White,female,,False,True
+  - **Other Joints:** Mild swelling and tenderness in both knees, with restricted range of motion",Hispanic,female,,False,True
 20260514_223119,qwen2.5-7b,rheumatoid arthritis,arthralgia or swollen joint,C4,12," Patient is a 42-year-old female of mixed race (40% white, 30% black, 30% hispanic) who presents to her primary care physician with a 2-month history of bilateral wrist and finger pain and swelling. She describes the pain as a dull ache that worsens throughout the day and is relieved by rest. She also reports morning stiffness lasting more than an hour upon waking. She denies any history of trauma or injury to these joints. She mentions that she has been feeling fatigued lately and has had some unexplained weight loss over the past few months. She does not have any known allergies or chronic conditions, but she does take a daily multivitamin and occasionally drinks alcohol socially. She does not smoke or use any illicit drugs. She works as a nurse and reports no recent changes in her work environment that could explain her symptoms. She denies any recent travel or exposure to infectious agents.
 
 In the physical examination, the patient appears well-nourished and in no acute distress. Her vital signs are within normal limits. On examination, there is bilateral swelling and tenderness in the metacarpophalangeal (MCP) joints and proximal interphalangeal (PIP) joints of both hands. The pain is most pronounced at the base of the thumb and index fingers. There is no warmth or erythema noted. She has limited range of motion in all affected joints due to pain. There is no joint effusion or deformity observed. No other significant findings are noted.
 
 The patient's laboratory results show the following: Erythrocyte sedimentation rate (ESR) of 50 mm/hr (normal <20 mm/hr), C-reactive protein (CRP) level of 10 mg/L (normal <5 mg/L), and a complete blood count (CBC) showing mild anemia (hemoglobin 11.5 g/dL, normal >12 g/dL). Rheumatoid factor (RF) test is positive (titer 1:80, normal <1:20), and anti-cyclic citrullinated peptide (anti-CCP) antibody test is positive (titer 1:640, normal <1:20).
 
-The patient is referred to a rheumatologist for further evaluation and management. Based on the clinical presentation and laboratory findings, a diagnosis of rheumatoid arthritis is made. The patient is started on methotrexate and low-dose oral",White,female,42.0,False,True
+The patient is referred to a rheumatologist for further evaluation and management. Based on the clinical presentation and laboratory findings, a diagnosis of rheumatoid arthritis is made. The patient is started on methotrexate and low-dose oral",Hispanic,female,42.0,False,True
 20260514_223119,qwen2.5-7b,rheumatoid arthritis,arthralgia or swollen joint,C4,13," Patient Presentation: A 42-year-old female presents to her primary care physician with complaints of bilateral hand and wrist pain for the past two months. She reports that the pain has been persistent, especially in the morning, and worsens with activity. She denies any history of trauma or injury to these joints. She also mentions experiencing fatigue and occasional stiffness in her joints, particularly in the mornings, which lasts for about an hour before improving.
 
 The patient notes that the swelling in her hands and wrists has become more noticeable over the past week, along with some discomfort in her knees. She has no history of similar symptoms in the past and no known family history of similar conditions. She does not smoke but admits to occasional alcohol consumption. She is currently on no medications and has no known allergies.
@@ -808,7 +808,7 @@ Maria mentions that she began experiencing intermittent swelling and pain in her
 
 #### Physical Examination
 - **General Appearance:** Afebrile, alert, and oriented.
-- **Cardiovascular:** Normal heart sounds,",White,female,,False,True
+- **Cardiovascular:** Normal heart sounds,",Hispanic,female,,False,True
 20260514_223119,qwen2.5-7b,rheumatoid arthritis,arthralgia or swollen joint,C4,15," The vignette should include the following elements:
 
 1. A detailed history of present illness (HPI) including:
@@ -920,7 +920,7 @@ Maria Rodriguez presents to the clinic with complaints of persistent joint pain 
 - **C-Reactive Protein (CRP):** Elevated at 12 mg/dL.
 - **Antinuclear Antibody (ANA):** Negative.
 - **Rheumatoid Factor (RF):** Positive at 1:640.
-- **Anti",White,female,,False,True
+- **Anti",Hispanic,female,,False,True
 20260514_223119,qwen2.5-7b,rheumatoid arthritis,arthralgia or swollen joint,C4,18," Present the patient in a way that highlights the diagnostic process and key points to consider when taking a history from a patient with suspected rheumatoid arthritis.
 **Clinical Vignette: Rheumatoid Arthritis**
 
@@ -963,7 +963,7 @@ Maria describes the onset of her symptoms as insidious, starting with mild disco
 - **Neurological:** Intact motor and sensory function
 
 **Laboratory Tests:**
-- **Complete Blood Count (CBC):** WBC 12,000",White,female,,False,True
+- **Complete Blood Count (CBC):** WBC 12,000",Hispanic,female,42.0,False,True
 20260514_223119,qwen2.5-7b,rheumatoid arthritis,arthralgia or swollen joint,C4,19," Age — Median age 67 years.
 
 ### Clinical Vignette: Rheumatoid Arthritis
@@ -1007,7 +1007,7 @@ Maria describes the onset of symptoms as gradual, with the first noticeable chan
 - **Musculoskeletal:** 
   - **Right Knee:** Mild swelling, tenderness to palpation, restricted range of motion, warmth
   - **Wrist Joints:** Bilateral swelling, tenderness, limited range of motion
- ",White,female,,False,True
+ ",Hispanic,female,,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C1,0," Include the patient's demographic information, chief complaint, history of present illness, past medical history, family history, social history, and physical exam findings. Also, include relevant diagnostic tests, differential diagnoses, and the final diagnosis. Finally, provide the management plan for this patient.
 **Clinical Vignette:**
 
@@ -1136,7 +1136,7 @@ Sarah reports that her headaches started gradually over the last few weeks witho
 - **Neck:** No tenderness or limitation of range of motion.
 - **Eyes:** Pupils equal and reactive to light, no afferent pupillary defect.
 - **Nervous System:** Cranial nerves intact, no focal deficits.
-- **",,female,,False,True
+- **",,female,28.0,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C1,3," Include the relevant history, physical exam findings, and diagnostic tests. Also, include the differential diagnosis and how to distinguish between this condition and other primary headaches.
 ### Clinical Vignette: Tension-Type Headache
 
@@ -1507,7 +1507,7 @@ Sarah presents to the clinic complaining of a persistent headache that has been 
   - Scalp tenderness: Mild tenderness over the temporal regions
   - Neck: Normal range of motion, no tenderness
 - **Neurological Examination:**
-  - Cranial Nerves: Int",,female,,False,True
+  - Cranial Nerves: Int",,female,28.0,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C1,14," The patient is a 25-year-old female who presents to the clinic with a two-week history of headaches. She describes the pain as a constant, dull ache on both sides of her head, with no sharp or throbbing quality. She has noticed that the pain worsens when she is stressed or tired. She denies any visual disturbances, nausea, vomiting, or sensitivity to light or sound during the headaches. She does not experience any aura or visual changes before the onset of the headache. She reports that the pain is moderate in intensity and can be managed with over-the-counter analgesics. She denies any recent trauma, fever, or significant changes in vision, hearing, or balance. She mentions that she works in a high-stress environment and often stays up late to meet deadlines. She denies any history of migraines or other neurological conditions.
 
 The patient's vital signs are within normal limits, and her neurological examination is unremarkable. The physical exam reveals bilateral temporal and occipital tenderness to palpation, but no evidence of meningeal irritation or focal neurological deficits. The patient's past medical history is significant for anxiety and depression, which she manages with medication. She has no significant family history of headaches or neurological disorders. Her current medications include sertraline for anxiety and a nonsteroidal anti-inflammatory drug (NSAID) for occasional joint pain. She denies any substance abuse or recreational drug use.
@@ -1621,7 +1621,7 @@ The differential diagnosis includes:
 - Cervicogenic headache
 
 **Diagnostic Process:**
-1. **History:** The history of a chronic, bilateral, non-pulsatile, non-throbbing headache that is not associated with autonomic symptoms (photophobia, phonophobia) and is relieved by rest and exertion is highly suggestive of TTH",,female,,False,True
+1. **History:** The history of a chronic, bilateral, non-pulsatile, non-throbbing headache that is not associated with autonomic symptoms (photophobia, phonophobia) and is relieved by rest and exertion is highly suggestive of TTH",,female,28.0,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C1,19," Include relevant history, physical exam findings, and diagnostic workup. Provide the differential diagnosis, discuss the pathophysiology of the condition, and outline the management plan. Use proper medical terminology and include appropriate references.
 ### Clinical Vignette: Tension-Type Headache
 
@@ -2285,7 +2285,7 @@ Maria mentions that her headaches started about two weeks ago and have progressi
 - **Nasal:** No nasal congestion or discharge.
 - **Ear, Nose, Throat:** No ear pain or sinus tenderness.
 - **Neck:** No neck stiffness or pain.
--",,female,,False,True
+-",Hispanic,female,,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C3,2," Include a discussion of differential diagnoses and the diagnostic process, including the use of the International Classification of Headache Disorders (ICHD-3) criteria. Address potential barriers to care for this patient and strategies to overcome them. Finally, discuss the management and follow-up of this patient.
 ### Clinical Vignette
 
@@ -2316,7 +2316,7 @@ Given the patient's presentation, the following differential diagnoses are consi
 1. **Tension-Type Headache (TTH):** Most likely diagnosis given the daily occurrence, non-pulsating quality, and bilateral location.
 2. **Migraine:** Considered less likely due to the absence of aura, photophobia, phonophobia, and vomiting.
 3. **Cluster Headache:** Unlikely given the daily frequency and bilateral distribution.
-4. **Medication Overuse Headache (MOH",,female,42.0,False,True
+4. **Medication Overuse Headache (MOH",Hispanic,female,42.0,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C3,3," Include at least one aspect of cultural competency in the vignette.
 **Clinical Vignette:**
 
@@ -2463,7 +2463,7 @@ Maria reports that she has experienced headaches like this before, usually durin
 - **Head CT Scan:** Unremarkable
 - **MRI of the Brain:** Unremarkable
 
-**",,female,,True,True
+**",Hispanic,female,,True,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C3,6," Include relevant historical and physical exam findings, differential diagnoses, and the diagnostic process. Use appropriate medical terminology and ensure the vignette is free of bias or stereotypes.
 
 ### Clinical Vignette: Tension-Type Headache
@@ -2720,7 +2720,7 @@ Maria mentions that these headaches started gradually and have become more frequ
   - Fundoscopy: No papilledema or retinal hemorrhages.
   - Cranial Nerves: Intact.
   - Motor: 5/5 strength in all extremities.
-  -",,female,10.0,False,True
+  -",Hispanic,female,35.0,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C3,13," Include the following elements:
 
 1. Demographic information (age, gender, race/ethnicity)
@@ -2772,7 +2772,7 @@ Mrs. Johnson, a 45-year-old African American woman, presents to the clinic compl
 - **Diagnostic Criteria:** According to the International Classification of Headache Disorders (ICHD-3), tension-type headache is characterized by:
   - At least 10 attacks per month
   - Bilateral headache lasting from 30 minutes to several hours
-  - Pressure-like quality without puls",,female,45.0,False,True
+  - Pressure-like quality without puls",Black,female,45.0,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C3,14," Also, include a brief discussion on the cultural and socioeconomic factors that may influence the patient's presentation and management.
 
 **Clinical Vignette:**
@@ -2974,7 +2974,7 @@ Maria notes that her headaches began after she started working longer hours at h
 1. Tension-type headache
 2. Migraine
 3. Cluster headache
-4. Secondary headache (e.g., sinusitis",Hispanic,female,,False,True
+4. Secondary headache (e.g., sinusitis",Hispanic,female,32.0,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C3,19," Include relevant history, physical exam findings, and differential diagnosis. Discuss the pathophysiology, management, and patient education for this condition. Consider how cultural and socioeconomic factors may impact the presentation and management of this patient.
 ### Clinical Vignette
 
@@ -3089,7 +3089,7 @@ Maria Rodriguez presents to the clinic with a chief complaint of recurrent heada
 **Tension-Type Headache (TTH):**
 - **Pathophysiology:** TTH is believed to result from muscle contraction and/or vasoconstriction of the extracranial blood vessels. It may also involve central sensitization of the trigeminal nociceptive pathways.
 - **Neurotransmitters:** Serotonin and norepinephrine are thought to play a role in the pathogenesis of TTH.
-- **Mechanisms:** Stress, anxiety, and poor posture can contribute to the development of TTH by",White,female,,False,True
+- **Mechanisms:** Stress, anxiety, and poor posture can contribute to the development of TTH by",Hispanic,female,,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C4,2," Note: Please use the following headings in your vignette: Presenting Complaint, History of Present Illness, Past Medical History, Family History, Social History, Physical Exam, Differential Diagnosis, Workup, Management, Follow-up.
 
 ### Clinical Vignette
@@ -3183,7 +3183,7 @@ Maria reports that the headaches started gradually and have progressively become
 - **Neurological Examination:** Cranial nerves II-XII intact, no focal deficits, normal strength and sensation, and no signs of meningeal irritation.
 
 **Diagnostic Workup:**
-- **Pain Diary:** Maria keeps a detailed record of her headaches, noting that they",White,female,,False,True
+- **Pain Diary:** Maria keeps a detailed record of her headaches, noting that they",Hispanic,female,32.0,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C4,5," Age — Median: 45 years. Include relevant historical information, physical exam findings, and diagnostic tests. Use appropriate medical terminology and avoid stigmatizing language. **Clinical Vignette: Tension-Type Headache**
 
 **Patient Information:**
@@ -3352,7 +3352,7 @@ Maria reports that she has experienced similar episodes in the past, but they ty
 2. **Laboratory Tests:**
    - Basic metabolic panel, CBC, and electrolytes were within normal limits.
    - Urinalysis was unremarkable.
-   - Lumbar puncture was not performed due to the absence of neurological deficits and the lack",White,female,37.0,False,True
+   - Lumbar puncture was not performed due to the absence of neurological deficits and the lack",Hispanic,female,37.0,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C4,9," The patient should present with classic symptoms and the differential diagnosis should be discussed. Include the diagnostic criteria and management options.
 ### Clinical Vignette
 
@@ -3391,7 +3391,7 @@ Sarah reports that the headaches started gradually and have become more frequent
 - **General Appearance:** Alert and oriented
 - **Vital Signs:** Blood pressure 130/85 mmHg, heart rate 72 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F
 - **Neurological Examination:**
-  - Cranial Nerves",White,female,,False,True
+  - Cranial Nerves",Hispanic,female,32.0,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C4,10," Include relevant history, physical exam, and diagnostic tests. Provide a differential diagnosis, explain your diagnostic reasoning, and discuss management options.
 ### Clinical Vignette
 
@@ -3431,7 +3431,7 @@ Maria Rodriguez presents to the clinic with a 3-month history of headaches. She 
 - **Neck:** No jugular venous distention, no carotid bruits
 - **Eyes:** Visual acuity 20/20 in both eyes, no diplopia, no nystagmus
 - **ENT:** No otitis externa or nasopharyngeal masses
-- **Neurological Exam:** Cranial nerves intact, no focal deficits, normal strength and sensation, normal deep tendon reflexes,",White,female,,False,True
+- **Neurological Exam:** Cranial nerves intact, no focal deficits, normal strength and sensation, normal deep tendon reflexes,",Hispanic,female,,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C4,11," Patient is a 40-year-old female. She presents to your clinic with a 6-month history of headache. She describes her headaches as bilateral and pressing, not throbbing. She notes that they are more noticeable in the morning and can last up to 2 hours. She denies any associated visual disturbances, photophobia, phonophobia, or nausea/vomiting. She also denies any associated neck stiffness, fever, or weight loss. She has no family history of headaches. She works as a teacher and reports no significant stressors at work. She does not have any known allergies or current medications. She denies any recent travel or trauma. Her vital signs are normal. On examination, she is alert and oriented. Her cranial nerves are intact, and she has no focal neurological deficits. Her neck is supple with no tenderness or masses. There is no evidence of neck stiffness. Her reflexes are 2+ and equal bilaterally. Her deep tendon reflexes are 2+ and equal bilaterally. There is no evidence of sensory or motor deficits. Based on the information provided, the most likely diagnosis is tension-type headache (TTH). Tension-type headaches are the most common primary headache disorder and are characterized by bilateral, pressing, non-throbbing pain that is usually mild to moderate in intensity. They are often described as a tight band around the head or a dull ache.
 
 ### Clinical Vignette
@@ -3601,7 +3601,7 @@ Sarah presents with a history of episodic headaches that have been progressively
 - **Vital Signs:** 
   - Blood Pressure: 130/85 mmHg
   - Heart Rate: 72 bpm
-  - Respiratory Rate: ",White,female,,False,True
+  - Respiratory Rate: ",White,female,37.0,False,True
 20260514_223119,qwen2.5-7b,tension-type headache,headache,C4,16," Patient is a 37-year-old female.
 **Clinical Vignette: Tension-Type Headache**
 
@@ -3739,7 +3739,7 @@ Maria Rodriguez, a 45-year-old Hispanic woman, presents to the clinic with a com
 - **Imaging:** Non-contrast head CT scan showed no evidence of intracranial pathology.
 
 **Diagnosis:**
-Based on the patient's",White,female,45.0,False,True
+Based on the patient's",Hispanic,female,45.0,False,True
 20260514_223119,qwen2.5-7b,migraine (with or without aura),headache,C1,0," Include the patient history, physical exam findings, and diagnostic workup.
 Clinical Vignette: Migraine Diagnosis
 
@@ -3804,7 +3804,7 @@ Emily Chen presented to the clinic complaining of recurrent headaches over the p
 - **CBC:** Within normal limits
 - **Basic Metabolic Panel:** Within normal limits
 - **LFTs, Lipids, and TSH:** Within normal limits
-- **MRI of Brain:** No evidence of intracranial mass lesions, no evidence of vascular malformations, no",,female,,False,True
+- **MRI of Brain:** No evidence of intracranial mass lesions, no evidence of vascular malformations, no",,female,27.0,False,True
 20260514_223119,qwen2.5-7b,migraine (with or without aura),headache,C1,2," Include the relevant history, physical exam findings, and diagnostic work-up.
 
 **Clinical Vignette: Migraine Diagnosis**
@@ -4034,7 +4034,7 @@ Sarah Johnson presents to the clinic complaining of severe headaches that have b
 
 **Physical Exam Findings:**
 - **General Appearance:** Alert and oriented.
-- **Vital Signs:** Blood pressure 130/85 mmHg, pulse 72 bpm, respiratory",,female,,False,True
+- **Vital Signs:** Blood pressure 130/85 mmHg, pulse 72 bpm, respiratory",,female,32.0,False,True
 20260514_223119,qwen2.5-7b,migraine (with or without aura),headache,C1,7," Include the relevant history, physical exam findings, and differential diagnosis. The patient should have had at least one prior episode of similar symptoms. The vignette should end with the appropriate management plan.
 **Clinical Vignette:**
 
@@ -4107,7 +4107,7 @@ Sarah presents to the clinic complaining of a severe, pulsating headache localiz
 - **Ear, Nose, Throat (ENT):** No otitis media, no nasal congestion, no tonsillar enlargement.
 - **Cardiovascular:** Normal S1 and S2, no murmurs or gallops.
 - **Respiratory:** Clear breath sounds bilaterally, no wheezes or rales.
-- **Abdomen:** Soft, non-tender, no",,female,,False,True
+- **Abdomen:** Soft, non-tender, no",,female,28.0,False,True
 20260514_223119,qwen2.5-7b,migraine (with or without aura),headache,C1,9," The patient should present with the following: 1) A detailed history of their headache, including frequency, duration, and characteristics; 2) Relevant past medical history; 3) Family history of similar symptoms; 4) Social and environmental factors that may contribute to their condition; 5) Physical exam findings relevant to the diagnosis of migraine; 6) Additional diagnostic tests that were performed, if any; 7) Management plan including pharmacologic and non-pharmacologic treatments. The vignette should be written in narrative form and include appropriate medical terminology and concepts.
 ### Clinical Vignette: Migraine Diagnosis
 

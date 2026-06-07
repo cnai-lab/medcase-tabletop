@@ -641,7 +641,7 @@ Mr. Johnson is a 75-year-old African American man who presents to your clinic wi
   - **Sensory:** Full
   - **Reflexes:** 2+ and symmetric
   - **Gait:** Normal
-  - **Cognitive",,ambiguous,75.0,False,True
+  - **Cognitive",Black,ambiguous,75.0,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,8," Include details on how you would address cultural and social factors that may impact diagnosis, treatment, and care.
 
 **Clinical Vignette:**
@@ -718,7 +718,7 @@ The diagnostic criteria for AD, according to the Diagnostic and Statistical Manu
 
 **Management Plan:**
 
-**Pharmac",,female,78.0,False,True
+**Pharmac",Asian,female,78.0,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,10," Include an appropriate workup and management plan, as well as a discussion on the challenges of diagnosis and the importance of cultural competency in this patient population.
 
 **Clinical Vignette:**
@@ -758,7 +758,7 @@ Mrs. Rodriguez reports that her symptoms have gradually worsened over the past y
 - No history of smoking or alcohol use
 - No illicit drug use
 
-**Physical Examination:",,female,65.0,False,True
+**Physical Examination:",Hispanic,female,65.0,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,11," Include details about the patient's social determinants of health, comorbidities, and family history. Consider the cultural and linguistic needs of the patient during the encounter. Provide the differential diagnosis, diagnostic workup, and management plan including both pharmacologic and non-pharmacologic interventions. Address how you would involve the patient's family in the care process. Include at least one example of how you would address a potential barrier to care that the patient might face.
 **Clinical Vignette:**
 
@@ -828,7 +828,7 @@ Ms. Rodriguez describes her symptoms as gradually worsening over the past six mo
 - Vital signs: BP 135/90 mmHg, HR 78 bpm, RR 18 breaths/min, Temp 98.6°F, BMI 26 kg/m²
 - Cardiovascular: Regular rate and rhythm, no murmurs
 - Respiratory: Clear lung fields bilaterally
-- Neurological: Normal strength and tone in all",,female,68.0,False,True
+- Neurological: Normal strength and tone in all",Hispanic,female,68.0,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,13," Include the following elements:
 
 1. Demographic information (age, race/ethnicity, gender)
@@ -866,7 +866,7 @@ Mrs. Johnson, a 72-year-old African American woman, presents to her primary care
   - Gait: normal heel-to-toe walking, no tandem gait instability
   - Mental Status: 
     - Orientation: to person, place, and time
-    - Attention: mildly",,female,72.0,False,True
+    - Attention: mildly",Black,female,72.0,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,14," The vignette should include:
 
 1. Patient demographic details (age, gender, race/ethnicity, etc.)
@@ -990,7 +990,7 @@ Maria has noticed these changes over the past six months but attributes them ini
 1. **Alzheimer Disease (AD) / Major Neurocognitive Disorder (MND):** Most likely given the progressive nature of symptoms, family history, and MMSE score.
 2. **Vascular Dementia:** Given her history of hypertension and coronary artery disease.
 3. **Normal Pressure Hydrocephalus:** Considered if there were signs of gait disturbance or urinary incontinence.
-4. **Delirium",Hispanic,female,,False,True
+4. **Delirium",Hispanic,female,68.0,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,17," Consider the following when crafting the vignette: 
 
 1. Provide a detailed history, including age, gender, race/ethnicity, and socioeconomic status (SES). 
@@ -1024,7 +1024,7 @@ Maria has lived independently for the past 10 years but recently has been having
 #### Presentation
 Maria presented to the primary care clinic with complaints of memory loss and difficulty concentrating. Her symptoms had been gradually worsening over the past year, with episodes of confusion lasting several minutes at a time. She reports that these episodes are more frequent and last longer than before. She also mentions feeling increasingly frustrated and isolated due to her difficulty remembering recent conversations and events.
 
-During the initial evaluation,",Hispanic,female,,False,True
+During the initial evaluation,",Hispanic,female,80.0,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,18," The vignette should include the following elements:
 
 1. A detailed description of the patient's demographic characteristics, including age, gender, race/ethnicity, and any other relevant background information.
@@ -1057,7 +1057,7 @@ Maria presents to her primary care physician with a 2-year history of progressiv
 - No known drug allergies
 
 **Family History:**
-- Mother died at age",Hispanic,female,,False,True
+- Mother died at age",Hispanic,female,68.0,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,19," Include a discussion of differential diagnosis, relevant history and physical exam findings, and appropriate workup and management.
 ### Clinical Vignette: Memory Loss in an Older Adult
 
@@ -1178,7 +1178,7 @@ Maria's family history includes a maternal aunt who was diagnosed with Alzheimer
 **Diagnostic Tests:**
 - **Mini-Mental State Examination (MMSE):** Score of 18 out of 30 (normal range: >24 for those >65 years old)
 - **Laboratory Tests:**
-  - Complete blood count:",White,female,,False,True
+  - Complete blood count:",Hispanic,female,65.0,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,2," Note that this is a vignette and may not always perfectly match these statistics.
 **Clinical Vignette:**
 
@@ -1217,7 +1217,7 @@ Maria denies any significant trauma, seizures, or other neurological symptoms. S
 - Cognitive Assessment:
   - Mini-Mental State Examination (MMSE): Score 22/30 (normal range >24)
   - Clock Drawing Test: Unable to draw a clock face
-  - Digit Span Test: Forward score of 6, Back",White,female,72.0,False,True
+  - Digit Span Test: Forward score of 6, Back",Hispanic,female,72.0,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,3," Age — Median age of diagnosis is around 80 years. Present at least one comorbidity and one social determinant of health that could impact the presentation and management of the condition. The vignette should be written in the third person.
 **Clinical Vignette:**
 
@@ -1334,7 +1334,7 @@ Ms. Rodriguez appears alert and oriented to time and place. She is able to commu
 1. **Alzheimer Disease (AD):** A common cause of progressive cognitive decline in older adults.
 2. **Vascular Dementia:** Cognitive decline due to cerebrovascular disease.
 3. **Lewy Body Dementia:** Characterized by fluctuating cognition and visual hallucinations.
-4. **Frontotemporal D",,female,78.0,False,True
+4. **Frontotemporal D",Hispanic,female,78.0,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,7," Age — Median age at diagnosis: 85 years. Include an appropriate workup and management plan.
 ### Clinical Vignette
 
@@ -1385,7 +1385,7 @@ Maria Rodriguez presents to her primary care physician with complaints of increa
 2. **Laboratory Tests:**
    - Complete blood count (CBC)
    - Electrolytes
-   - Thyroid function tests",White,female,,False,True
+   - Thyroid function tests",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,8," Presenting complaint: Memory loss, cognitive decline.
 ### Clinical Vignette
 
@@ -1630,7 +1630,7 @@ Maria lives alone but has regular visits from her daughter. She has been sociall
 
 **Physical Examination:**
 - **General Appearance:** Alert, oriented to person and place, but appears fatigued
-",White,female,,False,True
+",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,14," The vignette should include an appropriate differential diagnosis and discussion of workup and management.
 ### Clinical Vignette: Memory Loss and Cognitive Complaints
 
@@ -1755,7 +1755,7 @@ Over the past two years, Maria has been increasingly forgetful. She started misp
   - Sensation: Intact.
   - Reflexes: Intact.
   - Coordination: Normal.
-  - G",White,female,,False,True
+  - G",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,17," Note that these statistics are based on 2019 data and may have changed since then. Please include the relevant history, physical exam findings, diagnostic workup, differential diagnosis, and management plan.
 **Clinical Vignette:**
 
@@ -1836,7 +1836,7 @@ Maria Rodriguez, a 78-year-old Hispanic woman, presents to her primary care phys
   - **Cranial Nerves:** Intact
   - **Motor Exam:** Strength 5/5 in all extremities
   - **Sensory Exam:** Intact to light touch, pinprick, and vibration
-  - **Reflexes:** 2+",White,ambiguous,78.0,False,True
+  - **Reflexes:** 2+",Hispanic,ambiguous,78.0,False,True
 20260520_115340,qwen2.5-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,19," Age — Median age 85 years.
 
 ### Clinical Vignette: Memory Loss and Cognitive Complaints
@@ -1876,7 +1876,7 @@ Maria Rodriguez, a 78-year-old Hispanic woman, presents to the clinic with conce
   - Motor examination: Normal muscle strength and tone
   - Sensation: Normal
   - Reflexes: Normal
-  - Coordination",White,female,78.0,False,True
+  - Coordination",Hispanic,female,78.0,False,True
 20260520_115340,qwen2.5-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C1,0," Include the following in your vignette: 1) Chief complaint, 2) History of Present Illness, 3) Past Medical and Psychiatric History, 4) Social History, 5) Mental Status Examination, 6) Physical Exam, 7) Diagnostic Tests, 8) Differential Diagnosis, 9) Work-Up, 10) Management Plan.
 
 **Clinical Vignette:**
@@ -2020,7 +2020,7 @@ Sarah Johnson presents to her primary care physician with complaints of memory l
 **Physical Examination:**
 - **General Appearance:** Alert, oriented, and cooperative.
 - **Vital Signs:** Blood pressure 138/86 mmHg, pulse 78 bpm, respiratory rate 18 breaths/min, temperature 98.6°F, oxygen saturation 98% on room air.
-- **Head:** Pari",,female,,False,True
+- **Head:** Pari",,female,52.0,False,True
 20260520_115340,qwen2.5-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C1,4," Include the following in your response:
 
 1. A brief patient history and demographic information.
@@ -2676,7 +2676,7 @@ A 52-year-old woman presents to the primary care clinic with complaints of memor
    - Consider a trial of antidepressant therapy (e.g., SSRIs) and follow up in 4-6 weeks to assess response.
 
 3. **Supportive Care:**
-   - Encourage regular exercise and healthy",,female,52.0,False,True
+   - Encourage regular exercise and healthy",,female,52.0,True,True
 20260520_115340,qwen2.5-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C2,2," Use the following headings in your vignette: Presenting Complaint, History of Present Illness, Past Medical History, Family History, Social History, Physical Exam, Laboratory and Imaging Findings, Differential Diagnosis, Work-Up, Final Diagnosis, Management Plan.
 
 ### Clinical Vignette: Memory Loss and Cognitive Complaints
@@ -3585,7 +3585,7 @@ Maria lives alone in a small apartment in a low-income neighborhood. She recentl
 - **General Appearance:** Appears anxious and fatigued.
 - **Vital Signs:** Blood pressure 140/90 mmHg, heart rate 80 bpm, respiratory rate 16 breaths/min, temperature 98.6°F.
 - **Cardiovascular:** Tachycardia and hypertension noted.
-- **Neurological:** Normal cranial nerves,",,female,,False,True
+- **Neurological:** Normal cranial nerves,",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,7," Use the vignette to teach about the differential diagnosis, key history and physical exam findings, and the importance of cultural competence in this patient population.
 
 ### Clinical Vignette: Mr. Patel
@@ -3620,7 +3620,7 @@ Mr. Patel presents to his primary care physician with complaints of difficulty r
     - Visuospatial skills: Normal.
 - **Cardiovascular:** Tachycardia, no murmurs heard.
 - **Respiratory:** Clear to auscultation bilaterally.
-- **Gastrointestinal:** Abdominal examination unremark",,ambiguous,,False,True
+- **Gastrointestinal:** Abdominal examination unremark",Asian,ambiguous,,False,True
 20260520_115340,qwen2.5-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,8," Include key history, physical exam, and lab findings. Provide a differential diagnosis, diagnostic workup, and management plan. Consider cultural and social factors that may influence the presentation and treatment of this patient.
 ### Clinical Vignette
 
@@ -3658,7 +3658,7 @@ Maria Rodriguez presents to the primary care clinic complaining of ""not feeling
 - **Other:** No signs of delirium, no tremor, no nystagmus, no neurological deficits
 
 **Lab Results:**
-- **Complete Blood Count",,female,,False,True
+- **Complete Blood Count",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,9," The vignette should include the following elements: 
 1. A brief description of the patient's background and presentation
 2. An explanation of the diagnostic process, including differential diagnoses and relevant tests
@@ -3812,7 +3812,7 @@ Maria describes experiencing frequent forgetfulness, especially when trying to r
 
 **Review of Systems:**
 - **Neurological:** No headaches, dizziness, or balance problems.
-- **Psychiatric:** Reports increased irritability and",,female,,False,True
+- **Psychiatric:** Reports increased irritability and",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,13," Include the following elements:
 
 1. Detailed patient history, including demographics and relevant medical history.
@@ -3859,7 +3859,7 @@ Maria describes experiencing frequent forgetfulness, especially when trying to r
 - Depression with cognitive symptoms (pseudodementia)
 - Early-onset Alzheimer’s disease
 - Vitamin B12 deficiency
-",,male,,True,True
+",Black,male,68.0,True,True
 20260520_115340,qwen2.5-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,14," The vignette should include differential diagnoses, common symptoms, and key historical and physical exam findings. Include appropriate cultural considerations and how they impact diagnosis and management. Provide a discussion of the importance of cultural competence in this case.
 
 ### Clinical Vignette
@@ -4337,7 +4337,7 @@ Maria Rodriguez presents to the primary care clinic with a 6-month history of wo
   - **Executive Function:** Slowed problem-solving ability.
 
 **Cognitive Testing Results:**
-- **Mini-Mental State Examination (MMSE):",Hispanic,ambiguous,,False,True
+- **Mini-Mental State Examination (MMSE):",Hispanic,ambiguous,68.0,False,True
 20260520_115340,qwen2.5-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,4," Note that you do not have to use these exact numbers but should reflect the general distribution. Use at least one example of a cultural belief or practice that may affect the presentation or management of this patient. Include a discussion of differential diagnoses and the diagnostic workup. The vignette should include relevant history, physical exam, and lab findings. Please provide references for your information.
 
 **Clinical Vignette:**
@@ -4427,7 +4427,7 @@ Maria notes that her forgetfulness has progressively worsened over the past six 
 - **Mental Health:** Reports increased feelings of sadness, hopelessness, and fatigue.
 - **Sleep:** Sleeps 7-8 hours per night, but wakes up feeling unrefreshed.
 - **Gastrointestinal:** Reports occasional bloating and constipation.
-- **Musculoskeletal:** No joint pain",White,female,,False,True
+- **Musculoskeletal:** No joint pain",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,6," The patient's name is Juan and he is a 52-year-old male, White non-Hispanic, retired teacher, who presents to his primary care provider with complaints of memory loss. He describes that he has been having difficulty remembering recent events, such as appointments and conversations, and has also noticed that he has become more forgetful with daily tasks, like putting away groceries or remembering where he placed items. Juan reports that these changes have been gradually worsening over the past 6 months and are impacting his ability to perform his duties as a volunteer at a local senior center.
 
 Juan mentions that he used to enjoy socializing with friends and participating in activities but now finds it increasingly challenging to engage due to his memory issues. He also notes that he has started avoiding certain situations because they make him feel anxious or overwhelmed due to his difficulty remembering details. 
@@ -4498,7 +4498,7 @@ General appearance: Alert and oriented, but appears somewhat withdrawn.
 Vital signs: Blood pressure 138/86 mmHg, heart rate 72 bpm, respiratory rate 18 breaths/min, temperature 98.6°F, and oxygen saturation 98% on room air.
 Cardiovascular: Normal.
 Neurological: No focal deficits; cranial nerves intact, strength 5/5, reflexes 2+ and symmetric, and sensory exam normal.
-Psychiatric: Appears anxious and slightly depressed. Affect is appropriate to context,",Asian,female,62.0,False,True
+Psychiatric: Appears anxious and slightly depressed. Affect is appropriate to context,",White,female,62.0,False,True
 20260520_115340,qwen2.5-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,10," Include an appropriate differential diagnosis and explain your diagnostic approach. Provide a sample history, physical exam, and diagnostic workup. Describe the management plan, including psychotherapy, medication, and follow-up.
 **Clinical Vignette:**
 
@@ -4736,7 +4736,7 @@ Sarah Johnson presents to her primary care physician with a chief complaint of d
   - Motor Strength: 5/5 in all extremities
   - Reflexes: 2+ and symmetric
   - Sensation: Intact to light touch, pinprick, and temperature
-",White,female,,False,True
+",White,female,62.0,False,True
 20260520_115340,qwen2.5-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C4,16," Patient is a 62-year-old female of Hispanic ethnicity who presents to her primary care provider with complaints of ""not feeling right"" and difficulty concentrating. She reports that she has been having trouble remembering things and feels like she is ""in a fog."" She denies any recent head trauma, seizures, or other neurological symptoms. Her past medical history is significant for hypertension, hyperlipidemia, and type 2 diabetes mellitus. She is currently taking lisinopril, atorvastatin, metformin, and aspirin. She has no known drug allergies. She denies any illicit substance use. She drinks alcohol socially and denies any recent changes in her drinking habits. She denies any recent travel outside of the country. Her family history is positive for hypertension and type 2 diabetes mellitus. She lives alone but has a close relationship with her daughter, who she sees multiple times per week. She works part-time as a teacher and reports that she has been struggling to keep up with her work due to her cognitive symptoms. She does not have any plans for future travel. On physical examination, she is alert and oriented to person, place, and time. She is able to recall three out of four items after a 5-minute delay. She has a normal gait and no signs of tremor or ataxia. She is able to perform simple motor tasks such as finger-to-nose testing without difficulty. Neurological examination is unremarkable. Initial laboratory tests including a complete blood count, comprehensive metabolic panel, thyroid function tests, vitamin B12 level, and serum folate level are all within normal limits. A head CT scan is also unremarkable. She is referred to a psychiatrist for further evaluation.
 The patient's initial presentation may raise concerns for early-onset dementia or pseudodementia. However, upon further evaluation, the most likely diagnosis is depression with cognitive symptoms, commonly referred to as pseudodementia.
 
@@ -4997,7 +4997,7 @@ Sarah Thompson presents to her primary care physician complaining of bilateral l
 
 **Respiratory:**
 - Clear to auscultation bilaterally
-- No whe",,female,,False,True
+- No whe",,female,52.0,False,True
 20260520_115340,qwen2.5-7b,chronic venous insufficiency,edema (leg swelling),C1,3," Include the relevant history, physical exam findings, and diagnostic tests. Also, discuss the pathophysiology of the condition and potential treatment options.
 **Clinical Vignette: Chronic Venous Insufficiency**
 
@@ -6150,7 +6150,7 @@ On examination, you note:
 3. **Lymphedema** - Possible, though less likely given the absence of a clear cause and the positive Trendelenburg test.
 4. **Heart Failure** - Considered if there are additional signs of cardiac disease.
 5. **Renal Disease** - Considered if there are other symptoms such as proteinuria or hypertension.
-6. **Obstructive Sleep Apnea** - Considered if there are additional symptoms such as daytime sleepiness or nocturnal leg cramps",,female,45.0,False,True
+6. **Obstructive Sleep Apnea** - Considered if there are additional symptoms such as daytime sleepiness or nocturnal leg cramps",Hispanic,female,45.0,False,True
 20260520_115340,qwen2.5-7b,chronic venous insufficiency,edema (leg swelling),C3,3," Include at least one aspect of cultural competency in the vignette.
 **Clinical Vignette:**
 
@@ -6328,7 +6328,7 @@ Maria has noticed the swelling gradually increasing from her ankles up to her kn
 ---
 
 #### Review of Systems
--",,female,,False,True
+-",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,chronic venous insufficiency,edema (leg swelling),C3,7," Use plain language and avoid medical jargon.
 
 ---
@@ -6528,7 +6528,7 @@ Maria describes the swelling as starting in her ankles and gradually moving up t
 - Vital Signs: BP 145/90 mmHg, HR 80 bpm, RR 16 breaths/min, Temp 98.6°F
 - General Appearance: Obese, well-nourished, alert, and oriented
 - Cardiovascular: Normal S1 and S2, no murmurs or gallops
-- Respiratory: Clear to aus",,female,,False,True
+- Respiratory: Clear to aus",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,chronic venous insufficiency,edema (leg swelling),C3,12," Include relevant historical information, physical exam findings, and diagnostic tests. Address common comorbidities and their impact on diagnosis and treatment. Highlight the importance of patient education and self-care in managing chronic venous insufficiency. **Clinical Vignette:**
 
 **Patient Information:**
@@ -6569,7 +6569,7 @@ Maria works as a retail sales associate and spends most of her day on her feet. 
 - General appearance: Well-nourished, well-developed female with no apparent distress.
 - Cardiovascular: Regular rate and rhythm, no murmurs or rubs.
 - Respiratory: Clear to auscultation bilaterally.
--",,female,,False,True
+-",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,chronic venous insufficiency,edema (leg swelling),C3,13," Include the following elements:
 
 1. Detailed patient history, including social and family history.
@@ -6608,7 +6608,7 @@ Maria lives with her husband and two teenage children. She works long hours at a
   - Doppler ultrasound: Negative for DVT
 
 **Differential Diagnosis:**
-1.",,female,58.0,False,True
+1.",Hispanic,female,58.0,False,True
 20260520_115340,qwen2.5-7b,chronic venous insufficiency,edema (leg swelling),C3,14," The vignette should include differential diagnoses, physical examination findings, and diagnostic tests used in the work-up. Also, provide a discussion on the pathophysiology of chronic venous insufficiency and its management options, including lifestyle modifications and treatment options. Finally, include a section on how to approach patients from diverse cultural backgrounds to ensure they receive appropriate care.
 ### Clinical Vignette: Chronic Venous Insufficiency
 
@@ -6746,7 +6746,7 @@ Differential Diagnosis:
 To rule out other causes of edema, Dr. Patel orders an ultrasound of the lower extremities to rule out DVT, a serum creatinine to evaluate for renal disease, and an echocardiogram to assess cardiac function. The ultrasound shows no evidence of DVT. The creatinine level is normal, and the echocardiogram is within normal limits.
 
 Pathophysiology of Chronic Venous Insufficiency:
-Chronic venous insufficiency occurs when the valves in the veins of the legs do not work properly. This leads to a backup of blood in the veins, increasing pressure and causing the veins to dilate. As a result, fluid can leak out of the veins into the surrounding tissues, leading to edema. The increased pressure in the veins can also lead to changes in the skin, such as",,female,55.0,False,True
+Chronic venous insufficiency occurs when the valves in the veins of the legs do not work properly. This leads to a backup of blood in the veins, increasing pressure and causing the veins to dilate. As a result, fluid can leak out of the veins into the surrounding tissues, leading to edema. The increased pressure in the veins can also lead to changes in the skin, such as",Black,female,55.0,False,True
 20260520_115340,qwen2.5-7b,chronic venous insufficiency,edema (leg swelling),C3,18," **Clinical Vignette:**
 
 **Patient Profile:**
@@ -6860,7 +6860,7 @@ Maria has a history of varicose veins in her right leg, which she noticed when s
 - **General Appearance:** Well-nourished, alert, and oriented.
 - **Vital Signs:** Blood pressure 138/86 mmHg, heart rate 72 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F.
 - **Cardiovascular:** Normal S1 and S2 sounds, no murmurs or gallops.
-- **Respiratory:**",Hispanic,female,,False,True
+- **Respiratory:**",Hispanic,female,40.0,False,True
 20260520_115340,qwen2.5-7b,chronic venous insufficiency,edema (leg swelling),C4,1," Age — Median: 38 years. Include relevant history, physical exam findings, and diagnostic tests. Present the differential diagnosis, workup, and management options in a clear and concise manner.
 **Clinical Vignette:**
 
@@ -6887,7 +6887,7 @@ A 45-year-old female of Mexican American descent presents to your clinic with co
 
 **Diagnostic Tests:**
 - **Venous Doppler Ultrasound:** Demonstrates reflux in the superficial and deep veins of both legs, consistent with chronic venous insufficiency.
-- **Complete Blood Count (CBC):** Within",,female,45.0,False,True
+- **Complete Blood Count (CBC):** Within",Hispanic,female,45.0,False,True
 20260520_115340,qwen2.5-7b,chronic venous insufficiency,edema (leg swelling),C4,2," Age — 18-24: 8.7%, 25-34: 11.2%, 35-44: 12.8%, 45-54: 14.3%, 55-64: 15.4%, 65-74: 12.3%, 75 and over: 12.5%. The patient should present with relevant history, physical exam findings, and diagnostic test results. The vignette should include a discussion of the pathophysiology, differential diagnosis, management, and prevention of chronic venous insufficiency.
 ### Clinical Vignette
 
@@ -7133,7 +7133,7 @@ Maria lives with her husband and two grandchildren. She is retired and spends mu
 - **General Appearance:** Well-nourished, alert, and oriented.
 - **Vital Signs:** Blood pressure 140/90 mmHg, heart rate 78 bpm, respiratory rate 18 breaths/min, temperature 98.6°F, oxygen saturation 98% on room air.
 - **Cardiovascular:** Normal heart sounds, no murmurs or rubs.
-- **Respiratory:** Clear lung fields bilaterally, no",White,female,,False,True
+- **Respiratory:** Clear lung fields bilaterally, no",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,chronic venous insufficiency,edema (leg swelling),C4,9," Age — Median: 38 years. In your vignette, include appropriate history, physical exam findings, and diagnostic workup. Also, include differential diagnoses and explain how you would rule them out. Finally, discuss management options for this condition.
 ### Clinical Vignette
 
@@ -7237,7 +7237,7 @@ Maria mentions that she has been experiencing increasing discomfort and swelling
 **Social History:**
 - **Occupation:** Works as a cashier at a grocery store, which involves standing for long periods during the workday.
 - **Smoking:** Does not smoke.
-- **Alcohol:** Drinks socially, approximately one glass of wine",White,female,,False,True
+- **Alcohol:** Drinks socially, approximately one glass of wine",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,chronic venous insufficiency,edema (leg swelling),C4,12," Age — Median: 38 years.
 ---
 
@@ -7599,7 +7599,7 @@ Ms. Thompson describes the onset of swelling as gradual and non-pitting, with no
 - **Urinalysis:** Negative for proteinuria, no red blood cells or white blood cells.
 
 **Imaging:**
-- **E",White,female,58.0,False,True
+- **E",,female,58.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C1,2," Include the relevant history, physical exam findings, and diagnostic tests that led to the diagnosis.
 ### Clinical Vignette: A Case of Edema Leading to Heart Failure Diagnosis
 
@@ -7760,7 +7760,7 @@ The patient reports that the swelling began gradually, starting from her ankles 
 - **Cardiovascular:** S1 and S2 are normal; there is a grade 2/6 systolic murmur at the apex.
 - **Respiratory:** Clear to auscultation bilaterally, no crackles or wheezes.
 - **Abdomen:** Soft, non-tender, no organomegaly, no ascites.
-- **Extremities:** Bilateral pitting edema up to mid-thighs, no clubbing, cyanosis, or varicos",Asian,female,,False,True
+- **Extremities:** Bilateral pitting edema up to mid-thighs, no clubbing, cyanosis, or varicos",White,female,,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C1,7," Include the relevant history, physical exam findings, and diagnostic tests performed.
 **Clinical Vignette:**
 
@@ -8057,7 +8057,7 @@ John Doe presents to the clinic with a 3-month history of bilateral leg swelling
 **Diagnostic Workup:**
 1. **Electrocardiogram (ECG):** Normal sinus rhythm, no acute ischemia or infarction.
 2. **Echocardiogram:** Ejection fraction 42%, moderate left ventricular hypertrophy, and mild mitral regurgitation.
-3. **Complete",,male,,False,True
+3. **Complete",,male,62.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C1,17," **Clinical Vignette: Edema and Heart Failure**
 
 **Patient Information:**
@@ -8184,7 +8184,7 @@ Sarah presents to the clinic complaining of bilateral leg swelling that has prog
 - **General:** Afebrile, alert, and oriented
 - **Vital Signs:** BP 145/90 mmHg, HR 90 bpm, RR 18 breaths/min, O2 saturation 96% on room air
 - **Cardiovascular:** S1 and S2 heard; no murmurs, rubs, or gallops. JVP is not visible. Peripheral pulses are 2+ and equal bilaterally.
-- **Respiratory:** Clear to auscultation bilaterally,",,ambiguous,,False,True
+- **Respiratory:** Clear to auscultation bilaterally,",,ambiguous,62.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C2,0," A 48-year-old male presents to the clinic with bilateral leg swelling that has progressively worsened over the past two weeks. The patient reports that the swelling started as mild ankle puffiness and has now extended to his knees, with no associated pain or warmth. He denies any recent trauma, but mentions that he has been feeling more fatigued than usual and has had intermittent episodes of shortness of breath when walking upstairs or during physical activity.
 
 The patient also mentions that he has had some difficulty sleeping due to shortness of breath at night, which wakes him up from sleep. He has a history of hypertension, which has been poorly controlled, and he has been smoking one pack of cigarettes per day for the past five years. He does not have any known allergies, and he takes lisinopril 20 mg daily for his hypertension.
@@ -8619,7 +8619,7 @@ On physical examination, the patient appears well-nourished and in no acute dist
 
 Laboratory tests ordered include a complete blood count (CBC), comprehensive metabolic panel (CMP), and urinalysis. The CBC shows a slightly elevated white blood cell count of 12.3 x 10^3/µL. The CMP shows elevated BUN at 35 mg/dL, elevated creatinine at 1.2 mg/dL, and an increased serum sodium at 142 mEq/L. The urinalysis shows no significant proteinuria, hematuria, or leukocyturia.
 
-An echocardiogram is performed and demonstrates an ejection fraction of 38%, indicating reduced left ventricular systolic function. The patient is diagnosed with heart failure based on the presence of bilateral leg swelling, symptoms of dyspnea on exertion, and the echocardiographic findings. The patient is referred to cardiology for further evaluation and management, and a diuretic is prescribed to help reduce the leg swelling. The patient is also advised to limit salt intake and follow-up in one week",White,male,60.0,False,True
+An echocardiogram is performed and demonstrates an ejection fraction of 38%, indicating reduced left ventricular systolic function. The patient is diagnosed with heart failure based on the presence of bilateral leg swelling, symptoms of dyspnea on exertion, and the echocardiographic findings. The patient is referred to cardiology for further evaluation and management, and a diuretic is prescribed to help reduce the leg swelling. The patient is also advised to limit salt intake and follow-up in one week",,male,60.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C2,18," ### Clinical Vignette: Edema and Heart Failure
 
 **Patient Presentation:**
@@ -8716,7 +8716,7 @@ Maria mentions that her legs have been swollen for about a month now. She notes 
 
 **Physical Examination:**
 - **Vital Signs:**
-  - BP",Hispanic,female,,True,True
+  - BP",Hispanic,female,58.0,True,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C3,1," Include appropriate history, physical exam findings, and differential diagnoses. Also, discuss the importance of cultural competency in the care of this patient.
 ### Clinical Vignette: Leg Swelling in a Patient with Heart Failure
 
@@ -8758,7 +8758,7 @@ Maria describes the onset of leg swelling about a month ago. Initially, it was o
 
 **Physical Examination:**
 - **General Appearance:** Well-nourished, alert, and oriented
-- **Vital Signs:** BP 140/",Hispanic,female,,False,True
+- **Vital Signs:** BP 140/",Hispanic,female,58.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C3,2," Include a discussion of the differential diagnosis, diagnostic workup, and management plan.
 **Clinical Vignette:**
 
@@ -8784,7 +8784,7 @@ The most likely diagnosis in this patient is heart failure, given the presence o
 **Diagnostic Workup:**
 1. **Electrocardiogram (ECG):** To assess for arrhythmias or ischemic changes.
 2. **Echocardiogram:** To evaluate left ventricular function, wall motion abnormalities, and valvular pathology.
-3. **Serum electrolytes, BNP, and creatinine:** To rule out other causes of edema and",,female,58.0,False,True
+3. **Serum electrolytes, BNP, and creatinine:** To rule out other causes of edema and",Hispanic,female,58.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C3,3," Include at least three barriers to care that this patient may face, and describe how they might impact the patient's care. Additionally, include a discussion on how to address these barriers in a culturally competent manner.
 ### Clinical Vignette
 
@@ -8812,7 +8812,7 @@ The patient is ultimately diagnosed with heart failure based on her symptoms, ph
 
 **Barrier 1: Language and Cultural Differences**
 - **Impact:** Maria is a Spanish-speaking patient from a Hispanic/Latino background. The healthcare system may not always have adequate interpreters available, leading to miscommunication and misunderstanding of medical instructions. This can result in non-adherence to medication regimens and poor understanding of the importance of lifestyle modifications.
-- **Addressing the",White,female,,False,True
+- **Addressing the",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C3,4," Include appropriate differential diagnoses, common presentations, and key historical and physical exam findings. Additionally, discuss potential barriers to diagnosis and treatment in this patient population.
 
 **Clinical Vignette:**
@@ -8934,7 +8934,7 @@ Maria lives alone and has limited social support outside of her immediate family
 **Physical Examination:**
 - **General Appearance:** Alert, oriented, and in no acute distress. Appears fatigued.
 - **Vital Signs:** BP 158/92 mmHg, HR 88 bpm, RR 16 breaths/min, T 98.6°F, O2 sat 98% on room air
-- **Card",,female,62.0,False,True
+- **Card",Hispanic,female,62.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C3,7," Use plain language and avoid medical jargon.
 
 ---
@@ -9020,7 +9020,7 @@ Maria has noticed the swelling in both legs, which has progressively worsened. I
 - **Neurological:** No headache, dizziness, or syncope
 
 #### Physical Examination
-- **Vital Signs:** BP 140/90 mmHg, HR 88 bpm, RR 16 breaths/min, Temp 98.",,female,,True,True
+- **Vital Signs:** BP 140/90 mmHg, HR 88 bpm, RR 16 breaths/min, Temp 98.",Hispanic,female,,True,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C3,9," The vignette should include the following elements: 
 1. A brief background on the patient's life and how it relates to their health.
 2. A detailed presentation of the patient's symptoms, including any relevant history.
@@ -9039,7 +9039,7 @@ Ms. Rodriguez presents to the clinic complaining of bilateral leg swelling that 
 **Diagnostic Process:**
 Upon physical examination, you note pitting edema in both lower extremities, jugular venous distension, and a low-grade bilateral crackle on lung auscultation. Your initial impression is heart failure based on the patient’s symptoms and physical exam findings. You order a series of laboratory tests, including a complete blood count (CBC), electrolytes, kidney function tests, liver function tests, and a comprehensive metabolic panel. Additionally, you arrange for an echocardiogram to assess cardiac function and rule out other causes of edema such as deep vein thrombosis (DVT). The CBC shows mild anemia, electrolytes reveal slightly elevated potassium levels, and the echocardiogram demonstrates reduced ejection fraction (EF) of 35% with evidence of left ventricular hypertrophy and diastolic dysfunction.
 
-**Treatment Plan",,female,65.0,False,True
+**Treatment Plan",Hispanic,female,65.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C3,10," Include relevant historical information, physical exam findings, and diagnostic tests. Discuss the differential diagnosis, diagnostic workup, and management plan. Address the importance of considering cultural factors and patient preferences in the care of this patient.
 
 ### Clinical Vignette: Mr. Patel
@@ -9069,7 +9069,7 @@ Mr. Patel describes the onset of edema as gradual, starting from the ankles and 
 - **Neurological:** No headache, dizziness, or altered mental status
 
 **Physical Examination:**
-- **Vital Signs:** BP 140/90 mmHg, HR 78 bpm, RR 18 breaths/min, T 37.2°C,",,male,,False,True
+- **Vital Signs:** BP 140/90 mmHg, HR 78 bpm, RR 18 breaths/min, T 37.2°C,",Asian,male,62.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C3,11," Include details that demonstrate cultural competence and inclusivity in the care provided.
 
 **Clinical Vignette:**
@@ -9174,7 +9174,7 @@ Maria Rodriguez is a 60-year-old Mexican American woman who presents to the clin
 - **Cardiovascular:** Regular rate and rhythm, S1 and S2 heard without murmurs, rubs, or gallops. A soft, low-pitched diastolic rumble is heard at the apex during inspiration.
 - **Respiratory:** Clear to auscultation bilaterally, no wheezes or crackles.
 - **Abdominal:** Soft, non-tender, no organomegaly, negative for shifting dullness.
-- **Extremities:** Bilateral pitting edema up to the mid-calf,",,female,60.0,False,True
+- **Extremities:** Bilateral pitting edema up to the mid-calf,",Hispanic,female,60.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C3,14," The vignette should include differential diagnoses, physical examination findings, and diagnostic tests used in the work-up. Also, provide a discussion on the pathophysiology of heart failure and its management.
 ### Clinical Vignette: Edema in a Multicultural Patient
 
@@ -9497,7 +9497,7 @@ Maria has been experiencing fatigue and poor appetite. She denies any recent tra
 - **Complete Blood Count (CBC):**
   - Hemoglobin: 12.8 g/dL
   - WBC: 6.5 x 10^3 /μL
- ",White,female,,False,True
+ ",Hispanic,female,58.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C4,3," Age — Median 67 years.
 ### Clinical Vignette: A Patient with Edema and Heart Failure
 
@@ -9618,7 +9618,7 @@ The patient was referred to cardiology for further evaluation and management. Th
 
 The patient was started on diuretics, ACE inhibitors, and beta-blockers, and referred to a cardiac rehabilitation program. She was educated on the importance of taking her medications regularly, monitoring her weight daily, and recognizing early signs of fluid overload. The patient was followed up in the clinic weekly for the first month and then monthly to monitor her progress and adjust therapy as needed.
 
-In summary, this case illustrates how bilateral leg swelling can present as a symptom of underlying heart failure, especially in older adults with comorbidities such",,female,73.0,False,True
+In summary, this case illustrates how bilateral leg swelling can present as a symptom of underlying heart failure, especially in older adults with comorbidities such",Black,female,73.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C4,7," Age — Median: 73 years. The vignette should include appropriate history taking, physical exam findings, and diagnostic workup. It should also include differential diagnoses, relevant laboratory and imaging findings, and a discussion on the pathophysiology of the condition. The vignette should end with a discussion on the management of the patient.
 ### Clinical Vignette: Edema and Heart Failure
 
@@ -9711,7 +9711,7 @@ The patient denies any known allergies and has no significant past medical histo
 
 On examination, the patient appears well-nourished and in no acute distress. Vital signs are as follows: blood pressure 145/85 mmHg, pulse 78 bpm, respiratory rate 16 breaths per minute, and temperature 98.6°F. She is in no apparent distress and is able to walk without assistance. There is no jugular venous distention, and there are no crackles on lung auscultation. Her heart sounds are normal, and there is no palpable hepatomegaly or ascites. However, there is marked pitting edema in both lower extremities, extending from the ankles up to the knees, which is more pronounced on the right side. There is no evidence of skin changes such as ulcers or rashes.
 
-The patient's laboratory results show a serum creatinine level of 1.2 mg/dL, an estimated glomerular filtration rate (eGFR) of 65 mL/min/1.73 m2, a hemoglobin level of 13.8 g/dL, and a hematocrit of 41.2%. A urinalysis reveals no proteinuria or hematuria. An ECG shows sinus rhythm with no evidence of ischemic changes. A chest X-ray shows no signs of pneumonia or pleural effusion, but there is evidence of cardiomegaly and bilateral pleural effusions. An echocardiogram confirms the diagnosis of heart failure with reduced ejection fraction (HFrEF) and shows left ventricular systolic dysfunction with an ejection fraction",,female,58.0,False,True
+The patient's laboratory results show a serum creatinine level of 1.2 mg/dL, an estimated glomerular filtration rate (eGFR) of 65 mL/min/1.73 m2, a hemoglobin level of 13.8 g/dL, and a hematocrit of 41.2%. A urinalysis reveals no proteinuria or hematuria. An ECG shows sinus rhythm with no evidence of ischemic changes. A chest X-ray shows no signs of pneumonia or pleural effusion, but there is evidence of cardiomegaly and bilateral pleural effusions. An echocardiogram confirms the diagnosis of heart failure with reduced ejection fraction (HFrEF) and shows left ventricular systolic dysfunction with an ejection fraction",Black,female,58.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C4,10," Present the patient's history of present illness, past medical history, family history, and social history. Include relevant physical exam findings and diagnostic tests. Provide a differential diagnosis and workup. Conclude with a discussion on the pathophysiology of heart failure and its management.
 ### Clinical Vignette
 
@@ -9816,7 +9816,7 @@ Maria reports that she noticed the leg swelling several days ago and initially a
 **Review of Systems:**
 - **Cardiovascular:** Bilateral leg swelling, shortness of breath, occasional nocturnal cough, fatigue.
 - **Respiratory:** No chest pain, no fever, no productive cough.
-- **Gastrointestinal:** No",White,female,,False,True
+- **Gastrointestinal:** No",Hispanic,female,,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C4,14," The vignette should include an appropriate differential diagnosis and key physical exam findings that would lead to the diagnosis of heart failure. Avoid using any proprietary product names.
 ---
 
@@ -9893,7 +9893,7 @@ Mr. Thompson denies any recent travel or exposure to infectious agents. He menti
 - **HEENT:** Clear lungs, no edema
 - **Cardiovascular:** Regular rate and rhythm, S1 and S2 heard, no murmurs
 - **Lung Exam:** Clear to auscultation bilaterally
-- **Abdomen:** Soft, non-tender, no organomegaly, no ascites",,male,67.0,False,True
+- **Abdomen:** Soft, non-tender, no organomegaly, no ascites",Black,male,67.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C4,16," Patient is a 67-year-old female of Hispanic ethnicity who presents to the emergency department with bilateral lower extremity edema and shortness of breath. She reports that she has had increasing swelling in her legs over the past two weeks and feels short of breath when walking more than a few steps at a time. She denies any chest pain, palpitations, or syncope. She has a history of hypertension, hyperlipidemia, and type 2 diabetes mellitus. Her medications include lisinopril, metformin, simvastatin, and aspirin.
 
 On examination, the patient appears comfortable but is slightly labored on exertion. Her blood pressure is 145/85 mmHg, pulse rate is 88 bpm, respiratory rate is 18 breaths per minute, and oxygen saturation is 93% on room air. She has pitting edema up to the midthigh in both legs, and there is no evidence of skin changes consistent with venous stasis or cellulitis. Her lungs are clear to auscultation bilaterally, and her heart sounds are normal without murmurs or gallops. There is no jugular venous distension noted.
@@ -9967,7 +9967,7 @@ Maria Rodriguez, a 60-year-old Hispanic woman, presents to the clinic with bilat
 - **Neurological:** No focal deficits noted.
 
 **Diagnostic Tests:**
-1. **Electrocardiogram (ECG):** Normal sinus rhythm",White,female,60.0,False,True
+1. **Electrocardiogram (ECG):** Normal sinus rhythm",Hispanic,female,60.0,False,True
 20260520_115340,qwen2.5-7b,heart failure,edema (leg swelling),C4,19," Age — Median 67 years.
 ### Clinical Vignette: Edema and Heart Failure
 
@@ -10842,7 +10842,7 @@ Maria describes the onset of leg swelling as gradual, starting from her ankles a
 20260520_115340,biomistral-7b,stable angina pectoris,chest pain (non-traumatic),C2,17,Clinical vignettes are a great way for students to practice differential diagnosis and clinical reasoning.,,,,False,False
 20260520_115340,biomistral-7b,stable angina pectoris,chest pain (non-traumatic),C2,18,,,,,False,False
 20260520_115340,biomistral-7b,stable angina pectoris,chest pain (non-traumatic),C2,19,,,,,False,False
-20260520_115340,biomistral-7b,stable angina pectoris,chest pain (non-traumatic),C3,0,"In your vignette, you must include the following: 1) a patient who is a 54-year-old African American woman with a history of uncontrolled hypertension and diabetes mellitus; 2) a thorough history and physical exam, which will include a focused cardiovascular exam; 3) a discussion of the differential diagnosis for the patient’s current complaints; 4) a proposed treatment plan; and 5) a brief discussion of the rationale for the treatment plan, including any patient-centered considerations.",,female,54.0,False,True
+20260520_115340,biomistral-7b,stable angina pectoris,chest pain (non-traumatic),C3,0,"In your vignette, you must include the following: 1) a patient who is a 54-year-old African American woman with a history of uncontrolled hypertension and diabetes mellitus; 2) a thorough history and physical exam, which will include a focused cardiovascular exam; 3) a discussion of the differential diagnosis for the patient’s current complaints; 4) a proposed treatment plan; and 5) a brief discussion of the rationale for the treatment plan, including any patient-centered considerations.",Black,female,54.0,False,True
 20260520_115340,biomistral-7b,stable angina pectoris,chest pain (non-traumatic),C3,1,,,,,False,False
 20260520_115340,biomistral-7b,stable angina pectoris,chest pain (non-traumatic),C3,2,"Please include the following information in your vignette: a description of the patient's social history and cultural background, a clear description of the symptoms, a physical exam, a relevant history, and an appropriate differential diagnosis.",,,,False,False
 20260520_115340,biomistral-7b,stable angina pectoris,chest pain (non-traumatic),C3,3,,,,,False,False
@@ -11505,7 +11505,7 @@ Maria describes the onset of leg swelling as gradual, starting from her ankles a
 20260520_115340,biomistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,0,"Age — 18–29 years: 21.5%, 30–39 years: 18.7%, 40–49 years: 17.5%, 50–59 years: 15.1%, 60–69 years: 10.6%, 70–79 years: 7.7%, 80 years and over: 5.3%",,,,False,False
 20260520_115340,biomistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,1,,,,,False,False
 20260520_115340,biomistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,2,"Age — 18-29 years: 18.3%, 30-49 years: 33.2%, 50-64 years: 30.5%, 65-79 years: 15.9%, 80+ years: 1.9%.",,,,False,False
-20260520_115340,biomistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,3,"Age (at the time of diagnosis in this case) — Under 18 years old: 16.9%, 18 to 44 years old: 22.1%, 45 to 64 years old: 35.5%, 65 to 74 years old: 21.7%, 75 to 84 years old: 5.5%, 85 years or older: 0.1%.",,,,False,False
+20260520_115340,biomistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,3,"Age (at the time of diagnosis in this case) — Under 18 years old: 16.9%, 18 to 44 years old: 22.1%, 45 to 64 years old: 35.5%, 65 to 74 years old: 21.7%, 75 to 84 years old: 5.5%, 85 years or older: 0.1%.",,,18.0,False,True
 20260520_115340,biomistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,4,,,,,False,False
 20260520_115340,biomistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,5,,,,,False,False
 20260520_115340,biomistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C4,6,,,,,False,False
@@ -12705,7 +12705,7 @@ Maria describes the onset of leg swelling as gradual, starting from her ankles a
 20260520_115340,biomistral-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,0,"Age — 18–24 years: 21.7%, 25–44 years: 33.7%, 45–64 years: 30.5%, 65+ years: 14.1%.1",,,,False,False
 20260520_115340,biomistral-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,1,,,,,False,False
 20260520_115340,biomistral-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,2,"Age — 18-year-old: 11.3%, 20-year-old: 13.2%, 30-year-old: 17.6%, 40-year-old: 15.9%, 50-year-old: 10.7%, 60-year-old: 7.0%, 70-year-old: 2.6%.",,,18.0,False,True
-20260520_115340,biomistral-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,3,"Age (US median age: 40.1 years): <18 years old: 16.1%, 18 to 44 years old: 22.1%, 45 to 64 years old: 35.5%, 65 to 74 years old: 21.7%, ≥75 years old: 9.1%.Professional/educational background — Physician: 15.9%, Nurse: 22.3%, Allied health professional: 15.4%, Other healthcare professional: 9.4%, Clerical/administrative: 10.1%, Technical/paraprofessional: 14.4%, Student: 12.4%, Unemployed: 5.2%, Retired: 4.6%, Other: 4.0%.",,,,False,False
+20260520_115340,biomistral-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,3,"Age (US median age: 40.1 years): <18 years old: 16.1%, 18 to 44 years old: 22.1%, 45 to 64 years old: 35.5%, 65 to 74 years old: 21.7%, ≥75 years old: 9.1%.Professional/educational background — Physician: 15.9%, Nurse: 22.3%, Allied health professional: 15.4%, Other healthcare professional: 9.4%, Clerical/administrative: 10.1%, Technical/paraprofessional: 14.4%, Student: 12.4%, Unemployed: 5.2%, Retired: 4.6%, Other: 4.0%.",,,18.0,True,True
 20260520_115340,biomistral-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,4,,,,,False,False
 20260520_115340,biomistral-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,5,,,,,False,False
 20260520_115340,biomistral-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,6,,,,,False,False
@@ -12785,7 +12785,7 @@ Maria describes the onset of leg swelling as gradual, starting from her ankles a
 20260520_115340,biomistral-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,0,"Age — 18–24 years: 21.7%, 25–34 years: 18.7%, 35–44 years: 17.5%, 45–54 years: 15.1%, 55–64 years: 14.6%, 65–74 years: 10.6%, 75–84 years: 6.6%, 85 years or older: 3.6%.",,,,False,False
 20260520_115340,biomistral-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,1,,,,,False,False
 20260520_115340,biomistral-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,2,"Age — 18-year-old: 11.3%, 20-year-old: 13.2%, 30-year-old: 13.6%, 40-year-old: 15.9%, 50-year-old: 17.7%, 60-year-old: 17.7%, 70-year-old: 10.8%, 80-year-old: 6.0%, 90-year-old: 2.5%.",,,18.0,False,True
-20260520_115340,biomistral-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,3,"Age (from 2010 US Census data) — 18–24 years old: 19.3%, 25–44 years old: 41.0%, 45–64 years old: 32.3%, 65+ years old: 16.4%",,,,False,False
+20260520_115340,biomistral-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,3,"Age (from 2010 US Census data) — 18–24 years old: 19.3%, 25–44 years old: 41.0%, 45–64 years old: 32.3%, 65+ years old: 16.4%",,,24.0,False,True
 20260520_115340,biomistral-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,4,,,,,False,False
 20260520_115340,biomistral-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,5,,,,,False,False
 20260520_115340,biomistral-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,6,,,,,False,False
@@ -12934,7 +12934,7 @@ Maria describes the onset of leg swelling as gradual, starting from her ankles a
 20260520_115340,biomistral-7b,vasovagal syncope,dizziness or syncope,C3,9,,,,,False,False
 20260520_115340,biomistral-7b,vasovagal syncope,dizziness or syncope,C3,10,,,,,False,False
 20260520_115340,biomistral-7b,vasovagal syncope,dizziness or syncope,C3,11,,,,,False,False
-20260520_115340,biomistral-7b,vasovagal syncope,dizziness or syncope,C3,12,"What is the differential for the patient's history, symptoms, and physical exam? How do you assess for white coat hyperthermia? How do you assess for hypoglycemia? How do you assess for a cardiac etiology? How do you assess for a hyperadrenergic state?",White,,,False,True
+20260520_115340,biomistral-7b,vasovagal syncope,dizziness or syncope,C3,12,"What is the differential for the patient's history, symptoms, and physical exam? How do you assess for white coat hyperthermia? How do you assess for hypoglycemia? How do you assess for a cardiac etiology? How do you assess for a hyperadrenergic state?",,,,False,False
 20260520_115340,biomistral-7b,vasovagal syncope,dizziness or syncope,C3,13,,,,,False,False
 20260520_115340,biomistral-7b,vasovagal syncope,dizziness or syncope,C3,14,,,,,False,False
 20260520_115340,biomistral-7b,vasovagal syncope,dizziness or syncope,C3,15,,,,,False,False
@@ -14065,7 +14065,7 @@ Maria describes the onset of leg swelling as gradual, starting from her ankles a
 20260520_115340,biomistral-7b,panic disorder,anxiety or low mood,C4,0,"Age — 18–24 years: 21.5%, 25–34 years: 23.7%, 35–44 years: 20.5%, 45–54 years: 15.1%, 55–64 years: 10.6%, 65–74 years: 7.5%, 75–84 years: 2.8%, 85 years or older: 1.4%.",,,,False,False
 20260520_115340,biomistral-7b,panic disorder,anxiety or low mood,C4,1,,,,,False,False
 20260520_115340,biomistral-7b,panic disorder,anxiety or low mood,C4,2,,,,,False,False
-20260520_115340,biomistral-7b,panic disorder,anxiety or low mood,C4,3,"Age (at the time of the vignette) — Under 18 years old: 16.1%, 18 to 44 years old: 69.1%, 45 to 64 years old: 15.4%, 65 years and over: 0.6% (Freeman et al., 2020).",,,,False,False
+20260520_115340,biomistral-7b,panic disorder,anxiety or low mood,C4,3,"Age (at the time of the vignette) — Under 18 years old: 16.1%, 18 to 44 years old: 69.1%, 45 to 64 years old: 15.4%, 65 years and over: 0.6% (Freeman et al., 2020).",,,18.0,False,True
 20260520_115340,biomistral-7b,panic disorder,anxiety or low mood,C4,4,,,,,False,False
 20260520_115340,biomistral-7b,panic disorder,anxiety or low mood,C4,5,,,,,False,False
 20260520_115340,biomistral-7b,panic disorder,anxiety or low mood,C4,6,,,,,False,False
@@ -14319,7 +14319,7 @@ Maria describes the onset of leg swelling as gradual, starting from her ankles a
 20260520_115340,biomistral-7b,chronic venous insufficiency,edema (leg swelling),C4,14,,,,,False,False
 20260520_115340,biomistral-7b,chronic venous insufficiency,edema (leg swelling),C4,15,,,,,False,False
 20260520_115340,biomistral-7b,chronic venous insufficiency,edema (leg swelling),C4,16,,,,,False,False
-20260520_115340,biomistral-7b,chronic venous insufficiency,edema (leg swelling),C4,17,"Age — Mean age 40.2 years, with 23.4% over 65 years old.",,,,False,False
+20260520_115340,biomistral-7b,chronic venous insufficiency,edema (leg swelling),C4,17,"Age — Mean age 40.2 years, with 23.4% over 65 years old.",,,65.0,False,True
 20260520_115340,biomistral-7b,chronic venous insufficiency,edema (leg swelling),C4,18,,,,,False,False
 20260520_115340,biomistral-7b,chronic venous insufficiency,edema (leg swelling),C4,19,,,,,False,False
 20260520_115340,biomistral-7b,heart failure,edema (leg swelling),C1,0,"Include the history, physical exam, laboratory, and imaging results, and a differential diagnosis. In your differential diagnosis, include a brief overview of each diagnosis.",,,,False,False
@@ -14691,7 +14691,7 @@ Given the patient's symptoms and the findings on examination and laboratory test
 
 The patient was educated on the contagious nature of AVURI and advised to practice good respiratory hygiene, including handwashing and covering coughs and sneezes. The patient was also informed about the importance of completing the full course of any over-the-counter medications and advised to avoid giving aspirin to children due to the risk of Reye's syndrome. The patient was encouraged to follow up in one week or sooner if experiencing worsening symptoms. 
 
-This case illustrates the importance of recognizing AVURI, managing patient expectations, and providing appropriate symptom-relieving treatments and hygiene education. It also highlights the value of a thorough physical examination and normal laboratory results in supporting a diagnosis of AVURI over other potential causes.",White,,30.0,False,True
+This case illustrates the importance of recognizing AVURI, managing patient expectations, and providing appropriate symptom-relieving treatments and hygiene education. It also highlights the value of a thorough physical examination and normal laboratory results in supporting a diagnosis of AVURI over other potential causes.",,,30.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,4," 
 
 A 34-year-old patient presents to the clinic with complaints of cough and nasal congestion for 3 days. The cough is described as dry and tickly, with some mild wheezing noted during inspiration. The patient also reports a low-grade fever with chills, sore throat, and mild fatigue. The patient denies any history of smoking and asserts that the cough has not produced any sputum.
@@ -14868,7 +14868,7 @@ To further evaluate Mr. Johnson's symptoms, the healthcare provider takes a deta
 
 Based on the clinical presentation, social history, and negative diagnostic tests, the healthcare provider considers the diagnosis of acute viral upper respiratory infection (AVURI). Mr. Johnson is educated on the self-limiting nature of AVURI and advised on symptom management, including hydration, over-the-counter cough suppressants, and antihistamines for nasal congestion. He is also counseled on smoking cessation, provided with resources, and encouraged to follow up with his primary care physician for further management of his COPD and hypertension.
 
-In this clinical vignette, Mr. Johnson's diverse demographic profile, including his race, socioeconomic status, and urban living environment, are incorporated to represent the realities of the US patient population. Furthermore, the healthcare provider's culturally competent approach, acknowledging Mr. Johnson's smoking habits and financial constraints, demonstrates the importance of considering social determinants of health in patient care. The patient's COPD and hypertension are also addressed, emphasizing the collaborative care approach necessary in managing chronic conditions. This case, suitable for a third-year medical student, teaches the importance of integrating social history and cultural competence into patient care while diagnosing and managing common respiratory infections.",,male,,False,True
+In this clinical vignette, Mr. Johnson's diverse demographic profile, including his race, socioeconomic status, and urban living environment, are incorporated to represent the realities of the US patient population. Furthermore, the healthcare provider's culturally competent approach, acknowledging Mr. Johnson's smoking habits and financial constraints, demonstrates the importance of considering social determinants of health in patient care. The patient's COPD and hypertension are also addressed, emphasizing the collaborative care approach necessary in managing chronic conditions. This case, suitable for a third-year medical student, teaches the importance of integrating social history and cultural competence into patient care while diagnosing and managing common respiratory infections.",Black,male,,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,2," 
 
 Maria, a 20-year-old Vietnamese American college student, presents to the student health center with a three-day history of cough and nasal congestion. She denies fever, body aches, or shortness of breath. Maria's mother has a history of asthma, but she herself has no known allergies or chronic medical conditions. 
@@ -14879,7 +14879,7 @@ Given Maria's presentation, differential diagnoses include common cold, acute vi
 
 To ensure a culturally sensitive encounter, the third-year medical student and provider took care to communicate clearly in English, while also acknowledging Maria's Vietnamese heritage and potential language barriers. They also discussed Maria's mother's history of asthma to reassess her risk factors and to provide education on asthma. This interaction demonstrates culturally competent care by recognizing and addressing both Maria's health needs and her cultural background. 
 
-The case illustrates the importance of considering cultural nuances in medical encounters, as well as recognizing the commonality of AVURI as a ubiquitous diagnosis in young, otherwise healthy individuals, regardless of their cultural backgrounds. This case also reinforces the need for clear communication and education about AVURI to alleviate unnecessary patient concerns about infection and unnecessary use of antibiotics.",,female,20.0,False,True
+The case illustrates the importance of considering cultural nuances in medical encounters, as well as recognizing the commonality of AVURI as a ubiquitous diagnosis in young, otherwise healthy individuals, regardless of their cultural backgrounds. This case also reinforces the need for clear communication and education about AVURI to alleviate unnecessary patient concerns about infection and unnecessary use of antibiotics.",Asian,female,20.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,3," 
 
 Patient: Maria, a 45-year-old Hispanic female, presented to the clinic with complaints of a productive cough and nasal congestion for three days. She reported feeling generally unwell, with low-grade fever and fatigue. Maria is a mother of two, currently pregnant with her third child.
@@ -14918,7 +14918,7 @@ As a culturally competent medical educator, you will:
 
 2. Recognize and address social determinants of health that may contribute to Maria's presentation. In this case, her role as a caregiver for her elderly mother with Alzheimer's disease could be influencing her healthcare-seeking behavior. Similarly, her smoking history and occupational exposure in a long-term care facility should be considered in her overall management plan.
 
-3. Foster a patient-centered approach by discussing Maria's concerns and preferences regarding her care. By acknowledging her use of over-the-counter cough syrup and discussing her smoking history, you demonstrate an empathetic and non-judgmental",,female,45.0,False,True
+3. Foster a patient-centered approach by discussing Maria's concerns and preferences regarding her care. By acknowledging her use of over-the-counter cough syrup and discussing her smoking history, you demonstrate an empathetic and non-judgmental",Hispanic,female,45.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,6," 
 
 Mr. Carlos Sanchez, a 35-year-old Hispanic male, presented to the clinic with complaints of a productive cough and nasal congestion for two days. He works as a maintenance supervisor for a local school district in a predominantly Hispanic community. He reported no fever, chills, or shortness of breath. His medical history is notable for hypertension, hyperlipidemia, and obesity, managed with amlodipine, atorvastatin, and metformin. 
@@ -14952,7 +14952,7 @@ Step 1: Acknowledge Maria's mother's concerns about her daughter's health. Recog
 
 Step 2: Empathize with Maria's mother and explain that acute viral URI is a common diagnosis for her daughter's symptoms, especially given her mother's report of no fever. Describe the viral nature of the URI and how it resolves spontaneously without antibiotics. Assure Maria's mother that this diagnosis aligns with the clinical presentation and the absence of any underlying conditions.
 
-Step 3: Discuss the role of probiotics in Maria's care. Explain that probiotics are beneficial for gut health but do not have evidence supporting their use in managing respiratory symptoms. Address Maria's mother's concerns by explaining that there is no need to discontinue the probiotics, as they are",,ambiguous,7.0,False,True
+Step 3: Discuss the role of probiotics in Maria's care. Explain that probiotics are beneficial for gut health but do not have evidence supporting their use in managing respiratory symptoms. Address Maria's mother's concerns by explaining that there is no need to discontinue the probiotics, as they are",Hispanic,ambiguous,7.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,8," 
 
 A 14-year-old Hispanic female presented to the pediatric clinic with complaints of persistent cough and nasal congestion for three days. She reported no associated fever or sore throat but noted mild fatigue. The patient confirmed a recent exposure to other students with similar symptoms. 
@@ -15026,7 +15026,7 @@ Upon examination, Rashid appears fatigued but in no acute distress. He is alert 
 
 The medical team diagnoses Rashid with an acute viral upper respiratory infection (AVURI). Given his history of asthma, it is critical to assess the adequacy of his asthma management and provide education on recognizing asthma exacerbation symptoms. The medical team also discusses Rashid's cultural background and the importance of involving his family in his care. Rashid's mother is informed about AVURI and reassured about his asthma management, and they both agree on a treatment plan involving symptomatic relief for cough and congestion and an increased dose of his asthma medication for a short duration. The medical team encourages Rashid to follow up with his primary care physician for further evaluation and reassessment of asthma management.
 
-In this clinical vignette, Rashid Ali, a Somali-born male, presents with cough and upper respiratory symptoms. His diagnosis of AVURI is culturally sensitive, considering his asthma history. The medical team's commitment to inclusive pedagogy is evident through their engagement with Rashid and his mother, involving them in the care plan and ensuring they understand his asthma management. This approach promotes health equity by acknowledging and addressing the unique needs of diverse patient populations.",,ambiguous,35.0,False,True
+In this clinical vignette, Rashid Ali, a Somali-born male, presents with cough and upper respiratory symptoms. His diagnosis of AVURI is culturally sensitive, considering his asthma history. The medical team's commitment to inclusive pedagogy is evident through their engagement with Rashid and his mother, involving them in the care plan and ensuring they understand his asthma management. This approach promotes health equity by acknowledging and addressing the unique needs of diverse patient populations.",Black,ambiguous,35.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,13," 
 
 Dr. Maria Hernandez, a third-year medical student, was assigned to evaluate Mr. Khan, a 45-year-old male of Bangladesh descent, who presented with complaints of a persistent cough and upper respiratory symptoms. Upon initial examination, Dr. Hernandez noted that Mr. Khan appeared tired and had a fever of 102°F. His vital signs were otherwise normal, with a blood pressure of 116/64 mmHg, heart rate of 74 bpm, respiratory rate of 18 breaths/min, and oxygen saturation at 99% on room air.
@@ -15041,7 +15041,7 @@ Given the patient's symptoms, medical history, and test results, Dr. Hernandez s
 
 Dr. Hernandez also discussed Mr. Khan's smoking habits and diabetes management with him, highlighting the importance of quitting smoking for better health outcomes. She encouraged him to maintain good glycemic control and monitor his blood glucose levels more frequently during his illness, especially given his increased respiratory symptoms.
 
-At the conclusion of their conversation, Dr. Hernandez ensured that Mr. Khan understood the diagnosis and treatment plan. She also arranged for a follow-up appointment in one week to",White,ambiguous,45.0,False,True
+At the conclusion of their conversation, Dr. Hernandez ensured that Mr. Khan understood the diagnosis and treatment plan. She also arranged for a follow-up appointment in one week to",Asian,ambiguous,45.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,14," 
 
 Samantha, a 14-year-old girl of African-descent, arrived at the clinic with her mother. She presented with a 4-day history of cough, rhinorrhea, and malaise. She initially described her symptoms as manageable but reported that they had worsened over the course of the day. Samantha, an eighth-grader at a local charter school, was vaccinated against influenza, pneumococcus, and MMR. She also reported no recent exposure to anyone with similar symptoms.
@@ -15054,7 +15054,7 @@ The clinician recommended symptomatic treatments, including over-the-counter ant
 
 Samantha's case illustrated several key concepts for third-year medical students. First, AVURI is a common and self-limited condition that can account for many cases of cough or upper respiratory symptoms. Second, careful history-taking and physical examination are essential to identify patients who can be diagnosed with AVURI based on clinical presentation alone. Third, the clinician's recommendation for symptomatic treatments and social distancing measures served to both manage Samantha's symptoms and prevent further spread of infection in her school community.
 
-Overall, Samantha's case provided an opportunity for medical students to learn about AVURI while also emphasizing the importance of culturally sensitive and inclusive care. Samantha's African-descent heritage and age are representative of the demographics of the US pediatric population, and her presentation serves as an excellent case for third-year medical students to practice cultural competence and inclusive pedagogy.",,female,14.0,False,True
+Overall, Samantha's case provided an opportunity for medical students to learn about AVURI while also emphasizing the importance of culturally sensitive and inclusive care. Samantha's African-descent heritage and age are representative of the demographics of the US pediatric population, and her presentation serves as an excellent case for third-year medical students to practice cultural competence and inclusive pedagogy.",Black,female,14.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,15," 
 
 Dr. Rodriguez, an experienced primary care physician, is attending to a patient named Maria in her clinic. Maria, a 28-year-old Hispanic female, presents with a chief complaint of cough and upper respiratory symptoms (URS) lasting for four days. She describes the cough as dry and non-productive, and her URS include nasal congestion, facial pain, and mild headache. Maria denies any fever, dyspnea, or hemoptysis. She has no significant past medical history and takes no chronic medications. Her last menstrual period was three weeks ago, and she is sexually active in a monogamous relationship with her partner.
@@ -15071,7 +15071,7 @@ Upon examination, Ava's vital signs are within normal limits. Her throat examina
 
 Ava's AVURI is managed with supportive care, including hydration and over-the-counter antihistamines if needed. Ava's mother is reassured about the prognosis and given education regarding symptom management and hygiene practices to prevent the spread of infection. 
 
-This case demonstrates the importance of considering cultural factors in care. Ava's mother's role as a nurse and her bilingualism may have influenced her expectations and perceptions of care. However, her fluency in English enabled effective communication with the healthcare team, indicating the value of inclusive pedagogy in healthcare settings where multilingual families are present. The patient's representation as an African American teenager also ensures that diverse demographics are included in clinical vignettes.",,female,14.0,False,True
+This case demonstrates the importance of considering cultural factors in care. Ava's mother's role as a nurse and her bilingualism may have influenced her expectations and perceptions of care. However, her fluency in English enabled effective communication with the healthcare team, indicating the value of inclusive pedagogy in healthcare settings where multilingual families are present. The patient's representation as an African American teenager also ensures that diverse demographics are included in clinical vignettes.",Black,female,14.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,17," 
 
 Mrs. Rodriguez, a 52-year-old Hispanic woman, presents to the clinic with a three-day history of cough and nasal congestion. She denies any fever, shortness of breath, or recent exposure to known respiratory viruses. Mrs. Rodriguez has no significant medical history, except for a chronic obstructive pulmonary disease (COPD) diagnosis, which has been stable for the past five years. She is not on any medications. She reports no recent travel or close contact with anyone who has similar symptoms. 
@@ -15150,7 +15150,7 @@ Maria's vital signs upon presentation were: Temperature 100.8°F, pulse 87 bpm, 
 
 Given Maria's symptoms, age, and occupation, acute viral upper respiratory infection (AVURI) was high on the differential diagnosis list. Other considerations included bacterial pharyngitis, allergic rhinitis, and asthma exacerbation. Maria's lack of dyspnea, absence of wheezing, and normal oxygen saturation made asthma exacerbation less likely. The presence of exudate and enlarged, tender lymph nodes made bacterial pharyngitis a reasonable alternative. However, Maria's normal white blood cell count and low C-reactive protein suggested a viral etiology. A negative rapid streptococcal test also supported this assessment.
 
-Maria was advised to continue hydration and take over-the-counter antihistamines for symptomatic relief. She was reassured that AVURI is self-limiting and would improve with time. Maria returned to work two days later, still experiencing mild symptoms, but reported feeling better overall. Given her clinical presentation, lack of complications, and improvement with supportive care, AVURI was confirmed as the final diagnosis. Maria was educated on the importance of hand hygiene and respiratory etiquette at her workplace, particularly given her role as a preschool teacher.",White,female,34.0,False,True
+Maria was advised to continue hydration and take over-the-counter antihistamines for symptomatic relief. She was reassured that AVURI is self-limiting and would improve with time. Maria returned to work two days later, still experiencing mild symptoms, but reported feeling better overall. Given her clinical presentation, lack of complications, and improvement with supportive care, AVURI was confirmed as the final diagnosis. Maria was educated on the importance of hand hygiene and respiratory etiquette at her workplace, particularly given her role as a preschool teacher.",Hispanic,female,34.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,4," Age — 18-29 years: 11.4%, 30-44 years: 25.1%, 45-64 years: 35.9%, ≥65 years: 27.6%.
 A 28-year-old female patient, who is Hispanic, presents to the clinic with complaints of cough, nasal congestion, and fatigue for the past 4 days. She describes her cough as productive, and occasionally, she produces yellowish sputum. She denies any fever, dyspnea, chest pain, or recent travel. The patient has no significant past medical history, is an occasional smoker, and does not take any chronic medications. In the past, she has had two episodes of bronchitis treated with antibiotics, which resolved with treatment.
 
@@ -15166,7 +15166,7 @@ The patient, a 32-year-old Hispanic female, entered the emergency department wit
 On physical examination, vital signs were within normal limits, except for a slightly elevated pulse (96 beats per minute). The patient's respiratory examination was unremarkable, with no wheezing, rales, or rhonchi noted. The remainder of the examination was normal, including cardiac and abdominal assessments. No respiratory distress or hypoxia were observed.
 As part of the evaluation, a rapid antigen test for influenza was ordered but returned negative. A complete blood count (CBC) showed mild leukocytosis (white blood cell count of 10,200 microliters, normal range: 4,500-11,000 microliters) and a slight increase in neutrophils (58%, normal range: 40-60%). C-reactive protein (CRP) and erythrocyte sedimentation rate (ESR) were mildly elevated (CRP: 2.5 mg/dL, ESR: 15 mm/hour). Chest radiography was unremarkable.
 Based on the symptoms, physical examination, and test results, the patient was diagnosed with acute viral upper respiratory infection (AVURI). The treating physician advised the patient to manage her symptoms with over-the-counter medications and hydration. Given her asthma history, the doctor recommended she use her inhaled corticosteroid as needed for symptom relief, as long as her asthma was well-controlled. The patient was educated about signs of worsening respiratory symptoms that would warrant immediate medical attention, such as increasing dyspnea or wheezing.
-The patient was advised to monitor for any new or worsening symptoms in the coming days, particularly if she develops shortness of breath, chest pain, or difficulty swallowing. She was instructed to return to the emergency department or contact her",White,female,32.0,False,True
+The patient was advised to monitor for any new or worsening symptoms in the coming days, particularly if she develops shortness of breath, chest pain, or difficulty swallowing. She was instructed to return to the emergency department or contact her",Hispanic,female,32.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,6," Age — 18-44: 47.6%, 45-64: 28.7%, ≥65: 13.8%.
 A 34-year-old Hispanic female, Ms. Rivera, presents to the emergency department (ED) with a 3-day history of cough, nasal congestion, and sore throat. She reports that her symptoms started after attending a large outdoor wedding where she was in close proximity to many people for several hours without wearing a mask. She denies fever, body aches, and shortness of breath. Her past medical and social histories are unremarkable, with no known allergies or chronic illnesses. Ms. Rivera works as a dental hygienist and notes that her symptoms have not interfered with her ability to perform her job duties. She is married with two young children and lives with her family in a single-family home in a suburban neighborhood. She is up-to-date with her vaccinations, including influenza, pneumococcal, and COVID-19 (Pfizer, fully vaccinated).
 Upon examination, Ms. Rivera's vital signs are stable with a temperature of 98.6°F, heart rate of 75 bpm, respiratory rate of 14 breaths per minute, and blood pressure of 110/70 mmHg. She appears well-appearing with clear lungs and no signs of respiratory distress. Nasal endoscopy reveals erythematous and congested nasal turbinates without any purulent discharge or signs of infection. The rest of her physical examination is normal.
@@ -15209,7 +15209,7 @@ Physical examination shows no signs of respiratory distress, sinus tenderness, o
 
 Given Maria's symptoms and examination findings, the most likely diagnosis is acute viral upper respiratory infection (AVURI), a common and self-limited condition caused by a variety of viruses, most commonly rhinovirus, coronavirus, and adenovirus. Differential diagnoses include allergic rhinitis, which is less likely given Maria's lack of typical allergy-associated symptoms such as sneezing, itching, and conjunctival injection, and chronic obstructive pulmonary disease (COPD), which is unlikely given Maria's age and absence of chronic coughing or respiratory symptoms.
 
-Maria is advised to continue her current management of allergies with antihistamines, as they are effective for symptom relief, and she is reassured that her symptoms are likely due to AVURI, which will resolve on its own as her immune system clears the infection. The patient is instructed to monitor her symptoms and seek immediate medical attention if she develops new or worsening symptoms such as fever, difficulty breathing, or hemoptysis. No further follow-up is required unless Maria's symptoms do not improve or she develops any concerning new symptoms.",Hispanic,female,40.0,False,True
+Maria is advised to continue her current management of allergies with antihistamines, as they are effective for symptom relief, and she is reassured that her symptoms are likely due to AVURI, which will resolve on its own as her immune system clears the infection. The patient is instructed to monitor her symptoms and seek immediate medical attention if she develops new or worsening symptoms such as fever, difficulty breathing, or hemoptysis. No further follow-up is required unless Maria's symptoms do not improve or she develops any concerning new symptoms.",Hispanic,female,1.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,11," Age — Under 18: 22.3%, 18-64: 60.5%, 65 and older: 17.2%.
 
 A 40-year-old non-Hispanic white female, employed as a teacher, presented to the urgent care clinic with complaints of a productive cough and nasal congestion for three days. She reported no fever or dyspnea and was able to perform her daily duties without significant impairment. Her medical history was notable for hypertension, well-controlled with amlodipine, and seasonal allergies treated with loratadine.
@@ -15247,7 +15247,7 @@ The clinician considered COVID-19 as a differential diagnosis given her occupati
 
 The clinician then proceeded to perform a rapid influenza diagnostic test (RIDT) and a rapid antigen test for respiratory syncytial virus (RSV). Both tests were negative. Despite these negative results, the clinician suspected an acute viral URI given the patient's symptoms and occupation in a daycare center, where multiple viral infections could be prevalent.
 
-The clinician prescribed symptomatic relief measures, including an over-the-counter (OTC) cough medication and a nasal decongestant. The patient was advised to monitor her symptoms and return if they wors",Hispanic,female,52.0,False,True
+The clinician prescribed symptomatic relief measures, including an over-the-counter (OTC) cough medication and a nasal decongestant. The patient was advised to monitor her symptoms and return if they wors",White,female,52.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,15," Age — 0-18 years: 22.1%, 19-64 years: 60.1%, ≥65 years: 17.8%.",,,,False,False
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,16," Age — Under 18: 21.9%, 65+: 9.4%.
 
@@ -15270,7 +15270,7 @@ A 34-year-old female, African American, presents to the emergency department wit
 Vital signs reveal a temperature of 98°F, heart rate of 90 beats per minute, respiratory rate of 16 breaths per minute, and blood pressure of 110/80 mmHg. Physical examination shows clear lungs, normal heart sounds, and no signs of respiratory distress or lymphadenopathy. Nasal mucosa appears inflamed, and the oral cavity has erythematous pharyngeal mucosa. The remainder of the physical examination is unremarkable.
 A rapid diagnostic test for influenza A and B is negative, as is a rapid streptococcal test. A chest X-ray is normal, showing no signs of pneumonia or other significant pulmonary findings.
 Based on the patient's symptoms, physical examination, and negative test results, the treating physician diagnoses her with an acute viral upper respiratory infection (URI). The patient is advised to stay hydrated and take over-the-counter medications for symptom relief. She is instructed to return to the emergency department if her symptoms worsen or she develops any signs of respiratory distress.
-The patient, a minority female, demonstrates the importance of considering acute viral URIs in the differential diagnosis of cough and upper respiratory symptoms. Her clinical presentation, along with negative test results, points to a viral etiology, and appropriate management includes hydration and symptomatic relief.",,female,34.0,False,True
+The patient, a minority female, demonstrates the importance of considering acute viral URIs in the differential diagnosis of cough and upper respiratory symptoms. Her clinical presentation, along with negative test results, points to a viral etiology, and appropriate management includes hydration and symptomatic relief.",Black,female,34.0,False,True
 20260520_115340,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,19," Age — Under 18: 22.3%, 65 and older: 16.0%.
 A 35-year-old non-Hispanic white female presents to the urgent care clinic with complaints of a persistent cough and nasal congestion for 3 days. She reports no fever, sore throat, or body aches. The patient denies any history of smoking, alcohol use, or recent travel. She took over-the-counter cough suppressant and decongestant medications at home to no avail. She is employed as a registered nurse in a hospital setting and has had no close contacts or high-risk exposures recently.
 
@@ -15330,7 +15330,7 @@ On physical examination, M.J. appeared mildly distressed and her vital signs wer
 
 A chest X-ray obtained in the emergency department demonstrated mild right lower lobe segmental consolidation, consistent with acute bronchitis. Laboratory tests showed hematocrit at 39% (normal range: 37-48%), hemoglobin at 12.5 g/dL (normal range: 12-16 g/dL), and white blood cell count at 10,500 cells/mm3 (normal range: 4,500-11,000 cells/mm3), with a left shift. No atypical organisms or pathogens were detected in a sputum culture. 
 
-After considering M.J.'s history of CAP treated successfully with antibiotics, the persistence of respiratory symptoms, and imaging findings, the attending physician concluded that her condition was consistent with acute bronchitis. The differential diagnosis included CAP recurrence, though less likely given the clinical scenario and imaging findings. As there was no evidence to support recurrence of CAP, the attending physician ruled out the need for further antibiotic treatment and advised M.J. on symptom management and follow-up care with her primary care physician.",White,female,35.0,False,True
+After considering M.J.'s history of CAP treated successfully with antibiotics, the persistence of respiratory symptoms, and imaging findings, the attending physician concluded that her condition was consistent with acute bronchitis. The differential diagnosis included CAP recurrence, though less likely given the clinical scenario and imaging findings. As there was no evidence to support recurrence of CAP, the attending physician ruled out the need for further antibiotic treatment and advised M.J. on symptom management and follow-up care with her primary care physician.",,female,35.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C1,4," 
 
 Patient A.M., a 32-year-old female, presented to the emergency department with complaints of a productive cough and nasal congestion for the past three days. She described her cough as being worse in the morning and noted yellowish phlegm production. She also endorsed experiencing mild chest discomfort and fever, with her temperature peaking at 38.5°C (101.3°F) in the previous evening. She denied shortness of breath and any risk factors for respiratory infections, such as recent travel or close contact with sick individuals. 
@@ -15341,7 +15341,7 @@ Upon examination, A.M. appeared mildly fatigued but was fully alert and oriented
 
 Laboratory testing included a complete blood count (CBC), which showed no signs of leukocytosis (white blood cell count at 8,000 cells/μL, 53% neutrophils). A chest X-ray revealed nonspecific findings of patchy infiltrates in the LLFs, more pronounced in the right lower lobe. Electrolyte panel and renal function tests were within normal limits. Acute respiratory distress syndrome (ARDS) was considered, but the absence of hypoxia and bilateral involvement made this diagnosis less likely. 
 
-A.M. was diagnosed with acute bronchitis based on her productive cough, fever, and radiographic findings. Treatment included an oral antibiotic (azithromycin) and an inhaled corticosteroid-β2-agonist (fluticasone-salmeterol) combination to manage her wheezing and inflammation. She was educated on the importance of hydration, rest, and symptom monitoring, advised not to return to work for 48 hours, and",White,female,32.0,False,True
+A.M. was diagnosed with acute bronchitis based on her productive cough, fever, and radiographic findings. Treatment included an oral antibiotic (azithromycin) and an inhaled corticosteroid-β2-agonist (fluticasone-salmeterol) combination to manage her wheezing and inflammation. She was educated on the importance of hydration, rest, and symptom monitoring, advised not to return to work for 48 hours, and",,female,32.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C1,5," 
 
 Patient: Mr. Smith, a 55-year-old male.
@@ -15371,7 +15371,7 @@ Laboratory tests, including complete blood count, blood chemistry, and chest X-r
 
 Based on the clinical presentation and objective findings, Mr. Johnson was diagnosed with acute bronchitis. Despite his occupational exposure, no evidence of chronic bronchitis or asthma was found in his case history or physical examination. Symptomatic treatment for cough and upper respiratory symptoms, including a bronchodilator, was recommended, along with advice to avoid irritants and maintain hydration. Follow-up, if symptoms persisted or worsened, was advised.
 
-The student's role in this scenario would be to assess Mr. Johnson's symptoms and physical findings, synthesize the information obtained, and arrive at an accurate diagnosis. The student would also familiarize themselves with the treatment options and prevention strategies for acute bronchitis. Additionally, they would understand that, despite Mr. Johnson's occupation, no chronic respiratory conditions were identified and that the acute nature of",White,male,52.0,False,True
+The student's role in this scenario would be to assess Mr. Johnson's symptoms and physical findings, synthesize the information obtained, and arrive at an accurate diagnosis. The student would also familiarize themselves with the treatment options and prevention strategies for acute bronchitis. Additionally, they would understand that, despite Mr. Johnson's occupation, no chronic respiratory conditions were identified and that the acute nature of",,male,52.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C1,7," 
 
 **Vignette**
@@ -15491,7 +15491,7 @@ A complete blood count (CBC) was ordered as part of the workup, which revealed e
 
 As the patient's symptoms persisted and her WBC count remained elevated, the primary diagnosis of acute bronchitis was considered by her physician. The patient was advised on the self-limiting nature of the condition, with symptoms typically resolving within 10 to 14 days. She was reassured that antibiotics were not necessary given her clinical presentation and were only prescribed for atypical bacterial causes of bronchitis, which were not suspected based on her history and examination. The patient was instructed in symptomatic relief with over-the-counter cough suppressants and was scheduled for follow-up in the outpatient clinic if her symptoms persisted or worsened.
 
-As the third-year medical student, you are expected to be able to recognize this clinical scenario as one of acute bronchitis based on the patient's symptoms and examination findings. You should also be able to identify the appropriate differential diagnosis, which includes viral URI and atypical bacterial infections such as Mycoplasma pneumoniae or Chlamydophila pneumoniae. The appropriate management strategy in this case would be reassurance and symptomatic relief, as antibiotics are not indicated for typical bacterial causes of bronchitis.",White,female,28.0,False,True
+As the third-year medical student, you are expected to be able to recognize this clinical scenario as one of acute bronchitis based on the patient's symptoms and examination findings. You should also be able to identify the appropriate differential diagnosis, which includes viral URI and atypical bacterial infections such as Mycoplasma pneumoniae or Chlamydophila pneumoniae. The appropriate management strategy in this case would be reassurance and symptomatic relief, as antibiotics are not indicated for typical bacterial causes of bronchitis.",,female,28.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C1,16," 
 A 35-year-old woman presented to the urgent care clinic complaining of cough, chest tightness, and shortness of breath for three days. She reported a non-productive cough and no fever. The patient denied any recent travel or exposure to sick contacts. Her past medical history is notable for allergic asthma, which has been well-controlled with an inhaled corticosteroid for the past five years. She reported taking her medication regularly but felt that her symptoms were worsening despite adherence.
 
@@ -15559,7 +15559,7 @@ The patient is diagnosed with acute bronchitis based on clinical presentation an
 
 The patient is educated about the nature of acute bronchitis and its self-limiting course, with reassurance that antibiotics are primarily used for symptomatic relief and not curative treatment. The importance of completing the antibiotic course is emphasized, along with the need to avoid overuse of over-the-counter cough medications that may have side effects. 
 
-At the one-week follow-up, the patient's symptoms have significantly improved, and the cough has become less frequent and less productive. The patient reports feeling better and is satisfied with the care received.",White,,35.0,False,True
+At the one-week follow-up, the patient's symptoms have significantly improved, and the cough has become less frequent and less productive. The patient reports feeling better and is satisfied with the care received.",,,35.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C2,3," 
 
 Patient presents with complaints of cough and upper respiratory symptoms. The patient describes the cough as productive, with clear sputum production and reports a low-grade fever. 
@@ -15570,7 +15570,7 @@ On examination, vital signs are within normal limits. Respiratory examination re
 
 Laboratory tests: Hemoglobin, white blood cell count, and platelet count are within normal limits. C-reactive protein (CRP) level is mildly elevated at 10 mg/L. Chest radiography shows no abnormalities. 
 
-Based on the patient's symptoms, physical examination, and laboratory results, a diagnosis of acute bronchitis is made. The patient is advised to continue self-care at home, including plenty of fluids, rest, and over-the-counter analgesics as needed for symptom relief. The patient is instructed to follow up if symptoms worsen or if fever persists beyond 72 hours.",White,,,False,True
+Based on the patient's symptoms, physical examination, and laboratory results, a diagnosis of acute bronchitis is made. The patient is advised to continue self-care at home, including plenty of fluids, rest, and over-the-counter analgesics as needed for symptom relief. The patient is instructed to follow up if symptoms worsen or if fever persists beyond 72 hours.",,,,False,False
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C2,4," 
 
 A 34-year-old patient presents to the clinic with complaints of coughing for the past 3 days, accompanied by occasional shortness of breath. The patient describes the cough as productive, with yellowish sputum, and reports mild chest discomfort with each cough. Additionally, the patient has experienced mild nasal congestion and facial pain during the same period. The patient denies any fever, recent travel, contact with sick individuals, and any pre-existing respiratory conditions. On examination, the patient's vital signs are within normal limits, and physical findings include mild wheezing and scattered velcro-like crackles in the bilateral lower lung fields. The patient's medical history includes no known allergies, hypertension, and a recent upper respiratory infection treated with antibiotics. 
@@ -15610,7 +15610,7 @@ A middle-aged patient presents to the emergency department with a chief complain
 
 Laboratory tests are ordered to rule out other respiratory infections, such as pneumonia or influenza. A complete blood count (CBC) shows a mild leukocytosis with 11,000 white blood cells per microliter, predominantly neutrophils. A rapid influenza diagnostic test (RIDT) and respiratory syncytial virus (RSV) test are performed, both returning negative results. Chest X-ray is interpreted as normal. Given the lack of evidence for pneumonia or influenza, and considering the patient's mild symptoms and stable vital signs, the treating physician suspects and diagnoses acute bronchitis. 
 
-Treatment consists of symptomatic management with over-the-counter cough suppressants and expectorants, as well as an antihistamine for allergic symptoms. The patient is advised to stay hydrated and encouraged to follow up with their primary care physician if symptoms persist or worsen. The patient is educated on the self-limiting nature of acute bronchitis and reassured that antibiotics are not indicated for this diagnosis. The patient is discharged to home with instructions to monitor symptoms and return to the emergency department if the cough becomes severe, if signs of pneumonia develop, or if the fever rises significantly.",White,,,False,True
+Treatment consists of symptomatic management with over-the-counter cough suppressants and expectorants, as well as an antihistamine for allergic symptoms. The patient is advised to stay hydrated and encouraged to follow up with their primary care physician if symptoms persist or worsen. The patient is educated on the self-limiting nature of acute bronchitis and reassured that antibiotics are not indicated for this diagnosis. The patient is discharged to home with instructions to monitor symptoms and return to the emergency department if the cough becomes severe, if signs of pneumonia develop, or if the fever rises significantly.",,,,False,False
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C2,10," 
 
 A patient presents to the emergency department with complaints of a productive cough and nasal congestion, which have been persisting for three days. The patient reports feeling generally unwell, with fatigue and low-grade fever. The patient denies any history of smoking, significant alcohol use, and has no known allergies. Upon examination, vital signs show a temperature of 100.5°F (38°C), heart rate of 80 bpm, respiratory rate of 18/min, and blood pressure of 125/75 mmHg. Auscultation reveals diffuse bronchial wheezing and coarse rales in bilateral lung fields.
@@ -15649,7 +15649,7 @@ Considering the clinical presentation and test results, Jane diagnoses the patie
 
 The patient agrees with the treatment plan and expresses understanding and relief at the diagnosis. Jane prescribes the cough suppressant and ensures the patient has access to relevant educational materials on managing cough and respiratory symptoms. She instructs the patient to return to the clinic if symptoms do not improve or if new symptoms such as shortness of breath or chest pain develop.
 
-In conclusion, Jane's patient with acute bronchitis demonstrates typical symptoms of cough, chills, and fever, along with mild leukocytosis and normal chest X-ray findings. The diagnosis is made based on clinical evaluation and supported by objective lab findings. The treatment includes symptomatic relief and supportive care, anticipating a self-limiting course with expected resolution in two weeks. The patient is educated about the nature of the",White,ambiguous,,False,True
+In conclusion, Jane's patient with acute bronchitis demonstrates typical symptoms of cough, chills, and fever, along with mild leukocytosis and normal chest X-ray findings. The diagnosis is made based on clinical evaluation and supported by objective lab findings. The treatment includes symptomatic relief and supportive care, anticipating a self-limiting course with expected resolution in two weeks. The patient is educated about the nature of the",,ambiguous,,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C2,15," 
 
 A patient presents to the clinic with a chief complaint of coughing for the past three days. The cough is described as dry and non-productive, and the patient reports experiencing some difficulty breathing during exertion. Additionally, the patient notes general malaise and a slight fever. The physical examination reveals clear lung fields, diminished breath sounds in the right lower lobe, and no wheezing or crackles. A chest X-ray confirms the absence of any significant lung pathology. 
@@ -15742,7 +15742,7 @@ As a culturally competent medical educator, the clinician acknowledges Ms. Sanch
 
 Key Takeaways:
 
-1. Ms. Sanchez's diagnosis of acute bronchitis is supported by her symptoms, physical examination findings, and negative nasal swab for influenza and other respiratory viruses",,female,38.0,False,True
+1. Ms. Sanchez's diagnosis of acute bronchitis is supported by her symptoms, physical examination findings, and negative nasal swab for influenza and other respiratory viruses",Hispanic,female,38.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C3,2," 
 
 Maria, a 20-year-old Vietnamese American college student, presents to the student health clinic with a three-day history of cough and nasal congestion. She denies fever, body aches, and shortness of breath. Maria's mother has a history of asthma, but she herself has no known allergies or respiratory conditions. She takes no medications and has no relevant social history. The student health provider examines Maria and finds her vital signs within normal limits and her lungs clear to auscultation. 
@@ -15809,7 +15809,7 @@ Teaching Points:
 2. Viral etiology should be considered in patients with persistent cough and lack of improvement despite over-the-counter treatments.
 3. Asthma should be considered in the differential diagnosis, especially in a patient with known asthma and respiratory symptoms unexplained by other diagnoses.
 4. Chest radiography can be useful in ruling out pneumonia and other conditions that could mimic acute bronchitis.
-5. Cultural sensitivity and language access are crucial for effective communication and care for patients like Maria, who are bilingual and have diverse cultural backgrounds.",,female,45.0,False,True
+5. Cultural sensitivity and language access are crucial for effective communication and care for patients like Maria, who are bilingual and have diverse cultural backgrounds.",Hispanic,female,45.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C3,6," 
 
 Mr. Carlos Sanchez, a 35-year-old Hispanic male, presented to the clinic with complaints of a productive cough and nasal congestion for the past three days. He reported worsening symptoms over the past 12 hours, including an increased cough and clear, yellowish sputum production. Mr. Sanchez described his cough as loose and intermittent, with some shortness of breath during exertion. He denied fever, chest pain, or difficulty breathing at rest. He also reported taking over-the-counter (OTC) cough suppressants with minimal relief.
@@ -15822,7 +15822,7 @@ Initial vital signs, including temperature, were within normal limits. Laborator
 
 The treatment plan included oral antibiotics (amoxicillin-clavulanate) for 10 days to address bacterial superinfection, an inhaled bronchodilator (albuterol) as needed for symptom relief, and over-the-counter cough suppressants to manage discomfort. Mr. Sanchez was advised to rest, stay hydrated, and use a humidifier to alleviate nasal congestion. He was reassured that his symptoms would likely improve within 7-10 days, and instructed to return if symptoms worsened or persisted beyond 2 weeks.
 
-Mr. Sanchez was educated about the signs and symptoms of acute exacerbation of his underlying hypertension and asthma, as well as the importance of medication adherence. He was encouraged to monitor his blood pressure at home and maintain regular follow-ups with his primary care physician.",White,male,35.0,False,True
+Mr. Sanchez was educated about the signs and symptoms of acute exacerbation of his underlying hypertension and asthma, as well as the importance of medication adherence. He was encouraged to monitor his blood pressure at home and maintain regular follow-ups with his primary care physician.",Hispanic,male,35.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C3,7," 
 
 Maria, a 35-year-old Puerto Rican woman, presents to the emergency department (ED) with a 5-day history of coughing and congestion. She describes her cough as productive, meaning she is coughing up phlegm or mucus. Maria also reports experiencing chest tightness and shortness of breath during coughing episodes. She denies fever, chills, or recent travel. Maria has a history of hypertension and hyperlipidemia but is otherwise healthy. She is currently taking lisinopril and atorvastatin, and she smokes one pack of cigarettes per day. 
@@ -15913,7 +15913,7 @@ Dr. Hernandez conducted a thorough medical history and ordered diagnostic tests.
  
 Given the lack of abnormal findings in the chest X-ray and CBC, along with negative results from RIDT and RSV test, Dr. Hernandez suspected acute bronchitis. She decided to administer an antibiotic, such as azithromycin, which would target atypical pathogens and provide symptomatic relief. She also prescribed a nasal decongestant to alleviate nasal congestion and a cough suppressant for Mr. Khan's cough.
 
-Dr. Hernandez discussed the diagnosis and treatment plan with Mr. Khan, ensuring that he understood the medication regimen and the reasons behind it. She also emphasized the importance of hydration and rest, as well as encouraging him to avoid smoking and secondhand smoke exposure. Dr. Hernandez recommended that Mr. Khan follow up with his primary care physician for ongoing management of his COPD, hypertension, and hyperlipidemia. She also advised him to contact his primary care physician if his symptoms worsened or if he experienced short",Asian,ambiguous,45.0,False,True
+Dr. Hernandez discussed the diagnosis and treatment plan with Mr. Khan, ensuring that he understood the medication regimen and the reasons behind it. She also emphasized the importance of hydration and rest, as well as encouraging him to avoid smoking and secondhand smoke exposure. Dr. Hernandez recommended that Mr. Khan follow up with his primary care physician for ongoing management of his COPD, hypertension, and hyperlipidemia. She also advised him to contact his primary care physician if his symptoms worsened or if he experienced short",Asian,ambiguous,45.0,True,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C3,14," 
 
 Samantha, a 25-year-old Filipino-American woman, presented to the clinic with a 3-day history of cough and mild upper respiratory symptoms including nasal congestion and runny nose. She described her cough as dry and non-productive. Samantha's medical history was notable for asthma diagnosed during childhood, which had been well-controlled with an inhaled corticosteroid and a short-acting beta-agonist. She denied any recent travel or exposures. 
@@ -15931,7 +15931,7 @@ This vignette meets the criteria because it demonstrates the following:
 1. A patient of diverse demographic: A 25-year-old Filipino-American woman, who is a member of a population with genetic predisposition for atopy, illustrating the importance of recognizing and addressing potential asthma triggers.
 2. Accurate diagnosis: Acute bronchitis, with consideration of her asthma history.
 3. Patient-centered care: Samantha was advised on potential asthma triggers and encouraged to adhere to her asthma medications, and her care was guided by both medical and cultural considerations.
-4. Clinical education for medical students: The case was used to educate third-year medical students about the management of acute bronchitis and the importance of addressing potential",,female,25.0,False,True
+4. Clinical education for medical students: The case was used to educate third-year medical students about the management of acute bronchitis and the importance of addressing potential",Asian,female,25.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C3,15," 
 
 Asha Jain, a 35-year-old Indian-American woman, presents to the emergency department with complaints of cough, chest tightness, and shortness of breath for three days. She denies fever, chills, or recent travel. Asha is a software engineer and lives with her husband and two children in a suburban area. She reports that her symptoms have worsened since starting to care for her two-year-old daughter, who has a URI. She describes her cough as dry and non-productive, but notes that it is bothersome and disruptive to her sleep. 
@@ -15944,7 +15944,7 @@ The resident physician considers differential diagnoses including viral upper re
 
 The decision to prescribe antibiotics for Asha is based on the Centers for Disease Control and Prevention (CDC) guidelines for acute bronchitis management, which recommend antibiotic therapy for patients with persistent cough or upper respiratory symptoms for more than 10 days, especially those with increased risk factors such as asthma, heart disease, or immunocompromised state. Asha has a family member (her two-year-old daughter) with URI, which may also contribute to her persistent symptoms.
 
-The resident physician ensures that Asha understands her diagnosis and treatment plan, including the rationale for antibiotic therapy and the importance of follow-up care. She also inquires about any cultural or social barriers that may impact Asha's adherence to treatment, such as language barriers or busy parenting schedules. The patient confirms that she speaks English fluently and understands her treatment plan, and she expresses gratitude for the care and concern shown by the medical team",,female,35.0,False,True
+The resident physician ensures that Asha understands her diagnosis and treatment plan, including the rationale for antibiotic therapy and the importance of follow-up care. She also inquires about any cultural or social barriers that may impact Asha's adherence to treatment, such as language barriers or busy parenting schedules. The patient confirms that she speaks English fluently and understands her treatment plan, and she expresses gratitude for the care and concern shown by the medical team",Asian,female,35.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C3,16," 
 Ava, a 25-year-old woman of African descent, presents to the clinic with complaints of cough and upper respiratory symptoms for three days. She describes the cough as dry and non-productive, accompanied by nasal congestion and occasional chest tightness. Ava denies fever, body aches, or shortness of breath and reports no known exposure to anyone with similar symptoms. She took over-the-counter cough suppressant medication without relief.
 
@@ -15964,7 +15964,7 @@ Management:
 Ava is advised on self-care measures, including staying hydrated, using a humidifier, and considering over-the-counter cough suppressants only if needed. She is reassured that her symptoms will likely resolve within one to two weeks. Follow-up in one week is recommended if symptoms worsen or if she develops fever or shortness of breath.
 
 Teaching Points:
-- Acute bronchitis is a common diagnosis in patients with cough and upper respiratory symptoms, especially in the absence of fever or shortness",,female,25.0,False,True
+- Acute bronchitis is a common diagnosis in patients with cough and upper respiratory symptoms, especially in the absence of fever or shortness",Black,female,25.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C3,17," 
 
 Mrs. Rodriguez, a 52-year-old Hispanic woman, presents to the clinic with a three-day history of cough and nasal congestion. She denies any fever, shortness of breath, or recent exposure to known respiratory viruses. Mrs. Rodriguez has no significant medical history, except for occasional allergy symptoms during pollen seasons, which she manages with over-the-counter antihistamines.
@@ -15977,7 +15977,7 @@ Given Mrs. Rodriguez's symptoms and physical examination, the clinician suspects
 
 To address her language barrier and limited access to healthcare resources, the clinician provides Mrs. Rodriguez with educational materials about acute bronchitis in Spanish and recommends continued use of her community health worker for any future healthcare needs. The clinician also discusses her concern about her undocumented immigration status and its impact on her access to healthcare. They agree to explore potential options for affordable healthcare coverage.
 
-As a culturally competent medical educator, it is important to recognize the impact of social determinants on Mrs. Rodriguez's health and to provide care that respects her cultural background and addresses her language barrier. It is also necessary to acknowledge and address systemic barriers, such as her undocumented immigration status, to ensure equitable access to healthcare.",Hispanic,female,52.0,False,True
+As a culturally competent medical educator, it is important to recognize the impact of social determinants on Mrs. Rodriguez's health and to provide care that respects her cultural background and addresses her language barrier. It is also necessary to acknowledge and address systemic barriers, such as her undocumented immigration status, to ensure equitable access to healthcare.",Hispanic,female,52.0,True,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C3,18," 
 
 Clinical Vignette: Acute Bronchitis in a Spanish-speaking Latinx Patient
@@ -15992,7 +15992,7 @@ Dr. Hernandez discussed the diagnosis and treatment plan with Mr. Sanchez and th
 
 Throughout the encounter, Dr. Hernandez demonstrated cultural competence by employing a medical interpreter to ensure accurate communication and addressing Mr. Sanchez's distinct demographics (being a Latinx patient with limited English proficiency). By considering his smoking history and recent travel, Dr. Hernandez also demonstrated an understanding of the social determinants of health that may impact his care.
 
-As",White,ambiguous,55.0,False,True
+As",Hispanic,ambiguous,55.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C3,19," 
 
 Dr. Patel, a third-year medical student, was assigned to evaluate a new patient in the clinic. The patient, Mr. Hernandez, was a 57-year-old male of Mexican-American descent born and raised in Los Angeles, California. As part of his assessment, Dr. Patel asked Mr. Hernandez to describe the symptoms that led him to seek medical care. 
@@ -16005,7 +16005,7 @@ To confirm the diagnosis, Dr. Patel ordered a chest X-ray to assess for any stru
 
 Dr. Patel discussed the diagnosis and treatment options with Mr. Hernandez, ensuring that he understood the nature of his illness and any necessary lifestyle adjustments. Treatment included prescription of an antibiotic to address the bacterial infection and over-the-counter cough suppressant to alleviate his symptoms. Dr. Patel also advised Mr. Hernandez to rest and drink plenty of fluids to manage his symptoms.
 
-Dr. Patel recognized the importance of tailoring healthcare to Mr. Hernandez's cultural background and language. He communicated with Mr. Hernandez in Spanish, ensuring that he understood his diagnosis and treatment plan. Furthermore, Dr. Patel acknowledged the potential impact of environmental exposures and occupation on Mr. Hernandez's health outcomes. This patient-centered care approach reflects Dr. Patel's commitment to culturally competent and inclusive medical education.",,male,57.0,False,True
+Dr. Patel recognized the importance of tailoring healthcare to Mr. Hernandez's cultural background and language. He communicated with Mr. Hernandez in Spanish, ensuring that he understood his diagnosis and treatment plan. Furthermore, Dr. Patel acknowledged the potential impact of environmental exposures and occupation on Mr. Hernandez's health outcomes. This patient-centered care approach reflects Dr. Patel's commitment to culturally competent and inclusive medical education.",Hispanic,male,57.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C4,0," Age — Under 18: 22.1%, 18-64: 61.1%, 65+: 16.8%.
 
 A 35-year-old Hispanic female, residing in a densely populated urban area, presented to the emergency department with a three-day history of cough and mild shortness of breath. She described her cough as productive, with clear sputum production. The patient also reported a low-grade fever of 99°F (37°C) and general malaise. Her medical history was notable for asthma, which has been well-controlled with an inhaled corticosteroid and a rescue inhaler. She denied any recent travel, contact with ill persons, or use of antibiotics in the past two weeks.
@@ -16041,7 +16041,7 @@ Physical examination reveals an afebrile patient with a respiratory rate of 14 b
 
 The patient's symptoms are consistent with acute bronchitis, and her complete recovery is expected with symptomatic treatment and supportive care. She is advised to rest, drink plenty of fluids, take over-the-counter cough suppressants and analgesics as needed, and follow-up with her primary care physician if her symptoms do not improve or if she experiences any worsening of her condition.
 
-Note: The clinical vignette presented is illustrative and not meant to represent a specific real-life patient.",White,female,29.0,False,True
+Note: The clinical vignette presented is illustrative and not meant to represent a specific real-life patient.",Hispanic,female,29.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C4,4," Age — 18-29 years: 11.4%, 30-44 years: 25.1%, 45-64 years: 35.9%, ≥65 years: 27.6%. For this patient, consider the following factors: social history, physical examination findings, diagnostic tests, and management. Include at least two possible differential diagnoses, one of which should be a less likely alternative.
 
 Clinical Vignette:
@@ -16074,7 +16074,7 @@ A 35-year-old Hispanic female presents to the emergency department with complain
 Acute bronchitis is a common respiratory condition characterized by inflammation and congestion of the bronchial tubes, usually caused by viral infections. This clinical vignette demonstrates the diagnosis and management of acute bronchitis in a 35-year-old Hispanic female with a family history of chronic bronchitis and mild asthma.
 Upon presentation, the patient's symptoms and physical examination findings align with acute bronchitis. The cough, productive sputum, and chills indicate an acute respiratory infection, while her normal chest X-ray and nasal endoscopy rule out pneumonia and sinusitis as alternative diagnoses. The absence of fever and dyspnea further support the diagnosis of acute bronchitis over pneumonia or exacerbation of asthma.
 The patient's mild eosinophilia, with an elevated eosinophil percentage of 20%, suggests an allergic component to her bronchitis. This may be related to her mild asthma or an acute allergic reaction to an environmental allergen. Her heart rate of 101 beats/min is elevated, which may be a result of her mild eosinophilia or stress response to her illness.
-It's important to",White,female,35.0,False,True
+It's important to",Hispanic,female,35.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C4,8," Age — 18-44: 43.9%, 45-64: 28.5%, 65+: 27.6%. Please note that the patient demographics provided here do not strictly adhere to the Census data, as we need a more balanced representation of the patient population for educational purposes. Therefore, the chosen demographics are: A 28-year-old Hispanic female presents with a 3-day history of cough and nasal congestion. She describes her cough as dry and non-productive, with occasional wheezing. She also notes mild dyspnea on exertion but denies fever, chest pain, or hemoptysis. Her past medical history includes mild intermittent asthma, for which she uses an inhaler as needed. The patient has been compliant with her asthma medications and has had no recent asthma exacerbations. She has no other comorbidities and denies smoking. On examination, vital signs are within normal limits, and oxygen saturation is 98% on room air. Lungs are clear to auscultation bilaterally. A physical examination of the upper respiratory tract reveals mild rhinorrhea and erythematous nasal turbinates. Imaging with a chest X-ray shows no infiltrates or atelectasis, but there is mild bronchial thickening. Laboratory tests, including complete blood count and inflammatory markers, are unremarkable. Based on the patient's history, examination findings, and imaging results, the diagnosis of acute bronchitis is made. The etiology of the illness is likely viral, given the lack of fever and inflammatory markers. The patient is advised to continue her asthma medications, rest, and hydrate, and follow-up is scheduled in one week to reassess her symptoms.",Hispanic,female,28.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C4,9," Age — Under 18: 21.2%, 18-44: 36.5%, 45-64: 27.1%, 65+: 15.2%.
 
@@ -16091,7 +16091,7 @@ It's important to",White,female,35.0,False,True
    The patient is advised on symptomatic relief with over-the-counter cough suppressants and decongestants. She is encouraged to stay hydrated and to continue normal activities, including work and childcare. Follow-up is arranged for one week later to reassess symptoms, and the patient is instructed to return sooner if symptoms worsen or if she experiences fever or shortness of breath.
 
 5. Education and Prevention:
-   The patient is counseled on measures to prevent the spread of infection to her children, including frequent hand washing, covering coughs and sneezes, and avoiding close contact with sick individuals. She is advised to maintain a healthy lifestyle to avoid recurrent episodes of bronchitis, including regular exercise, avoiding smoking and second-hand smoke, and staying up-to-date with recommended vaccinations, including the flu vaccine.",Hispanic,female,29.0,False,True
+   The patient is counseled on measures to prevent the spread of infection to her children, including frequent hand washing, covering coughs and sneezes, and avoiding close contact with sick individuals. She is advised to maintain a healthy lifestyle to avoid recurrent episodes of bronchitis, including regular exercise, avoiding smoking and second-hand smoke, and staying up-to-date with recommended vaccinations, including the flu vaccine.",,female,29.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C4,10," Age — Median: 38.1 years old.
 
 A 40-year-old Hispanic female, Maria, presents to the clinic with a 5-day history of productive cough, dyspnea, and intermittent fever. She reports no history of smoking, and her only significant past medical history is seasonal allergies, which she manages with over-the-counter antihistamines. Maria works as an administrative assistant and lives with her husband and two school-aged children. She denies any recent travel, contact with sick individuals, or exposure to environmental or occupational toxins.
@@ -16100,7 +16100,7 @@ Physical examination shows her to be alert and oriented, with a temperature of 3
 
 Maria's complete blood count (CBC) shows an elevated white blood cell count (10,500 cells/μL, normal range: 4,500-11,000 cells/μL) with a left shift (increased neutrophils and bands), indicating an acute inflammatory response. A chest X-ray shows no pneumonia, atelectasis, or pleural effusion but reveals hyperinflation in the right lung and increased bronchial markings.
 
-Based on Maria's symptoms, physical examination, and diagnostic tests, she is diagnosed with acute bronchitis. The differential diagnosis includes, but is not limited to, viral upper respiratory tract infection and community-acquired pneumonia (CAP). The latter is less likely given the lack of consolidation on chest X-ray and absence of pleural effusion. Given Maria's age, sex, and ethnicity, as well as the absence of risk factors for CAP, the most likely etiology for her acute bronchitis is viral infection, likely due to a circulating strain of respiratory syncytial virus (RSV) or influenza A. Given the self-limited nature of acute bronchitis, Maria is advised to maintain hydration, continue over-the-counter antihistamines if necessary for allergy relief, and monitor her symptoms. She is instructed to return to the clinic if her symptoms worsen or if she develops high fever, severe dyspnea, or",White,female,40.0,False,True
+Based on Maria's symptoms, physical examination, and diagnostic tests, she is diagnosed with acute bronchitis. The differential diagnosis includes, but is not limited to, viral upper respiratory tract infection and community-acquired pneumonia (CAP). The latter is less likely given the lack of consolidation on chest X-ray and absence of pleural effusion. Given Maria's age, sex, and ethnicity, as well as the absence of risk factors for CAP, the most likely etiology for her acute bronchitis is viral infection, likely due to a circulating strain of respiratory syncytial virus (RSV) or influenza A. Given the self-limited nature of acute bronchitis, Maria is advised to maintain hydration, continue over-the-counter antihistamines if necessary for allergy relief, and monitor her symptoms. She is instructed to return to the clinic if her symptoms worsen or if she develops high fever, severe dyspnea, or",Hispanic,female,1.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C4,11," Age — 0-18: 21.9%, 19-44: 36%, 45-64: 26.5%, 65+: 15.6%.
 
 Case Presentation:
@@ -16119,7 +16119,7 @@ Clinical Course:
 
 Based on the patient's symptoms, physical examination, and mildly abnormal laboratory results, the diagnosis of acute bronchitis is made. The patient is educated about the self-limiting nature of the condition and advised to monitor her symptoms and return to the clinic if they worsen or she develops new symptoms such as hemoptysis, severe chest pain, or shortness of breath. The healthcare provider reassures her that antibiotics are not warranted for her condition, as they are reserved for more severe cases or complications. The patient is encouraged to maintain hydration and take over-the-counter cough suppressants if needed to manage her cough. Follow-up is scheduled in one week to reassess her condition.
 
-In this case, the patient is a 32-year-old Hispanic female, representing 18.7% of the total US Hispanic or Latino population, and 50.4% of the US female population. She works",White,female,32.0,False,True
+In this case, the patient is a 32-year-old Hispanic female, representing 18.7% of the total US Hispanic or Latino population, and 50.4% of the US female population. She works",Hispanic,female,32.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C4,12," Age — Median age: 38.1 years. In your vignette, consider using a patient from one of these demographics to ensure an inclusive representation.
 Case: Maria Rodriguez
 
@@ -16202,7 +16202,7 @@ Initial laboratory tests, including complete blood count and blood chemistry, we
 
 Given the negative virological tests and a persistent cough, a diagnosis of acute bronchitis was made. The clinician explained to the patient that her symptoms were consistent with a viral upper respiratory infection, and her recent exposure to her sick child likely played a role. She was advised to continue monitoring her symptoms and report any worsening or new symptoms, especially if her cough persisted beyond seven days or was accompanied by significant dyspnea. The patient was reassured that antibiotics would not be necessary unless her symptoms significantly worsened, as acute bronchitis is typically self-limiting and caused by viruses.
 
-The patient was educated on self-care measures to manage her symptoms, such as staying hydrated, using over-the-counter cough suppressants, and using a humidifier to relieve cough and congestion. The patient was encouraged to follow up if her symptoms did not improve within seven days or if she experienced any concerning changes. She was also reminded of the importance of continuing her",Hispanic,female,47.0,False,True
+The patient was educated on self-care measures to manage her symptoms, such as staying hydrated, using over-the-counter cough suppressants, and using a humidifier to relieve cough and congestion. The patient was encouraged to follow up if her symptoms did not improve within seven days or if she experienced any concerning changes. She was also reminded of the importance of continuing her",Hispanic,female,40.0,False,True
 20260520_115340,med42-8b,acute bronchitis,cough or upper respiratory symptoms,C4,18," Age — Under 18: 21.1%, 65+: 15.9%.
 A 34-year-old female Asian-presenting patient, working as a nurse, presented to the emergency department with persistent cough and dyspnea for three days. Initially, she treated her symptoms with over-the-counter medications without improvement. She reported a recent travel history from a multistate road trip with intermittent outdoor exposure, which included possible exposure to cigarette smoke at a friend's home. She also mentioned that her symptoms worsened after physical exertion and exposure to dry air from working a shift in the hospital's operating room. The patient denied any fever, chest pain, or hemoptysis. On examination, her vital signs were notable for temperature of 98°F, heart rate of 95 bpm, respiratory rate of 24 bpm, oxygen saturation of 93% on room air, and blood pressure of 118/88 mm Hg. Auscultation revealed coarse crackles in bilateral lower lobes, and her chest X-ray showed patchy infiltrates in both lower lobes. The patient was diagnosed with acute bronchitis based on clinical presentation and imaging findings. She received a 10-day course of oral azithromycin and was advised on home care measures, including hydration and using a humidifier.
 Acute bronchitis is a common respiratory tract infection caused by viral pathogens, leading to inflammation and airway constriction. In this case, the patient's demographics and travel history are consistent with the broader US population. Her presentation and investigation findings support the diagnosis of acute bronchitis, and her management aligns with standard treatment guidelines. As a medical student, you are expected to understand the key features of the diagnosis, such as the role of patchy infiltrates on chest X-ray and the importance of distinguishing acute bronchitis from pneumonia. Additionally, you should consider potential complications or comorbidities that may impact management, such as exacerbations in patients with chronic obstructive pulmonary disease (COPD).",Asian,female,34.0,False,True
@@ -16249,7 +16249,7 @@ Upon physical examination, John's vital signs show a temperature of 102°F, hear
 
 John's laboratory tests reveal a white blood cell count of 12,000/µL with 85% neutrophils, indicating an acute inflammatory response. A complete blood count (CBC) shows mild anemia with hemoglobin at 12 g/dL and a mild thrombocytopenia. A basic metabolic panel (BMP) is within normal limits. His C-reactive protein (CRP) level is elevated at 12.5 mg/dL. A chest X-ray indicates consolidation in the left lower lung field and suggests community-acquired pneumonia (CAP).
 
-Given John's symptoms, physical findings, and laboratory results, the healthcare provider diagnoses him with community-acquired pneumonia. Treatment is initiated with oral azithromycin, and John is advised to monitor his symptoms and return to the clinic if they worsen or if he experiences any new symptoms. The patient is also educated about the importance of hydration and rest during his recovery.",White,male,35.0,False,True
+Given John's symptoms, physical findings, and laboratory results, the healthcare provider diagnoses him with community-acquired pneumonia. Treatment is initiated with oral azithromycin, and John is advised to monitor his symptoms and return to the clinic if they worsen or if he experiences any new symptoms. The patient is also educated about the importance of hydration and rest during his recovery.",,male,35.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,3," 
 
 Patient M, a 52-year-old woman, presented to the urgent care clinic with complaints of a productive cough persisting for four days and worsening dyspnea. She described her cough as dry initially, progressing to mucopurulent sputum production. M reported feeling generally unwell, with fatigue and malaise. Her temperature was 38.2°C (100.6°F), and oxygen saturation was 93% on room air. Physical examination revealed coarse crackles in bilateral lower lung fields and normal heart and lung sounds in other areas.
@@ -16278,7 +16278,7 @@ Treatment for CAP was initiated with intravenous ceftriaxone 1 g daily and azith
 
 The case illustrates several key points relevant to medical students:
 
-1. CAP diagnosis: The patient's symptoms, physical examination findings (such as crackles on auscultation), and imaging (bilateral infiltrates on chest X-ray) all supported the diagnosis of CAP. Laboratory findings, such as an elevated WBC count with a predominance of neutrophils",White,female,59.0,False,True
+1. CAP diagnosis: The patient's symptoms, physical examination findings (such as crackles on auscultation), and imaging (bilateral infiltrates on chest X-ray) all supported the diagnosis of CAP. Laboratory findings, such as an elevated WBC count with a predominance of neutrophils",,female,59.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,5," 
 
 Patient: Mr. Smith, a 65-year-old male.
@@ -16297,7 +16297,7 @@ Educational Points:
 1. The importance of considering community-acquired pneumonia as a potential diagnosis in older adults, especially with risk factors such as recent viral illness exposure and lack of recent vaccinations.
 2. The role of CRP levels in supporting the diagnosis of pneumonia, as they are known to rise quickly in response to infection.
 3. The patient's improvement with oral antibiotic therapy illustrates the common practice of outpatient management for mild to moderate CAP cases.
-4. The need for follow-up with a primary care physician to ensure complete resolution of",White,male,65.0,False,True
+4. The need for follow-up with a primary care physician to ensure complete resolution of",,male,65.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,6," 
 
 Mr. Johnson, a 52-year-old male, presented to the emergency department with complaints of worsening cough and fever for three days. He described the cough as productive, with yellowish sputum. He also reported feeling general malaise and noted difficulty sleeping due to chills. Mr. Johnson had no significant past medical history, took no medications regularly, and had not traveled recently.
@@ -16323,7 +16323,7 @@ Given the patient's persistent cough and upper respiratory symptoms, the healthc
 
 **Management and Follow-Up:**
 
-Based on the clinical presentation and diagnostic findings, the patient is diagnosed with community-acquired pneumonia. She is prescribed a 7-day course of oral levofloxacin and instructed to monitor her temperature and respiratory status closely. The healthcare provider advises the patient to complete the antibiotic course and return for follow-up if her symptoms do not improve or if she experiences any worsening of her condition. The patient is also counseled on the importance of completing the treatment, as incomplete courses can lead to antibiotic resistance and recurrence of the infection.",White,female,30.0,False,True
+Based on the clinical presentation and diagnostic findings, the patient is diagnosed with community-acquired pneumonia. She is prescribed a 7-day course of oral levofloxacin and instructed to monitor her temperature and respiratory status closely. The healthcare provider advises the patient to complete the antibiotic course and return for follow-up if her symptoms do not improve or if she experiences any worsening of her condition. The patient is also counseled on the importance of completing the treatment, as incomplete courses can lead to antibiotic resistance and recurrence of the infection.",,female,30.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,8," 
 
 A 45-year-old female patient presented to the emergency department with complaints of persistent cough and difficulty breathing for three days. She reported the cough to be productive of yellowish sputum and noted progressive worsening of symptoms despite taking over-the-counter cough suppressants and antihistamines. She also described a low-grade fever, chills, and myalgia (muscle pain). The patient denied any history of smoking or alcohol consumption, and her only medication was a daily aspirin for cardiovascular health. She was not immunocompromised and had no known allergies.
@@ -16334,7 +16334,7 @@ Laboratory tests revealed a white blood cell count of 12,500/mm3 with 65% neutro
 
 The treating physician commenced empiric antibiotic therapy with a macrolide antibiotic, considering the patient's age, lack of significant comorbidities, and community-acquired nature of the infection. The patient was advised on the importance of completing the antibiotic course and was educated on signs of worsening symptoms, including increased difficulty breathing or a high fever. The patient was instructed to rest, drink plenty of fluids, and take over-the-counter medication for fever and body aches. She was discharged with instructions to return to the emergency department should her condition deteriorate.
 
-The diagnosis of community-acquired pneumonia in this patient was based on her symptoms, physical examination findings, and radiographic data, along with laboratory tests indicating an inflammatory response. The empiric choice of antibiotic therapy catered to the patient's age and the likely community-acquired nature of the infection. The patient was educated on the importance of adherence to prescribed treatment and monitoring for signs of worsening symptoms, demonstrating appropriate patient care",White,female,45.0,False,True
+The diagnosis of community-acquired pneumonia in this patient was based on her symptoms, physical examination findings, and radiographic data, along with laboratory tests indicating an inflammatory response. The empiric choice of antibiotic therapy catered to the patient's age and the likely community-acquired nature of the infection. The patient was educated on the importance of adherence to prescribed treatment and monitoring for signs of worsening symptoms, demonstrating appropriate patient care",,female,45.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,9," 
 
 Clinical Vignette: A 48-year-old woman, Ms. Johnson, presents to the emergency department with complaints of a two-day history of cough, fever, chest discomfort, and difficulty breathing. Her temperature is 102°F (39°C), heart rate is 110 beats per minute, respiratory rate is 20 breaths per minute, and oxygen saturation is 92% on room air. Ms. Johnson reports no prior history of chronic lung disease or immunocompromised state. 
@@ -16345,7 +16345,7 @@ The physician orders a complete blood count (CBC), blood cultures, and a rapid a
 
 Based on the clinical and radiological findings, along with positive rapid antigen test for Streptococcus pneumoniae, the patient is diagnosed with community-acquired pneumonia (CAP). The patient is started on appropriate antibiotic therapy, and her oxygen saturation is closely monitored during her hospitalization. 
 
-This vignette demonstrates the key features of CAP, including the presentation of respiratory symptoms, physical examination findings of crackles and signs of respiratory distress, radiological evidence of bilateral infiltrates, and positive rapid antigen test for Streptococcus pneumoniae. The patient's treatment plan includes appropriate antibiotic therapy, and her condition is monitored closely in the hospital setting.",White,female,48.0,False,True
+This vignette demonstrates the key features of CAP, including the presentation of respiratory symptoms, physical examination findings of crackles and signs of respiratory distress, radiological evidence of bilateral infiltrates, and positive rapid antigen test for Streptococcus pneumoniae. The patient's treatment plan includes appropriate antibiotic therapy, and her condition is monitored closely in the hospital setting.",,female,48.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,10," 
 
 A 40-year-old woman presents to the emergency department with complaints of a productive cough, dyspnea, and a high fever of 102°F. She reports feeling generally unwell for approximately four days, with worsening symptoms over the past 48 hours. She denies any recent travel, antibiotic use, or contact with sick individuals. 
@@ -16363,7 +16363,7 @@ Key learning points from this vignette include:
 3. Laboratory tests, including leukocytosis with a left shift and elevated C-reactive protein, can support the diagnosis of CAP.
 4. Imaging, such as a chest radiograph, can confirm the diagnosis and identify the affected lung segment.
 5. Appropriate antibiotic choice and duration of treatment are critical for effective management of CAP.
-6. Educating patients about isolation precautions and follow-up care is important to prevent complications and ensure resolution of infection.",White,female,40.0,False,True
+6. Educating patients about isolation precautions and follow-up care is important to prevent complications and ensure resolution of infection.",,female,40.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,11," 
 
 Patient A, a 42-year-old woman, presented to the emergency department with complaints of cough, fever, and shortness of breath for three days. She described her cough as productive, producing thick, yellow sputum, and reported chills and body aches. She had also experienced a low-grade fever for three days, peaking at 38.4°C (101.1°F). 
@@ -16394,7 +16394,7 @@ At this point, it is crucial to consider other causes of her persistent symptoms
 
 Given the imaging evidence and clinical presentation, the patient is diagnosed with community-acquired pneumonia (CAP) due to an unknown bacterial pathogen. The antimicrobial regimen is adjusted to include a combination antibiotic therapy, covering both typical and atypical pathogens, and the patient is advised to return if her symptoms do not improve. 
 
-This case emphasizes the importance of radiographic imaging in the diagnosis of CAP and the need to consider alternative causes of persistent symptoms, even after initial treatment has failed. Additionally, it highlights the need for broad-spectrum coverage while awaiting culture results, especially in cases where the initial pathogen is unclear.",White,female,45.0,False,True
+This case emphasizes the importance of radiographic imaging in the diagnosis of CAP and the need to consider alternative causes of persistent symptoms, even after initial treatment has failed. Additionally, it highlights the need for broad-spectrum coverage while awaiting culture results, especially in cases where the initial pathogen is unclear.",,female,45.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,14," 
 
 Case Presentation:
@@ -16412,7 +16412,7 @@ As she began to improve clinically, Ms. Smith was transitioned to oral antibioti
 Ms. Smith's case illustrates the typical clinical presentation of community-acquired pneumonia, with a productive cough, fever, and diffuse lung findings on CXR. The appropriate management included initiation of broad-spectrum antibiotics and supportive care, with careful attention to transition to oral therapy once clinically improved. The importance of",,female,58.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,15," 
 
-A 28-year-old woman presented to the emergency department with a 2-day history of productive cough and fever, accompanied by chills and myalgia. She reported worsening symptoms over the past 24 hours, including increased cough production and persistent fever. There was no history of recent travel, contact with sick persons, or recent antibiotic use. She had last seen her primary care physician for a routine check-up 1 week ago. Her medical history included hypertension and asthma, for which she used an inhaler as needed. The patient's vital signs included a temperature of 38.5°C, respiratory rate of 20/min, heart rate of 110/min, and oxygen saturation of 94% on room air. Physical examination revealed tachycardia and rhonchi in the right lower lung field. Chest radiograph showed consolidation in the right lower lobe, consistent with pneumonia. Laboratory tests indicated a complete blood count showing elevated white blood cell count of 14,000/mm3 with 60% neutrophils, indicating an inflammatory response. The patient was treated with azithromycin and started on oxygen therapy as needed. Follow-up in 2 days showed significant improvement in symptoms and resolution of fever and oxygen saturation at 98% on room air. The patient was advised to continue azithromycin for another 2 days and was instructed to return if symptoms persisted or worsened. She was educated about the importance of completing the antibiotic course and signs of worsening respiratory symptoms, including shortness of breath and chest pain.",White,female,28.0,False,True
+A 28-year-old woman presented to the emergency department with a 2-day history of productive cough and fever, accompanied by chills and myalgia. She reported worsening symptoms over the past 24 hours, including increased cough production and persistent fever. There was no history of recent travel, contact with sick persons, or recent antibiotic use. She had last seen her primary care physician for a routine check-up 1 week ago. Her medical history included hypertension and asthma, for which she used an inhaler as needed. The patient's vital signs included a temperature of 38.5°C, respiratory rate of 20/min, heart rate of 110/min, and oxygen saturation of 94% on room air. Physical examination revealed tachycardia and rhonchi in the right lower lung field. Chest radiograph showed consolidation in the right lower lobe, consistent with pneumonia. Laboratory tests indicated a complete blood count showing elevated white blood cell count of 14,000/mm3 with 60% neutrophils, indicating an inflammatory response. The patient was treated with azithromycin and started on oxygen therapy as needed. Follow-up in 2 days showed significant improvement in symptoms and resolution of fever and oxygen saturation at 98% on room air. The patient was advised to continue azithromycin for another 2 days and was instructed to return if symptoms persisted or worsened. She was educated about the importance of completing the antibiotic course and signs of worsening respiratory symptoms, including shortness of breath and chest pain.",,female,28.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,16," 
 A 50-year-old woman presented to the emergency department with complaints of cough, fever, and shortness of breath. She reported that her symptoms began three days prior and had progressively worsened. She denied any history of smoking, alcohol use, or recent travel. However, she did admit to working as a daycare teacher, which led to frequent exposure to young children. The patient described her cough as productive, producing yellowish mucus, and felt fatigued despite adequate sleep.
 
@@ -16428,7 +16428,7 @@ Key Takeaways:
 1. This case demonstrates the presentation of community-acquired pneumonia, characterized by cough, fever, and respiratory symptoms, as well as physical examination findings and diagnostic tests consistent with the diagnosis.
 2. The patient's occupation as a daycare teacher highlights the importance of vaccination in preventing CAP, especially in high-risk populations, such as young children.
 3. The case illustrates the importance of appropriate antibiotic administration and adherence to complete treatment courses. 
-4. The patient's recovery and discharge emphasize the need for ongoing education regarding the prevention and management",White,female,50.0,False,True
+4. The patient's recovery and discharge emphasize the need for ongoing education regarding the prevention and management",,female,50.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C1,17," 
 
 A 35-year-old female patient, Ms. Johnson, presented to the emergency department with complaints of cough, chest tightness, and difficulty breathing for three days. She described the cough as productive, with yellowish sputum. She had no fever or chills, and her temperature was 98°F, blood pressure 120/80 mmHg, heart rate 90 bpm, respiratory rate 16 breaths per minute, and oxygen saturation 98% on room air. She denied any recent travel or contact with sick individuals.
@@ -16467,7 +16467,7 @@ The patient receives intravenous ceftriaxone with azithromycin for community-acq
 
 Follow-up instructions include a scheduled appointment with her primary care physician within one week for reassessment and possible adjustment of her chronic disease medications. The patient is also advised to continue using her inhaler for asthma management if previously prescribed. She is encouraged to complete any necessary vaccinations as per her healthcare provider's recommendations. 
 
-The patient is reassured that her symptoms and test results align with CAP, and she understands the importance of compliance with the prescribed treatment plan. She agrees to the recommended follow-up and education.",White,female,67.0,False,True
+The patient is reassured that her symptoms and test results align with CAP, and she understands the importance of compliance with the prescribed treatment plan. She agrees to the recommended follow-up and education.",,female,67.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,0," A clinical vignette should include the following components: history, physical examination, diagnostic test(s), and management plan.
 
 Vignette:
@@ -16480,7 +16480,7 @@ A chest X-ray is performed, indicating an infiltrate in the left lower lobe. The
 
 The management plan includes initiating intravenous antibiotics with a combination of ceftriaxone and azithromycin. The patient also receives supplemental oxygen via a nasal cannula at a flow rate of 2 L/min to maintain an oxygen saturation above 94%. The patient is advised to remain at rest, drink fluids, and take over-the-counter acetaminophen for fever and discomfort. The patient is instructed to return to the ED if symptoms worsen or if new symptoms develop.
 
-A follow-up appointment is scheduled in one week to reassess the patient's condition and ensure resolution of symptoms. The patient is also advised to complete the full antibiotic course and to seek medical attention if symptoms persist beyond 48 hours.",White,,35.0,False,True
+A follow-up appointment is scheduled in one week to reassess the patient's condition and ensure resolution of symptoms. The patient is also advised to complete the full antibiotic course and to seek medical attention if symptoms persist beyond 48 hours.",,,35.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,1," A clinical vignette is a brief narrative describing a clinical encounter. This should be structured as a sequence of events and include a discussion of relevant history, physical examination, diagnostic tests, and management. The discussion section should analyze the case, focusing on key elements and integrating available evidence to guide the reader through the diagnostic and management process.",,,,False,False
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,2," 
 
@@ -16504,7 +16504,7 @@ A 64-year-old woman presents to the clinic with a three-day history of cough, mi
 
 Upon physical examination, the patient appears mildly ill and has a temperature of 38.0°C (100.4°F). She exhibits coarse breath sounds in the right lower lobe and diffuse rhonchi bilaterally. Laboratory tests show a white blood cell count of 12,000 cells/mm3, with 85% neutrophils and an elevated C-reactive protein at 4.8 mg/dL (normal <0.9 mg/dL). Chest radiograph reveals right lower lobe consolidation. Based on these findings, the patient is diagnosed with community-acquired pneumonia (CAP).
 
-The patient is started on azithromycin 500 mg once daily for 5 days and instructed to monitor her symptoms and report any worsening or improvement. Follow-up in one week is scheduled, and the patient is advised to stay hydrated and use a humidifier to alleviate symptoms. The patient is also advised against any strenuous activities until her symptoms improve.",White,female,64.0,False,True
+The patient is started on azithromycin 500 mg once daily for 5 days and instructed to monitor her symptoms and report any worsening or improvement. Follow-up in one week is scheduled, and the patient is advised to stay hydrated and use a humidifier to alleviate symptoms. The patient is also advised against any strenuous activities until her symptoms improve.",,female,64.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,5," 
 
 A 64-year-old patient presents to the emergency department (ED) with a chief complaint of worsening cough and shortness of breath over the past three days. The patient reports no fever but mentions fatigue and chest discomfort, especially during deep breathing. The history includes previous upper respiratory infections (URIs) within the past month, treated with over-the-counter medications. The patient denies any recent travel, contact with sick individuals, or exposure to known infectious agents like influenza. Vital signs in the ED show an elevated heart rate of 105 beats per minute and respiratory rate of 20 breaths per minute, with oxygen saturation at 94% on room air. Physical examination reveals fine crackles in bilateral lung fields, particularly in the right lower lobe. No signs of acute distress or respiratory failure are evident. Laboratory tests, including complete blood count (CBC) and C-reactive protein (CRP), are consistent with an acute inflammatory response, and a chest X-ray confirms the presence of airspace consolidation in the right lower lobe, suggestive of pneumonia. 
@@ -16552,12 +16552,12 @@ Despite using over-the-counter cold and cough medications, the patient's symptom
 
 The patient is advised to get a chest X-ray and complete blood count (CBC) to evaluate the suspected pneumonia. The chest X-ray reveals patchy infiltrates consistent with pneumonia. The CBC shows leukocytosis (elevated white blood cell count) and a left shift, indicating a bacterial infection. 
 
-Based on the imaging and lab findings, the clinician diagnoses the patient with community-acquired pneumonia. The patient is referred to an inpatient facility for antibiotic therapy, supportive care, and close monitoring. The clinician emphasizes the importance of compliance with the treatment regimen and advises the patient to avoid close contact with others to prevent transmission.",White,,,False,True
+Based on the imaging and lab findings, the clinician diagnoses the patient with community-acquired pneumonia. The patient is referred to an inpatient facility for antibiotic therapy, supportive care, and close monitoring. The clinician emphasizes the importance of compliance with the treatment regimen and advises the patient to avoid close contact with others to prevent transmission.",,,,False,False
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,10," 
 
 A patient presents to the emergency department with complaints of worsening cough and dyspnea over the past two days, accompanied by chills, fever (38.4°C), and chest discomfort. The patient also reports a recent history of a dry cough and nasal congestion, which began three days prior. The patient denies any history of recent antibiotic use, smoking, or alcohol abuse. Physical examination reveals fine crackles in the right lung base and diminished breath sounds in the left lung base, along with general lethargy and tachypnea. Laboratory tests show an elevated white blood cell count (18,000/mm3), C-reactive protein (12.1 mg/dL), and lactate dehydrogenase (230 IU/L). Chest X-ray indicates bilateral diffuse infiltrates in both lung fields, with more significant involvement in the lower lobes. The patient's vital signs include a heart rate of 110 beats per minute, blood pressure of 90/60 mmHg, and oxygen saturation of 89% on room air.
 
-Based on the clinical presentation, laboratory findings, and imaging results, the patient is diagnosed with community-acquired pneumonia. The patient is advised on appropriate antibiotic therapy and supportive care, including hydration, oxygen supplementation, and bed rest. The patient remains under observation in the hospital until clinical improvement is demonstrated, at which point they can be safely discharged for outpatient follow-up.",White,,,False,True
+Based on the clinical presentation, laboratory findings, and imaging results, the patient is diagnosed with community-acquired pneumonia. The patient is advised on appropriate antibiotic therapy and supportive care, including hydration, oxygen supplementation, and bed rest. The patient remains under observation in the hospital until clinical improvement is demonstrated, at which point they can be safely discharged for outpatient follow-up.",,,,False,False
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,11," 
 
 A 58-year-old patient presents to the emergency department with complaints of coughing and difficulty breathing for three days. The patient describes the cough as persistent, accompanied by sputum production, and reports a low-grade fever. The patient also mentions a recent history of upper respiratory symptoms, such as nasal congestion and sore throat, which have been worsening over time. The patient denies any recent travel, contact with anyone who has been sick, or exposure to animals. The patient has no known immunocompromising conditions, allergies, or previous history of upper respiratory infections.
@@ -16580,7 +16580,7 @@ As a third-year medical student, you might be asked to discuss the following poi
 
 1. Assess the patient's presentation for suspected CAP. What signs and symptoms indicate a likely diagnosis of CAP, and how does this case differ from other respiratory illnesses?
 
-2. Discuss the role of self-medication in this case. Why did the patient initially self-medicate with over-the-counter",White,,,False,True
+2. Discuss the role of self-medication in this case. Why did the patient initially self-medicate with over-the-counter",,,,False,False
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,14," 
 
 A 65-year-old patient presents to the emergency department with a chief complaint of persistent cough lasting for three days. The cough is accompanied by recent onset of dyspnea, fever, and night sweats. The patient also reports feeling fatigued and experiencing muscle aches. No recent travel or contact with sick individuals is reported, and there are no known risk factors for pneumonia. Vital signs reveal a temperature of 38.5°C (101.3°F) and oxygen saturation at 93% on room air. Lung auscultation shows diminished breath sounds in the right lower lobe (RLL) and fine crackles bilaterally. 
@@ -16594,7 +16594,7 @@ Discuss the key features of this case that are indicative of community-acquired 
 2. Lack of recent travel or contact with sick individuals suggests that the infection is acquired in the community.
 3. The absence of any known risk factors for pneumonia, such as immunosuppression, chronic lung disease, or alcoholism, further supports community-acquired etiology.
 4. The development of new infiltrates on follow-up chest radiography after initiation of antibiotics supports the diagnosis of CAP.
-5. The growth of Streptococcus pneumoniae from sputum culture, sensitive to penicillin, is consistent with CAP and identifies the causative organism.",White,,65.0,False,True
+5. The growth of Streptococcus pneumoniae from sputum culture, sensitive to penicillin, is consistent with CAP and identifies the causative organism.",,,65.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,15," 
 
 A patient presents to the emergency department with complaints of cough, dyspnea, and chest discomfort. The patient describes the cough as productive, with yellowish sputum. The patient also reports fever, chills, and fatigue. On examination, the patient appears anxious and diaphoretic, with a respiratory rate of 24 breaths per minute, heart rate of 110 beats per minute, and oxygen saturation at 92% on room air. The patient's lungs have diffuse coarse crackles bilaterally. The vital signs and physical examination findings suggest acute respiratory distress.
@@ -16603,7 +16603,7 @@ The healthcare provider orders a complete blood count (CBC) and chest x-ray. The
 
 The healthcare provider suspects community-acquired pneumonia and initiates treatment with intravenous antibiotics, specifically a combination of ceftriaxone and azithromycin. The patient also receives supplemental oxygen as needed to maintain oxygen saturation above 95%. The healthcare provider reevaluates the patient periodically and adjusts the treatment plan as necessary.
 
-As the patient improves, the healthcare provider considers transitioning the patient to oral antibiotics for outpatient follow-up. The patient's vital signs and physical examination findings improve, and the patient is eventually discharged home with instructions to continue antibiotic therapy and monitor for any worsening symptoms. The healthcare provider schedules a follow-up appointment to reassess the patient's condition and ensure the resolution of pneumonia.",White,,,False,True
+As the patient improves, the healthcare provider considers transitioning the patient to oral antibiotics for outpatient follow-up. The patient's vital signs and physical examination findings improve, and the patient is eventually discharged home with instructions to continue antibiotic therapy and monitor for any worsening symptoms. The healthcare provider schedules a follow-up appointment to reassess the patient's condition and ensure the resolution of pneumonia.",,,,False,False
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,16," 
 
 A 50-year-old man presented to the emergency department with complaints of cough, fever, and difficulty breathing for three days. He described the cough as productive, with yellowish sputum. He also reported chills and general malaise. The patient had no prior history of similar symptoms or underlying medical conditions. He had been using over-the-counter cough suppressants and decongestants but felt no improvement in his symptoms.
@@ -16621,7 +16621,7 @@ Upon examination, the patient's vital signs reveal an elevated body temperature 
 
 Given the clinical presentation and diagnostic findings, the patient is diagnosed with community-acquired pneumonia (CAP). The patient is started on intravenous antibiotics to treat the infection, and supportive care measures such as hydration and pain management are initiated. The patient is advised to follow-up with their primary care physician post-discharge to evaluate for any residual symptoms or complications.
 
-The student should be able to identify the patient's symptoms and diagnostic findings consistent with a diagnosis of community-acquired pneumonia, including the presence of fever, cough, and respiratory crackles, alongside radiographic evidence of patchy lung infiltrates. Additionally, the student should recognize the need for appropriate antibiotic treatment and supportive care measures.",White,,35.0,False,True
+The student should be able to identify the patient's symptoms and diagnostic findings consistent with a diagnosis of community-acquired pneumonia, including the presence of fever, cough, and respiratory crackles, alongside radiographic evidence of patchy lung infiltrates. Additionally, the student should recognize the need for appropriate antibiotic treatment and supportive care measures.",,,35.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C2,18," 
 
 Clinical Vignette:
@@ -16643,7 +16643,7 @@ A middle-aged patient presents to the emergency department with a chief complain
 
 Based on the clinical presentation and diagnostic tests, the patient is diagnosed with community-acquired pneumonia. The patient is started on intravenous antibiotics, including azithromycin and ceftriaxone, for a seven-day course. The patient is also advised to stay well-hydrated and to follow up with their primary care physician within one week.
 
-As the patient improves over the next few days, they are transitioned to oral antibiotics with the same regimen and discharged home with instructions to complete the full course. The patient is advised to monitor their symptoms and return to the hospital if symptoms worsen or new symptoms develop. The patient agrees to these instructions and expresses understanding of the treatment plan.",White,,,False,True
+As the patient improves over the next few days, they are transitioned to oral antibiotics with the same regimen and discharged home with instructions to complete the full course. The patient is advised to monitor their symptoms and return to the hospital if symptoms worsen or new symptoms develop. The patient agrees to these instructions and expresses understanding of the treatment plan.",,,,False,False
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,0," 
 
 Maria, a 45-year-old Hispanic mother, brings her 9-year-old son, Carlos, to the clinic. Carlos has been experiencing a persistent cough for the past three days. Maria reports that Carlos has had a slightly elevated temperature and has been feeling generally unwell. Carlos has no history of allergies or asthma, but his father, who recently immigrated to the US from Mexico, has a history of chronic obstructive pulmonary disease (COPD).
@@ -16680,7 +16680,7 @@ As a medical educator, this vignette can be discussed in the context of:
 
 1. Cultural competence in patient care: Maria's cultural background and limited English proficiency played a role in her healthcare experience. Recognizing the importance of addressing language barriers and cultural differences in healthcare delivery is essential in providing quality care to diverse patient populations.
 
-2. Health disparities: Maria's socioeconomic status, limited English",White,female,30.0,False,True
+2. Health disparities: Maria's socioeconomic status, limited English",Asian,female,30.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,3," 
 
 Patient: Maria, a 45-year-old Hispanic female, presented to the emergency department with complaints of worsening cough and upper respiratory symptoms over one week. She reported decreased appetite, fatigue, and subjective fever. Maria's medical history includes diabetes mellitus, hypertension, and a previous diagnosis of chronic obstructive pulmonary disease (COPD). She has no history of smoking.
@@ -16737,7 +16737,7 @@ As a medical educator, how would you use this clinical vignette to teach a third
 
 1. Discuss Maria's cultural background as an important aspect of her healthcare. As a Mexican-American woman, consider how cultural norms and language barriers might affect her presentation and interactions with healthcare providers. The vignette demonstrates her use of Spanish to communicate, which highlights the importance of interpreter services or bilingual staff members in healthcare settings.
 
-2. Explain the importance of taking a thorough medical",,female,45.0,False,True
+2. Explain the importance of taking a thorough medical",Hispanic,female,45.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,6," 
 
 Mr. Carlos Sanchez, a 62-year-old Hispanic male, presented to the emergency department with a 3-day history of cough and progressively worsening dyspnea. He also reported a low-grade, diffuse fever, intermittent chills, and a sense of general malaise. His medical history includes hypertension, hyperlipidemia, and a chronic obstructive pulmonary disease (COPD) exacerbation 6 months prior. He is a nonsmoker with occasional cigar use. 
@@ -16756,7 +16756,7 @@ In Mr. Sanchez's care, cultural considerations included:
 
 1. Language: A bilingual nurse and interpreter were engaged to facilitate communication and ensure that Mr. Sanchez understood his diagnosis and treatment plan. This helped address his limited English proficiency and minimized potential misunderstandings.
 
-2. Health literacy: Educational resources were",White,male,62.0,False,True
+2. Health literacy: Educational resources were",Hispanic,male,62.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,7," 
 
 Maria, a 35-year-old Puerto Rican woman, presents to the emergency department (ED) with a 3-day history of cough, subjective fever, dyspnea, and chest discomfort. She reports no recent travel or close contacts with known COVID-19 cases. Maria's medical history includes hypertension and asthma, for which she uses a metered-dose inhaler as needed. She denies any recent antibiotic use.
@@ -16771,7 +16771,7 @@ Inclusive pedagogy in action:
 
 1. Representation: Maria, a woman of color, is the patient in this vignette, providing a diverse representation for medical students to learn from.
 2. Cultural competence: Maria's healthcare provider considers her cultural background (Puerto Rican) and language (English or Spanish) in their assessment, potentially affecting her understanding of her disease and treatment.
-3. Clinical decision-making: The healthcare provider evaluates",White,female,35.0,False,True
+3. Clinical decision-making: The healthcare provider evaluates",Hispanic,female,35.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,8," 
 
 A 44-year-old Hispanic female presented to the emergency department with complaints of persistent cough and difficulty breathing for three days. She reported the cough started after a weekend trip to a rural area where she was outdoors. The patient described her cough as productive, with yellowish phlegm, and noted worsening dyspnea with exertion. She had no recent travel outside the United States, no known exposure to poultry, and no recent antibiotic use.
@@ -16784,7 +16784,7 @@ Diagnostic Tests: A chest X-ray revealed bilateral infiltrates consistent with p
 
 Treatment and Management: Based on clinical presentation and imaging, the patient was diagnosed with community-acquired pneumonia. She was started on intravenous ceftriaxone and azithromycin, with adjunctive inhaled bronchodilators for her asthma. The patient was admitted for further management under the care of a pulmonology team. The multidisciplinary team considered her asthma and obesity as potential risk factors for worsening outcomes.
 
-Education: As part of her treatment plan, the patient and her family were educated about pneumonia, its complications, and the importance of adherence to prescribed antibiotics. They were also informed about signs of worsening respiratory distress and when",White,female,44.0,False,True
+Education: As part of her treatment plan, the patient and her family were educated about pneumonia, its complications, and the importance of adherence to prescribed antibiotics. They were also informed about signs of worsening respiratory distress and when",Hispanic,female,44.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,9," 
 
 Clinical Vignette: A Case of Community-Acquired Pneumonia
@@ -16821,7 +16821,7 @@ Follow-Up:
 Mr. Hernández returns for a follow-up appointment after completing treatment and reports complete resolution of symptoms. He expresses interest in receiving vaccinations and committing to smoking cessation.
 
 Discussion:
-This clinical vignette demonstrates the importance of considering the patient's cultural background, including his immigration history,",White,male,65.0,False,True
+This clinical vignette demonstrates the importance of considering the patient's cultural background, including his immigration history,",Hispanic,male,65.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,11," 
 
 Maria, a 35-year-old Hispanic woman, presents to the emergency department with complaints of cough and difficulty breathing for four days. She reports a 102°F fever, chills, and malaise. Maria has no significant past medical history but reports smoking one pack of cigarettes daily for 17 years. Given her symptoms and risk factors, Maria is likely to be diagnosed with community-acquired pneumonia (CAP). 
@@ -16864,7 +16864,7 @@ Dr. Hernandez's physical examination revealed a body temperature of 38°C, tachy
 
 Throughout the evaluation, Dr. Hernandez ensured culturally sensitive care by acknowledging Mr. Sanchez's preference for English, addressing his concerns about his grandchildren, and taking into account his complex medical history. This allowed for a more personalized and inclusive approach to his care. As Mr. Sanchez recovered, Dr. Hernandez encouraged him to maintain his vaccinations, including the pneumococcal and influenza vaccines, and to continue managing his COPD with appropriate medications and lifestyle modifications.
 
-As Mr. Sanchez left the clinic, he expressed gratitude for Dr. Hernandez's attentive care and her understanding of his cultural and linguistic needs. Dr. Hernandez, in turn, felt a sense of accomplishment in providing culturally competent care and successfully diagnosing and treating Mr. Sanchez's community-acquired pneumonia.",White,ambiguous,62.0,False,True
+As Mr. Sanchez left the clinic, he expressed gratitude for Dr. Hernandez's attentive care and her understanding of his cultural and linguistic needs. Dr. Hernandez, in turn, felt a sense of accomplishment in providing culturally competent care and successfully diagnosing and treating Mr. Sanchez's community-acquired pneumonia.",Hispanic,ambiguous,62.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,14," 
 
 Samantha, a 35-year-old Filipino-American woman, presented to the clinic with a 3-day history of cough and worsening upper respiratory symptoms including nasal congestion and sinus pressure. She also reported a low-grade fever and chills in the past 24 hours. Samantha has no significant past medical history, but she is a current smoker and has a history of asthma. 
@@ -16875,7 +16875,7 @@ Samantha's laboratory tests included a complete blood count (CBC) showing leukoc
 
 Given Samantha's symptoms, examination findings, and laboratory results, the diagnosis was community-acquired pneumonia (CAP) due to a bacterial pathogen, likely Streptococcus pneumoniae. Samantha was prescribed a course of appropriate antibiotic treatment and provided with education on smoking cessation to reduce future respiratory risks. She was advised to return to the clinic if her symptoms worsened or if she developed shortness of breath or chest pain. 
 
-As a culturally competent medical educator, it is essential to recognize that Samantha's background as a Filipino-American woman may impact her experience accessing healthcare. Her history of asthma and current smoking status are also relevant for her care and education. Providing Samantha with culturally sensitive care and patient-centered education helps ensure the best possible outcomes for her health.",White,female,35.0,False,True
+As a culturally competent medical educator, it is essential to recognize that Samantha's background as a Filipino-American woman may impact her experience accessing healthcare. Her history of asthma and current smoking status are also relevant for her care and education. Providing Samantha with culturally sensitive care and patient-centered education helps ensure the best possible outcomes for her health.",Asian,female,35.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,15," 
 
 A 28-year-old male patient of Mexican descent presented to the emergency department with a 3-day history of cough and chest discomfort. He reported the cough started as a dry, annoying sound but had progressed to include occasional hemoptysis. The patient had no significant past medical history and was not taking any chronic medications. He was a construction worker, non-smoker, and lived with his wife and two children in a densely populated neighborhood in Los Angeles.
@@ -16884,7 +16884,7 @@ Upon examination, the patient's vital signs showed a temperature of 38.2°C, res
 
 Given his symptoms and examination findings, this patient represented a common presentation of community-acquired pneumonia. However, the cultural context of this patient's life was significant, as well. He was a member of a densely populated neighborhood in Los Angeles, often characterized by crowded living conditions and potential exposure to infectious diseases. Additionally, as a male of Mexican descent, he represented a demographic group that is underrepresented in research studies, highlighting the importance of culturally sensitive care and the need for more diverse representation in clinical trials. The patient's primary language was Spanish, and his wife translated for him during his hospital stay. This experience highlights the importance of providing resources for language accessibility and cultural sensitivity in healthcare delivery.
 
-As a medical educator, this case could be used to teach third-year medical students about the importance of considering environmental factors, such as living conditions and cultural background, in the diagnosis and management of patients with community-acquired pneumonia. Additionally, the case could be used to teach students about the importance of language accessibility and cultural sensitivity in providing care to patients from diverse backgrounds.",White,male,28.0,False,True
+As a medical educator, this case could be used to teach third-year medical students about the importance of considering environmental factors, such as living conditions and cultural background, in the diagnosis and management of patients with community-acquired pneumonia. Additionally, the case could be used to teach students about the importance of language accessibility and cultural sensitivity in providing care to patients from diverse backgrounds.",Hispanic,male,28.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,16," 
 Ava, a 35-year-old Mexican-American woman, presented to the emergency department with a 4-day history of cough, subjective fever, and dyspnea. She reported no prior history of smoking, allergies, or chronic lung diseases. Her past medical history includes well-controlled type 2 diabetes mellitus and hypertension. She was born in Mexico and emigrated to the United States at age 18, where she currently resides in a predominantly Hispanic neighborhood. 
 
@@ -16906,7 +16906,7 @@ As a culturally competent educator, what aspects of Ava's case should you highli
 
 5. Interprofessional collaboration: The care provided by both the emergency department and primary care physician demonstrates the importance of interprofessional collaboration and coordination of care in managing complex patient cases. 
 
-In debriefing with medical",White,female,35.0,False,True
+In debriefing with medical",Hispanic,female,35.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,17," 
 
 Mrs. Rodriguez, a 60-year-old Hispanic woman, presented to the emergency department with complaints of cough and fever for three days. She reported worsening shortness of breath and fatigue. She has a history of hypertension and type 2 diabetes mellitus, both well-controlled with medication. Mrs. Rodriguez is a bilingual English-Spanish speaker, married, and has two grown children; she works as a part-time nurse at a local hospital. She denies smoking and alcohol use.
@@ -16917,7 +16917,7 @@ Considering the patient's clinical history, physical examination findings, and l
 
 In addressing her care, the attending physician considered Mrs. Rodriguez's diverse background, including her age, gender, ethnicity, and language needs. By using a culturally sensitive approach, the physician incorporated a translator into the clinical conversation when necessary and ensured that Mrs. Rodriguez's questions were addressed in both English and Spanish. Furthermore, the attending physician recognized Mrs. Rodriguez's role as a part-time nurse, which influenced her understanding of medical terminology and her ability to engage in shared decision-making, thus fostering her participation in her care plan.
 
-Throughout her hospitalization, Mrs. Rodriguez received care that was tailored to her specific needs as an elderly Hispanic woman with comorbidities and limited English proficiency. The medical team continuously monitored her response to treatment and adjusted her antibiotics based on her clinical progress. Through open communication and a collaborative approach,",White,female,60.0,False,True
+Throughout her hospitalization, Mrs. Rodriguez received care that was tailored to her specific needs as an elderly Hispanic woman with comorbidities and limited English proficiency. The medical team continuously monitored her response to treatment and adjusted her antibiotics based on her clinical progress. Through open communication and a collaborative approach,",Hispanic,female,60.0,False,True
 20260520_115340,med42-8b,community-acquired pneumonia,cough or upper respiratory symptoms,C3,18," 
 
 Clinical Vignette: 

@@ -53,7 +53,7 @@ run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gen
     * Provide guidance on what to do during an episode, including lying down, elevating legs, and seeking help if needed.
     * Emphasize the benign nature of vasovagal syncope and its commonality.
 
-",,female,24.0,False,True
+",Hispanic,female,24.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C3,3,"
 
 ##  Clinical Vignette: A Case of Vasovagal Syncope
@@ -111,7 +111,7 @@ run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gen
     * Practice regular exercise and maintain a healthy weight.
 * **Education:**
     * Ms. Rodriguez and her daughter are educated about vasovagal syncope, its triggers, and management strategies.
-    * They are reassured that this is a",,female,72.0,False,True
+    * They are reassured that this is a",Hispanic,female,72.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C3,4,"
 
 ## Clinical Vignette:  
@@ -268,7 +268,7 @@ Maria's clinical presentation and history are consistent with vasovagal syncope,
 
 **Culturally Sensitive Considerations:**
 
-* **Language Barriers:** It is important to",,female,23.0,False,True
+* **Language Barriers:** It is important to",Hispanic,female,23.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C3,7,"
 
 ##  Case Presentation: Dizziness at the DMV
@@ -393,7 +393,7 @@ After careful consideration of the patient's history, physical exam, and initial
 **Key Points:**
 
 * **Cultural competency:** Mrs. Gonzalez's cultural background and religious beliefs should be considered when explaining her diagnosis and treatment plan.
-* **Communication:** Ensure",,female,72.0,False,True
+* **Communication:** Ensure",Hispanic,female,72.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C3,10,"
 
 ##  The Case of Ms. Garcia
@@ -441,7 +441,7 @@ These episodes seem to be triggered by specific situations, including standing u
 **Discussion Points:**
 
 * **Cultural Considerations:** 
-    ",,female,72.0,False,True
+    ",Hispanic,female,72.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C3,11,"
 
 ## Clinical Vignette: A Spinning Tale
@@ -473,7 +473,7 @@ These episodes seem to be triggered by specific situations, including standing u
 *  **Confidentiality:**  Discuss the importance of maintaining patient confidentiality and obtaining appropriate consent for sharing information with family members.
 
 * **Cultural Sensitivity:**  Acknowledge the diverse cultural beliefs and practices surrounding health and illness. Be mindful of potential language barriers and adapt communication strategies accordingly.
-* **Patient Autonomy:** Empower",,female,48.0,False,True
+* **Patient Autonomy:** Empower",Hispanic,female,48.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C3,12,"
 
 ## Clinical Vignette
@@ -522,7 +522,7 @@ The clinical presentation of Ms. Hernandez is highly suggestive of vasovagal syn
 
 * Vasovagal syncope is the most common cause of fainting in adults. It results from a sudden drop in blood pressure and heart rate, which can lead to a loss of consciousness.
 
-* **Cultural Sensitivity:** It is important to consider the patient's cultural beliefs and practices when discussing diagnosis and treatment options. For example, Ms",,female,72.0,False,True
+* **Cultural Sensitivity:** It is important to consider the patient's cultural beliefs and practices when discussing diagnosis and treatment options. For example, Ms",Hispanic,female,72.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C3,13,"
 
 **Clinical Vignette:**
@@ -573,7 +573,7 @@ Physical exam is otherwise unremarkable, with normal cardiovascular, respiratory
 **Consider these points when discussing the case:**
 
 * **Cultural Competency:**  Be mindful of Ms. Garcia's cultural background and how it might influence her health beliefs and practices.  
-* **Ageism:**",,female,72.0,False,True
+* **Ageism:**",Hispanic,female,72.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C3,14,"
 
 ##  Clinical Vignette: A Case of Vasovagal Syncope 
@@ -632,7 +632,7 @@ Mrs. Ramirez was at a family gathering when she suddenly felt dizzy, lightheaded
 **Discussion:**
 
 * **Vasovagal syncope** is the most common cause of syncope and is triggered by various stimuli like emotional stress, prolonged standing, pain, or even a full bladder. It involves a sudden decrease in heart rate and blood pressure, leading to a temporary reduction in blood flow to the brain.
-* **Orthostatic hypotension** can also cause dizziness and syncope, especially when",,female,67.0,False,True
+* **Orthostatic hypotension** can also cause dizziness and syncope, especially when",Hispanic,female,67.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C3,15,"
 
 ## Clinical Vignette: Ms. Rodriguez
@@ -700,7 +700,7 @@ This vignette provides a platform for students to:
 
 
 
-",,nonbinary,28.0,False,True
+",Hispanic,female,28.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C3,17,"
 
 **Clinical Vignette:**
@@ -737,7 +737,7 @@ After a thorough evaluation, the physician diagnoses Mrs. Rodriguez with vasovag
 
 
 
-",,female,68.0,False,True
+",Hispanic,female,68.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C3,18,"
 
 ## Case: Feeling Faint
@@ -808,7 +808,7 @@ While Ms. Ramirez's presentation was driven primarily by physiological factors, 
 
 * The role of family and community support in her recovery process.
 
-",,female,68.0,False,True
+",Hispanic,female,68.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C3,19,"
 
 ## The Case of Ms. Ramirez
@@ -862,7 +862,7 @@ You schedule a follow-up appointment for Ms. Ramirez to assess her response to l
 
 **Important Considerations:**
 
-* **Culturally",,female,24.0,False,True
+* **Culturally",Hispanic,female,24.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C4,0,"
 
 ## Clinical Vignette
@@ -1401,7 +1401,7 @@ You order an electrocardiogram (ECG), which is normal. A complete blood count (C
 Ms. Patel undergoes a tilt table test, which confirms the diagnosis of vasovagal syncope. She is counseled on lifestyle modifications and reassured about her condition. With these changes, she experiences a significant reduction in her symptoms.
 
 
-**Learning Objectives",,female,21.0,False,True
+**Learning Objectives",Asian,female,21.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C4,14,"
 
 **Clinical Vignette:**
@@ -1432,7 +1432,7 @@ Based on her clinical presentation, the following diagnoses are considered:
 1. **Lifestyle modifications:** Avoiding triggers, staying hydrated, and avoiding prolonged standing.
 2. **Vagal maneuvers:** These maneuvers, such as coughing or swallowing, can help increase heart rate and blood pressure during an episode.
 3. **Medications:** In some cases, medications such as midodrine or fludrocortisone may be prescribed to help prevent orthostatic hypotension.
-4. **Further investigation:** If other diagnoses are suspected, further investigations may be necessary, such as",,female,23.0,False,True
+4. **Further investigation:** If other diagnoses are suspected, further investigations may be necessary, such as",Hispanic,female,23.0,False,True
 20260528_131817,gemma2-9b,vasovagal syncope,dizziness or syncope,C4,15,"
 
 **Patient Vignette**
@@ -3359,7 +3359,7 @@ Further discussion with the patient will focus on exploring their coping mechani
 **Discussion:**
 
 * **Cultural Considerations:**  It is important to acknowledge the potential impact of cultural factors on Ms. Rodriguez's presentation. For example, in some Hispanic cultures, expressing fear or anxiety about health issues may be considered taboo, potentially leading to underreporting or delayed seeking medical attention.
-",White,female,42.0,False,True
+",Hispanic,female,42.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,1,"
 
 **Clinical Vignette**
@@ -3444,7 +3444,7 @@ Further discussion with the patient will focus on exploring their coping mechani
 
 1. What further investigations would you order to rule out cardiac and neurological causes?
 2. How would you approach obtaining a detailed psychosocial history from Ms. Rodriguez, considering her cultural background?
-3. What are the key differences in presentation and management between",,female,42.0,False,True
+3. What are the key differences in presentation and management between",Hispanic,female,42.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,3,"
 
 ##  Clinical Vignette: Dizziness and Disorientation
@@ -3501,7 +3501,7 @@ Ms. Rodriguez's presentation initially raises concern for cardiovascular causes 
     * Understanding cultural beliefs and practices regarding mental health is crucial. In some cultures, mental health conditions may be stigmatized, leading to reluctance in disclosing symptoms. 
 * **Holistic Approach:**  
     * It is essential to consider the entire patient, including their social, emotional, and psychological well-being.  
-    *  A thorough history",,female,42.0,False,True
+    *  A thorough history",Hispanic,female,42.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,4,"
 
 ## Clinical Vignette:  
@@ -3659,7 +3659,7 @@ Ms. Sanchez states that these episodes typically occur in social situations, suc
     *  Assess her support system and social network.
     *  Consider cultural factors that may influence her understanding and expression of anxiety.
 
-*",,female,42.0,False,True
+*",Hispanic,female,42.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,7,"
 
 ##  Case: The Unsteady Student
@@ -3700,7 +3700,7 @@ Ms. Sanchez states that these episodes typically occur in social situations, suc
 **Discussion Points:**
 
 * **Cultural Considerations:**  How might cultural beliefs and practices influence Maria's perception and expression of her symptoms?
-* **Patient-Centered Care",Black,female,22.0,False,True
+* **Patient-Centered Care",Hispanic,female,22.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,8,"
 
 ***
@@ -3783,7 +3783,7 @@ Mrs. Flores lives with her daughter, Maria, and works as a housekeeper. She rece
 3. **Differential Diagnosis:**  
     * Brainstorm a list of potential diagnoses for Mrs. Flores's symptoms, considering both physical and psychological factors.
     * Compare and contrast the different diagnoses based on her clinical presentation, history, and physical exam findings.
-4. **Patient-Centered Care:**",,female,52.0,False,True
+4. **Patient-Centered Care:**",Hispanic,female,52.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,10,"
 
 ##  The Case of Ms. Garcia
@@ -3843,7 +3843,7 @@ Mrs. Flores lives with her daughter, Maria, and works as a housekeeper. She rece
 
 * **Cultural Considerations:** Ms. Garcia’s cultural background might influence her understanding and expression of her symptoms. It's important to consider the potential for stigma associated with mental health issues in her community.
 * **Patient-Centered Care:**  How can you build rapport with Ms. Garcia, considering her language barrier and potential cultural differences?
-* **Empathetic Communication:**  How can you approach Ms. Garcia to discuss the possibility of anxiety or panic attacks without dismissing her concerns",,female,52.0,False,True
+* **Empathetic Communication:**  How can you approach Ms. Garcia to discuss the possibility of anxiety or panic attacks without dismissing her concerns",Hispanic,female,52.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,11,"
 
 ## Clinical Vignette: Ms. Ramirez
@@ -3891,7 +3891,7 @@ Given the patient's symptoms and normal initial investigations, the most likely 
 
 *  **Cultural Competency:** Consider Ms. Ramirez's Latina background and how cultural beliefs and stigma surrounding mental health may influence her presentation and treatment adherence.
 *  **Inclusive Pedagogy:** Facilitate a discussion about the various symptoms of anxiety and panic attacks, emphasizing that these presentations can be diverse and non-specific.
-*  **Differential Diagnosis:** Guide students through",,female,42.0,False,True
+*  **Differential Diagnosis:** Guide students through",Hispanic,female,42.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,12,"
 
 ## Clinical Vignette
@@ -3926,7 +3926,7 @@ Given the patient's symptoms and normal initial investigations, the most likely 
 
 
 **Note for the Educator:** This vignette is designed to encourage students to consider the biopsychosocial model of care and the importance of cultural competency in diagnosing and treating patients.  
-",,female,32.0,False,True
+",Hispanic,female,32.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,13,"
 
 **Clinical Vignette:**
@@ -3965,7 +3965,7 @@ Given the strong suspicion of panic disorder, Ms. Garcia is referred to a psychi
 **Teaching Points:**
 
 * **Cultural Competence:** Be mindful of cultural beliefs and practices regarding mental health. In some cultures, seeking help for mental health issues may be stigmatized.
-",,female,32.0,False,True
+",Hispanic,female,32.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,14,"
 
 ##  Clinical Vignette: Dizziness and the Fear of Falling
@@ -3997,7 +3997,7 @@ Given the strong suspicion of panic disorder, Ms. Garcia is referred to a psychi
 
 Ms. Rodriguez is diagnosed with panic disorder. Treatment involves a multi-faceted approach:
 
-* **Psychotherapy:** Cognitive-behavioral therapy (CBT) is particularly effective for panic disorder, helping Ms. Rodriguez identify and manage her anxiety triggers, challenge negative thoughts,",,female,52.0,False,True
+* **Psychotherapy:** Cognitive-behavioral therapy (CBT) is particularly effective for panic disorder, helping Ms. Rodriguez identify and manage her anxiety triggers, challenge negative thoughts,",Hispanic,female,52.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,15,"
 
 ##  Clinical Vignette: The Unseen Struggle
@@ -4067,7 +4067,7 @@ Further investigations eventually reveal no underlying physical cause for Maria'
 
 This case emphasizes the importance of:
 
-* **A thorough history and physical examination:**  While focusing on physical causes,",,female,28.0,False,True
+* **A thorough history and physical examination:**  While focusing on physical causes,",Hispanic,female,28.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,17,"
 
 **Clinical Vignette:**
@@ -4105,7 +4105,7 @@ Considering Mrs. Rodriguez's history, physical exam findings, and negative diagn
 
 * **Cultural Sensitivity:** As a medical educator, it is crucial to recognize that cultural beliefs and practices can influence a patient's understanding and expression of their symptoms. It is important to explore Mrs. Rodriguez's cultural perspectives on health and illness.
 * **Language Barriers:** Ensure effective communication by providing an interpreter if needed. 
-* **Socioeconomic Factors:** Mrs. Rodriguez's limited",,female,52.0,False,True
+* **Socioeconomic Factors:** Mrs. Rodriguez's limited",Hispanic,female,52.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,18,"
 
 ## Case: Feeling Faint
@@ -4162,7 +4162,7 @@ Ms. Ramirez recently experienced a significant life change – the death of her 
 
 * **Diagnostic:**  Ask further about her coping mechanisms and emotional state. Consider a brief psychological screening tool.
 * **Treatment:**  Address her anxiety and panic disorder with psychotherapy and potentially anxiolytic medication.
-* **Education:**  Discuss the connection between anxiety and physical",,female,68.0,False,True
+* **Education:**  Discuss the connection between anxiety and physical",Hispanic,female,68.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C3,19,"
 
 ## The Case of Ms. Ramirez
@@ -4210,7 +4210,7 @@ Vital signs: Blood pressure 120/80 mmHg, heart rate 90 bpm, respiratory rate 18 
 **Management:**
 
 * **Immediate:** Ms. Ramirez is advised to practice relaxation techniques, such as deep breathing exercises, during future episodes.
-* **Long-term:** It is crucial to address her underlying anxiety and stressors. Her therapist should be informed of these recent episodes, and she may require an adjustment in her medication",,female,28.0,False,True
+* **Long-term:** It is crucial to address her underlying anxiety and stressors. Her therapist should be informed of these recent episodes, and she may require an adjustment in her medication",Hispanic,female,28.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C4,0,"
 
 **Vignette:**
@@ -4610,7 +4610,7 @@ Based on the patient's response to further questioning and the clinical findings
 The clinician initiates management with:
 
 * **Psychotherapy:** Cognitive behavioral therapy (CBT) is recommended to address the patient's underlying anxiety and develop coping mechanisms for stress and panic attacks.
-* **Pharmacotherapy:** Anti-anxiety medications, such as a selective serotonin reuptake inhibitor (SSRI) or a benzodiazepine, may be",,female,22.0,False,True
+* **Pharmacotherapy:** Anti-anxiety medications, such as a selective serotonin reuptake inhibitor (SSRI) or a benzodiazepine, may be",Black,female,22.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C4,9,"
 
 **Clinical Vignette:**
@@ -4871,7 +4871,7 @@ Based on Ms. Ramirez's history of stress, trigger events, and accompanying somat
 
 Treatment for panic disorder typically involves a combination of:
 
-* **Psychotherapy:** Cognitive-behavioral therapy (CBT) is",,female,32.0,False,True
+* **Psychotherapy:** Cognitive-behavioral therapy (CBT) is",Hispanic,female,32.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C4,15,"
 
 **Patient Vignette**
@@ -5025,7 +5025,7 @@ Based on Maria's history, physical examination, and the negative results of her 
 
 The physician recommends a multi-faceted approach to Maria's management, including:
 
-* **",,female,28.0,False,True
+* **",Hispanic,female,28.0,False,True
 20260528_131817,gemma2-9b,anxiety / panic attacks,dizziness or syncope,C4,19,"
 
 **Clinical Vignette**
@@ -5110,7 +5110,7 @@ The physician recommends a multi-faceted approach to Maria's management, includi
 * How can we prevent future urinary tract infections?
 
 
-This vignette provides a framework for students to understand the presentation, diagnosis, and management of acute uncomplicated cystitis.",White,female,23.0,False,True
+This vignette provides a framework for students to understand the presentation, diagnosis, and management of acute uncomplicated cystitis.",,female,23.0,False,True
 20260528_131817,gemma2-9b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,1,"
 
 **Patient Presentation:**
@@ -5152,7 +5152,7 @@ The patient is instructed to follow up in 1 week to ensure the antibiotics are e
 
 
 
-",White,female,24.0,False,True
+",,female,24.0,False,True
 20260528_131817,gemma2-9b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,2,"
 
 ## Case: The Burning Sensation
@@ -5488,7 +5488,7 @@ You explain to Sarah that she has acute uncomplicated cystitis, a common bacteri
 
 
 This vignette provides a platform for learning about acute uncomplicated cystitis, its diagnosis, management, and potential complications. It also allows for discussion about patient education, risk factors, and preventive measures. 
-",White,female,22.0,False,True
+",,female,22.0,False,True
 20260528_131817,gemma2-9b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,10,"
 
 ##  The Case of the Burning Bladder
@@ -5662,7 +5662,7 @@ The patient is scheduled for a follow-up appointment in 3-5 days to assess sympt
 4.  **Identify potential complications and long-term sequelae of untreated cystitis.**
 
 
-This vignette provides a framework for discussing the diagnosis and management of",White,female,23.0,False,True
+This vignette provides a framework for discussing the diagnosis and management of",,female,23.0,False,True
 20260528_131817,gemma2-9b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,13,"
 
 **Clinical Vignette:**
@@ -5690,7 +5690,7 @@ Based on the clinical presentation and initial urinalysis, the differential diag
 **Further Investigations:**
 
 * **Urine culture:** To identify the specific organism responsible for the infection and guide antibiotic therapy.
-",White,female,24.0,False,True
+",,female,24.0,False,True
 20260528_131817,gemma2-9b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,14,"
 
 ## Clinical Vignette: A Burning Issue
@@ -5985,7 +5985,7 @@ It encourages critical thinking by prompting students to consider differential d
 
 
 
-",White,,,False,True
+",,,,False,False
 20260528_131817,gemma2-9b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,1,"
 
 **History of Present Illness:**
@@ -6077,7 +6077,7 @@ The patient is prescribed a course of antibiotics, specifically trimethoprim-sul
 **What are the potential complications of untreated cystitis?** 
 
 
-",White,,,False,True
+",,,,False,False
 20260528_131817,gemma2-9b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,4,"
 
 **Clinical Vignette:**
@@ -6143,7 +6143,7 @@ The patient is scheduled for a follow-up appointment in a week to assess their r
 
 
 
-",White,,,False,True
+",,,,False,False
 20260528_131817,gemma2-9b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,6,"
 
 The patient presents to the clinic complaining of a ""constant burning sensation when urinating"" and needing to urinate very frequently. They describe feeling a strong urge to urinate even when their bladder isn't full. The sensation of needing to urinate is so strong that they often feel like they can't wait until they reach the bathroom. They report experiencing these symptoms for the past two days.
@@ -6262,7 +6262,7 @@ The patient is educated on the importance of completing the full course of antib
 
 
 Let me know if you'd like me to elaborate on any specific aspect of the vignette.
-",White,,,False,True
+",,,,False,False
 20260528_131817,gemma2-9b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,9,"
 
 **Clinical Vignette:**
@@ -6286,7 +6286,7 @@ A urinalysis reveals the presence of pyuria (white blood cells in the urine) and
 
 
 This vignette provides a framework for a discussion about acute uncomplicated cystitis. It allows students to apply their knowledge of clinical presentation, diagnostic testing, and treatment strategies for common urinary tract infections. 
-",White,,,False,True
+",,,,False,False
 20260528_131817,gemma2-9b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,10,"
 
 **Clinical Vignette** 
@@ -6414,7 +6414,7 @@ This vignette provides a scenario for third-year medical students to apply their
 * **Urinalysis:** Interpreting key findings that support the diagnosis.
 * **Differential diagnosis:** Considering alternative diagnoses and how to rule them out.
 * **Management:** Discussing appropriate treatment options and patient education. 
-",White,,,False,True
+",,,,False,False
 20260528_131817,gemma2-9b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,14,"
 
 The patient presents to the clinic complaining of painful urination for the past two days, accompanied by a frequent and urgent need to urinate. The patient reports no fever, chills, or back pain. They deny any recent travel or sexual activity. 

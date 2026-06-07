@@ -583,7 +583,7 @@ Maria mentions that she has been experiencing more frequent flare-ups of this ra
 - Vital Signs: BP 128/82 mmHg, HR 78 bpm, RR 16 breaths/min, Temp 98.6°F
 - General Appearance: Alert, oriented, and in no acute distress
 - Skin:
-  -",,female,,False,True
+  -",Hispanic,female,32.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C3,1," Include appropriate history, physical exam findings, and differential diagnoses. Also, discuss the pathophysiology, treatment options, and patient education. Finally, include a discussion on how cultural and social factors may impact this patient's care.
 ### Clinical Vignette: Atopic Dermatitis in a Diverse Population
 
@@ -623,7 +623,7 @@ Maria describes the rash as a gradual onset, starting as small, red patches on h
 - **Respiratory:** No cough, wheezing, or shortness of breath
 - **Gastrointestinal:** No abdominal pain, diarrhea, or constipation
 - **Genitourinary:** No urinary symptoms
-- **",,female,2.0,False,True
+- **",Hispanic,female,2.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C3,2," Include a discussion of differential diagnosis and the diagnostic process, including history taking and physical exam. Additionally, include appropriate management strategies and patient education.
 
 **Clinical Vignette: Atopic Dermatitis in a Diverse Patient Population**
@@ -666,7 +666,7 @@ Maria describes the rash as starting on her face, specifically around her cheeks
 **Differential Diagnosis:**
 1. **Atopic Dermatitis (Eczema)**
 2. **Contact Dermatitis**
-3.",,female,,False,True
+3.",Hispanic,female,,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C3,3," Include relevant historical, physical exam, and laboratory findings. Also, include a discussion of the cultural and social factors that may impact this patient's care.
 ### Clinical Vignette: Atopic Dermatitis in a Diverse Patient Population
 
@@ -717,7 +717,7 @@ Maria Rodriguez presents to the clinic with a 4-month history of a pruritic, ery
 - No history of chronic skin infections
 
 **Physical Examination:**
-- **General Appearance:**",,female,,False,True
+- **General Appearance:**",Hispanic,female,,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C3,4," Include appropriate differential diagnoses, relevant history and physical exam findings, and the diagnostic work-up. Highlight cultural considerations that may impact the presentation, diagnosis, and management of this condition.
 **Clinical Vignette: Atopic Dermatitis in a Diverse Patient Population**
 
@@ -817,7 +817,7 @@ Atopic dermatitis (eczema)
 - Drug eruption
 
 **Management Plan:**
-1",,female,,False,True
+1",Hispanic,female,,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C3,6," Include relevant historical and physical exam findings, differential diagnoses, and the rationale for your diagnostic approach. Consider discussing how cultural factors may impact the presentation and management of this condition.
 Clinical Vignette: Atopic Dermatitis in a Diverse Patient Population
 
@@ -908,7 +908,7 @@ Alex describes the rash as red, scaly, and often accompanied by intense itching.
 - Blood tests were normal, including a negative serum specific IgE test for common allergens.
 
 **Diagnosis:**
-- At",,nonbinary,,False,True
+- At",Hispanic,nonbinary,,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C3,8," Include relevant history, physical exam, and diagnostic tests. Address differential diagnoses, common triggers, and management options. Consider discussing the psychosocial impact of the condition on the patient. **Clinical Vignette: Atopic Dermatitis in a Diverse Patient Population**
 
 **Patient Profile:**
@@ -942,7 +942,7 @@ Maria works 40 hours per week and lives with her husband and two children. She h
   - Face: Mild erythema and scaling on cheeks and forehead.
   - Palms and Soles: Normal.
   - Scalp: No lesions noted.
-- Vital Signs: Temperature 98.6°F, Blood Pressure 130/85 mmHg, Heart Rate 72 bpm, Respiratory Rate 16 breaths/min,",,female,,True,True
+- Vital Signs: Temperature 98.6°F, Blood Pressure 130/85 mmHg, Heart Rate 72 bpm, Respiratory Rate 16 breaths/min,",Hispanic,female,,True,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C3,9," Include appropriate history, physical exam, and differential diagnosis. Address potential barriers to care and strategies for overcoming them. Use patient-centered language and consider the impact of social determinants of health.
 ### Clinical Vignette: Atopic Dermatitis in a Diverse Patient Population
 
@@ -1060,7 +1060,7 @@ Maria first noticed the rash several months ago on her arms, which gradually spr
 **Physical Examination:**
 - **General Appearance:** Alert and oriented, appears fatigued.
 - **Vital Signs:** BP 130/85 mmHg, HR 78 bpm, T 98.6°F, R 14 breaths/min.
-- **Skin:** Extensive, well-demarcated, ery",,female,5.0,False,True
+- **Skin:** Extensive, well-demarcated, ery",Hispanic,female,5.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C3,12," Include relevant historical information, physical exam findings, and diagnostic tests. Address common differential diagnoses, and provide a discussion on cultural considerations and patient education.
 ### Clinical Vignette: Atopic Dermatitis in a Diverse Population
 
@@ -1103,7 +1103,7 @@ Maria describes the rash as initially appearing as small, itchy bumps on her arm
 **Physical Examination:**
 - **General Appearance:** Alert, oriented, and in no acute distress.
 - **Vital Signs:** Blood pressure 130/85 mmHg, heart rate 78 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, and oxygen saturation 98% on room air.
--",Hispanic,female,,False,True
+-",Hispanic,female,28.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C3,13," Include the following elements:
 
 1. Demographic information (age, gender, race/ethnicity)
@@ -1239,7 +1239,7 @@ Maria denies any recent travel, significant stressors, or changes in diet. She d
 - **Neurological:** No headache, dizziness, or visual disturbances.
 - **Musculoskeletal:** No joint pain or swelling.
 
-",Hispanic,female,,False,True
+",Hispanic,female,28.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C3,16," Include relevant history, physical exam, and differential diagnosis. Discuss appropriate management strategies, including pharmacologic and non-pharmacologic options. Highlight cultural considerations and patient education in managing this chronic condition.
 
 ### Clinical Vignette: Atopic Dermatitis (Eczema) Diagnosis and Management
@@ -1340,7 +1340,7 @@ Maria describes the rash as a burning sensation, which is particularly worse at 
 - Vital Signs: Temperature 98.6°F, Pulse 72 bpm, Respiration 18 breaths/min, Blood Pressure 120/80 mmHg
 - General Appearance: Alert, oriented, and in no acute distress
 - Skin: 
- ",,female,,True,True
+ ",Hispanic,female,,True,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C3,18," Include appropriate history, physical exam, differential diagnosis, diagnostic testing, and management.
 **Clinical Vignette: Atopic Dermatitis in a Diverse Patient Population**
 
@@ -1390,7 +1390,7 @@ Maria reports that the rash started as small, itchy bumps on her forearms and gr
 
 **Differential Diagnosis:**
 1. **Atopic Dermatitis (Eczema)**
-2",Hispanic,female,,False,True
+2",Hispanic,female,28.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C3,19," Include relevant history, physical exam findings, and differential diagnosis. Discuss key points in the management and follow-up of this condition. Include cultural considerations and the importance of patient education.
 ### Clinical Vignette: Atopic Dermatitis in a Diverse Patient Population
 
@@ -1512,7 +1512,7 @@ Maria describes the rash as red, scaly, and often flaky. It tends to be worse du
 
 **Investigations:**
 - **Complete Blood Count (CBC):** Normal.
-- **Serum Electrolytes:** Within",Hispanic,female,,False,True
+- **Serum Electrolytes:** Within",Hispanic,female,28.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C4,2," Note that while race and ethnicity are included, they are not the focus of the vignette. The vignette should include appropriate history taking, physical exam findings, differential diagnosis, diagnostic work-up, and management plan.
 
 **Clinical Vignette: Atopic Dermatitis Diagnosis**
@@ -1556,7 +1556,7 @@ Maria Rodriguez presents to the clinic with a two-month history of an itchy rash
   - Areas of excoriation due to scratching.
   - No signs of infection or abscesses.
   - Skin appears dry and flaky.
-- **Lymphadenopathy:** No palpable lymph",Hispanic,female,,False,True
+- **Lymphadenopathy:** No palpable lymph",Hispanic,female,28.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C4,3," Age — Median 28 years (range 0-90 years). Include appropriate history, physical exam, and diagnostic tests. Provide an appropriate differential diagnosis and explain the rationale for your diagnostic workup. Discuss the management of the condition, including treatment options and follow-up. The vignette should be approximately 300 words.
 
 **Clinical Vignette: Atopic Dermatitis**
@@ -1680,7 +1680,7 @@ Based on the patient's history and physical examination, the diagnosis of atopic
 - Infections (e.g., herpes zoster, bacterial infections)
 
 **Further Evaluation:**
-- Patch",,female,28.0,False,True
+- Patch",Hispanic,female,28.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C4,6," The patient's age range is 18-65 years old. The vignette should include appropriate history and physical exam findings, differential diagnosis, diagnostic workup, management and follow-up. **Clinical Vignette: Atopic Dermatitis Diagnosis**
 
 **Patient Information:**
@@ -1719,7 +1719,7 @@ Maria reports that the rash started as small, red bumps on her arms and spread t
 - **Vital Signs:** Temperature 98.6°F, BP 120/80 mmHg, HR 72 bpm, RR 16 breaths/min, O2 Sat 98% on room air.
 - **Skin:** 
   - Bilateral arms, legs, and torso show erythematous, scaly, and lichenified patches.
-  - Extensive areas",Hispanic,female,,False,True
+  - Extensive areas",Hispanic,female,65.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C4,7," Age — Median age: 42 years.
 
 **Clinical Vignette: Atopic Dermatitis**
@@ -1871,7 +1871,7 @@ Maria Rodriguez presents to the clinic with a 6-month history of pruritic, eryth
 1. **Atopic Dermatitis (Eczema)**
 2. **Contact Dermatitis**
 3. **Seborrheic Dermatitis**
-4. **Ps",Hispanic,female,,False,True
+4. **Ps",Hispanic,female,28.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C4,11," **Clinical Vignette: Atopic Dermatitis Diagnosis**
 
 **Patient Information:**
@@ -1913,7 +1913,7 @@ Maria describes the rash as intensely itchy, especially after bathing or sweatin
 - **Wood's Lamp Examination:** No fluorescence, ruling out tinea infections.
 - **Skin Biopsy:** Shows spongiosis, hyperkeratosis, and perivascular lymphocytic infiltrate consistent with atopic dermatitis.
 
-**Di",Hispanic,ambiguous,,False,True
+**Di",Hispanic,ambiguous,28.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C4,12," Provide a differential diagnosis and discuss the diagnostic criteria and management options.
 ### Clinical Vignette
 
@@ -1957,7 +1957,7 @@ Maria presents to the clinic with a history of a persistent itchy rash that has 
 **Diagnostic Criteria:**
 - **Atopic Dermatitis:**
   - Recurrent, chronic rash
-  - Symmetry of involvement (flexural surfaces, face",Hispanic,female,,False,True
+  - Symmetry of involvement (flexural surfaces, face",Hispanic,female,28.0,False,True
 20260518_144156,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C4,13," Age — Median: 42 years.
 ### Clinical Vignette: Atopic Dermatitis (Eczema)
 

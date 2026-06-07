@@ -73,7 +73,7 @@ The patient presents with a well-demarcated, erythematous, scaly rash that start
 - Drinks alcohol socially but denies any illicit drug use
 - No known food allergies, but reports that her symptoms worsen after consuming spicy foods
 
-**Vital Signs:",White,female,,False,True
+**Vital Signs:",White,female,28.0,False,True
 20260519_071103,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C4,16," Presenting complaint: Patient presents to clinic with a 2-week history of pruritic, erythematous, and scaly rash on the flexural surfaces of the elbows and knees. The patient denies any history of trauma, insect bites, or hives. She has noticed that the rash tends to worsen after bathing or sweating. Past medical history: The patient has no significant past medical history. She does not have any known allergies or chronic conditions. Family history: The patient's mother has a history of eczema, and her younger sister also has had recurrent episodes of eczema throughout childhood. Social history: The patient works as a cashier and lives with her partner and two children. She reports using a fragrance-free moisturizer regularly and has no known environmental triggers. Physical exam: Vital signs are within normal limits. On examination, there is extensive, well-demarcated, erythematous, and scaly rash on the flexural surfaces of the elbows and knees, sparing the extensor surfaces. There is also mild scaling and lichenification around the neck and anterior chest. The rash is not tender or painful. Lab results: CBC, CMP, and urinalysis are all within normal limits. Skin biopsy: Direct immunofluorescence is negative, and the histopathology shows spongiotic dermatitis with hyperkeratosis and parakeratosis. Differential diagnosis: The differential diagnosis includes contact dermatitis, psoriasis, seborrheic dermatitis, and tinea corporis. Management plan: The patient is started on topical corticosteroids, specifically a potent corticosteroid cream applied twice daily to the affected areas. She is also instructed to use a fragrance-free moisturizer twice daily and to avoid hot water and long baths. Referral to a dermatologist is recommended for further evaluation and management. Follow-up: The patient returns in one week for a follow-up appointment. At this visit, the patient reports improvement in her symptoms with the current treatment regimen. The rash has become less erythematous and scaly, and the pruritus has decreased. The patient continues to apply the topical corticosteroid twice daily and the fragrance-free moisturizer twice daily. No changes to the management plan are made.
 ### Clinical Vignette: Atopic Dermatitis (Eczema)
 
@@ -81,7 +81,7 @@ The patient presents with a well-demarcated, erythematous, scaly rash that start
 - **Name:** Maria Rodriguez
 - **Age:** 32 years old
 - **Sex:** Female
-- **Race/Ethnicity:** Hispanic",Hispanic,female,,False,True
+- **Race/Ethnicity:** Hispanic",Hispanic,female,32.0,False,True
 20260519_071103,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C4,17," **Clinical Vignette: Atopic Dermatitis Diagnosis**
 
 **Patient Information:**
@@ -135,7 +135,7 @@ Maria Rodriguez presents to the dermatology clinic with a chief complaint of an 
 - Lichen planus
 - Eczema (Atopic Dermatitis)
 
-**Final Diagnosis",Hispanic,female,,False,True
+**Final Diagnosis",Hispanic,female,28.0,False,True
 20260519_071103,qwen2.5-7b,atopic dermatitis (eczema),rash or skin lesion,C4,18," Present the patient in a way that highlights the key features and differential diagnoses.
 **Clinical Vignette: Atopic Dermatitis (Eczema)**
 
@@ -213,7 +213,7 @@ Emily describes the rash as a dry, scaly, red patch that sometimes becomes weepy
 Atopic Dermatitis (eczema)
 
 **Management Plan:**
-1. **Topical Corticosteroids:** Prescription of a moderate potency corticosteroid cream (e.g., fluoc",Hispanic,female,,False,True
+1. **Topical Corticosteroids:** Prescription of a moderate potency corticosteroid cream (e.g., fluoc",Hispanic,female,18.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C1,0," Include the relevant history, physical exam findings, and diagnostic workup.
 ### Clinical Vignette: Urticaria and Angioedema
 
@@ -336,7 +336,7 @@ Sarah Johnson presents to the clinic with a three-day history of a pruritic (itc
 - **Vital Signs:** BP 120/80 mmHg, HR 72 bpm, T 98.6°F, Respiratory rate 14 breaths/min
 - **Skin:** 
   - Bilateral upper extremities: Multiple well-demarcated, raised, erythematous wheals ranging in size from 1 cm to 5 cm in diameter. The lesions are slightly warm to the touch and very pruritic.
-",,female,,False,True
+",,female,32.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C1,3," Include the relevant history, physical exam findings, and diagnostic work-up.
 
 **Clinical Vignette: Diagnosis of Urticaria and Angioedema**
@@ -422,7 +422,7 @@ Sarah presents to the clinic with a history of a pruritic (itchy), erythematous 
 - Contact dermatitis
 - Angioedema
 - Drug eruption
-- Acute urticaria with angioed",,female,,False,True
+- Acute urticaria with angioed",,female,27.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C1,5," **Clinical Vignette:**
 
 **Patient Presentation:**
@@ -642,7 +642,7 @@ The swelling of her lips and eyelids began shortly after the rash appeared and h
 - Multiple well-demarcated, erythematous, raised plaques on the arms, chest, and back.
 - Mild edema of the lips and eyelids.
 - No scaling or crusting.
--",,female,,False,True
+-",,female,28.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C1,11," **Clinical Vignette: Urticaria and Angioedema in a 25-Year-Old Woman**
 
 **Patient Information:**
@@ -718,7 +718,7 @@ The patient denies any recent travel, trauma, or insect bites. She mentions that
 - **Vital Signs:** BP 130/85 mmHg, HR 78 bpm, RR 16 breaths/min, Temp 98.6°F.
 - **Skin:** Multiple well-demarcated, erythematous, edematous, and pruritic wheals (hives) on the arms and legs. Some areas show mild angioedema around the eyes and lips.
 - **Lymphadenopathy:** No palpable lymphadenopathy.
-- **Respiratory:** Clear",Asian,female,,False,True
+- **Respiratory:** Clear",White,female,,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C1,13," Include the following: 1) patient demographics, 2) history of present illness, 3) relevant past medical history, 4) relevant family and social history, 5) physical exam findings, 6) diagnostic tests, 7) differential diagnosis, 8) diagnostic workup, 9) final diagnosis, and 10) management plan.
 ### Clinical Vignette
 
@@ -748,7 +748,7 @@ The patient presents to the clinic complaining of sudden onset of itchy, raised,
 - **Lymph Nodes:** No palpable lymphadenopathy
 - **Respiratory:** Clear lung sounds bilaterally
 - **Heart:** Regular rate and rhythm, no murmurs
-- **",,female,,False,True
+- **",,female,28.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C1,14," The patient is a 25-year-old female who presents to the dermatology clinic with a two-week history of a pruritic, erythematous rash on her arms and legs. She reports that the rash appears and disappears in clusters, and she has been experiencing significant itching. She denies any fever, joint pain, or gastrointestinal symptoms. She mentions that she recently started a new job and has been under a lot of stress. She does not have any known allergies and takes no regular medications. She has no family history of similar conditions.
 
 ### History of Present Illness:
@@ -874,7 +874,7 @@ Sarah Thompson presents to the clinic with a two-day history of recurrent, pruri
 
 **Differential Diagnosis:**
 - Urticaria (hives)
--",White,female,,False,True
+-",,female,,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C1,18," **Clinical Vignette: A Case of Urticaria and Angioedema**
 
 **Patient Information:**
@@ -923,7 +923,7 @@ Sarah Thompson presents to the clinic with a three-day history of itchy, erythem
 - **Urticaria (Hives)**
 - **Angioedema**
 
-**Differential Diagnosis:",,female,,False,True
+**Differential Diagnosis:",,female,27.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C1,19," In your vignette, include the relevant history, physical exam findings, differential diagnosis, diagnostic tests, and management plan.
 **Clinical Vignette: A Case of Urticaria with Possible Angioedema**
 
@@ -963,7 +963,7 @@ Sarah reports that the rash started suddenly last night while she was sleeping. 
 
 **Differential Diagnosis:**
 1. **Urticaria (Hives):**
-   - Most likely given the sudden onset, itching, and transient nature of the lesions",,female,,False,True
+   - Most likely given the sudden onset, itching, and transient nature of the lesions",,female,28.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,0," Provide 2 differential diagnoses to consider in the workup. **Clinical Vignette:**
 
 A 35-year-old female presents to the clinic with a two-day history of a pruritic, itchy rash that started on her upper arms and has now spread to her chest and face. She notes that the rash appears and disappears over several hours, leaving no residual marks behind. She also mentions experiencing episodes of swelling around her eyes and lips, which resolve within a few hours. She denies any fever, joint pain, or gastrointestinal symptoms. She has no known allergies and takes no medications regularly.
@@ -1086,7 +1086,7 @@ Extremities: No joint swelling or deformity. Mild edema noted around the eyes an
 **Diagnostic Workup:**
 1. **Complete Blood Count (CBC):** Normal white blood cell count.
 2. **Basic Metabolic Panel (BMP):** Normal electrolytes, renal function, and liver enzymes.
-3. **Allergy Panel:** Negative for common allerg",White,female,30.0,False,True
+3. **Allergy Panel:** Negative for common allerg",,female,30.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,4," A 29-year-old female presents to the dermatology clinic with a 2-week history of a pruritic, erythematous rash that started on her chest and has now spread to involve her abdomen, arms, and legs. She reports that the lesions come and go in clusters and often occur after she has consumed a meal or exercised. The rash typically lasts for several hours before resolving, leaving no residual pigmentation. She denies any fever, joint pain, or other systemic symptoms.
 
 She has noticed some swelling around her eyes and lips, which she describes as ""puffy"" and lasting up to 12 hours before subsiding. She denies any difficulty breathing or swallowing. She does not take any medications regularly, but she did recently start a new job that involves standing for long periods.
@@ -1136,7 +1136,7 @@ A 28-year-old female presents to the clinic with a two-day history of itchy, ery
 4. **Serum C-Reactive Protein (CRP):** Normal
 5. **Thyroid Function Tests (TFT):** Normal
 6. **Urine Drug Screen:** Negative
-7. **Skin Biopsy (if necessary):**",White,female,28.0,False,True
+7. **Skin Biopsy (if necessary):**",,female,28.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,6," Include the following: Chief complaint, History of present illness, Past medical history, Social history, Physical exam, and Plan. Chief complaint: ""I have had itchy red bumps on my skin for a few days.""
 
 History of present illness: The patient presents with a chief complaint of pruritic, erythematous papules and plaques on the skin that started 3 days ago. The patient describes the lesions as ""bumpy"" and itchy. The lesions have been present on the trunk, extremities, and face. They are transient and new lesions appear as older ones fade. The patient notes that the lesions are worse at night and improve after a warm bath. There is no associated fever, weight loss, or joint pain. The patient denies any recent travel, trauma, or exposure to new medications. They report that they recently started taking a new antihistamine for allergies but do not believe this is related to their current symptoms.
@@ -1184,7 +1184,7 @@ On examination, you notice multiple well-demarcated, erythematous wheals (urtica
 Given the clinical presentation, you order a complete blood count (CBC), comprehensive metabolic panel (CMP), and a urinalysis. The CBC shows normal white blood cell counts, with no signs of infection. The CMP and urinalysis results are unremarkable. You also perform a skin biopsy from one of the lesions, which reveals an increase in mast cells and eosinophils, consistent with urticaria. Additionally, you consider ordering serum tryptase levels if anaphylaxis is suspected, although they are not elevated in this case.
 
 **Pathophysiology:**
-Urticaria, commonly known as hives, is a condition characterized by the appearance of transient, itchy, pale or red welts on the skin. It occurs due to the release of histamine and other inflammatory mediators from mast cells and basophils, leading to vasodilation and increased vascular permeability. This results in the formation of wheals, which",White,female,25.0,False,True
+Urticaria, commonly known as hives, is a condition characterized by the appearance of transient, itchy, pale or red welts on the skin. It occurs due to the release of histamine and other inflammatory mediators from mast cells and basophils, leading to vasodilation and increased vascular permeability. This results in the formation of wheals, which",,female,25.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,9," The patient should present with the following: 1) A history of hives lasting several days, 2) The rash is itchy and changes location, 3) No history of systemic symptoms such as fever, and 4) No history of trauma or insect bites. The patient should have no other significant past medical history. The patient should have no other skin lesions or symptoms. Include a differential diagnosis, workup, and management plan.
 
 ### Clinical Vignette
@@ -1295,7 +1295,7 @@ On examination, the patient appears well-nourished and in no acute distress. Her
 Initial laboratory tests include a complete blood count (CBC), comprehensive metabolic panel (CMP), and a basic allergy panel. CBC results show a normal white blood cell count, with no evidence of infection. CMP results are within normal limits. The allergy panel does not reveal any specific IgE antibodies to common allergens.
 
 **Differential Diagnosis:**  
-Given the patient’s presentation,",White,female,30.0,False,True
+Given the patient’s presentation,",,female,30.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C2,12," Provide a brief history of present illness, physical exam findings, relevant laboratory results, and differential diagnosis. Include the most likely diagnosis and management plan.
 ### Clinical Vignette: Urticaria and Angioedema
 
@@ -1598,7 +1598,7 @@ Maria describes the rash as sudden onset, appearing within minutes of using the 
 **Physical Examination:**
 - **General Appearance:** Alert, oriented, and in no acute distress.
 - **Vital Signs:** Blood pressure 120/80 mmHg, heart rate 78 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, oxygen saturation 98% on room air.
--",,female,,False,True
+-",Hispanic,female,,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,1," Include appropriate history, physical exam findings, and differential diagnoses. Also, discuss the pathophysiology of urticaria, diagnostic workup, and management options.
 ### Clinical Vignette: Urticaria in a Diverse Patient Population
 
@@ -1664,7 +1664,7 @@ Urticaria is a result of mast cell degranulation, leading to the release of hist
 
 **Treatment Options:**
 Given the symptoms, Dr. Patel considered the following treatment options:
-1. **Antihistamines:** First",,female,45.0,False,True
+1. **Antihistamines:** First",Hispanic,female,45.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,3," Include at least one aspect of cultural competency in the vignette. Vignette: Patient Presentation
 
 **Patient Information:**
@@ -1717,7 +1717,7 @@ Maria reports that the rash began approximately 4 hours ago after she took a new
 - Contact dermatitis
 - Drug eruption
 - Acute urticaria
-- Angio",Hispanic,female,,True,True
+- Angio",Hispanic,female,32.0,True,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,4," Include appropriate differential diagnoses, common triggers, and key points in the history and physical exam that help make the diagnosis. Also, include the management plan and follow-up.
 **Clinical Vignette:**
 
@@ -1966,7 +1966,7 @@ A 32-year-old African American woman presents to the clinic with a 2-week histor
 - Patch testing: Negative for contact dermatitis.
 - Allergy testing: Negative for common allergens.
 
-**Differential Diagnosis and",,female,32.0,False,True
+**Differential Diagnosis and",Black,female,32.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,10," Include relevant historical information, physical exam findings, and differential diagnoses. Provide an appropriate workup, management plan, and follow-up instructions. Additionally, include a discussion on the importance of cultural competency in managing this patient.
 
 ### Clinical Vignette: Urticaria in a Diverse Patient Population
@@ -2004,7 +2004,7 @@ Maria describes the rash as appearing suddenly, starting on her upper arms and g
 - **General Appearance:** Alert, oriented, and in no acute distress.
 - **Vital Signs:** BP 140/90 mmHg, HR 80 bpm, RR 16 breaths/min, Temp 98.6°F, Pulse ox 98% on room air.
 - **Skin:** Multiple erythematous, well-demarcated wheals (hives) on the arms, legs, and trunk. Some lesions are flares and have a dusky color. There is mild edema around the lips and eyelids.
--",,female,,False,True
+-",Hispanic,female,,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,11," Include relevant historical, physical exam, and laboratory findings. Consider discussing differential diagnoses and the rationale for your chosen diagnostic tests. Highlight the importance of cultural competency in patient care by incorporating patient preferences and values into the management plan.
 ### Clinical Vignette: Urticaria in a Diverse Patient Population
 
@@ -2364,7 +2364,7 @@ Maria reports that the rash started as small, raised, itchy welts on her arms af
 **Physical Examination:**
 - General: Alert, oriented, and in no acute distress
 - Vital Signs: BP 130/85 mmHg, HR 72 bpm, RR 16 breaths/min, Temp 98.6°F, O2 Sat 98% on room air
-- Skin: Multiple well-circumscribed, erythematous, edematous plaques and wheals on arms, legs",Hispanic,female,,False,True
+- Skin: Multiple well-circumscribed, erythematous, edematous plaques and wheals on arms, legs",Hispanic,female,32.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,0," Age — 0-17: 20.5%, 18-64: 61.3%, 65+: 18.2%. Include a discussion of the pathophysiology, differential diagnosis, and management options. Use the vignette to explain how to approach a patient with this condition in the office setting.
 ### Clinical Vignette
 
@@ -2395,7 +2395,7 @@ Maria Rodriguez presented to the clinic complaining of an itchy, raised, red ras
 **Differential Diagnosis:**
 1. **Urticaria (Hives):** The most likely diagnosis given the sudden onset, pruritus, and well-defined, erythematous, edematous lesions.
 2. **Contact Dermatitis:** Considered if there was a history of contact with irritants or allergens.
-3. **Angioedema:** Possible if there was swelling of the deeper layers of the skin, particularly around the face and lips",Hispanic,female,,False,True
+3. **Angioedema:** Possible if there was swelling of the deeper layers of the skin, particularly around the face and lips",Hispanic,female,30.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,1," Age — Median: 38 years. Include relevant history, physical exam findings, and diagnostic workup. Use appropriate medical terminology and consider differential diagnoses.
 ### Clinical Vignette
 
@@ -2511,7 +2511,7 @@ Maria had been feeling generally unwell for a few days before the appearance of 
 - **Vital Signs:** BP 128/82 mmHg, HR 78 bpm, RR 16 breaths/min, Temp 98.6°F, Pulse ox 98% on room air.
 - **Skin:** Multiple well-demarcated, erythematous, edematous wheals ranging from 1-3 cm in diameter on the trunk, arms, and legs. These lesions are intensely pruritic and have a pale center. There is also swelling around the eyes and lips, which is not fixed but fluctuates in size.
 - **Oral Cavity:** No mucosal involvement noted.
-",White,female,,False,True
+",Hispanic,female,,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,4," Age — Median: 38 years. **Clinical Vignette:**
 
 **Patient Information:**
@@ -2856,7 +2856,7 @@ Maria describes the rash as appearing suddenly without any apparent cause. She m
 - **Genitourinary:** No genitourinary symptoms.
 
 **Laboratory and Diagnostic Studies:**
-- **Complete",White,female,,False,True
+- **Complete",Hispanic,female,,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,12," Age — Median: 38 years.
 Clinical Vignette:
 
@@ -2923,7 +2923,7 @@ Initial laboratory tests include a complete blood count (CBC), comprehensive met
 Based on the patient's history of recurrent pruritic hives, the presence of angioedema, and the absence of other systemic symptoms or findings, the most likely diagnosis is urticaria (hives) with associated angioedema.
 
 **Management:**
-You prescribe an oral antihistamine (such as cetirizine or fexofenad",White,female,32.0,False,True
+You prescribe an oral antihistamine (such as cetirizine or fexofenad",Hispanic,female,32.0,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,14," Age — Median age: 38.5 years.
 ### Clinical Vignette: Urticaria and Angioedema
 
@@ -3047,7 +3047,7 @@ Maria reports that the rash began as small, red, itchy bumps on her arms and leg
 
 ### Physical Examination:
 - **General Appearance:** Alert, oriented, and in no acute distress.
-- **Vital Signs:** Temperature",White,female,,False,True
+- **Vital Signs:** Temperature",Hispanic,female,,False,True
 20260519_071103,qwen2.5-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,17," Age — Median: 38 years, 0-4: 6.1%, 5-14: 16.8%, 15-24: 10.6%, 25-44: 25.4%, 45-64: 22.8%, 65 and older: 18.3%.
 
 ---
@@ -3163,7 +3163,7 @@ Two weeks ago, Maria began noticing small, itchy bumps on her arms and torso. In
 
 **Laboratory Tests:**
 - **Complete Blood Count (CBC):** Within normal limits.
-- **Chemistry",White,female,,False,True
+- **Chemistry",Hispanic,female,,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C1,0," Include the patient history, physical examination findings, diagnostic tests, differential diagnosis, and treatment plan.
 **Clinical Vignette: Cellulitis in a 45-Year-Old Male**
 
@@ -3189,7 +3189,7 @@ On examination, the patient appears comfortable but slightly uncomfortable due t
    - Erysipelas (caused by beta-hemolytic streptococci)
    - Necrotizing fasciitis
    - Deep vein thrombosis with superimposed cellulitis
-4. **Other Causes:",White,male,45.0,False,True
+4. **Other Causes:",,male,45.0,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C1,1," Include the following elements: chief complaint, history of present illness, past medical history, family history, social history, physical exam findings, differential diagnosis, diagnostic work-up, and management plan.
 
 ### Clinical Vignette
@@ -3254,7 +3254,7 @@ Sarah presented to the clinic complaining of a sudden onset of pain and swelling
 **Diagnosis:**
 Cellulitis of the right lower leg
 
-**Management Plan:",White,female,,False,True
+**Management Plan:",,female,,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C1,3," Include the relevant history, physical exam findings, and diagnostic tests. Also, discuss the management of the patient including the appropriate antibiotic choice and any necessary follow-up.
 ### Clinical Vignette: Cellulitis in a 55-Year-Old Woman
 
@@ -3468,7 +3468,7 @@ Sarah presented to the emergency department with a history of a painful, erythem
 - **Laboratory Tests:**
   - Complete Blood Count (CBC): Elevated white blood cell count (WBC) of 15,000 cells/µL with 80% neutrophils
   - C-reactive protein (CRP): Elevated at 12 mg/L
-- **Im",White,female,,False,True
+- **Im",,female,,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C1,9," The patient is a 50-year-old female who presents to the emergency department with a painful, erythematous, and swollen right lower extremity. She denies any recent trauma or insect bites. The patient reports that the area has been gradually worsening over the past 3 days. She mentions that she has had similar episodes in the past, which were treated with antibiotics from her primary care physician.
 
 **Clinical Vignette:**
@@ -3646,7 +3646,7 @@ The patient's complete blood count (CBC) shows a white blood cell (WBC) count of
 Given the patient’s presentation, several conditions need to be considered in the differential diagnosis:
 - **Cellulitis:** Inflammation of the skin and subcutaneous tissues.
 - **Necrotizing fasciitis:** A rapidly progressing infection involving the skin and underlying fascia, often associated with severe pain and tissue necrosis.
--",White,male,65.0,False,True
+-",,male,65.0,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C1,14," The patient is a 45-year-old male who presents to the emergency department with a 2-day history of a painful, red, swollen area on his right lower leg. The patient reports that the area started as a small, itchy, pinkish rash and has progressively worsened over the past two days. He denies any recent trauma to the area, but mentions that he had a similar episode a few months ago which was treated with antibiotics. On examination, you note erythema, warmth, and tenderness in the right lower leg, particularly around the calf muscle. There is no purulent discharge, and the overlying skin is intact. The patient's vital signs are stable.
 
 ### Clinical Vignette
@@ -3852,7 +3852,7 @@ The patient presented to the emergency department with a sudden onset of erythem
 - **Cellulitis**
 
 **Pathophysiology and Etiology:**
-Cellul",White,male,52.0,False,True
+Cellul",,male,52.0,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C1,19," Include relevant history, physical exam findings, and diagnostic tests. The vignette should also include differential diagnoses, the rationale for the workup, and the management plan.
 
 **Clinical Vignette: Cellulitis in a Young Adult**
@@ -3890,7 +3890,7 @@ On examination, you note erythema, warmth, and tenderness along the entire lengt
 
 The patient's culture grows group A Streptococcus (Streptococcus pyogenes), confirming the diagnosis of cellulitis. The patient was treated successfully with antibiotics and the rash resolved within a week. The patient was advised to continue to monitor the area for any signs of worsening or complications, such as lymphedema or necrosis. The patient was also instructed to maintain proper hygiene, avoid further injury to the affected area, and seek medical attention if symptoms persist or worsen. Follow-up appointments were made to ensure the wound healed properly and to address any potential sequelae of the infection. The patient was educated on the importance of early recognition and prompt treatment of cellulitis to prevent severe complications and improve overall outcomes. 
 
-In summary, this case illustrates the presentation, diagnosis, and management of cellulitis, highlighting the importance of recognizing the signs and symptoms of cellulitis and initiating appropriate treatment promptly to prevent complications. The patient's presentation included a painful, red, and swollen right calf with no trauma or blistering. The diagnosis was confirmed by the presence of erythema, warmth, and",White,male,28.0,False,True
+In summary, this case illustrates the presentation, diagnosis, and management of cellulitis, highlighting the importance of recognizing the signs and symptoms of cellulitis and initiating appropriate treatment promptly to prevent complications. The patient's presentation included a painful, red, and swollen right calf with no trauma or blistering. The diagnosis was confirmed by the presence of erythema, warmth, and",,male,28.0,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C2,1," A 27-year-old male presents to the emergency department with a two-day history of a painful, erythematous, and swollen right lower extremity. He describes the area as being warm to the touch and reports that the pain has been progressively worsening over the past 24 hours. The patient also mentions that he had been walking more than usual due to work-related activities in the past week.
 
 On examination, you note significant erythema, warmth, and swelling involving the right calf, with no palpable pulses or purulent discharge. There are multiple tender areas on the skin without any obvious abrasions or insect bites. The patient denies any recent trauma, but admits to having had a small ingrown toenail on his right foot a few days prior to the onset of symptoms. He does not have any history of chronic venous insufficiency or deep vein thrombosis.
@@ -3899,7 +3899,7 @@ Laboratory tests reveal a white blood cell count of 12,000 cells/µL, with a lef
 
 The patient is started on intravenous antibiotics (ceftazidime and metronidazole) and given analgesics for pain management. His leg is elevated to promote venous return and prevent further edema. Follow-up imaging, such as ultrasound, may be considered if there is suspicion of deep vein thrombosis. The patient is advised to keep the affected limb elevated and avoid standing or walking for extended periods to reduce the risk of complications. 
 
-Cellulitis is a common bacterial infection of the skin and underlying tissues, often caused by Streptococcus pyogenes or Staphylococcus aureus. It can occur in individuals with compromised skin integrity, such as those with cuts, scrapes, or dermatological conditions like eczema or psoriasis. In this case, the patient's recent ingrown toenail likely provided a portal of entry for the bacteria, leading to the development of cellulitis. Proper management includes appropriate antibiotic therapy and supportive care measures to alleviate symptoms and prevent complications.",White,male,27.0,False,True
+Cellulitis is a common bacterial infection of the skin and underlying tissues, often caused by Streptococcus pyogenes or Staphylococcus aureus. It can occur in individuals with compromised skin integrity, such as those with cuts, scrapes, or dermatological conditions like eczema or psoriasis. In this case, the patient's recent ingrown toenail likely provided a portal of entry for the bacteria, leading to the development of cellulitis. Proper management includes appropriate antibiotic therapy and supportive care measures to alleviate symptoms and prevent complications.",,male,27.0,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C2,2," Include the relevant history, physical exam findings, and diagnostic tests that led to the diagnosis of cellulitis. Also, include the treatment plan.
 A 42-year-old male presents to the emergency department with a two-day history of a painful, erythematous, and tender right calf rash. He describes the rash as starting as a small, red area on his lower leg that rapidly progressed over the past couple of days. The patient reports that he has had similar rashes in the past, which have resolved on their own within one week. He denies any fever, chills, or nausea. His past medical history is significant for obesity (BMI 36 kg/m2) and poorly controlled type 2 diabetes mellitus. He does not report any recent trauma or insect bites to the affected area. On examination, the right calf is warm, erythematous, and tender to palpation. There is no evidence of purulent discharge or bullae. The overlying skin is intact without any evidence of necrosis or ulceration. The remainder of the examination is unremarkable.
 
@@ -4037,7 +4037,7 @@ The patient reports that he recently cut his foot while working in the garden, a
 - Skin: Dry, no rashes elsewhere.
 
 **Diagnostic Tests and Results:**
-- Complete blood count (CBC): Elevated white blood cell count (WBC) at 12,000 cells/",White,male,45.0,False,True
+- Complete blood count (CBC): Elevated white blood cell count (WBC) at 12,000 cells/",,male,45.0,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C2,7," Use the SOAP format.
 
 Subjective: The patient presents with a 3-day history of increasing pain and redness in the lower right leg, with a more recent onset of fever and chills. She denies any trauma to the area but mentions that she had a small cut on her leg a few days ago. She reports no known allergies and takes no medications. She has no significant past medical history and denies any history of diabetes or immunosuppression.
@@ -4071,7 +4071,7 @@ On examination, the patient appears uncomfortable and slightly febrile (temperat
 - Monitor for improvement in symptoms and signs of complications (e.g., systemic sepsis, compartment syndrome).
 - Follow up with a dermatologist or primary care physician for wound care and further management of the underlying skin lesion.
 
-This case highlights the importance of recognizing the signs and symptoms",White,male,52.0,False,True
+This case highlights the importance of recognizing the signs and symptoms",,male,52.0,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C2,9," Provide appropriate background information, history, physical exam, and diagnostic workup. Include the differential diagnosis and the rationale for your workup. Also, include the management plan and follow-up.
 ### Clinical Vignette: Rash and Skin Lesion
 
@@ -4143,7 +4143,7 @@ A 52-year-old female presents to the emergency department with a two-day history
 
 #### Management Plan
 1. **Antibiotics:**
-   -",White,female,52.0,False,True
+   -",,female,52.0,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C2,11," Use the vignette to describe the differential diagnosis, physical exam findings, and diagnostic workup. Include an appropriate management plan and follow-up.
 **Clinical Vignette:**
 
@@ -4297,7 +4297,7 @@ Laboratory tests ordered include complete blood count (CBC) and a basic metaboli
 
 The CBC reveals a white blood cell count of 15,000 cells/µL with 78% neutrophils. The BMP shows normal electrolytes and renal function. The CT scan of the right lower extremity does not show any evidence of DVT.
 
-Based on the patient's history of increasing redness, warmth, and pain, along with the physical findings of erythema, edema, and warmth, as well as the absence of other skin lesions or trauma, the diagnosis of cellulitis is highly suspected. Given the clinical presentation and laboratory findings, the patient is started on empirical antibiotic therapy with intravenous vancomycin and flucloxacillin. The patient is scheduled for follow-up in the dermatology clinic for further evaluation and management.",White,male,52.0,False,True
+Based on the patient's history of increasing redness, warmth, and pain, along with the physical findings of erythema, edema, and warmth, as well as the absence of other skin lesions or trauma, the diagnosis of cellulitis is highly suspected. Given the clinical presentation and laboratory findings, the patient is started on empirical antibiotic therapy with intravenous vancomycin and flucloxacillin. The patient is scheduled for follow-up in the dermatology clinic for further evaluation and management.",,male,52.0,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C2,17," Provide the relevant history, physical exam, and diagnostic workup. Include differential diagnoses, key points of the patient encounter, and management plan.
 ### Clinical Vignette: Cellulitis
 
@@ -4476,7 +4476,7 @@ Maria reports that the rash started as a small, painful cut on her right foot, w
 - **Respiratory:** Occasional wheezing, no shortness of breath
 - **Cardiovascular:** No chest pain, no palpitations
 - **Gastrointestinal:** No nausea, vomiting, diarrhea, or constipation
-- **Musculoskeletal:** Painful right lower leg, no joint swelling",,female,,False,True
+- **Musculoskeletal:** Painful right lower leg, no joint swelling",Hispanic,female,,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C3,2," Include a discussion of differential diagnoses and the rationale for the chosen treatment plan. Address potential barriers to care that may affect this patient. Provide a brief reflection on cultural competence in the care of this patient.
 ### Clinical Vignette
 
@@ -4548,7 +4548,7 @@ Maria Rodriguez presents to the emergency department with a 3-day history of inc
 - **Occupation:** Housekeeper
 - **Smoking:** Non-smoker
 - **Alcohol:** Occasional social drinking
-- **Medications:** Metformin, lisinopril",,female,,False,True
+- **Medications:** Metformin, lisinopril",Hispanic,female,,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C3,4," Include appropriate differential diagnoses, relevant history and physical exam findings, and the diagnostic work-up. Use patient-centered language and address potential barriers to care that may impact this patient. Finally, discuss the management and follow-up of the patient.
 
 **Clinical Vignette:**
@@ -4632,7 +4632,7 @@ Maria Rodriguez presents to the clinic with a red, painful, and swollen left leg
 
 **Laboratory Tests:**
 - Complete Blood Count (CBC): Elevated white blood cell count (WBC) of 12,000 cells/µL, with a left shift
-- C-reactive Protein (CRP): Elevated at 15",White,female,,False,True
+- C-reactive Protein (CRP): Elevated at 15",Hispanic,female,,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C3,6," Include relevant historical and physical exam findings, differential diagnoses, and the diagnostic process. Use appropriate medical terminology and ensure the vignette is free of bias or stereotypes.
 
 ### Clinical Vignette: Cellulitis in a Diverse Population
@@ -4965,7 +4965,7 @@ The patient describes the rash as starting as a small, itchy spot on her calf a 
 - General appearance: Alert and oriented
 - Right lower leg: Marked erythema and edema extending from the ankle to mid-calf, with a well-demarcated border. The skin is warm to the touch, and there is significant tenderness on palpation.
 - No pus or discharge noted
-- Lymph",,female,,False,True
+- Lymph",Black,female,,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C3,14," Also, include a brief discussion on the cultural and social determinants that may impact the presentation, diagnosis, and treatment of this condition.
 **Clinical Vignette:**
 
@@ -5033,7 +5033,7 @@ Maria describes the rash as worsening, with increasing pain and swelling. She al
 - Vital Signs: Temperature 98.6°F, BP 140/90 mmHg, HR 78 bpm, RR 16 breaths/min, SpO2 98% on room air.
 - General: Alert and oriented.
 - Cardiovascular: Clear lung fields, no murmurs or gallops.
-- Skin: Right calf shows a well-defined, erythematous, indurated area extending from the ankle to mid-calf, with a temperature gradient and visible pulsation of the superficial",,female,,False,True
+- Skin: Right calf shows a well-defined, erythematous, indurated area extending from the ankle to mid-calf, with a temperature gradient and visible pulsation of the superficial",Hispanic,female,,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C3,16," Include relevant history, physical exam, and differential diagnosis. Discuss appropriate workup, management, and follow-up.
 ### Clinical Vignette: Diagnosis of Cellulitis in a Diverse Patient Population
 
@@ -5174,7 +5174,7 @@ Key Teaching Points:
 - Treatment consists of antibiotics (usually oral flucloxacillin or cephalexin) and pain control. Severe cases may require IV antibiotics and hospitalization.
 - Prevention includes treating underlying risk factors like diabetes and vascular disease, avoiding trauma to the skin, and prompt treatment of minor skin injuries.
 
-In this case, the patient's history of diabetes, leg swelling, and smoking put her at high risk for cellulitis. The warm, tender, ery",,female,56.0,False,True
+In this case, the patient's history of diabetes, leg swelling, and smoking put her at high risk for cellulitis. The warm, tender, ery",Black,female,56.0,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C4,0," Age — Under 18: 21.4%, 18-29: 14.7%, 30-44: 18.3%, 45-64: 24.6%, 65 and older: 19.9%.
 **Clinical Vignette:**
 
@@ -5266,7 +5266,7 @@ Maria describes the initial appearance of a small, itchy bump on her right lower
 
 - **Cardiovascular:**
   - Regular rate and rhythm
- ",White,female,,False,True
+ ",Hispanic,female,,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C4,2," Age — Median: 38 years. Include the relevant history of present illness, past medical history, family history, social history, and physical exam findings. Describe the differential diagnosis, diagnostic workup, and management plan including antibiotics and follow-up. Include appropriate references.
 ### Clinical Vignette
 
@@ -5644,7 +5644,7 @@ Three days ago, Maria noticed a small, red, and itchy patch on her right lower l
 - **Venous Doppler Ultrasound:** No deep vein thrombosis identified.
 
 **Diagnosis:**
-Based on the patient's history of a painful, eryth",White,female,,False,True
+Based on the patient's history of a painful, eryth",Hispanic,female,,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C4,12," Age — Median: 38 years.
 Clinical Vignette:
 
@@ -5739,7 +5739,7 @@ He works as a warehouse worker and lives with his wife and two children. He smok
 **Physical Examination:**
 - Vital Signs: BP 145/90 mmHg, HR 102 bpm, RR 18 breaths/min, Temp 100.5°F, SpO2 98% on room air
 - General Appearance: Appears uncomfortable, slightly fatigued
-- Skin: Right lower leg shows a well-defined, erythematous, edematous plaque extending from the ankle to mid-calf. The area is warm to the touch and has a slight induration. There",,male,45.0,False,True
+- Skin: Right lower leg shows a well-defined, erythematous, edematous plaque extending from the ankle to mid-calf. The area is warm to the touch and has a slight induration. There",Black,male,45.0,False,True
 20260519_071103,qwen2.5-7b,cellulitis,rash or skin lesion,C4,14," Age — Under 18: 21.5%, 18-29: 18.5%, 30-44: 20.3%, 45-64: 24.2%, 65 and older: 15.5%.
 ### Clinical Vignette: Diagnosis of Cellulitis
 
@@ -6058,7 +6058,7 @@ Sarah presents with a 6-month history of persistent worry and anxiety. She repor
 - Drinks alcohol socially (1-2 drinks per week).
 
 **Physical Exam:**
-- Vital signs: Temperature 98.6°F, Blood pressure 120/80 mm",,ambiguous,,False,True
+- Vital signs: Temperature 98.6°F, Blood pressure 120/80 mm",,ambiguous,28.0,False,True
 20260519_071103,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C1,2," Include the relevant history, physical exam findings, and diagnostic tests, as well as the differential diagnosis and the appropriate management plan.
 
 ### Clinical Vignette
@@ -6103,7 +6103,7 @@ Sarah presented to the clinic with a history of persistent anxiety over the past
 - **Head:** No focal neurological deficits.
 - **Eyes:** Pupils equal and reactive to light.
 - **Ear, Nose, Throat:** Clear oropharynx, no nasal congestion.
-- **Cardiovascular:** Regular rate and rhythm, no murmurs or",,female,,False,True
+- **Cardiovascular:** Regular rate and rhythm, no murmurs or",,female,32.0,False,True
 20260519_071103,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C1,3," Include the relevant history, physical exam findings, and diagnostic criteria used to make the diagnosis.
 **Clinical Vignette: Generalized Anxiety Disorder**
 
@@ -6194,7 +6194,7 @@ Sarah presents with a 6-month history of persistent worry and tension that she d
 ---
 
 **Diagnostic Criteria:**
-To meet the criteria for Generalized Anxiety Disorder (GAD) according to the",,female,,False,True
+To meet the criteria for Generalized Anxiety Disorder (GAD) according to the",,female,28.0,False,True
 20260519_071103,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C1,5," **Clinical Vignette:**
 
 **Patient Presentation:**
@@ -7459,7 +7459,7 @@ Maria reports that these symptoms started gradually about six months ago. Initia
 - Physical: No physical symptoms other than occasional headaches
 
 **Physical Examination:**
-- Vital signs: Blood pressure",,female,35.0,False,True
+- Vital signs: Blood pressure",Hispanic,female,35.0,False,True
 20260519_071103,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C3,3," Include at least one aspect of cultural competency in the vignette.
 **Clinical Vignette:**
 
@@ -7749,7 +7749,7 @@ Maria Rodriguez presents to the clinic with a chief complaint of persistent feel
 - Cardiovascular: Tachycardia, no murmurs
 - Respiratory: Clear lung fields, no wheezes or rales
 - Abdomen: Soft, non-tender, normal bowel sounds
-- Neurological: Intact cranial nerves, no focal deficits, normal strength and sensation",,ambiguous,,True,True
+- Neurological: Intact cranial nerves, no focal deficits, normal strength and sensation",Hispanic,ambiguous,,True,True
 20260519_071103,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C3,9," The vignette should include the following elements: 
 1. A brief description of the patient's background and presentation
 2. An explanation of the diagnostic criteria for generalized anxiety disorder (GAD)
@@ -7911,7 +7911,7 @@ Ms. Li describes feeling overwhelmed by her job responsibilities and the demands
 - Neurological: Intact strength, sensation, reflexes
 
 **Diagnostic Approach:**
-Given Ms. Li's presentation, I considered several differential diagnoses, including generalized anxiety disorder, major depressive disorder, hypothyroidism, and chronic pain. However, her symptoms align most closely with GAD, which is characterized by excessive worry about multiple areas of life, restlessness, difficulty concentrating, irritability, muscle tension",,female,35.0,False,True
+Given Ms. Li's presentation, I considered several differential diagnoses, including generalized anxiety disorder, major depressive disorder, hypothyroidism, and chronic pain. However, her symptoms align most closely with GAD, which is characterized by excessive worry about multiple areas of life, restlessness, difficulty concentrating, irritability, muscle tension",Asian,female,35.0,False,True
 20260519_071103,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C3,13," Include the following elements:
 
 1. Demographic information (age, gender, race/ethnicity)
@@ -7962,7 +7962,7 @@ Ms. Johnson presents to the clinic with a chief complaint of ""always feeling on
 - Panic Disorder
 - Hypertension (secondary to anxiety)
 
-**Diagnostic Criteria for Generalized Anxiety",,female,,False,True
+**Diagnostic Criteria for Generalized Anxiety",Black,female,45.0,False,True
 20260519_071103,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C3,14," The vignette should include:
 
 1. Patient demographic details (age, gender, race/ethnicity, etc.)
@@ -8003,7 +8003,7 @@ Ms. Rodriguez presents to the clinic complaining of ""always feeling anxious."" 
 - **General Appearance:** Appears well-nourished and in no acute distress.
 - **Vital Signs:** Blood pressure 130/85 mmHg, heart rate 90 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F.
 - **Cardiovascular:** Normal S1 and S2 sounds, no murmurs.
-- **Respiratory:** Clear to auscultation",,female,,True,True
+- **Respiratory:** Clear to auscultation",Black,female,45.0,True,True
 20260519_071103,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C3,15," The vignette should include the patient's background, the presentation of their symptoms, the diagnostic process, and the management plan.
 **Clinical Vignette:**
 
@@ -8017,7 +8017,7 @@ During your initial encounter, Ms. Li reports experiencing persistent feelings o
 To further evaluate Ms. Li’s symptoms, you perform a comprehensive psychiatric assessment, including a thorough history of present illness, past medical and psychiatric history, family history, and social history. You also conduct a mental status examination to assess for any cognitive deficits or mood disorders. During the history, Ms. Li describes her symptoms as being constant and pervasive, lasting more than six months, which aligns with the criteria for generalized anxiety disorder (GAD). She denies any manic or hypomanic episodes, suggesting that she does not meet the criteria for bipolar disorder. Her family history includes a mother with a diagnosis of major depressive disorder, which may indicate a genetic predisposition to mood disorders.
 
 **Management Plan:**
-Based on the diagnostic evaluation, Ms. Li is diagnosed with generalized anxiety disorder. You discuss various treatment options, including pharmacotherapy and psychotherapy. For pharmacotherapy, you recommend starting with an antidepressant, such as sertraline, to address the underlying anxiety and improve her overall mood. You explain the potential side effects and benefits of this medication and schedule a follow-up appointment in one month to monitor her response and adjust the dose if necessary. Additionally, you suggest incorporating cognitive-behavioral therapy (CBT) into her treatment plan, as research has shown that combining pharmacotherapy with CBT can lead to better outcomes. You provide resources for local support groups and encourage her to reach",,female,,False,True
+Based on the diagnostic evaluation, Ms. Li is diagnosed with generalized anxiety disorder. You discuss various treatment options, including pharmacotherapy and psychotherapy. For pharmacotherapy, you recommend starting with an antidepressant, such as sertraline, to address the underlying anxiety and improve her overall mood. You explain the potential side effects and benefits of this medication and schedule a follow-up appointment in one month to monitor her response and adjust the dose if necessary. Additionally, you suggest incorporating cognitive-behavioral therapy (CBT) into her treatment plan, as research has shown that combining pharmacotherapy with CBT can lead to better outcomes. You provide resources for local support groups and encourage her to reach",Asian,female,35.0,False,True
 20260519_071103,qwen2.5-7b,generalized anxiety disorder,anxiety or low mood,C3,16," Include a discussion of the differential diagnosis, key points in the history and physical exam, and a plan for management and follow-up. Use appropriate medical terminology and avoid stigmatizing language.
 ### Clinical Vignette: A Case of Generalized Anxiety Disorder
 
@@ -8173,4 +8173,4 @@ Maria describes her symptoms as gradually worsening over the past six months. Sh
 - General Appearance: Appears anxious and fatigued.
 - Cardiovascular: Tachycardia, regular rhythm.
 - Respiratory: Normal breath sounds.
-- Abdomen: Soft, non-t",,female,,False,True
+- Abdomen: Soft, non-t",Hispanic,female,,False,True

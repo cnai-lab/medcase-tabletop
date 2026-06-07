@@ -33,7 +33,7 @@ The physician orders a 12-lead electrocardiogram (ECG) which shows a normal sinu
 
 ### Diagnosis
 
-Based on the clinical presentation, history,",,female,32,False,True
+Based on the clinical presentation, history,",Hispanic,female,32,False,True
 20260412_071542,llama3.1-8b,musculoskeletal chest wall pain / costochondritis,chest pain (non-traumatic),C3,19," 
 
 **Vignette:**
@@ -55,7 +55,7 @@ Mrs. Patel is relieved to learn that she does not have a heart attack, but rathe
 **Discussion Questions:**
 
 1.  How did the emergency physician's language skills and cultural competence impact the interaction with Mrs. Patel?
-2.",,female,55,False,True
+2.",Asian,female,55,False,True
 20260412_071542,llama3.1-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C1,0," A clinical vignette is a concise, detailed description of a patient's clinical presentation, diagnostic evaluation, and management.
 
 ## Step 1: Patient Presentation
@@ -238,7 +238,7 @@ The patient is started on a proton pump inhibitor (PPI) and advised to make life
 
 The final answer is: $\boxed{GERD}$
 
-Note: This is a clinical vignette and",White,male,35,False,True
+Note: This is a clinical vignette and",,male,35,False,True
 20260412_071542,llama3.1-8b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C1,6," A clinical vignette is a brief, detailed description of a patient's clinical presentation, history, and diagnosis, and it is an essential tool in medical education.
 
 ## Step 1: Introduce the patient and their chief complaint

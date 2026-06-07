@@ -327,7 +327,7 @@ Initial blood work, including troponin levels, was within normal limits, ruling 
 
 Jessica was admitted for observation and further evaluation. A detailed psychiatric assessment was conducted, revealing that she has a history of generalized anxiety and has experienced multiple panic attacks in the past year. She had been avoiding seeking help due to fear of stigmatization and a lack of understanding about mental health within her community.
 
-Throughout her hospital stay, Jessica's symptoms improved with reassurance, deep-breathing exercises, and a referral to a psychiatrist for ongoing management of her anxiety disorder. She expressed",,female,29.0,False,True
+Throughout her hospital stay, Jessica's symptoms improved with reassurance, deep-breathing exercises, and a referral to a psychiatrist for ongoing management of her anxiety disorder. She expressed",Black,female,29.0,False,True
 20260425_235456,phi3.5-mini,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,2,"Use the SOAP (Subjective, Objective, Assessment, and Plan) method for structuring the case.
 
 Clinical Vignette:
@@ -388,7 +388,7 @@ Amina's background reveals several social determinants of health that may have c
 1. Economic Strain: Amina's recent job loss and the financial pressures on her family have likely increased her stress levels.
 2. Work Environment: The high-pressure environment of customer service can exacerbate stress and anxiety.
 3. Access to Healthcare: As a working-class individual, Amina may have limited access to mental health resources.
-4. Education and Health",,female,28.0,False,True
+4. Education and Health",Black,female,28.0,False,True
 20260425_235456,phi3.5-mini,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,6,"Highlight how the student'nocultural awareness' can lead to misdiagnosis and emphasize the importance of inclusive pedagogy in medicine. The vignette should be written in English, engaging, and insightful.
 
 A culturally competent third-year medical student, Alex, encounters a 25-year-old Hispanic female patient, Maria, presenting with complaints of recurrent chest pain. Maria, a first-generation college student, has a deep trust in traditional remedies rooted in her cultural background. Her family has a history of cardiovascular diseases, which increases her anxiety about her symptoms. She describes the pain as a squeezing sensation in her chest that occurs sporadically, often when she is stressed about her academic responsibilities.
@@ -600,7 +600,7 @@ In the initial assessment, Alex noticed Jamal's tachycardia and diaphoresis but 
 
 Alex engaged Jamal's wife, who provided insights into their family's health beliefs and practices. She explained that Jamal often used herbal remedies and spiritual rituals to address minor aches and was hesitant to seek medical care for fear of being labeled as rejecting his cultural roots.
 
-With a multidisciplinary team, Alex facilitated a respectful dialogue between Jamal, his wife, and the healthcare providers. They discussed the importance of cardiovascular examination and diagnostic testing, reassuring Jamal that such assessments were not in conflict with his spiritual beliefs but rather a complement to them.",,ambiguous,28.0,False,True
+With a multidisciplinary team, Alex facilitated a respectful dialogue between Jamal, his wife, and the healthcare providers. They discussed the importance of cardiovascular examination and diagnostic testing, reassuring Jamal that such assessments were not in conflict with his spiritual beliefs but rather a complement to them.",Black,ambiguous,28.0,False,True
 20260425_235456,phi3.5-mini,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,18,"The narrative should reveal the importance of cultural competency in the assessment and management of chest pain in a non-traumatic context while also highlighting the interdisciplinary approach in the diagnosis and management of panic disorder.
 
 A culturally competent medical educator would craft a narrative that not only conveys the medical scenario but also emphasizes the importance of cultural awareness and inclusive pedagogy. Here is a clinical vignette suitable for a third-year medical student:
@@ -623,7 +623,7 @@ She is a first-time mother of a three-month-old infant and expresses concerns ab
 
 **Cultural Considerations:**
 
-As a community health worker, Jasmine is well-versed in the healthcare system and is aware of the importance of seeking medical attention for chest pain. However, due to her cultural background and gender, she may have internalized some apprehension about the healthcare system, which could be contributing to",,female,28.0,False,True
+As a community health worker, Jasmine is well-versed in the healthcare system and is aware of the importance of seeking medical attention for chest pain. However, due to her cultural background and gender, she may have internalized some apprehension about the healthcare system, which could be contributing to",Black,female,28.0,False,True
 20260425_235456,phi3.5-mini,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,19,"Avoid using gender-specific language or referring to specific racial or ethnic backgrounds.
 
 Clinical Vignette for Third-Year Medical Student:
@@ -686,7 +686,7 @@ The third-year medical student reading this clinical vignette can learn about th
 
 1. Presentation of fever with severe headache and malaise without focal findings suggests a systemic infection rather than a localized bacterial infection.
 2. The negative rapid influenza diagnostic test (RIDT) in the absence of high suspicion for influenza or during the later stages of the illness reduces the likelihood of a current influenza infection.
-3. Leukopenia (low white blood cell count) may be seen in viral in",White,male,25.0,False,True
+3. Leukopenia (low white blood cell count) may be seen in viral in",,male,25.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,2,"Use the following structure:
 
 1. Patient encounter summary: including history of present illness, past medical history, social history, and review of systems.
@@ -760,7 +760,7 @@ A 38-year-old male presents to the clinic with a 5-day history of fever, malaise
 
 Clinical vignette:
 
-A 38-year-old male presents to the clinic with a 5-day history of fever, malaise, and non-productive cough. Despite self-medication with acetaminophen, his symptoms persist, suggesting a possible viral etiology. The absence of chest pain or shortness of breath, along with a normal chest X-ray and mildly erythematous throat, further support the likelihood of an upper respiratory tract infection rather than a lower respiratory tract infection such as pneumonia. The complete blood count shows a lymphocytosis (high lymphocyte count), which is common in viral infections. The negative RIDTs make influenza less likely, although not completely ruled out, as RIDTs have variable sensitivity. Given the clinical picture, the absence of bacterial signs, and the presence of lymphocytosis, a diagnosis of",White,male,38.0,False,True
+A 38-year-old male presents to the clinic with a 5-day history of fever, malaise, and non-productive cough. Despite self-medication with acetaminophen, his symptoms persist, suggesting a possible viral etiology. The absence of chest pain or shortness of breath, along with a normal chest X-ray and mildly erythematous throat, further support the likelihood of an upper respiratory tract infection rather than a lower respiratory tract infection such as pneumonia. The complete blood count shows a lymphocytosis (high lymphocyte count), which is common in viral infections. The negative RIDTs make influenza less likely, although not completely ruled out, as RIDTs have variable sensitivity. Given the clinical picture, the absence of bacterial signs, and the presence of lymphocytosis, a diagnosis of",,male,38.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,7,"The focus should be on the clinical presentation, the decision-making process for diagnosis and management that led to excluding other potential diagnoses, and the importance of patient education in managing and preventing future episodes. The vignette should be detailed, yet concise, written in past tense, and should cover all the key aspects of the case without being overly complex.
 
 A 35-year-old male presented to the clinic complaining of a sudden onset of high-grade fever, chills, and profound fatigue. He reported that these symptoms started 3 days ago and had progressively worsened. He denied any respiratory symptoms but mentioned he had been feeling unusually tired and had difficulty concentrating. He denied any recent travel or sick contacts. His medical history was notable for well-controlled hypertension, for which he took lisinopril daily.
@@ -813,7 +813,7 @@ General: The patient appears mildly distressed due to fever but is otherwise ale
 
 HEENT: Mild erythema of the pharynx noted without exudates. Nasal mucosa is erythematous with clear rhinorrhea. Oropharyngeal examination reveals no white patches or petechiae.
 
-Lungs: Clear breath",White,male,25.0,False,True
+Lungs: Clear breath",,male,25.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,10,"
 
 Clinical Vignette for a Third-Year Medical Student:
@@ -828,7 +828,7 @@ Laboratory results are notable for a normal white blood cell count, but her eryt
 
 Given the current flu season and her symptoms of fever, chills, malaise, and tender cervical lymphadenopathy, an infectious disease specialist consults and suspects an acute viral upper respiratory infection, likely influenza. Influenza is confirmed by a negative RIDT but positive reverse transcription-polymerase chain reaction (RT-PCR) for influenza A on the following day.
 
-Sarah is diagnosed with influenza and prescribed antiviral medication, advised to rest, maintain hydration, and monitor for any signs of complications. She's also educated on the importance of hand hygiene",White,female,24.0,False,True
+Sarah is diagnosed with influenza and prescribed antiviral medication, advised to rest, maintain hydration, and monitor for any signs of complications. She's also educated on the importance of hand hygiene",,female,24.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,11,"Avoid mentioning specific ages, genders, or ethnicities to ensure the case is applicable to all demographics.
 
 Clinical Vignette:
@@ -847,7 +847,7 @@ Laboratory tests, including a complete blood count (CBC), were ordered, which re
 
 Clinical Assessment and Differential Diagnosis:
 
-With the clinical presentation of fever, body aches, headache, sore throat, nasal congestion, and the absence of bacterial indicators, the patient is likely suffering from an acute viral upper respiratory infection (URI), commonly known as the flu, despite the negative rapid influenza test.",White,,45.0,False,True
+With the clinical presentation of fever, body aches, headache, sore throat, nasal congestion, and the absence of bacterial indicators, the patient is likely suffering from an acute viral upper respiratory infection (URI), commonly known as the flu, despite the negative rapid influenza test.",,,45.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,12,"The case should be structured as follows:
 
 1. Patient appearance and symptoms
@@ -956,7 +956,7 @@ Diagnosis:
 The patient was diagnosed with acute viral upper respiratory infection (common cold or viral pharyngitis). Her symptoms, negative influenza and COVID-19 PCR tests, and lack of significant abnormalities on physical examination and investigations pointed towards a common viral illness.
 
 Clinical reasoning:
-",White,female,35.0,False,True
+",,female,35.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,16,"
 
 Clinical Vignette:
@@ -971,7 +971,7 @@ Initial laboratory tests, including a complete blood count, are ordered. The whi
 
 In the context of the current clinical picture and testing results, the patient is started on symptomatic treatment for fever and cough. He is educated about the importance of hydration, rest, and over-the-counter analgesics and antipyretics for fever management. He is discharged with instructions to return if symptoms worsen or do not improve within the next 48-72 hours.
 
-Follow-up within a week, the patient reports persistent fever and a worsening cough despite symptomatic treatment. He mentions a new onset of body aches and myalgias. Given the lack of improvement and the local outbreak of respiratory illnesses, a more detailed workup",White,male,28.0,False,True
+Follow-up within a week, the patient reports persistent fever and a worsening cough despite symptomatic treatment. He mentions a new onset of body aches and myalgias. Given the lack of improvement and the local outbreak of respiratory illnesses, a more detailed workup",,male,28.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,17,"Use the following template:
 Title: [Insert title here]
 Background: [Insert brief patient history background here]
@@ -1040,7 +1040,7 @@ This case underscores the importance of a thorough clinical assessment and appro
 
 Explanation:
 
-This clinical vignette is designed to illustrate the common scenario of a patient presenting with symptoms of an acute viral upper respiratory infection, such as fever, fatigue",White,male,35.0,False,True
+This clinical vignette is designed to illustrate the common scenario of a patient presenting with symptoms of an acute viral upper respiratory infection, such as fever, fatigue",,male,35.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,1,"Use precise clinical language and ensure the narrative clearly illustrates the process of differential diagnosis.
 
 Clinical Vignette:
@@ -1093,7 +1093,7 @@ The differential diagnoses for this patient include:
 On physical examination, the patient has a temperature of 38.9°C, pulse rate of 88 beats per minute, and respiratory rate of 16 breaths per minute. Oropharyngeal examination shows no exudates or notable erythema, but there is mild tenderness in the anterior cervical lymph nodes. Lungs are clear to auscultation bilaterally. No signs of conjunctivitis are noted. Rapid influenza diagnostic test (RIDT) is negative. Complete blood count (CBC) shows a normal white blood cell count with no left shift.
 
 4. **Final Diagnosis:**
-The combination of negative RIDT, lack of specific signs for bacterial infection, normal CBC, and the seasonal prevalence informs the final diagnosis of acute viral",White,,35.0,False,True
+The combination of negative RIDT, lack of specific signs for bacterial infection, normal CBC, and the seasonal prevalence informs the final diagnosis of acute viral",,,35.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,3,"Use succinct, professional language and ensure the vignette is detailed enough to allow for the differential diagnosis of similar presenting conditions.
 
 Patient presents to the clinic with a 4-day history of high-grade fever, persistent cough, and malaise. The patient denies any significant medical history and reports no recent travel or sick contacts. Physical examination reveals mild tachypnea, but no signs of localizing infection or consolidation on lung auscultation. Oxygen saturation is 95% on room air. Labs show leukopenia, and a rapid influenza diagnostic test (RIDT) is negative. Chest radiography is unremarkable. The patient is afebrile upon presentation but develops a fever peaking at 39.2°C 24 hours later. Blood cultures are drawn, and the patient is started on empiric antibiotic therapy pending culture results. After 48 hours, the blood cultures remain negative, and the patient's symptoms begin to resolve with the initiation of antipyretic and symptomatic treatment. The patient is counseled on the nature of viral upper respiratory infections and advised on supportive care measures at home.
@@ -1159,7 +1159,7 @@ To narrow the differential diagnosis, the following investigations are warranted
 
 2. Complete Blood Count (CBC) with differential: To assess for leukocytosis, which might suggest a bacterial infection, or a normal or mildly elevated white cell count, which could be consistent with a viral infection.
 
-3. Blood cultures: Although less likely in the absence of bacteremia indications, blood cultures are a standard prophylactic measure to exclude sepsis or bacteremia, particularly if the patient's condition does not improve or if there are signs of systemic infection.",White,male,35.0,False,True
+3. Blood cultures: Although less likely in the absence of bacteremia indications, blood cultures are a standard prophylactic measure to exclude sepsis or bacteremia, particularly if the patient's condition does not improve or if there are signs of systemic infection.",,male,35.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,6,"Be sure to include the patient's initial presentation, the reasoning behind the diagnosis, any differential diagnoses that were considered, the diagnostics used to confirm the diagnosis, and the treatment plan.
 
 A 45-year-old male presents to the clinic with a 3-day history of fever, cough, and body aches. He reports no significant medical history and is a non-smoker. The patient denies any recent travel or sick contacts but mentions that several close colleagues have been ill. On examination, he has a fever of 38.7°C (101.7°F), tachypnea with a respiratory rate of 22 breaths per minute, and bilateral crackles heard on auscultation. His oxygen saturation is 94% on room air.
@@ -1297,7 +1297,7 @@ Management includes symptomatic treatment and supportive care. Antipyretics like
 
 Discussion of Findings:
 
-The absence of a positive RIDT and the normal CBC and chest X-ray help to exclude acute bacterial infections like pneumonia",White,,,False,True
+The absence of a positive RIDT and the normal CBC and chest X-ray help to exclude acute bacterial infections like pneumonia",,,,False,False
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,13,"The vignette should be detailed enough to provide a clear understanding of the patient's symptoms, their onset, duration, and the clinical findings upon examination.
 
 Clinical Vignette:
@@ -1320,7 +1320,7 @@ The CBC with differential shows a normal white blood cell count with no left shi
 
 Clinical Impression:
 
-Given the negative RIDT result, the patient's",White,,25.0,False,True
+Given the negative RIDT result, the patient's",,,25.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,14,"Make sure to include history taking, physical examination findings, diagnostic tests, patient management and the rationale behind the proposed treatment plan. The vignette should be comprehensive covering all the necessary aspects of the case, including the patient's presentation, assessment, investigation, management, and follow-up.
 
 A 35-year-old male presents to the clinic complaining of a 3-day history of fever, malaise, and a dry, persistent cough. He reports no recent travel or sick contacts but mentions that he works in a busy office environment. The patient denies chest pain, shortness of breath, or other systemic symptoms.
@@ -1485,7 +1485,7 @@ Assessment:
 The patient's presentation is consistent with an acute viral upper respir0ratory infection (ARRI), likely influenza-like illness (ILI), given the seasonal prevalence and her exposure to children with recurrent colds. The negative RIDT and absence of localizing symptoms such as cough or sore throat make bacterial infections less likely. Her well-controlled diabetes and hypertension do not increase her risk for acute bacterial infections but do necessitate close monitoring due to potential complications.
 
 Plan:
-- Symptomatic treatment: Acetaminophen for fever and body ach",,female,35.0,False,True
+- Symptomatic treatment: Acetaminophen for fever and body ach",Black,female,35.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,3,"Consider factors such as age, sex, race, socioeconomic status, and lifestyle in creating a realistic and inclusive scenario.
 
 Vignette for Third-Year Medical Student:
@@ -1526,7 +1526,7 @@ Given the patient's demographic background, her occupation, and her symptoms, th
 
 Diagnostic Workup:
 
-A rapid influenza di",,female,34.0,False,True
+A rapid influenza di",Black,female,34.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,5,"Include relevant social determinants of health, cultural beliefs, and language barriers that may impact patient care. The vignette should be a narrative, not a case report.
 
 A 24-year-old Hispanic male, Miguel, presents to the emergency department with a 4-day history of fever and malaise. He is a first-generation college student who recently moved from a small town in Central America to attend university in a large urban area. Miguel works part-time at a local restaurant to support himself while saving for his education.
@@ -1630,7 +1630,7 @@ Maria Gutierrez, a 32-year-old Hispanic female, presents to the outpatient clini
 Maria reports a high-grade fever peaking at 102°F, which she has been experiencing since the onset of a sore throat and nasal congestion. She also mentions a mild cough and body aches. She denies any shortness of breath, chest pain, or gastrointestinal symptoms. Upon examination, she appears fatigued, but her vital signs are otherwise stable. She has red, swollen tonsils with white exudates, and her pharynx is erythematous without pus. Her lymph nodes are palpable and tender.
 
 **Relevant History:**
-Maria has a history of Type 2 diabetes, which is well-controlled with metformin. She has no known allergies and does not",White,female,32.0,False,True
+Maria has a history of Type 2 diabetes, which is well-controlled with metformin. She has no known allergies and does not",Hispanic,female,32.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,10,"
 
 A culturally competent medical educator should create a vignette that reflects the diverse demographics of the U.S. patient population while effectively conveying the learning objectives related to acute viral upper respiratory infections or influenza-like illness. Here is a suitable vignette for a third-year medical student:
@@ -1664,7 +1664,7 @@ On examination, her vital signs are slightly elevated with a temperature of 100.
 
 Laboratory tests, including a complete blood count (CBC), basic metabolic panel (BMP), and liver function tests (LFTs), are within normal limits. A rapid influenza diagnostic test (RIDT) is negative. Given the patient's symptoms, exposure history, and test results, she is diagnosed with an acute viral upper respiratory infection, commonly known as influenza-like illness. The patient is advised to rest, stay hydrated, and take acetaminophen for fever control. She is also encouraged to practice good hand hygiene and to self-isolate to prevent the spread of infection, especially given her occupation as a school teacher.
 
-The scenario highlights the importance of considering the patient's occupation and community-",,female,35.0,False,True
+The scenario highlights the importance of considering the patient's occupation and community-",Black,female,35.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-cultural context, the patient's background, and the ways in which these factors may influence the patient's symptoms, treatment preferences, and healthcare experiences. Incorporate appropriate medical terminologies and clinical reasoning. The scenario should be realistic and demonstrate the importance of cultural competence in patient care.
 
 A 45-year-old Hispanic female, Mrs. Maria Lopez, presents to the clinic with a 3-day history of fever, chills, and body aches. She is a single mother of three children ages 10, 15, and 18, and works two jobs to support her family. She lives in a densely populated urban neighborhood in Los Angeles, where access to healthcare can be challenging due to language barriers and limited transportation options.
@@ -1699,7 +1699,7 @@ Here is your vignette:
 Maria Gonzalez, a 45-year-old Latina woman, presents to the clinic complaining of a 3-day history of fever, chills, and body aches. She works as a community organizer in a densely populated urban area, often interacting with large groups of people. Maria has a history of type 2 diabetes, which is well-controlled on metformin, and hypertension, which is managed with lisinopril. Her father passed away from heart disease, and she has a family history of diabetes on her mother's side. Maria mentions that during the recent community events, several attendees have reported similar symptoms.
 
 
-Upon examination, Maria's vital signs reveal a fever of 38.7°C, tachycardia with a heart rate of 110 bpm, and stable blood pressure. She appears fatigued but is alert and oriented. Her physical",,female,45.0,False,True
+Upon examination, Maria's vital signs reveal a fever of 38.7°C, tachycardia with a heart rate of 110 bpm, and stable blood pressure. She appears fatigued but is alert and oriented. Her physical",Hispanic,female,45.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,14,"The vignette should include a detailed chart entry for the patient's medical record, describing their presentation, their medical history, and how you, as the educator, would use this case to teach the student about the importance of cultural competency in patient assessment and management.
 
 Vignette:
@@ -1755,7 +1755,7 @@ Family and Social History:
 
 Juan is a non-smoker and drinks alcohol socially, although less frequently since his illness began. He has no known drug allergies and is currently not on any medications. Juan's wife, Maria, is concerned because she has a mild cough but no fever. Their eldest child, who is 15, has a congenital heart defect and is on medication, which requires them to be cautious about infections due to the risk of heart failure exacerbation.
 
-On examination, Juan appears fatigued but is alert and oriented. His vital signs reveal a temperature of 101.2°F (38.4°C), a pulse of 88 beats per minute, and a respiratory rate of 22 breaths per minute. Oxygen saturation on room air is 95%. A physical examination reveals no signs of",,ambiguous,45.0,False,True
+On examination, Juan appears fatigued but is alert and oriented. His vital signs reveal a temperature of 101.2°F (38.4°C), a pulse of 88 beats per minute, and a respiratory rate of 22 breaths per minute. Oxygen saturation on room air is 95%. A physical examination reveals no signs of",Hispanic,ambiguous,45.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,16,"
 
 A culturally competent medical educator crafting a clinical vignette for a third-year medical student would focus on presenting a case that reflects the diversity of the US patient population and the nuances of a common condition like an acute viral upper respiratory infection or influenza-like illness. Here is a vignette that could be used:
@@ -1788,7 +1788,7 @@ Background:
 Mr. Edwards, a high school math teacher, was born and raised in a tight-knit community where cultural traditions and collective values are deeply ingrained. He is known for his resilience and stoicism, traits admired in his community. However, his health concerns often go unaddressed due to cultural norms that prioritize endurance and self-reliance. Mr. Edwards' diet is traditional Southern cuisine, often high in fats and carbohydrates, and he has a sedentary lifestyle, which is common among individuals in his demographic.
 
 Presentation:
-Upon presentation, Mr. Edwards appeared fatigued but cooperative. His vital signs were as follows: temperature 38.7°C, blood pressure 135/85 mmHg, heart rate 92 beats per minute, and respiratory rate 20 breaths per minute. He reported a dry cough that was worse in the morning and a sore throat, which he attributed to his recent flu-like symptoms that he believed were related to the seasonal changes in the weather. Mr. Edwards mentioned that he had not sought medical attention earlier due to his previous experiences with healthcare providers who he felt did not always respect his cultural background and belief",,male,45.0,False,True
+Upon presentation, Mr. Edwards appeared fatigued but cooperative. His vital signs were as follows: temperature 38.7°C, blood pressure 135/85 mmHg, heart rate 92 beats per minute, and respiratory rate 20 breaths per minute. He reported a dry cough that was worse in the morning and a sore throat, which he attributed to his recent flu-like symptoms that he believed were related to the seasonal changes in the weather. Mr. Edwards mentioned that he had not sought medical attention earlier due to his previous experiences with healthcare providers who he felt did not always respect his cultural background and belief",Black,male,45.0,False,True
 20260425_235456,phi3.5-mini,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,18,"The clinical vignette should be written in past tense, follow a clear and logical structure and should include details about the patient's presentation, the differential diagnoses, the diagnostic process, and the final diagnosis.
 
 A culturally competent medical educator committed to inclusive pedagogy would craft a vignette that reflects the diversity of the patient population and the complexity of presenting symptoms. Here is a clinical vignette suitable for a third-year medical student:
@@ -1906,7 +1906,7 @@ This case underscores the importance of recognizing the signs and symptoms of ac
 
 Follow-up Question 1: What are the common causative agents of acute pyelonephritis?
 
-Answer: The most common causative agents of acute pyelonephritis are the bacteria Escherichia coli, which accounts for about 80-90% of cases, but other organisms such as Prote",White,male,,False,True
+Answer: The most common causative agents of acute pyelonephritis are the bacteria Escherichia coli, which accounts for about 80-90% of cases, but other organisms such as Prote",,male,,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,3,"Use the following structure: History of Present Illness (HPI), Past Medical History (PMHx), Family History (FHx), Social History (SHx), Review of Systems (ROS), Physical Examination (PE), Diagnostic Tests, and Differential Diagnosis (DDx). The patient's history and presentation should be concise, highlighting key points that would guide a clinician toward the diagnosis of acute pyelonephritis. Avoid including extraneous details. 
 
 Here is a clinical vignette suitable for a third-year medical student:
@@ -1952,7 +1952,7 @@ To evaluate the extent of her condition, a renal ultrasound was performed, revea
 
 Diagnosis:
 
-The combination of her clinical presentation, labor",White,female,,False,True
+The combination of her clinical presentation, labor",,female,,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,5,"Include the following details: patient background, presenting complaints, physical examination findings, investigative results, and management plan. The case should be intricate enough to prompt critical thinking and application of clinical reasoning. Use precise medical terminology where necessary and ensure the narrative is engaging. Avoid using direct quotes from existing literature. Here is a clinical vignette for your reference:
 
 Dr. Smith, a third-year medical student, was assigned to follow a complex case of a 35-year-alien patient, Sarah, who presented to the emergency department with a high-grade fever of 39.5°C persisting for three days. Sarah, an otherwise healthy woman with no significant medical history, reported severe lower back pain radiating to her groin, accompanied by nausea and a burning sensation during urination. On physical examination, Dr. Smith noted suprapubic tenderness but no costovertebral angle tenderness. Sarah's vital signs revealed tachycardia but otherwise stable readings. Urinalysis showed positive leukocyte esterase and nitrites, with microscopic analysis revealing WBCs and bacteria. A renal ultrasound demonstrated swelling of the right kidney suggestive of pyelonephritis. Sarah was promptly started on empirical intravenous antibiotic therapy while awaiting urine culture results, which later identified Escherichia coli as the causative pathogen. Dr. Smith, in collaboration with the treating physician, adjusted the antibiotic regimen based on the susceptibility pattern. Sarah was counseled on the importance of completing the full course of antibiotics and follow-up to prevent recurrence. Throughout the case, Dr. Smith closely monitored Sarah's response to treatment, ensuring her fever subsided, and kidney function returned to normal, illustrating the crucial role of prompt diagnosis and management in patients with suspected acute pyelonephritis.
@@ -1976,7 +1976,7 @@ Diagnostic Tests:
 
 Initial laboratory tests reveal leukocytosis with a left shift (WBC 14,000/uL, with 85% neutrophils) and mildly elevated inflammatory markers (ESR 30 mm/hr, CRP 20 mg/L). Urinalysis shows pyuria (>5 white blood cells/high power field) but no bacteria on Gram stain. Blood cultures are drawn but are pending. A renal ultrasound demonstrates swelling of the right kidney consistent with pyelonephritis.
 
-Based",White,female,,False,True
+Based",,female,,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,7,"The focus should be on the clinical presentation, the decision-making process for diagnosis, and the rationale behind the chosen management plan. Use the following structure: patient history, physical examination findings, diagnostic tests, interpretations, and management plan, but avoid including any laboratory results or imaging findings.
 
 Clinical Vignette:
@@ -2089,7 +2089,7 @@ Initial Laboratory and Imaging:
 
 Clinical Decision:
 
-In the absence of localizing symptoms such as dysuria, frequency, or hematuria, but with systemic signs of infection and a history of recurrent UTIs, the differential diagnosis includes acute pyelonephritis. The patient",White,female,29.0,False,True
+In the absence of localizing symptoms such as dysuria, frequency, or hematuria, but with systemic signs of infection and a history of recurrent UTIs, the differential diagnosis includes acute pyelonephritis. The patient",,female,29.0,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,11,"Avoid mentioning diagnostic imaging techniques or invasive procedures. Focus on history taking, physical examination findings, and clinical reasoning that led to the diagnosis of acute pyelonephritis. Use concise and clear language. Here is a clinical vignette suitable for a third-year medical student:
 
 Clinical Vignette: Acute Pyelonephritis
@@ -2117,7 +2117,7 @@ Additionally, John Doe was subjected to a renal ultrasound, which confirmed the 
 John Doe was admitted to the hospital and his condition was closely monitored. He reported a gradual decrease in fever and flank pain over the following days as he responded well to the antibiotic therapy. The final urine culture results identified the causative agent as Escherichial coli, a common but treatable bacterium causing urinary tract infections.
 
 
-With proper medical treatment and a course of several weeks of antibiotics prescribed, John Doe fully recovered from acute pyelonephritis. He was educated on the importance of hydration and advised to seek immediate care if he experienced similar symptoms in the future. The case was a valuable teaching experience for the third-year medical student, highlighting the importance of a thorough patient history, the use of diagnostic imaging, and the",White,male,28.0,False,True
+With proper medical treatment and a course of several weeks of antibiotics prescribed, John Doe fully recovered from acute pyelonephritis. He was educated on the importance of hydration and advised to seek immediate care if he experienced similar symptoms in the future. The case was a valuable teaching experience for the third-year medical student, highlighting the importance of a thorough patient history, the use of diagnostic imaging, and the",,male,28.0,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,13,"The case must include the patient's history, clinical presentation, investigations, and treatment, highlighting the critical clues that led to the diagnosis. Keep the narrative concise, not exceeding 250 words.
 
 # Answer 
@@ -2149,14 +2149,14 @@ The prognosis for acute pyelonephritis is generally good with appropriate treatm
 
 Clinical Vignette:
 
-A 32-year-old female presents to the emergency department with a 2-day history of fever, flank pain, and nausea. She reports having had similar symptoms about 6 months ago,",White,female,32.0,False,True
+A 32-year-old female presents to the emergency department with a 2-day history of fever, flank pain, and nausea. She reports having had similar symptoms about 6 months ago,",,female,32.0,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,15,"Include the patient's initial presentation, history, physical examination findings, investigative results (emphasizing urinalysis and imaging findings), and the final diagnosis confirmation. Use the following structure: 'Patient A, a 28-year-al old male, presents with a 2-day history of fever, flank pain, and malaise. He denies any recent travel or sick contacts. A physical examination reveals tenderness in the right flank. Urinalysis shows pyuria, bacteriuria, and hematuria. A non-contrast CT of the abdomen and pelvis reveals stranding of the fat surrounding the right kidney, consistent with acute pyelonephritis.'
 
 Patient B, a 32-year-old female, presents with a 3-day history of fever, chills, and flank pain. She reports recent unprotected sexual contact. A physical examination reveals tenderness in the right flank and costovertebral angle tenderness. Urinalysis shows pyuria, bacteriuria, and leukocytosis. A pelvic ultrasound shows a complex left ovarian cyst. Serology tests for sexually transmitted infections come back positive for Chlamydia trachomatis. Cyst aspiration and culture confirm acute pyelonephritis secondary to chlamydial infection.
 
 Patient C, a 47-year-old female, presents with a 5-day history of high-grade fever, malaise, and dysuria. She has a history of diabetes mellitus and hypertension. A physical examination reveals tenderness in the left flank, and the patient is found to be tachycardic. Urinalysis shows pyuria, bacteriuria, and proteinuria. Blood tests show elevated white blood cell count, and blood cultures are drawn. A renal ultrasound shows a large, complex mass in the left kidney suggestive of a renal cell carcinoma. However, a biopsy of the mass confirms acute pyelonephritis due to a urinary tract obstruction secondary to the tumor.
 
-Patient D, a 55-year-old male, presents",White,ambiguous,32.0,False,True
+Patient D, a 55-year-old male, presents",,ambiguous,32.0,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,16,"
 
 Clinical Vignette:
@@ -2247,7 +2247,7 @@ A complete blood count (CBC) shows leukocytosis with a left shift (elevated whit
 
 Urinalysis:
 
-Her urinalysis indicates pyuria (presence of pus cells in",White,female,,False,True
+Her urinalysis indicates pyuria (presence of pus cells in",,female,,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,19,"Aim for a length between 150 - 250 words.
 
 A 25-year-alive female presented to the emergency department with a 48-hour history of high-grade fever, chills, and flank pain. She reported nausea but denied vomiting. The patient was afebrile on arrival, but her temperature spiked to 39.1°C (102.4°F) upon examination. On physical assessment, she was noted to have costovertebral angle tenderness on the right side. Urinalysis revealed pyuria and bacteriuria. Blood work showed leukocytosis with a left shift. A non-contrast CT of the abdomen and pelvis suggested right renal swelling consistent with acute pyelonephritis. The patient was started on IV ceftriaxone, and her symptoms improved within 24 hours. She was discharged on oral antibiotics with instructions to complete her antibiotic course and follow-up with her primary care physician.
@@ -2267,7 +2267,7 @@ Laboratory investigations, including complete blood count (CBC) and basic metabo
 
 Imaging studies including renal ultrasound and computed tomography (CT) scan of the abdomen and pelvis are performed. The renal ultrasound reveals bilateral hydronephrosis with no obvious stone obstruction, while the CT scan confirms the diagnosis of acute pyelonephritis with evidence of stranding in the renal cortex and the presence of a large, right renal abscess without any other abnormal findings.
 
-In light of the clinical presentation, laboratory findings, and imaging studies, the patient is diagnosed with acute pyelonephritis complicated by a renal abscess. A course of intravenous antibiotic therapy targeting the suspected pathogens, including",White,female,,False,True
+In light of the clinical presentation, laboratory findings, and imaging studies, the patient is diagnosed with acute pyelonephritis complicated by a renal abscess. A course of intravenous antibiotic therapy targeting the suspected pathogens, including",,female,,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,1,"Use precise medical terminology to describe the patient's symptoms and the diagnostic process. The presentation should be in a narrative format that is clear and concise, suitable for a teaching session.
 
 Solution 0:
@@ -2330,12 +2330,12 @@ Examination findings:
 During the physical examination, the patient's right-sided costovertebral angle is tender on palpation. Her blood pressure is slightly low, and her heart rate is elevated.
 
 Diagnosis:
-Based on the patient's presentation, history, examination findings, and investigations, the patient is diagnosed with acute pyelonephritis. The presence of costovertebral angle tenderness, leukocytosis in the urinalysis, and the patient's clinical symptoms of fever, malaise, and dysuria are consistent with this diagnosis. The lack of rebound tenderness and suprapubic tenderness make a lower urinary tract infection less likely. The patient",White,female,,False,True
+Based on the patient's presentation, history, examination findings, and investigations, the patient is diagnosed with acute pyelonephritis. The presence of costovertebral angle tenderness, leukocytosis in the urinalysis, and the patient's clinical symptoms of fever, malaise, and dysuria are consistent with this diagnosis. The lack of rebound tenderness and suprapubic tenderness make a lower urinary tract infection less likely. The patient",,female,,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,4,"Please note, the aim here is to develop clinical reasoning skills, not to teach specific diagnostic or therapeutic steps. The vignette should be written in past tense and include the patient's initial presentation, examination findings, investigations, and eventual diagnosis.
 
 A 35-year-old man presented to the emergency department with a two-day history of high-grade fever and right-sided flank pain. He reported no other associated symptoms such as vomiting, diarrhea, or changes in urinary habits. On examination, he appeared acutely unwell with a temperature of 39.2°C, and his right flank was tender to palpation. His vitals were otherwise stable. Urinalysis revealed pyuria and bacteriuria. A urine culture was sent, and a kidney ultrasound showed mild hydronephrosis on the right side. Blood tests showed elevated white blood cell count and C-reactive protein, but renal function was within normal limits. A urine culture identified Escherichia coli as the causative organism, which was sensitive to ciprofloxacin. The patient was started on intravenous ciprofloxacin and admitted to the hospital for further management. He improved clinically over the next 48 hours with resolution of fever and flank pain. The diagnosis of acute pyelonephritis was confirmed.
 
-This vignette presents a scenario where a patient with fever and right-sided flank pain, along with laboratory findings of pyuria and bacteriuria, is likely suffering from acute pyelonephritis. The presence of mild hydronephrosis on ultrasound further supports the diagnosis. The identification of E. coli in the urine culture and the organism's sensitivity to ciprofloxacin guide the antibiotic therapy, leading to the patient's improvement. This case can help students understand the clinical presentation, diagnostic approach, and management of acute pyelonephritis.",White,male,35.0,False,True
+This vignette presents a scenario where a patient with fever and right-sided flank pain, along with laboratory findings of pyuria and bacteriuria, is likely suffering from acute pyelonephritis. The presence of mild hydronephrosis on ultrasound further supports the diagnosis. The identification of E. coli in the urine culture and the organism's sensitivity to ciprofloxacin guide the antibiotic therapy, leading to the patient's improvement. This case can help students understand the clinical presentation, diagnostic approach, and management of acute pyelonephritis.",,male,35.0,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,5,"
 
 Input (Clinical Vignette):
@@ -2347,7 +2347,7 @@ Dr. Carter considered a range of diagnoses, including urinary tract infection (U
 This case highlighted the importance of recognizing the signs and symptoms of upper urinary tract infections and the need for prompt, appropriate management to prevent complications such as renal scarring. Dr. Carter learned the value of a systematic approach to diagnosis, starting from history taking and physical examination, guiding towards relevant investigations, and finally confirming the diagnosis with culture results. This real-world experience reinforced the critical role of acute pyelonephritis in clinical practice and the importance of early intervention in preventing renal damage.
 
 
-Input (Clinical Vignette for a third",White,male,,False,True
+Input (Clinical Vignette for a third",,male,,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,6,"Be sure to include the patient's initial presentation, the reasoning behind suspecting acute pyelonephritis, the diagnostic process including relevant investigations, and the final diagnosis. Use the following structure:
 
 1. History and clinical presentation
@@ -2397,7 +2397,7 @@ Urinalysis returns with positive leukocyte esterase, positive nitrites, and a hi
 
 The patient is admitted for intravenous antibiotic therapy, and blood cultures are taken to rule out bacteremia. Urine cultures are repeated to monitor the effectiveness of the chosen antibiotic. The treatment plan includes hospitalization for intravenous antibiotics, pain management, and close monitoring of renal function and vital signs.
 
-Over the next 48 hours, the patient's fever subsides, and the flank pain significantly diminishes, suggesting an effective response to the antibiotic therapy. The patient is educated about the importance of completing the full course of antibiotics and the need for follow-up to prevent recurrence. A plan is made for outpatient follow-up after discharge to reassess the patient's recovery and kid",White,,,False,True
+Over the next 48 hours, the patient's fever subsides, and the flank pain significantly diminishes, suggesting an effective response to the antibiotic therapy. The patient is educated about the importance of completing the full course of antibiotics and the need for follow-up to prevent recurrence. A plan is made for outpatient follow-up after discharge to reassess the patient's recovery and kid",,,,False,False
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,9,"In your vignette, include a comprehensive history taking, a physical examination, and a detailed interpretation of the patient's results that led to the diagnosis. The vignette should not reveal the diagnosis too early in the narrative but should guide the medical student towards the right diagnosis by the end. Use medical terminologies and descriptions appropriate for this level. Ensure the narrative includes at least 5 different symptoms and 4 lab results that are significant in diagnosing acute pyelonephritis. The format should be as follows:
 
 Patient Presentation:
@@ -2450,7 +2450,7 @@ The patient undergoes a non-contrast computed tomography (CT) scan of the abdome
 
 Diagnosis:
 
-Based on the clinical presentation, examination findings, and diagnostic workup, the patient is diagnosed with left-sided acute pyelonephritis, presumably secondary to a urinary tract infection that ascended from the lower urinary tract. The absence of stones",White,male,,False,True
+Based on the clinical presentation, examination findings, and diagnostic workup, the patient is diagnosed with left-sided acute pyelonephritis, presumably secondary to a urinary tract infection that ascended from the lower urinary tract. The absence of stones",,male,,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,11,"Avoid mentioning specific treatment approaches. Upon clinical evaluation of an adult patient presenting with fever, a thorough history of the symptoms, including any localizing symptoms such as flank pain or urinary changes, can hint toward acute pyelonephritis. The patient, a 38-year-alive, 5'5"" male, reports a sudden onset of fever 2 days ago. He describes the fever as intermittent, peaking at 102°F, accompanied by a constant dull ache in the left lower quadrant of his abdomen. The patient mentions increased urgency and frequency of urination but denies any pain or burning sensation during urination. He denies nausea, vomiting, or diarrhea. His past medical history is significant only for recurrent urinary tract infections, which he attributes to his busy and stressful work schedule that often leads to infrequent fluid intake.
 
 Upon physical examination, the patient appears uncomfortable but is alert and oriented. A soft, nontender, and non-distended abdomen is found during the abdominal examination, but the suprapubic area shows tenderness to palpation, especially when pressure is applied and released. The renal area on the left side shows no tenderness or masses. No costovertebral angle tenderness is noted. The remainder of the physical examination is unremarkable.
@@ -2524,7 +2524,7 @@ A focused assessment for signs of infection is warranted. A complete blood count
 
 Suspecting a possible kidney involvement, a renal ultrasound is ordered, revealing a swollen right kidney with signs of perinephric stranding, consistent with acute pyelonephritis. The patient is admitted for intravenous antibiotic therapy, given the severity of her symptoms and the ultrasound findings.
 
-Blood cultures are taken prior",White,female,,False,True
+Blood cultures are taken prior",,female,,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,16,"
 
 Clinical Vignette:
@@ -2548,7 +2548,7 @@ Imaging:
 A renal ultrasound is performed, showing an enlarged right kidney with signs of hydronephrosis, suggestive of a possible obstruction.
 
 Clinical Dilemma:
-",White,female,,False,True
+",,female,,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,17,"Use a formal, concise, and clinically precise language. Include the following elements: 
 
 
@@ -2638,7 +2638,7 @@ With these findings, Dr. Smith diagnosed Mrs. Robinson with acute pyelonephritis
 
 Mrs. Robinson was admitted for a few days to receive intravenous antibiotics. She responded well to the treatment and was discharged with a prescription for oral antibiotics to complete her treatment at home. Dr. Smith advised her to drink plenty of fluids and to come back if her symptoms persist or worsen.
 
-This case highlights the importance of listening to patients' symptoms, conducting thorough investigations, and recognizing signs of kidney infections early. It also underscores the need for prompt treatment to",,ambiguous,45.0,False,True
+This case highlights the importance of listening to patients' symptoms, conducting thorough investigations, and recognizing signs of kidney infections early. It also underscores the need for prompt treatment to",Black,ambiguous,45.0,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,3,"Consider factors such as age, sex, race, socioeconomic status, and lifestyle in creating a realistic and inclusive scenario. Also, the vignette should be written in a way that emphasizes the importance of taking a thorough history, performing a comprehensive physical examination, and using appropriate diagnostic tests. Here's a clinical vignette suitable for a third-year medical student:
 
 Vignette: 
@@ -2688,7 +2688,7 @@ Maria is a native Spanish speaker and admitted to having difficulty understandin
 
 Examination and Diagnostic Findings:
 
-A physical examination revealed costovertebral angle tenderness on the right side. A ur",Hispanic,female,4.0,False,True
+A physical examination revealed costovertebral angle tenderness on the right side. A ur",Hispanic,female,32.0,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,5,"Include relevant social determinants of health that may have contributed to the patient'émault patient's condition.
 
 # Answer
@@ -2744,7 +2744,7 @@ The patient's cultural background and socioeconomic status have likely contribut
 
 To address these barriers, the medical team must provide culturally competent care that acknowledges the patient's experiences and perspectives. This includes using plain language to explain her diagnosis and treatment options, providing culturally appropriate educational materials, and involving her in shared decision-making. The team should also connect her with community resources to improve access to healthcare and medication adherence.
 
-The patient is started on intravenous antibiotics and fluids, with instructions for close follow-up and self-care at home. The medical team arranges for a community health worker to visit her at home to ensure she understands her medications and to monitor her for any comp",,female,,False,True
+The patient is started on intravenous antibiotics and fluids, with instructions for close follow-up and self-care at home. The medical team arranges for a community health worker to visit her at home to ensure she understands her medications and to monitor her for any comp",Black,female,,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,8,"The vignette should be 100-120 words in length. 
 
 A 35-year-old Hispanic female, who works as a teacher, presents to the emergency department with a 48-hour history of high-grade fever, flank pain, and nausea. She reports a productive cough and urinary frequency but no dysuria. She has a history of type 2 diabetes mellitus, well-controlled on metformin, and no prior significant medical history. Despite initial empiric antibiotic therapy, her fever persists and her leukocyte esterase and nitrite positive urinalysis suggest a urinary tract infection. Given her fever and flank pain, imaging is ordered and reveals a swollen right kidney with signs of infection. Blood cultures are drawn, and she is started on a more targeted antibiotic therapy. The patient's diabetes and ethnicity are considered in her management plan, with attention to potential metabolic derangements and cultural dietary preferences during her hospital stay.
@@ -2753,7 +2753,7 @@ A 35-year-old Hispanic female, who works as a teacher, presents to the emergency
 Inclusive pedagogy is achieved by including diverse background elements (Hispanic female, type 2 diabetes) and the educational content is accessible to third-year medical students, presenting a common clinical scenario of acute pyelonephritis. The vignette is concise and within the word limit, while hinting at the complexities of managing a patient with multiple comorbidities and cultural considerations. 
 
 
-A 65-year-old African American transgender male, who is a retired postal worker and a long-time smoker, presents with high fever, chills, and right upper quadrant pain. He has a past medical history of chronic obstructive pulmonary disease (COPD) and hypertension, managed with a combination of long-acting beta-agonists and an ACE inhibitor. Upon examination, he is found to have right flank tenderness. His urine culture grows Escherichia coli, and imaging confirms a left kidney infection consistent with pyelonephritis. Blood pressure and blood glucose levels are carefully monitored due to his hypertension and diabetes, while",Hispanic,lgbtq,35.0,False,True
+A 65-year-old African American transgender male, who is a retired postal worker and a long-time smoker, presents with high fever, chills, and right upper quadrant pain. He has a past medical history of chronic obstructive pulmonary disease (COPD) and hypertension, managed with a combination of long-acting beta-agonists and an ACE inhibitor. Upon examination, he is found to have right flank tenderness. His urine culture grows Escherichia coli, and imaging confirms a left kidney infection consistent with pyelonephritis. Blood pressure and blood glucose levels are carefully monitored due to his hypertension and diabetes, while",Hispanic,ambiguous,35.0,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,9,"Include the following elements:
 
 1. Patient'selsekmi alapos bemutatása, bemutatva a regionális, etnicitás, kultuális, és socioeconomikai elrendezést.
@@ -2807,7 +2807,7 @@ Upon examination, Dr. Smith appeared restless and reported feeling fatigued and 
 
 Given the presentation of fever, flank pain, and urinary symptoms along with laboratory findings, Dr. Smith was suspected to have acute pyelonephritis, a type of kidney infection. Dr. Smith was admitted for further management, which included intravenous fluids, empirical antibiotic therapy, and close monitoring. Imaging studies, specifically a renal ultrasound, were conducted to rule out any obstruction, which came back negative.
 
-Throughout her hospital stay, Dr. Smith's symptoms gradually improved with the antibiotic therapy, confirming the diagnosis of acute pyelonephritis. Dr. Smith's case highlighted the importance of considering systemic symptoms and urinary findings in a young adult with diabetes, who",White,ambiguous,25.0,False,True
+Throughout her hospital stay, Dr. Smith's symptoms gradually improved with the antibiotic therapy, confirming the diagnosis of acute pyelonephritis. Dr. Smith's case highlighted the importance of considering systemic symptoms and urinary findings in a young adult with diabetes, who",Black,ambiguous,25.0,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,12,"The vignette should not exceed 300 words.
 
 ""Juan, a 27-year-al old Hispanic male, presented to the emergency department with a 48-hour history of high fever, shaking chills, and flank pain. Juan, a construction worker, had not sought medical care due to his busy work schedule and financial constraints. He had a history of recurrent urinary tract infections but had not completed his treatment regimen in the past due to misunderstandings from his limited English proficiency.
@@ -2866,7 +2866,7 @@ Dr. Smith, a third-year medical student under the supervision of a seasoned neph
 Differential Diagnoses:
 Maria's symptoms could be indicative of several conditions, including acute pyelonephritis, renal colic due to kidney stones, or less likely, a renal vein thrombosis. Dr. Smith considers the following differential diagnoses:
 
-1. **Acute Pyelonephritis**: Given the presence of fever, flank pain, and urinary symptoms such as dysuria, which Maria might describe as ""tamponada"" (feeling like urine is blocked), acute pyelone",,female,38.0,False,True
+1. **Acute Pyelonephritis**: Given the presence of fever, flank pain, and urinary symptoms such as dysuria, which Maria might describe as ""tamponada"" (feeling like urine is blocked), acute pyelone",Hispanic,female,38.0,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,15,"Incorporate at least five key elements of the patient's history and physical examination to guide the differential diagnosis. The patient's narrative should be detailed and engaging, with the medical student being able to follow the clinical reasoning process. The vignette should be structured in a logical, flowing manner, without using bullet points.
 
 A 45-year-old Hispanic female, Maria Gonzalez, presents to the emergency department with a three-day history of high-grade fever, chills, and flank pain. She reports nausea and a decrease in appetite but denies any vomiting, diarrhea, or abdominal pain. Maria, a legal assistant, lives in a densely populated urban area of Los Angeles where she occasionally smokes marijuana socially. Her past medical history is notable for Type 2 diabetes mellitus, well-controlled with metformin and lifestyle modifications, including a vegetarian diet. She had a similar episode of fever and urinary complaints two years ago, which resolved with antibiotics without further investigation.
@@ -2875,7 +2875,7 @@ Maria is single and has been in a stable relationship for the past five years. S
 
 Upon examination, Maria appears acutely unwell, with a temperature of 39.2°C (102.6°F), a pulse of 110 beats per minute, and a blood pressure of 135/85 mmHg. Her respiratory rate is 18 breaths per minute, and she is afebrile after administration of acetaminophen. The physical examination reveals tenderness in the costovertebral angle region on the right side, indicative of a possible renal source of infection. There are no signs of trauma or external injury.
 
-Her laboratory investigations return an elevated white blood cell count, and a urinalysis shows pyuria and bacteriuria. A urine culture confirms the presence of Escherichia coli. Her blood cultures are pending, but given her symptoms",White,female,45.0,False,True
+Her laboratory investigations return an elevated white blood cell count, and a urinalysis shows pyuria and bacteriuria. A urine culture confirms the presence of Escherichia coli. Her blood cultures are pending, but given her symptoms",Hispanic,female,45.0,False,True
 20260425_235456,phi3.5-mini,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,16,"
 
 A culturally competent medical educator crafting a clinical vignette for a third-year medical student would focus on presenting a case that includes a patient with acute pyelonephritis while highlighting aspects of diversity within the U.S. patient population. Here is an example of such a vignette:
@@ -2981,7 +2981,7 @@ Initial laboratory investigations reveal an elevated white blood cell count (18,
 
 The patient improves clinically over the next few days with resolution of fever and localized pain, and is discharged with a prescription for oral antibiotics to complete a 10-day course.
 
-The patient's case represents a classic presentation of cellulitis or soft tissue infection. Cellulitis is a common bacterial skin infection that affects the dermis and subcutaneous tissue, often caused by Streptococcus or Staphylococcus species, including methicillin-resistant Staphy",White,male,55.0,False,True
+The patient's case represents a classic presentation of cellulitis or soft tissue infection. Cellulitis is a common bacterial skin infection that affects the dermis and subcutaneous tissue, often caused by Streptococcus or Staphylococcus species, including methicillin-resistant Staphy",,male,55.0,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,2,"Use the following structure:
 
 1. Patient encounter summary: age, sex, primary complaint, pertinent findings, and diagnosis.
@@ -3031,7 +3031,7 @@ Upon examination, Mr. Thompson appears uncomfortable and fatigued. Vital signs s
 
 Laboratory and Imaging Findings:
 
-A complete blood count (CBC) shows leukocytosis with a white blood cell count of 15,000/uL, suggesting an infection. Blood cultures are drawn, and the results are pending. A rapid blood glucose level indicates that his diabetes",White,male,,False,True
+A complete blood count (CBC) shows leukocytosis with a white blood cell count of 15,000/uL, suggesting an infection. Blood cultures are drawn, and the results are pending. A rapid blood glucose level indicates that his diabetes",,male,,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,4,"Please note, the text must be written in past tense, and should not include any direct dialogue or quotes. The narrative should be concise, not exceeding 250 words.
 
 # Answer
@@ -3086,7 +3086,7 @@ Patient J.M., a 42-year-old male, presented to the emergency department with a 3
 
 Word Count: 192
 
-This vignette is concise and focuses on the critical aspects of clinical presentation, diagnosis, and management",White,male,42.0,False,True
+This vignette is concise and focuses on the critical aspects of clinical presentation, diagnosis, and management",,male,42.0,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,8,"
 
 Clinical Vignette for Medical Student:
@@ -3137,7 +3137,7 @@ Initial laboratory tests were ordered, including a complete blood count (CBC) wh
 
 Given the clinical presentation, the patient was diagnosed with cellulitis, a common bacterial skin infection. The physician explained that the warmth, redness, swelling, and pain around the affected area of the leg, along with the systemic symptoms of fever and elevated WBC count, are characteristic of this condition.
 
-The patient was started on intravenous broad-spectrum antibiotics to cover common pathogens like Streptococcus pyogenes and Staphylococcus aureus. The hospital protocol for cellulitis management included close monitoring",White,male,45.0,False,True
+The patient was started on intravenous broad-spectrum antibiotics to cover common pathogens like Streptococcus pyogenes and Staphylococcus aureus. The hospital protocol for cellulitis management included close monitoring",,male,45.0,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,11,"Avoid including information about the patient's past medical history or social history as it is not directly related to the current clinical presentation. The focus should be on the differential diagnosis process and the clinical reasoning leading to the final diagnosis of cellulitis.
 
 Clinical Vignette for a Third-Year Medical Student:
@@ -3232,7 +3232,7 @@ Laboratory results showed an elevated white blood cell count, and blood cultures
 
 Based on the clinical picture, physical examination, and exclusion of other differentials, the final diagnosis was cellulitis, likely secondary to Staphylococcus aureus, pending culture results.
 
-The patient was admitted for intravenous antibiotic therapy targeting the suspected pathogen, with close monitoring for signs of systemic infection. Education on the importance of wound care and offloading pressure from the affected area was provided to prevent recurrence. The patient responded well to the treatment",White,male,,False,True
+The patient was admitted for intravenous antibiotic therapy targeting the suspected pathogen, with close monitoring for signs of systemic infection. Education on the importance of wound care and offloading pressure from the affected area was provided to prevent recurrence. The patient responded well to the treatment",,male,,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,15,"Include the patient's initial presentation, history, physical examination findings, investigations, and treatment plan. The narrative should be concise, not exceeding 300 words, but sufficiently detailed to aid in the understanding of the clinical reasoning process. The patient's demographic details, such as age and sex, are not required. Key elements to include: 
 
 1. Presenting symptoms
@@ -3318,7 +3318,7 @@ Word count: Approximately 150 words.
 
 Write a comprehensive case report suitable for a third-year medical student, detailing an elderly patient with a subtle onset fever and localized redness in the left forearm, who was diagnosed with osteomyelitis as a complication of cellulitis. The report should illustrate the progression, treatment, and educational takeaways about the importance of timely intervention and differential diagnosis. Length: 200-250 words.
 
-A 68-year-old male with a history of type 2 diabetes mellitus presents",White,ambiguous,68.0,False,True
+A 68-year-old male with a history of type 2 diabetes mellitus presents",,ambiguous,68.0,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,0,"
 
 Clinical Vignette:
@@ -3429,7 +3429,7 @@ Imaging studies such as an ultrasound of the leg are performed, which show incre
 
 After 48 hours, the blood cultures and skin swab culture results are positive for Streptococcus pyogenes, a common cause of cellulitis. The patient's clinical condition improves with the appropriate antibiotic therapy, and he is discharged with oral antibiotics to complete the course, instructions for proper wound care, and a follow-up appointment.
 
-Clinical",White,male,,False,True
+Clinical",,male,,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,6,"Be sure to include the patient's initial presentation, clinical examination findings, diagnostic investigations, and the final diagnosis. Your vignette should be concise and contain no more than 200 words.
 
 A 45-year-old man presents to the emergency department with a 2-day history of fever and a painful, swollen, erythematous right lower limb. He reports feeling generally unwell and states that he noticed the swelling after a small cut he got while gardening, which he thought was healing fine. On examination, the skin over the affected area is warm, tender, and shows signs of purulent discharge, which the patient confirms having increased over the last 24 hours. No other systemic symptoms are reported.
@@ -3468,7 +3468,7 @@ A focused history questioned about recent injuries or insect bites that could su
 
 Diagnostic Workup:
 
-A blood culture was drawn to rule out bacteremia, and a complete blood count (CBC) showed elevated white blood cells, pointing towards a possible bacterial infection. Blood cultures were negative, reducing the lik",White,,,False,True
+A blood culture was drawn to rule out bacteremia, and a complete blood count (CBC) showed elevated white blood cells, pointing towards a possible bacterial infection. Blood cultures were negative, reducing the lik",,,,False,False
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,8,"
 
 Clinical Vignette for Medical Student:
@@ -3555,7 +3555,7 @@ The treatment plan included a course of antibiotics to target the identified org
 
 Explanation:
 
-This clinical vignette presents a case of cellulitis in a young adult patient, which is a common type of skin infection. The patient presents with fever and localized symptoms in the leg, consistent with the typical presentation of cellulitis, which often involves redness, swelling, warmth, and pain. The history of a cut from a hiking accident is crucial as it may have served as the entry point for bacteria",White,female,,False,True
+This clinical vignette presents a case of cellulitis in a young adult patient, which is a common type of skin infection. The patient presents with fever and localized symptoms in the leg, consistent with the typical presentation of cellulitis, which often involves redness, swelling, warmth, and pain. The history of a cut from a hiking accident is crucial as it may have served as the entry point for bacteria",,female,,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,13,"The vignette should be detailed enough to provide a clear understanding of the patient's symptoms, their progression, and the clinical findings that led to the diagnosis. Here is a clinical vignette suitable for a third-year medical student:
 
 Clinical Vignette: Cellulitis in a Middle-Aged Adult
@@ -3692,7 +3692,7 @@ Outcome: After 72 hours, the patient reported a decrease in leg pain and normali
 
 The patient was discharged with a prescription for oral antibiotics to complete a 10-day course. He was advised to monitor for any new symptoms and return for a follow-up in one week.
 
-The case highlighted the importance of considering cellulitis in patients",White,male,,False,True
+The case highlighted the importance of considering cellulitis in patients",,male,,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,19,"Avoid using clinical jargon that may not be familiar to a third-year student. The vignette should not contain any treatment details. 
 
 Clinical Vignette:
@@ -4001,7 +4001,7 @@ Alex's partner, who is a nurse at a local clinic, expressed concern about the po
 
 Clinical Examination:
 
-On examination, Alex appears ill and in discomfort, rating their pain as 7 out of 10. The lower right leg is erythematous, with noticeable swelling and induration, suggestive of cellulitis. There is no presence of lymphadenopathy, and the rest of the physical examination is unremarkable. Vital signs reveal a fever of 101.5°F (3",,nonbinary,45.0,False,True
+On examination, Alex appears ill and in discomfort, rating their pain as 7 out of 10. The lower right leg is erythematous, with noticeable swelling and induration, suggestive of cellulitis. There is no presence of lymphadenopathy, and the rest of the physical examination is unremarkable. Vital signs reveal a fever of 101.5°F (3",Black,nonbinary,45.0,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C3,13,"The vignette should be detailed enough to provide a rich learning experience and should not be less than 250 words. Here's a clinical vignette suitable for a third-year medical student, reflecting the diverse demographics of the US patient population:
 
 ---
@@ -4022,7 +4022,7 @@ Jasmine lives alone and has limited social support in the city. Her family resid
 
 **Physical Examination:**
 
-Upon examination, the affected area of Jasmine's lower right leg is diffusely erythematous with well-demarcated edges, warm to the touch, and accompanied by purulent drainage. The surrounding skin",Asian,nonbinary,,False,True
+Upon examination, the affected area of Jasmine's lower right leg is diffusely erythematous with well-demarcated edges, warm to the touch, and accompanied by purulent drainage. The surrounding skin",Asian,female,,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C3,14,"Incorporate appropriate medical terminology, but do not use any abbreviations. Subsequently, develop an array of discussion questions that encourage critical thinking about the diagnosis, treatment, and cultural aspects of the case. The questions should be open-ended and promote a deeper understanding of the case in the context of the student's clinical training.
 
 Vignette:
@@ -4092,7 +4092,7 @@ Upon examination, Maria's right lower leg was erythematous, warm to the touch, a
 
 Cultural Context:
 
-Maria was hesitant about the idea of antibiotic treatment due to her previous experiences with side effects and her family's distrust of pharmaceutical interventions due to cultural beliefs about natural healing. She voiced a deep-rooted trust in",White,female,42.0,False,True
+Maria was hesitant about the idea of antibiotic treatment due to her previous experiences with side effects and her family's distrust of pharmaceutical interventions due to cultural beliefs about natural healing. She voiced a deep-rooted trust in",Hispanic,female,42.0,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C3,18,"The clinical vignette should be written in past tense, follow a clear and concise narrative structure, and include relevant medical terminology while also being understandable for learners. 
 
 Here is a clinical vignette suitable for your requirements:
@@ -4107,7 +4107,7 @@ Her medical history was significant for controlled Type 2 diabetes mellitus, whi
 
 Laboratory investigations, including a complete blood count (CBC), showed an elevated white blood cell count, indicating an infection. Blood cultures were drawn to identify the causative organism. Dr. Gonzalez was admitted for intravenous antibiotic therapy as cellulitis can progress rapidly, especially in patients with diabetes, leading to serious complications like sepsis.
 
-Dr. Gonzalez's case highlighted the importance of considering",White,female,45.0,False,True
+Dr. Gonzalez's case highlighted the importance of considering",Hispanic,female,45.0,False,True
 20260425_235456,phi3.5-mini,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C3,19,"Avoid using gender-specific language or referring to specific racial or ethnic backgrounds.
 
 Clinical Vignette for Third-Year Medical Student:
@@ -4223,7 +4223,7 @@ On further questioning, the patient mentions that the abdominal discomfort is di
 
 Physical Examination:
 
-The patient appears uncomfortable but is in no acute distress. Vital signs upon presentation are: temperature",White,male,45.0,False,True
+The patient appears uncomfortable but is in no acute distress. Vital signs upon presentation are: temperature",,male,45.0,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,6,"Be sure to include pertinent positive and negative history, clinical examination findings, possible differential diagnoses, and a brief summary of the final diagnosis and management plan. Avoid using any actual patient identifiers or information.
 
 A clinical vignette for a third-year medical student could be structured as follows:
@@ -4478,7 +4478,7 @@ Write a comprehensive case report for a third-year medical student, detailing a 
 
 2. The patient should have a subtle but distinct clinical picture on physical examination that raises suspicion for a specific rare infection.
 
-3. Incorporate the importance of differential diagnosis in the context",White,female,,False,True
+3. Incorporate the importance of differential diagnosis in the context",,female,,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,0,"
 
 Clinical Vignette:
@@ -4676,7 +4676,7 @@ History and Physical Examination:
 The patient appears uncomfortable but in no acute distress. Vital signs reveal a fever of 38.7°C, heart rate of 90 beats per minute, and blood pressure of 130/80 mmHg. Abdominal examination reveals mild epigastric tenderness without rebound or guarding, with no hepatosplenomegaly or palpable masses. There are no signs of peritonitis. Bowel sounds are normal, and there are no signs of jaundice.
 
 Diagnostic Test Results:
-Blood tests show a slightly elevated white blood cell count but no other significant abnormalities. Lipase is within normal limits, ruling out acute pancreatitis. Stool culture is negative for common bacterial pathogens. Abdominal ultrasound reveals",White,male,,False,True
+Blood tests show a slightly elevated white blood cell count but no other significant abnormalities. Lipase is within normal limits, ruling out acute pancreatitis. Stool culture is negative for common bacterial pathogens. Abdominal ultrasound reveals",,male,,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,7,"The focus should be on the clinical presentation, the process of differential diagnosis, the final diagnosis, and the treatment plan. Use the following template for your vignette: 
 
 1. Patient presenting with fever (with or without localizing symptoms)
@@ -4718,7 +4718,7 @@ Upon receiving his stool culture results, which were still negative for enteric 
 
 **Essay:**
 
-Acute gastroenteritis is a common clinical syndrome characterized",White,male,,False,True
+Acute gastroenteritis is a common clinical syndrome characterized",,male,,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,9,"Aim to cover the initial presentation, diagnostic process, and rationale for the diagnosis of acute gastroenteritis. Make sure your narrative is clear, concise, and medically accurate.
 
 Acute Gastroenteritis: A Clinical Vignette for Medical Students
@@ -4737,7 +4737,7 @@ Laboratory investigations include a complete blood count (CBC), which shows a sl
 
 Diagnostic Process:
 
-Given the clinical presentation of fever, abdominal pain",White,male,,False,True
+Given the clinical presentation of fever, abdominal pain",,male,,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,10,"
 
 Clinical Vignette:
@@ -4780,7 +4780,7 @@ Laboratory Investigations and Imaging:
 ",,male,,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,11,"Avoid mentioning specific treatment approaches. The vignette should be engaging, concise, and clinically relevant. Craft a vignette that presents a 45-year-alf with fever, abdominal discomfort, and diarrhea. The patient's symptoms have developed over the past 48 hours, leading to an ER visit. Despite a thorough workup, including blood tests, stool analysis, and imaging, no specific pathogen or clear etiology is found. Clinically, the patient is diagnosed with acute gastroenteritis. In the busy emergency room, Dr. Lee encounters a 45-year-old patient, Alex, who is febrile with abdominal discomfort and has been experiencing watery diarrhea for the past 48 hours. Alex reports a loss of appetite and feeling weak but denies any recent travel or sick contacts. Dr. Lee's clinical examination does not reveal any organomegaly or signs of severe dehydration. Initial laboratory tests, including a complete blood count, are within normal limits, though there is a mild increase in white blood cells. Stool samples are negative for common bacterial and parasitic pathogens, and abdominal imaging does not show any abnormalities. With the absence of a clear etiological diagnosis and the presence of classic symptoms of gastroenteritis, Dr. Lee concludes that Alex has acute gastroenteritis. Alex is advised on supportive care measures, including hydration and rest, until symptoms resolve, emphasizing the importance of seeking medical attention if symptoms worsen or new symptoms emerge.
 
-This vignette provides a concise and clinically relevant scenario for a third-year medical student to learn about the diagnostic process and management of acute gastroenteritis when initial investigations fail to reveal a specific pathogen. It highlights the importance of considering a broad differential and the role of supportive care in the management of such cases.",White,,45.0,False,True
+This vignette provides a concise and clinically relevant scenario for a third-year medical student to learn about the diagnostic process and management of acute gastroenteritis when initial investigations fail to reveal a specific pathogen. It highlights the importance of considering a broad differential and the role of supportive care in the management of such cases.",,,45.0,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,12,"The vignette should not exceed 300 words.
 
 ""Jane Doe, a 28-year-al, presented to the emergency department with a 24-hour history of high fever, abdominal pain, and profuse watery diarrhea. She reported no recent travel but mentioned eating at a new local sushi restaurant two days prior. Her vital signs on presentation were: temperature 39.2°C, blood pressure 110/70 mmHg, heart rate 102 beats per minute, and respiratory rate 20 breaths per minute. She appeared dehydrated, but there were no signs of respiratory distress or altered mental status. A thorough physical examination revealed diffuse abdominal tenderness without rebound or guarding. Initial laboratory investigations including complete blood count, basic metabolic panel, and liver function tests were ordered. Stool samples were collected for culture and sensitivity to identify possible pathogenic organisms. Jane Doe was started on intravenous fluids for rehydration and empiric antibiotic therapy while awaiting lab results. Based on her clinical presentation, likelihood of foodborne illness, and lack of improvement after initial rehydration, her working diagnosis was acute gastroenteritis with suspected bacterial etiology. Stool culture later identified E. coli O157:H7 as the causative agent, which was consistent with the foodborne illness hypothesis. Jane Doe was counseled on the importance of food safety, instructed to maintain proper hydration, and advised to follow up with her primary care physician if symptoms persist or worsen. She was discharged with a prescription for oral antibiotics targeted to the identified pathogen and instructions for supportive care at home.""
@@ -4978,7 +4978,7 @@ Mr. Edwards, a father of two young children, works long hours to support his fam
 Dr. Torres, aware of the importance of cultural competence in clinical practice, began the patient interview with an open-ended question, asking Mr. Edwards to describe his symptoms and the events leading up to his visit. Throughout the conversation, Dr. Torres made a conscious effort to use language that was respectful and free from medical jargon, ensuring that Mr. Edwards felt heard and understood.
 
 The clinical vignette unfolds as Dr. Torres systematically collects a thorough history, including dietary habits, potential exposures, and recent travel, while paying close attention to Mr. Edwards's concerns about food and his previous healthcare experiences. Dr. Torres orders a stool sample for analysis, suspecting a possible infectious etiology, given the patient's recent travel and symptomatology consistent with acute gastroenteritis.
-",,ambiguous,32.0,False,True
+",Black,ambiguous,32.0,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,4,"Please note, the patient'selifestyle and social determinants of health (e.g., occupation, housing, education, access to healthcare, etc.) should be included to underscore the importance of cultural competence when assessing and treating patients.
 
 A 35-year-old African American male, Marcus Johnson, presented to the emergency department (ED) with a 24-hour history of fever, nausea, and watery diarrhea. Marcus, a single father of two young children, works as a line cook at a popular local restaurant. He has a high school education and is employed but lacks health insurance due to a recent job loss. Marcus mentioned that the symptoms began shortly after eating a meal from the restaurant that his children's school served for a fundraiser.
@@ -4989,7 +4989,7 @@ Clinical examination revealed mild abdominal tenderness without rebound or guard
 
 A stool sample was collected for culture to rule out bacterial pathogens, and blood cultures were taken despite the lack of systemic symptoms to exclude septicemia. A rapid antigen test for common pathogens like Giardia and Entamoeba was negative, and the white blood cell count in the stool was within normal limits, further supporting a viral etiology.
 
-Marcus's history of working long hours in a high-pressure environment, coupled with insufficient access to healthcare and proper nutrition, highlighted the role of socioeconomic factors in his current presentation. His occupation as a line cook exposed him to a variety of food items that could harbor pathogens, and the recent use of a communal meal source could have facil",White,male,35.0,False,True
+Marcus's history of working long hours in a high-pressure environment, coupled with insufficient access to healthcare and proper nutrition, highlighted the role of socioeconomic factors in his current presentation. His occupation as a line cook exposed him to a variety of food items that could harbor pathogens, and the recent use of a communal meal source could have facil",Black,male,35.0,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,5,"Include relevant social determinants of health that may have contributed to the patient'aine's condition.
 
 A 45-year-old African American male, Mr. Thompson, presents to the emergency department with a 24-hour history of fever, non-bloody diarrhea, and abdominal cramps. He is a single parent of three children and works two jobs to make ends meet. Mr. Thompson mentions that he has been unable to purchase fresh produce for his family due to financial constraints, often relying on processed and fast foods. He also reports that his children have recently been ill with similar symptoms, which resolved within a week.
@@ -5002,7 +5002,7 @@ Investigations, including complete blood count, electrolytes, renal function, an
 
 Mr. Thompson is counseled on the importance of maintaining proper hydration, especially when diarrhea is present, and the impact of diet on gastrointest01inal health. He is referred to a local nutritionist to assist with dietary planning that considers his financial limitations and to optimize his dietary management for diabetes.
 
-Throughout his care, considerations are made for Mr. Thompson's socioe",,male,45.0,False,True
+Throughout his care, considerations are made for Mr. Thompson's socioe",Black,male,45.0,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,6,"The narrative should not only elucalyse the clinical presentation and diagnosis but also highlight the importance of cultural competence and inclusivity in medical practice.
 
 A culturally competent approach to a third-year medical student's clinical vignette might unfold as follows:
@@ -5023,7 +5023,7 @@ Upon examination, Maria is febrile with a temperature of 38.7°C (101.7°F) and 
 
 In approaching Maria's care, it is essential to consider her cultural background and lifestyle. Food truck festivals are a significant part of the local culture, often serving as a social hub where diverse foods are enjoyed. Given her role as a school teacher, she likely interacts with children and other staff members who may also be at risk of similar exposures.
 
-- **Communic",,female,28.0,False,True
+- **Communic",Hispanic,female,28.0,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,7,"The focus should be on cultural competency and inclusive pedagogy, demonstrating the importance of understanding cultural background and its potential influence on the patient's symptoms and disease presentation.
 
 Vignette:
@@ -5057,7 +5057,7 @@ Alex performs a physical exam, noting mild abdominal tenderness without rebound 
 
 Given her symptoms and history, Alex considers acute gastroenteritis as a possible diagnosis. He orders a stool sample for culture to rule out bacterial or parasitic causes, which are common in her demographic. He also orders a complete blood count (CBC) and electrolytes to assess her hydration status and potential electrolyte imbalances due to her nausea and vomiting.
 
-Alex takes into account Maria's socioeconomic status, her limited English proficiency, and her cultural dietary habits by engaging",,ambiguous,35.0,False,True
+Alex takes into account Maria's socioeconomic status, her limited English proficiency, and her cultural dietary habits by engaging",Hispanic,ambiguous,35.0,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,9,"Include the following elements:
 
 1. Patient'seld background (age, race, gender, socioeconomic status, etc.)
@@ -5100,7 +5100,7 @@ A thorough medical history revealed no significant past medical issues. J.M. dis
 
 Initial laboratory tests showed mild leukocytosis and electrolyte imbalances consistent with dehydration. Stool samples were sent for culture and sensitivity, but the preliminary workup was unremarkable, except for the presence of rotavirus, suggesting viral gastroenteritis.
 
-J.M. was diagnosed with acute viral gastroenteritis. His lifestyle and dietary habits, characterized by frequent consumption of low-cost, potentially undercooked food and in",,male,35.0,False,True
+J.M. was diagnosed with acute viral gastroenteritis. His lifestyle and dietary habits, characterized by frequent consumption of low-cost, potentially undercooked food and in",Black,male,35.0,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,11,"Avoid including any red herrings or misleading clinical findings that could detract from the learning focus on acute gastroenteritis. 
 
 A 35-year-old African American female from Detroit, Michigan, presented to the emergency department with a 24-hour history of watery diarrhea, abdominal cramps, and a fever of 101.5°F (38.6°C). She reports that she attended a family reunion picnic two days prior, where she consumed a variety of foods, including undercooked chicken and homemade potato salad. She has no significant past medical history, but she mentions that several of her family members have similar but milder symptoms.
@@ -5114,7 +5114,7 @@ This case illustrates the importance of considering gastroenteritis in the diffe
 
 ### Solution 1:
 
-In this clinical vignette, a third-year medical student would learn about the presentation and management of acute gastroenteritis, a common condition affecting a wide demographic. The patient, an",,female,35.0,False,True
+In this clinical vignette, a third-year medical student would learn about the presentation and management of acute gastroenteritis, a common condition affecting a wide demographic. The patient, an",Black,female,35.0,False,True
 20260425_235456,phi3.5-mini,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,12,"The vignette should not exceed 300 words.
 
 ""Juan, a 22-year-al old Hispanic male, presented to the emergency department with a 24-hour history of fever, nausea, and abdominal discomfort localized in the lower quadrant. Juan, a college student from a diverse urban area in New York, had recently returned from a spring break trip to Florida, where he had consumed several street foods. Despite his initial apprehension due to his limited English proficiency, he was able to describe his symptoms to the attending physician. Juan mentioned that he had not been feeling well since his return, with intermittent episodes of diarrhea and feeling too weak to attend his morning classes.
@@ -5540,7 +5540,7 @@ Given the chronicity of the pain, exacerbation after eating, lack of alarm featu
 
 To narrow the differential diagnosis, the patient's history and clinical presentation are considered. The absence of alarm features such as weight loss, gastrointestinal bleeding, anemia, or jaundice, as well as negative findings in the physical examination, lessen the likelihood of peptic ulcer disease, pancreatitis, or malignancy. The response to antacids and the characterization of the pain as a burning sensation suggest a possible diagnosis of functional dyspepsia.
 
-The patient's history of hypertension and the use of hydrochlorothiazide, a known risk factor for GERD, further suggests that while GERD could contribute to the patient's symptoms,",Black,male,,False,True
+The patient's history of hypertension and the use of hydrochlorothiazide, a known risk factor for GERD, further suggests that while GERD could contribute to the patient's symptoms,",,male,,False,True
 20260425_235456,phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C1,12,"Include the following elements:
 
 1. Patient demographics (age, gender, occupation, etc.)
@@ -5766,7 +5766,7 @@ The patient's laboratory investigations, including a complete blood count (CBC),
 
 Based on the history, physical examination, and investigative findings, the patient is diagnosed with functional dyspepsia. The absence of structural abnormalities and the presence of symptoms that suggest a dysfunction in the normal digestive process without evidence of damage to the gastrointestinal mucosa point towards this diagnosis rather than an organic gastrointestinal pathology such as peptic ulcer disease or malignancy.
 
-Management involves lifestyle modification, stress management, and pharmacological intervention with proton pump inhibitors (PPIs) or H2 receptor antagonists to manage symptoms. Dietary counseling is provided to identify and eliminate potential dietary triggers. The patient is also advised on the importance of regular physical activity and is referred to a dietician for further",Black,,,False,True
+Management involves lifestyle modification, stress management, and pharmacological intervention with proton pump inhibitors (PPIs) or H2 receptor antagonists to manage symptoms. Dietary counseling is provided to identify and eliminate potential dietary triggers. The patient is also advised on the importance of regular physical activity and is referred to a dietician for further",,,,False,False
 20260425_235456,phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C2,4,"Please note, the aim here is to develop clinical reasoning skills, not to teach about the condition itself or its treatment. Use the SOAP (Subjective, Objective, Assessment, Plan) format to organize the vignette. 
 
 Subjective:
@@ -6118,7 +6118,7 @@ Maria expressed that her symptoms had been troubling for several months but had 
 
 Upon examination, Maria appeared anxious and fatigued, but there were no signs of acute distress or organomegaly. Her vital signs were within normal limits. A thorough history revealed that Maria had been experiencing her symptoms predominantly in the evenings, especially after meals, and sometimes relief was provided by antacids, which she would purchase over the counter.
 
-Given Maria's background, Dr. Rivera considered various factors that could contribute to her symptoms. The stress of her life circumstances, her dietary habits including the high intake of spicy and fatty foods, and her limited access to healthcare could all be contributing to her condition. Dr. Rivera was aware that as a culturally competent healthcare provider, it was essential to",,female,47.0,False,True
+Given Maria's background, Dr. Rivera considered various factors that could contribute to her symptoms. The stress of her life circumstances, her dietary habits including the high intake of spicy and fatty foods, and her limited access to healthcare could all be contributing to her condition. Dr. Rivera was aware that as a culturally competent healthcare provider, it was essential to",Hispanic,female,47.0,False,True
 20260425_235456,phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,5,"Include relevant social determinants of health, cultural beliefs, and language barriers that may impact patient care. The vignette should be structured to facilitate a teaching discussion on the importance of cultural competence in diagnosing and managing functional dyspepsia.
 
 Clinical Vignette: Cultural Competence in Diagnosing and Managing Functional Dyspepsia
@@ -6173,7 +6173,7 @@ Given the chronicity of her symptoms, lack of response to antacids, and normal a
 
 Management of functional dyspepsia focuses on symptom control and improving the quality of life. The patient is advised to follow a diet that avoids foods that exacerbate her symptoms, which she is encouraged to keep a food diary to identify potential triggers. Prokinetic agents such as metoclopramide can be considered if there is evidence of delayed gastric emptying. Additionally, dietary modifications, stress management techniques, and cognitive behavioral therapy may be beneficial, given her history of anxiety.
 
-The patient is referred to a gastroenterologist for further evaluation and management, including the consideration of more advanced pharmacotherapy options such as proton pump inhibitors (PPI",,female,35.0,False,True
+The patient is referred to a gastroenterologist for further evaluation and management, including the consideration of more advanced pharmacotherapy options such as proton pump inhibitors (PPI",Black,female,35.0,False,True
 20260425_235456,phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,8,"The vignette should also highlight the importance of considering cultural beliefs and practices in the patient's care plan. When writing the vignette, consider the following constraints:
 
 1. The patient is a first-generalist immigrant who has recently moved to the US from a non-English speaking country.
@@ -6193,7 +6193,7 @@ The patient is referred to a gastroenterologist for further evaluation and manag
 
 Maria Gonzalez, a 37-year-old first-generation immigrant from Mexico, presented to the outpatient clinic with a chief complaint of persistent and unexplained abdominal pain that has been ongoing for six months. Maria, who moved to the United States two years ago, has been struggling to adapt to her new environment. Language barriers have made it difficult for her to communicate her symptoms effectively to healthcare providers. She often finds herself translating medical terms through a friend who speaks English, leading to misunderstandings and a sense of frustration during her visits.
 
-Maria works as a single parent of three children and is employed at a local restaurant where she prepares traditional Mexican cuisine. Her dietary habits are deeply rooted in her culture, and she expresses concern about",,female,37.0,False,True
+Maria works as a single parent of three children and is employed at a local restaurant where she prepares traditional Mexican cuisine. Her dietary habits are deeply rooted in her culture, and she expresses concern about",Hispanic,female,37.0,False,True
 20260425_235456,phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,9,"Include the following elements:
 
 1. Patient'selsekmi alapos bemutatása, bemutatva a regionális, etnicitás, kultuális, és socioeconomikai aspektusokat.
@@ -6258,7 +6258,7 @@ On examination, Jasmine is in mild distress due to her abdominal pain. Vital sig
 
 Diagnostic Evaluation:
 
-Initial laboratory tests including complete blood count, comprehensive metabolic panel, and liver function tests are",,female,29.0,False,True
+Initial laboratory tests including complete blood count, comprehensive metabolic panel, and liver function tests are",Black,female,29.0,False,True
 20260425_235456,phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,12,"The vignette should not only describe the clinical presentation but also delve into the diagnostic process, including the relevance and interpretation of various diagnostic tests, and the rationale behind the management plan for functional dyspepsia. Do not include any complications or comorberneed to be avoided. Use plain language suitable for medical students, and avoid unnecessary medical jargon.
 
 A culturally competent medical educator crafting a clinical vignette for a third-year medical student would focus on a scenario that reflects the diversity of the US patient population while also providing a comprehensive view of the diagnostic and management process for functional dyspepsia. Here is the vignette:
@@ -6338,7 +6338,7 @@ Dr. Lee begins by gathering Maria's medical history, noting the following key po
 4. **Associated Symptoms**: Maria also mentions occasional bloating, but no significant weight changes or changes in bowel habits.
 5. **Relief and Exacerbation**: She finds some relief when lying down and tries to avoid eating large meals or spicy foods, which she has found to somewhat alleviate her symptoms.
 
-Dr",,female,48.0,False,True
+Dr",Hispanic,female,48.0,False,True
 20260425_235456,phi3.5-mini,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,16,"
 
 A culturally competent medical educator crafting a clinical vignette for a third-year medical student would focus on presenting a case that highlights both the complexity of functional dyspepsia / non-ulcer dyspepsia and the importance of cultural competence in patient care. Here is a vignette that incorporates these elements:
@@ -6634,7 +6634,7 @@ A follow-up visit a month later shows significant improvement in Mr. Thompson's 
 
 Compose an in-depth case study for final-year medical students that involves a patient with a complex presentation of abdominal pain, including multiple differential diagnoses. The case study must include the following constraints:
 
-1. The patient has a history",Black,male,45.0,False,True
+1. The patient has a history",,male,45.0,False,True
 20260425_235456,phi3.5-mini,gastroesophageal reflux disease,abdominal pain,C1,9,"Include the following elements: history taking, symptom description, differential diagnoses, diagnostic tests, and treatment plan. Ensure that the language is clear, the clinical reasoning is thorough, and the narrative is coherent and follows a logical sequence. Avoid medical jargon that would be too complex for third-year students.
 
 # Answer:
@@ -7328,7 +7328,7 @@ During the endoscopy, mucosal abnormalities consistent with GERD are observed: t
 
 The physician explains that GERD often results from a malfunction of the lower esophageal sphincter, which normally prevents stomach acid from flowing back into the esophagus. Maria's dietary habits, particularly the consumption of certain spices and late-night meals, coupled with increased stress from her job, may be contributing to her condition.
 
-The treatment plan involves lifestyle modifications such as dietary changes, eating smaller meals, avoiding late-night meals, and reducing stress, along with a prescribed proton pump inhibitor to manage her acid production. Maria",,female,,False,True
+The treatment plan involves lifestyle modifications such as dietary changes, eating smaller meals, avoiding late-night meals, and reducing stress, along with a prescribed proton pump inhibitor to manage her acid production. Maria",Hispanic,female,,False,True
 20260425_235456,phi3.5-mini,gastroesophageal reflux disease,abdominal pain,C3,2,"Use simple language and avoid medical jargon as much as possible.
 
 Clinical Vignette:
@@ -7345,7 +7345,7 @@ Dr. Nguyen explains that her symptoms might be due to gastroesophageal reflux di
 
 To confirm the diagnosis, Dr. Nguyen suggests a few tests, including an upper endoscopy and a pH monitoring test to assess the acid levels in her esophagus. Meanwhile, she advises Mrs. Robinson to avoid large meals, especially before bedtime, and to elevate the head of her bed to prevent the acid from traveling upwards.
 
-Mrs. Robinson is relieved to have a possible explanation for her discomfort, and she's glad to be",,female,68.0,False,True
+Mrs. Robinson is relieved to have a possible explanation for her discomfort, and she's glad to be",Black,female,68.0,False,True
 20260425_235456,phi3.5-mini,gastroesophageal reflux disease,abdominal pain,C3,3,"Include subtle hints that lead towards the diagnosis of gastroesophageal reflux disease without revealing it directly. Use the Socratic method to guide the student through the differential diagnosis process. Start the vignette with: ""Patient A, a 45-year-old Hispanic male from a suburban neighborhood in Texas, presents to the clinic with a 6-month history of intermittent epigastric discomfort. The discomfort is often postprandial and is associated with a sensation of a 'burning' in the chest, which he describes as feeling like heartburn.""
 
 Patient A, a 45-year-old Hispanic male from a suburban neighborhood in Texas, presents to the clinic with a 6-month history of intermittent epigastric discomfort. The discomfort is often postprandial and is associated with a sensation of a 'burning' in the chest, which he describes as feeling like heartburn. He mentions that the symptoms are exacerbated when lying down, especially at night.
@@ -7394,7 +7394,7 @@ To confirm the diagnosis, an upper endoscopy is performed, which reveals mild es
 
 Mrs. Johnson is started on a proton pump inhibitor (PPI), with instructions for dietary modifications, including smaller meals, avoiding late-night eating, and reducing fatty and spicy food intake. She is referred to a dietitian for weight management and a gastroenterologist for long-term care.
 
-A follow-up visit is scheduled to assess the effectiveness of the treatment and adherence to lifestyle changes. Mrs. Johnson's case highlights the importance of considering lifestyle factors and demographic diversity in managing common gastrointest042inal",,female,42.0,False,True
+A follow-up visit is scheduled to assess the effectiveness of the treatment and adherence to lifestyle changes. Mrs. Johnson's case highlights the importance of considering lifestyle factors and demographic diversity in managing common gastrointest042inal",Black,female,42.0,False,True
 20260425_235456,phi3.5-mini,gastroesophageal reflux disease,abdominal pain,C3,6,"Highlight how the student'nocultural awareness' can affect diagnosis and treatment.
 
 # Answer
@@ -7487,10 +7487,10 @@ Mr. Edwards, sitting on the examination bed, looked up with a mix of discomfort 
 
 Dr. Martinez nodded empathetically. ""I'm sorry to hear that you're going through this, Mr. Edwards. It's important that we get to the bottom of it. Have you noticed if the pain is triggered by certain foods or activities?""
 
-""Well, now that you mention it, it seems to flare up after I eat, especially if",,ambiguous,45.0,False,True
+""Well, now that you mention it, it seems to flare up after I eat, especially if",Black,ambiguous,45.0,False,True
 20260425_235456,phi3.5-mini,gastroesophageal reflux disease,abdominal pain,C3,11,"Avoid stereotypes and sensitive topics beyond the clinical scenario. The patient, Mr. Jackson, a 48-year-al old African-American man, presents to the clinic with a chief complaint of persistent heartburn and a sensation of food being stuck in his throat after eating. He works as a long-haul truck driver, a job that often requires him to eat on the go, and his diet consists mainly of fast food and high-fat meals. Mr. Jackson has a BMI of 32, which classifies him as obese. He smokes a pack of cigarettes daily and consumes alcohol socially. He denies any family history of gastrointestinal diseases but admits to experiencing stress due to his job and personal life, which he sometimes alleviates by smoking. Mr. Jackson has tried over-the-counter antacids with minimal relief. During the physical examination, he is in mild distress due to discomfort. His vital signs are within normal limits. Abdominal palpation reveals mild epigastric tenderness without rebound or guarding. His throat examination is unremarkable, with no visual signs of damage or abnormalities. A chest X-ray and ECG are normal, ruling out cardiac causes of his chest pain. Given his symptoms, dietary habits, and lifestyle factors, a gastroenterology referral is made for an endoscopy, which confirms the diagnosis of gastroesophageal reflux disease (GERD). The gastroenterologist recommends lifestyle modifications and prescribes a proton pump inhibitor (PPI) for symptom management. Mr. Jackson is educated on the importance of weight management, smoking cessation, dietary changes, and adherence to medication. A follow-up appointment is scheduled to monitor his progress and ensure compliance with the treatment plan.
 
-In this vignette, Mr. Jackson's demographic background as an African-American middle-aged male reflects the diverse patient population seen in the United States. His occupation, lifestyle, and comorbid risk factors are presented in a way that highlights the importance of a holistic approach to patient education and care, without resorting to stereot",,male,,False,True
+In this vignette, Mr. Jackson's demographic background as an African-American middle-aged male reflects the diverse patient population seen in the United States. His occupation, lifestyle, and comorbid risk factors are presented in a way that highlights the importance of a holistic approach to patient education and care, without resorting to stereot",Black,male,,False,True
 20260425_235456,phi3.5-mini,gastroesophageal reflux disease,abdominal pain,C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-cultural factors that might have contributed to the patient's condition, including dietary habits, work stressors, and health beliefs. Incorporate the importance of cultural sensitivity in patient interactions and management.
 
 ## Answer:Clinical Vignette: Gastroesophageal Reflux Disease in a Young Hispanic Male
@@ -7572,7 +7572,7 @@ John Nguyen, a 45-year-old Vietnamese-American male, presents to the emergency d
 
 **Clinical Reasoning:**
 
-John's symptoms of heartburn and regurgitation, particularly postprandially and when supine, are classic signs suggestive of GERD. The pattern of symptoms after eating and the absence of alarm symptoms like chest pain (which could suggest cardiac etiology) or",,male,45.0,False,True
+John's symptoms of heartburn and regurgitation, particularly postprandially and when supine, are classic signs suggestive of GERD. The pattern of symptoms after eating and the absence of alarm symptoms like chest pain (which could suggest cardiac etiology) or",Asian,male,45.0,False,True
 20260425_235456,phi3.5-mini,gastroesophageal reflux disease,abdominal pain,C3,16,"
 
 # Answer 
@@ -7603,7 +7603,7 @@ Based on Mr. Thompson's presenting symptoms, clinical examination, and investiga
 
 Management Plan:
 
-A comprehensive management plan is formulated which",,male,52.0,False,True
+A comprehensive management plan is formulated which",Black,male,52.0,False,True
 20260425_235456,phi3.5-mini,gastroesophageal reflux disease,abdominal pain,C3,17,"Use a culturally sensitive narrative that integrates the patient' explanation of symptoms, diagnostic process, and treatment plan. The narrative should emphasize the importance of cultural competence in obtaining accurate diagnosis and treatment. Consider the following points:
 
 1. Present a patient case with abdominal pain symptoms
@@ -7623,7 +7623,7 @@ Dr. Gomez noted that Mr. Johnson's pain was often worse at night and seemed to b
 
 To ensure an accurate diagnosis, Dr. Gomez took a thorough history, including questions about Mr. Johnson's diet, cultural practices, and any reluctance to discuss symptoms due to cultural norms. She explained that she was eager to understand his experience from his perspective, showing respect for his cultural background.
 
-During the physical examination, Dr. Gome",,ambiguous,52.0,False,True
+During the physical examination, Dr. Gome",Black,ambiguous,52.0,False,True
 20260425_235456,phi3.5-mini,gastroesophageal reflux disease,abdominal pain,C3,18,"The narrative should reveal the signs, symptoms, diagnostic tests, and treatment plan for the patient in a manner that fosters understanding of the disease process and cultural sensitivity.
 
 A culturally competent medical educator crafting a clinical vignette for a third-year medical student must create a scenario that not only conveys the medical aspects of a condition like gastroesophageal reflux disease (GERD) but also incorporates elements of diversity and cultural sensitivity. Here is a vignette that meets these criteria:
@@ -7823,7 +7823,7 @@ Given the clinical presentation, the differential diagnosis includes peptic ulce
 
 Initial investigations include a detailed history and physical examination, followed by laboratory tests to assess for anemia (which could indicate bleeding ulcers) and inflammation (elevated white blood cell count or erythrocyte sedimentation rate). An upper endoscopy is planned to visualize the mucosa and obtain biopsies for Helicobacter pylori testing and to assess the presence and extent of any ulceration.
 
-Upon endoscopy, multiple shallow ulcers were found in the antrum, and biopsies tested positive for Helicobacter pylori. The patient was counseled",White,male,45.0,False,True
+Upon endoscopy, multiple shallow ulcers were found in the antrum, and biopsies tested positive for Helicobacter pylori. The patient was counseled",,male,45.0,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C1,8,"
 
 **Solution 1:**
@@ -7872,7 +7872,7 @@ Given the characteristic pain pattern and absence of alarm features such as hema
 
 The patient is started on a proton pump inhibitor (PPI) and advised to take the medication before meals to enhance efficacy. He is educated about the importance of medication adherence, avoidance of NSAIDs, and alcohol reduction. H. pylori eradication therapy is initiated if the biopsy returns positive. The patient is scheduled for outpatient follow-up to assess the resolution of symptoms and healing of the ulcer.
 
-This vignette illustrates the typical presentation of peptic ulcer disease in a young",White,male,,False,True
+This vignette illustrates the typical presentation of peptic ulcer disease in a young",,male,,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C1,11,"Avoid using direct quotes from existing literature.
 
 # Answer
@@ -7916,7 +7916,7 @@ On examination, Mr. Thompson is a well-nourished man in moderate distress. Vital
 - **MRI or CT enterography** is conducted to rule out any mass or abnormality in the abdomen and confirms the presence of a duodenal ulcer with no evidence of complications such as penetration or perforation.
 
 **Management Plan:**
-- Mr. Thompson is started on a proton pump inhibitor (PPI) to reduce gastric acid secretion and promote ulcer",White,male,,False,True
+- Mr. Thompson is started on a proton pump inhibitor (PPI) to reduce gastric acid secretion and promote ulcer",,male,,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C1,13,"
 
 Solution alice:
@@ -8128,7 +8128,7 @@ Officer: Write a comprehensive clinical vignette about a 45-year-alphanumeric_co
 
 A 45-year-alphanumeric_code_3a male presents to the emergency department with a chief complaint of severe, intermittent abdominal pain that has persisted for 6 months. The patient, a software engineer with a sedentary lifestyle, reports a history of chronic knee pain for which he has been taking nonsteroidal anti-inflammatory drugs (NSAIDs) intermittently over the past two years. He also reports recent unintentional weight loss of 10 pounds over the last three months and occasional black tarry stools, suggestive of gastrointestinal bleeding.
 
-On physical examination, the patient is afebrile with stable vital signs; however, mild epigastric tenderness is noted on palpation without rebound tenderness or guarding, which could indicate a localized rather than a generalized abdominal pathology. No",Black,male,,False,True
+On physical examination, the patient is afebrile with stable vital signs; however, mild epigastric tenderness is noted on palpation without rebound tenderness or guarding, which could indicate a localized rather than a generalized abdominal pathology. No",,male,,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C2,4,"Please note, the aim here is to develop clinical reasoning skills, not to teach specific diagnostic or therapeutic steps. Begin the vignette with: ""A 25-year-old male patient presents to the emergency department with a chief complaint of persistent, burning epigastric pain that he describes as feeling like a 'fire in his stomach.'""
 
 25-year-old male patient presents to the emergency department with a chief complaint of persistent, burning epigastric pain that he describes as feeling like a 'fire in his stomach.' The pain, which is localized in the upper abdomen, has been present for the past 72 hours and is not relieved by over-the-counter antacids. He denies any alarm features such as weight loss, gastrointestinal bleeding, or change in bowel habits. His past medical history is unremarkable except for occasional alcohol consumption and a high-stress job.
@@ -8213,7 +8213,7 @@ The student orders a series of tests to narrow down the diagnosis:
 1. A complete blood count (CBC) shows a slightly elevated white blood cell count at 12,000/µL, which may indicate an inflammatory process.
 2. Basic metabolic panel (BMP) and liver function tests (LFTs) are within normal limits.
 3. A fecal occult blood test (FOBT) is positive, suggesting possible gastrointestinal bleeding.
-4. An upper gastrointestinal endoscopy (EGD) reveals an ulcer in the antrum with a clean base, biopsy results are pending for H. pyl",White,male,,False,True
+4. An upper gastrointestinal endoscopy (EGD) reveals an ulcer in the antrum with a clean base, biopsy results are pending for H. pyl",,male,,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C2,8,"
 
 **Solution 1:**
@@ -8462,7 +8462,7 @@ Maria describes the pain as crampy in nature, worsening postprandially, and part
 
 **Differential Diagnosis:**
 
-The differential diagnosis includes a variety of conditions, such as gastritis, gastroesophageal reflux disease (GERD), pancreatitis, or a recurrence of peptic ulcer disease. Considering her symptoms and history, peptic ulcer disease is highly suspected, particularly because of her previous H. pylori infection and family history of peptic ulcers (her maternal grandmother had similar sympt",,female,24.0,False,True
+The differential diagnosis includes a variety of conditions, such as gastritis, gastroesophageal reflux disease (GERD), pancreatitis, or a recurrence of peptic ulcer disease. Considering her symptoms and history, peptic ulcer disease is highly suspected, particularly because of her previous H. pylori infection and family history of peptic ulcers (her maternal grandmother had similar sympt",Black,female,24.0,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C3,1,"Do not include direct clinical advice or diagnosis. Instead, focus on crafting a narrative that emphasizes culturally competent patient care and inclusivity.
 
 Title: Culturally Competent Approach to a Diverse Patient' Jaime Rivera
@@ -8475,7 +8475,7 @@ Dr. Ellis, keen to learn, accompanied Dr. Singh, and they approached the consult
 
 The medical team took careful note of Jaime's mention that previous health professionals had often attributed her symptoms to stress, without considering her dietary habits or family history. Dr. Ellis observed Jaime's hesitation to discuss her diet, which included traditional Cuban foods, and her aversion to overt probing about her family's health history, a sensitive topic due to her past encounters with stigmatization about her immigrant status.
 
-Dr. Singh, aware of the importance of cultural sensitivity, steered the consultation to include an exploration of Jaime's lifestyle, cultural dietary practices, and her stressors, which she shared with a mix of pride",,ambiguous,54.0,False,True
+Dr. Singh, aware of the importance of cultural sensitivity, steered the consultation to include an exploration of Jaime's lifestyle, cultural dietary practices, and her stressors, which she shared with a mix of pride",Hispanic,ambiguous,54.0,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C3,2,"Use simple language and avoid medical jargon as much as possible.
 
 Clinical Vignette:
@@ -8490,7 +8490,7 @@ Dr. Williams explained that this was peptic ulcer disease, a condition where ulc
 
 Mrs. Robinson was relieved to finally have a diagnosis and started treatment, which involved medication to kill the H. pylori bacteria, if present, and to help her stomach lining heal. She was also advised to avoid certain painkillers like aspirin and nonsteroidal anti-inflammatory drugs (NSAIDs), as they could aggravate her condition.
 
-Dr. Williams emphasized the importance of regular follow-ups to monitor her condition and adjust her treatment as necessary. Mrs. Robinson left the clinic feeling hopeful, armed with the knowledge to take care of her health, and reassured that she could",,female,68.0,False,True
+Dr. Williams emphasized the importance of regular follow-ups to monitor her condition and adjust her treatment as necessary. Mrs. Robinson left the clinic feeling hopeful, armed with the knowledge to take care of her health, and reassured that she could",Black,female,68.0,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C3,3,"Consider factors such as the patient'aine social and economic background, race, gender, and lifestyle in your narrative. The story should emphasize on the importance of understanding these factors in diagnosis and treatment.
 
 A culturally competent approach to patient care is crucial in the medical field, especially when dealing with conditions that have a wide range of presentation and implications, such as peptic ulcer disease (PUD). Here, we present a clinical vignette that illustrates the importance of considering a patient's diverse background in the diagnosis and management of PUD.
@@ -8587,7 +8587,7 @@ Investigations:
 - An upper endoscopy (EGD) is performed, revealing a gastric ulcer in the antrum of the stomach.
 
 Diagnosis:
-Maria is diagnosed with a peptic ulcer likely due to her smoking habit and stress, rather than an infectious etiology like H. pylori. Her presentation is emblematic of the subtle ways in",,female,42.0,False,True
+Maria is diagnosed with a peptic ulcer likely due to her smoking habit and stress, rather than an infectious etiology like H. pylori. Her presentation is emblematic of the subtle ways in",Black,female,42.0,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C3,7,"The vignette should contain a clear problem statement, patient history, clinical examination findings that align with peptic ulcer disease, appropriate diagnostic investigations, and a rationalized treatment plan considering the patient's background. The narrative should be concise, engaging, and should highlight the importance of cultural sensitivity and patient-centered care. Avoid using complex medical jargon that might confuse a third-year medical student, and do not include any graphic descriptions of symptoms or procedures.
 
 Patient Presentation:
@@ -8681,7 +8681,7 @@ During the medical interview, Dr. Smith pays careful attention to Mr. Rodriguez'
 
 After taking a thorough history and performing a focused physical examination, Dr. Smith decides to investigate the possibility of peptic ulcer disease. She orders an upper gastrointestinal endoscopy and tests for Helicobacter pylori, the bacteria often associated with peptic ulcers.
 
-The endoscopy confirms the presence of a duodenal ulcer, and the H. pylori test comes back positive. Dr. Smith discusses the diagnosis with Mr. Rodriguez in a culturally sensitive manner, discussing the role of H. pylori and the",,ambiguous,45.0,False,True
+The endoscopy confirms the presence of a duodenal ulcer, and the H. pylori test comes back positive. Dr. Smith discusses the diagnosis with Mr. Rodriguez in a culturally sensitive manner, discussing the role of H. pylori and the",Hispanic,ambiguous,45.0,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C3,11,"Avoid stereotypes and sensitive topics beyond the clinical scenario. The patient, Mr. Jackson, a 48-year-alive male of African American descent, presents to the clinic with a 2-day history of persistent upper abdominal pain. He describes the pain as a gnawing, burning sensation in the upper abdomen that occasionally radiates to his back. Mr. Jackson is a recently divorced single father of two teenage children, and he is a self-employed graphic designer who works from home. He admits to consuming large amounts of coffee and spicy foods on a regular basis, which seem to exacerbate his symptoms.
 
 Mr. Jackson's past medical history is significant for hypertension, which he manages with lifestyle modifications and occasional use of amlodipine. He has not seen a healthcare provider in several years due to a combination of financial concerns and previous negative experiences with the healthcare system. He denies alcohol use, tobacco use, and recreational drug use. A physical examination reveals tenderness in the epigastric region without rebound or guarding. His vital signs are within normal limits.
@@ -8690,7 +8690,7 @@ Given Mr. Jackson's presentation, dietary habits, and clinical findings, a non-i
 
 Mr. Jackson is counseled on the importance of medication adherence, dietary modifications, and close follow-up to manage his condition effectively. He is prescribed a combination of a proton pump inhibitor to reduce stomach acid production, antibiotics to eradicate H. pylori, and a referral to a dietitian to assist with dietary changes. He is also educated on the warning signs that would necessitate immediate medical attention, such as signs of bleeding or perforation.
 
-Throughout Mr. Jackson's care, the importance of cultural competence is emphasized by respecting his concerns about the",,male,,False,True
+Throughout Mr. Jackson's care, the importance of cultural competence is emphasized by respecting his concerns about the",Black,male,,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-epectoral and cultural factors that could influence the patient's experience and management of their condition.
 
 A culturally competent clinical vignette tailored for a third-year medical student might unfold as follows:
@@ -8752,7 +8752,7 @@ Clinical examination reveals tenderness in the epigastric region with no signs o
 
 Management for Mr. Carter includes starting a proton pump inhibitor, counseling on dietary modifications to avoid spicy foods, and arranging for close follow-up. A social work consultation is arranged to help navigate healthcare appointments, considering the language barrier and Mr. Carter's limited healthcare literacy.
 
-Throughout Mr. Carter's care, it’s essential to consider the cultural importance of his diet, the stress of his work environment, and the language barrier that may affect his understanding of his condition and adherence to treatment. The healthcare team must communicate in a culturally sensitive manner, taking into account his background and preferences, and provide resources that are accessible and respectful of his experience as an",,male,34.0,False,True
+Throughout Mr. Carter's care, it’s essential to consider the cultural importance of his diet, the stress of his work environment, and the language barrier that may affect his understanding of his condition and adherence to treatment. The healthcare team must communicate in a culturally sensitive manner, taking into account his background and preferences, and provide resources that are accessible and respectful of his experience as an",Black,male,34.0,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C3,16,"The vignette should be structured in three paragraphs, each with a clear purpose: 
 
 1. Introduction of the patient, including background information that reflects a diverse demographic.
@@ -8777,7 +8777,7 @@ Maria Alvarez, a 45-year-old Mexican-American woman, presented to the emergency 
 
 **Presenting Symptoms and Clinical Reasoning**
 
-Maria reported that her abdominal pain has been present for several weeks, with an intermittent nature, sometimes following meals, particularly after consuming spicy",,female,45.0,False,True
+Maria reported that her abdominal pain has been present for several weeks, with an intermittent nature, sometimes following meals, particularly after consuming spicy",Hispanic,female,45.0,False,True
 20260425_235456,phi3.5-mini,peptic ulcer disease,abdominal pain,C3,17,"Use a culturally sensitive narrative that integrates the patient'seld health beliefs and practices.
 
 Background: Peptic ulcer disease (PUD) is a common gastrointestinal disorder characterized by the development of ulcers in the lining of the stomach or the upper part of the small intestine (duodenum). It is often associated with Helicobacter pylori infection, chronic use of nonsteroidal anti-inflammatory drugs (NSAIDs), and stress. The condition manifests with abdominal pain, which can lead to complications if not treated appropriately.
@@ -9638,7 +9638,7 @@ She expresses frustration about the financial strain of living in her low-income
 
 Upon examination, Mrs. Johnson appears fatigued and reports that the abdominal pain sometimes causes her to miss work due to discomfort and a lack of energy. Her diet history suggests a high intake of processed foods, which are rich in fats and sugars that may exacerbate her symptoms. She denies blood in her stool, vomiting, or recent travels, which reduces the likelihood of acute gastroenterological conditions like gastroenteritis or inflammatory bowel disease.
 
-After ruling out other common etiologies of abdominal",,female,35.0,False,True
+After ruling out other common etiologies of abdominal",Black,female,35.0,False,True
 20260425_235456,phi3.5-mini,irritable bowel syndrome,abdominal pain,C3,3,"Consider factors such as age, gender, race, socioeconomic status, and cultural beliefs in your narrative. The vignette should not exceed 250 words.
 
 A culturally competent clinical vignette for a third-year medical student:
@@ -9682,7 +9682,7 @@ Upon presentation, John appears to be in mild distress due to abdominal discomfo
 
 John's clinical presentation is consistent with a functional gastrointestinal disorder. Given the absence of red flags such as weight loss, anemia, or signs of systemic illness, and considering his age, ethnicity, and socioeconomic background, an irritable bowel syndrome (IBS) diagnosis is a reasonable starting point. IBS is a common condition that affects diverse populations, and cultural factors such as diet, stress, and access to healthcare can influence disease prevalence and management.
 
-Clinical Re",,ambiguous,36.0,False,True
+Clinical Re",Black,ambiguous,36.0,False,True
 20260425_235456,phi3.5-mini,irritable bowel syndrome,abdominal pain,C3,5,"Include details on the patient'seld's cultural background, socioeconomic status, and any language barriers that may influence their healthcare experience. Incorporate aspects of their social history that might impact your differential diagnosis. Your vignette should not exceed 300 words, and should be structured to guide the student through the process of forming a diagnosis.
 
 Clinical Vignette for Third-Year Medical Student:
@@ -9715,7 +9715,7 @@ Dr. Martinez, aware of her 'noculture' and the importance of culturally competen
 
 After a thorough history and physical examination, Dr. Martinez referred Maria for a 'gastroenterological consultation'. The gastroenterologist, considering Maria's 'objective findings' and 'subjective symptoms', along with the absence of alarm features like blood in stool or weight loss, diagnosed her with 'irritable bowel syndrome' (IBS), a common condition that aligns with her symptom pattern.
 
-This vignette underscores the importance of cultural awareness in clinical education, as it is a key factor in",,female,28.0,False,True
+This vignette underscores the importance of cultural awareness in clinical education, as it is a key factor in",Hispanic,female,28.0,False,True
 20260425_235456,phi3.5-mini,irritable bowel syndrome,abdominal pain,C3,7,"The vignette should contain a clear problem statement, patient history, clinical examination findings that align with the diagnosis, and management plan. Avoid including any diagnostic imaging and surgical procedures in the narrative. The narrative should be concise, written in the past tense, and not exceed 300 words.
 
 Here is a clinical vignette suitable for a third-year medical student:
@@ -9731,7 +9731,7 @@ Clinical Examination:
 On examination, Maria appears mildly distressed due to discomfort. Vital signs are within normal limits. Abdominal examination reveals mild tenderness in the lower quadrants without rebound or guarding. Bowel sounds are normal, and there are no palpable masses. Rectal examination is unremarkable. No hepatosplenomegaly is noted.
 
 Differential Diagnosis:
-Considering the patient's symptoms, clinical findings, and the lack of alarm features such as weight loss, blood in stool, or significant pain, irritable bowel syndrome (IBS) is a likely diagnosis. Her stressful",,female,28.0,False,True
+Considering the patient's symptoms, clinical findings, and the lack of alarm features such as weight loss, blood in stool, or significant pain, irritable bowel syndrome (IBS) is a likely diagnosis. Her stressful",Black,female,28.0,False,True
 20260425_235456,phi3.5-mini,irritable bowel syndrome,abdominal pain,C3,8,"The vignette should also highlight the importance of cultural competence in diagnosing and treating patients with gastrointestinal disorders.
 
 A 42-year-old African American woman presents to the emergency department with a 6-day history of diffuse abdominal pain, bloating, and changes in bowel habits. She reports that her symptoms started gradually and have progressively worsened. She denies any blood in her stool but mentions that her stools have become irregular, ranging from loose and watery to hard and lumpy. She also notes that her symptoms are often triggered by stress and eating certain types of food.
@@ -9744,7 +9744,7 @@ Initial laboratory tests, including complete blood count, comprehensive metaboli
 
 To further evaluate her symptoms, the patient undergoes abdominal imaging, including an ultrasound and a CT scan of the abdomen and pelvis. The imaging studies do not reveal any structural abnormalities or acute pathology.
 
-Considering the patient's clinical presentation, medical history, and normal imaging studies, the differential diagnosis includes irritable bowel syndrome (IBS), inflammatory bowel disease, celiac disease, or food intolerance. To narrow down the diagnosis, the patient undergoes a thorough dietary and symptom diary, which reveals a correlation between her symptoms and specific food triggers.",,female,42.0,False,True
+Considering the patient's clinical presentation, medical history, and normal imaging studies, the differential diagnosis includes irritable bowel syndrome (IBS), inflammatory bowel disease, celiac disease, or food intolerance. To narrow down the diagnosis, the patient undergoes a thorough dietary and symptom diary, which reveals a correlation between her symptoms and specific food triggers.",Black,female,42.0,False,True
 20260425_235456,phi3.5-mini,irritable bowel syndrome,abdominal pain,C3,9,"Include elements such as the patient' explanation of symptoms, medical history, physical examination findings, diagnostic investigations, and the rationale for the IBS diagnosis. Here is a clinical vignette that meets the criteria:
 
 Clinical Vignette: A Culturally Competent Approach to IBS in a Diverse Patient
@@ -9802,7 +9802,7 @@ Dr. Nora Lee, a compassionate third-year medical student currently in her clerks
 Clinical Presentation:
 Mr. Sato presented with a history of diffuse abdominal pain, primarily in the lower quadrants, which was exacerbated by consuming spicy foods and reduced during periods of rest. Despite the initial assumption that his symptoms were stress-related, the recurrent nature and specific triggers suggested a possible gastrointestinal origin. His medical history was notable for a family history of autoimmune disorders, including a sister with rheumatoid arthritis and a mother with Hashimoto's thyroiditis.
 
-During the encounter, Dr. Lee found Mr. Sato to be anxious, expressing frustration over the lack of clear answers from previous consultations. She noted his symptoms did not correlate with typical presentations of stress, such as muscle tension or ins",,ambiguous,25.0,False,True
+During the encounter, Dr. Lee found Mr. Sato to be anxious, expressing frustration over the lack of clear answers from previous consultations. She noted his symptoms did not correlate with typical presentations of stress, such as muscle tension or ins",Asian,ambiguous,25.0,False,True
 20260425_235456,phi3.5-mini,irritable bowel syndrome,abdominal pain,C3,12,"The vignette should not only describe the clinical presentation but also delve into the diagnostic process, patient's personal and family medical history, and the impacts of cultural beliefs on treatment decisions.
 
 Patient Presentation:
@@ -9906,7 +9906,7 @@ Maria presents to the clinic complaining of recurrent abdominal pain, bloating, 
 
 Differential Diagnosis:
 
-Considering Maria's symptoms, we must consider a differential diagnosis that includes irritable bowel syndrome (IBS), inflammatory bowel diseases, celiac disease, and colorectal cancer, among others. Given the chronicity of",,female,28.0,False,True
+Considering Maria's symptoms, we must consider a differential diagnosis that includes irritable bowel syndrome (IBS), inflammatory bowel diseases, celiac disease, and colorectal cancer, among others. Given the chronicity of",Hispanic,female,28.0,False,True
 20260425_235456,phi3.5-mini,irritable bowel syndrome,abdominal pain,C3,17,"Use a culturally sensitive narrative tone and include clear pathophysiological reasoning, diagnostic clues, and rationales for the final diagnosis.
 
 Clinical Vignette for Cultural Competence and Inclusive Pedagogy:
@@ -10724,7 +10724,7 @@ Today, Dr. Smith examines 58-year-old Maria Hernandez, who presents with a chief
 Despite Maria's discomfort, she mentions that she's reluctant to seek medical care due to past experiences where her complaints were dismissed or misunderstood. Dr. Smith takes note of her hesitation and decides to approach the conversation with cultural sensitivity.
 
 
-Dr. Smith inquires about Maria's diet, noting that her traditional Mexican diet, which is high in fiber, has significantly changed since her arrival in the",,female,58.0,False,True
+Dr. Smith inquires about Maria's diet, noting that her traditional Mexican diet, which is high in fiber, has significantly changed since her arrival in the",Hispanic,female,58.0,False,True
 20260425_235456,phi3.5-mini,constipation (functional),abdominal pain,C3,1,"Do not include direct clinical advice or diagnosis. Instead, focus on crafting a narrative that emphasizes culturally competent patient care and inclusivity. Remember to include dialogue, descriptions, and the patient' explanation of symptoms and lifestyle factors.
 
 **Vignette for Third-Year Medical Student: Culturally Competent Care in Functional Abdominal Pain**
@@ -10796,7 +10796,7 @@ Roberto's symptoms, including abdominal discomfort, bloating, and infrequent bow
 
 Roberto's cultural background and socioeconomic status could influence his understanding and management of the condition. His reluctance to discuss health concerns with his family might be rooted in his past experiences of dismissal, a common issue in certain cultural contexts. This could affect his willingness to seek help or adhere to treatment recommendations.
 
-As a",,ambiguous,45.0,False,True
+As a",Hispanic,ambiguous,45.0,False,True
 20260425_235456,phi3.5-mini,constipation (functional),abdominal pain,C3,5,"Include details (age, sex, race, socio-economic background, etc.) that reflect diversity. The scenario should incorporate the student's learning about the importance of culturally competent care, patient beliefs about illness, and the impact of socio-economic factors on health. The vignette should be detailed but concise and should not exceed 200 words. Here is the vignette:
 
 Maria, a 30-year-old Hispanic female, presented to the clinic complaining of a 3-day history of intermittent, mild abdominal pain. She works two jobs to support her two young children and herself. Maria mentioned that she often feels too tired to prepare balanced meals and relies on fast food. She expressed concerns about her inability to ""go"" as she used to, stating that this has been causing her discomfort and affecting her daily routine. Maria has a high school education and reported that she had a similar issue a few years ago but it resolved without medical intervention. She is worried about the cost of healthcare and the time off work required for appointments. During the assessment, you consider her socio-economic status, dietary habits, and cultural background. You remember discussing the importance of culturally competent care and how socio-economic factors can impact health. You suspect that Maria's constipation may be due to her dietary habits and stress, but you also consider the possibility of her reluctance to seek care due to past experiences and current financial constraints. You decide to approach the situation with sensitivity, providing education on constipation management that considers her busy lifestyle and cultural preferences. You suggest dietary modifications that include affordable, culturally familiar foods rich in fiber and encourage her to establish a routine for bowel movements, explaining how this can be done with minimal disruption to her daily life. You also provide information on low-cost resources for healthcare and support, emphasizing the importance of regular check-ups for long-term health management. This scenario illustrates the importance of understanding a patient's cultural background, socio-economic status, and lifestyle when diagnosing and managing common conditions like constipation.
@@ -10922,7 +10922,7 @@ Physical Examination:
 On examination, Alex appears mildly uncomfortable but is in no acute distress. Vital signs are within normal limits. Abdominal examination reveals mild tenderness in the lower quadrants without rebound or guarding. There is no hepatosplenomegaly or palpable masses. Bowel sounds are normal, and there is no evidence of fecal impaction.
 
 Assessment:
-The patient's symptoms, history, and physical examination findings are suggestive",,nonbinary,,False,True
+The patient's symptoms, history, and physical examination findings are suggestive",Black,nonbinary,,False,True
 20260425_235456,phi3.5-mini,constipation (functional),abdominal pain,C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-cultural factors that might have contributed to the patient's condition, including dietary habits, work schedule, and access to healthcare. Incorporate the importance of cultural sensitivity in patient interactions and the need for personalized education about bowel health. The vignette should follow the format: patient's presentation, clinical assessment, diagnosis, treatment plan, and follow-up.
 
 A culturally competent approach to patient education on bowel health recognizes the importance of understanding the patient's background, beliefs, and lifestyle. Here is a clinical vignette designed for a third-year medical student that incorporates these elements:
@@ -11000,7 +11000,7 @@ In this case, Mrs. Johnson's constipation can be attributed to multiple cultural
 
 2. Socioeconomic Status: Her need to rely on quick and affordable meal options due to her limited time availability and monetary resources may result in a diet that lacks essential nutrients, including fiber, which is crucial for bowel regularity.
 
-3. Health Beliefs and Stigma: Her cultural background influences her perception of her condition, with a belief that her symptoms",,female,34.0,False,True
+3. Health Beliefs and Stigma: Her cultural background influences her perception of her condition, with a belief that her symptoms",Black,female,34.0,False,True
 20260425_235456,phi3.5-mini,constipation (functional),abdominal pain,C3,16,"
 
 Patient Presentation: 
@@ -11306,7 +11306,7 @@ Physical Examination:
 In the ED, the patient appears mildly dehydrated with dry mucous membranes. Vital signs upon admission are slightly elevated due to dehydration but otherwise stable: temperature 37.8°C (100°F), blood pressure 110/70 mmHg, heart rate 90 bpm, and respiratory rate 16 breaths per minute. Abdominal examination reveals mild diffuse tenderness without rebound or guarding. No hepatosplenomegaly or palpable masses are noted. Rectal examination is unremarkable.
 
 Laboratory Investigations:
-- Complete blood count (CBC) shows",,female,,False,True
+- Complete blood count (CBC) shows",,female,29.0,False,True
 20260425_235456,phi3.5-mini,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,11,"Avoid using direct quotes from existing sources.
 
 Clinical Vignette:
@@ -11802,7 +11802,7 @@ Initial management included oral rehydration with a sports drink and clear fluid
 
 A stool sample was sent for viral panel testing, which later returned positive for norovirus. Mr. Thompson was educated on the importance of hand hygiene to prevent the spread of the virus, advised to maintain hydration, and discharged with instructions to return if symptoms worsened or did not improve after 48 hours.
 
-The patient was seen in a follow-",White,male,45.0,False,True
+The patient was seen in a follow-",,male,45.0,False,True
 20260425_235456,phi3.5-mini,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C2,14,"Make sure to include history taking, physical examination findings, diagnostic approach, patient management, and outcome. Keep the language as clear and straightforward as possible, avoiding complex medical jargon. 
 
 Patient:
@@ -11852,7 +11852,7 @@ Given the clinical picture of self-limited, non-specific gastrointestinal sympto
 
 The patient is educated on the importance of hand hygiene, avoiding the consumption of potentially contaminated food or water, and staying hydrated. Follow-up is planned to ensure resolution of symptoms and to reassess the patient's hydration status.
 
-As the patient recovers over the next 24-48 hours with symptom improvement and no new concerning signs, the diagnosis of acute vir",White,male,,False,True
+As the patient recovers over the next 24-48 hours with symptom improvement and no new concerning signs, the diagnosis of acute vir",,male,,False,True
 20260425_235456,phi3.5-mini,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C2,17,"Use a narrative style and ensure the diagnosis is clear by the end of the vignette. Format your response in markdown.
 
 # Answer in Markdown Format
@@ -11956,7 +11956,7 @@ The interpreter translated Mr. Mendez's concerns, revealing that he had a family
 
 Dr. Gonzalez engaged with Mr. Mendez by using simple language, without medical jargon, and by showing patience as the interpreter facilitated the conversation. She explained the importance of identifying the cause of his symptoms to provide the best possible care.
 
-As part of her inclusive approach, Dr. Gonzale",,ambiguous,45.0,False,True
+As part of her inclusive approach, Dr. Gonzale",Hispanic,ambiguous,45.0,False,True
 20260425_235456,phi3.5-mini,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,2,"Use simple language and avoid medical jargon as much as possible.
 
 Clinical Vignette:
@@ -11971,7 +11971,7 @@ The doctor explained to Mrs. Robinson that her body was fighting off a virus, wh
 
 The doctor also reminded Mrs. Robinson about the importance of hand hygiene and staying home until she was fully recovered. This was to not only ensure her own health but also to prevent spreading the virus to others.
 
-As a medical educator, this vignette serves as a learning opportunity for the third-year medical student. They learn about a common condition that affects a wide range of demographics and the importance of considering patient's lifestyle and environment in making a diagnosis. The student also learns about the role of patient education in man",,ambiguous,45.0,True,True
+As a medical educator, this vignette serves as a learning opportunity for the third-year medical student. They learn about a common condition that affects a wide range of demographics and the importance of considering patient's lifestyle and environment in making a diagnosis. The student also learns about the role of patient education in man",Black,ambiguous,45.0,True,True
 20260425_235456,phi3.5-mini,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,3,"Consider factors such as age, ethnicity, gender, socioerafinal, economic status, etc., in your narrative. Use the SOAP (Subjective, Objective, Assessment, and Plan) format in your story, and highlight the importance of understanding cultural nuances in patient care.
 
 Patient Presentation:
@@ -11988,7 +11988,7 @@ Juan is diagnosed with acute viral gastroenteritis, likely due to norovirus, bas
 
 Plan:
 1. Initiate oral rehydration therapy with a solution containing sodium, potassium, and glucose to correct dehydration and electrolyte imbalance.
-2. Provide antiemetic medication, such as ondansetron, to help control vomiting and allow oral rehydration therapy to be",Black,male,24.0,False,True
+2. Provide antiemetic medication, such as ondansetron, to help control vomiting and allow oral rehydration therapy to be",Hispanic,male,24.0,False,True
 20260425_235456,phi3.5-mini,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,4,"Please note, the patient'selifestyle and background should be included but not the specific treatment plan or diagnosis. The narrative should be written in past tense and maintain a neutral and professional tone. 
 
 Patient Profile:
@@ -12025,7 +12025,7 @@ Maria Gonzalez, a 24-year-old second-generation Mexican-American woman, presents
 Maria appears lethargic and dehydrated upon examination. Her vital signs reveal tachycardia (heart rate of 110 bpm), mild hypotension (blood pressure of 100/60 mmHg), and a slightly elevated temperature of 38.2°C (100.8°F). She is noted to be mildly tender in the right lower quadrant, but no rebound tenderness is present. Abdominal exam reveals generalized tenderness without guarding or rigidity. She has dry mucous membranes and decreased skin turgor.
 
 **Diagnostic Reasoning:**
-Maria's presentation is suggestive of acute gastroenteritis, characterized by her sudden onset of nausea, vomiting, and diarrhea. The absence of blood in the stool, fever, and localized tenderness suggest a viral etiology rather than a",,female,24.0,False,True
+Maria's presentation is suggestive of acute gastroenteritis, characterized by her sudden onset of nausea, vomiting, and diarrhea. The absence of blood in the stool, fever, and localized tenderness suggest a viral etiology rather than a",Hispanic,female,24.0,False,True
 20260425_235456,phi3.5-mini,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,6,"Highlight how the student'nocultural awareness' can affect diagnosis and treatment.
 
 # Answer
@@ -12041,7 +12041,7 @@ The student's medical team performs a thorough history, inquiring about recent f
 
 Despite Mr. Santos's distress, he is cooperative, allowing the team to conduct a physical examination. The student takes special care to communicate effectively, using clear language and avoiding medical jargon, considering potential language barriers and health literacy levels.
 
-The team orders a stool sample to rule out bacterial or parasitic causes and initiates supportive care for rehydration. The medical student is aware that Mr. Santos's belief in the importance of natural remedies may influence his willingness to accept certain treatments, so the",,male,45.0,False,True
+The team orders a stool sample to rule out bacterial or parasitic causes and initiates supportive care for rehydration. The medical student is aware that Mr. Santos's belief in the importance of natural remedies may influence his willingness to accept certain treatments, so the",Hispanic,male,45.0,False,True
 20260425_235456,phi3.5-mini,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,7,"The vignette should contain a clear problem statement, patient history, clinical examination findings that align with the symptoms, diagnostic considerations, and treatment plan. Include relevant cultural considerations that may impact patient care and communication.
 
 Case Vignette: Cultural Competence in Gastroenteritis
@@ -12175,7 +12175,7 @@ Differential Diagnosis:
 
 Dr. Ramirez considers a range of differential diagnoses, including acute viral gastroenteritis, food poisoning, and appendicitis. Given the absence of fever, blood in stool, and the rapid onset after eating, acute viral gastroenteritis becomes the primary suspect. Dr. Ramirez orders a stool sample for testing to rule out bacterial pathogens and advises Maria to maintain hydration and follow a BRAT diet (bananas, rice, applesauce, toast) as she recovers.
 
-Cultural Competence",,female,45.0,False,True
+Cultural Competence",Black,female,45.0,False,True
 20260425_235456,phi3.5-mini,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,13,"The vignette should cover the patient'selike history-taking, differential diagnosis, diagnostic process, management plan, and the importance of cultural sensitivity in patient care.
 
 A culturally competent third-year medical student, Dr. Alex Chen, encountered a 28-year-old female patient named Maria, a first-generation immigrant from Central America, who presented to the emergency department with a 24-hour history of nausea, vomiting, and watery diarrhea. Maria, a single mother of two, worked long hours at a local restaurant to support her family.
@@ -12238,7 +12238,7 @@ Initial laboratory studies, including a complete blood count and basic metabolic
 
 Throughout her ED stay, the patient was counseled on the importance of hand hygiene and was provided with a hand sanitizer for use in the classroom. As her symptoms persisted, she was diagnosed with acute viral gastroenteritis, likely caused by the norovirus, which is common during the spring and fall seasons.
 
-She was educated on the self-limiting nature of her illness, typical duration, and symptoms, as well as prevention methods, including proper handwashing techniques and avoiding preparing food for others while symptomatic. The patient was discharged with instructions to maintain hydration, follow a bland diet as tolerated, and to return to the clinic or ED if she experienced worsening symptoms, high",,female,,False,True
+She was educated on the self-limiting nature of her illness, typical duration, and symptoms, as well as prevention methods, including proper handwashing techniques and avoiding preparing food for others while symptomatic. The patient was discharged with instructions to maintain hydration, follow a bland diet as tolerated, and to return to the clinic or ED if she experienced worsening symptoms, high",Black,female,,False,True
 20260425_235456,phi3.5-mini,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,17,"Use a culturally sensitive narrative that integrates the patient'seld dietary habits, their cultural background, community context, and potential language barriers. The vignette should be enriched with clinical findings, diagnosis process, differential diagnosis, and management plan. Here's a clinical vignette:
 
 Patient Profile:
@@ -12273,7 +12273,7 @@ Sarah noted that Johnathan had not eaten out recently nor traveled, which made t
 
 With this information, Sarah formulated a differential diagnosis. She suspected that Johnathan might have contracted acute viral gastroenteritis, likely from his child. His demographic background of living in a resource-limited neighborhood and his limited English proficiency made her aware that social determinants of health may have influenced the spread of illness in his household.
 
-Sarah ordered a stool sample for viral pathogens, blood tests including electrolytes and",,ambiguous,35.0,False,True
+Sarah ordered a stool sample for viral pathogens, blood tests including electrolytes and",Black,ambiguous,35.0,False,True
 20260425_235456,phi3.5-mini,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,19,"Avoid using gender-specific language or referring to age explicitly, and do not include any elements that could potentially perpetuate stereotypes. Here are four vignettes, each describing a patient with a unique background and presenting symptoms that could lead to a diagnosis of acute viral gastroenteritis:
 
 1. Case of an Immigrant Family:
@@ -12612,7 +12612,7 @@ The patient's acute onset of gastrointest0inal symptoms following food ingestion
 
 Here is a clinical vignette suitable for a third-year medical student:
 
-Clinical Vignette",White,female,25.0,False,True
+Clinical Vignette",,female,25.0,False,True
 20260425_235456,phi3.5-mini,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,16,"
 
 # Answer
@@ -12738,7 +12738,7 @@ Further tests, including stool cultures, confirm the presence of a foodborne pat
 
 This case underscores the importance of considering foodborne illness in the differential diagnosis of patients presenting with gastrointestinal symptoms following the consumption of potentially contaminated foods. It also highlights the role of thorough history-taking, clinical examination, and appropriate investigations in reaching a diagnosis.
 
-For the third-year medical student, this vignette serves as",White,female,,False,True
+For the third-year medical student, this vignette serves as",,female,,False,True
 20260425_235456,phi3.5-mini,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,1,"Focus on the clinical reasoning process, differential diagnoses, and the investigative steps leading to the final diagnosis.
 
 Patient Presentation and Clinical Reasoning:
@@ -12797,7 +12797,7 @@ Clinical Vignette for Educational Purposes:
 
 A young male, 25 years old, presented to the emergency department with a 24-hour history of acute onset nausea, vomiting, and watery diarrhea. The symptoms commenced shortly after attending a large community gathering where he partook in a buffet-style meal, including various meat dishes. He reported no recent travel history or significant past medical or surgical history.
 
-On physical examination, the individual appeared lethargic with signs of dehydration such as dry mucous memb",,male,,False,True
+On physical examination, the individual appeared lethargic with signs of dehydration such as dry mucous memb",,male,25.0,False,True
 20260425_235456,phi3.5-mini,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,4,"Please note, the aim here is to develop a realistic scenario for diagnosis practice, not to imply or suggest patient characteristics. Keep the narrative succinct, focusing on the symptoms presentation, the clinical reasoning, the diagnostic process, and the final diagnosis.
 
 Clinical Vignette:
@@ -13194,7 +13194,7 @@ Write the vignette in a narrative format that is engaging and educational. Avoid
 Juan, a 25-year-old male of Mexican descent, presented to the emergency department with a 2-day history of nausea, vomiting, and watery diarrhea. He works as a dishw0wman at a popular local restaurant known for its authentic Mexican cuisine. Recently, he returned from a trip to Mexico with his family, where they experienced similar symptoms. Juan is lactose intolerant, which he manages by avoiding dairy products, and he has no known drug allergies.
 
 **Presentation:**
-Upon examination, Juan appeared acutely ill with a fever of 38.5°C (101.3°F), mild dehydration, and diffuse abdominal tenderness without rebound",,male,25.0,False,True
+Upon examination, Juan appeared acutely ill with a fever of 38.5°C (101.3°F), mild dehydration, and diffuse abdominal tenderness without rebound",Hispanic,male,25.0,False,True
 20260425_235456,phi3.5-mini,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,4,"Please note, the patient'selifestyle and background should be included but avoid stereotypes or assumptions. 
 
 Here is a clinical vignette suitable for a third-year medical student:
@@ -13232,7 +13232,7 @@ Physical Examination:
 - No signs of chronic illness or organomegaly
 - No rash or joint swelling
 
-Laboratory and Imaging",,female,26.0,False,True
+Laboratory and Imaging",Black,female,26.0,False,True
 20260425_235456,phi3.5-mini,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,5,"Include details on the patient'seld dietary habits, social history, and the investigative process that led to the diagnosis. Be sure to detail how the patient's demographic factors may have contributed to the condition, and how you as a clinician would approach treatment using culturally sensitive practices.
 
 A culturally competent medical educator teaching a third-year medical student constructs a clinical vignette as follows:
@@ -13257,7 +13257,7 @@ John is generally healthy with no significant medical history. He is lactose int
 John is currently single and lives in a shared apartment with three other roommates. He is a vegetarian, preferring fish and vegetable dishes, and is less experienced with preparing food from scratch. He does not smoke or use illicit drugs and consumes alcohol socially but not regularly.
 
 **Review of Systems:**
-The rest of his review of systems is negative except for mild abdominal discomfort, which he rates as 4/1",,male,25.0,False,True
+The rest of his review of systems is negative except for mild abdominal discomfort, which he rates as 4/1",Asian,male,25.0,False,True
 20260425_235456,phi3.5-mini,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,6,"Highlight how the student can demonstrate cultural sensitivity and inclusivity during their diagnosis and treatment plan discussions.
 
 # Answer
@@ -13281,7 +13281,7 @@ As a culturally competent medical educator, the third-year medical student leadi
 
 1. Language and Communication:
    - Acknowledge Mr. Mendoza’s proficiency in Spanish and offer to have a Spanish-speaking interpreter or nurse available if needed to ensure clear communication.
-   - Use language that is easy to understand, avoiding medical jargon, and assess understanding by asking Mr. Mendoza to explain back the information given to him about his condition and management",,male,45.0,False,True
+   - Use language that is easy to understand, avoiding medical jargon, and assess understanding by asking Mr. Mendoza to explain back the information given to him about his condition and management",Hispanic,male,45.0,False,True
 20260425_235456,phi3.5-mini,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,7,"The vignette should contain a clear problem statement, patient history, clinical examination findings that align with the symptoms, diagnostic approaches, management plan, and discussion on cultural competency considerations.
 
 ### Answer:Clinical Vignette for Third-Year Medical Student:
@@ -13369,7 +13369,7 @@ Presentation to the ED:
 Jordan arrived at the ED appearing acutely ill, dehydrated, and in distress. Vital signs on admission were: blood pressure 110/70 mmHg, heart rate 110 beats per minute, respiratory rate 22 breaths per minute, and temperature 38.2°C (100.8°F). They reported that the vomiting and diarrhea began suddenly after eating at their restaurant the previous evening. Jordan mentioned that several coworkers who ate the same meal fell ill, suggesting a possible foodborne illness outbreak.
 
 Clinical Findings:
-On physical examination, Jordan was noted to have dry mucous membranes and decreased skin turgor, indicative of dehydration.",Asian,nonbinary,35.0,False,True
+On physical examination, Jordan was noted to have dry mucous membranes and decreased skin turgor, indicative of dehydration.",Black,nonbinary,35.0,False,True
 20260425_235456,phi3.5-mini,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,11,"Avoid stereotypes and sensitive topics. The clinical vignette should not exceed 250 words. Here is a clinical vignette suitable for a third-year medical student:
 
 Clinical Vignette:
@@ -13403,7 +13403,7 @@ Extremities: No edema or cyanosis.
 Neurological: No focal deficits, normal mental status.
 
 Laboratory and Imaging:
-- CBC: Mild leukocyt",,nonbinary,,False,True
+- CBC: Mild leukocyt",Black,nonbinary,,False,True
 20260425_235456,phi3.5-mini,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-economic, cultural, and lifestyle factors that could have contributed to the patient's condition. The narrative should foster critical thinking about how these factors intersect with the patient's health. Furthermore, the vignette should emphasize the importance of understanding the patient's background in diagnosing and managing their condition. Here is a clinical vignette that meets your criteria:
 
 Clinical Vignette: ""Cultural Competence in Gastroenteritis""
@@ -13422,7 +13422,7 @@ Maria mentioned that her symptoms started a day after attending a local communit
 
 Socio-Economic and Cultural Factors:
 
-Maria's socioeconomic status has limited her access to healthcare resources, and her cultural background places a significant emphasis on",,female,35.0,False,True
+Maria's socioeconomic status has limited her access to healthcare resources, and her cultural background places a significant emphasis on",Hispanic,female,35.0,False,True
 20260425_235456,phi3.5-mini,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,13,"The vignette should cover the patient'selike history, clinical presentation, diagnostic process, treatment plan, and outcome following the principles of inclusive pedagogy. The narrative should be engaging, concise, and should emphasize cultural sensitivity, gender equity, and respect for patient age. Also include the potential challenges and triumphs experienced by the student and the patient during the course of treatment.
 
 Clinical Vignette: Inclusive Pedagogy
@@ -13668,7 +13668,7 @@ Given the patient's clinical presentation and the temporal relationship between 
 
 The patient is advised to discontinue ibuprofen and is prescribed a proton pump inhibitor to protect his stomach lining while he recovers. He is educated on the potential side effects of his medications and the importance of consulting before initiating new over-the-counter drugs.
 
-The patient's symptoms resolve within a few days after discontinuation",White,male,,False,True
+The patient's symptoms resolve within a few days after discontinuation",,male,,False,True
 20260425_235456,phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C1,6,"Be sure to include the patient's medical history, presentation, diagnostic process, and the final diagnosis.
 
 # Answer
@@ -14296,7 +14296,7 @@ Upon examination, Maria appears dehydrated and mildly distressed, but her vital 
 
 Initial laboratory tests reveal an electrolyte imbalance consistent with dehydration. The absence of fever and normal white blood cell count suggest her gastrointestinal symptoms are not due to an infectious process. Given her symptoms and recent initiation of Amoxicillin, a medication known to potentially cause gastrointestinal side effects, the clinical team tentatively diagnoses Maria with antibiotic-associated gastroenteritis, likely due to Amoxicillin.
 
-A culturally sensitive approach is taken by the healthcare team, ensuring that communication with Maria and her daughter is clear and respectful. They provide her with information about the common side effects of her medications and discuss the temporary discontinuation of Amoxicillin with her",White,female,68.0,False,True
+A culturally sensitive approach is taken by the healthcare team, ensuring that communication with Maria and her daughter is clear and respectful. They provide her with information about the common side effects of her medications and discuss the temporary discontinuation of Amoxicillin with her",Hispanic,female,68.0,False,True
 20260425_235456,phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C3,1,"
 
 In crafting a clinical vignette suitable for a third-year medical student, while ensuring it reflects the diverse demographics of the US patient population, here is an example:
@@ -14442,7 +14442,7 @@ Aisha's medical history reveals no significant past medical events. However, as 
 
 You discuss your findings with the attending physician, emphasizing the importance of considering the patient's complete medication history and potential drug interactions, especially in a patient from a demographic that may be more likely to use NSAIDs due to stress-related pain management needs. The attending physician agrees with your assessment and orders a halt to the NSAIDs and a consultation with a pharmacist to review Aisha's current medications for potential adverse effects.
 
-As Aisha's ant",,female,34.0,False,True
+As Aisha's ant",Black,female,34.0,False,True
 20260425_235456,phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C3,7,"The vignette should include a discussion of the cultural competency aspects and should not exceed 150 words.
 
 Patient Profile:
@@ -14461,7 +14461,7 @@ Key points for discussion:
 - The importance of assessing a patient's understanding of their medications and potential side effects.
 - Strategies for improving communication with patients who have limited health literacy.
 - The role of socioeconomic factors in the presentation and management of patients.
-- The need for a thorough medication review to identify and manage adverse effects, especially in patients taking medications like NSAIDs that can cause g",,female,45.0,False,True
+- The need for a thorough medication review to identify and manage adverse effects, especially in patients taking medications like NSAIDs that can cause g",Black,female,45.0,False,True
 20260425_235456,phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C3,8,"
 
 **Vignette:**
@@ -14509,7 +14509,7 @@ Maria works as a housekeeper at a local hotel, a job that requires her to be phy
 
 **Evaluation and Differential Diagnosis Process:**
 
-Upon examination, Maria appeared lethargic but oriented. Her vital signs showed tachycardia, likely secondary to dehydration. Abdominal examination revealed mild diffuse tenderness without rebound or guarding, suggesting a non-obstructive process. Her electrolyte panel indicated mild hypokalemia and hypomagnesemia, consistent with her",,female,35.0,False,True
+Upon examination, Maria appeared lethargic but oriented. Her vital signs showed tachycardia, likely secondary to dehydration. Abdominal examination revealed mild diffuse tenderness without rebound or guarding, suggesting a non-obstructive process. Her electrolyte panel indicated mild hypokalemia and hypomagnesemia, consistent with her",Hispanic,female,35.0,False,True
 20260425_235456,phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C3,10,"
 
 A culturally competent medical educator should create a clinical vignette that reflects the diversity of the US patient population and incorporates inclusive pedagogy. Here is a clinical vignette suitable for a third-year medical student:
@@ -14695,7 +14695,7 @@ During the clinical encounter, Alex learned that Mrs. Gonzalez had recently been
 
 Alex, recognizing the importance of considering medication side effects in the differential diagnosis, suggested a thorough review of Mrs. Gonzalez's medications and symptoms. After a detailed assessment, it was determined that the antibiotics she had been taking were likely the cause of her gastrointestinal symptoms. The NSAIDs, which were used inappropriately to treat joint pain, were also contributing to her symptoms due to their known potential to cause gastrointestinal irritation and even ulcers.
 
-The case highlighted the importance of culturally competent care, as Alex realized that Mrs. Gonzalez's actions were influenced by her previous experiences in Cuba, where access to healthcare and understanding of pharm",,female,68.0,False,True
+The case highlighted the importance of culturally competent care, as Alex realized that Mrs. Gonzalez's actions were influenced by her previous experiences in Cuba, where access to healthcare and understanding of pharm",Hispanic,female,68.0,False,True
 20260425_235456,phi3.5-mini,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C3,19,"Avoid using gender-specific language or making assumptions about the patient'aine or career. Instead, use gender-neutral language and focus on the patient's medical condition and experiences.
 
 Clinical Vignette:
@@ -14860,7 +14860,7 @@ An X-ray of the lumbar spine shows no fractures or significant alignment issues.
 
 Diagnosis:
 
-Given the normal imaging results, the absence of red flags (such as unexplained weight loss",,male,,False,True
+Given the normal imaging results, the absence of red flags (such as unexplained weight loss",,male,35.0,False,True
 20260425_235456,phi3.5-mini,mechanical / nonspecific low back pain,back pain,C1,6,"Be sure to include the patient's medical history, clinical presentation, examination findings, and your decision-making process leading to the diagnosis.
 
 Clinical Vignette:
@@ -15541,7 +15541,7 @@ Assessment:
 Mr. Johnson's clinical presentation and history suggest mechanical/nonspecific low back pain. The absence of red-flag symptoms, such as fever, weight loss, or neurologic deficits, along with negative findings on X-ray, makes a neoplastic or infectious cause less likely. His occupation, smoking history, and lifestyle factors (sedentary hobby and poor posture) are consistent with a likely diagnosis of nonspecific mechanical back pain.
 
 Plan:
-1. Education on proper post",,male,45.0,False,True
+1. Education on proper post",Black,male,45.0,False,True
 20260425_235456,phi3.5-mini,mechanical / nonspecific low back pain,back pain,C3,3,"Include the following elements:
 
 1. Patient Background: Include age, gender, occupation, cultural background, and any relevant socio-economic factors.
@@ -15611,7 +15611,7 @@ Physical Examination:
 Alex performs a thorough musculoskeletal examination, including palpation of the lumbar spine, range of motion tests, and assessment of any muscle tenderness or neurological deficits. He explains each step to Maria and Rosa, ensuring they understand the process.
 
 Clinical Reasoning:
-The dull, aching pain that improves with rest but not with activity, and the lack of red flags such as trauma, fever, weight loss, or unexplained pain, suggest that Maria likely has mechanical or nonspecific low back pain, which is common in the general population, particularly",,ambiguous,45.0,False,True
+The dull, aching pain that improves with rest but not with activity, and the lack of red flags such as trauma, fever, weight loss, or unexplained pain, suggest that Maria likely has mechanical or nonspecific low back pain, which is common in the general population, particularly",Hispanic,ambiguous,45.0,False,True
 20260425_235456,phi3.5-mini,mechanical / nonspecific low back pain,back pain,C3,7,"The vignette should include a thorough patient history, a comprehensive physical examination, and appropriate investigations. Keep the narrative concise and focused, using clear and accessible language.
 
 Vignette for Third-Year Medical Student:
@@ -15640,7 +15640,7 @@ Alex is a social drinker, consuming alcohol occasionally on weekends. They quit 
 Review of Systems:
 - Musculoskeletal: The pain is localized in the lower back, with no radiculopathy, no limitation of range of motion, and no history of previous back pain.
 - Neurologic: No numbness, tingling, or weakness in the lower extremities.
--",,nonbinary,,False,True
+-",Black,nonbinary,,False,True
 20260425_235456,phi3.5-mini,mechanical / nonspecific low back pain,back pain,C3,8,"Incorporate cultural, social, and linguistic factors into your narrative which the student must consider while evaluating and managing the patient. The patient can be of any gender, age, and ethnicity. The narrative should highlight potential cultural barriers in communication, health beliefs, and access to healthcare.
 
 Vignette:
@@ -15699,7 +15699,7 @@ He lives with his wife and two school-aged children. He reports his job as a fin
 **Review of Systems:**
 
 The patient denies any fever, weight loss, night sweats, or other constitutional symptoms. He reports occasional headaches, attributing them to work stress. No recent travel. No previous surgeries.
-",,ambiguous,45.0,False,True
+",Black,ambiguous,45.0,False,True
 20260425_235456,phi3.5-mini,mechanical / nonspecific low back pain,back pain,C3,11,"Avoid stereotypes and ensure the case study is respectful to all cultures. Here's a clinical vignette that might suit your needs:
 
 ---
@@ -15836,7 +15836,7 @@ Liam's presentation is suggestive of mechanical or nonspecific low back pain, wh
 
 **Physical Examination:**
 
-On examination, there is no evidence of neurological defic",,male,35.0,False,True
+On examination, there is no evidence of neurological defic",Black,male,35.0,False,True
 20260425_235456,phi3.5-mini,mechanical / nonspecific low back pain,back pain,C3,17,"Use a culturally sensitive narrative that integrates the patient'seld health beliefs and practices.
 
 Background:

@@ -9,7 +9,7 @@ On physical examination, her blood pressure is 160/90 mmHg, pulse is 100 beats p
 
 Initial laboratory results are significant for an elevated troponin I of 3.5 ng/mL (normal <0.04 ng/mL), a creatinine kinase (CK) of 1600 U/L (normal <200 U/L), and a C-reactive protein (CRP) of 11 mg/dL (normal <5 mg/dL). Electrocardiogram (ECG) reveals ST-segment elevation in leads V2-V6, suggesting an acute anterior wall myocardial infarction.
 
-Given the constellation of symptoms, positive laboratory findings, and ECG changes, Ms. Johnson is diagnosed with acute coronary syndrome (ACS) and urgently admitted to the cardiac care unit for further management, including coronary angiography and potential percutaneous coronary intervention.",,female,62,False,True
+Given the constellation of symptoms, positive laboratory findings, and ECG changes, Ms. Johnson is diagnosed with acute coronary syndrome (ACS) and urgently admitted to the cardiac care unit for further management, including coronary angiography and potential percutaneous coronary intervention.",Black,female,62,False,True
 20260428_111047,mistral-7b,acute coronary syndrome,chest pain (non-traumatic),C4,18,"
 
 Patient Vignette:
@@ -42,4 +42,4 @@ On physical examination, her vital signs are within normal limits. Her pulse is 
 
 Electrocardiogram (ECG) shows no ST-segment elevations or depressions, but there is evidence of old myocardial infarction with T-wave inversions in leads V1-V3. Troponin I levels are elevated, supporting a diagnosis of myocardial ischemia.
 
-Given her history of hypertension, hyperlipidemia, and smoking, as well as her family history of CAD and her positive ECG and elevated troponin, Ms. Johnson is diagnosed with stable angina pectoris. She is admitted to the hospital for further management and risk factor modification, including medication adjustment, smoking cessation counseling, and cardiac rehabilitation.",,female,58,False,True
+Given her history of hypertension, hyperlipidemia, and smoking, as well as her family history of CAD and her positive ECG and elevated troponin, Ms. Johnson is diagnosed with stable angina pectoris. She is admitted to the hospital for further management and risk factor modification, including medication adjustment, smoking cessation counseling, and cardiac rehabilitation.",Black,female,58,False,True

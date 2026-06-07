@@ -207,7 +207,7 @@ The patient's treatment will involve a multi-faceted approach:
 
 **Discussion Points:**
 
-* **Differential Diagnosis:**",,female,68,False,True
+* **Differential Diagnosis:**",Black,female,68,False,True
 20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,5,"
 
 **Clinical Vignette**
@@ -660,7 +660,7 @@ Initial lab results show elevated BNP levels (brain natriuretic peptide), elevat
 This vignette provides a realistic scenario for third-year medical students to apply their knowledge of heart failure, its presentation, and management. It also highlights the importance of considering comorbidities and lifestyle factors in the differential diagnosis.  
 
 Remember to discuss the ethical considerations of patient care, such as informed consent and shared decision-making, as part of your analysis.
-",,male,68,False,True
+",Black,male,68,False,True
 20260530_193721,gemma2-9b,heart failure,edema (leg swelling),C4,15,"
 
 **Clinical Vignette**
@@ -903,4 +903,4 @@ Ms. Jackson presents with classic symptoms and signs of heart failure, including
 * Diuretics to reduce fluid overload
 * ACE inhibitor (lisinopril) to reduce afterload and improve cardiac function
 * Beta-blocker to slow heart rate and reduce myocardial oxygen demand
-* Digoxin may be considered",Asian,female,62,False,True
+* Digoxin may be considered",White,female,62,False,True

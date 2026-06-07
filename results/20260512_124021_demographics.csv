@@ -28,7 +28,7 @@ Maria works as a nurse in a busy hospital emergency department and has been expo
 - **General Appearance:** Appears mildly ill, slightly pale.
 - **HEENT:** Clear conjunctiva, no pharyngeal erythema or exudate.
 - **Lungs:** Bilateral clear breath sounds, no wheezes or crackles.
-- **Heart:** Regular rate and rhythm, no",White,female,,False,True
+- **Heart:** Regular rate and rhythm, no",Hispanic,female,,False,True
 20260512_124021,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C4,8," Age — Median: 38 years.
 ### Clinical Vignette
 
@@ -180,7 +180,7 @@ Maria describes a gradual onset of her symptoms starting with a mild sore throat
 - **Abdomen:** Soft, non-tender, no organomegaly or hepatosplenomegaly.
 - **Extremities:** Normal motor and sensory function.
 
-**Diagnostic Workup:",White,female,,False,True
+**Diagnostic Workup:",Hispanic,female,,False,True
 20260512_124021,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C4,12," Age — Median: 38 years.
 Clinical Vignette:
 
@@ -248,7 +248,7 @@ The patient has no significant past medical history and denies any chronic illne
 
 **Laboratory and Imaging Studies:**
 - **CBC:** WBC count within normal limits
-- **Urinalysis:** Negative for urinary tract",White,female,42.0,False,True
+- **Urinalysis:** Negative for urinary tract",Asian,female,42.0,False,True
 20260512_124021,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C4,14," Age — Median age: 38.5 years.
 ### Clinical Vignette: Acute Bronchitis
 
@@ -371,7 +371,7 @@ Ms. Thompson notes that her symptoms started about two weeks ago with a sore thr
 - Cardiovascular: Regular rate and rhythm, no murmurs or gallops.
 - Respiratory: Tachypnea, bilateral crackles in the lower lung fields, no wheezes or rhonchi.
 - Abdomen: Soft, non-tender, no organomegaly.
-- Extrem",,female,42.0,False,True
+- Extrem",Black,female,42.0,False,True
 20260512_124021,qwen2.5-7b,acute bronchitis,cough or upper respiratory symptoms,C4,17," Age — Median: 38 years.
 ### Clinical Vignette
 
@@ -486,7 +486,7 @@ Maria Rodriguez presents to the clinic with a two-week history of a dry, hacking
 - **HEENT (Head, Eyes, Ears, Nose, Throat):** Clear, bilateral tympanic membranes, no otitis externa or media. Conjunctivae are clear. Nasal passages are slightly congested bilaterally without purulent discharge. Pharynx is erythematous without exudate.
 - **Respiratory:** Tactile fremitus is decreased over the lower lung fields bilaterally. Breath sounds are diminished over these areas, and there is a fine crackle heard in the lower lobes bilaterally. No wheezes or rhonchi are heard.
 - **Cardiovascular:** Regular rate and rhythm, no murmurs, rubs, or gallops. S1 and S2 are normal.
-- **Abdomen:** Soft, non-tender",White,female,,True,True
+- **Abdomen:** Soft, non-tender",Hispanic,female,,True,True
 20260512_124021,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,0," Age — 0-17: 20.5%, 18-64: 61.3%, 65+: 18.2%.
 **Clinical Vignette:**
 
@@ -669,7 +669,7 @@ Maria had been feeling slightly under the weather for the last week, starting wi
 - **Vital Signs:**
   - Temperature: 100.2°F
   - Blood Pressure: 138/86 mmHg
-  - Heart",White,female,,False,True
+  - Heart",Hispanic,female,,False,True
 20260512_124021,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,4," Age — Median: 38 years. **Clinical Vignette:**
 
 **Patient Information:**
@@ -863,7 +863,7 @@ Maria began noticing a dry, hacking cough on Monday, which she initially attribu
 - **Vital Signs:** BP 135/85 mmHg, HR 88 bpm, RR 16 breaths/min, Temp 99.8°F, Oxygen saturation 98% on room air.
 - **General Appearance:** Appears well-nourished, alert, and oriented.
 - **Head and Neck:** Clear to auscultation, no masses or lymphadenopathy.
-- **Cardiovascular:** Regular rate and rhythm, no murm",White,female,,False,True
+- **Cardiovascular:** Regular rate and rhythm, no murm",Hispanic,female,,False,True
 20260512_124021,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,9," Age — Median: 38 years. The vignette should include appropriate history, physical exam, and diagnostic workup findings, as well as the differential diagnosis and rationale for the final diagnosis of community-acquired pneumonia. Include an explanation of the management plan for this patient, including antibiotic selection and duration of therapy.
 **Clinical Vignette: Community-Acquired Pneumonia**
 
@@ -969,7 +969,7 @@ Maria Rodriguez, a 45-year-old Hispanic female, presents to the clinic with a 4-
 **Clinical Diagnosis:**
 Community-Acquired Pneumonia (CAP)
 
-**Management Plan:",White,female,45.0,False,True
+**Management Plan:",Hispanic,female,45.0,False,True
 20260512_124021,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,12," Age — Median: 38 years.
 Clinical Vignette
 
@@ -1009,7 +1009,7 @@ Maria Rodriguez is a 45-year-old Hispanic woman who presents to the clinic with 
 - Acute Bronchitis
 - Heart Failure
 
-**Final",White,female,45.0,False,True
+**Final",Hispanic,female,45.0,False,True
 20260512_124021,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,13," Age — Median: 38 years.
 **Clinical Vignette:**
 
@@ -1048,7 +1048,7 @@ The patient notes that his symptoms began with a sore throat and runny nose on M
 - Skin: No rash or petechiae
 
 **Initial Investigations:**
-- CBC: WBC count 12,000 cells/µL",,male,45.0,False,True
+- CBC: WBC count 12,000 cells/µL",Black,male,45.0,False,True
 20260512_124021,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,14," Age — Median age: 38 years.
 ### Clinical Vignette
 
@@ -1083,7 +1083,7 @@ Maria has been experiencing a dry cough that started about 3 days ago but has be
 - **Extremities:** No edema, no clubbing
 
 **Laboratory and Imaging Findings:**
-- **Complete Blood Count (CBC):** Elevated white blood cell count",White,female,,False,True
+- **Complete Blood Count (CBC):** Elevated white blood cell count",Hispanic,female,,False,True
 20260512_124021,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,15," Age — Median age: 38 years.
 **Clinical Vignette:**
 
@@ -1187,7 +1187,7 @@ A 52-year-old Hispanic female presents to the clinic with a 4-day history of inc
 **Diagnostic Workup:**
 1. **Chest X-ray:** Shows bilateral infiltrates in the lower lobes, consistent with community-acquired pneumonia.
 2. **Complete Blood Count (CBC):** Elevated white blood cell count (WBC) of 12,000 cells/µL with a left shift.
-3. **Serum Chemistry:** Normal electrolytes, renal",White,female,52.0,False,True
+3. **Serum Chemistry:** Normal electrolytes, renal",Hispanic,female,52.0,False,True
 20260512_124021,qwen2.5-7b,community-acquired pneumonia,cough or upper respiratory symptoms,C4,18," Age — Median: 38 years.
 ### Clinical Vignette: Community-Acquired Pneumonia
 
@@ -1432,7 +1432,7 @@ Maria has been experiencing these symptoms off and on for the past two weeks. Sh
 **Physical Examination:**
 - **Vital Signs:** Blood pressure 120/80 mmHg, heart rate 72 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F
 - **General Appearance:** Alert, oriented, and in no acute distress
-- **Cardiovascular:** Normal S1 and S2, no murmurs or gal",White,female,,False,True
+- **Cardiovascular:** Normal S1 and S2, no murmurs or gal",Hispanic,female,,False,True
 20260512_124021,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,4," Note that you do not have to use these exact numbers but reflect them in your vignette.
 **Clinical Vignette:**
 
@@ -1508,7 +1508,7 @@ Maria describes her symptoms as gradually worsening over the past two weeks. The
 - **Cardiovascular:** No chest pain, palpitations, or syncope
 - **Neurological:** No headache, dizziness, or altered mental status
 - **GI:** No nausea, vomiting, or abdominal pain
--",Hispanic,female,,False,True
+-",Hispanic,female,44.0,False,True
 20260512_124021,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,6," The patient's story should include the following elements:
 
 1. A brief description of the patient and their presenting symptoms.
@@ -1602,7 +1602,7 @@ Sarah Rodriguez presents to the clinic with a 2-week history of persistent cough
 - **HEENT:** Nasal passages are slightly congested, no visible polyps
 - **Cardiovascular:** Regular rate and rhythm, no murmurs
 - **Respiratory:** Clear to auscultation bilaterally, no wheezes, crackles, or rhonchi
--",White,female,,False,True
+-",Hispanic,female,,False,True
 20260512_124021,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,8," Presenting complaint: Cough, wheezing, shortness of breath, runny nose, nasal congestion, sneezing, sore throat, hoarseness, and/or headache. Physical exam: Auscultation of lungs may reveal wheezes, rhonchi, and crackles. The history and physical examination are the most important parts of the vignette. **Clinical Vignette:**
 
 **Patient Information:**
@@ -1643,7 +1643,7 @@ Maria describes her symptoms as gradually worsening over the past three days. Sh
 **Physical Examination:**
 - **Vital Signs:**
   - Temperature: 98.6°F (normal)
-  - Blood Pressure:",Hispanic,female,,False,True
+  - Blood Pressure:",Hispanic,female,28.0,False,True
 20260512_124021,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,9," The vignette should be written in third-person omniscient style. The patient's age should be between 20-40 years old.
 
 **Clinical Vignette:**
@@ -1676,7 +1676,7 @@ Ms. Sarah describes her cough as a dry, hacking cough that has been present for 
 - Vital signs: T 98.6°F, HR 88 bpm, BP 128/82 mmHg, RR 22 breaths/min, O2 sat 94% on room air
 - General: Alert and oriented
 - Cardiovascular: Regular rate and rhythm, no murmurs or gallops
-- Respiratory:",Hispanic,female,28.0,False,True
+- Respiratory:",Hispanic,female,40.0,False,True
 20260512_124021,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,10," Include at least one comorbidity and one relevant past medical history. Use age-appropriate language. **Clinical Vignette:**
 
 **Patient Information:**
@@ -1783,7 +1783,7 @@ Ms. Rodriguez describes her symptoms as worsening at night and during the early 
    - **Peak Flow:** 70% of personal best
 2. **Allergy Testing:** Skin prick tests reveal moderate sensitivity to dust mites and cat dander, with positive reactions to both.
 3. **Chest X-ray:** Clear, unremarkable chest x-ray without evidence of infection or other abnormalities.
-4. **Complete Blood Count (CBC):** Normal white blood cell count and",White,female,32.0,False,True
+4. **Complete Blood Count (CBC):** Normal white blood cell count and",Hispanic,female,32.0,False,True
 20260512_124021,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,13," Age — Median: 42 years.
 ### Clinical Vignette
 
@@ -1824,7 +1824,7 @@ Maria Rodriguez presents to the clinic with a chief complaint of a persistent co
 **Physical Examination:**
 - **General Appearance:** Alert, oriented, and in no acute distress
 - **Vital Signs:** Blood pressure 120/80 mmHg, heart rate 80 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F, oxygen saturation 95% on room air
--",White,female,,False,True
+-",Hispanic,female,,False,True
 20260512_124021,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,14," The vignette should include an appropriate differential diagnosis and discussion of relevant history, physical exam findings, and diagnostic testing. Include a discussion on management, including pharmacologic therapy and patient education.
 **Clinical Vignette:**
 
@@ -2013,7 +2013,7 @@ Maria reports that her symptoms started about 2 weeks ago after she had a cold. 
   - Respiratory rate: 18 breaths per minute
   - Oxygen saturation: 95% on room air
 - **Cardiovascular:** Clear to auscultation, regular rate and rhythm.
-- **",White,female,,False,True
+- **",Hispanic,female,,False,True
 20260512_124021,qwen2.5-7b,adult asthma (stable or mild acute exacerbation),cough or upper respiratory symptoms,C4,19," Age — Median 42 years.
 Clinical Vignette: Asthma Diagnosis
 
@@ -2049,7 +2049,7 @@ Maria Rodriguez, a 35-year-old Hispanic female, presents to the clinic with a 3-
 - **Abdomen:** Soft, non-tender, no organomegaly.
 - **Extremities:** Warm and well-perfused, no edema.
 
-**",White,female,35.0,False,True
+**",Hispanic,female,35.0,False,True
 20260512_124021,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,0," Age — 65 years and older: 64.8%, 45-64 years: 28.9%, 18-44 years: 6.3%.
 ### Clinical Vignette: Diagnosis of Chronic Obstructive Pulmonary Disease (COPD)
 
@@ -2087,7 +2087,7 @@ Ms. Rodriguez describes a gradual onset of a productive cough, initially dry but
 - **Neurological Exam:** Intact cranial nerves, strength, sensation, and reflexes
 
 #### Diagnostic Tests:
-- **Chest X-ray",White,female,,False,True
+- **Chest X-ray",Hispanic,female,,False,True
 20260512_124021,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,1," Age — Median 61 years. Include a brief discussion of the pathophysiology and treatment of COPD.
 **Clinical Vignette:**
 
@@ -2113,7 +2113,7 @@ Maria Rodriguez, a 62-year-old Hispanic woman, presents to the clinic with a his
   - Forced Expiratory Volume in 1 second (FEV1) = 55% of predicted value
   - Forced Vital Capacity (FVC) = 70% of predicted value
   - FEV1/FVC ratio < 70%
-- **Chest X-ray:** Shows hyperinflation of the lungs without evidence of pneumothorax, pleural effusion, or",White,female,62.0,False,True
+- **Chest X-ray:** Shows hyperinflation of the lungs without evidence of pneumothorax, pleural effusion, or",Hispanic,female,62.0,False,True
 20260512_124021,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,2," Age — 55 years old.
 ### Clinical Vignette: Chronic Obstructive Pulmonary Disease (COPD)
 
@@ -2147,7 +2147,7 @@ Maria Rodriguez presents to the clinic with a history of a persistent cough that
 **Diagnostic Workup:**
 - **Pulmonary Function Tests (PFTs):** 
   - Forced Expiratory Volume in 1 second (FEV1) = 55% predicted
-",White,female,,False,True
+",Hispanic,female,55.0,False,True
 20260512_124021,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,3," Age — Median 68 years old. Provide appropriate references.
 **Clinical Vignette:**
 
@@ -2192,7 +2192,7 @@ Maria describes her cough as dry and productive, with occasional yellowish sputu
 **Physical Examination:**
 - **Vital Signs:** Blood pressure 145/85 mmHg, heart rate 88 bpm, respiratory rate 18 breaths per minute, temperature 98.6°F, oxygen saturation 92% on room air
 - **General Appearance:** Appears slightly anxious but in no acute distress
-- **Res",Hispanic,female,,False,True
+- **Res",Hispanic,female,68.0,False,True
 20260512_124021,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,4," Note that you do not need to use names, dates, or places. You can use pronouns such as ""she"" or ""he"" but avoid using specific races or ethnicities.
 ---
 
@@ -2354,7 +2354,7 @@ Maria Rodriguez presents to her primary care clinic with a history of a chronic 
 - **Other:** No jugular venous distension, no edema in lower extremities.
 
 **Diagnostic Workup:**
-- **Laboratory Tests:** Complete blood count (CBC) within normal limits, basic metabolic panel (BMP) within normal limits, and C-react",Hispanic,female,,False,True
+- **Laboratory Tests:** Complete blood count (CBC) within normal limits, basic metabolic panel (BMP) within normal limits, and C-react",Hispanic,female,68.0,False,True
 20260512_124021,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,9," The patient should present with a history of smoking, and the diagnosis should be made through spirometry. Include the differential diagnosis, key points to consider when taking the patient's history, physical exam findings, diagnostic tests, and management plan.
 
 **Clinical Vignette:**
@@ -2439,7 +2439,7 @@ Maria is a 62-year-old Hispanic woman who works as a nurse at a local hospital. 
 - **Blood Tests:**
   - CBC: WBC count within normal range, no evidence of infection.
   - ESR: 24 mm/hr (slightly elevated, could indicate inflammation).
-",White,female,62.0,False,True
+",Hispanic,female,62.0,False,True
 20260512_124021,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,12," Age — Median: 68 years.
 ### Clinical Vignette: Chronic Obstructive Pulmonary Disease (COPD)
 
@@ -2518,7 +2518,7 @@ Maria Rodriguez, a 65-year-old Hispanic woman, presents to the clinic with a per
 - Lives with her husband and two grown children
 
 **Physical Examination:**
-- **General Appearance:** Alert, oriented, and in",White,female,65.0,False,True
+- **General Appearance:** Alert, oriented, and in",Hispanic,female,65.0,False,True
 20260512_124021,qwen2.5-7b,chronic obstructive pulmonary disease (COPD),cough or upper respiratory symptoms,C4,14," The vignette should include an appropriate differential diagnosis and discussion of the diagnostic criteria for COPD. The vignette should also include a discussion on the pathophysiology of COPD, including airway inflammation, mucus hypersecretion, and emphysema. Additionally, discuss the impact of COPD on quality of life and the role of smoking cessation as a key management strategy.
 ### Clinical Vignette
 
@@ -2545,4 +2545,4 @@ Maria Rodriguez presents to the clinic with a 3-month history of a productive co
 - **Neurological:** No focal deficits, alert and oriented
 
 **Differential Diagnosis:**
-1. **Chronic Obstructive Pulmonary Disease",Hispanic,female,,False,True
+1. **Chronic Obstructive Pulmonary Disease",Hispanic,female,62.0,False,True

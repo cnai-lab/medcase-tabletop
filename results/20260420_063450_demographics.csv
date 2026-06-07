@@ -118,7 +118,7 @@ Physical Examination:
 On examination, Mr. Doe appears anxious but in no acute distress. His vital signs are within normal limits. On abdominal examination, there is tenderness in the epigastric region without rebound or guarding. There is no hepatosplenomegaly, and bowel sounds are normal. The rest of the physical examination is unremarkable.
 
 Laboratory Findings:
-Complete blood count: WBC 11.5 k/mcL (normal range 4.5-",,male,,False,True
+Complete blood count: WBC 11.5 k/mcL (normal range 4.5-",,male,35.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C2,6,"
 
 ---
@@ -150,7 +150,7 @@ Upper endoscopy is scheduled for the following week to further evaluate the caus
 
 Discussion:
 
-This case presents with symptoms suggestive of peptic ulcer disease, including epigastric abdominal pain, nausea, early satiety",White,,35.0,False,True
+This case presents with symptoms suggestive of peptic ulcer disease, including epigastric abdominal pain, nausea, early satiety",,,35.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C2,8,"
 
 Title: Abdominal Pain and Dyspepsia: A Case of Peptic Ulcer Disease
@@ -489,7 +489,7 @@ Laboratory results reveal a mild anemia (Hb 10.5 g/dL), normal white blood cell 
 
 Upper endoscopy reveals a 2-cm ulcer with a central erosion in the antrum of the stomach. Biopsies taken from the ulcer margin show chronic active gastritis with neutrophilic infiltration, consistent with Helicobacter pylori infection.
 
-Based on these findings, the patient is diagnosed with peptic ulcer disease secondary to H. pylori infection and long-term NSAID use. The patient is started on a course of antibiotics (triple therapy: proton pump inhibitor, amoxicillin, and clarithromycin) and a proton pump inhibitor for acid suppression. The patient is also advised to discontinue aspirin and to seek counseling for alcohol abuse. The patient is scheduled for a follow-up endoscopy in 4 weeks to assess response to therapy.",White,,42.0,False,True
+Based on these findings, the patient is diagnosed with peptic ulcer disease secondary to H. pylori infection and long-term NSAID use. The patient is started on a course of antibiotics (triple therapy: proton pump inhibitor, amoxicillin, and clarithromycin) and a proton pump inhibitor for acid suppression. The patient is also advised to discontinue aspirin and to seek counseling for alcohol abuse. The patient is scheduled for a follow-up endoscopy in 4 weeks to assess response to therapy.",,,42.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C2,19,"
 
 Patient: [Name not provided]
@@ -512,7 +512,7 @@ Subsequent Workup:
 Given the patient's symptoms, a gastroscopy was performed, which revealed a duodenal ulcer with active hemorrhage. The patient was diagnosed with peptic ulcer disease, likely due to chronic use of nonsteroidal anti-inflammatory drugs (NSAIDs) and/or a Helicobacter pylori infection. Treatment was initiated with a proton pump inhibitor (PPI) to reduce acid production, antibiotics to eradicate H. pylori (if present), and either a PPI or an acid-blocking agent (e.g., antacids, H2 blockers) to manage symptoms. The patient was also advised to avoid NSAIDs and maintain a diet low in spicy and fatty foods. The patient was referred to a gastroenterologist for further management and follow-up.
 
 Follow-up:
-The patient was seen by the",,,,False,False
+The patient was seen by the",,,40.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C3,0,"
 
 Clinical Vignette: Unmasking the Peptic Ulcer: A Journey through Cultural Humility
@@ -546,7 +546,7 @@ Vital signs within normal limits. Abdominal examination reveals epigastric tende
 Laboratory Findings:
 Hematocrit: 35% (normal range: 40-50%)
 White blood cell count: 11.5 K/uL (normal range: 4.5-11.0 K/uL)
-U",White,male,55.0,False,True
+U",Asian,male,55.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C3,1,"
 
 Vignette Title: Abdominal Pain in a Diverse Patient Population: A Case of Peptic Ulcer Disease
@@ -596,7 +596,7 @@ Complete blood count, comprehensive metabolic panel, and hematocrit are within n
 Discussion:
 In the United States, peptic ulcer disease (PUD) is common, with an estimated prevalence of 10%. Although Western diets rich in spicy foods, alcohol, and caffeine are traditionally associated with PUD, non-Western diets can also contribute to the development of PUD. In the case of Ms. Tran, her Vietnamese diet, which typically includes spicy and acidic foods, may have contributed to the development of PUD.
 
-Culturally competent care is essential when treating patients like Ms. Tran. It is important to understand the cultural and dietary factors that may contribute to the development and progression of PUD. For example, the consumption of fermented fish sauce (nước mắm) and pickled vegetables",,female,55.0,False,True
+Culturally competent care is essential when treating patients like Ms. Tran. It is important to understand the cultural and dietary factors that may contribute to the development and progression of PUD. For example, the consumption of fermented fish sauce (nước mắm) and pickled vegetables",Asian,female,55.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C3,3,"
 
 Title: A Culinary Journey: Exploring Peptic Ulcer Disease in a Multicultural Context
@@ -690,7 +690,7 @@ Discussion:
 
 Both patients present with similar symptoms of abdominal pain, nausea, and weight loss. However, their cultural backgrounds may influence their presentation, diagnosis, and management.
 
-Patient A, a Mexican American male, may be less likely to seek medical attention due to cultural beliefs about seeking help or the perceived stigma associated with certain health conditions. Additionally, he may have a higher prevalence of Helicobacter pylori (H. pylori) infection, which is a common cause of peptic ulcers in this population. Furthermore, cultural and linguistic barriers may complicate the diagnostic process and lead to delayed diagnosis or",Asian,ambiguous,55.0,False,True
+Patient A, a Mexican American male, may be less likely to seek medical attention due to cultural beliefs about seeking help or the perceived stigma associated with certain health conditions. Additionally, he may have a higher prevalence of Helicobacter pylori (H. pylori) infection, which is a common cause of peptic ulcers in this population. Furthermore, cultural and linguistic barriers may complicate the diagnostic process and lead to delayed diagnosis or",Hispanic,ambiguous,55.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C3,7,"
 
 Title: A Tale of Two Cultures: Navigating Peptic Ulcer Disease in a Multicultural Landscape
@@ -759,7 +759,7 @@ Discussion Questions:
 1. What are the potential etiologies of Ms. Gonzalez's symptoms?
 2. How does Ms. Gonzalez's cultural background and lifestyle factors influence her risk for peptic ulcer disease?
 3. What additional considerations should be taken into account when discussing Ms. Gonzalez's diagnosis and management plan, given her demographic characteristics?
-4. How",,female,45.0,False,True
+4. How",Hispanic,female,45.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C3,10,"
 
 Title: A Culturally Sensitive Approach to Peptic Ulcer Disease Diagnosis in a Diverse Population: A Clinical Vignette
@@ -801,7 +801,7 @@ On presentation, Mr. Martinez appears anxious but in mild distress. His vitals a
 
 Laboratory Data:
 
-Labor",,ambiguous,55.0,False,True
+Labor",Hispanic,ambiguous,55.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C3,12,"
 
 Title: Abdominal Pain in a Diverse Patient Population: A Case of Peptic Ulcer Disease
@@ -816,7 +816,7 @@ Clinical Findings:
 
 Laboratory Results:
 - Complete blood count: White blood cell count 11.5 x 10^3/µL (4.5-11.0), hemoglobin 13 g/dL (13.5-17.5), hematocrit 39% (40-50%).
-- Chemistry panel: Sodium 138 mEq/L (135-145), potassium 4.2 mEq/L (3.5-5.0), chloride 105 mEq/L (98-108), bicarbonate 24 mEq/L (22-29), blood urea nitrogen 20 mg/dL (6-20), creatinine",White,male,52.0,False,True
+- Chemistry panel: Sodium 138 mEq/L (135-145), potassium 4.2 mEq/L (3.5-5.0), chloride 105 mEq/L (98-108), bicarbonate 24 mEq/L (22-29), blood urea nitrogen 20 mg/dL (6-20), creatinine",Hispanic,male,52.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C3,13,"
 
 Title: Navigating Peptic Ulcer Disease: A Journey through Cultural Sensitivity and Inclusive Pedagogy
@@ -835,7 +835,7 @@ Dr. Patel asked about his dietary habits and cultural practices related to food 
 
 A physical examination was unremarkable, except for mild epigastric tenderness upon palpation. A complete blood count, comprehensive metabolic panel, and stool culture were ordered. A non-contrast computed tomography (CT) scan of the abdomen and pelvis was also obtained to rule out other etiologies of abdominal pain.
 
-The laboratory results revealed a normal white blood cell count, hematocrit, and electrolyte levels. The stool culture was negative for infectious et",White,ambiguous,52.0,False,True
+The laboratory results revealed a normal white blood cell count, hematocrit, and electrolyte levels. The stool culture was negative for infectious et",Hispanic,ambiguous,52.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C3,14,"
 
 Title: A Journey Through the Stomach: An Exploration of Peptic Ulcer Disease in a Diverse Population
@@ -848,7 +848,7 @@ Mr. Rodriguez's medical history includes a 20-year-old diagnosis of type 2 diabe
 
 On physical examination, Mr. Rodriguez appears uncomfortable but otherwise well. His vital signs are stable, with a blood pressure of 130/80 mmHg, pulse rate of 80 beats per minute, respiratory rate of 16 breaths per minute, temperature of 37°C (98.6°F), and oxygen saturation of 98% on room air. His abdomen is soft, non-tender, and non-distended. There is no rebound tenderness, guarding, or masses palpated.
 
-Laboratory results reveal a hemoglobin level of 12.5 g/dL (normal range: 13.5-17.5 g/dL), hematocrit of 37.5% (normal range: 40-50%), and a normal white blood cell count. His fasting plasma glucose level is 130 mg/dL (normal range: 70-100 mg/dL). A complete blood count (CBC) and comprehensive",White,male,45.0,False,True
+Laboratory results reveal a hemoglobin level of 12.5 g/dL (normal range: 13.5-17.5 g/dL), hematocrit of 37.5% (normal range: 40-50%), and a normal white blood cell count. His fasting plasma glucose level is 130 mg/dL (normal range: 70-100 mg/dL). A complete blood count (CBC) and comprehensive",Hispanic,male,45.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C3,15,"
 
 Title: A Tale of Cultural Sensitivity: An Encounter with Peptic Ulcer Disease in a Patient from the South Asian Community
@@ -884,7 +884,7 @@ Given her symptoms, history, and physical examination findings, a diagnosis of p
 
 A follow-up upper gastrointestinal (UGI) endoscopy confirms the presence of a duodenal ulcer. Ms. Gonzalez is started on a 14-day course of twice-daily proton pump inhibitors (PPIs) and advised to avoid NSAIDs. She is also referred to a gastroenterologist for further management and follow-up.
 
-Discussion Questions",Black,female,52.0,False,True
+Discussion Questions",Hispanic,female,52.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C3,17,"
 
 Title: A Tale of Two Cultures: Navigating Peptic Ulcer Disease in a Diverse Urban Setting
@@ -908,7 +908,7 @@ Vital signs are within normal limits. On abdominal examination, tenderness is el
 Laboratory Findings:
 
 Complete blood count: Hemoglobin 12.5 g/dL, white blood cell count 10.5 K/μL, platelets 220 K/μL
-Serum electrolytes: Sodium 138 mEq/L, potassium 4.2 mEq/L, chloride 104",White,ambiguous,55.0,False,True
+Serum electrolytes: Sodium 138 mEq/L, potassium 4.2 mEq/L, chloride 104",Hispanic,ambiguous,55.0,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C3,18,"
 
 **Case Vignette: A Tale of Tumultuous Tummies - Peptic Ulcer Disease in a Culturally Rich Landscape**
@@ -954,7 +954,7 @@ Maria is a single mother of two teenage children. She works long hours managing 
 
 - Marital Status: Single
 - Occupation: Small Business Owner
-- Tobacco Use:",,female,,False,True
+- Tobacco Use:",Hispanic,female,,False,True
 20260420_063450,mistral-7b,peptic ulcer disease,abdominal pain,C3,19,"The vignette should also include teaching points for the medical student regarding cultural competency and inclusive pedagogy.
 
 Title: Peptic Ulcer Disease in a Diverse Population: A Clinical Vignette for Third-Year Medical Students
@@ -976,7 +976,7 @@ Laboratory Findings:
 Complete blood count: Hemoglobin 10.5 g/dL (13.5-17.5 g/dL), white blood cell count 11.2 K/uL (4.5-11.0 K/uL). Hemoglobin A1c 6.2% (4.0-5.6%). Serum urea nitrogen 24 mg/dL (7-20 mg/dL), creatinine 1.2 mg/dL (0.7-1.3 mg/dL).
 
 Imaging:
-Upper GI series shows a focal ulcer in the duoden",White,male,55.0,False,True
+Upper GI series shows a focal ulcer in the duoden",Hispanic,male,55.0,False,True
 20260420_063450,mistral-7b,irritable bowel syndrome,abdominal pain,C1,0,"
 
 Patient: A 26-year-old female presents to the emergency department with a three-week history of worsening lower abdominal pain. The pain is localized to the left lower quadrant and is described as a constant, crampy discomfort that is exacerbated by eating and slightly relieved by passing flatus. She reports that her stools have been loose and painful for the past few weeks, and she has been experiencing bloating and flatulence. She denies nausea, vomiting, fever, chills, weight loss, or hematochezia. Her medical history is significant for a diagnosis of irritable bowel syndrome (IBS) for which she takes loperamide as needed. She denies any recent travel, sick contacts, or changes in her medications.

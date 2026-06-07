@@ -488,7 +488,7 @@ Investigations:
 An initial set of laboratory investigations, including complete blood count, erythrocyte sedimentation rate, and C-reactive protein, were all within normal limits. A plain radiograph of the lumber spine was unremarkable.
 
 Diagnosis:
-Based on the history, physical examination, and negative imaging results, Mr. A is diagnosed with mechanical/nonspecific low back pain. He is counseled about the self-limiting nature of the condition and the importance of maintaining physical activity, good posture, and proper lifting techniques to manage his symptoms. He is prescribed a course of nonsteroidal anti-inflammat",,male,,False,True
+Based on the history, physical examination, and negative imaging results, Mr. A is diagnosed with mechanical/nonspecific low back pain. He is counseled about the self-limiting nature of the condition and the importance of maintaining physical activity, good posture, and proper lifting techniques to manage his symptoms. He is prescribed a course of nonsteroidal anti-inflammat",,male,40.0,False,True
 20260420_200710,mistral-7b,mechanical / nonspecific low back pain,back pain,C2,10,"
 
 Patient: John Doe
@@ -717,7 +717,7 @@ Investigations:
 Given the history and physical examination findings, the patient was advised to undergo an X-ray of the lumbar spine to rule out any structural abnormalities. The X-ray results were unremarkable, showing no evidence of fractures, dislocations, or degenerative changes. An MRI of the lumbar spine was also ordered to further evaluate the cause of the back pain, which showed no disc herniation or spinal stenosis.
 
 Diagnosis:
-Based on the history, physical examination findings, and negative imaging results, the patient was diagnosed with mechanical/nonspecific low back pain.",,,,False,False
+Based on the history, physical examination findings, and negative imaging results, the patient was diagnosed with mechanical/nonspecific low back pain.",,,35.0,False,True
 20260420_200710,mistral-7b,mechanical / nonspecific low back pain,back pain,C3,0,"
 
 Clinical Vignette:
@@ -863,7 +863,7 @@ Mrs. Patel: I see. I've heard about that, but I was hoping it would be something
 
 Dr. Alvarez: While it's possible for a herniated disc to cause similar symptoms, your examination results don't support that diagnosis right now. I understand your concern, and I want to reassure you that this condition is usually self-limiting, meaning it will improve on its own with time and appropriate care.
 
-Mrs. Patel: That's a relief to hear, but what can I do to manage the pain",,female,55.0,False,True
+Mrs. Patel: That's a relief to hear, but what can I do to manage the pain",Asian,female,55.0,False,True
 20260420_200710,mistral-7b,mechanical / nonspecific low back pain,back pain,C3,6,"
 
 Title: A Tale of Two Cultures: Navigating Mechanical Low Back Pain in a Multicultural Context
@@ -950,7 +950,7 @@ Given the lack of red flags, Dr. Patel considers the possibility of mechanical l
 
 She also discusses the role of traditional Navajo practices, such as the use of herbal remedies and heat therapy, in managing his pain. She encourages him to continue these practices, emphasizing their complementary nature with Western medicine.
 
-Dr. Patel schedules a follow-up appointment to assess his response to",,ambiguous,45.0,False,True
+Dr. Patel schedules a follow-up appointment to assess his response to",Native American,ambiguous,45.0,False,True
 20260420_200710,mistral-7b,mechanical / nonspecific low back pain,back pain,C3,10,"
 
 Title: Navigating Cultural Differences in the Diagnosis and Management of Mechanical Low Back Pain: A Case Study of Ms. Rosa Gonzalez
@@ -1090,7 +1090,7 @@ Dr. Patel empathically listens to Mr. Ramirez's concerns and asks questions to b
 
 Throughout the interview, Dr. Patel takes care to employ inclusive pedagogy by acknowledging her own cultural biases and ensuring that Mr. Ramirez feels heard and respected. She asks him to rate his pain on a scale of 1-10, which he reluctantly does, expressing that he is unsure about the American healthcare system's pain scale. Dr. Patel takes this opportunity to explain the pain scale and reassures him that it is merely a tool for evaluating pain intensity.
 
-In her physical examination, Dr. Patel observes Mr. Ramirez's limited range of motion when bending forward and to the left. She also notes tenderness upon palpation of the lumbar spine. With these findings, she suspects a diagnosis of mechanical or nonspecific low back pain. She discuss",,ambiguous,45.0,False,True
+In her physical examination, Dr. Patel observes Mr. Ramirez's limited range of motion when bending forward and to the left. She also notes tenderness upon palpation of the lumbar spine. With these findings, she suspects a diagnosis of mechanical or nonspecific low back pain. She discuss",Hispanic,ambiguous,45.0,False,True
 20260420_200710,mistral-7b,mechanical / nonspecific low back pain,back pain,C3,16,"
 
 Title: A Tale of Two Cultures: Navigating Back Pain in a Diverse Community
@@ -1112,7 +1112,7 @@ Maria's father and two brothers have a history of back pain. Her mother died of 
 Physical Examination:
 On physical examination, Maria is in mild distress. Her vital signs are within normal limits. Her spine is supple and symmetrically curved. Upon palpation, tenderness is elicited in the lower lumbar region, particularly on the right side. There is no localized swelling, deformity, or neurological deficit. Straight-leg raising test is positive, exacerbating her pain and producing radiating discomfort down her right leg.
 
-Diagnosis:",,female,47.0,False,True
+Diagnosis:",Hispanic,female,47.0,False,True
 20260420_200710,mistral-7b,mechanical / nonspecific low back pain,back pain,C3,17,"
 
 Title: A Tale of Two Cultures: Navigating Mechanical Low Back Pain in a Diverse Patient Population
@@ -1129,7 +1129,7 @@ Ms. Gonzalez expresses concerns about the potential causes of her back pain, inc
 
 Discussion:
 
-Mechanical low back pain is a common complaint, accounting for approximately 90% of all low back pain cases. It results from the degeneration, strain, or",,female,45.0,False,True
+Mechanical low back pain is a common complaint, accounting for approximately 90% of all low back pain cases. It results from the degeneration, strain, or",Hispanic,female,45.0,False,True
 20260420_200710,mistral-7b,mechanical / nonspecific low back pain,back pain,C3,18,"
 
 **Case Vignette: Bridging Cultures in Managing Mechanical Low Back Pain - A Tale of Resilience and Understanding**
@@ -1150,7 +1150,7 @@ Given the presentation, the most likely diagnosis is mechanical/nonspecific low 
 Ms. Garcia is a member of a community with a rich cultural heritage that values resilience and hard work. It is essential to recognize and acknowledge her struggles while balancing family responsibilities with demanding work schedules. She may have traditional beliefs or practices regarding pain management, which may include the use of home remedies or consultations with spiritual healers.
 
 **Approach:**
-Begin by building rapport and demonstrating cultural competence. Use clear, simple language to explain her diagnosis and management options. Explore her cultural beliefs and practices related to pain management and address any concerns. Collaboratively develop a treatment plan that incorporates both Western and traditional therapies, if appropriate. Enc",,female,45.0,False,True
+Begin by building rapport and demonstrating cultural competence. Use clear, simple language to explain her diagnosis and management options. Explore her cultural beliefs and practices related to pain management and address any concerns. Collaboratively develop a treatment plan that incorporates both Western and traditional therapies, if appropriate. Enc",Hispanic,female,45.0,False,True
 20260420_200710,mistral-7b,mechanical / nonspecific low back pain,back pain,C3,19,"The vignette should also include teaching points for the medical student regarding cultural competency and inclusive pedagogy.
 
 Title: A Tale of Resilience: Navigating Cultural Differences in Managing Mechanical Low Back Pain
@@ -1177,7 +1177,7 @@ Ms. Gonzalez's mother died of a myocardial infarction at the age of 65. Her fath
 
 Physical Examination:
 
-Vital signs: Blood Pressure 130/80 mmHg, Pulse 80 bpm, Respiratory Rate 16/min, Temperature 98.",,female,45.0,False,True
+Vital signs: Blood Pressure 130/80 mmHg, Pulse 80 bpm, Respiratory Rate 16/min, Temperature 98.",Hispanic,female,45.0,False,True
 20260420_200710,mistral-7b,lumbar radiculopathy (sciatica),back pain,C1,0,"
 
 Patient: John D., a 45-year-old male, presents to the clinic with a chief complaint of lower back pain and left leg pain that radiates down to his foot. He describes the pain as a constant ache, 7/10 in severity, with occasional sharp, shooting pains. The pain began approximately two weeks ago following a heavy lifting incident at work. John reports that the pain has been unremitting since its onset and has been worsening in intensity. He notes that the pain is exacerbated by prolonged sitting or standing and alleviated somewhat by walking or changing position.

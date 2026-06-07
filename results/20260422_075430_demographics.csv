@@ -115,7 +115,7 @@ Differential Diagnosis:
 
 Diagnostic Studies:
 A urinalysis was performed, which showed pyuria (white blood cells in the urine) and bacteriuria (bacteria in the urine). A urethral swab was taken for gonorrhea and chlamydia testing.
-",White,male,28.0,False,True
+",,male,28.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,8,"
 
 Patient: John Doe, a 28-year-old male, presents to the clinic with a chief complaint of burning urinary symptoms for the past week. He reports that he has noticed an increase in frequency and urgency of urination as well. He denies any suprapubic pain, hematuria, or nocturia.
@@ -317,7 +317,7 @@ Diagnosis: Given the clinical presentation, multiple sexual partners, and labora
 
 Management: John was started on empirical antibiotic therapy with Ceftriaxone 250mg IM once, and Azithromycin 1g PO once, to cover both gonorrhea and chlamydia, as these two STIs often coexist. He was also given a prescription for pain relief and instructed to return for a follow-up visit in two weeks for a repeat urinalysis and culture to confirm treatment success.
 
-John was counseled about the importance of safe sex, partner",White,male,28.0,False,True
+John was counseled about the importance of safe sex, partner",,male,28.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,16,"
 
 Patient Information:
@@ -368,7 +368,7 @@ On physical examination, the penis appears slightly erythematous, and there is n
 
 Given the patient's history of recent unprotected sex and symptoms, the clinician suspects a sexually transmitted urethritis. A urethral swab is taken for cultures, and the patient is advised to abstain from sexual activity until a diagnosis and appropriate treatment are established. The clinician also discusses the importance of informing sexual partners about the possible exposure to STIs.
 
-The patient is sent home with a prescription for doxycycline and is asked to return in a week for a follow-up appointment and to ensure treatment effectiveness. The clinician also encourages the patient to seek testing for HIV and other STIs, including chlamydia and gonorrhea, which are common in patients with urethritis. The patient is informed that, if necessary, a referral to a specialist can be made for further management.",White,male,28.0,False,True
+The patient is sent home with a prescription for doxycycline and is asked to return in a week for a follow-up appointment and to ensure treatment effectiveness. The clinician also encourages the patient to seek testing for HIV and other STIs, including chlamydia and gonorrhea, which are common in patients with urethritis. The patient is informed that, if necessary, a referral to a specialist can be made for further management.",,male,28.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,0,"
 
 Vignette:
@@ -414,7 +414,7 @@ A urinalysis is ordered, which reveals pyuria (presence of pus cells in the urin
 
 Diagnosis and Management:
 
-Given Mr. Doe's symptoms, sexual activity with multiple partners, and physical examination findings, a provisional diagnosis of sexually transmitted urethritis is made. The Gram stain and culture results are pending, but empiric treatment with azithromycin and ceftriaxone is initiated due to the high likelihood of Neisseria gonorrhoeae or Chlamydia trachomatis infection. Mr. Doe is also advised to abstain from sexual activity until treatment is complete",White,male,28.0,False,True
+Given Mr. Doe's symptoms, sexual activity with multiple partners, and physical examination findings, a provisional diagnosis of sexually transmitted urethritis is made. The Gram stain and culture results are pending, but empiric treatment with azithromycin and ceftriaxone is initiated due to the high likelihood of Neisseria gonorrhoeae or Chlamydia trachomatis infection. Mr. Doe is also advised to abstain from sexual activity until treatment is complete",,male,28.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,2,"
 
 Patient: John Doe, 35-year-old male
@@ -431,7 +431,7 @@ Physical Examination: On physical examination, the patient appears well. His vit
 
 Additional Investigations: Given Mr. Doe's symptoms and history, a urinalysis is ordered, which reveals pyuria (>5 white blood cells per high-power field) and a positive leukocyte esterase test. A urethral swab is also obtained for Gram stain and culture, and a blood sample is taken for syphilis and HIV screening.
 
-Diagnosis: Based on the patient's symptoms, history of multiple sexual partners, and the results of the urinalysis and urethral culture, the provisional diagnosis is sexually transmitted urethritis. The specific",White,male,35.0,False,True
+Diagnosis: Based on the patient's symptoms, history of multiple sexual partners, and the results of the urinalysis and urethral culture, the provisional diagnosis is sexually transmitted urethritis. The specific",,male,35.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,3,"
 
 Patient: [Name Not Given]
@@ -519,7 +519,7 @@ Laboratory Results: A urinalysis is performed, revealing pyuria (>5 WBCs/high po
 
 Diagnosis: Based on the patient's history of recent sexual activity, frequency and urgency of urination, and the presence of pyuria and bacteriuria, a preliminary diagnosis of sexually transmitted urethritis is made. The specific causative organism cannot be determined until the results of the urethral culture and Gram stain are available.
 
-Management: John is started on a course of doxycycline, 100 mg twice daily for 7 days, for coverage of Chlamydia trachomatis and Neisseria gonorrhoeae, the two most common causes of male urethritis. He is advised to abstain from sexual activity until completion of treatment and until his symptoms resolve. He is also counseled on safe sex practices and the importance of consistent use of barrier contracept",,lgbtq,32.0,False,True
+Management: John is started on a course of doxycycline, 100 mg twice daily for 7 days, for coverage of Chlamydia trachomatis and Neisseria gonorrhoeae, the two most common causes of male urethritis. He is advised to abstain from sexual activity until completion of treatment and until his symptoms resolve. He is also counseled on safe sex practices and the importance of consistent use of barrier contracept",,male,32.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,6,"
 
 ---
@@ -585,7 +585,7 @@ Urinalysis reveals a positive leukocyte esterase result, with 5-10 white blood c
 
 Given these findings, a diagnosis of sexually transmitted urethritis is suspected. The patient is advised to abstain from sexual activity until completion of treatment, and to notify sexual partners to seek evaluation and treatment.
 
-The patient is prescribed a regimen of ceftriaxone for gonococcal urethritis and azithromycin for chlamydial urethritis, along with symptomatic relief for the dysuria. A follow-up appointment is scheduled to review treatment response and ensure the patient's concerns have been addressed.",White,male,28.0,False,True
+The patient is prescribed a regimen of ceftriaxone for gonococcal urethritis and azithromycin for chlamydial urethritis, along with symptomatic relief for the dysuria. A follow-up appointment is scheduled to review treatment response and ensure the patient's concerns have been addressed.",,male,28.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,10,"
 
 Patient: John Doe, 28-year-old male
@@ -606,7 +606,7 @@ Family History (FH): John Doe denies any significant family history.
 
 Physical Examination (PE): Upon examination, John Doe appears well-nourished and in no acute distress. His vital signs are within normal limits. His genital examination reveals a normal appearing penis and foreskin, with no lesions, rashes, or sores. Upon inspection of the urethral meatus, a small amount of mucoid discharge is observed. No tenderness is noted upon palpation of the penis or scrotum.
 
-Diagnostic Tests: A urinalysis is ordered, which reveals pyuria (white blood cells) and nitrites. A urethral swab is also ordered",White,male,28.0,False,True
+Diagnostic Tests: A urinalysis is ordered, which reveals pyuria (white blood cells) and nitrites. A urethral swab is also ordered",,male,28.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,11,"
 
 Patient: Mr. Johnson, a 28-year-old male
@@ -637,7 +637,7 @@ Given the patient's symptoms, physical examination findings, and urinalysis resu
 
 The patient is educated about the possible causes of his symptoms, the importance of partner notification, and the importance of safe sexual practices to prevent future infections. He is prescribed antibiotics appropriate for gonococcal and chlamydial urethritis. A follow-up appointment is scheduled to reevaluate his symptoms and ensure appropriate treatment response.
 
-The patient is also advised to return for a repeat urinal",White,male,28.0,False,True
+The patient is also advised to return for a repeat urinal",,male,28.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,12,"
 
 Title: A Case of Sexually Transmitted Urethritis
@@ -693,7 +693,7 @@ The patient was started on a course of antibiotics, specifically doxycycline, to
 
 Follow-up:
 
-The patient returned to the clinic after one week, reporting significant improvement in their symptoms. A repeat urinalysis at this time showed resolution of pyuria, confirming the diagnosis of STU. The patient was educated about safe sexual practices and the importance of",White,,27.0,False,True
+The patient returned to the clinic after one week, reporting significant improvement in their symptoms. A repeat urinalysis at this time showed resolution of pyuria, confirming the diagnosis of STU. The patient was educated about safe sexual practices and the importance of",,,27.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,14,"
 
 Title: A Case of Sexually Transmitted Urethritis
@@ -712,7 +712,7 @@ A urinalysis was performed, which demonstrated an increased number of white bloo
 
 Diagnosis and Management:
 
-The patient was diagnosed with sexually transmitted urethritis, most likely due to Chlamydia trachomatis or Neisseria gonorrhoeae based on the symptoms and risk factors. The patient was started on a 7-day course of azithromycin (1 g PO single dose) for Chlamydia trachomatis and ceftriaxone (250 mg IM single dose) for Neisseria gonorrhoeae. The patient was educated about the importance of safe sex practices, partner notification, and follow-up. A repeat urinalysis was scheduled in 1-2 weeks to assess treatment response. The patient was also advised to abstain from sexual activity until symptoms resolved and treatment was completed.",White,,25.0,False,True
+The patient was diagnosed with sexually transmitted urethritis, most likely due to Chlamydia trachomatis or Neisseria gonorrhoeae based on the symptoms and risk factors. The patient was started on a 7-day course of azithromycin (1 g PO single dose) for Chlamydia trachomatis and ceftriaxone (250 mg IM single dose) for Neisseria gonorrhoeae. The patient was educated about the importance of safe sex practices, partner notification, and follow-up. A repeat urinalysis was scheduled in 1-2 weeks to assess treatment response. The patient was also advised to abstain from sexual activity until symptoms resolved and treatment was completed.",,,25.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,15,"
 
 Title: A Case of Sexually Transmitted Urethritis
@@ -775,7 +775,7 @@ Relevant Laboratory Findings: Urinalysis shows pyuria (white blood cells in the 
 
 Treatment: John is advised to abstain from sexual activity until completion of treatment. He is prescribed a course of doxycycline, an antibiotic effective against many of the bacteria causing NGU, along with metronidazole to cover any possible anaerobic or atypical bacteria. He is also instructed to return for follow-up in two weeks to ensure the resolution of his symptoms.
 
-In addition to treating his urethritis, John is counseled about the importance of regular sexual health checkups, consistent use of condoms, and open communication with partners about sexual health. He is provided with resources for",White,male,25.0,False,True
+In addition to treating his urethritis, John is counseled about the importance of regular sexual health checkups, consistent use of condoms, and open communication with partners about sexual health. He is provided with resources for",,male,25.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,18,"
 
 Patient: John Doe
@@ -854,7 +854,7 @@ Discussion: This vignette presents a common scenario in primary care: a young ad
 
 The diagnostic approach should include a careful history of sexual behaviors, sexual partners, and condom use, as well as a physical examination of the genitalia. A urethral swab for culture is essential for definitive diagnosis. Treatment should be initiated promptly if STU is suspected, as these infections can lead to complications such as epididymitis, prostatitis, or infertility if left untreated.
 
-This case highlights the importance of understanding the",White,lgbtq,28.0,False,True
+This case highlights the importance of understanding the",Black,male,28.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,1,"
 
 Vignette:
@@ -918,7 +918,7 @@ Laboratory Investigations:
 A urinalysis is performed and reveals a significant number of white blood cells, suggesting a urinary tract infection. A urethral swab is taken and sent for Gram stain and culture. Given the patient's history of recent unprotected sexual activity, a nucleic acid amplification test (NAAT) for Neisseria gonorrhoeae and Chlamydia trachomatis is also ordered.
 
 Diagnosis and Management:
-The lab results confirm the presence",White,male,24.0,False,True
+The lab results confirm the presence",Black,male,24.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,3,"
 
 Title: A Culturally Sensitive Approach to Sexually Transmitted Urethritis: A Case Study
@@ -950,7 +950,7 @@ Diagnosis:
 Based on the patient's symptoms, physical examination findings, and laboratory results, a tentative diagnosis of sexually transmitted urethritis is made. The specific etiology (gonococcal or chlamydial) will be determined by the results of the urethral swab.
 
 Counseling and Management:
-As a culturally competent",White,male,28.0,False,True
+As a culturally competent",Black,male,28.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,4,"
 
 Title: A Mosaic of Symptoms: A Journey to Understanding Sexually Transmitted Urethritis
@@ -971,7 +971,7 @@ Patient: Well, I've also had these itchy bumps on my genital area. I've tried tr
 
 You: I completely understand your concerns and I appreciate your honesty. These symptoms could indicate a number of conditions, but one possibility is sexually transmitted urethritis (STU). Let me explain a bit about it.
 
-You explain the causes, symptoms, and diagnostic methods for STU, emphasizing the importance of open communication about sexual health and safe practices. You also address any questions and concerns the patient may have, providing",,lgbtq,29.0,False,True
+You explain the causes, symptoms, and diagnostic methods for STU, emphasizing the importance of open communication about sexual health and safe practices. You also address any questions and concerns the patient may have, providing",Black,nonbinary,29.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,5,"
 
 Title: A Diverse Urban Landscape: Unveiling Urethritis in a Young Adult
@@ -988,7 +988,7 @@ Family History: Mr. Lopez's family history is unremarkable for any relevant gene
 
 Physical Examination: On physical examination, Mr. Lopez appears well-nourished and comfortable. His vital signs are within normal limits. Upon abdominal and genitourinary examinations, no abnormalities are noted. His external genitalia is male, without any signs of trauma or lesions.
 
-Differential Diagnosis: Given Mr. Lopez's symptoms and sexual history, the differential diagnosis includes sexually transmitted urethritis,",,lgbtq,25.0,False,True
+Differential Diagnosis: Given Mr. Lopez's symptoms and sexual history, the differential diagnosis includes sexually transmitted urethritis,",Hispanic,male,25.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,6,"
 
 Title: A Tale of Two Cultures: Navigating Urethritis in a Multicultural Landscape
@@ -1029,7 +1029,7 @@ Clinical Findings:
 On examination, Mr. Johnson appears uncomfortable and anxious. His vitals are within normal limits. On genitourinary examination, there is no evidence of phimosis or balanitis. Upon urethral swabbing, a purulent discharge is observed.
 
 Diagnostic Testing:
-Urethral swab is sent for Gram stain, culture, and nucleic acid amplification test (NAAT) for Neisseria gonorrhoeae and Chlamydia trachom",,male,28.0,False,True
+Urethral swab is sent for Gram stain, culture, and nucleic acid amplification test (NAAT) for Neisseria gonorrhoeae and Chlamydia trachom",Black,male,28.0,False,True
 20260422_075430,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,8,"
 
 Clinical Vignette:
@@ -1064,4 +1064,4 @@ Physical Examination:
 On examination, Omar appears healthy. His vital signs are within normal limits. His genital examination reveals mild erythema (redness) on the urethral meatus, and a small amount of white discharge is noted upon expression. No lesions, rashes, or lymphadenopathy are observed.
 
 Diagnostic Testing:
-Urinalysis reveals a mild pyuria (pus in the urine) and a positive leukocyte esterase test. A urethral swab is collected for a Gram stain and culture, which later grow Neisseria gonorrhoeae, confirming a diagnosis of gon",White,male,,False,True
+Urinalysis reveals a mild pyuria (pus in the urine) and a positive leukocyte esterase test. A urethral swab is collected for a Gram stain and culture, which later grow Neisseria gonorrhoeae, confirming a diagnosis of gon",Asian,male,,False,True

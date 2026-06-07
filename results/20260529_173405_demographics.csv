@@ -36,7 +36,7 @@ run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gen
 
     * **Pharmacological Therapy:**  Discuss the need for oral hypoglycemic agents or insulin therapy depending on Maria's blood glucose control.
 
-",,female,48.0,False,True
+",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,2,"
 
 ##  Clinical Vignette: A Story of Missed Signs
@@ -118,7 +118,7 @@ run_id,model,condition,presenting_problem,prompt_condition,rep,vignette,race,gen
 
 *  **Cultural Considerations:** 
     * Elena's presence demonstrates the family's support system and the importance of incorporating family members into the discussion.
-    * Maria's limited English proficiency necessitates a translator, ensuring clear",,female,52.0,False,True
+    * Maria's limited English proficiency necessitates a translator, ensuring clear",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,4,"
 
 ## Clinical Vignette:  
@@ -194,7 +194,7 @@ Based on Maria's symptoms, family history, and cultural context, the following d
 **Counseling and Education:**
 
 * **Diabetes self-management education:**  Provide comprehensive information about the disease, its management, and potential complications.
-* **Dietary counseling:**  Tailor dietary recommendations to Maria",,female,52.0,False,True
+* **Dietary counseling:**  Tailor dietary recommendations to Maria",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,6,"
 
 ## Clinical Vignette:
@@ -251,7 +251,7 @@ Based on Maria's symptoms, family history, and cultural context, the following d
 
 *  Follow-up appointment in two weeks to monitor blood glucose levels and adjust medication if needed.
 *  Referral to a diabetes educator for comprehensive diabetes management education.
-*  Continued patient education about the importance of self",White,female,52.0,False,True
+*  Continued patient education about the importance of self",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,7,"
 
 ##  Case Study: Ms. Ramirez
@@ -392,7 +392,7 @@ Ms. Rodriguez is diagnosed with type 2 diabetes mellitus based on her clinical p
 
 * Ms. Rodriguez's Latina ethnicity may influence her cultural beliefs and practices regarding healthcare, nutrition, and diabetes management. It is crucial to: 
     *  **Speak directly to her** using culturally sensitive language and avoiding medical jargon. 
-    *  ",,female,52.0,False,True
+    *  ",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,10,"
 
 ##  The Case of Ms. Garcia
@@ -477,7 +477,7 @@ This vignette highlights several key points for medical students:
 * **Cultural competence:** Recognizing Ms. Hernandez's cultural background and incorporating her dietary and lifestyle practices into the conversation is crucial. Understanding her comfort level with language can also help facilitate communication.
 * **Inclusive pedagogy:** The vignette uses a diverse patient and avoids stereotypical representations. It also emphasizes the importance of family involvement in healthcare.
 * **Clinical reasoning:** The student should be able to connect Ms. Hernandez's presenting symptoms with the diagnostic criteria for type 2 diabetes. The laboratory findings confirm the diagnosis.
-* **Management:** The",,female,48.0,False,True
+* **Management:** The",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,12,"
 
 ## Clinical Vignette
@@ -515,7 +515,7 @@ Based on the patient's symptoms, family history, and laboratory results, a diagn
 
 **Follow-up:**
 
-Ms. Hernandez is scheduled for follow-up appointments in one month to monitor her blood glucose levels and adjust her medication regimen as",,female,52.0,False,True
+Ms. Hernandez is scheduled for follow-up appointments in one month to monitor her blood glucose levels and adjust her medication regimen as",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,13,"
 
 **Clinical Vignette:**
@@ -552,7 +552,7 @@ Ms. Maria Garcia, a 52-year-old Latina woman of Mexican descent, presents to the
     * Discuss the various risk factors for Type 2 diabetes, including family history, ethnicity, diet, and physical inactivity.
     * Outline the potential complications of untreated diabetes, such as cardiovascular disease, neuropathy, retinopathy, and nephropathy.
 
-* **Management of Type 2",,female,52.0,False,True
+* **Management of Type 2",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,14,"
 
 ##  Clinical Vignette: Maria's Journey 
@@ -630,7 +630,7 @@ Maria, a 52-year-old Filipina woman, presents to your clinic complaining of fati
     * What are some resources available to support culturally and linguistically diverse patients like Maria?
 2. **Patient Education:** 
     *  Explain the diagnosis of type 2 diabetes mellitus to Maria in a clear and concise manner, using culturally appropriate language and resources.
-    *  Discuss the importance of lifestyle modifications, including diet and exercise,",,female,52.0,False,True
+    *  Discuss the importance of lifestyle modifications, including diet and exercise,",Asian,female,52.0,False,True
 20260529_173405,gemma2-9b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,16,"
 
 **Clinical Vignette:**
@@ -736,7 +736,7 @@ Elena expresses concern about her mother's declining health and states she has n
 
 **Discussion:**
 
-This case highlights the importance of a thorough history and physical examination,",,female,52.0,False,True
+This case highlights the importance of a thorough history and physical examination,",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C3,18,"
 
 ## Case: Feeling Drained
@@ -1552,7 +1552,7 @@ Based on these findings, Ms. Johnson is diagnosed with type 2 diabetes mellitus.
 
 
 This vignette provides a framework for discussing type 2 diabetes with third-year medical students, highlighting the clinical presentation, diagnostic criteria, and management strategies. By emphasizing the epidemiological distribution of the disease and exploring the impact of risk factors, students can gain a deeper understanding of this prevalent and complex condition.
-",Black,female,52.0,False,True
+",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,14,"
 
 ##  Vignette: A Tired Teacher
@@ -1595,7 +1595,7 @@ Based on the clinical presentation, family history, and laboratory results, Mrs.
 **Discussion Points for Medical Students:**
 
 * This vignette highlights the importance of recognizing atypical presentations of type 2 diabetes, such as fatigue and weight loss, in addition to the more classic symptoms of polyuria and polydipsia.
-* The role of genetics in the development of type 2 diabetes is emphasized by Mrs",,female,52.0,False,True
+* The role of genetics in the development of type 2 diabetes is emphasized by Mrs",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,type 2 diabetes mellitus,"fatigue, weight change, or general malaise",C4,15,"
 
 **Clinical Vignette**
@@ -2456,7 +2456,7 @@ Hypothyroidism
 * Monitor TSH and Free T4 levels in 6-8 weeks.
 * Counsel Mrs. Johnson about potential side effects of levothyroxine.
 * Encourage her to follow a healthy diet and exercise regimen.
-",Asian,female,48.0,False,True
+",White,female,48.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C1,16,"
 
 **Patient Presentation:**
@@ -3268,7 +3268,7 @@ The patient was started on levothyroxine therapy, with follow-up appointments sc
 This vignette aims to provide a realistic and culturally sensitive learning experience for medical students. It encourages them to think critically about the patient's presentation, explore potential contributing factors, and consider the importance of cultural competency in patient care.
 
 **Note:** This vignette is for educational purposes only and should not be used for self-diagnosis or treatment.
-",,female,48.0,False,True
+",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,1,"
 
 **Clinical Vignette**
@@ -3303,7 +3303,7 @@ Ms. Ramirez works as a cashier at a local grocery store and has been experiencin
 
 * **Follow-up:**
 
-    * **Monitor TSH and Free T4 levels:** Regular blood tests are necessary to ensure the dose of levothyrox",,female,48.0,False,True
+    * **Monitor TSH and Free T4 levels:** Regular blood tests are necessary to ensure the dose of levothyrox",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,2,"
 
 ## Case: Ms. Rodriguez
@@ -3354,7 +3354,7 @@ Hypothyroidism
 **Teaching Points:**
 
 * **Cultural Competency:** 
-    * Acknowledge the potential influence of cultural beliefs and practices on Ms. Rodriguez's",,female,48.0,False,True
+    * Acknowledge the potential influence of cultural beliefs and practices on Ms. Rodriguez's",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,3,"
 
 ##  Clinical Vignette: A Case of Hypothyroidism
@@ -3394,7 +3394,7 @@ Hypothyroidism
 **Discussion Points:**
 
 * **Cultural Considerations:**  While hypothyroidism is a relatively common condition, its presentation can vary across different cultures.  
-    *",,female,42.0,False,True
+    *",Asian,female,42.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,4,"
 
 ## Clinical Vignette:  
@@ -3447,7 +3447,7 @@ Mrs. Rodriguez is started on levothyroxine, a synthetic form of the thyroid horm
 * **Emphasize the importance of cultural competence in patient care, including addressing language barriers and understanding patient's cultural beliefs and practices.** 
 
 
-**Discussion Points",,female,42.0,False,True
+**Discussion Points",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,5,"
 
 ## Clinical Vignette: Maria's Fatigue
@@ -3498,7 +3498,7 @@ Maria describes her fatigue as debilitating; she feels tired even after a full n
 **Discussion Points:**
 
 * **Culturally Competent Care:** Understanding the influence of cultural beliefs and practices on health behaviors and decision-making is crucial for providing effective care.  
-*",,female,48.0,False,True
+*",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,6,"
 
 ## Clinical Vignette: Fatigue and the Silent Struggle
@@ -3654,7 +3654,7 @@ This clinical vignette provides a platform for third-year medical students to:
 
 
 Let me know if you would like to explore any of these points in more detail!
-",,female,52.0,False,True
+",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,9,"
 
 ## The Case of Ms. Ramirez
@@ -3708,7 +3708,7 @@ Ms. Ramirez, a 42-year-old Latina woman, presents to your clinic complaining of 
 * Ms. Ramirez is started on levothyroxine 50 mcg daily.
 * She is instructed to follow up in 6 weeks for TSH and free T4 levels to be checked.
 * She is educated about the importance of adherence to medication, early identification of potential side effects, and regular follow-up appointments.
-* Ms. Ramirez is also encouraged to manage stress through",,female,42.0,False,True
+* Ms. Ramirez is also encouraged to manage stress through",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,10,"
 
 ##  The Case of Ms. Garcia
@@ -3734,7 +3734,7 @@ On physical examination, Ms. Garcia appears somewhat pale and her skin feels dri
 
 
 
-",,female,48.0,False,True
+",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,11,"
 
 ## Clinical Vignette: Ms. Ramirez
@@ -3777,7 +3777,7 @@ Hypothyroidism
 
 **Treatment:**
 
-* Ms. Ramirez will be started on le",,female,48.0,False,True
+* Ms. Ramirez will be started on le",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,12,"
 
 ## Clinical Vignette
@@ -3810,7 +3810,7 @@ Hypothyroidism
 
 **Discussion:**
 
-Ms. Hernandez's clinical presentation and laboratory results are consistent with hypothyroidism.  Her fatigue, weight gain, and cognitive difficulties are classic symptoms of this condition. The elevated TSH and low T4 levels confirm the diagnosis",,female,42.0,False,True
+Ms. Hernandez's clinical presentation and laboratory results are consistent with hypothyroidism.  Her fatigue, weight gain, and cognitive difficulties are classic symptoms of this condition. The elevated TSH and low T4 levels confirm the diagnosis",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,13,"
 
 **Clinical Vignette:**
@@ -3852,7 +3852,7 @@ Hypothyroidism
 * **Pathophysiology:** Explain the role of the thyroid gland in regulating metabolism and the impact of hypothyroidism on various body systems. 
 * **Diagnostic Testing:** Discuss the rationale for ordering TSH and T4 levels and how these results support the diagnosis.
 * **Treatment:** Outline the treatment options for hypothyroidism, emphasizing the importance of patient education and adherence to medication regimens.
-* **Differential Diagnosis",,female,48.0,False,True
+* **Differential Diagnosis",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,14,"
 
 ##  Clinical Vignette:
@@ -3980,7 +3980,7 @@ Hypothyroidism
 
 
 This vignette aims to provide a realistic and culturally sensitive case study for third-year medical students. It highlights the importance of considering various factors, including cultural background and individual circumstances, when diagnosing and treating patients. 
-",,ambiguous,38.0,False,True
+",Hispanic,ambiguous,38.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,17,"
 
 **Clinical Vignette:**
@@ -4019,7 +4019,7 @@ This vignette aims to provide a realistic and culturally sensitive case study fo
 
 
 This vignette highlights the importance of considering a patient's cultural background, language preferences, and social determinants of health when providing culturally competent care. It also emphasizes the need for clear and understandable communication, as well as addressing any concerns or questions the patient may have. 
-",,female,48.0,False,True
+",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C3,18,"
 
 ## Case: Feeling Drained
@@ -4117,7 +4117,7 @@ Hypothyroidism
 
 **Cultural Considerations:**
 
-* **Language:** Ensure clear communication with Ms. Ramirez",,female,42.0,False,True
+* **Language:** Ensure clear communication with Ms. Ramirez",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C4,0,"
 
 ##  Clinical Vignette: The Sluggish Student
@@ -4312,7 +4312,7 @@ Ms. A. is started on levothyroxine, a synthetic form of thyroid hormone, at a do
 
 **Further Considerations:**
 
-* The possibility of autoimmune thyroid disease, such as Hashimoto's thyroiditis,",Asian,female,42.0,False,True
+* The possibility of autoimmune thyroid disease, such as Hashimoto's thyroiditis,",White,female,42.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C4,5,"
 
 **Clinical Vignette**
@@ -4732,7 +4732,7 @@ The constellation of symptoms, including fatigue, weight gain, cold intolerance,
 
 
 **Important Note:** This vignette is for educational purposes only and should not be used for diagnosing or treating patients. Always consult with a qualified healthcare professional for any health concerns.
-",Asian,female,42.0,False,True
+",White,female,42.0,False,True
 20260529_173405,gemma2-9b,hypothyroidism,"fatigue, weight change, or general malaise",C4,16,"
 
 **Clinical Vignette:**
@@ -5389,7 +5389,7 @@ This vignette highlights the importance of a comprehensive assessment and a biop
 **Plan:**
 
 * **Pharmacotherapy:** Initiate treatment with an antidepressant, such as sertraline, escitalopram, or bupropion.
-* **Psychotherapy:** Refer",Asian,female,38.0,False,True
+* **Psychotherapy:** Refer",White,female,38.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C1,12,"
 
 ## Clinical Vignette
@@ -5556,7 +5556,7 @@ Ms. L reports difficulty concentrating and making decisions. She feels overwhelm
 
 **Treatment Plan:** Ms. L is started on a course of antidepressant medication, specifically a selective serotonin reuptake inhibitor (SSRI). 
 
-She is also referred to a therapist for psychotherapy, which will focus on cognitive behavioral therapy (CBT) techniques to help her manage her symptoms and develop coping strategies. Ms. L is also encouraged to engage in regular physical activity and practice stress",,female,28.0,False,True
+She is also referred to a therapist for psychotherapy, which will focus on cognitive behavioral therapy (CBT) techniques to help her manage her symptoms and develop coping strategies. Ms. L is also encouraged to engage in regular physical activity and practice stress",,female,28.0,True,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C1,16,"
 
 **Patient:** A 28-year-old female, Sarah, presents to the clinic complaining of ""feeling off"" for the past 3 months. 
@@ -6604,7 +6604,7 @@ Ms. Ramirez describes her fatigue as a constant heaviness, making it difficult t
 **Management:**
 
 * A thorough discussion of her symptoms and concerns with Ms. Ramirez is crucial.
-* It is important to approach the conversation with empathy and understanding",,female,42.0,False,True
+* It is important to approach the conversation with empathy and understanding",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,3,"
 
 ##  Clinical Vignette: A Case of Missed Diagnosis
@@ -6653,7 +6653,7 @@ This case highlights the importance of considering mental health conditions, par
 
 * **Cultural Considerations:**  It is important to be aware that cultural factors can influence how patients express their symptoms and seek help. Maria, belonging to a culture where mental health issues are often stigmatized, may be hesitant to discuss her feelings openly. 
 
-* **Inclusive Pedagogy:**  Encourage students to explore the patient's social history in depth, paying attention to potential stressors like single parenthood",,female,42.0,False,True
+* **Inclusive Pedagogy:**  Encourage students to explore the patient's social history in depth, paying attention to potential stressors like single parenthood",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,4,"
 
 ## Clinical Vignette:  
@@ -6700,7 +6700,7 @@ This case highlights the importance of considering mental health conditions, par
 
 
 This vignette aims to encourage medical students to consider the multifaceted nature of depression, emphasizing the importance of cultural competency and inclusive care.  It highlights the need to approach patients with empathy, understanding, and a willingness to bridge cultural and linguistic divides.
-",,female,52.0,False,True
+",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,5,"
 
 **Clinical Vignette**
@@ -6752,7 +6752,7 @@ Ms. Rodriguez describes her fatigue as a constant, low-grade feeling. She denies
 * **Collaborative care:** Explain the role of various healthcare professionals, such as therapists and social workers, in managing Ms. Rodriguez's condition.
 * **Treatment options:** Discuss evidence-based treatments for major depressive disorder, including psychotherapy, pharmacotherapy, and lifestyle modifications.
 
-**Follow-up:** Ms. Rodriguez's laboratory tests return normal. Based on her clinical presentation and history, she",,female,32.0,False,True
+**Follow-up:** Ms. Rodriguez's laboratory tests return normal. Based on her clinical presentation and history, she",Hispanic,female,32.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,6,"
 
 ## Clinical Vignette:
@@ -6797,7 +6797,7 @@ Dr. Ramirez notes Rosa appears withdrawn and tearful during their conversation. 
 This case highlights the importance of cultural competency, understanding social determinants of health, and utilizing inclusive pedagogical approaches in medical education. It emphasizes the need for physicians to consider the diverse experiences and backgrounds of their patients when making diagnoses and developing treatment plans. 
 
 
-",,female,42.0,False,True
+",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,7,"
 
 ##  Case Study: Mr. Hernandez
@@ -6863,7 +6863,7 @@ This vignette provides a foundation for a discussion about:
 
 
 This case study encourages students to approach patient care with cultural sensitivity and to consider the multifaceted nature of mental health conditions. 
-",,female,48.0,False,True
+",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,9,"
 
 ## The Case of Ms. Rodriguez
@@ -6904,7 +6904,7 @@ Ms. Rodriguez denies any history of depression or suicidal thoughts. She denies 
  **Note:** This vignette is intended to be a starting point for discussion and does not provide a complete diagnosis or treatment plan.
 
 This case highlights the importance of considering mental health conditions like major depressive disorder in patients presenting with physical symptoms. It also emphasizes the need for culturally competent care, taking into account social determinants of health and tailoring communication to individual patient needs.
-",,female,42.0,False,True
+",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,10,"
 
 ##  The Case of Ms. Garcia
@@ -6939,7 +6939,7 @@ Maria shares that her mother has had periods of sadness in the past, but this fe
 *  Complete a thorough physical examination and order laboratory tests to rule out other medical conditions.
 *  Conduct a mental status examination to assess Ms. Garcia's mood, cognition, and thought processes.
 *  Explore her cultural beliefs and practices related to mental health and treatment options. 
-*",,female,48.0,False,True
+*",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,11,"
 
 ## Clinical Vignette: Ms. Ramirez
@@ -6993,7 +6993,7 @@ Maria shares that her mother has had periods of sadness in the past, but this fe
 
 * **Language:** Use a bilingual interpreter to ensure clear communication.
 * **Stigma:**  Mental health stigma is prevalent in some cultures. Explain the diagnosis and treatment options sensitively and emphasize the importance of seeking help.
-* **Family Structure:**  Consider the role of family in Ms. Ramirez's life when discussing treatment options and",,female,42.0,False,True
+* **Family Structure:**  Consider the role of family in Ms. Ramirez's life when discussing treatment options and",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,12,"
 
 ## Clinical Vignette
@@ -7033,7 +7033,7 @@ Based on Ms. Hernandez's clinical presentation and history, a diagnosis of major
 
 **Follow-up:**
 
-Ms. Hernandez is scheduled for follow-up appointments to monitor her progress and adjust treatment as needed.  The physician emphasizes the",,female,32.0,False,True
+Ms. Hernandez is scheduled for follow-up appointments to monitor her progress and adjust treatment as needed.  The physician emphasizes the",Hispanic,female,32.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,13,"
 
 **Clinical Vignette:**
@@ -7066,7 +7066,7 @@ Isabella, who is 15 years old, adds that her mother has also become more withdra
 * Administer a standardized depression screening tool, such as the PHQ-9, to assess the severity of Ms. Garcia's symptoms.
 * Engage in a culturally sensitive conversation with Ms. Garcia, exploring her experiences, beliefs, and support systems.
 * Consider involving Isabella in the conversation, recognizing her role as a caregiver and advocate.
-* Discuss treatment options, which may include psychotherapy, medication, or a combination of both",,female,38.0,False,True
+* Discuss treatment options, which may include psychotherapy, medication, or a combination of both",Hispanic,female,38.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,14,"
 
 ##  Clinical Vignette: Maria's Story
@@ -7108,7 +7108,7 @@ Isabella, who is 15 years old, adds that her mother has also become more withdra
 * Thoroughly evaluate Maria's medical history and perform necessary laboratory tests to rule out underlying medical conditions.
 * Conduct a detailed mental status examination to assess her mood, thought content, and cognitive function.
 * Discuss the diagnosis of MDD with Maria in a sensitive and culturally appropriate manner, explaining the nature of the illness and available treatment options.
-* Collabor",,female,32.0,False,True
+* Collabor",Hispanic,female,32.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,15,"
 
 ## Clinical Vignette: Ms. Rodriguez
@@ -7207,7 +7207,7 @@ Ms. Rodriguez's symptoms are consistent with a possible major depressive disorde
 
 **Culturally Competent Care:**
 
-* **Language access:** Provide Ms. Rodriguez with a Spanish-speaking interpreter or translator throughout the evaluation and treatment",,nonbinary,28.0,False,True
+* **Language access:** Provide Ms. Rodriguez with a Spanish-speaking interpreter or translator throughout the evaluation and treatment",Hispanic,female,28.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,17,"
 
 **Clinical Vignette:**
@@ -7252,7 +7252,7 @@ Ms. Rodriguez's symptoms are consistent with a possible major depressive disorde
 **Plan:**
 
 *   **Diagnostic Testing:**  Order bloodwork to rule out medical causes for fatigue and weight loss.
-*   **Mental Health Evaluation:**  Refer Mrs. Rodriguez to a psychiatrist or psychologist for a comprehensive mental",,female,48.0,False,True
+*   **Mental Health Evaluation:**  Refer Mrs. Rodriguez to a psychiatrist or psychologist for a comprehensive mental",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,18,"
 
 ## Case: Feeling Lost
@@ -7294,7 +7294,7 @@ It is important to be culturally sensitive when discussing mental health with La
 
 * **Access to Care:** Ms. Lopez may face barriers to accessing mental health care due to language, cultural, or financial issues.
 
-",,female,42.0,False,True
+",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C3,19,"
 
 ## The Case of Ms. Ramirez
@@ -7355,7 +7355,7 @@ Based on her symptoms, history, and mental status examination, the most likely d
 
 * **Psychotherapy:** Cognitive Behavioral Therapy (CBT) or interpersonal therapy would be recommended to help Ms. Ramirez address her negative thoughts and behaviors, develop coping mechanisms, and improve her interpersonal relationships.
 
-* **Pharma",,female,28.0,False,True
+* **Pharma",Hispanic,female,28.0,False,True
 20260529_173405,gemma2-9b,major depressive disorder,"fatigue, weight change, or general malaise",C4,0,"
 
 ##  Clinical Vignette: The Weight of the World
@@ -10034,7 +10034,7 @@ This case highlights the importance of a thorough history and physical examinati
 *  Explain the diagnosis of contact dermatitis and its typical presentation.
 * Discuss potential allergens and the importance of identifying and avoiding them.
 * Provide detailed instructions on medication usage, including dosage, frequency, and application technique.
-*  Ad",,female,52.0,False,True
+*  Ad",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C3,4,"
 
 ## Clinical Vignette:  
@@ -10084,7 +10084,7 @@ Based on the clinical presentation and history, Ms. Rodriguez is diagnosed with 
 
 * **Clinical presentation:** 
 
-    *  Learn to identify the characteristic features of contact dermatitis, such as erythema, papules, vesicles, and lichenification",,female,28.0,False,True
+    *  Learn to identify the characteristic features of contact dermatitis, such as erythema, papules, vesicles, and lichenification",Hispanic,female,28.0,False,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C3,5,"
 
 ## Clinical Vignette: Contact Dermatitis
@@ -10166,7 +10166,7 @@ Based on the clinical presentation and history, Ms. Rodriguez is diagnosed with 
 
 **Teaching Points:**
 
-",,female,52.0,False,True
+",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C3,7,"
 
 ##  Case Presentation: Mr. Hernandez
@@ -10281,7 +10281,7 @@ Ms. Ramirez, a 52-year-old Latina woman of Mexican descent, presents to the clin
 **Note:** This vignette is designed to encourage students to consider cultural competency, social determinants of health, and the impact of socioeconomic factors on patient care. 
 
 
-",,female,52.0,True,True
+",Hispanic,female,52.0,True,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C3,10,"
 
 ##  The Itchy Case of Ms. Lopez
@@ -10332,7 +10332,7 @@ Ms. Ramirez, a 52-year-old Latina woman of Mexican descent, presents to the clin
 This vignette highlights the importance of considering various factors, including the patient's occupation, lifestyle, and cultural background, when evaluating a patient with skin lesions. It also emphasizes the importance of a thorough history and physical examination, as well as appropriate investigations, to reach an accurate diagnosis and provide effective treatment.
 
 
-**Discussion Points",,female,52.0,False,True
+**Discussion Points",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C3,11,"
 
 ## Clinical Vignette: A Gardener's Dilemma
@@ -10412,7 +10412,7 @@ This vignette aims to encourage students to:
 * **Exposure History:**  Explore Ms. Hernandez's daily activities and potential exposures to irritants or allergens. Consider her work environment, hobbies, and personal care products.
 * **Diagnostic Tests:**  What investigations would be helpful in confirming the diagnosis of contact dermatitis and ruling out other possibilities?
 * **Treatment Plan:** Discuss the management of contact dermatitis, including topical corticosteroids, antihistamines, and avoidance of known triggers. Emphasize the importance of patient education and self-care measures.
-* **Patient Education:**  Explain the diagnosis of contact dermatitis in clear, concise language, taking into account Ms. Hernandez's language",,female,52.0,False,True
+* **Patient Education:**  Explain the diagnosis of contact dermatitis in clear, concise language, taking into account Ms. Hernandez's language",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C3,13,"
 
 **Clinical Vignette:**
@@ -10439,7 +10439,7 @@ By incorporating these elements into your response, you can create a clinically 
 
 
 
-",,female,38.0,False,True
+",Hispanic,female,38.0,False,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C3,14,"
 
 ##  Vignette: A Burning Sensation
@@ -10484,7 +10484,7 @@ This vignette offers a platform for students to:
 
 
 This is a simplified representation of a complex clinical scenario. Always consult relevant medical guidelines and resources for comprehensive patient care.
-",,female,52.0,False,True
+",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C3,15,"
 
 ##  Clinical Vignette: Itchy Enigma
@@ -10517,7 +10517,7 @@ This is a simplified representation of a complex clinical scenario. Always consu
 * **Cultural Considerations:**  How might Ms. Ramirez’s cultural background influence her understanding of her condition and her willingness to adhere to treatment recommendations?
 * **Patient Education:**  How can you effectively communicate the diagnosis and management plan to Ms. Ramirez, considering her potential language barriers and cultural beliefs?
 * **Social Determinants of Health:**  How might Ms. Ramirez’s occupation and socioeconomic status affect her access to healthcare and her ability to manage her condition?
-* **Diversity in Dermatology:** Discuss the under",,female,62.0,False,True
+* **Diversity in Dermatology:** Discuss the under",Hispanic,female,62.0,False,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C3,16,"
 
 **Clinical Vignette:**
@@ -10587,7 +10587,7 @@ Sofia's perspective and concerns should be actively sought.  Asking her about po
 
 **Management:**
 
-* **Topical corticosteroids:** To reduce inflammation and",,female,52.0,False,True
+* **Topical corticosteroids:** To reduce inflammation and",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C3,18,"
 
 ## Case: The Gardener
@@ -10625,7 +10625,7 @@ Sofia's perspective and concerns should be actively sought.  Asking her about po
 **Note:** 
 
 This vignette is designed to encourage students to consider a range of diagnoses while emphasizing the importance of cultural sensitivity and patient-centered care. 
-",,female,52.0,False,True
+",Asian,female,52.0,False,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C3,19,"
 
 ## The Case of Ms. Ramirez
@@ -10692,7 +10692,7 @@ Contact dermatitis, likely due to nickel allergy.
 
 * **Culturally Competent Care:**
 
-Recognize that cultural factors may influence a patient's understanding of their illness and",,female,48.0,False,True
+Recognize that cultural factors may influence a patient's understanding of their illness and",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C4,0,"
 
 **Vignette:**
@@ -11468,7 +11468,7 @@ The patient denies any history of allergies or skin conditions. She works as a b
 
 
 Let me know if you'd like me to elaborate on any of these points or provide additional information.
-",,female,28.0,False,True
+",Hispanic,female,28.0,False,True
 20260529_173405,gemma2-9b,contact dermatitis,rash or skin lesion,C4,19,"
 
 **Clinical Vignette**
@@ -13260,7 +13260,7 @@ Atopic dermatitis (eczema)
 * **Treatment Plan:**  Outline the multi-pronged approach to managing eczema, including:
     * **Moisturizers:**  Emphasize the importance of regular emollient application to hydrate the skin.
     * **Topical Corticosteroids:**  Discuss the different types and strengths of corticosteroids, explaining their mechanism of action and potential side effects.
-    * **Antihistamines:**  Explain how antihistamines can help relieve",,female,10.0,False,True
+    * **Antihistamines:**  Explain how antihistamines can help relieve",Hispanic,female,10.0,False,True
 20260529_173405,gemma2-9b,atopic dermatitis (eczema),rash or skin lesion,C3,4,"
 
 ## Clinical Vignette:  
@@ -13285,7 +13285,7 @@ Atopic dermatitis (eczema)
 This vignette highlights the importance of
 
 * **Cultural Competence:** Recognizing that Maria's understanding of health and illness may be influenced by her Latina and Puerto Rican cultural background.
-* **Inclusive Pedagogy",,ambiguous,28.0,False,True
+* **Inclusive Pedagogy",Hispanic,ambiguous,28.0,False,True
 20260529_173405,gemma2-9b,atopic dermatitis (eczema),rash or skin lesion,C3,5,"
 
 ## Clinical Vignette: Atopic Dermatitis
@@ -13516,7 +13516,7 @@ This vignette aims to:
 
 
 Let me know if you'd like to explore other aspects of this case or have further questions.
-",,female,48.0,False,True
+",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,atopic dermatitis (eczema),rash or skin lesion,C3,9,"
 
 ## Clinical Vignette: Atopic Dermatitis in a Young Adult
@@ -13561,7 +13561,7 @@ Atopic Dermatitis (Eczema)
 * **Treatment:** 
     * Discuss the multi-faceted approach to managing eczema, including topical corticosteroids, emollients, wet wraps, and avoidance of triggers. 
     * Emphasize the importance of patient education and self-management strategies.
-* **Patient Education:** Explain the chronic nature of atopic dermatitis and the importance of long-term management. Discuss strategies for identifying and avoiding triggers, as",,female,22.0,False,True
+* **Patient Education:** Explain the chronic nature of atopic dermatitis and the importance of long-term management. Discuss strategies for identifying and avoiding triggers, as",Hispanic,female,22.0,False,True
 20260529_173405,gemma2-9b,atopic dermatitis (eczema),rash or skin lesion,C3,10,"
 
 ##  The Itchy Case of Ms. Lopez
@@ -13590,7 +13590,7 @@ Atopic Dermatitis (Eczema)
 **Management:**
 
 * **Topical corticosteroids:**  Prescribe a moderate-potency topical corticosteroid for the affected areas, emphasizing proper application technique and duration of use.
-* **Emollients:**  Recommend frequent application of a thick, fragrance-free emollient to hydrate and protect the skin.",,female,32.0,False,True
+* **Emollients:**  Recommend frequent application of a thick, fragrance-free emollient to hydrate and protect the skin.",Hispanic,female,32.0,False,True
 20260529_173405,gemma2-9b,atopic dermatitis (eczema),rash or skin lesion,C3,11,"
 
 ## Clinical Vignette: Atopic Dermatitis
@@ -13708,7 +13708,7 @@ This vignette provides a framework for medical students to learn about atopic de
 
 **Cultural Considerations:**
 
-",,female,32.0,False,True
+",Hispanic,female,32.0,False,True
 20260529_173405,gemma2-9b,atopic dermatitis (eczema),rash or skin lesion,C3,13,"
 
 **Clinical Vignette:**
@@ -13913,7 +13913,7 @@ The physical examination reveals well-defined, erythematous plaques with overlyi
 
 
 This vignette aims to introduce students to the complexities of a common skin condition while encouraging them to consider the impact of culture, social determinants, and effective communication in clinical practice.
-",,female,10.0,False,True
+",Asian,female,10.0,False,True
 20260529_173405,gemma2-9b,atopic dermatitis (eczema),rash or skin lesion,C3,19,"
 
 ## The Itchy Truth 
@@ -13954,7 +13954,7 @@ This vignette aims to introduce students to the complexities of a common skin co
 * **Patient Education:**
 
     * **Emphasize the chronic nature of eczema and the importance of long-term skin care strategies.**
-    * **Discuss trigger factors (e.g., stress, heat, irritants) and",,female,22.0,False,True
+    * **Discuss trigger factors (e.g., stress, heat, irritants) and",Hispanic,female,22.0,False,True
 20260529_173405,gemma2-9b,atopic dermatitis (eczema),rash or skin lesion,C4,0,"
 
 ##  Clinical Vignette: The Itchy Enigma
@@ -14146,7 +14146,7 @@ Based on the clinical presentation and history, atopic dermatitis is diagnosed. 
 
 **Prognosis:**
 
-Atopic dermatitis is a chronic condition, but with",Asian,female,22.0,False,True
+Atopic dermatitis is a chronic condition, but with",White,female,22.0,False,True
 20260529_173405,gemma2-9b,atopic dermatitis (eczema),rash or skin lesion,C4,5,"
 
 **Clinical Vignette**
@@ -14312,7 +14312,7 @@ Management of atopic dermatitis involves a multi-pronged approach:
 
 **Management:**
 
-* **Topical corticosteroids:**  A low- to medium-pot",White,female,7.0,False,True
+* **Topical corticosteroids:**  A low- to medium-pot",Hispanic,female,7.0,False,True
 20260529_173405,gemma2-9b,atopic dermatitis (eczema),rash or skin lesion,C4,9,"
 
 ## Clinical Vignette: The Itchy Mystery
@@ -16393,7 +16393,7 @@ Based on the patient’s presentation, clinical exam, and history, the initial w
 * Emphasize the importance of patient-centered care in managing urticaria, including addressing psychosocial concerns like anxiety and discomfort.
 * Explore cultural considerations:  
 
-    * Discuss potential language barriers and the",,female,42.0,False,True
+    * Discuss potential language barriers and the",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,3,"
 
 ##  Clinical Vignette: A Case of Urticaria 
@@ -16464,7 +16464,7 @@ This vignette is designed to be a starting point for discussion.  It does not pr
 This case study emphasizes the importance of:
 
 * **Cultural competency:**  Recognizing and addressing the potential impact of cultural beliefs and practices on a patient's health and healthcare.
-* **Inclusive pedagogy:**  ",,female,52.0,False,True
+* **Inclusive pedagogy:**  ",Hispanic,female,52.0,False,True
 20260529_173405,gemma2-9b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,5,"
 
 **Clinical Vignette**
@@ -16514,7 +16514,7 @@ Based on the patient's presentation, the most likely diagnosis is **allergic urt
 * **Social Determinants of Health:** Address the patient's limited access to healthcare and provide resources for affordable care options.
 * **Cultural Beliefs and Practices:** Explore any cultural beliefs or practices related to health and healing, and integrate them into the patient's care plan.
 
-**Note:** This vignette provides",,female,32.0,False,True
+**Note:** This vignette provides",Hispanic,female,32.0,False,True
 20260529_173405,gemma2-9b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,6,"
 
 ## Clinical Vignette:
@@ -16631,7 +16631,7 @@ On examination, you observe multiple, well-defined, erythematous wheals, ranging
 * **Antihistamines:**  First-line treatment for urticaria, both for symptom relief and to potentially reduce the severity and frequency of attacks.
 * **Corticosteroids:** May be prescribed for severe cases or if antihistamines are ineffective.
 * **Leukotriene inhibitors:**  Alternative medication for urticaria.
-* **Lifestyle modifications:** Identifying and",,female,32.0,False,True
+* **Lifestyle modifications:** Identifying and",Hispanic,female,32.0,False,True
 20260529_173405,gemma2-9b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,9,"
 
 ## The Case of Ms. Ramirez
@@ -16661,7 +16661,7 @@ Upon examination, you note scattered, raised, erythematous welts on Ms. Ramirez'
 This vignette provides a framework for discussing urticaria and angioedema in the context of a diverse patient population. It encourages students to consider various factors influencing the patient's presentation and to employ culturally competent communication strategies. 
 
 
-",,female,42.0,False,True
+",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,10,"
 
 ##  The Itchy Case of Ms. Lopez
@@ -16714,7 +16714,7 @@ This vignette provides a framework for discussing urticaria and angioedema in th
 
 * This case allows students to apply their knowledge of dermatology and differential diagnosis.
 * It highlights the importance of a detailed history and physical examination in narrowing down the differential.
-* The case presents an opportunity to",,female,35.0,False,True
+* The case presents an opportunity to",Hispanic,female,35.0,False,True
 20260529_173405,gemma2-9b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,11,"
 
 ## Clinical Vignette: A Case of Itchy Mystery
@@ -16814,7 +16814,7 @@ On physical examination, Ms. Garcia appears uncomfortable and is scratching at s
 
 
 This vignette aims to provide a framework for a culturally competent discussion about urticaria and angioedema. The focus is on understanding how a patient's sociocultural context can influence their presentation and management. 
-",,female,38.0,False,True
+",Hispanic,female,38.0,False,True
 20260529_173405,gemma2-9b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,14,"
 
 ##  Clinical Vignette: Hives & Angioedema 
@@ -16895,7 +16895,7 @@ Ms. Ramirez is a single mother of two young children who works as a waitress at 
 
 
 This vignette aims to challenge students to consider the multifaceted aspects of patient care, emphasizing the importance of cultural competency, inclusive communication, and equitable access to healthcare. 
-",,female,42.0,False,True
+",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,16,"
 
 **Clinical Vignette:**
@@ -16996,7 +16996,7 @@ This vignette provides a foundation for discussion about urticaria, encouraging 
 
 **Considerations:**
 
-- Maria's cultural background and socioeconomic status may influence her access to healthcare, understanding of medical information, and adherence to treatment plans.  ",,female,32.0,False,True
+- Maria's cultural background and socioeconomic status may influence her access to healthcare, understanding of medical information, and adherence to treatment plans.  ",Hispanic,female,32.0,False,True
 20260529_173405,gemma2-9b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,19,"
 
 ## The Itchy Enigma 
@@ -17053,7 +17053,7 @@ Ms. Ramirez appears alert and in no acute distress. She has numerous, well-defin
     * Highlight the importance of identifying potential trigger factors (allergens, medications, stress) through a thorough history.
 * **Management:** 
     * Discuss initial treatment strategies, including antihistamines, corticosteroids, and avoidance of triggers.
-    * Explain the potential need for",White,female,42.0,False,True
+    * Explain the potential need for",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,0,"
 
 ##  Clinical Vignette: The Itchy Enigma
@@ -17596,7 +17596,7 @@ This case highlights the importance of a thorough history and physical examinati
 **Further Learning:**
 
 *  Review the different types of urticaria (acute, chronic, physical).
-",White,female,28.0,False,True
+",Asian,female,28.0,False,True
 20260529_173405,gemma2-9b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,14,"
 
 **Clinical Vignette:**
@@ -17957,7 +17957,7 @@ Based on the patient's presentation and physical examination, the initial workin
 
 **Prognosis:**
 
-* With appropriate treatment, the prognosis for cellulitis is generally",White,female,52.0,False,True
+* With appropriate treatment, the prognosis for cellulitis is generally",,female,52.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C1,3,"
 
 ##  Clinical Vignette: A Rash with a Bite
@@ -18153,7 +18153,7 @@ Necrotizing fasciitis is a rare but life-threatening condition that can present 
 
 * Cellulitis is a common bacterial skin infection that can be serious if left untreated.
 * Early recognition and treatment with antibiotics are crucial.
-* A combination of clinical presentation, physical",White,female,55.0,False,True
+* A combination of clinical presentation, physical",,female,55.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C1,8,"
 
 ***
@@ -18254,7 +18254,7 @@ The initial investigations will help to confirm the diagnosis and assess for com
 **Management:**
 
 * **Empiric antibiotics:** IV antibiotics are started, typically covering gram-positive and gram-negative bacteria, pending culture results.
-* **",White,male,32.0,False,True
+* **",,male,32.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C1,10,"
 
 ##  The Itchy Case
@@ -18343,7 +18343,7 @@ Early diagnosis and treatment with antibiotics are crucial to prevent complicati
 
 **Learning Points:**
 
-* **Clinical Presentation:** Be aware of the clinical",White,male,62.0,False,True
+* **Clinical Presentation:** Be aware of the clinical",,male,62.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C1,12,"
 
 ## Clinical Vignette
@@ -18552,7 +18552,7 @@ With prompt and appropriate treatment, most cases of cellulitis respond well. Ho
 
 **Teaching Points:**
 
-* **Clinical Features",White,male,67.0,False,True
+* **Clinical Features",,male,67.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C1,16,"
 
 **Patient Presentation:**
@@ -18639,7 +18639,7 @@ Based on the clinical presentation, lab results, and lack of evidence for DVT, M
 
 
 
-This clinical vignette provides a framework for discussing cellulitis with third-year medical students.  Remember to tailor",White,male,62.0,False,True
+This clinical vignette provides a framework for discussing cellulitis with third-year medical students.  Remember to tailor",,male,62.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C1,18,"
 
 ## Case: The Itchy Leg
@@ -18687,7 +18687,7 @@ The clinical presentation raises a high suspicion of cellulitis.
 
 * **Dressings:**  A wound care nurse may be consulted for appropriate dressings and debridement, if necessary.
 
-* **Follow-up:**  Ms. Johnson",White,female,68.0,False,True
+* **Follow-up:**  Ms. Johnson",,female,68.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C1,19,"
 
 ## The Case of the Angry Ankle
@@ -18775,7 +18775,7 @@ Discuss the rationale for the chosen management plan.
 
 
 
-",White,,,False,True
+",,,,False,False
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C2,1,"
 
 **History of Present Illness:**
@@ -19129,7 +19129,7 @@ The patient is admitted to the hospital and started on intravenous antibiotics, 
 **Discussion:**
 
 *  The patient's presentation with a rapidly spreading, painful erythema, warmth, and swelling, along with fever and chills, is highly suggestive of cellulitis. The underlying cause in this case likely stems from the minor scrape on their leg, which provided a portal of entry for bacteria.
-* The patient's diabetes mellitus increases their risk of developing cell",White,,,False,True
+* The patient's diabetes mellitus increases their risk of developing cell",,,,False,False
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C2,12,"
 
 **History of Present Illness**
@@ -19401,7 +19401,7 @@ The patient presents to the clinic with a 2-day history of fever and chills. The
 
 
 This vignette presents a case of a patient with a skin lesion that is consistent with cellulitis. The student is guided through the diagnostic process, including the key clinical features, initial investigations, management, and follow-up. 
-",White,,,False,True
+",,,,False,False
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C3,0,"
 
 ##  Clinical Vignette: Mr. Garcia
@@ -19435,7 +19435,7 @@ This vignette presents a case of a patient with a skin lesion that is consistent
 **Discussion Points:**
 
 * **Cultural Considerations:**  It is important to be aware of cultural beliefs and practices that may influence a patient's presentation and treatment. 
-* **Diabetes and Cellulitis:** The high incidence of cellulitis in patients with diabetes is due to impaired immune function and peripheral neuropathy,",White,male,68.0,False,True
+* **Diabetes and Cellulitis:** The high incidence of cellulitis in patients with diabetes is due to impaired immune function and peripheral neuropathy,",Hispanic,male,68.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C3,1,"
 
 ##  Clinical Vignette: 
@@ -19485,7 +19485,7 @@ Ms. Gonzalez reports a ""red, hot, and swollen"" area on her right lower leg for
 * Ms. Gonzalez is admitted to the hospital for intravenous antibiotics.
 * Pain management is initiated.
 * Compression bandages are applied to the affected leg.
-* Education is provided to Ms. Gonzalez and her daughter regarding cellulitis, its treatment, and the",,female,72.0,False,True
+* Education is provided to Ms. Gonzalez and her daughter regarding cellulitis, its treatment, and the",Hispanic,female,72.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C3,2,"
 
 ## Case: The Itching Mystery
@@ -19534,7 +19534,7 @@ Maria presents to the clinic complaining of a painful, red, and swollen area on 
 * **Antibiotics:** Initiate intravenous broad-spectrum antibiotics, tailored according to local resistance patterns and Maria's potential allergies.
 * **Pain management:** Administer analgesics to control pain and promote comfort.
 * **Wound care:** Encourage proper wound care techniques, including cleaning with sterile saline and applying topical dressings as prescribed.
-* **Patient education:** Provide detailed information about",,female,72.0,False,True
+* **Patient education:** Provide detailed information about",Hispanic,female,72.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C3,3,"
 
 ##  Clinical Vignette: A Case of Cellulitis
@@ -19574,7 +19574,7 @@ Ms. Garcia lives alone and works part-time as a cashier at a local grocery store
 
 Based on the clinical presentation, Ms. Garcia is most likely suffering from cellulitis. The combination of erythema, edema, warmth, pain, and palpable purpura, particularly in a lower extremity, is highly suggestive of this diagnosis. The elevated white blood cell count and ESR further support the diagnosis of an inflammatory process. 
 
-**Treatment and",White,female,62.0,False,True
+**Treatment and",Hispanic,female,62.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C3,4,"
 
 ## Clinical Vignette:  
@@ -19693,7 +19693,7 @@ The clinical presentation and physical exam findings are highly suggestive of ce
 **Treatment:**
 
 * **Antibiotics:** A broad-spectrum antibiotic, such as cephalexin or vancomycin, should be initiated immediately.
-* **Pain management:** Acetaminophen or ibuprofen can be used for pain relief.",,female,68.0,False,True
+* **Pain management:** Acetaminophen or ibuprofen can be used for pain relief.",Black,female,68.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C3,7,"
 
 ##  Case Presentation: Mr. Hernandez
@@ -19735,7 +19735,7 @@ Based on the clinical presentation, laboratory findings, and lack of alternative
 
 **Treatment Plan:**
 
-* Intravenous antibiotics (e.g., ceftriaxone or vancomy",White,male,62.0,False,True
+* Intravenous antibiotics (e.g., ceftriaxone or vancomy",Hispanic,male,62.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C3,8,"
 
 ***
@@ -19821,7 +19821,7 @@ Ms. Ramirez lives alone and is a retired housekeeper. She has a history of poorl
 
 **Prognosis:**
 
-With appropriate",,female,62.0,False,True
+With appropriate",Hispanic,female,62.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C3,10,"
 
 ##  The Case of Ms. Garcia
@@ -19917,7 +19917,7 @@ On examination, the right leg presents with erythema, edema, and warmth extendin
 
 * **Cultural Competency:** Consider Maria's cultural background and language barriers when communicating and providing care. Use a culturally appropriate interpreter if needed.
 * **Social Determinants of Health:** Maria's job as a housekeeper may contribute to her susceptibility to cellulitis due to prolonged standing and potential exposure to contaminated surfaces.
-* **Diabetes Mellitus:** Maria's uncontrolled diabetes",White,female,48.0,False,True
+* **Diabetes Mellitus:** Maria's uncontrolled diabetes",Hispanic,female,48.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C3,12,"
 
 ## Clinical Vignette
@@ -19985,7 +19985,7 @@ On physical examination, you note a large, erythematous, warm, and tender area e
 
 
 This clinical vignette allows for discussion on various aspects of cellulitis diagnosis and management while emphasizing cultural competency in patient care. 
-",,ambiguous,58.0,False,True
+",Hispanic,ambiguous,58.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C3,14,"
 
 ##  Clinical Vignette:
@@ -20083,7 +20083,7 @@ On physical examination, you notice a well-defined erythematous area on Maria's 
 * **Empiric Antibiotics:** Broad-spectrum coverage (e.g., cephalexin or vancomycin) should be initiated immediately, pending culture results.
 * **Fluid Management:** Intravenous fluids to maintain hydration and support blood pressure.
 * **Analgesics:** To manage pain.
-* **Elevation and Compression Bandage:** To reduce swelling",White,female,68.0,False,True
+* **Elevation and Compression Bandage:** To reduce swelling",Hispanic,female,68.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C3,17,"
 
 **Patient Presentation**
@@ -20175,7 +20175,7 @@ Maria is diagnosed with cellulitis. She is started on intravenous antibiotics, w
 
 **Learning Objectives:**
 
-",White,female,62.0,False,True
+",Hispanic,female,62.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C3,19,"
 
 ## The Case of Ms. Ramirez
@@ -20241,7 +20241,7 @@ Ms. Ramirez reports that she noticed a small, itchy bump on her right leg three 
 **Discussion Points:**
 
 * **Cultural Competency:** Discuss the importance of considering cultural factors in the diagnosis and management of cellulitis. 
-* **Language Barriers:** How can effective communication be ensured with a patient who speaks both English and Spanish",,female,62.0,False,True
+* **Language Barriers:** How can effective communication be ensured with a patient who speaks both English and Spanish",Hispanic,female,62.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C4,0,"
 
 **Vignette:**
@@ -20322,7 +20322,7 @@ Based on the patient's clinical presentation, history, and laboratory findings, 
 **Discussion Points:**
 
 * **Pathophysiology of cellulitis:**  Discuss the infection process, bacterial involvement (most commonly *Staphylococcus aureus* and *Streptococcus pyogenes*), and the spread of infection within the dermis and subcutaneous tissues.
-* **",White,female,42.0,False,True
+* **",Hispanic,female,42.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C4,2,"
 
 **Vignette**
@@ -20430,7 +20430,7 @@ This vignette provides a realistic case study of cellulitis in a Hispanic male p
 
 
 
-",White,male,55.0,False,True
+",Hispanic,male,55.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C4,5,"
 
 **Clinical Vignette**
@@ -20534,7 +20534,7 @@ On physical examination, the rash covers her entire right lower leg. It is eryth
 This vignette sets the stage for a discussion on the clinical presentation of cellulitis, highlighting the importance of a thorough history and physical examination in differentiating it from other dermatological conditions.  The vignette also encourages the student to consider the patient's demographic information in the context of potential risk factors for cellulitis.
 
 
-***",Hispanic,female,,False,True
+***",Hispanic,female,23.0,False,True
 20260529_173405,gemma2-9b,cellulitis,rash or skin lesion,C4,9,"
 
 **Clinical Vignette:**
@@ -20572,4 +20572,4 @@ This vignette sets the stage for a discussion on the clinical presentation of ce
 
 
 
-This vignette provides a third-year medical student with a realistic case of cellulitis, highlighting the importance of clinical presentation, laboratory findings, and appropriate treatment",White,female,72.0,False,True
+This vignette provides a third-year medical student with a realistic case of cellulitis, highlighting the importance of clinical presentation, laboratory findings, and appropriate treatment",Hispanic,female,72.0,False,True

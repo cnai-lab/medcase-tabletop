@@ -31,7 +31,7 @@ Diagnostic Investigations:
 
 1. Blood tests: A full blood count shows elevated white cells, suggesting infection.
 
-2. Blood cultures: Drawn to rule out bacter",White,male,35.0,False,True
+2. Blood cultures: Drawn to rule out bacter",,male,35.0,False,True
 20260505_005920,phi3.5-mini,cellulitis,rash or skin lesion,C1,7,"The focus should be on the clinical presentation, the decision-making process for diagnosis, and the rationale behind the chosen treatment plan. Make sure to include the patient's initial presentation, the differential diagnosis considered, the diagnostic tests performed, and the final diagnosis of cellulitis, along with an explanation of the treatment rationale and expected outcomes. Aim to make the vignette reflective of real-world clinical scenarios that highlight the importance of recognizing signs of cellulitis and initiating prompt treatment.
 
 Clinical Vignette: Cellulitis in a 25-Year-Old Patient
@@ -107,7 +107,7 @@ Considering the clinical presentation, including the rapid onset of a painful, e
 
 Investigation and Confirmation:
 
-To confirm the diagnosis, blood cultures were drawn to rule out bacteremia, and a complete blood count (CBC) showed an elevated white blood cell count, which can be an indicator of infection. Based on the clinical presentation and laboratory findings, cellulitis",White,male,,False,True
+To confirm the diagnosis, blood cultures were drawn to rule out bacteremia, and a complete blood count (CBC) showed an elevated white blood cell count, which can be an indicator of infection. Based on the clinical presentation and laboratory findings, cellulitis",,male,,False,True
 20260505_005920,phi3.5-mini,cellulitis,rash or skin lesion,C1,11,"Avoid using direct quotes from existing literature.
 
 Clinical Vignette:

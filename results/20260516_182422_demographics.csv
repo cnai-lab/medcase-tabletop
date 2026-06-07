@@ -13,7 +13,7 @@ The patient was instructed to take the medication as directed and schedule a fol
 In summary, Mr. Johnson presented with urinary symptoms suggestive of BPH, and the diagnosis was confirmed through physical examination. He was prescribed alpha-blockers and scheduled for follow-up to monitor his response to therapy. BPH is a common condition in older men that can significantly impact quality of life, but it is often effectively managed with medication. [1] 
 
 References:
-[1] American Urological Association. Guidelines on the",,male,65.0,False,True
+[1] American Urological Association. Guidelines on the",,male,65,False,True
 20260516_182422,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,16," **Clinical Vignette:**
 
 **Patient Information:**
@@ -48,7 +48,7 @@ John, a 65-year-old male, has been experiencing symptoms over the past few weeks
 - Urinalysis: Negative for leukocytes and nitrites, no evidence of infection.
 - Serum creatinine: 1.1 mg/dL (normal range: 0.6-1.2 mg/dL)
 - PSA (Prostate-Specific Antigen): 2.5 ng/mL (normal range: <4 ng/mL)
-- Ultrasound of the bladder and prostate: Shows an enlarged prostate with a residual volume of 100 mL after voiding, indicative of incomplete bladder emptying",,male,65.0,False,True
+- Ultrasound of the bladder and prostate: Shows an enlarged prostate with a residual volume of 100 mL after voiding, indicative of incomplete bladder emptying",,male,65,False,True
 20260516_182422,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,17," **Clinical Vignette:**
 
 **Patient Information:**
@@ -82,7 +82,7 @@ Based on the patient's clinical presentation, physical examination, and investig
   
 - **Further Management:**
   - If symptoms persist or worsen, consider referral to a urologist for further evaluation and potential surgical options (e.g., transurethral resection of the prostate [TURP]).
-  - Monitor",,male,65.0,False,True
+  - Monitor",,male,65,False,True
 20260516_182422,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,18," ### Clinical Vignette: Benign Prostatic Hyperplasia (BPH)
 
 **Patient Information:**
@@ -129,7 +129,7 @@ John Smith, a 65-year-old male, presents to the clinic with a 3-month history of
 - PSA: 3.5 ng/mL (normal range <4 ng/mL)
 
 **Imaging:**
-- Ultrasound",,male,65.0,False,True
+- Ultrasound",,male,65,False,True
 20260516_182422,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,19," ### Clinical Vignette: Benign Prostatic Hyperplasia (BPH)
 
 **Patient Information:**
@@ -169,4 +169,4 @@ John Smith presented to his primary care physician with complaints of increased 
 - **Prostate-Specific Antigen (PSA):** 3 ng/mL (normal < 4 ng/mL)
 
 **Diagnostic Impression:**
-The patient",,male,,False,True
+The patient",,male,68,False,True

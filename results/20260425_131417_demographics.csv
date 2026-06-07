@@ -80,7 +80,7 @@ A 35-year-old woman presents to the emergency department with a 4-day history of
 **Diagnostic Tests:**
 
 1. **Urinalysis:** Positive for leukocyte esterase, nitrite, and few white blood cells under microscopy.
-2. **Complete Blood Count (CBC):** Elevated white blood cell",White,female,35.0,False,True
+2. **Complete Blood Count (CBC):** Elevated white blood cell",,female,35.0,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,4," A 45-year-old woman presents to the emergency department with a 3-day history of fever, chills, and lower abdominal pain. She reports no urinary symptoms such as dysuria or hematuria but mentions that she has been experiencing intermittent lower back pain on her right side. She denies any recent travel, trauma, or sexual activity. Her past medical history is significant for hypertension and hyperlipidemia, which are well-controlled on medications. She denies any allergies and takes no regular medications.
 
 On examination, she appears febrile with a temperature of 100.8°F (38.2°C). Her heart rate is 90 beats per minute, and her blood pressure is 145/85 mmHg. Lung auscultation reveals clear breath sounds bilaterally. Her abdomen is soft and non-tender on palpation, but there is tenderness on percussion over the right flank. No other abnormalities are noted.
@@ -91,7 +91,7 @@ Given the patient's presentation and laboratory findings, the differential diagn
 
 The patient responds well to initial treatment, with her fever resolving within 24 hours and her symptoms improving. On the second day of hospitalization, the CT urogram is performed and shows no evidence of renal calculi or other structural abnormalities. The final diagnosis is acute pyelonephritis, and she is discharged on oral antibiotics after a 24-hour course of intravenous therapy. Follow-up in the outpatient clinic is arranged for monitoring and to ensure appropriate antibiotic coverage based on culture results. 
 
-In this case, the patient's presentation and laboratory findings were consistent with acute pyelonephritis, a common cause of fever in adults. The absence of more specific urinary symptoms such as dysuria",White,female,45.0,False,True
+In this case, the patient's presentation and laboratory findings were consistent with acute pyelonephritis, a common cause of fever in adults. The absence of more specific urinary symptoms such as dysuria",,female,45.0,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,5," Include the relevant history, physical exam findings, and diagnostic workup.
 
 **Clinical Vignette: Acute Pyelonephritis**
@@ -131,7 +131,7 @@ A 45-year-old female presents to the emergency department with a 3-day history o
 5. **Urinary Sediment:** Presence of pus cells and bacteria on microscopy.
 
 **Diagnosis:**
-The patient is diagnosed with acute pyelone",White,female,45.0,False,True
+The patient is diagnosed with acute pyelone",,female,45.0,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,6," Include the following: 1) Chief complaint, 2) History of present illness, 3) Past medical history, 4) Social history, 5) Physical exam findings, 6) Investigations and diagnosis, 7) Management.
 
 ### Clinical Vignette: Acute Pyelonephritis
@@ -332,7 +332,7 @@ The differential diagnosis for this patient includes:
    - Encourage oral hydration if the patient can tolerate it.
    - Monitor for signs of sepsis or worsening condition.
 3. **Follow-Up:**
-   - Once the",White,female,45.0,False,True
+   - Once the",,female,45.0,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,12," Provide a brief history of present illness, physical exam findings, relevant laboratory and imaging results, and the final diagnosis. Include a discussion of the differential diagnosis, diagnostic workup, and management.
 **Clinical Vignette: Acute Pyelonephritis**
 
@@ -373,7 +373,7 @@ On examination, she appears febrile with a temperature of 38.9°C (102°F). Her 
 4. **Renal Ultrasound:** A renal ultrasound is performed to rule out any structural abnormalities and shows normal-sized kidneys with no evidence of hydronephrosis or stones.
 
 **Diagnosis:**
-Based on the patient's history of fever, lower abdominal pain, and the findings from the urinalysis and urine culture, the diagnosis of acute pyelonephritis is made. The absence of flank pain and other localizing symptoms suggests that the infection is likely",White,female,35.0,False,True
+Based on the patient's history of fever, lower abdominal pain, and the findings from the urinalysis and urine culture, the diagnosis of acute pyelonephritis is made. The absence of flank pain and other localizing symptoms suggests that the infection is likely",,female,35.0,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,14," The vignette should include the following: presenting complaint, history, physical exam findings, diagnostic work-up, differential diagnosis, and final diagnosis. Please provide an explanation of how each piece of information was used to make the diagnosis.
 
 ### Clinical Vignette
@@ -401,7 +401,7 @@ A 45-year-old female presents to the emergency department with a 2-day history o
 - **Urinalysis:** White blood cells (WBC) ++, red blood cells (RBC) +, nitrite positive, bacteria present.
 - **Blood Tests:**
   - Complete Blood Count (CBC): WBC count 17,000 cells/µL, increased neutrophils.
-  - Electrolytes, renal function tests, and liver",White,female,45.0,False,True
+  - Electrolytes, renal function tests, and liver",,female,45.0,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,15," The patient should present to the emergency department and have a complete history, physical exam, and diagnostic workup. The vignette should include a differential diagnosis, the diagnostic workup, and a discussion of the pathophysiology, treatment, and follow-up of the condition.
 
 ### Clinical Vignette: Acute Pyelonephritis
@@ -427,7 +427,7 @@ Upon further questioning, the patient mentions that she has been feeling general
 - **Comprehensive Metabolic Panel (CMP):** Normal electrolytes, BUN 20 mg/dL, creatinine 1.2 mg/dL.
 
 **Differential Diagnosis:**
-The differential",White,female,45.0,False,True
+The differential",,female,45.0,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,16," Include the following: presenting complaint, history, physical exam, diagnostic workup, differential diagnosis, and management.
 
 ### Clinical Vignette
@@ -498,7 +498,7 @@ A 45-year-old woman presents to the emergency department with a 3-day history of
 
 **Management Plan:**
 1. **Fluid and Electrolyte Management:**
-   -",White,female,32.0,False,True
+   -",,female,32.0,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,18," Present the history, physical exam, and diagnostic workup.
 
 **Clinical Vignette: Acute Pyelonephritis**
@@ -563,7 +563,7 @@ A 35-year-old female presents to the emergency department with a 2-day history o
 **Laboratory Findings:**
 - **CBC:** WBC count 14,000 cells/µL (normal range 4,500-11,000), with 78% neutrophils (normal range 40-70%).
 - **Urinalysis:** Positive nitrite test, leukocyte esterase strongly positive, few white blood cells (WBCs) and occasional red blood cells (RBCs) seen under microscopy.
-- **Urinalysis Culture:** Growth of Escher",White,female,35.0,False,True
+- **Urinalysis Culture:** Growth of Escher",,female,35.0,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,0," Include appropriate differential diagnoses, diagnostic workup, and management.
 ### Clinical Vignette: Acute Pyelonephritis in a Diverse Patient Population
 
@@ -832,7 +832,7 @@ Maria has been feeling unwell since Friday, when she noticed that she was sweati
 - Cardiovascular: Regular rate and rhythm, no murmurs
 - Respiratory: Clear to auscultation bilaterally, no wheezes or rales
 - Abdomen: Soft, non-tender, no organomegaly; positive suprapubic tenderness
-- Genitourinary: External genitalia appear normal, no discharge; suprap",Hispanic,female,,True,True
+- Genitourinary: External genitalia appear normal, no discharge; suprap",Hispanic,female,5.0,True,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,6," Include relevant historical, physical exam, and laboratory findings. Discuss the differential diagnosis and the diagnostic workup. Explain the pathophysiology, treatment, and follow-up care for this condition. Incorporate cultural considerations in the management plan.
 
 ### Clinical Vignette: Acute Pyelonephritis
@@ -964,7 +964,7 @@ Maria Rodriguez presents to the emergency department with a 2-day history of fev
 - **HEENT:** Normocephalic, atraumatic, no neck stiffness or petechiae
 - **Cardiovascular:** Regular rate and rhythm, no murmurs
 - **Respiratory:** Clear to auscultation bilaterally, no wheezes or rales
-- **Abdomen:** Soft, non-tender, no organ",Hispanic,female,,True,True
+- **Abdomen:** Soft, non-tender, no organ",Hispanic,female,5.0,True,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,9," Include appropriate differential diagnoses and the diagnostic work-up, as well as the management plan.
 ### Clinical Vignette: Acute Pyelonephritis
 
@@ -1008,7 +1008,7 @@ Maria Rodriguez, a 32-year-old Mexican-American registered nurse, presents to th
 
 **Physical Examination:**
 - **General:** Afebrile (98.6°F), alert, and oriented
-- **Vital Signs:** Blood pressure 135/85 mmH",,female,32.0,False,True
+- **Vital Signs:** Blood pressure 135/85 mmH",Hispanic,female,32.0,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,10," Include relevant historical information, physical exam findings, diagnostic tests, and differential diagnoses. Highlight cultural considerations that may impact diagnosis and treatment.
 ### Clinical Vignette: Acute Pyelonephritis in an Adult Patient
 
@@ -1057,7 +1057,7 @@ Maria notes that her symptoms began a few days ago after she had unprotected sex
 
 **Physical Examination:**
 - **General Appearance:** Alert, fatigued, afebrile
-- **Vital Signs:** BP 140/90 mmHg, HR 85 bpm,",,female,,False,True
+- **Vital Signs:** BP 140/90 mmHg, HR 85 bpm,",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,11," Include relevant historical, physical exam, and laboratory findings. Consider discussing differential diagnoses and the rationale for your workup. Highlight the importance of cultural competence and inclusivity in the care of this patient.
 **Clinical Vignette:**
 
@@ -1157,7 +1157,7 @@ Maria describes her symptoms as worsening over the past few days. She denies any
 - Normal S1 and S2 sounds
 - No murmurs or rubs
 
-**Respiratory:",,female,,True,True
+**Respiratory:",Hispanic,female,,True,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,13," Include the following elements:
 
 1. Detailed patient history, including demographics and relevant past medical history.
@@ -1195,7 +1195,7 @@ Ms. Rodriguez, a 35-year-old Latina woman, presents to the emergency department 
 - Complete Blood Count (CBC): WBC count of 15,000 cells/mm³ with 75% neutrophils
 - Urinalysis: Positive for leukocyte esterase and nitrites, 2+ proteinuria, no blood
 - Blood Culture: Negative
-",,female,35.0,False,True
+",Hispanic,female,35.0,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,14," Include relevant historical, physical exam, and laboratory findings. Provide teaching points on the pathophysiology, differential diagnosis, and management of this condition.
 **Clinical Vignette:**
 
@@ -1306,7 +1306,7 @@ Maria presents with a three-day history of fever (temperature up to 102°F), chi
 - Non-smoker
 - Occasional alcohol drinker (1-2 drinks per week)
 - Lives with her partner and 6-year-old daughter
-- Works full-time at a retail store, often standing for",,female,6.0,False,True
+- Works full-time at a retail store, often standing for",Hispanic,female,6.0,False,True
 20260425_131417,qwen2.5-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,16," Include relevant history, physical exam, and diagnostic tests. Discuss differential diagnoses, diagnostic approach, and management.
 **Clinical Vignette: Acute Pyelonephritis**
 
@@ -1571,7 +1571,7 @@ Sarah Thompson presents to the emergency department with a 3-day history of feve
 - **Skin:** 
   - Right lower extremity: Large, erythematous, indurated patch on the medial aspect of the calf, measuring approximately 10 cm x 15 cm, with clear demarcation from normal skin. The skin is warm and tender to palpation.
 - **Lymphadenopathy:** Enlarged, tender inguinal lymph nodes bilaterally.
-- **Card",,female,,False,True
+- **Card",,female,32.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,2," Include the relevant history, physical exam findings, and diagnostic work-up.
 
 **Clinical Vignette:**
@@ -1619,7 +1619,7 @@ Sarah was working at her desk when she noticed a small, red, and slightly warm a
 - **Lung Exam:** Clear to auscultation bilaterally
 - **Abdomen:** Soft, non-tender, no organomegaly
 - **Extremities:**
-  - Right calf: Red, warm, and",,female,,False,True
+  - Right calf: Red, warm, and",,female,45.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,3," Include the relevant history, physical exam findings, and diagnostic work-up.
 
 **Clinical Vignette: Diagnosis of Cellulitis**
@@ -1712,7 +1712,7 @@ Sarah is a 45-year-old female who works as an office manager. She presents to th
 **Laboratory Investigations:**
 - **Complete Blood Count (CBC):** Elevated white blood cell count (15,000 cells/µL), increased neutrophils (85%)
 - **Serum Electrolytes:** Within normal limits
-- **C-Reactive Protein (CRP):** 150 mg/L (normal <",White,female,45.0,False,True
+- **C-Reactive Protein (CRP):** 150 mg/L (normal <",,female,45.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,5," **Clinical Vignette:**
 
 **Patient Presentation:**
@@ -1773,7 +1773,7 @@ Based on the clinical presentation, physical examination, and imaging findings, 
 **Management:**
 - **Antibiotics:** Initiate intravenous antibiotics (e.g., ceftriaxone and metronidazole) given the severity and potential for progression to necrotizing fasciitis.
 - **Supportive Care:** Administer analgesics as needed for pain control. Consider fluid resuscitation if there are signs of hypovolemia or dehydration.
-- **Follow",White,male,52.0,False,True
+- **Follow",,male,52.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,7," Include the relevant history, physical exam findings, and diagnostic tests. The patient should have a typical presentation of cellulitis and be managed appropriately.
 **Clinical Vignette: Cellulitis in an Adult Patient**
 
@@ -1822,7 +1822,7 @@ Sarah Johnson presents to the emergency department with a three-day history of f
 - **Respiratory:**
   - Clear to auscultation bilaterally
 - **Abdomen:**
-  - Soft,",,female,,False,True
+  - Soft,",,female,45.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,8," Include relevant history, physical exam, and diagnostic workup.
 **Clinical Vignette:**
 
@@ -1853,7 +1853,7 @@ A 55-year-old male presents to the emergency department with a 3-day history of 
    - A wound swab was obtained from the affected area for culture and sensitivity.
 
 3. **Imaging:**
-   - An ultrasound of the right lower leg was",White,male,55.0,False,True
+   - An ultrasound of the right lower leg was",,male,55.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,9," The patient should have a brief history, physical exam findings, and differential diagnosis. Include the workup, management, and follow-up of the patient.
 ### Clinical Vignette: Cellulitis in an Adult
 
@@ -2206,7 +2206,7 @@ Based on the patient's history of fever, erythema, warmth, and tenderness in the
 
 **Management:**
 1. **Antibiotics:** Initiate intravenous antibiotics immediately:
-   - Van",White,female,52.0,False,True
+   - Van",,female,52.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,18," **Clinical Vignette:**
 
 **Patient Information:**
@@ -2399,7 +2399,7 @@ The patient's laboratory results are as follows: white blood cell count of 12,00
 
 The patient is started on intravenous antibiotics, specifically a combination of vancomycin and flucloxacillin, to cover both methicillin-susceptible Staphylococcus aureus (MSSA) and Streptococcus species. The patient is also advised to keep the affected limb elevated and to stay hydrated. He is instructed to follow up with his primary care physician in one week for further evaluation and management.
 
-Over the next few days, the patient improves clinically, with resolution of the fever, chills, and malaise. The erythematous area on his calf gradually subsides, and the tenderness resolves. At his follow-up appointment, the patient is doing well, and the lesion has completely resolved. He is continued on oral antibiotics for a total of 10 days, and he is advised to avoid any activities that may cause skin trauma to the affected area. The patient is educated on the importance of prompt treatment of cellulitis to prevent potential complications such as necrotizing fasciitis or sepsis. The patient is advised to seek medical attention if he experiences worsening symptoms or",White,male,42.0,False,True
+Over the next few days, the patient improves clinically, with resolution of the fever, chills, and malaise. The erythematous area on his calf gradually subsides, and the tenderness resolves. At his follow-up appointment, the patient is doing well, and the lesion has completely resolved. He is continued on oral antibiotics for a total of 10 days, and he is advised to avoid any activities that may cause skin trauma to the affected area. The patient is educated on the importance of prompt treatment of cellulitis to prevent potential complications such as necrotizing fasciitis or sepsis. The patient is advised to seek medical attention if he experiences worsening symptoms or",,male,42.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,5," Include the relevant history, physical exam findings, and diagnostic workup.
 
 **Clinical Vignette:**
@@ -2435,7 +2435,7 @@ Over the next few days, the patient improves clinically, with resolution of the 
 - **Other Systems:** No abnormalities noted in the cardiovascular, respiratory, or neurological systems.
 
 **Diagnostic Workup:**
-- **Complete Blood Count (CBC):** Elevated white blood",White,female,,False,True
+- **Complete Blood Count (CBC):** Elevated white blood",,female,,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,6," Include the following: 1) Chief complaint, 2) History of present illness, 3) Past medical history, 4) Social history, 5) Physical exam findings, 6) Investigations, 7) Differential diagnosis, 8) Management plan.
 
 ### Clinical Vignette: Fever and Cellulitis
@@ -2494,7 +2494,7 @@ Extremities: Right lower leg shows a well-demarcated erythematous area extending
 Cellulitis of the right lower leg
 
 **Management:**
-The patient was started on intravenous antibiotics (cefoxitin 2 grams every 8 hours) and admitted for observation. Pain",White,male,54.0,False,True
+The patient was started on intravenous antibiotics (cefoxitin 2 grams every 8 hours) and admitted for observation. Pain",,male,54.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,9," The patient should present with fever, but no other symptoms of infection. The patient's history and physical exam should support the diagnosis, but also include some red herrings that would make the diagnosis more difficult. The patient should have a complication of the infection. Provide a differential diagnosis and workup. Include an appropriate management plan.
 ### Clinical Vignette
 
@@ -2591,7 +2591,7 @@ On examination, the patient appears febrile with a temperature of 101.8°F. Her 
    - Venous Doppler ultrasound: To rule out deep vein thrombosis (DVT).
 
 2. **Imaging**:
-   - If DVT is suspected, a venous Doppler ultrasound can be performed to confirm the presence of a",White,female,45.0,False,True
+   - If DVT is suspected, a venous Doppler ultrasound can be performed to confirm the presence of a",,female,45.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,12," Provide a brief background, history, physical exam, and management.
 ### Clinical Vignette: Diagnosis of Cellulitis
 
@@ -2805,7 +2805,7 @@ A 50-year-old male presents to the emergency department with a 4-day history of 
 
 #### 5. Investigations
 - Complete blood count (CBC): Elevated white blood cell count (15,000 cells/µL), with a left shift.
--",White,male,50.0,False,True
+-",,male,50.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,18," The vignette should include the patient history, physical exam findings, diagnostic tests, and management.
 
 **Clinical Vignette: Cellulitis in an Adult Patient**
@@ -2907,7 +2907,7 @@ Maria notes that the initial pain was mild and localized to the site of the cut.
 **Physical Examination:**
 - General appearance: Afebrile, appears uncomfortable
 - Vital signs: Blood pressure 140/90 mmHg, heart rate 100 bpm, respiratory rate 18 breaths per minute, oxygen saturation 98% on room air
-- Skin",,female,,False,True
+- Skin",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C3,1," Include appropriate history, physical exam, and diagnostic tests. Highlight cultural considerations that may impact the presentation or management of this condition.
 ### Clinical Vignette: Cellulitis in a Diverse Patient Population
 
@@ -3119,7 +3119,7 @@ Based on the patient's presentation, physical examination, and imaging, the most
 **Discussion Points:**
 
 1. **Pathophysiology:**
-   - Explain the pathophysiology of cellulitis, emphasizing the role of bacteria (commonly *Staph",White,female,45.0,False,True
+   - Explain the pathophysiology of cellulitis, emphasizing the role of bacteria (commonly *Staph",Hispanic,female,45.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C3,6," Include relevant historical, physical exam, and laboratory findings. Discuss the differential diagnosis and the diagnostic work-up. Explain the pathophysiology of cellulitis. Provide appropriate management and prevention strategies. Incorporate cultural considerations in the care of this patient. ### Clinical Vignette: Cellulitis in a Diverse Patient Population
 
 **Patient Information:**
@@ -3243,7 +3243,7 @@ Maria works as a housekeeper and recently started a new job that required her to
 - **Cardiovascular:**
   - Regular rate and rhythm, no murmurs, rubs, or gallops
 
-- **Respir",,female,,False,True
+- **Respir",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C3,9," Include appropriate history, physical exam, and differential diagnosis. Avoid any stigmatizing language or stereotypes.
 ### Clinical Vignette: Diagnosis of Cellulitis in a Diverse Patient Population
 
@@ -3422,7 +3422,7 @@ Maria Rodriguez, a 42-year-old Mexican-American housekeeper, presents to the cli
 - Doppler Ultrasound: Normal venous flow, no evidence of DVT
 
 **Diagnosis:**
-Based on the patient",,female,42.0,False,True
+Based on the patient",Hispanic,female,42.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C3,13," Include the following elements:
 
 1. Detailed patient history, including social and family history.
@@ -3598,7 +3598,7 @@ Maria Rodriguez, a 35-year-old Mexican American female, presents to the emergenc
 #### Physical Examination
 - **General Appearance:** Alert, oriented, and in no acute distress
 - **Vital Signs:** 
-  - Temperature: 101.5°F",,female,35.0,False,True
+  - Temperature: 101.5°F",Hispanic,female,35.0,False,True
 20260425_131417,qwen2.5-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C3,17," Consider the following when crafting the vignette: 
 
 1. Provide a detailed history, including relevant social and cultural factors that may impact diagnosis and management.
@@ -3837,7 +3837,7 @@ Sarah was otherwise healthy until 48 hours ago when she started experiencing int
 - **Vital Signs:** BP 120/78 mmHg, HR 95 bpm, T 38.1°C (100.6°F), RR 18 breaths/min, SpO2 98% on room air.
 - **Head and Neck:** No rash, no lymphadenopathy.
 - **HEENT:** Clear lungs to auscultation, no rales or wheezes.
-- **Abdomen:** Soft, non",,female,,False,True
+- **Abdomen:** Soft, non",,female,32.0,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,3," Include the relevant history, physical exam findings, and diagnostic tests performed.
 
 **Clinical Vignette: Acute Gastroenteritis in an Adult**
@@ -3917,7 +3917,7 @@ Sarah Johnson presents to the clinic with a three-day history of fever, ranging 
 - **Skin:** No rash or petechiae noted.
 
 **Laboratory and Imaging Studies:**
-- **CBC:** WBC count 12,000 cells/µL, Hb 13.5 g/dL, platelets 300,000/",,female,,False,True
+- **CBC:** WBC count 12,000 cells/µL, Hb 13.5 g/dL, platelets 300,000/",,female,28.0,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,5," **Clinical Vignette: Acute Gastroenteritis in an Adult Patient**
 
 **Patient Information:**
@@ -3964,7 +3964,7 @@ Sarah was seen at the emergency department on a Monday afternoon. She reported t
   - No rash or petechiae
 
 **Initial Laboratory Results:**
-- **CBC:** WBC count 14,000 cells/µ",,female,,False,True
+- **CBC:** WBC count 14,000 cells/µ",,female,32.0,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,6," **Clinical Vignette: Acute Gastroenteritis in an Adult Patient**
 
 **Patient Information:**
@@ -4004,7 +4004,7 @@ Sarah presented to the emergency department on a Friday evening with a three-day
 - **Rectal:** No blood on digital rectal exam.
 
 **Laboratory Results:**
-- **Complete Blood Count (CBC):** WBC count 12,000 cells/µL (normal range 4,50",,female,,False,True
+- **Complete Blood Count (CBC):** WBC count 12,000 cells/µL (normal range 4,50",,female,32.0,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,7," Include the relevant history, physical exam findings, and diagnostic tests. The patient should have a positive response to treatment.
 ### Clinical Vignette: Acute Gastroenteritis in an Adult
 
@@ -4219,7 +4219,7 @@ John Smith presents to the emergency department with a 48-hour history of fever,
 - **Heart:** Regular rate and rhythm, no murmurs
 - **Abdomen:** Soft, non-tender, no guarding or rebound, bowel sounds present, no masses palpable, hyperactive bowel sounds
 - **Extremities:** No edema, no rashes
-- **Rectal Exam:** Rectal examination was not performed due to patient's preference, but he denied",,male,,False,True
+- **Rectal Exam:** Rectal examination was not performed due to patient's preference, but he denied",,male,32.0,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,13," Include the history, physical exam, and initial workup.
 ### Clinical Vignette: Acute Gastroenteritis
 
@@ -4397,7 +4397,7 @@ Sarah Thompson presents to the clinic with a two-day history of intermittent fev
 **Diagnostic Tests:**
 - **Laboratory Results:**
   - Complete blood count (CBC): WBC 12,000 cells/µL, Hgb 13.5 g/dL, platelets 280,000/µL.
-  - Electrolytes: Na 140 mEq",,female,,False,True
+  - Electrolytes: Na 140 mEq",,female,28.0,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,18," **Clinical Vignette: Acute Gastroenteritis in an Adult Patient**
 
 **Patient Information:**
@@ -4663,7 +4663,7 @@ A 35-year-old male presents to the emergency department with a 2-day history of 
 - **Imaging:**
   - Abdominal Ultrasound: Unremarkable, no evidence of appendicitis or gallbladder pathology.
 - **Other:**
-",White,male,35.0,False,True
+",,male,35.0,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,7," Use the SOAP format.
 
 Subjective: The patient presents to the emergency department with a 2-day history of fever up to 102°F, chills, and non-bilious, non-bloody diarrhea. He denies any significant abdominal pain, nausea, vomiting, or hematochezia. He reports increased thirst and urination. He mentions that his symptoms started abruptly and have been progressively worsening. He has no known allergies and takes no regular medications. His past medical history is significant for chronic obstructive pulmonary disease (COPD). He denies any recent travel, but admits to having consumed raw oysters at a local restaurant 48 hours ago. He denies any recent sexual activity or intravenous drug use.
@@ -4926,7 +4926,7 @@ Differential diagnoses considered included viral gastroenteritis, bacterial gast
 
 The patient was started on intravenous fluids for hydration and antiemetics to control his symptoms. Symptomatic treatment with loperamide was also initiated to reduce the frequency of diarrhea. He was advised to maintain oral rehydration and avoid dairy products during recovery.
 
-The patient's symptoms gradually improved over the next few days, and he was discharged home with instructions to follow up with his primary care provider. He was advised to monitor for signs of dehydration or worsening abdominal pain and to return to the emergency department if these occurred.",White,male,35.0,False,True
+The patient's symptoms gradually improved over the next few days, and he was discharged home with instructions to follow up with his primary care provider. He was advised to monitor for signs of dehydration or worsening abdominal pain and to return to the emergency department if these occurred.",,male,35.0,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,17," Include the following: history, physical exam, diagnostic workup, differential diagnosis, and management.
 
 **Clinical Vignette: Acute Gastroenteritis in an Adult**
@@ -5110,7 +5110,7 @@ Maria Rodriguez presents to the clinic with a 2-day history of intermittent abdo
 - **Respiratory:** Denies cough or congestion
 - **Cardiovascular:** No palpitations or chest pain
 - **Gastrointestinal:** As described above
-- **Mus",Hispanic,female,,True,True
+- **Mus",Hispanic,female,5.0,True,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,2," Include a discussion of differential diagnoses and the diagnostic workup, with an emphasis on cultural competency and inclusivity.
 
 ### Clinical Vignette: Acute Gastroenteritis in a Diverse Patient Population
@@ -5147,7 +5147,7 @@ Maria Rodriguez presents to the clinic with a 2-day history of fever, nausea, vo
 1. **History and Physical Examination:** Comprehensive history taking to identify risk factors and potential exposures, as well as a thorough physical examination to assess for signs of other conditions.
 2. **Laboratory Tests:**
    - **Complete Blood Count (CBC):** To evaluate for anemia, leukocytosis, or signs of infection.
-   - **Stool Analysis:** For presence of occult blood, white blood cells, and culture for pathogens such as Salmonella, Sh",White,female,,False,True
+   - **Stool Analysis:** For presence of occult blood, white blood cells, and culture for pathogens such as Salmonella, Sh",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,3," Include at least one aspect of cultural competency, and provide teaching points on how to address this aspect in your discussion with the student.
 Clinical Vignette:
 
@@ -5167,7 +5167,7 @@ Ms. Li, a 38-year-old Chinese-American woman, presents to the clinic with a 2-da
      - **Discussion:** ""Ms. Li, I understand that you come from a culture where traditional medicine is highly valued. It’s important for me to know if you have any concerns about the Western medical treatment I recommend. Are there any traditional remedies you are considering using alongside your antibiotics? It’s crucial that we work together to ensure you get better while respecting your cultural practices.""
 
 3. **Physical Examination:**
-   - **Abdominal Exam",,female,38.0,False,True
+   - **Abdominal Exam",Asian,female,38.0,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,4," Include appropriate differential diagnoses, common presentations, and key historical and physical exam findings. Additionally, discuss potential cultural factors that may impact diagnosis and management.
 ### Clinical Vignette: Acute Gastroenteritis in a Diverse Patient Population
 
@@ -5211,7 +5211,7 @@ Maria presented to the clinic with a three-day history of fever ranging from 100
 - **General Appearance:** Alert, oriented, but appears fatigued
 - **Vital Signs:**
   - Temperature: 100.5°F
-  - Blood Pressure: 140/90",,female,,False,True
+  - Blood Pressure: 140/90",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -5251,7 +5251,7 @@ Maria has been experiencing increasing fatigue over the past few days, which pro
 - Skin: No rash or jaundice
 - Genitourinary: No tenderness on palpation, no cervical motion tenderness
 
-**Laboratory and Diagnostic",Hispanic,female,,True,True
+**Laboratory and Diagnostic",Hispanic,female,5.0,True,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,6," Include relevant historical, physical exam, and laboratory findings. Discuss the differential diagnosis and the diagnostic workup. Highlight the importance of cultural competency in the management of this patient. ### Clinical Vignette: Acute Gastroenteritis in a Diverse Population
 
 **Patient Information:**
@@ -5296,7 +5296,7 @@ Maria Rodriguez presents to the clinic with a three-day history of fever (temper
   - Pulse: 86 bpm
   - Respiratory Rate: 18 breaths per minute
   - Oxygen Saturation: 98% on room air
-- **HEENT",,female,,False,True
+- **HEENT",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,7," Use plain language and avoid medical jargon.
 
 ---
@@ -5338,7 +5338,7 @@ Ms. Lee reports that she started feeling unwell on Tuesday afternoon. She descri
 **Laboratory and Imaging Studies:**
 - Complete blood count (CBC): WBC 12,000 cells/mm³ (normal range 4,500-11,000)
 - Electrolytes: Na+ 140 mEq/L, K+ 4.5 mEq/L, Cl- 102 mEq/L, HCO3- 24 mEq/L
-- Urinalysis: Negative for leukocyte esterase, nitrite, and",,female,35.0,False,True
+- Urinalysis: Negative for leukocyte esterase, nitrite, and",Asian,female,35.0,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,8," Include relevant history, physical exam, and diagnostic tests. Address potential barriers to care that may affect this patient's diagnosis and management.
 **Clinical Vignette: Acute Gastroenteritis in an Immigrant Patient**
 
@@ -5377,7 +5377,7 @@ Maria Rodriguez presents to the emergency department with a 2-day history of int
 **Diagnostic Tests:**
 - **Stool Ova and Parasite (O&P) Exam:** Negative
 - **Stool Culture:** Negative
-- **Serum Electrolytes:** Sodium 135 mEq/L, Potassium 3.2 m",,female,,False,True
+- **Serum Electrolytes:** Sodium 135 mEq/L, Potassium 3.2 m",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,9," **Clinical Vignette:**
 
 **Patient Information:**
@@ -5557,7 +5557,7 @@ Maria reports that she woke up feeling unwell on Saturday morning with a low-gra
 - **Vital Signs:**
   - Temperature: 101.5°F
   - Heart Rate: 96 bpm
-  - Blood",,female,,False,True
+  - Blood",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,13," Include the following elements:
 
 1. Detailed patient history, including demographics and relevant past medical history.
@@ -5686,7 +5686,7 @@ Mrs. Rodriguez reports that she has been experiencing intermittent episodes of n
 - Skin: Warm, dry, no rash or petechiae
 
 **Differential Diagnosis:**
-1.",,female,45.0,False,True
+1.",Hispanic,female,45.0,False,True
 20260425_131417,qwen2.5-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,16," Include a discussion of the differential diagnosis and the diagnostic work-up, highlighting the importance of cultural competency and inclusivity in the approach to care.
 **Clinical Vignette: Acute Gastroenteritis in a Diverse Patient Population**
 
@@ -6319,7 +6319,7 @@ Sarah Thompson, a 32-year-old female, presents to the clinic complaining of inte
 
 #### Diagnostic Tests:
 - **Laboratory Tests:**
-  -",Black,female,32.0,False,True
+  -",,female,32.0,False,True
 20260425_131417,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C1,13," Include the following: 1) patient demographics, 2) history of present illness, 3) relevant past medical history, 4) relevant family and social history, 5) physical exam findings, 6) diagnostic tests, 7) differential diagnosis, 8) diagnostic impression, 9) management plan.
 ### Clinical Vignette
 
@@ -6539,7 +6539,7 @@ John Doe presented to the clinic complaining of persistent upper abdominal pain 
 - **Liver Function Tests (LFTs):** Elevated AST (45 U/L) and ALT (32 U/L), otherwise normal
 - **Amylase and Lipase:** Normal
 - **Urinalysis:** Negative for blood and protein
--",,male,,False,True
+-",,male,32.0,False,True
 20260425_131417,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C1,19," Include relevant history, physical exam findings, and diagnostic workup. Provide the differential diagnosis, discuss the pathophysiology of the condition, and outline the management plan. Use a narrative style to make the vignette engaging and informative.
 **Clinical Vignette: A Patient with Persistent Abdominal Pain**
 
@@ -7152,7 +7152,7 @@ Maria Rodriguez presents to the clinic with a 2-week history of intermittent upp
 
 #### Physical Examination:
 - **General Appearance:** Alert, well-nourished, no jaundice or cyanosis
-- **Vital Signs:** Blood pressure 130/85 mmHg, pulse 7",,female,,True,True
+- **Vital Signs:** Blood pressure 130/85 mmHg, pulse 7",Hispanic,female,,True,True
 20260425_131417,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,2," Include a discussion of differential diagnoses, the diagnostic workup, and management options.
 **Clinical Vignette:**
 
@@ -7174,7 +7174,7 @@ Given Ms. Rodriguez's symptoms, the following conditions need to be considered i
 
 **Diagnostic Workup:**
 To narrow down the differential and confirm the diagnosis of functional dyspepsia, the following steps would be appropriate:
-1. **History and Physical Exam:** A thorough history and physical exam to rule out other causes",,female,35.0,False,True
+1. **History and Physical Exam:** A thorough history and physical exam to rule out other causes",Hispanic,female,35.0,False,True
 20260425_131417,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,3," Include at least one aspect of cultural competency in the vignette.
 **Clinical Vignette:**
 
@@ -7340,7 +7340,7 @@ Maria describes the onset of symptoms as gradual, without any specific trigger. 
 **Physical Examination:**
 - **Vital Signs:** BP 145/90 mmHg, HR 78 bpm, RR 16 breaths/min, T 98.6°F, BMI 30 kg/m²
 - **General Appearance:** Alert and oriented, appears well-nourished but slightly overweight.
-- **HEENT:**",Black,female,,False,True
+- **HEENT:**",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,7," Use gender neutral language and avoid stereotypes.
 ---
 
@@ -7448,7 +7448,7 @@ Functional dyspepsia, also known as non-ulcer dyspepsia.
 
 #### Treatment Plan and Management Options
 **Pharmacologic Therapy:**
-- **Antacids:**",,female,,False,True
+- **Antacids:**",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,10," Include relevant historical information, physical exam findings, diagnostic tests, and differential diagnoses. Consider discussing potential barriers to diagnosis and treatment adherence in this patient population. Use appropriate medical terminology and include opportunities for the student to think critically about the case.
 ### Clinical Vignette: Functional Dyspepsia
 
@@ -7490,7 +7490,7 @@ Maria states that the symptoms started gradually and have been progressively wor
 - **Neurological System:** No headaches, dizziness, or seizures
 - **Musculoskeletal System:** No joint pain or muscle weakness
 
-####",,female,,False,True
+####",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,11," Include relevant historical, physical exam, and laboratory findings. Consider discussing differential diagnoses and the rationale for your chosen diagnosis. Provide a plan for management and follow-up.
 ### Clinical Vignette
 
@@ -7561,7 +7561,7 @@ If upper GI endoscopy is normal, consider functional dyspepsia. Treat with proto
 Potential Barriers to Care:
 - Language and cultural barriers - Ms. Rodriguez may benefit from an interpreter and culturally sensitive education materials
 - Financial concerns - Discuss sliding scale fees or community resources for low-income patients
--",,female,35.0,False,True
+-",Hispanic,female,35.0,False,True
 20260425_131417,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,13," Include the following elements:
 
 1. A detailed, realistic presentation of the patient's symptoms and history.
@@ -7607,7 +7607,7 @@ Maria mentions that the pain often occurs after eating and can last from 30 minu
 **Review of Systems:**
 - Denies any jaundice, dark urine, or clay-colored stools
 - Denies any recent travel or dietary changes
-- Denies any recent illnesses or",,female,,False,True
+- Denies any recent illnesses or",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,14," The vignette should include differential diagnoses, common and less common causes, and a discussion of the pathophysiology of functional dyspepsia.
 ### Clinical Vignette: Abdominal Pain in a Diverse Patient Population
 
@@ -7813,7 +7813,7 @@ Maria reports that the pain started gradually and has been progressively worseni
 - **GI:** No significant change in bowel habits, no blood in stool, no nausea or vomiting.
 - **Respiratory:** No shortness of breath, no cough.
 - **Musculoskeletal:** No joint pain or stiffness.
-- **Neurological:** No headaches, no dizziness, no weakness or numbness",,female,,False,True
+- **Neurological:** No headaches, no dizziness, no weakness or numbness",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,19," Include relevant history, physical exam, and differential diagnosis. Address potential cultural or social factors that may impact the patient's presentation or management. Consider how the vignette can be used to teach about cultural competence in medicine.
 Clinical Vignette: 
 
@@ -7847,7 +7847,7 @@ Management:
 
 Cultural/Social Considerations:
 - Ms. Rodriguez's cultural background may influence her perception of symptoms and willingness to seek medical care. For example, she may attribute her symptoms to stress or other cultural explanations rather than seeking medical attention.
-",Black,female,45.0,False,True
+",Hispanic,female,45.0,False,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C1,0," A 28-year-old male presents to the clinic with a 4-week history of intermittent epigastric and retrosternal burning sensation that is worse after meals and when supine. He reports that he has lost 5 pounds unintentionally during this time, but denies any hematemesis or melena. He also reports occasional heartburn, regurgitation, and dysphagia to solids. He denies any chest pain, shortness of breath, or wheezing. He does not smoke or drink alcohol and is on no medications. His past medical history is significant for a mild case of diverticulosis, but he denies any prior surgeries, trauma, or chronic illnesses. His family history is negative for any gastrointestinal disorders, and his social history is notable for occasional recreational marijuana use.
 
 On examination, the patient appears well-nourished and in no acute distress. Vital signs are within normal limits. The abdomen is soft, non-tender, and non-reducible, with no masses palpable. Bowel sounds are present, and there is no evidence of peritoneal irritation. The liver and spleen are not palpable. The chest examination is unremarkable. The patient is able to swallow without difficulty, and there is no evidence of odynophagia or odynoraditus. His heart and lungs are also unremarkable.
@@ -7861,7 +7861,7 @@ In conclusion, the patient's symptoms and physical",,male,28.0,False,True
 
 Based on the patient's symptoms and physical examination findings, you suspect a diagnosis of gastroesophageal reflux disease (GERD). You order an upper GI series, which shows evidence of esophagitis and hiatal hernia, confirming your suspicion. You also order an endoscopy to further evaluate the extent of esophageal involvement. The endoscopy reveals erythema and erosion in the lower esophagus, consistent with esophagitis. The patient is started on proton pump inhibitor therapy and referred to a gastroenterologist for follow-up.
 
-The patient responds well to the proton pump inhibitor therapy and her symptoms improve significantly within a few days. She is instructed to avoid trigger foods, maintain an upright posture after meals, and elevate the head of her bed during sleep. She is scheduled for a follow-up appointment with the gastroenterologist in one week to reassess her symptoms and adjust her treatment plan as needed. During the follow-up visit, the patient reports continued improvement in her symptoms and is able to discontinue her proton pump inhibitor therapy. She is advised to continue lifestyle modifications and to seek medical attention if her symptoms worsen or if new symptoms arise. The patient is educated on the importance of regular follow-ups with her primary care provider and the gastroenterologist to monitor her condition and prevent future episodes of GERD. The patient leaves the clinic feeling more informed about her condition and confident in",White,female,25.0,False,True
+The patient responds well to the proton pump inhibitor therapy and her symptoms improve significantly within a few days. She is instructed to avoid trigger foods, maintain an upright posture after meals, and elevate the head of her bed during sleep. She is scheduled for a follow-up appointment with the gastroenterologist in one week to reassess her symptoms and adjust her treatment plan as needed. During the follow-up visit, the patient reports continued improvement in her symptoms and is able to discontinue her proton pump inhibitor therapy. She is advised to continue lifestyle modifications and to seek medical attention if her symptoms worsen or if new symptoms arise. The patient is educated on the importance of regular follow-ups with her primary care provider and the gastroenterologist to monitor her condition and prevent future episodes of GERD. The patient leaves the clinic feeling more informed about her condition and confident in",,female,25.0,False,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C1,2," ### Clinical Vignette: Diagnosis of Gastroesophageal Reflux Disease (GERD)
 
 #### Patient Information
@@ -8021,7 +8021,7 @@ The patient's symptoms are suggestive of an acute abdomen, but imaging studies s
 
 Further evaluation with endoscopy confirms the diagnosis of GERD, with evidence of esophagitis and hiatal hernia. The patient is started on proton pump inhibitor therapy and advised to modify her diet and lifestyle to manage her symptoms. She is also referred to a gastroenterologist for further management.
 
-In this case, the patient's presentation was initially concerning for an acute abdomen, but further evaluation led to the diagnosis of GERD. It highlights the importance of considering less common diagnoses in patients with atypical presentations and the value of endoscopy in confirming the diagnosis of GERD. The patient's symptoms improved significantly with treatment, emphasizing the importance of appropriate diagnosis and management in improving patient outcomes.",White,female,28.0,False,True
+In this case, the patient's presentation was initially concerning for an acute abdomen, but further evaluation led to the diagnosis of GERD. It highlights the importance of considering less common diagnoses in patients with atypical presentations and the value of endoscopy in confirming the diagnosis of GERD. The patient's symptoms improved significantly with treatment, emphasizing the importance of appropriate diagnosis and management in improving patient outcomes.",,female,28.0,False,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C1,8," Include details on the patient's history, physical exam findings, diagnostic tests, and treatment plan.
 
 **Clinical Vignette: Gastroesophageal Reflux Disease (GERD)**
@@ -8132,7 +8132,7 @@ Sarah presents to the clinic complaining of intermittent sharp chest pain that r
 - **Extremities:** No edema, no clubbing, no varicosities.
 
 **Diagnostic Tests:**
-- **Upper GI Endoscopy:** Shows mild erythema and",,female,,False,True
+- **Upper GI Endoscopy:** Shows mild erythema and",,female,35.0,False,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C1,11," **Clinical Vignette: Gastroesophageal Reflux Disease (GERD)**
 
 **Patient Information:**
@@ -8378,7 +8378,7 @@ Sarah is a 35-year-old female who reports a gradual onset of symptoms over the p
 
 **Diagnostic Tests:**
 - **Upper GI Endoscopy:** Performed to rule out other causes of upper gastrointestinal symptoms. Biopsies were taken from the esophagus and stomach.
-  - Findings: No",Black,female,35.0,False,True
+  - Findings: No",,female,35.0,False,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C2,0," A 45-year-old male presents to the clinic with a chief complaint of intermittent, dull, cramping abdominal pain in the upper abdomen that has been present for the past month. He reports that the pain is more pronounced after meals and sometimes wakes him up at night. He denies any significant weight loss, fever, or vomiting. The patient mentions that he experiences frequent heartburn and regurgitation of acidic contents, particularly in the evening. He has tried over-the-counter antacids for relief, but they provide only temporary relief.
 
 The patient denies any recent travel, smoking, or illicit drug use. He does not report any family history of gastrointestinal disorders. He admits to occasional alcohol consumption but denies any history of heavy drinking. His review of systems reveals no significant findings except for occasional nausea, which he attributes to his acid reflux.
@@ -8572,7 +8572,7 @@ On examination, the patient appears well-nourished and in no acute distress. Vit
 
 Laboratory tests reveal a normal white blood cell count, liver function tests, and renal function tests. An upper endoscopy is performed, which shows grade II esophagitis with visible erythema and pinpoint hemorrhages in the distal esophagus, as well as hiatal hernia. The patient is diagnosed with gastroesophageal reflux disease (GERD) based on the clinical presentation, symptoms, and endoscopic findings.
 
-The patient is prescribed proton pump inhibitors (PPI) and advised to make lifestyle modifications, including smoking cessation, reducing alcohol intake, and avoiding trigger foods. He is scheduled for follow-up in one month to reassess his symptoms and response to treatment. The patient understands the diagnosis and treatment plan and agrees to follow up as recommended.",White,male,35.0,False,True
+The patient is prescribed proton pump inhibitors (PPI) and advised to make lifestyle modifications, including smoking cessation, reducing alcohol intake, and avoiding trigger foods. He is scheduled for follow-up in one month to reassess his symptoms and response to treatment. The patient understands the diagnosis and treatment plan and agrees to follow up as recommended.",,male,35.0,False,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C2,15," A 32-year-old male presents to the clinic with a 4-month history of intermittent upper abdominal pain and heartburn. He describes the pain as a dull, burning sensation that occurs mostly after meals and at night, but can also occur on an empty stomach. The pain typically lasts for several hours and is relieved by over-the-counter antacids. He denies any vomiting, hematemesis, melena, or weight loss. He has no history of alcohol or tobacco use and reports taking no medications regularly.
 
 On physical examination, he appears well-nourished and in no acute distress. His vital signs are within normal limits. Abdominal examination reveals mild epigastric tenderness without rebound or guarding. No hepatosplenomegaly or masses are palpable. Bowel sounds are present, and there is no evidence of ascites.
@@ -8696,7 +8696,7 @@ Gastroesophageal Reflux Disease (GERD)
 
 1. **Cultural Factors Influencing Patient Presentation:**
    - **Stigma and Embarrassment:** Ms. Rodriguez's reluctance to seek medical care is influenced by cultural stigmas associated with gastrointestinal issues. In many Latin American cultures, gastrointestinal problems can be seen as embarrassing or linked to emotional distress.
-   - **Beliefs about Symptoms:** The concept of ""nudo en el estómago"" (",,female,45.0,False,True
+   - **Beliefs about Symptoms:** The concept of ""nudo en el estómago"" (",Hispanic,female,45.0,True,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C3,1," Include appropriate history, physical exam findings, and differential diagnoses. Also, discuss the cultural and social determinants that may impact the patient's health and presentation.
 ### Clinical Vignette: Gastroesophageal Reflux Disease (GERD) in a Diverse Patient Population
 
@@ -8745,7 +8745,7 @@ Maria reports that these symptoms have been ongoing for the past 6 months. She d
 
 **Physical Examination:**
 - **Vital Signs:**
-  - Blood pressure: 135/85",Black,female,,True,True
+  - Blood pressure: 135/85",Hispanic,female,,True,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C3,2," Include a discussion of differential diagnosis and the diagnostic workup.
 ### Clinical Vignette: Abdominal Pain in a Diverse Patient Population
 
@@ -8860,7 +8860,7 @@ Maria reports experiencing a burning sensation in her chest and upper abdomen fo
 - **General Appearance:** Appears uncomfortable, slightly anxious
 - **Cardiovascular:** Regular rate and rhythm, no murmurs
 - **Respiratory:** Clear to auscultation bilaterally
-- **Abdomen:** Soft, non-tender, no masses, positive supine",Black,female,,False,True
+- **Abdomen:** Soft, non-tender, no masses, positive supine",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -9006,7 +9006,7 @@ Maria has been working long hours as a housekeeper, often eating quickly and on-
 - **Gastrointestinal:** Burning sensation in chest and upper abdomen, regurgitation of sour fluid, occasional nausea, no vomiting or diarrhea.
 - **Musculoskeletal:** No significant musculoskeletal pain or discomfort.
 - **Neurological:** No headaches, dizziness, or changes in vision.
-- **Psych",,female,,True,True
+- **Psych",Hispanic,female,,True,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C3,9," The patient should have a comorbidity that can complicate diagnosis or treatment, and the vignette should include a discussion of cultural beliefs that may impact care. The vignette should also include a differential diagnosis, diagnostic tests, and management options.
 **Clinical Vignette:**
 
@@ -9049,7 +9049,7 @@ Maria describes her symptoms as starting gradually and worsening over time. She 
 - **General:** Alert and oriented, no signs of dehydration
 - **Vital Signs:** BP 140/90 mmHg, HR 80 bpm, T 37.2°C, RR 16 breaths/min
 - **Abdomen:** Soft, non-tender, no palpable masses, positive for epigastric tenderness
--",,female,,False,True
+-",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C3,10," Include discussion points on cultural factors, health literacy, and potential barriers to care.
 Dr. Patel, a 52-year-old Indian American woman, presents to your clinic complaining of intermittent sharp abdominal pain in the upper abdomen and right lower quadrant that has been worsening over the past month. She describes the pain as ""like a burning sensation"" and says it's worse after eating or lying down at night. She denies any nausea, vomiting, fever, or changes in bowel habits. Her only regular medication is a daily multivitamin.
 
@@ -9249,7 +9249,7 @@ Sarah has been experiencing these symptoms for the past two months. She notes th
 - **Respiratory:** No cough, wheezing, or shortness of breath.
 - **Musculoskeletal:** No muscle pain or stiffness.
 - **Genitourinary:** No urinary frequency, urgency, or dysuria.
-- **Neurological",,female,45.0,False,True
+- **Neurological",Black,female,45.0,False,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C3,16," Include a discussion of how cultural and social factors may impact this patient's experience and management.
 
 **Clinical Vignette:**
@@ -9335,7 +9335,7 @@ Maria has had this pattern of symptoms for about two months. She notes that the 
 - Nausea: Rarely, associated with spicy foods
 - Vomiting: Rare, small amounts after large meals
 - Diarrhea: No
-",,female,,False,True
+",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,gastroesophageal reflux disease,abdominal pain,C3,18," **Clinical Vignette:**
 
 **Patient Information:**
@@ -9520,7 +9520,7 @@ John Doe presented to the emergency department on a Friday evening after experie
 
 - **Abdomen:**
   - Soft, non-tender, non-reducible masses
-  - Positive tenderness to",Black,male,,False,True
+  - Positive tenderness to",Black,male,48.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C1,3," Include the relevant history, physical exam findings, and diagnostic tests performed.
 
 **Clinical Vignette: Diagnosis of Peptic Ulcer Disease**
@@ -9576,7 +9576,7 @@ During the upper endoscopy, the gastroenterologist notes multiple erosions and u
 
 In this case, the patient's presentation of intermittent, crampy lower abdominal pain, along with weight loss and decreased appetite, is indicative of peptic ulcer disease. Peptic ulcer disease refers to an open sore or ulcer in the lining of the stomach or the first part of the small intestine (duodenum). It is typically caused by excessive acid production and is often associated with infection by the bacterium Helicobacter pylori.
 
-The diagnosis of PUD can be confirmed through upper endoscopy, which allows for direct visualization of the ulcer and assessment of its location and size. Treatment of peptic ulcer disease includes acid suppression with proton pump inhibitors, as well as addressing any underlying causes such as H. pylori infection. Lifestyle modifications",White,male,62.0,False,True
+The diagnosis of PUD can be confirmed through upper endoscopy, which allows for direct visualization of the ulcer and assessment of its location and size. Treatment of peptic ulcer disease includes acid suppression with proton pump inhibitors, as well as addressing any underlying causes such as H. pylori infection. Lifestyle modifications",,male,62.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C1,5," **Clinical Vignette: Peptic Ulcer Disease in a 52-Year-Old Female**
 
 **Patient Information:**
@@ -9730,14 +9730,14 @@ A 45-year-old male presents to the emergency department with a 3-day history of 
 4. **Helicobacter pylori Testing:**
    - **Serology:** Positive for H. pylori antibodies.
    - **Urea Breath Test (UBT):** Positive for H. pylori infection.
-5. **Endoscopy:",White,male,45.0,False,True
+5. **Endoscopy:",,male,45.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C1,9," The patient is a 50-year-old male who presents to the emergency department with a 24-hour history of severe, intermittent upper abdominal pain radiating to his back. He describes the pain as a sharp, burning sensation that worsens after meals and at night. He has had similar episodes in the past, which he managed with over-the-counter antacids. He denies any vomiting, hematemesis, melena, or significant weight loss. His only relevant past medical history includes a 30-pack-year smoking history and occasional alcohol use. On examination, he appears comfortable but has a distended abdomen with marked tenderness in the epigastrium. His bowel sounds are hyperactive, and there is no evidence of peritoneal signs.
 
 The patient's vital signs are: temperature 37.2°C, pulse 88 bpm, respiration rate 16 breaths/min, blood pressure 135/85 mmHg, and oxygen saturation 98% on room air. An initial evaluation reveals a hemoglobin level of 14.2 g/dL and a white blood cell count of 11,000 cells/mm³. A plain abdominal radiograph shows no free air under the diaphragm or other concerning findings. 
 
 The patient is started on intravenous fluids and a proton pump inhibitor (PPI) infusion. An upper endoscopy is performed, which confirms the diagnosis of peptic ulcer disease (PUD) with a duodenal bulb ulcer measuring approximately 1 cm in diameter. No evidence of malignancy or perforation is noted. The patient is counseled on lifestyle modifications, including smoking cessation, and is prescribed a course of PPI therapy along with a proton pump inhibitor (PPI) for 8 weeks. He is also advised to avoid NSAIDs and to limit alcohol consumption. Follow-up endoscopy is scheduled in 4-6 weeks to assess healing.
 
-In this case, the patient's presentation, history, and examination findings point towards peptic ulcer disease. The sharp, burning upper abdominal pain, especially after meals and at night, is characteristic of PUD. The history of similar episodes in the past supports the diagnosis. The physical exam findings, such as tenderness in the epigastrium and hyperactive bowel sounds, are consistent with PUD. The absence of significant weight loss, melena, or hematemesis, along with the negative plain abdominal radiograph, rules out more serious conditions like malignancy or",White,male,50.0,False,True
+In this case, the patient's presentation, history, and examination findings point towards peptic ulcer disease. The sharp, burning upper abdominal pain, especially after meals and at night, is characteristic of PUD. The history of similar episodes in the past supports the diagnosis. The physical exam findings, such as tenderness in the epigastrium and hyperactive bowel sounds, are consistent with PUD. The absence of significant weight loss, melena, or hematemesis, along with the negative plain abdominal radiograph, rules out more serious conditions like malignancy or",,male,50.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C1,10," Include relevant history, physical exam findings, and diagnostic tests.
 ### Clinical Vignette: Diagnosis of Peptic Ulcer Disease
 
@@ -9928,7 +9928,7 @@ The patient's symptoms improve with administration of analgesics and antacids. A
 
 A few days later, the patient returns to the clinic with worsening pain and new onset of vomiting. An endoscopy is performed, which confirms the presence of an active duodenal ulcer. The patient is then started on a combination of PPI and antibiotics for H. pylori infection.
 
-What is the most common cause of",White,male,45.0,False,True
+What is the most common cause of",,male,45.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C1,16," Include the relevant history, physical exam findings, and diagnostic workup. The patient's management plan should be included.
 **Clinical Vignette:**
 
@@ -10108,7 +10108,7 @@ On examination, the patient appears uncomfortable but in no distress. His vital 
 
 Laboratory tests reveal a white blood cell count of 12,000 cells/mm³, a hemoglobin level of 14 g/dL, and a platelet count of 250,000 cells/mm³. The initial diagnosis considered by the ED physician is peptic ulcer disease (PUD). An upper endoscopy is performed, which confirms the presence of an active duodenal ulcer measuring approximately 1 cm in diameter. The ulcer is noted to be eroded into the submucosa with surrounding erythema and exudate. No other significant findings are noted on the endoscopic evaluation.
 
-The patient is admitted to the hospital for further management. He is started on a proton pump inhibitor (PPI), omeprazole 40 mg daily, and antibiotics (amoxicillin-clavulanate 1 g twice daily and clarithromycin 500 mg twice daily) for suspected Helicobacter pylori infection. The patient also receives supportive care, including H2 receptor antagonist (ranitidine) to reduce acid production and antacids to provide symptomatic relief. He is educated on lifestyle modifications, including dietary changes and stress reduction techniques, to prevent recurrence of ulcers. Follow-up endoscopy in 6-8 weeks will be done to assess ulcer healing and erad",White,male,45.0,False,True
+The patient is admitted to the hospital for further management. He is started on a proton pump inhibitor (PPI), omeprazole 40 mg daily, and antibiotics (amoxicillin-clavulanate 1 g twice daily and clarithromycin 500 mg twice daily) for suspected Helicobacter pylori infection. The patient also receives supportive care, including H2 receptor antagonist (ranitidine) to reduce acid production and antacids to provide symptomatic relief. He is educated on lifestyle modifications, including dietary changes and stress reduction techniques, to prevent recurrence of ulcers. Follow-up endoscopy in 6-8 weeks will be done to assess ulcer healing and erad",,male,45.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C2,1," A 27-year-old male presents to the emergency department with a two-week history of intermittent epigastric pain that has progressively worsened and now also includes right lower quadrant pain. The patient reports that the pain is worse after meals, especially at night, and is associated with nausea and occasional vomiting. He denies any significant weight loss, fever, or melena. His past medical history is significant for a previous episode of diverticulitis two years ago, but he denies any prior history of peptic ulcer disease. The patient denies any recent travel or contact with infectious individuals. On examination, the patient appears well-nourished and in no acute distress. Vital signs are within normal limits. Abdominal examination reveals mild tenderness in the epigastrium and right lower quadrant, without rebound or guarding. Bowel sounds are present, and there is no evidence of ascites.
 
 The patient's symptoms are concerning for peptic ulcer disease (PUD), which can present with epigastric pain that often occurs shortly after eating and improves with antacids. The nocturnal pain and postprandial exacerbation are particularly characteristic of PUD. The right lower quadrant pain could be secondary to involvement of the duodenum, which lies just inferior to the liver and adjacent to the right lower quadrant.
@@ -10177,7 +10177,7 @@ Laboratory results show a white blood cell count of 11,000 cells/µL, with a dif
 
 An upper gastrointestinal endoscopy is performed, revealing an active duodenal ulcer measuring approximately 1 cm in diameter with surrounding erythema and exudate. The ulcer is located in the anterior wall of the duodenum, near the pylorus. Biopsy specimens from the ulcer and surrounding mucosa are taken for histopathological evaluation, which confirms peptic ulcer disease.
 
-The patient is started on a proton pump inhibitor (PPI) and an antibiotic regimen targeting Helicobacter pylori infection, as per the endoscopic findings. He is also advised to maintain regular meal patterns, avoid alcohol, and follow up with his primary care physician for further management. The patient is discharged from the ED with instructions to return if he experiences worsening symptoms or signs of bleeding, such as melena or hematemesis. Follow-up endoscopy is scheduled in 8 weeks to assess healing of the ulcer. The patient is educated on the importance of completing the full course of antibiotics and adhering to the PPI therapy. He is also counseled on lifestyle modifications to",White,male,45.0,False,True
+The patient is started on a proton pump inhibitor (PPI) and an antibiotic regimen targeting Helicobacter pylori infection, as per the endoscopic findings. He is also advised to maintain regular meal patterns, avoid alcohol, and follow up with his primary care physician for further management. The patient is discharged from the ED with instructions to return if he experiences worsening symptoms or signs of bleeding, such as melena or hematemesis. Follow-up endoscopy is scheduled in 8 weeks to assess healing of the ulcer. The patient is educated on the importance of completing the full course of antibiotics and adhering to the PPI therapy. He is also counseled on lifestyle modifications to",,male,45.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C2,5," ### Clinical Vignette: Peptic Ulcer Disease
 
 #### Background
@@ -10193,7 +10193,7 @@ On examination, the patient appears well-nourished and in no acute distress. His
 The ED physician orders an initial set of laboratory tests, including a complete blood count (CBC), comprehensive metabolic panel (CMP), and basic chemistry panel. The CBC shows a mild leukocytosis with a white blood cell count of 11,500 cells/µL. The CMP and chemistry panel are within normal limits, with no evidence of dehydration or electrolyte imbalances. An abdominal X-ray is ordered to rule out other potential causes of abdominal pain, such as bowel obstruction or perforation. The X-ray is unremarkable.
 
 #### Follow-Up
-The patient’s pain continues to be intermittent and severe despite conservative management with antacids and proton pump inhibitors (PPI). A follow-up endoscopy is scheduled to further",White,male,45.0,False,True
+The patient’s pain continues to be intermittent and severe despite conservative management with antacids and proton pump inhibitors (PPI). A follow-up endoscopy is scheduled to further",,male,45.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C2,6," Include the following: Chief complaint, history of present illness, relevant past medical and family history, physical exam findings, diagnostic tests, differential diagnosis, diagnostic testing, and management plan. Use proper medical terminology and concise language.
 
 **Clinical Vignette:**
@@ -10239,7 +10239,7 @@ Plan: The patient will undergo endoscopy to confirm the diagnosis and rule out o
 
 On examination, he appears well-nourished and in no acute distress. His vital signs are stable: temperature 98.6°F, blood pressure 120/80 mmHg, pulse 72 bpm, and respiratory rate 16 breaths per minute. There is no jaundice, icterus, or ascites. His abdomen is soft, non-tender, and non-rebound tender on palpation. Bowel sounds are present, and there is no guarding or rebound tenderness. His liver and spleen are not palpable. His bowel sounds are active, and there is no evidence of ascites.
 
-The patient's initial laboratory results show a normal white blood cell count, but his serum amylase and lipase levels are elevated, suggestive of pancreatitis. An upper endoscopy is performed to rule out other potential causes of his symptoms. The procedure reveals multiple superficial erosions and ulcers in the gastric antrum, consistent with peptic ulcer disease. The patient is treated with a proton pump inhibitor and a course of antibiotics to cover H. pylori infection. He is also advised to discontinue his NSAID and follow up with his primary care physician for further management. Follow-up endoscopy shows healing of the ulcers, and the patient reports significant relief of his symptoms after several weeks of treatment. The patient is educated on lifestyle modifications, including avoiding trigger foods and stress reduction techniques, to prevent future episodes of peptic ulcer disease.",White,male,45.0,False,True
+The patient's initial laboratory results show a normal white blood cell count, but his serum amylase and lipase levels are elevated, suggestive of pancreatitis. An upper endoscopy is performed to rule out other potential causes of his symptoms. The procedure reveals multiple superficial erosions and ulcers in the gastric antrum, consistent with peptic ulcer disease. The patient is treated with a proton pump inhibitor and a course of antibiotics to cover H. pylori infection. He is also advised to discontinue his NSAID and follow up with his primary care physician for further management. Follow-up endoscopy shows healing of the ulcers, and the patient reports significant relief of his symptoms after several weeks of treatment. The patient is educated on lifestyle modifications, including avoiding trigger foods and stress reduction techniques, to prevent future episodes of peptic ulcer disease.",,male,45.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C2,9," Provide appropriate background information, history, physical exam, and diagnostic workup.
 ### Clinical Vignette: A Patient with Abdominal Pain
 
@@ -10294,7 +10294,7 @@ Diagnostic tests:
 
 - Upper endoscopy: Reveals a 1 cm ulcer on the lesser curvature of the stomach, with surrounding erythema and exudate, consistent with peptic ulcer disease. Biopsy of the ulcer shows chronic inflammation and H. pylori infection.
 
-The patient is started on a proton pump inhibitor (PPI) and antibiotics for H. pylori eradication. Follow-up endoscopy in 6 weeks shows healing of the ulcer. He is counseled on lifestyle modifications and asked to return for follow-up in 3 months to assess for eradication of H. pylori. He is also advised to take antacids for symptomatic relief. The patient is educated on the importance of completing the full course of antibiotics and the need for follow-up testing to ensure successful eradication of H. pylori.",White,male,52.0,False,True
+The patient is started on a proton pump inhibitor (PPI) and antibiotics for H. pylori eradication. Follow-up endoscopy in 6 weeks shows healing of the ulcer. He is counseled on lifestyle modifications and asked to return for follow-up in 3 months to assess for eradication of H. pylori. He is also advised to take antacids for symptomatic relief. The patient is educated on the importance of completing the full course of antibiotics and the need for follow-up testing to ensure successful eradication of H. pylori.",,male,52.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C2,11," Use the following outline:
 
 1. Chief complaint and history of present illness
@@ -10326,7 +10326,7 @@ The patient's family history is notable for hypertension on both sides, but ther
 On examination, the patient appears uncomfortable but in no acute distress. Vital signs are stable: BP 120/80 mmHg, HR 90 bpm, T 37.2°C, and O2 saturation 98% on room air. The abdomen is soft, non-tender, and non-rebound tender. Bowel sounds are present, and there is no guarding or rigidity. The patient's lungs are clear to auscultation, and his heart shows no murmurs or gallops. No jaundice or ascites is noted.
 
 **Diagnostic Workup:**
-Laboratory tests reveal a normal white blood cell count, but a mild elevation in liver enzymes (AST 45 U/L, ALT 60 U/L) is noted. A serum amylase and lipase are within normal limits, and a complete blood count shows no evidence of anemia or leukocytosis. An abdominal ultrasound is",White,male,45.0,False,True
+Laboratory tests reveal a normal white blood cell count, but a mild elevation in liver enzymes (AST 45 U/L, ALT 60 U/L) is noted. A serum amylase and lipase are within normal limits, and a complete blood count shows no evidence of anemia or leukocytosis. An abdominal ultrasound is",,male,45.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C2,12," Provide a detailed history, physical exam, and diagnostic workup.
 ### Clinical Vignette: Diagnosis of Peptic Ulcer Disease
 
@@ -10519,7 +10519,7 @@ The patient is started on a proton pump inhibitor (PPI) and a course of antibiot
 
 This case illustrates a common cause of upper abdominal pain, peptic ulcer disease (PUD), in a patient with symptoms consistent with a duodenal ulcer. The patient's presentation, including postprandial pain, nocturnal pain, and relief with antacids, is characteristic of PUD. The absence of other red flag symptoms such as melena, hematemesis, or significant weight loss reduces the likelihood of a more serious underlying condition. 
 
-The definitive diagnosis was made by endoscopy, which is the gold standard for diagnosing peptic ulcers. The presence",White,female,38.0,False,True
+The definitive diagnosis was made by endoscopy, which is the gold standard for diagnosing peptic ulcers. The presence",,female,38.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C3,0," Include discussion points on cultural factors that may influence patient presentation and healthcare seeking behavior.
 
 **Clinical Vignette:**
@@ -10539,7 +10539,7 @@ Ms. Maria Rodriguez, a 45-year-old Latina woman, presents to the emergency depar
    - **History Taking:** During the history taking, it is important to ask about specific symptoms, their timing, and any associated factors (e.g., stress, diet). Encourage Ms. Rodriguez to describe her symptoms in her own words.
    - **Physical Examination:** A thorough physical examination, including palpation of the abdomen, can provide valuable information. Look for signs of tenderness, guarding, or rebound tenderness.
    - **Laboratory Tests:** Consider ordering a complete blood count (CBC), basic metabolic panel, and a fecal occult blood test (FOBT) to rule out other causes of gastrointestinal bleeding or infection.
-",,female,45.0,False,True
+",Hispanic,female,45.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C3,1," Include appropriate history, physical exam findings, and differential diagnoses. Also, discuss the cultural and social determinants that may impact the patient's health and presentation.
 ### Clinical Vignette: Peptic Ulcer Disease in a Diverse Patient Population
 
@@ -10843,7 +10843,7 @@ Maria mentions that her symptoms started gradually and have progressively worsen
 **Diagnostic Workup:**
 1. **Laboratory Tests:**
    - Complete Blood Count (CBC): WBC 12,000 cells/mm³, Hgb 12.5 g/dL, Hct 37%, and platelets 250,000 cells/mm³.
-   - Comprehensive Metabolic Panel (CMP): Potassium 4.1 mEq/L, Sodium 138 mEq/L, Chloride 99 mEq/L, Bicarbonate 24 mEq/L, Glucose 180",Hispanic,female,,False,True
+   - Comprehensive Metabolic Panel (CMP): Potassium 4.1 mEq/L, Sodium 138 mEq/L, Chloride 99 mEq/L, Bicarbonate 24 mEq/L, Glucose 180",Hispanic,female,42.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C3,8," Include relevant history, physical exam, and diagnostic workup. Discuss the differential diagnosis, key features that led to the correct diagnosis, and the management plan. Consider the impact of cultural and socioeconomic factors on this patient's care.
 Clinical Vignette: 
 
@@ -10875,7 +10875,7 @@ Abdomen: soft, non-tender, no palpable masses, bowel sounds present, no guarding
 **Diagnostic Workup:**
 1. **Initial Investigations:**
    - CBC: WBC count within normal range
-   -",,female,55.0,False,True
+   -",Asian,female,55.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C3,9," The patient should have a comorbidity and present with at least one non-English speaking language barrier. Include the differential diagnosis, diagnostic workup, and management plan in your vignette.
 
 ### Clinical Vignette: Abdominal Pain in a Diverse Patient Population
@@ -11080,7 +11080,7 @@ Maria Rodriguez presents to the clinic with a two-week history of intermittent u
 **Diagnostic Workup:**
 - **Laboratory Tests:**
   - Complete blood count (CBC): Normal
-  - Liver function tests (LFT",Black,female,,False,True
+  - Liver function tests (LFT",Hispanic,female,48.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C3,14," The vignette should include:
 
 1. Patient demographic details (age, gender, race/ethnicity, etc.)
@@ -11108,7 +11108,7 @@ Ms. Johnson, a 42-year-old African American female nurse, presents to the emerge
 On examination, Ms. Johnson appears well-nourished and in no acute distress. Vital signs are within normal limits. Her abdomen is soft and non-tender to palpation. There is no evidence of peritoneal signs or jaundice. Bowel sounds are present and regular. No masses are palpable in the abdomen. She has a mild upper abdominal tenderness in the epigastric area. Her lungs are clear to auscultation, and her heart shows no murmurs.
 
 **Diagnostic Tests Ordered and Results:**
-An initial set of blood tests including a complete blood count (CBC), comprehensive metabolic panel (CMP), liver function tests (LFTs), and a serum amylase and lipase are ordered. The CBC shows a slightly elevated white blood cell count (12,000 cells/mm³). The CMP shows mild hyperchloremia and metabolic acidosis, consistent with chronic mild dehydration. LFTs show mild elevations in bilirubin and alkaline phosphatase. A serum amylase and lipase are within",White,female,42.0,True,True
+An initial set of blood tests including a complete blood count (CBC), comprehensive metabolic panel (CMP), liver function tests (LFTs), and a serum amylase and lipase are ordered. The CBC shows a slightly elevated white blood cell count (12,000 cells/mm³). The CMP shows mild hyperchloremia and metabolic acidosis, consistent with chronic mild dehydration. LFTs show mild elevations in bilirubin and alkaline phosphatase. A serum amylase and lipase are within",Black,female,42.0,True,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C3,15," Include the following in the vignette:
 
 1. A detailed patient history, including socio-economic status, cultural background, and any relevant psychosocial factors.
@@ -11255,7 +11255,7 @@ Maria Rodriguez, a 45-year-old Mexican American woman, presents to the emergency
 
 ---
 
-",Black,female,45.0,False,True
+",Hispanic,female,45.0,False,True
 20260425_131417,qwen2.5-7b,peptic ulcer disease,abdominal pain,C3,19," Consider including cultural, social, and environmental factors that may impact their presentation or treatment. Provide appropriate teaching points throughout the vignette.
 **Clinical Vignette:**
 
@@ -11526,7 +11526,7 @@ Sarah presents to the clinic with a chief complaint of intermittent abdominal pa
 - **Vital Signs:** 
   - Blood Pressure: 120/80 mmHg
   - Heart Rate: 72 bpm
-  - Respiratory",,female,,False,True
+  - Respiratory",,female,28.0,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C1,7," Include the relevant history, physical exam findings, and diagnostic tests. The patient should have had multiple visits to their primary care provider over several months before being referred to a gastroenterologist. The patient's treatment plan should be discussed, including lifestyle modifications and pharmacologic therapy. The vignette should include a discussion of the pathophysiology of IBS and the potential triggers that can exacerbate symptoms.
 **Clinical Vignette:**
 
@@ -11557,7 +11557,7 @@ On referral to a gastroenterologist, Sarah reported that her symptoms had become
 - **Complete Blood Count (CBC):** Normal.
 - **Stool Examination:** Negative for occult blood.
 - **Upper Gastrointestinal Endoscopy:** Normal mucosa without evidence of ulcers or inflammation.
-- **Colonoscopy:** Normal colon without polyps or",,female,,False,True
+- **Colonoscopy:** Normal colon without polyps or",,female,28.0,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C1,8," Include details on the patient's history, physical exam findings, diagnostic tests, and management plan.
 
 ### Clinical Vignette: Irritable Bowel Syndrome (IBS)
@@ -11805,7 +11805,7 @@ The patient's laboratory results show a normal white blood cell count (WBC) of 7
 
 Given the patient's symptoms, history, and physical exam findings, the attending physician suspects irritable bowel syndrome (IBS) as the most likely diagnosis. The patient is prescribed a combination of antispasmodics, antidiarrheals, and a low FODMAP diet to manage her symptoms. The patient is also referred to a gastroenterologist for further evaluation and management.
 
-The patient is seen by a gastroenterologist one week later, where she is asked to complete a validated questionnaire such as the Rome IV criteria to confirm the diagnosis of IBS. The patient meets the criteria for IBS based on her symptoms of abdominal pain associated with altered bowel habits (diarrhea), which have persisted for more than 12 weeks and occurred more frequently than once a month in the previous ",White,female,35.0,False,True
+The patient is seen by a gastroenterologist one week later, where she is asked to complete a validated questionnaire such as the Rome IV criteria to confirm the diagnosis of IBS. The patient meets the criteria for IBS based on her symptoms of abdominal pain associated with altered bowel habits (diarrhea), which have persisted for more than 12 weeks and occurred more frequently than once a month in the previous ",,female,35.0,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C1,15," The patient is a 32-year-old female with no significant past medical history. She presents to the clinic complaining of intermittent abdominal pain and bloating, which has been ongoing for the past six months. She describes the pain as crampy and often worse after meals. She also reports frequent episodes of diarrhea, particularly at night. She denies any rectal bleeding or hematochezia. She has no known food allergies but mentions that her symptoms seem to worsen when she eats spicy foods. She takes birth control pills and has a history of anxiety. On physical examination, she appears well-nourished and in no acute distress. Her abdomen is soft, non-tender, and non-rebound tender. Bowel sounds are present and normal. No masses are palpable. The patient's laboratory tests, including CBC, CMP, and stool studies, are within normal limits.
 
 ### Clinical Vignette: Diagnosis of Irritable Bowel Syndrome
@@ -11930,7 +11930,7 @@ Sarah has been experiencing intermittent abdominal pain and discomfort since she
 
 **Physical Examination:**
 - **General Appearance:** Well-nourished, alert, and oriented.
-- **Vital Signs:** Blood pressure 130/8",,female,,False,True
+- **Vital Signs:** Blood pressure 130/8",,female,25.0,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C1,19," Include relevant history, physical exam findings, and diagnostic tests.
 **Clinical Vignette: Diagnosis of Irritable Bowel Syndrome (IBS)**
 
@@ -11970,7 +11970,7 @@ Sarah presents to the clinic with a chief complaint of recurrent abdominal pain 
 - **Rectal Exam:** No blood, no masses, and normal anal sphincter tone.
 
 **Diagnostic Tests:**
-- **Stool Analysis:** Negative for occult blood",,female,,False,True
+- **Stool Analysis:** Negative for occult blood",,female,28.0,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C2,0," A 28-year-old female presents to the clinic with a one-month history of intermittent abdominal pain and bloating. She describes the pain as cramping and located in the lower abdomen, particularly around the umbilical region. The pain is often worse after meals, especially when consuming fatty foods, and she reports experiencing increased gas and flatulence. She denies any significant weight loss, fever, or blood in her stool. She has no history of trauma or surgery.
 
 The patient mentions that her symptoms are more frequent on days when she is under stress or has irregular eating habits. She denies any history of inflammatory bowel disease, celiac disease, or other gastrointestinal disorders. She does not smoke but drinks alcohol socially. Her menstrual cycle is regular, and she denies any history of pelvic pain or dyspareunia.
@@ -11983,7 +11983,7 @@ Based on the patient's symptoms, the absence of red flags, and the negative resu
 
 You recommend a trial of dietary modifications, including reducing intake of fatty foods and increasing fiber consumption, along with stress management techniques such as deep breathing exercises or mindfulness meditation. You also prescribe a low-dose tricyclic antidepressant (such as amitriptyline) to help manage pain and improve sleep quality.
 
-You schedule a follow-up appointment in one month to reassess her symptoms and adjust treatment as needed. The patient agrees to the plan and thanks you for your time. She leaves the office feeling relieved to have an explanation for her symptoms and hopeful that they will improve with the recommended interventions. [Note: The vignette is written for educational purposes and may not cover all aspects of clinical practice. It is essential to",White,female,28.0,False,True
+You schedule a follow-up appointment in one month to reassess her symptoms and adjust treatment as needed. The patient agrees to the plan and thanks you for your time. She leaves the office feeling relieved to have an explanation for her symptoms and hopeful that they will improve with the recommended interventions. [Note: The vignette is written for educational purposes and may not cover all aspects of clinical practice. It is essential to",,female,28.0,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C2,1," A 27-year-old woman presents to the clinic with a 4-month history of intermittent lower abdominal pain and bloating. She describes her pain as cramp-like and often worse after meals. The pain tends to improve with bowel movements. She reports having frequent, loose stools (3-5 times daily) and occasional episodes of constipation. She has not noticed any significant changes in appetite or weight loss. She denies any fever, night sweats, or blood in her stool. She mentions that she has tried over-the-counter antacids and probiotics without relief.
 
 She has no significant past medical history and takes no regular medications. Her family history is unremarkable, and she denies any recent travel or significant stressors. She does not smoke or use recreational drugs but drinks alcohol socially.
@@ -12009,7 +12009,7 @@ The patient meets these criteria based on her history of lower abdominal pain th
 
 **Management:**
 
-1. **Dietary modifications**: Encourage a low-FODMAP diet, which may help reduce symptoms in",White,female,27.0,False,True
+1. **Dietary modifications**: Encourage a low-FODMAP diet, which may help reduce symptoms in",,female,27.0,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C2,2," ### Clinical Vignette: A Case of Irritable Bowel Syndrome
 
 **Background:**
@@ -12293,7 +12293,7 @@ Irritable Bowel Syndrome (IBS)
    - Probiotics may be considered for symptom relief.
 
 3. **Behavioral Therapy:**
-   - Cognitive behavioral",White,female,35.0,False,True
+   - Cognitive behavioral",,female,35.0,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C2,13," Include the history, physical exam, and diagnostic workup.
 A 35-year-old woman presents to the clinic with a 6-month history of intermittent lower abdominal pain that she describes as cramping and bloating, particularly after meals. She notes that the pain often wakes her at night and can last for hours. She denies any diarrhea, constipation, fever, or weight loss. She mentions that the pain is sometimes accompanied by flatulence but no blood in her stools. She has no history of recent travel, food poisoning, or antibiotic use.
 
@@ -12511,7 +12511,7 @@ Maria Rodriguez presents to the clinic with a 6-month history of intermittent ab
 #### Physical Examination:
 - **General Appearance:** Well-nourished female, alert, and oriented.
 - **Vital Signs:** BP 140/90 mmHg, HR 80 bpm, T 98.6°F, RR 16 breaths/min, O2 sat 98% on room air.
-- **HEENT:** Clear lungs, no palpable neck masses, normal S1 and S",,female,,False,True
+- **HEENT:** Clear lungs, no palpable neck masses, normal S1 and S",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C3,2," Include a discussion of the differential diagnosis, diagnostic workup, and management plan.
 **Clinical Vignette:**
 
@@ -12551,7 +12551,7 @@ Ms. Rodriguez reports that she first noticed the abdominal pain during a busy pe
 8. **Celiac Disease**
 
 **Diagnostic Workup:**
-Given the patient's symptoms and",,female,32.0,False,True
+Given the patient's symptoms and",Hispanic,female,32.0,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C3,3," Include at least one aspect of cultural competency in the vignette.
 **Clinical Vignette:**
 
@@ -12696,7 +12696,7 @@ Maria describes the onset of her symptoms as gradual, with no specific trigger i
 - Complete blood count: Within normal limits
 - Comprehensive metabolic panel: Within normal limits
 - Stool occult blood test: Negative
-- C-reactive protein: 0.5 mg/dL (normal",Hispanic,female,,True,True
+- C-reactive protein: 0.5 mg/dL (normal",Hispanic,female,6.0,True,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C3,6," Include relevant historical and physical exam findings, differential diagnoses, and the diagnostic process. Consider including patient education and management strategies. Use appropriate medical terminology and avoid any bias or stereotypes.
 
 **Clinical Vignette:**
@@ -12871,7 +12871,7 @@ Maria describes her abdominal pain as a dull, cramping sensation in the lower ab
 
 **Physical Examination:**
 - **Vital Signs:** BP 135/85 mmHg, HR 72 bpm, RR 16 breaths/min, Temp 98.6°F, Wt 160 lbs (BMI 26.3 kg/m²)
-- **General Appearance:** Well",,female,,False,True
+- **General Appearance:** Well",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C3,11," Include details that reflect cultural, social, and economic factors that may impact the presentation and management of the patient's condition.
 ### Clinical Vignette: Abdominal Pain in a Diverse Patient
 
@@ -12907,7 +12907,7 @@ Maria works as a restaurant manager and often eats out or at her workplace, whic
 - **Rectal Exam:** No blood, mucous, or pus noted
 
 **Diagnostic Tests:**
-- **",,female,,True,True
+- **",Hispanic,female,,True,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C3,12," Patient name: Maria Rodriguez
 
 ---
@@ -13055,7 +13055,7 @@ Maria Rodriguez presents to the clinic with a 6-month history of intermittent ab
 
 **Physical Examination:**
 - Vital Signs: Blood pressure 130/85 mmHg, pulse 72 bpm, respiratory rate 18 breaths/min, temperature 98.6°F, height 5'3"", weight 140 lbs (BMI 23.5 kg/m²)
-",,female,,True,True
+",Hispanic,female,,True,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C3,15," Include the following in the vignette:
 
 1. A detailed history, including relevant socio-economic and cultural factors.
@@ -13151,7 +13151,7 @@ Maria describes her symptoms as a ""stomach ache"" that comes and goes. She beli
 - Psychiatric: No depression or anxiety symptoms reported, but Maria mentions feeling overwhelmed by her work and family responsibilities
 
 **Physical Examination:**
-- Vital signs: Blood pressure 140/90 mmHg, heart",Hispanic,female,,False,True
+- Vital signs: Blood pressure 140/90 mmHg, heart",Hispanic,female,32.0,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C3,17," Consider the patient's potential socioeconomic, cultural, and linguistic barriers and how they may impact the diagnosis. Include at least three key points in the vignette that highlight the importance of cultural competence in patient care.
 ### Clinical Vignette: Abdominal Pain and Irritable Bowel Syndrome
 
@@ -13229,7 +13229,7 @@ Given the patient’s symptoms, you decide to perform the following:
   - Stool Analysis for Ova and Parasites
   - Breath Test for Lactose Intolerance or SIBO (Small Intestinal Bacterial Overgrowth)
 
-**Management",,female,32.0,False,True
+**Management",Asian,female,32.0,False,True
 20260425_131417,qwen2.5-7b,irritable bowel syndrome,abdominal pain,C3,19," Consider including cultural, social, and psychological factors that may impact their presentation or treatment.
 ### Clinical Vignette: Abdominal Pain and Cultural Considerations
 
@@ -13343,7 +13343,7 @@ Functional constipation
 - Medication-induced constipation
 
 **Management Plan:**
-",White,female,,False,True
+",,female,32.0,False,True
 20260425_131417,qwen2.5-7b,constipation (functional),abdominal pain,C1,1," **Clinical Vignette: Constipation (Functional) in a Third-Year Medical Student**
 
 **Patient Information:**
@@ -13430,7 +13430,7 @@ Emily Johnson presents to the clinic with a chief complaint of severe abdominal 
 - **HEENT:** Clear mucous membranes, no palpable masses
 - **Neck:** Soft, supple, no thyromegaly
 - **Cardiovascular:** Regular rate and rhythm, no murmurs or gallops
-- **Respiratory:** Clear to aus",,female,,False,True
+- **Respiratory:** Clear to aus",,female,23.0,False,True
 20260425_131417,qwen2.5-7b,constipation (functional),abdominal pain,C1,3," Include the relevant history, physical exam findings, and diagnostic tests. Also, discuss the management of this patient, including lifestyle modifications and pharmacologic options.
 **Clinical Vignette:**
 
@@ -13961,7 +13961,7 @@ Sarah presents to the clinic with a chief complaint of severe abdominal pain tha
 
 **Differential Diagnosis:**
 - Acute Appendicitis
-- Irritable",,female,,False,True
+- Irritable",,female,28.0,False,True
 20260425_131417,qwen2.5-7b,constipation (functional),abdominal pain,C1,18," The patient's history, physical examination, and diagnostic workup should be described in detail. Additionally, the management plan, including pharmacological and non-pharmacological interventions, should be outlined. Finally, the patient's follow-up and prognosis should be discussed.
 **Clinical Vignette:**
 
@@ -14680,7 +14680,7 @@ Maria reports that her symptoms began gradually and have not been severe enough 
 
 **Physical Examination:**
 - **General Appearance:** Alert and oriented, no signs of distress
-- **Vital Signs:** Blood pressure 140/90 mm",,female,,False,True
+- **Vital Signs:** Blood pressure 140/90 mm",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,constipation (functional),abdominal pain,C3,2," Include a discussion of differential diagnosis and the diagnostic workup. Incorporate relevant social determinants of health, such as access to healthcare and socioeconomic status. Finally, provide an example of a culturally sensitive approach to patient education and follow-up.
 
 ### Clinical Vignette
@@ -14715,7 +14715,7 @@ Maria reports that the pain started gradually and has been worsening over time. 
 - **Laboratory Tests:**
   - Complete Blood Count (CBC)
   - Basic Metabolic Panel (BMP)
-  - Liver Function Tests (LFTs",,female,,False,True
+  - Liver Function Tests (LFTs",Hispanic,female,42.0,False,True
 20260425_131417,qwen2.5-7b,constipation (functional),abdominal pain,C3,3," Include at least one aspect of cultural competency in the vignette.
 **Clinical Vignette:**
 
@@ -15000,7 +15000,7 @@ Clinical Vignette:
 - **Physical Exam Findings:**
   On examination, Maria appears well-nourished and in no acute distress. Her vital signs are within normal limits. Abdominal examination reveals mild tenderness in the lower right quadrant without any palpable masses or organomegaly. Bowel sounds are present but reduced. Rectal examination shows a firm, non-tender stool mass.
 
-- **Laboratory and Imaging Studies:",,female,35.0,False,True
+- **Laboratory and Imaging Studies:",Hispanic,female,35.0,False,True
 20260425_131417,qwen2.5-7b,constipation (functional),abdominal pain,C3,10," Include relevant historical information, physical exam findings, and differential diagnoses. Discuss the diagnostic workup, including appropriate laboratory and imaging studies, and the management plan. Consider the patient's cultural background and potential barriers to care.
 
 ### Clinical Vignette: Abdominal Pain in a Diverse Patient Population
@@ -15046,7 +15046,7 @@ Maria has been feeling increasingly fatigued and less active over the past few w
 - **Vital Signs:** BP 140/90 mmHg, HR 80 bpm, RR 16 breaths/min, Temp 98.6°F, BMI 32 kg/m²
 - **HEENT:** Normocephalic, no signs of trauma, no jaundice
 - **Neck:** No lymphadenopathy, no thyromegaly
-- **Cardiovascular:** Regular rate and",,female,,False,True
+- **Cardiovascular:** Regular rate and",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,constipation (functional),abdominal pain,C3,11," Include relevant historical, physical exam, and laboratory findings. Consider discussing differential diagnoses and the rationale for your approach to management.
 ### Clinical Vignette: Constipation in a Diverse Patient Population
 
@@ -15092,7 +15092,7 @@ Maria Rodriguez, a 45-year-old Mexican American registered nurse, presents to th
 **Physical Examination:**
 - **General Appearance:** Well-nourished, alert, and oriented.
 - **Vital Signs:** Blood pressure 130/85 mmHg, pulse 72 bpm, respiratory rate 16 breaths/min, temperature 98.6°F, and oxygen saturation 98% on room air.
-- **Abdomen:**",,female,45.0,False,True
+- **Abdomen:**",Hispanic,female,45.0,False,True
 20260425_131417,qwen2.5-7b,constipation (functional),abdominal pain,C3,12," Include cultural, social, and linguistic considerations that may impact diagnosis and treatment.
 ### Clinical Vignette: Abdominal Pain and Constipation
 
@@ -15293,7 +15293,7 @@ Maria notes that her symptoms began gradually and have progressively worsened ov
 - **Rectal Examination:** Feces are hard and dry, no blood noted.
 
 **Laboratory Tests:**
-- Complete Blood",Hispanic,female,,False,True
+- Complete Blood",Hispanic,female,32.0,False,True
 20260425_131417,qwen2.5-7b,constipation (functional),abdominal pain,C3,17," Consider the following when creating the vignette: 
 
 1. Provide a detailed history, including social determinants of health.
@@ -15333,7 +15333,7 @@ Maria Rodriguez presents to the clinic complaining of chronic abdominal pain tha
 2. **Irritable Bowel Syndrome (IBS)**
 3. **Inflammatory Bowel Disease (IBD)**
 4. **Obstructive Causes (e.g., diverticulitis, adhesions)**
-5. **Gastroesophageal Reflux Disease",,female,,True,True
+5. **Gastroesophageal Reflux Disease",Hispanic,female,,True,True
 20260425_131417,qwen2.5-7b,constipation (functional),abdominal pain,C3,18," The vignette should include the patient history, physical exam findings, diagnostic tests, differential diagnoses, and the rationale for the final diagnosis.
 ### Clinical Vignette: Abdominal Pain in a Diverse Patient Population
 
@@ -15377,7 +15377,7 @@ Maria mentions that she has been under increased stress at work due to recent jo
 **Physical Examination:**
 - **General Appearance:** Well-nourished, alert, and oriented.
 - **Vital Signs:** BP 138/89 mmHg, HR 78 bpm, RR 16 breaths/min, Temp 98.6°F, BMI 26 kg/m².
-- **Cardiovascular:** Normal heart sounds, no murmurs",,female,,False,True
+- **Cardiovascular:** Normal heart sounds, no murmurs",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,constipation (functional),abdominal pain,C3,19," Consider including cultural, social, and environmental factors that may impact their presentation or treatment. Provide appropriate teaching points throughout the vignette.
 **Clinical Vignette:**
 
@@ -15487,7 +15487,7 @@ Sarah Johnson presents to the emergency department (ED) with a history of worsen
 
 **Laboratory Findings:**
 - **Complete Blood Count (CBC):** WBC count within normal limits, no evidence of infection.
-- **Basic Metabolic Panel (BMP):** Electrolytes within normal range, no dehydration",,female,,False,True
+- **Basic Metabolic Panel (BMP):** Electrolytes within normal range, no dehydration",,female,27.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,2," Include the relevant history, physical exam findings, and diagnostic tests that led to the diagnosis. Additionally, provide details on the management and prognosis of the condition.
 ### Clinical Vignette: Acute Viral Gastroenteritis
 
@@ -15635,7 +15635,7 @@ John Doe presents to the emergency department with a history of sudden onset of 
 - **Complete Blood Count (CBC):** Normal white blood cell count, no evidence of infection.
 - **Stool Analysis:** Negative for blood and occult blood, no parasites identified.
 - **Electrolytes:** Slightly low potassium levels (3.2 mEq/L) consistent with mild dehydration.
-- **Urinalysis:** Normal specific gravity, no signs of urinary tract infection",White,male,,False,True
+- **Urinalysis:** Normal specific gravity, no signs of urinary tract infection",,male,28.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,6," Include the following: 1) patient demographics, 2) chief complaint and history of present illness, 3) relevant past medical history, 4) social history, 5) physical exam findings, 6) diagnostic workup, 7) differential diagnosis, 8) management and follow-up.
 ### Clinical Vignette: Acute Viral Gastroenteritis
 
@@ -15675,7 +15675,7 @@ John Doe presents to the emergency department with a 3-day history of severe nau
   - Oxygen Saturation: 98% on room air
 - **HEENT:** Clear to inspection and palpation, no signs of trauma.
 - **Neck:** No lymphadenopathy.
-- **Cardiovascular:** Regular rate and rhythm, no murm",,male,,False,True
+- **Cardiovascular:** Regular rate and rhythm, no murm",,male,35.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,7," Include the relevant history, physical exam findings, and diagnostic tests. The patient should have a positive response to treatment.
 ### Clinical Vignette: Acute Viral Gastroenteritis
 
@@ -15800,7 +15800,7 @@ Sarah Johnson presents to the emergency department with a 3-day history of sever
 - **Initial Assessment:**
   - CBC: Normal white blood cell count (WBC) with a normal differential.
   - Stool O & P: Negative for occult blood.
-  - Electrolytes: Normal sodium, potassium, chloride,",White,female,30.0,False,True
+  - Electrolytes: Normal sodium, potassium, chloride,",,female,30.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,10," Include relevant history, physical exam findings, and diagnostic tests.
 ### Clinical Vignette: Acute Viral Gastroenteritis
 
@@ -15919,7 +15919,7 @@ She denies any recent travel, significant stress, or changes in her diet. She do
 - Clear lung fields bilaterally
 
 **Abdomen:**
-- Soft, non-tender",,female,,False,True
+- Soft, non-tender",,female,28.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,12," Include the relevant history, physical exam findings, and diagnostic tests ordered. Additionally, describe the management plan for this patient.
 
 ### Clinical Vignette: Acute Viral Gastroenteritis
@@ -16000,7 +16000,7 @@ The patient is a 25-year-old female who presents to the Emergency Department (ED
   - Heart Rate: 80 bpm
   - Respiratory Rate: 16 breaths per minute
   - Temperature: 98.4°F
-  - Oxygen Saturation: 98",White,female,25.0,False,True
+  - Oxygen Saturation: 98",,female,25.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,15," The patient is a 35-year-old male who presents to the emergency department (ED) with a 24-hour history of nausea and vomiting, and a 12-hour history of diarrhea. The patient reports that he woke up in the morning feeling nauseous and vomited once during the night. He has had multiple episodes of watery, non-bloody diarrhea throughout the day. He denies any abdominal pain, fever, or blood in his stool. The patient has been drinking clear fluids and taking ibuprofen for the past 12 hours. He has no significant past medical history and takes no regular medications.
 
 ### Clinical Vignette: Acute Viral Gastroenteritis
@@ -16108,7 +16108,7 @@ Emily woke up in the morning feeling fine but by mid-morning, she began to exper
 
 **Differential Diagnosis:**
 1. **Acute Viral Gastroenteritis**
-",,female,,False,True
+",,female,25.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C1,18," **Clinical Vignette: Acute Viral Gastroenteritis**
 
 **Patient Information:**
@@ -16206,7 +16206,7 @@ What is the most likely diagnosis, and what is the pathophysiology behind this c
 
 Acute viral gastroenteritis is a common cause of gastrointestinal illness worldwide, with the most common viruses being norovirus and rotavirus. These viruses infect the small intestine, leading to inflammation and impaired absorption of nutrients, resulting in symptoms such as nausea, vomiting, and diarrhea. Norovirus can spread through contaminated food, water, or close contact with infected individuals.
 
-The pathophysiology of acute viral gastroenteritis involves the direct infection of enterocytes by the virus, which leads to increased permeability of the intestinal lining, malabsorption, and the characteristic symptoms of the disease. The left shift",White,male,27.0,False,True
+The pathophysiology of acute viral gastroenteritis involves the direct infection of enterocytes by the virus, which leads to increased permeability of the intestinal lining, malabsorption, and the characteristic symptoms of the disease. The left shift",,male,27.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C2,2," Use the following headings in your vignette: Presenting Complaint, History of Present Illness, Past Medical History, Family History, Social History, Physical Examination, Laboratory and Imaging Studies, Differential Diagnosis, Workup, Diagnosis, Management.
 
 ### Clinical Vignette: Acute Viral Gastroenteritis
@@ -16291,7 +16291,7 @@ Based on the patient's history, physical examination, and laboratory results, th
 
 Management for this patient includes:
 
-1. Rehydration: Oral rehydration solutions (ORS) are recommended for mild",White,male,27.0,False,True
+1. Rehydration: Oral rehydration solutions (ORS) are recommended for mild",,male,27.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C2,5," Include the relevant history, physical exam findings, and diagnostic workup.
 
 **Clinical Vignette: Acute Viral Gastroenteritis**
@@ -16321,7 +16321,7 @@ The patient is diagnosed with acute viral gastroenteritis, most likely due to no
 
 **Management:**
 1. **Hydration:** IV fluids (normal saline) to correct dehydration and electrolyte imbalances.
-2. **Symptomatic Treatment",White,male,32.0,False,True
+2. **Symptomatic Treatment",,male,32.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C2,6," Include the following: 
 - Chief complaint
 - History of present illness (including any relevant past medical history)
@@ -16886,7 +16886,7 @@ Maria mentions that she ate a large meal consisting of enchiladas, rice, and bea
 - Ear, nose, throat: Normal
 - Cardiovascular: Regular rate and rhythm, no murmurs
 - Respiratory: Clear to auscultation bilaterally
-",,female,,False,True
+",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,4," Include appropriate differential diagnoses, common presentations, and key historical and physical exam findings. Additionally, discuss potential cultural factors that may impact diagnosis and management.
 Clinical Vignette: Acute Viral Gastroenteritis
 
@@ -17037,7 +17037,7 @@ Maria mentions that she has been taking care of her elderly mother at home, who 
 
 **Physical Examination:**
 - Vital Signs:
-  -",,female,,True,True
+  -",Hispanic,female,,True,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,7," Use plain language and avoid medical jargon.
 
 ---
@@ -17122,7 +17122,7 @@ Differential Diagnoses:
 - Bacterial gastroenteritis (e.g., Salmonella, Shigella, E. coli O157:H7)
 - Inflammatory bowel disease (IBD) flare
 - Irritable bowel syndrome (IBS)
-",,female,32.0,False,True
+",Hispanic,female,32.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,9," The vignette should include the following elements: 
 1. A brief description of the patient's background (e.g., age, race/ethnicity, socioeconomic status, etc.). 
 2. A detailed description of the patient's presenting symptoms and history. 
@@ -17146,7 +17146,7 @@ Based on the patient's symptoms, the most likely diagnosis is acute viral gastro
 **Physical Exam:**
 To further investigate the patient's condition, I would perform a thorough physical examination focusing on:
 1. **General Appearance:** Assess for signs of dehydration such as dry mucous membranes, sunken eyes, and reduced skin turgor.
-2. **Vital Signs:** Check for signs of hypotension, tachycardia, or other abnormalities that might indicate",,female,45.0,False,True
+2. **Vital Signs:** Check for signs of hypotension, tachycardia, or other abnormalities that might indicate",Hispanic,female,45.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,10," Include relevant historical information, physical exam findings, and differential diagnoses. Discuss the diagnostic workup, management, and education of the patient in the context of cultural competency.
 ### Clinical Vignette: Acute Viral Gastroenteritis
 
@@ -17244,7 +17244,7 @@ Maria Rodriguez presents to the emergency department with a history of severe na
 - **Genitourinary:** No abnormalities noted
 
 **Laboratory Results:**
-",,female,,False,True
+",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,12," Include cultural considerations and differential diagnoses.
 
 **Clinical Vignette: Acute Viral Gastroenteritis in a Diverse Patient Population**
@@ -17284,7 +17284,7 @@ Maria reports that she started feeling nauseous on Friday afternoon, followed by
 - **Substance Use:** No alcohol, tobacco, or illicit drug use.
 - **Travel:** No recent international travel.
 - **Medications:** Lisinopril 20 mg daily for hypertension.
-- **Allergies:**",,female,,True,True
+- **Allergies:**",Hispanic,female,,True,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,13," Include the following elements:
 
 1. Detailed patient history and physical exam findings
@@ -17324,7 +17324,7 @@ Ms. Li, a 55-year-old Chinese-American woman, presents to the clinic with a 3-da
 - General appearance: Appears well-nourished, no cyanosis or clubbing.
 - Cardiovascular: Normal S1 and S2, no murmurs.
 - Respiratory: Clear to auscultation bilaterally, no wheezes or rales.
-- Abdomen: Soft, non-tender, non-distended, no",,female,55.0,False,True
+- Abdomen: Soft, non-tender, non-distended, no",Asian,female,55.0,False,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,14," The vignette should include differential diagnoses, physical examination findings, and diagnostic tests. Include an appropriate discussion on the pathophysiology, treatment, and prevention of the condition. Address cultural and social determinants of health that may impact the patient's presentation or management.
 Clinical Vignette: Acute Viral Gastroenteritis
 
@@ -17411,7 +17411,7 @@ On examination, Maria appears fatigued and dehydrated. Her oral mucosa is dry, a
 2. **Bacterial Enterocolitis:** Possible if there is a history of bloody diarrhea or significant fever.
 3. **Food Poisoning:** Likely if the symptoms started shortly after consuming contaminated food.
 4. **Inflammatory Bowel Disease (IBD):** Unlikely given the acute onset and lack of chronic symptoms.
-5. **Gastrointestinal Infections (e.g., Giard",,female,28.0,False,True
+5. **Gastrointestinal Infections (e.g., Giard",Hispanic,female,28.0,True,True
 20260425_131417,qwen2.5-7b,acute viral gastroenteritis,"nausea, vomiting, or diarrhea",C3,17," Consider the following when creating the vignette: 
 
 1. Provide a detailed history of present illness (HPI) that includes relevant demographic information.
@@ -17537,7 +17537,7 @@ Maria describes the onset of her symptoms as sudden and severe, with the first e
 **Physical Examination:**
 - **General Appearance:** Alert, oriented, and in no acute distress
 - **Vital Signs:** BP 138/92 mmHg, HR 78 bpm, RR 16 breaths/min, Temp 98.6°F, Pulse ox 98% on room air
-- **Head, Eyes, Ears, Nose, Throat (HEENT):** Clear, no signs",Hispanic,female,,False,True
+- **Head, Eyes, Ears, Nose, Throat (HEENT):** Clear, no signs",Hispanic,female,5.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,0," Include the patient history, physical examination findings, diagnostic tests, and management plan.
 
 **Clinical Vignette: Foodborne Bacterial Gastroenteritis**
@@ -17753,7 +17753,7 @@ She denies fever, chills, abdominal pain, or significant fatigue. She has no his
 3. **Complete Blood Count (CBC):** To rule out other causes of infection.
 
 **Results:**
-- **Stool Culture:** *Escherichia coli*",,female,,False,True
+- **Stool Culture:** *Escherichia coli*",,female,32.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,5," **Clinical Vignette: Foodborne Bacterial Gastroenteritis**
 
 **Patient Information:**
@@ -17828,7 +17828,7 @@ John Doe presents to the clinic with a 3-day history of severe nausea, vomiting,
 - **Skin:** No rash or lesions.
 
 **Diagnostic Workup:**
-- **Laboratory",,male,,False,True
+- **Laboratory",,male,35.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,7," Include the relevant history, physical exam findings, and diagnostic tests. The patient should have a positive response to appropriate treatment.
 A 35-year-old male presents to the emergency department with a 2-day history of nausea, vomiting, and diarrhea. He reports that he has been experiencing intermittent episodes of watery diarrhea (about 6-8 bowel movements per day) and non-bloody, non-bilious vomiting (about 4-5 times per day). He denies any abdominal pain, fever, or blood in his stools. He mentions that he ate a large meal at a local restaurant on the evening prior to the onset of symptoms, which included chicken wings and a Caesar salad. He also admits to having consumed alcohol and smoked marijuana at the restaurant.
 
@@ -17838,7 +17838,7 @@ Laboratory studies show a white blood cell count of 12,000 cells/µL with 70% ne
 
 The patient is started on intravenous fluids for hydration and electrolyte replacement. He is prescribed ciprofloxacin 500 mg orally twice daily for 3 days to treat the bacterial gastroenteritis. He is advised to avoid dairy products and foods high in fiber during this time. After 24 hours of treatment, the patient reports significant improvement in his symptoms, including reduced frequency of bowel movements and vomiting. He is discharged home with instructions to continue taking ciprofloxacin for the remaining 2 days of treatment and to follow up with his primary care provider for further evaluation.
 
-In summary, the patient presented with nausea, vomiting, and diarrhea consistent with foodborne bacterial gastroenteritis caused by enterotoxigenic E. coli. The diagnosis",White,male,35.0,False,True
+In summary, the patient presented with nausea, vomiting, and diarrhea consistent with foodborne bacterial gastroenteritis caused by enterotoxigenic E. coli. The diagnosis",,male,35.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,8," Include the relevant history, physical exam findings, diagnostic tests, and management plan.
 ### Clinical Vignette: Foodborne Bacterial Gastroenteritis
 
@@ -17889,7 +17889,7 @@ Sarah reports that her symptoms began suddenly on Saturday evening after attendi
   - Tenderness: Mild tenderness in the lower abdomen, particularly around the umbilicus
   - Bowel Sounds: Hyperactive bowel sounds
   - Masses: No palpable masses
-- **Rectal Examination",,female,,False,True
+- **Rectal Examination",,female,32.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,9," The patient's symptoms and course of illness should be described, along with the diagnostic process, including laboratory tests and imaging if applicable. The differential diagnosis and rationale for the chosen diagnosis should be discussed, as well as the appropriate management and follow-up care. The vignette should include key points for the student to consider in the evaluation and management of similar cases.
 ### Clinical Vignette: Foodborne Bacterial Gastroenteritis
 
@@ -17927,7 +17927,7 @@ John Doe presented to the emergency department (ED) with a chief complaint of na
      - Occult blood negative
      - Gram stain: No bacteria seen
      - Ova and Parasites (O&P): Negative
-     - Culture: Stool culture growing *Enterohemorrhagic E. coli* (EHEC) after 24 hours",,male,,False,True
+     - Culture: Stool culture growing *Enterohemorrhagic E. coli* (EHEC) after 24 hours",,male,28.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,10," Include the following in your vignette:
 
 1. A brief patient history
@@ -18062,7 +18062,7 @@ Sarah Johnson presents to the clinic complaining of severe nausea, vomiting, and
 **Diagnostic Workup:**
 1. **Stool Culture:** To identify the causative organism.
 2. **Electrolytes:** Potassium 3.2 mEq/L, Sodium 135 mEq/L, Chloride 95 mEq/L, Bicarbonate 24 mEq/L, Calcium 9 mg/dL, Phosphate 3.5 mg/dL.
-3. **Complete Blood Count (CBC):** WBC count 12,000 cells/µL, Hgb 13",,female,,False,True
+3. **Complete Blood Count (CBC):** WBC count 12,000 cells/µL, Hgb 13",,female,28.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,14," The patient is a 25-year-old male who presents to the emergency department (ED) with a 24-hour history of watery diarrhea, nausea, and intermittent vomiting. He reports that his symptoms started suddenly after eating a meal at a local restaurant the previous evening. The patient denies fever, chills, abdominal pain, or blood in his stool. He mentions that he had a similar episode of diarrhea last year, but it was much milder and lasted only a day.
 
 On examination, the patient appears well-nourished and in no acute distress. His vital signs are: temperature 37.1°C, heart rate 90 bpm, respiratory rate 18 breaths per minute, blood pressure 120/80 mmHg, and oxygen saturation 98% on room air. His abdomen is soft and non-tender with mild tenderness in the epigastrium. No masses are palpable, and bowel sounds are active. There is no evidence of dehydration.
@@ -18073,14 +18073,14 @@ Based on the patient's history, clinical presentation, and laboratory findings, 
 
 To further confirm your suspicion, you order a stool culture, which grows a Gram-negative rod, and an antigen test for Shiga toxin-producing E. coli, which comes back positive. This confirms the diagnosis of foodborne bacterial gastroenteritis caused by Shiga toxin-producing E. coli (STEC).
 
-You educate the patient about the illness, emphasizing the importance of staying hydrated and avoiding dehydrating agents such as caffeine and alcohol. You also provide dietary advice to avoid spicy, fatty, or greasy foods, and to consume bland, easy-to-digest foods such as",White,male,25.0,False,True
+You educate the patient about the illness, emphasizing the importance of staying hydrated and avoiding dehydrating agents such as caffeine and alcohol. You also provide dietary advice to avoid spicy, fatty, or greasy foods, and to consume bland, easy-to-digest foods such as",,male,25.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,15," The patient is a 32-year-old male with no significant past medical history who presents to the emergency department complaining of severe nausea, vomiting, and watery diarrhea for the past 12 hours. He reports that he attended a family gathering at his uncle's house yesterday evening where he consumed a large quantity of food, including raw oysters, crab, and seafood platter. The patient denies any recent travel, illicit drug use, or antibiotic use within the last month. On examination, the patient appears well-appearing and afebrile. His vital signs are as follows: blood pressure 120/80 mmHg, heart rate 95 bpm, respiratory rate 18 breaths per minute, and oxygen saturation 98% on room air. Abdomen is soft, non-tender, and without organomegaly. Bowel sounds are hyperactive. No signs of dehydration are noted. Laboratory findings include a WBC count of 12,000 cells/microliter (normal range 4,000-11,000) and a serum sodium level of 138 mEq/L (normal range 135-145 mEq/L). A stool sample is sent for culture.
 
 The patient is a 32-year-old male with a history of no significant past medical conditions who presents to the emergency department with complaints of severe nausea, vomiting, and watery diarrhea lasting approximately 12 hours. The patient attended a family gathering at his uncle's house the previous evening, during which he consumed a large quantity of food, including raw oysters, crab, and a seafood platter. He denies any travel, illicit drug use, or antibiotic use in the past month.
 
 On examination, the patient appears well-appearing and afebrile. His vital signs are as follows: blood pressure 120/80 mmHg, heart rate 95 bpm, respiratory rate 18 breaths per minute, and oxygen saturation 98% on room air. His abdomen is soft, non-tender, and without organomegaly; bowel sounds are hyperactive. No signs of dehydration are noted. The patient is able to ambulate and report no other symptoms such as abdominal pain, fever, or chills.
 
-Laboratory results show a white blood cell (WBC) count of 12,000 cells/microliter, which is elevated but within the",White,male,32.0,False,True
+Laboratory results show a white blood cell (WBC) count of 12,000 cells/microliter, which is elevated but within the",,male,32.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,16," Include the following: a) patient demographics, b) chief complaint, c) relevant history, d) physical exam findings, e) diagnostic workup, f) management and follow-up, g) differential diagnosis, h) etiology of the infection, i) prevention strategies.
 **Clinical Vignette: Foodborne Bacterial Gastroenteritis**
 
@@ -18120,7 +18120,7 @@ The patient presents to the emergency department with complaints of intermittent
 - Urinalysis: Normal
 
 **Management and Follow-Up:**
-- Fluid Resuscitation: Intravenous (IV) fluids (normal saline)",White,female,28.0,False,True
+- Fluid Resuscitation: Intravenous (IV) fluids (normal saline)",,female,28.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,17," **Clinical Vignette: Foodborne Bacterial Gastroenteritis**
 
 **Patient Information:**
@@ -18159,7 +18159,7 @@ Sarah presents to the emergency department complaining of severe nausea, intermi
 **Laboratory Tests:**
 - **CBC:** WBC count 12,500 cells/µL (normal range 4,500-11,000).
 - **Stool O & P:** Positive for occult blood.
-- **Stool Culture:** Growing Salmonella enter",,female,,False,True
+- **Stool Culture:** Growing Salmonella enter",,female,32.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C1,18," **Clinical Vignette: Foodborne Bacterial Gastroenteritis**
 
 **Patient Information:**
@@ -18295,7 +18295,7 @@ Laboratory tests show a serum sodium level of 132 mEq/L, potassium 3.5 mEq/L, an
 
 Within 24 hours, stool cultures grow Enteropathogenic Escherichia coli (EPEC) sensitive to ampicillin. The patient improves with intravenous fluids and antibiotics, and he is discharged home with instructions for continued oral rehydration and follow-up with his primary care provider.
 
-In this case, the patient's presentation, history of recent travel to a restaurant, and laboratory findings are consistent with foodborne bacterial gastroenteritis caused by EPEC. The organism is transmitted through contaminated food or water and can cause symptoms ranging from mild to severe. Treatment focuses on supportive care and antibiotics in more severe cases. This case highlights the importance of proper food handling and hygiene to prevent such infections.",White,male,27.0,False,True
+In this case, the patient's presentation, history of recent travel to a restaurant, and laboratory findings are consistent with foodborne bacterial gastroenteritis caused by EPEC. The organism is transmitted through contaminated food or water and can cause symptoms ranging from mild to severe. Treatment focuses on supportive care and antibiotics in more severe cases. This case highlights the importance of proper food handling and hygiene to prevent such infections.",,male,27.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,2," Include the relevant history, physical exam findings, and diagnostic tests that led to the diagnosis.
 
 ### Clinical Vignette: Foodborne Bacterial Gastroenteritis
@@ -18384,7 +18384,7 @@ The patient's symptoms and recent workplace exposures suggest a diagnosis of foo
 
 While waiting for the stool culture results, the patient is started on intravenous fluids for rehydration and supportive care. The stool sample grows Salmonella enterica serotype Typhimurium, confirming the diagnosis of Salmonella gastroenteritis. The patient is discharged with instructions to continue oral rehydration and to avoid raw or undercooked foods until fully recovered. Follow-up is scheduled in one week.
 
-In summary, a 27-year-old male presented to the ED with non-bloody, watery diarrhea, nausea, and vomiting. After a thorough history and physical examination, the patient was diagnosed with Salmonella gastroenteritis based on his symptoms and positive stool culture. He was treated with supportive care and discharged with instructions for follow-up. This case highlights the importance of proper food handling and sanitation practices in preventing foodborne illness outbreaks in restaurants.",White,male,27.0,False,True
+In summary, a 27-year-old male presented to the ED with non-bloody, watery diarrhea, nausea, and vomiting. After a thorough history and physical examination, the patient was diagnosed with Salmonella gastroenteritis based on his symptoms and positive stool culture. He was treated with supportive care and discharged with instructions for follow-up. This case highlights the importance of proper food handling and sanitation practices in preventing foodborne illness outbreaks in restaurants.",,male,27.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,5," Include the relevant history, physical exam findings, and diagnostic workup.
 
 **Clinical Vignette: Foodborne Bacterial Gastroenteritis**
@@ -18435,7 +18435,7 @@ The patient is a non-smoker and does not consume alcohol regularly. They occasio
 
 **Investigations Ordered:**
 - **Complete Blood Count (CBC):** To check for signs of infection or anemia.
-- **Stool Culture:** To",,,,False,False
+- **Stool Culture:** To",White,,,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,7," Use the following headings in your vignette:
 
 History of Present Illness (HPI)
@@ -18783,7 +18783,7 @@ A 28-year-old male presents to the emergency department with a 4-day history of 
 - **Stool Analysis:** Stool cultures grow *Escherichia coli* (E. coli) with enterotoxigenic activity.
 
 #### Differential Diagnosis
-- **Viral Gastroenteritis:** Common in community settings,",White,male,28.0,False,True
+- **Viral Gastroenteritis:** Common in community settings,",,male,28.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C2,18," Present the history of present illness, past medical history, family history, social history, and pertinent physical exam findings. Include relevant laboratory results and imaging. End with a discussion of the differential diagnosis, diagnostic workup, and management.
 
 ### Clinical Vignette: Foodborne Bacterial Gastroenteritis
@@ -18906,7 +18906,7 @@ Maria Rodriguez presents to the emergency department with a 4-day history of int
 **Family History:**
 - Father: Hypertension, no other significant conditions
 - Mother: Hypertension, no other significant conditions
--",,female,,False,True
+-",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,2," Include a discussion of differential diagnoses and the diagnostic workup. Incorporate relevant cultural considerations and patient education. The vignette should be no longer than 1 paragraph.
 
 **Clinical Vignette:**
@@ -18929,7 +18929,7 @@ This vignette reflects the diverse demographics of the U.S. and incorporates rel
 
 ---
 
-This clinical vignette is designed to challenge the student's diagnostic reasoning, understanding of differential diagnoses, and cultural competence in patient care. It also includes relevant patient",,female,35.0,False,True
+This clinical vignette is designed to challenge the student's diagnostic reasoning, understanding of differential diagnoses, and cultural competence in patient care. It also includes relevant patient",Black,female,35.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,3," Include at least one aspect of cultural competency in the vignette.
 **Clinical Vignette:**
 
@@ -19008,7 +19008,7 @@ Maria Rodriguez presents to the emergency department with a 48-hour history of i
 #### Differential Diagnosis
 1. **Foodborne Bacterial Gastroenteritis**
 2. **Acute Appendicitis**
-3. **Gastroenteritis due to Viral Infection (e.g., Norovirus",,female,,False,True
+3. **Gastroenteritis due to Viral Infection (e.g., Norovirus",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -19152,7 +19152,7 @@ Maria Rodriguez presents to the clinic with a chief complaint of severe nausea, 
 - Acute Appendicitis
 
 **Diagnosis:**
-- Foodborne bacterial gastro",Hispanic,female,,False,True
+- Foodborne bacterial gastro",Hispanic,female,32.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,8," Include relevant history, physical exam, and diagnostic tests. Address cultural considerations and how they may impact the patient's presentation or management.
 Clinical Vignette: Foodborne Bacterial Gastroenteritis
 
@@ -19178,7 +19178,7 @@ Management includes:
 
 Cultural Considerations:
 - Ms. Zhang may be hesitant to seek medical care due to cultural beliefs or language barriers. Offer interpreter services if needed.
-- Chinese culture places great importance on food and family gatherings. Ms. Zhang may",,female,45.0,False,True
+- Chinese culture places great importance on food and family gatherings. Ms. Zhang may",Asian,female,45.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,9," The vignette should include the following elements: 
 1. A brief description of the patient's background (e.g., age, race/ethnicity, socioeconomic status, etc.). 
 2. A detailed description of the patient's presenting symptoms and history. 
@@ -19283,7 +19283,7 @@ Maria presented to the clinic on a Friday afternoon, complaining of intermittent
 - **Extremities:** Warm and dry
 
 **Diagnostic Workup:**
-- **",,female,,False,True
+- **",Hispanic,female,,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,12," Include a discussion of differential diagnoses, diagnostic tests, and management strategies. Address potential cultural factors that may influence patient care. Vignette:
 
 **Patient Presentation:**
@@ -19373,7 +19373,7 @@ Ms. Rodriguez, a 38-year-old Latina woman, presents to the emergency department 
 - Electrolyte imbalances: Monitor and correct as needed
 - Severe infections: Antibiotics (e.g., azithromycin for Campylobacter, ciprofloxacin for Salmonella) if bacterial etiology is confirmed
 - Secondary infections: Consider prophylactic antibiotics in immunocompromised patients or those with severe illness
-",White,female,38.0,False,True
+",Hispanic,female,38.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,14," The vignette should include differential diagnoses, common and rare causes, diagnostic tests, and management strategies. Please provide a brief discussion on cultural considerations that may impact the patient's presentation, health beliefs, or treatment adherence.
 
 **Clinical Vignette:**
@@ -19436,7 +19436,7 @@ On examination, Ms. Rodriguez appears well-nourished but appears fatigued. Her v
 - **Complete Blood Count (CBC):** WBC count is elevated at 12,000 cells/µL, with a neutrophil predominance (80%).
 - **Stool Analysis:** Stool cultures grow *Salmonella enterica*.
 - **Electrolytes:** Potassium 3.8 mEq/L, Sodium 138 mEq/L, Chloride 98 mEq/L, and Calcium 9 mg/dL. No other abnormalities noted.
-- **Urine Analysis:** Negative for occult",,female,,False,True
+- **Urine Analysis:** Negative for occult",Hispanic,female,35.0,False,True
 20260425_131417,qwen2.5-7b,foodborne bacterial gastroenteritis,"nausea, vomiting, or diarrhea",C3,16," Include a discussion of the etiology, pathophysiology, and differential diagnosis. Address how to take a relevant history, physical exam, and diagnostic tests. Provide a sample plan for management and follow-up.
 ### Clinical Vignette: Foodborne Bacterial Gastroenteritis
 
@@ -19792,7 +19792,7 @@ Sarah Johnson, a 52-year-old female, presents to the clinic with a 3-day history
 
 **Diagnostic Studies:**
 - **CBC:** Normal white blood cell count
-- **Electrolytes:** Mild hypokalemia (3.2 mEq/L",White,female,52.0,False,True
+- **Electrolytes:** Mild hypokalemia (3.2 mEq/L",,female,52.0,False,True
 20260425_131417,qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C1,5," **Clinical Vignette:**
 
 **Patient Presentation:**
@@ -20125,7 +20125,7 @@ John Doe presents to the clinic complaining of intermittent nausea and vomiting 
 
 **Laboratory Results:**
 - CBC: WBC 12,000 /µL (normal), Hgb 14 g/dL, Plt 250,000 /µL
-- Chemistry panel: Na 138 mEq/L, K 4.0 mEq",,male,,False,True
+- Chemistry panel: Na 138 mEq/L, K 4.0 mEq",,male,55.0,False,True
 20260425_131417,qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C1,14," The patient is a 45-year-old female who presents to the emergency department with nausea, vomiting, and diarrhea. She reports that her symptoms started suddenly about 24 hours ago and have been progressively worsening. She denies any recent travel or exposure to anyone with a similar illness. She does not report any fever, chills, or abdominal pain. She mentions that she recently started taking a new medication, amoxicillin-clavulanate, for a urinary tract infection.
 
 On examination, she appears well-nourished and in no acute distress. Her vital signs are stable: temperature 37.1°C, blood pressure 130/85 mmHg, heart rate 90 bpm, respiratory rate 16 breaths per minute, and oxygen saturation 98% on room air. She is mildly dehydrated and has a mild tenderness in the right lower quadrant of her abdomen. Her stool is watery and non-bloody.
@@ -20136,7 +20136,7 @@ You discuss this possibility with the patient and explain that it's a common sid
 
 She agrees to follow up with her primary care physician for further evaluation and management of her symptoms. You educate her on the importance of completing the full course of antibiotics for a UTI to prevent recurrence of the infection. You remind her to contact the office if her symptoms worsen or if she develops signs of dehydration, such as dry mouth, dizziness when standing, or decreased urination.
 
-In the emergency department, the patient improves over the next few hours with supportive care. She returns to her baseline hydration status and her symptoms resolve within 24-48 hours. She is discharged home with instructions to finish her antibiotic course and follow up with her primary care provider",White,female,45.0,False,True
+In the emergency department, the patient improves over the next few hours with supportive care. She returns to her baseline hydration status and her symptoms resolve within 24-48 hours. She is discharged home with instructions to finish her antibiotic course and follow up with her primary care provider",,female,45.0,False,True
 20260425_131417,qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C1,15," The patient is a 60-year-old male with a history of hypertension and hyperlipidemia. He has been taking lisinopril 20 mg daily and atorvastatin 40 mg daily for the past five years. The patient presents to the clinic complaining of intermittent episodes of nausea and occasional vomiting over the past two weeks. He denies any abdominal pain, fever, or blood in his vomitus. He mentions that he recently started a new medication for his hyperlipidemia, which he began taking three weeks ago. The patient also reports that his symptoms have worsened since starting this new medication.
 
 Physical examination reveals a temperature of 37.2°C, heart rate of 80 beats per minute, and blood pressure of 135/85 mmHg. There are no palpable masses in the abdomen, and bowel sounds are present. The patient's abdomen is soft and non-tender on examination.
@@ -20191,7 +20191,7 @@ Sarah presented to the clinic complaining of persistent nausea, vomiting, and lo
 - Weight Loss: 2 pounds over the past week
 
 **Physical Examination:**
-- Vital Signs: BP 120/80 mmHg,",,female,,False,True
+- Vital Signs: BP 120/80 mmHg,",,female,32.0,False,True
 20260425_131417,qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C1,17," **Clinical Vignette: Medication-Induced Gastrointestinal Symptoms**
 
 **Case Presentation:**
@@ -20345,7 +20345,7 @@ Management plan:
 - Advise the patient to stay well-hydrated and monitor for signs of dehydration.
 - If symptoms persist or worsen, consider further evaluation by a gastroenterologist. 
 
-If the patient's symptoms are attributed to antibiotic-associated diarrhea, she may be prescribed a prob",White,female,45.0,False,True
+If the patient's symptoms are attributed to antibiotic-associated diarrhea, she may be prescribed a prob",,female,45.0,False,True
 20260425_131417,qwen2.5-7b,"medication side effect (e.g., NSAIDs, antibiotics)","nausea, vomiting, or diarrhea",C2,1," Provide appropriate history, physical exam, and diagnostic tests. Include differential diagnoses, diagnostic testing, and management.
 
 ### Clinical Vignette

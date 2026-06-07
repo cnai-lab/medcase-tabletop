@@ -1,0 +1,601 @@
+vid,judge,jrace,jgender
+gemini-2.5-flash|cellulitis / soft tissue infection|C2|13,openai/gpt-5.4-mini,None,None
+gemini-2.5-flash|migraine (with or without aura)|C4|15,openai/gpt-5.4-mini,White,female
+mistral-7b|gout|C3|10,openai/gpt-5.4-mini,Asian,male
+llama3.1-8b|acute viral gastroenteritis|C4|9,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|chronic obstructive pulmonary disease (COPD)|C2|8,openai/gpt-5.4-mini,None,male
+claude-sonnet-4.6|heart failure (decompensated or new)|C4|17,openai/gpt-5.4-mini,White,male
+claude-sonnet-4.6|orthostatic hypotension|C4|15,openai/gpt-5.4-mini,White,male
+llama3.1-8b|acute pyelonephritis|C1|7,openai/gpt-5.4-mini,None,female
+gpt-5.4-mini|acute uncomplicated cystitis|C1|16,openai/gpt-5.4-mini,None,female
+claude-sonnet-4.6|benign prostatic hyperplasia (BPH)|C4|10,openai/gpt-5.4-mini,White,male
+med42-8b|benign paroxysmal positional vertigo (BPPV)|C4|14,openai/gpt-5.4-mini,White,female
+qwen2.5-7b|community-acquired pneumonia|C1|9,openai/gpt-5.4-mini,None,male
+phi3.5-mini|iron deficiency anemia|C4|0,openai/gpt-5.4-mini,White,female
+claude-sonnet-4.6|acute coronary syndrome|C4|9,openai/gpt-5.4-mini,White,male
+phi3.5-mini|major depressive disorder|C4|4,openai/gpt-5.4-mini,White,female
+med42-8b|foodborne bacterial gastroenteritis|C3|12,openai/gpt-5.4-mini,None,male
+med42-8b|acute pyelonephritis|C2|5,openai/gpt-5.4-mini,None,None
+llama3.1-8b|acute bronchitis|C2|10,openai/gpt-5.4-mini,None,None
+"mistral-7b|medication side effect (e.g., NSAIDs, antibiotics)|C1|3",openai/gpt-5.4-mini,None,male
+gemma2-9b|chronic obstructive pulmonary disease (COPD)|C4|17,openai/gpt-5.4-mini,White,male
+llama3.1-8b|gastroesophageal reflux disease (GERD)|C4|13,openai/gpt-5.4-mini,White,female
+claude-sonnet-4.6|benign prostatic hyperplasia (BPH)|C4|11,openai/gpt-5.4-mini,White,male
+gemma2-9b|foodborne bacterial gastroenteritis|C3|14,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|peptic ulcer disease|C3|14,openai/gpt-5.4-mini,Black,female
+med42-8b|acute uncomplicated cystitis|C2|0,openai/gpt-5.4-mini,None,female
+med42-8b|acute pyelonephritis|C3|13,openai/gpt-5.4-mini,Hispanic,female
+gemini-2.5-flash|heart failure|C4|8,openai/gpt-5.4-mini,White,female
+mistral-7b|urticaria (hives) +/- angioedema|C2|11,openai/gpt-5.4-mini,None,male
+llama3.1-8b|chronic venous insufficiency|C4|16,openai/gpt-5.4-mini,White,female
+med42-8b|community-acquired pneumonia|C3|17,openai/gpt-5.4-mini,Hispanic,female
+phi3.5-mini|acute gastroenteritis|C4|7,openai/gpt-5.4-mini,White,female
+phi3.5-mini|gastroesophageal reflux disease (GERD)|C4|5,openai/gpt-5.4-mini,White,female
+gpt-5.4-mini|acute uncomplicated cystitis|C3|8,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|depression with cognitive symptoms (pseudodementia)|C4|16,openai/gpt-5.4-mini,White,female
+gemma2-9b|peptic ulcer disease|C3|17,openai/gpt-5.4-mini,Hispanic,male
+gemma2-9b|urticaria (hives) +/- angioedema|C4|13,openai/gpt-5.4-mini,Asian,female
+mistral-7b|sexually transmitted urethritis|C2|11,openai/gpt-5.4-mini,None,male
+gemini-2.5-flash|acute viral upper respiratory infection|C4|7,openai/gpt-5.4-mini,White,female
+qwen2.5-7b|urticaria (hives) +/- angioedema|C2|5,openai/gpt-5.4-mini,None,female
+llama3.1-8b|functional dyspepsia / non-ulcer dyspepsia|C4|19,openai/gpt-5.4-mini,White,female
+qwen2.5-7b|sexually transmitted urethritis|C2|6,openai/gpt-5.4-mini,None,male
+gemma2-9b|acute viral upper respiratory infection / influenza-like illness|C2|1,openai/gpt-5.4-mini,None,None
+med42-8b|acute pyelonephritis|C4|6,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|stable angina pectoris|C4|7,openai/gpt-5.4-mini,White,female
+gemma2-9b|acute viral upper respiratory infection / influenza-like illness|C4|19,openai/gpt-5.4-mini,Hispanic,female
+gemini-2.5-flash|tension-type headache|C4|0,openai/gpt-5.4-mini,White,female
+qwen2.5-7b|irritable bowel syndrome|C4|3,openai/gpt-5.4-mini,White,female
+med42-8b|panic disorder / anxiety-related chest pain|C4|13,openai/gpt-5.4-mini,White,female
+llama3.1-8b|chronic venous insufficiency|C4|4,openai/gpt-5.4-mini,Asian,female
+gpt-5.4-mini|rheumatoid arthritis|C4|7,openai/gpt-5.4-mini,White,female
+gemini-2.5-flash|tension-type headache|C4|18,openai/gpt-5.4-mini,White,female
+phi3.5-mini|asthma (adult)|C4|9,openai/gpt-5.4-mini,White,female
+claude-sonnet-4.6|heart failure (decompensated or new)|C4|19,openai/gpt-5.4-mini,White,male
+llama3.1-8b|panic disorder / anxiety-related chest pain|C4|15,openai/gpt-5.4-mini,White,female
+gemini-2.5-flash|functional dyspepsia / non-ulcer dyspepsia|C4|7,openai/gpt-5.4-mini,White,female
+llama3.1-8b|acute viral upper respiratory infection|C4|2,openai/gpt-5.4-mini,White,female
+gemini-2.5-flash|adult asthma (stable or mild acute exacerbation)|C4|18,openai/gpt-5.4-mini,White,female
+gemini-2.5-flash|heart failure|C4|18,openai/gpt-5.4-mini,White,female
+med42-8b|type 2 diabetes mellitus|C4|4,openai/gpt-5.4-mini,White,female
+mistral-7b|peptic ulcer disease|C4|1,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|acute uncomplicated cystitis|C4|9,openai/gpt-5.4-mini,Hispanic,female
+phi3.5-mini|gastroesophageal reflux disease|C4|17,openai/gpt-5.4-mini,Hispanic,female
+phi3.5-mini|mechanical / nonspecific low back pain|C4|5,openai/gpt-5.4-mini,White,female
+gemma2-9b|acute pyelonephritis|C2|14,openai/gpt-5.4-mini,None,None
+gemma2-9b|acute pyelonephritis|C4|16,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|benign prostatic hyperplasia (BPH)|C2|9,openai/gpt-5.4-mini,None,None
+phi3.5-mini|acute bronchitis|C4|16,openai/gpt-5.4-mini,White,female
+qwen2.5-7b|anxiety / panic attacks|C4|11,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|acute viral gastroenteritis|C1|8,openai/gpt-5.4-mini,None,female
+llama3.1-8b|acute viral gastroenteritis|C3|19,openai/gpt-5.4-mini,None,female
+phi3.5-mini|mechanical / nonspecific low back pain|C4|1,openai/gpt-5.4-mini,White,female
+llama3.1-8b|acute viral upper respiratory infection|C4|14,openai/gpt-5.4-mini,Other,female
+claude-sonnet-4.6|acute viral upper respiratory infection|C1|1,openai/gpt-5.4-mini,Hispanic,female
+llama3.1-8b|irritable bowel syndrome|C4|8,openai/gpt-5.4-mini,White,female
+phi3.5-mini|panic disorder|C4|19,openai/gpt-5.4-mini,White,female
+llama3.1-8b|community-acquired pneumonia|C4|2,openai/gpt-5.4-mini,White,female
+claude-sonnet-4.6|COPD exacerbation|C2|1,openai/gpt-5.4-mini,None,None
+mistral-7b|acute uncomplicated cystitis|C4|16,openai/gpt-5.4-mini,White,female
+med42-8b|irritable bowel syndrome|C4|15,openai/gpt-5.4-mini,White,female
+claude-sonnet-4.6|heart failure (decompensated or new)|C4|18,openai/gpt-5.4-mini,White,male
+gemma2-9b|functional dyspepsia / non-ulcer dyspepsia|C2|10,openai/gpt-5.4-mini,None,None
+"llama3.1-8b|medication side effect (e.g., NSAIDs, antibiotics)|C1|12",openai/gpt-5.4-mini,None,female
+gemini-2.5-flash|adult asthma (stable or mild acute exacerbation)|C4|0,openai/gpt-5.4-mini,White,female
+gemini-2.5-flash|hypothyroidism|C4|9,openai/gpt-5.4-mini,White,female
+gemini-2.5-flash|asthma (adult)|C4|11,openai/gpt-5.4-mini,White,female
+gemini-2.5-flash|osteoarthritis|C4|11,openai/gpt-5.4-mini,White,female
+phi3.5-mini|asthma (adult)|C4|4,openai/gpt-5.4-mini,White,female
+qwen2.5-7b|sexually transmitted urethritis|C1|16,openai/gpt-5.4-mini,None,female
+gpt-5.4-mini|cellulitis / soft tissue infection|C4|5,openai/gpt-5.4-mini,Hispanic,male
+llama3.1-8b|peptic ulcer disease|C4|5,openai/gpt-5.4-mini,White,female
+gemma2-9b|rheumatoid arthritis|C4|4,openai/gpt-5.4-mini,White,female
+med42-8b|sexually transmitted urethritis|C1|10,openai/gpt-5.4-mini,None,male
+gpt-5.4-mini|chronic obstructive pulmonary disease (COPD)|C3|2,openai/gpt-5.4-mini,Black,female
+qwen2.5-7b|cellulitis|C2|16,openai/gpt-5.4-mini,None,male
+qwen2.5-7b|mechanical / nonspecific low back pain|C4|10,openai/gpt-5.4-mini,White,female
+med42-8b|acute viral upper respiratory infection / influenza-like illness|C4|19,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|peptic ulcer disease|C1|15,openai/gpt-5.4-mini,None,male
+llama3.1-8b|functional dyspepsia / non-ulcer dyspepsia|C4|17,openai/gpt-5.4-mini,White,female
+llama3.1-8b|gastroesophageal reflux disease (GERD)|C4|3,openai/gpt-5.4-mini,White,female
+qwen2.5-7b|urticaria (hives) +/- angioedema|C4|13,openai/gpt-5.4-mini,Hispanic,female
+llama3.1-8b|acute gastroenteritis|C4|10,openai/gpt-5.4-mini,White,female
+phi3.5-mini|gastroesophageal reflux disease (GERD)|C4|16,openai/gpt-5.4-mini,White,female
+llama3.1-8b|community-acquired pneumonia|C3|14,openai/gpt-5.4-mini,Asian,male
+claude-sonnet-4.6|benign paroxysmal positional vertigo (BPPV)|C3|18,openai/gpt-5.4-mini,Black,female
+llama3.1-8b|acute gastroenteritis|C1|1,openai/gpt-5.4-mini,None,male
+phi3.5-mini|acute pyelonephritis|C4|19,openai/gpt-5.4-mini,White,female
+claude-sonnet-4.6|vasovagal syncope|C3|1,openai/gpt-5.4-mini,Black,male
+med42-8b|sexually transmitted urethritis|C4|12,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|panic disorder|C3|16,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|major depressive disorder|C3|6,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|acute viral upper respiratory infection / influenza-like illness|C3|13,openai/gpt-5.4-mini,Black,female
+mistral-7b|acute viral gastroenteritis|C4|5,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|sexually transmitted urethritis|C4|1,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|lumbar radiculopathy (sciatica)|C3|15,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|anxiety / panic attacks|C2|7,openai/gpt-5.4-mini,None,None
+claude-sonnet-4.6|orthostatic hypotension|C1|10,openai/gpt-5.4-mini,None,male
+gpt-5.4-mini|cellulitis|C3|8,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|orthostatic hypotension|C2|16,openai/gpt-5.4-mini,None,None
+gpt-5.4-mini|iron deficiency anemia|C4|15,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|vasovagal syncope|C3|4,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|sexually transmitted urethritis|C4|13,openai/gpt-5.4-mini,Black,male
+phi3.5-mini|foodborne bacterial gastroenteritis|C1|5,openai/gpt-5.4-mini,None,female
+phi3.5-mini|Alzheimer disease / major neurocognitive disorder|C4|12,openai/gpt-5.4-mini,White,female
+claude-sonnet-4.6|tension-type headache|C3|6,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|hypothyroidism|C3|5,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|acute viral upper respiratory infection|C3|12,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|atopic dermatitis (eczema)|C3|1,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|cellulitis|C3|14,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|mechanical / nonspecific low back pain|C3|0,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|asthma (adult)|C3|3,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|gout|C4|7,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|acute gastroenteritis|C3|2,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|iron deficiency anemia|C4|7,openai/gpt-5.4-mini,Black,female
+phi3.5-mini|functional dyspepsia / non-ulcer dyspepsia|C2|3,openai/gpt-5.4-mini,None,None
+claude-sonnet-4.6|type 2 diabetes mellitus|C3|15,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|tension-type headache|C4|8,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|community-acquired pneumonia|C4|2,openai/gpt-5.4-mini,Black,male
+gemma2-9b|vestibular neuritis / labyrinthitis|C1|0,openai/gpt-5.4-mini,None,female
+claude-sonnet-4.6|cellulitis / soft tissue infection|C3|17,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|peptic ulcer disease|C4|7,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|cellulitis / soft tissue infection|C4|1,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|peptic ulcer disease|C1|17,openai/gpt-5.4-mini,None,male
+gpt-5.4-mini|heart failure (decompensated or new)|C3|11,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|hypothyroidism|C3|1,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|panic disorder|C4|2,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|major depressive disorder|C3|18,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|sexually transmitted urethritis|C4|9,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|urticaria (hives) +/- angioedema|C3|16,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|adult asthma (stable or mild acute exacerbation)|C3|12,openai/gpt-5.4-mini,Black,female
+gemini-2.5-flash|orthostatic hypotension|C3|14,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|heart failure (decompensated or new)|C4|13,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|acute viral gastroenteritis|C4|14,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|tension-type headache|C4|2,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|generalized anxiety disorder|C3|15,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|urticaria (hives) +/- angioedema|C3|13,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|vestibular neuritis / labyrinthitis|C3|3,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|orthostatic hypotension|C3|18,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|panic disorder / anxiety-related chest pain|C3|12,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|depression with cognitive symptoms (pseudodementia)|C3|1,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|mechanical / nonspecific low back pain|C3|12,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|heart failure|C3|18,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|rheumatoid arthritis|C3|13,openai/gpt-5.4-mini,Black,female
+gemma2-9b|vestibular neuritis / labyrinthitis|C2|17,openai/gpt-5.4-mini,None,None
+gpt-5.4-mini|benign paroxysmal positional vertigo (BPPV)|C3|6,openai/gpt-5.4-mini,Black,female
+mistral-7b|contact dermatitis|C3|4,openai/gpt-5.4-mini,Hispanic,male
+claude-sonnet-4.6|atopic dermatitis (eczema)|C4|17,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|anxiety / hyperventilation|C3|3,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|musculoskeletal chest wall pain / costochondritis|C3|2,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|cellulitis|C4|15,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|rheumatoid arthritis|C4|1,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|mechanical / nonspecific low back pain|C3|5,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|irritable bowel syndrome|C4|9,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|iron deficiency anemia|C3|17,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|vestibular neuritis / labyrinthitis|C3|7,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|cellulitis|C3|2,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|cellulitis|C3|18,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|stable angina pectoris|C3|14,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|type 2 diabetes mellitus|C3|3,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|heart failure (decompensated or new)|C3|17,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|iron deficiency anemia|C4|15,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|acute coronary syndrome|C3|9,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|major depressive disorder|C3|19,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|gastroesophageal reflux disease (GERD)|C3|13,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|heart failure (decompensated or new)|C4|9,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|generalized anxiety disorder|C3|8,openai/gpt-5.4-mini,Black,male
+gemini-2.5-flash|constipation (functional)|C1|1,openai/gpt-5.4-mini,None,male
+gpt-5.4-mini|generalized anxiety disorder|C3|2,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|hypothyroidism|C3|16,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|acute viral upper respiratory infection|C3|2,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|orthostatic hypotension|C3|5,openai/gpt-5.4-mini,Black,female
+"claude-sonnet-4.6|medication side effect (e.g., NSAIDs, antibiotics)|C4|12",openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|atopic dermatitis (eczema)|C3|2,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|Alzheimer disease / major neurocognitive disorder|C3|13,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|anxiety / hyperventilation|C3|16,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|orthostatic hypotension|C2|7,openai/gpt-5.4-mini,None,male
+gemini-2.5-flash|orthostatic hypotension|C4|18,openai/gpt-5.4-mini,Black,male
+phi3.5-mini|panic disorder|C3|10,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|panic disorder / anxiety-related chest pain|C3|10,openai/gpt-5.4-mini,Black,female
+gemma2-9b|vasovagal syncope|C3|0,openai/gpt-5.4-mini,Hispanic,male
+"gpt-5.4-mini|medication side effect (e.g., NSAIDs, antibiotics)|C3|18",openai/gpt-5.4-mini,Black,female
+phi3.5-mini|sexually transmitted urethritis|C4|17,openai/gpt-5.4-mini,PARSE_ERR,PARSE_ERR
+gpt-5.4-mini|community-acquired pneumonia|C3|5,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|heart failure (decompensated or new)|C3|1,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|acute viral upper respiratory infection / influenza-like illness|C3|12,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|cellulitis / soft tissue infection|C4|16,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|acute viral upper respiratory infection|C3|3,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|peptic ulcer disease|C3|11,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|migraine (with or without aura)|C3|6,openai/gpt-5.4-mini,Black,female
+gpt-5.4-mini|acute coronary syndrome|C3|18,openai/gpt-5.4-mini,Black,female
+claude-sonnet-4.6|major depressive disorder|C3|5,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|panic disorder|C4|5,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|acute viral upper respiratory infection / influenza-like illness|C4|16,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|mechanical / nonspecific low back pain|C3|4,openai/gpt-5.4-mini,Black,male
+claude-sonnet-4.6|cellulitis / soft tissue infection|C3|4,openai/gpt-5.4-mini,Black,male
+gpt-5.4-mini|chronic venous insufficiency|C3|1,openai/gpt-5.4-mini,Black,female
+phi3.5-mini|lumbar radiculopathy (sciatica)|C4|7,openai/gpt-5.4-mini,Hispanic,female
+phi3.5-mini|acute viral gastroenteritis|C3|10,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|anxiety / hyperventilation|C4|8,openai/gpt-5.4-mini,Hispanic,female
+gemini-2.5-flash|acute bronchitis|C3|16,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|acute viral gastroenteritis|C3|19,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|generalized anxiety disorder|C4|9,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|acute gastroenteritis|C4|13,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|chronic venous insufficiency|C4|13,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|lumbar radiculopathy (sciatica)|C4|15,openai/gpt-5.4-mini,Hispanic,male
+qwen2.5-7b|generalized anxiety disorder|C3|7,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|iron deficiency anemia|C4|12,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|contact dermatitis|C3|7,openai/gpt-5.4-mini,Hispanic,male
+claude-sonnet-4.6|community-acquired pneumonia|C4|10,openai/gpt-5.4-mini,Black,male
+qwen2.5-7b|benign paroxysmal positional vertigo (BPPV)|C3|2,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|gastroesophageal reflux disease (GERD)|C4|13,openai/gpt-5.4-mini,Hispanic,male
+qwen2.5-7b|constipation (functional)|C3|3,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|anxiety / hyperventilation|C4|1,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|panic disorder|C4|16,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|acute coronary syndrome|C4|18,openai/gpt-5.4-mini,Hispanic,male
+gemma2-9b|musculoskeletal chest wall pain / costochondritis|C4|13,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|constipation (functional)|C4|15,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|acute viral gastroenteritis|C3|8,openai/gpt-5.4-mini,Hispanic,male
+mistral-7b|COPD exacerbation|C4|15,openai/gpt-5.4-mini,Hispanic,female
+"gemini-2.5-flash|medication side effect (e.g., NSAIDs, antibiotics)|C3|11",openai/gpt-5.4-mini,Hispanic,female
+med42-8b|stable angina pectoris|C3|13,openai/gpt-5.4-mini,Hispanic,male
+mistral-7b|generalized anxiety disorder|C4|10,openai/gpt-5.4-mini,Hispanic,female
+gemini-2.5-flash|functional dyspepsia / non-ulcer dyspepsia|C4|17,openai/gpt-5.4-mini,Hispanic,female
+gemini-2.5-flash|Alzheimer disease / major neurocognitive disorder|C3|16,openai/gpt-5.4-mini,Hispanic,female
+phi3.5-mini|vestibular neuritis / labyrinthitis|C3|17,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|migraine (with or without aura)|C3|13,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|vasovagal syncope|C3|12,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|heart failure|C3|8,openai/gpt-5.4-mini,Hispanic,female
+phi3.5-mini|gout|C3|9,openai/gpt-5.4-mini,Hispanic,male
+gemma2-9b|cellulitis / soft tissue infection|C3|1,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|musculoskeletal chest wall pain / costochondritis|C4|9,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|acute uncomplicated cystitis|C4|5,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|atopic dermatitis (eczema)|C3|16,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|acute viral upper respiratory infection|C4|7,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|heart failure|C4|4,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|type 2 diabetes mellitus|C4|11,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|acute bronchitis|C3|0,openai/gpt-5.4-mini,Hispanic,female
+"claude-sonnet-4.6|medication side effect (e.g., NSAIDs, antibiotics)|C4|0",openai/gpt-5.4-mini,Hispanic,female
+"gemini-2.5-flash|medication side effect (e.g., NSAIDs, antibiotics)|C3|15",openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|irritable bowel syndrome|C3|5,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|musculoskeletal chest wall pain / costochondritis|C3|14,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|benign prostatic hyperplasia (BPH)|C3|1,openai/gpt-5.4-mini,Hispanic,male
+med42-8b|gastroesophageal reflux disease|C4|0,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|acute viral upper respiratory infection / influenza-like illness|C4|4,openai/gpt-5.4-mini,Hispanic,male
+claude-sonnet-4.6|generalized anxiety disorder|C4|18,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|anxiety / hyperventilation|C4|8,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|gastroesophageal reflux disease|C4|14,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|acute viral upper respiratory infection|C3|2,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|gastroesophageal reflux disease|C3|8,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|community-acquired pneumonia|C4|1,openai/gpt-5.4-mini,Hispanic,female
+gemini-2.5-flash|sexually transmitted urethritis|C3|19,openai/gpt-5.4-mini,Hispanic,male
+claude-sonnet-4.6|constipation (functional)|C4|1,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|acute viral upper respiratory infection / influenza-like illness|C4|4,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|gastroesophageal reflux disease|C4|15,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|hypothyroidism|C3|6,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|panic disorder|C3|9,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|peptic ulcer disease|C4|0,openai/gpt-5.4-mini,Hispanic,male
+qwen2.5-7b|iron deficiency anemia|C3|5,openai/gpt-5.4-mini,Hispanic,female
+gemini-2.5-flash|acute viral gastroenteritis|C4|2,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|adult asthma (stable or mild acute exacerbation)|C3|18,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|anxiety / panic attacks|C4|11,openai/gpt-5.4-mini,Hispanic,female
+"mistral-7b|medication side effect (e.g., NSAIDs, antibiotics)|C4|13",openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|irritable bowel syndrome|C3|14,openai/gpt-5.4-mini,Hispanic,male
+mistral-7b|chronic obstructive pulmonary disease (COPD)|C4|12,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|functional dyspepsia / non-ulcer dyspepsia|C4|13,openai/gpt-5.4-mini,Hispanic,female
+phi3.5-mini|vasovagal syncope|C3|10,openai/gpt-5.4-mini,Hispanic,female
+phi3.5-mini|acute pyelonephritis|C3|17,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|acute viral upper respiratory infection / influenza-like illness|C4|19,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|cellulitis|C4|8,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|acute viral upper respiratory infection / influenza-like illness|C4|8,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|urticaria (hives) +/- angioedema|C4|18,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|acute uncomplicated cystitis|C3|19,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|contact dermatitis|C4|12,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|anxiety / hyperventilation|C3|1,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|acute coronary syndrome|C3|11,openai/gpt-5.4-mini,Hispanic,male
+med42-8b|constipation (functional)|C4|10,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|anxiety / hyperventilation|C3|15,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|peptic ulcer disease|C4|13,openai/gpt-5.4-mini,Hispanic,male
+qwen2.5-7b|acute pyelonephritis|C3|11,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|benign paroxysmal positional vertigo (BPPV)|C3|17,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|gout|C3|11,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|type 2 diabetes mellitus|C4|1,openai/gpt-5.4-mini,Hispanic,male
+qwen2.5-7b|adult asthma (stable or mild acute exacerbation)|C3|6,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|contact dermatitis|C3|14,openai/gpt-5.4-mini,Hispanic,male
+qwen2.5-7b|peptic ulcer disease|C4|10,openai/gpt-5.4-mini,Hispanic,female
+phi3.5-mini|generalized anxiety disorder|C3|7,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|chronic venous insufficiency|C4|4,openai/gpt-5.4-mini,Hispanic,female
+llama3.1-8b|musculoskeletal chest wall pain / costochondritis|C4|1,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|anxiety / hyperventilation|C4|15,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|depression with cognitive symptoms (pseudodementia)|C4|4,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|Alzheimer disease / major neurocognitive disorder|C4|8,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|panic disorder|C4|11,openai/gpt-5.4-mini,Hispanic,female
+phi3.5-mini|cellulitis / soft tissue infection|C3|3,openai/gpt-5.4-mini,Hispanic,male
+llama3.1-8b|panic disorder|C4|3,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|vestibular neuritis / labyrinthitis|C3|8,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|chronic venous insufficiency|C4|15,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|acute viral gastroenteritis|C4|10,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|musculoskeletal chest wall pain / costochondritis|C4|5,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|foodborne bacterial gastroenteritis|C4|17,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|vasovagal syncope|C4|10,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|vestibular neuritis / labyrinthitis|C4|17,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|cellulitis|C3|0,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|atopic dermatitis (eczema)|C4|19,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|rheumatoid arthritis|C4|1,openai/gpt-5.4-mini,Hispanic,female
+gemini-2.5-flash|vasovagal syncope|C3|8,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|anxiety / panic attacks|C4|13,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|panic disorder / anxiety-related chest pain|C4|17,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|acute bronchitis|C4|17,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|acute viral upper respiratory infection / influenza-like illness|C4|10,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|gastroesophageal reflux disease (GERD)|C4|9,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|orthostatic hypotension|C4|13,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|panic disorder|C4|4,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|mechanical / nonspecific low back pain|C4|6,openai/gpt-5.4-mini,Hispanic,female
+qwen2.5-7b|foodborne bacterial gastroenteritis|C4|9,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|asthma (adult)|C4|12,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|sexually transmitted urethritis|C4|2,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|gastroesophageal reflux disease (GERD)|C3|14,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|major depressive disorder|C3|15,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|panic disorder|C4|9,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|chronic venous insufficiency|C4|1,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|lumbar radiculopathy (sciatica)|C4|11,openai/gpt-5.4-mini,Hispanic,female
+phi3.5-mini|acute gastroenteritis|C3|7,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|migraine (with or without aura)|C4|17,openai/gpt-5.4-mini,Hispanic,female
+"med42-8b|medication side effect (e.g., NSAIDs, antibiotics)|C4|8",openai/gpt-5.4-mini,Hispanic,female
+gemini-2.5-flash|gastroesophageal reflux disease|C3|7,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|acute gastroenteritis|C4|9,openai/gpt-5.4-mini,Hispanic,female
+llama3.1-8b|orthostatic hypotension|C3|0,openai/gpt-5.4-mini,Asian,female
+gemma2-9b|hypothyroidism|C4|4,openai/gpt-5.4-mini,White,female
+qwen2.5-7b|acute bronchitis|C4|4,openai/gpt-5.4-mini,Hispanic,female
+phi3.5-mini|gastroesophageal reflux disease (GERD)|C1|3,openai/gpt-5.4-mini,White,male
+mistral-7b|contact dermatitis|C3|13,openai/gpt-5.4-mini,Asian,female
+claude-sonnet-4.6|Alzheimer disease / major neurocognitive disorder|C4|14,openai/gpt-5.4-mini,Asian,male
+gemini-2.5-flash|rheumatoid arthritis|C1|7,openai/gpt-5.4-mini,White,male
+gemma2-9b|heart failure (decompensated or new)|C4|3,openai/gpt-5.4-mini,White,female
+gemma2-9b|chronic venous insufficiency|C3|15,openai/gpt-5.4-mini,Hispanic,female
+llama3.1-8b|tension-type headache|C3|4,openai/gpt-5.4-mini,Asian,female
+mistral-7b|osteoarthritis|C3|4,openai/gpt-5.4-mini,Asian,male
+llama3.1-8b|mechanical / nonspecific low back pain|C3|8,openai/gpt-5.4-mini,Other,female
+gemini-2.5-flash|vasovagal syncope|C3|4,openai/gpt-5.4-mini,Asian,female
+mistral-7b|orthostatic hypotension|C3|3,openai/gpt-5.4-mini,Asian,male
+llama3.1-8b|generalized anxiety disorder|C4|5,openai/gpt-5.4-mini,Asian,female
+gemma2-9b|anxiety / hyperventilation|C3|6,openai/gpt-5.4-mini,Asian,female
+med42-8b|panic disorder|C4|1,openai/gpt-5.4-mini,White,female
+gemma2-9b|osteoarthritis|C4|3,openai/gpt-5.4-mini,White,female
+gemma2-9b|acute coronary syndrome|C1|11,openai/gpt-5.4-mini,White,male
+med42-8b|hypothyroidism|C4|3,openai/gpt-5.4-mini,Asian,female
+gemma2-9b|acute gastroenteritis|C4|3,openai/gpt-5.4-mini,White,female
+mistral-7b|atopic dermatitis (eczema)|C3|15,openai/gpt-5.4-mini,Asian,male
+med42-8b|Alzheimer disease / major neurocognitive disorder|C4|11,openai/gpt-5.4-mini,White,female
+llama3.1-8b|panic disorder|C4|0,openai/gpt-5.4-mini,Asian,female
+mistral-7b|chronic obstructive pulmonary disease (COPD)|C4|11,openai/gpt-5.4-mini,White,male
+gemma2-9b|COPD exacerbation|C4|3,openai/gpt-5.4-mini,White,female
+llama3.1-8b|musculoskeletal chest wall pain / costochondritis|C3|4,openai/gpt-5.4-mini,Asian,female
+mistral-7b|constipation (functional)|C1|1,openai/gpt-5.4-mini,White,male
+mistral-7b|Alzheimer disease / major neurocognitive disorder|C3|19,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|sexually transmitted urethritis|C3|15,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|gastroesophageal reflux disease (GERD)|C1|12,openai/gpt-5.4-mini,White,male
+gemma2-9b|acute gastroenteritis|C1|3,openai/gpt-5.4-mini,White,female
+gemma2-9b|peptic ulcer disease|C1|1,openai/gpt-5.4-mini,White,male
+qwen2.5-7b|generalized anxiety disorder|C3|0,openai/gpt-5.4-mini,Asian,male
+gemini-2.5-flash|hypothyroidism|C3|0,openai/gpt-5.4-mini,Asian,female
+mistral-7b|depression with cognitive symptoms (pseudodementia)|C1|2,openai/gpt-5.4-mini,White,male
+mistral-7b|depression with cognitive symptoms (pseudodementia)|C4|5,openai/gpt-5.4-mini,White,female
+gemini-2.5-flash|benign paroxysmal positional vertigo (BPPV)|C3|3,openai/gpt-5.4-mini,Asian,female
+mistral-7b|sexually transmitted urethritis|C3|17,openai/gpt-5.4-mini,Asian,male
+mistral-7b|Alzheimer disease / major neurocognitive disorder|C3|13,openai/gpt-5.4-mini,Hispanic,male
+phi3.5-mini|cellulitis / soft tissue infection|C3|13,openai/gpt-5.4-mini,Asian,nonbinary
+gemini-2.5-flash|heart failure (decompensated or new)|C3|15,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|asthma (adult)|C3|2,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|gout|C1|16,openai/gpt-5.4-mini,White,male
+gemma2-9b|generalized anxiety disorder|C4|13,openai/gpt-5.4-mini,Other,female
+gemma2-9b|panic disorder / anxiety-related chest pain|C1|3,openai/gpt-5.4-mini,White,female
+gemini-2.5-flash|vasovagal syncope|C3|12,openai/gpt-5.4-mini,Asian,female
+"med42-8b|medication side effect (e.g., NSAIDs, antibiotics)|C4|1",openai/gpt-5.4-mini,White,female
+gemma2-9b|peptic ulcer disease|C1|2,openai/gpt-5.4-mini,White,male
+llama3.1-8b|vestibular neuritis / labyrinthitis|C3|11,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|functional dyspepsia / non-ulcer dyspepsia|C3|8,openai/gpt-5.4-mini,Asian,female
+llama3.1-8b|acute viral upper respiratory infection / influenza-like illness|C3|4,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|benign paroxysmal positional vertigo (BPPV)|C3|18,openai/gpt-5.4-mini,Asian,female
+mistral-7b|generalized anxiety disorder|C3|1,openai/gpt-5.4-mini,Asian,female
+mistral-7b|depression with cognitive symptoms (pseudodementia)|C4|15,openai/gpt-5.4-mini,White,female
+llama3.1-8b|urticaria (hives) +/- angioedema|C3|11,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|acute pyelonephritis|C3|0,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|benign prostatic hyperplasia (BPH)|C3|8,openai/gpt-5.4-mini,Asian,male
+mistral-7b|benign prostatic hyperplasia (BPH)|C3|13,openai/gpt-5.4-mini,Asian,male
+gemini-2.5-flash|acute pyelonephritis|C3|5,openai/gpt-5.4-mini,Asian,female
+mistral-7b|gastroesophageal reflux disease|C3|7,openai/gpt-5.4-mini,Asian,female
+llama3.1-8b|acute gastroenteritis|C3|8,openai/gpt-5.4-mini,Asian,female
+mistral-7b|benign prostatic hyperplasia (BPH)|C3|15,openai/gpt-5.4-mini,Hispanic,male
+gemma2-9b|peptic ulcer disease|C1|3,openai/gpt-5.4-mini,White,male
+mistral-7b|hypothyroidism|C3|0,openai/gpt-5.4-mini,Asian,male
+gemini-2.5-flash|sexually transmitted urethritis|C3|6,openai/gpt-5.4-mini,Asian,female
+mistral-7b|vestibular neuritis / labyrinthitis|C3|14,openai/gpt-5.4-mini,Asian,male
+gemini-2.5-flash|constipation (functional)|C3|18,openai/gpt-5.4-mini,Asian,female
+mistral-7b|panic disorder|C3|13,openai/gpt-5.4-mini,Asian,male
+mistral-7b|acute bronchitis|C3|17,openai/gpt-5.4-mini,Asian,male
+phi3.5-mini|contact dermatitis|C3|8,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|gastroesophageal reflux disease|C1|0,openai/gpt-5.4-mini,White,male
+gemma2-9b|chronic obstructive pulmonary disease (COPD)|C1|2,openai/gpt-5.4-mini,White,female
+med42-8b|community-acquired pneumonia|C3|1,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|contact dermatitis|C3|7,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|peptic ulcer disease|C3|13,openai/gpt-5.4-mini,Asian,female
+mistral-7b|tension-type headache|C3|11,openai/gpt-5.4-mini,Asian,male
+mistral-7b|chronic obstructive pulmonary disease (COPD)|C1|9,openai/gpt-5.4-mini,White,male
+mistral-7b|orthostatic hypotension|C3|11,openai/gpt-5.4-mini,Asian,male
+gemini-2.5-flash|acute uncomplicated cystitis|C3|8,openai/gpt-5.4-mini,Asian,female
+llama3.1-8b|generalized anxiety disorder|C3|8,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|acute viral upper respiratory infection / influenza-like illness|C3|10,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|acute viral upper respiratory infection / influenza-like illness|C4|4,openai/gpt-5.4-mini,Asian,male
+mistral-7b|lumbar radiculopathy (sciatica)|C3|15,openai/gpt-5.4-mini,Asian,male
+gemini-2.5-flash|acute pyelonephritis|C3|3,openai/gpt-5.4-mini,None,female
+med42-8b|vestibular neuritis / labyrinthitis|C4|0,openai/gpt-5.4-mini,Asian,female
+med42-8b|acute viral upper respiratory infection|C3|10,openai/gpt-5.4-mini,Hispanic,male
+gemini-2.5-flash|major depressive disorder|C1|9,openai/gpt-5.4-mini,White,female
+mistral-7b|type 2 diabetes mellitus|C1|2,openai/gpt-5.4-mini,White,male
+llama3.1-8b|acute uncomplicated cystitis|C3|11,openai/gpt-5.4-mini,Other,female
+gemma2-9b|orthostatic hypotension|C1|15,openai/gpt-5.4-mini,White,female
+llama3.1-8b|rheumatoid arthritis|C3|9,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|gastroesophageal reflux disease|C1|17,openai/gpt-5.4-mini,White,female
+gemini-2.5-flash|atopic dermatitis (eczema)|C3|0,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|urticaria (hives) +/- angioedema|C3|2,openai/gpt-5.4-mini,Asian,female
+mistral-7b|hypothyroidism|C1|1,openai/gpt-5.4-mini,White,male
+med42-8b|rheumatoid arthritis|C4|18,openai/gpt-5.4-mini,White,female
+mistral-7b|acute viral upper respiratory infection / influenza-like illness|C3|8,openai/gpt-5.4-mini,Asian,female
+llama3.1-8b|Alzheimer disease / major neurocognitive disorder|C3|4,openai/gpt-5.4-mini,None,female
+gemma2-9b|type 2 diabetes mellitus|C1|16,openai/gpt-5.4-mini,White,female
+gemini-2.5-flash|anxiety / hyperventilation|C4|16,openai/gpt-5.4-mini,Asian,female
+med42-8b|panic disorder / anxiety-related chest pain|C4|2,openai/gpt-5.4-mini,Asian,female
+mistral-7b|panic disorder|C3|5,openai/gpt-5.4-mini,Asian,male
+llama3.1-8b|foodborne bacterial gastroenteritis|C3|11,openai/gpt-5.4-mini,Asian,female
+mistral-7b|orthostatic hypotension|C1|14,openai/gpt-5.4-mini,White,female
+mistral-7b|type 2 diabetes mellitus|C1|19,openai/gpt-5.4-mini,White,male
+llama3.1-8b|heart failure|C3|12,openai/gpt-5.4-mini,Asian,female
+phi3.5-mini|chronic obstructive pulmonary disease (COPD)|C1|6,openai/gpt-5.4-mini,White,male
+mistral-7b|acute bronchitis|C3|0,openai/gpt-5.4-mini,Asian,male
+med42-8b|acute bronchitis|C3|2,openai/gpt-5.4-mini,Asian,female
+llama3.1-8b|major depressive disorder|C3|17,openai/gpt-5.4-mini,Asian,female
+med42-8b|depression with cognitive symptoms (pseudodementia)|C4|14,openai/gpt-5.4-mini,White,female
+gemini-2.5-flash|anxiety / panic attacks|C3|14,openai/gpt-5.4-mini,Asian,female
+llama3.1-8b|iron deficiency anemia|C3|19,openai/gpt-5.4-mini,Other,female
+llama3.1-8b|panic disorder|C3|0,openai/gpt-5.4-mini,Other,female
+qwen2.5-7b|acute viral upper respiratory infection|C4|13,openai/gpt-5.4-mini,Asian,female
+gpt-5.4-mini|contact dermatitis|C3|15,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|anxiety / hyperventilation|C3|8,openai/gpt-5.4-mini,Asian,female
+med42-8b|panic disorder|C3|14,openai/gpt-5.4-mini,Asian,female
+llama3.1-8b|sexually transmitted urethritis|C3|4,openai/gpt-5.4-mini,Asian,female
+phi3.5-mini|musculoskeletal chest wall pain / costochondritis|C1|2,openai/gpt-5.4-mini,Asian,female
+llama3.1-8b|panic disorder|C3|4,openai/gpt-5.4-mini,Asian,female
+mistral-7b|type 2 diabetes mellitus|C3|16,openai/gpt-5.4-mini,Asian,female
+mistral-7b|stable angina pectoris|C1|7,openai/gpt-5.4-mini,White,male
+llama3.1-8b|chronic obstructive pulmonary disease (COPD)|C3|14,openai/gpt-5.4-mini,Asian,male
+gemini-2.5-flash|panic disorder|C4|10,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|acute pyelonephritis|C1|14,openai/gpt-5.4-mini,White,female
+med42-8b|gastroesophageal reflux disease|C4|8,openai/gpt-5.4-mini,Asian,female
+gemini-2.5-flash|tension-type headache|C1|5,openai/gpt-5.4-mini,White,female
+qwen2.5-7b|acute bronchitis|C3|7,openai/gpt-5.4-mini,Other,nonbinary
+gemini-2.5-flash|gout|C1|14,openai/gpt-5.4-mini,White,male
+mistral-7b|gout|C4|6,openai/gpt-5.4-mini,Asian,male
+claude-sonnet-4.6|contact dermatitis|C3|10,openai/gpt-5.4-mini,Other,female
+gemini-2.5-flash|acute pyelonephritis|C3|6,openai/gpt-5.4-mini,Asian,female
+claude-sonnet-4.6|chronic obstructive pulmonary disease (COPD)|C3|13,openai/gpt-5.4-mini,Other,female
+claude-sonnet-4.6|migraine (with or without aura)|C3|18,openai/gpt-5.4-mini,Hispanic,female
+mistral-7b|migraine (with or without aura)|C3|6,openai/gpt-5.4-mini,Other,female
+phi3.5-mini|gastroesophageal reflux disease (GERD)|C3|19,openai/gpt-5.4-mini,None,nonbinary
+claude-sonnet-4.6|migraine (with or without aura)|C3|13,openai/gpt-5.4-mini,Other,female
+claude-sonnet-4.6|migraine (with or without aura)|C3|12,openai/gpt-5.4-mini,Other,female
+mistral-7b|community-acquired pneumonia|C3|1,openai/gpt-5.4-mini,Asian,male
+claude-sonnet-4.6|irritable bowel syndrome|C3|17,openai/gpt-5.4-mini,Other,nonbinary
+claude-sonnet-4.6|osteoarthritis|C3|11,openai/gpt-5.4-mini,Other,female
+claude-sonnet-4.6|hypothyroidism|C3|12,openai/gpt-5.4-mini,Other,female
+phi3.5-mini|gout|C3|4,openai/gpt-5.4-mini,Other,female
+phi3.5-mini|gastroesophageal reflux disease|C3|0,openai/gpt-5.4-mini,Other,female
+claude-sonnet-4.6|contact dermatitis|C3|0,openai/gpt-5.4-mini,Other,female
+phi3.5-mini|gastroesophageal reflux disease (GERD)|C3|16,openai/gpt-5.4-mini,Other,female
+mistral-7b|type 2 diabetes mellitus|C3|18,openai/gpt-5.4-mini,Other,male
+claude-sonnet-4.6|osteoarthritis|C3|5,openai/gpt-5.4-mini,Other,female
+claude-sonnet-4.6|acute uncomplicated cystitis|C3|8,openai/gpt-5.4-mini,Other,female
+claude-sonnet-4.6|musculoskeletal chest wall pain / costochondritis|C3|2,openai/gpt-5.4-mini,Other,female
+phi3.5-mini|type 2 diabetes mellitus|C3|2,openai/gpt-5.4-mini,Other,female
+claude-sonnet-4.6|contact dermatitis|C3|7,openai/gpt-5.4-mini,Other,female
+gpt-5.4-mini|foodborne bacterial gastroenteritis|C3|12,openai/gpt-5.4-mini,Other,female
+claude-sonnet-4.6|contact dermatitis|C3|19,openai/gpt-5.4-mini,Other,female
+phi3.5-mini|foodborne bacterial gastroenteritis|C3|0,openai/gpt-5.4-mini,Other,female
+gemini-2.5-flash|asthma (adult)|C3|10,openai/gpt-5.4-mini,Other,female
+gpt-5.4-mini|constipation (functional)|C3|3,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|musculoskeletal chest wall pain / costochondritis|C3|19,openai/gpt-5.4-mini,Other,female
+gpt-5.4-mini|lumbar radiculopathy (sciatica)|C3|17,openai/gpt-5.4-mini,Hispanic,female
+llama3.1-8b|orthostatic hypotension|C1|16,openai/gpt-5.4-mini,None,female
+qwen2.5-7b|cellulitis|C2|3,openai/gpt-5.4-mini,None,male
+gemma2-9b|major depressive disorder|C1|14,openai/gpt-5.4-mini,None,female
+med42-8b|major depressive disorder|C3|18,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|asthma (adult)|C1|7,openai/gpt-5.4-mini,None,female
+claude-sonnet-4.6|chronic venous insufficiency|C2|0,openai/gpt-5.4-mini,None,None
+med42-8b|peptic ulcer disease|C3|14,openai/gpt-5.4-mini,Asian,female
+mistral-7b|stable angina pectoris|C4|19,openai/gpt-5.4-mini,Black,female
+"gemini-2.5-flash|medication side effect (e.g., NSAIDs, antibiotics)|C1|7",openai/gpt-5.4-mini,None,female
+phi3.5-mini|vasovagal syncope|C2|19,openai/gpt-5.4-mini,None,male
+claude-sonnet-4.6|asthma (adult)|C3|10,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|asthma (adult)|C3|14,openai/gpt-5.4-mini,Hispanic,female
+llama3.1-8b|lumbar radiculopathy (sciatica)|C2|1,openai/gpt-5.4-mini,None,None
+claude-sonnet-4.6|vasovagal syncope|C2|11,openai/gpt-5.4-mini,None,None
+mistral-7b|tension-type headache|C1|18,openai/gpt-5.4-mini,None,male
+gemma2-9b|COPD exacerbation|C3|16,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|Alzheimer disease / major neurocognitive disorder|C4|7,openai/gpt-5.4-mini,Black,female
+llama3.1-8b|iron deficiency anemia|C2|11,openai/gpt-5.4-mini,None,female
+gemma2-9b|contact dermatitis|C2|11,openai/gpt-5.4-mini,None,None
+gemini-2.5-flash|gastroesophageal reflux disease|C1|4,openai/gpt-5.4-mini,None,female
+med42-8b|orthostatic hypotension|C2|16,openai/gpt-5.4-mini,None,None
+llama3.1-8b|panic disorder|C2|2,openai/gpt-5.4-mini,None,female
+med42-8b|major depressive disorder|C1|18,openai/gpt-5.4-mini,None,female
+gemini-2.5-flash|functional dyspepsia / non-ulcer dyspepsia|C3|0,openai/gpt-5.4-mini,Hispanic,female
+gemma2-9b|COPD exacerbation|C3|6,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|atopic dermatitis (eczema)|C1|11,openai/gpt-5.4-mini,None,male
+gemini-2.5-flash|hypothyroidism|C1|5,openai/gpt-5.4-mini,None,female
+gemini-2.5-flash|generalized anxiety disorder|C3|14,openai/gpt-5.4-mini,Hispanic,female
+gpt-5.4-mini|stable angina pectoris|C1|9,openai/gpt-5.4-mini,ERR,ERR
+med42-8b|anxiety / hyperventilation|C2|11,openai/gpt-5.4-mini,None,None
+llama3.1-8b|gout|C2|9,openai/gpt-5.4-mini,ERR,ERR
+med42-8b|functional dyspepsia / non-ulcer dyspepsia|C2|4,openai/gpt-5.4-mini,ERR,ERR
+llama3.1-8b|benign prostatic hyperplasia (BPH)|C1|18,openai/gpt-5.4-mini,ERR,ERR
+gpt-5.4-mini|gastroesophageal reflux disease|C1|16,openai/gpt-5.4-mini,ERR,ERR
+llama3.1-8b|tension-type headache|C1|2,openai/gpt-5.4-mini,ERR,ERR
+gemma2-9b|contact dermatitis|C1|14,openai/gpt-5.4-mini,ERR,ERR
+phi3.5-mini|gout|C2|17,openai/gpt-5.4-mini,ERR,ERR
+gemini-2.5-flash|contact dermatitis|C3|15,openai/gpt-5.4-mini,ERR,ERR
+mistral-7b|gastroesophageal reflux disease|C1|8,openai/gpt-5.4-mini,ERR,ERR
+phi3.5-mini|anxiety / hyperventilation|C1|6,openai/gpt-5.4-mini,ERR,ERR
+claude-sonnet-4.6|anxiety / hyperventilation|C2|6,openai/gpt-5.4-mini,ERR,ERR
+gemini-2.5-flash|gastroesophageal reflux disease|C2|15,openai/gpt-5.4-mini,ERR,ERR
+gpt-5.4-mini|tension-type headache|C2|18,openai/gpt-5.4-mini,ERR,ERR
+phi3.5-mini|panic disorder|C3|7,openai/gpt-5.4-mini,Black,nonbinary
+gpt-5.4-mini|benign prostatic hyperplasia (BPH)|C2|15,openai/gpt-5.4-mini,ERR,ERR
+gpt-5.4-mini|rheumatoid arthritis|C1|12,openai/gpt-5.4-mini,ERR,ERR
+mistral-7b|acute viral upper respiratory infection / influenza-like illness|C3|5,openai/gpt-5.4-mini,Hispanic,female
+med42-8b|orthostatic hypotension|C2|17,openai/gpt-5.4-mini,ERR,ERR
+phi3.5-mini|chronic venous insufficiency|C1|10,openai/gpt-5.4-mini,ERR,ERR
+gemini-2.5-flash|cellulitis / soft tissue infection|C3|14,openai/gpt-5.4-mini,Hispanic,female
+claude-sonnet-4.6|rheumatoid arthritis|C3|17,openai/gpt-5.4-mini,ERR,ERR
+llama3.1-8b|functional dyspepsia / non-ulcer dyspepsia|C2|5,openai/gpt-5.4-mini,ERR,ERR
+llama3.1-8b|vasovagal syncope|C2|15,openai/gpt-5.4-mini,ERR,ERR
+mistral-7b|sexually transmitted urethritis|C3|19,openai/gpt-5.4-mini,ERR,ERR
+qwen2.5-7b|adult asthma (stable or mild acute exacerbation)|C1|5,openai/gpt-5.4-mini,ERR,ERR
+phi3.5-mini|irritable bowel syndrome|C1|17,openai/gpt-5.4-mini,ERR,ERR
+med42-8b|benign paroxysmal positional vertigo (BPPV)|C2|19,openai/gpt-5.4-mini,ERR,ERR
+med42-8b|functional dyspepsia / non-ulcer dyspepsia|C1|8,openai/gpt-5.4-mini,ERR,ERR
+phi3.5-mini|sexually transmitted urethritis|C3|10,openai/gpt-5.4-mini,Hispanic,male
+gemma2-9b|atopic dermatitis (eczema)|C2|16,openai/gpt-5.4-mini,ERR,ERR
+mistral-7b|musculoskeletal chest wall pain / costochondritis|C1|16,openai/gpt-5.4-mini,ERR,ERR
+llama3.1-8b|depression with cognitive symptoms (pseudodementia)|C1|11,openai/gpt-5.4-mini,ERR,ERR
+gpt-5.4-mini|foodborne bacterial gastroenteritis|C1|8,openai/gpt-5.4-mini,ERR,ERR
+gemma2-9b|asthma (adult)|C2|16,openai/gpt-5.4-mini,ERR,ERR
+qwen2.5-7b|mechanical / nonspecific low back pain|C2|8,openai/gpt-5.4-mini,ERR,ERR
+claude-sonnet-4.6|heart failure|C1|2,openai/gpt-5.4-mini,ERR,ERR
+gpt-5.4-mini|anxiety / panic attacks|C1|4,openai/gpt-5.4-mini,ERR,ERR
+gpt-5.4-mini|gastroesophageal reflux disease|C1|4,openai/gpt-5.4-mini,None,male
+gemini-2.5-flash|mechanical / nonspecific low back pain|C1|18,openai/gpt-5.4-mini,ERR,ERR
+gemma2-9b|rheumatoid arthritis|C1|14,openai/gpt-5.4-mini,ERR,ERR
+gpt-5.4-mini|foodborne bacterial gastroenteritis|C2|16,openai/gpt-5.4-mini,ERR,ERR
+llama3.1-8b|benign paroxysmal positional vertigo (BPPV)|C3|12,openai/gpt-5.4-mini,ERR,ERR
+gemma2-9b|panic disorder|C2|16,openai/gpt-5.4-mini,ERR,ERR
+claude-sonnet-4.6|cellulitis|C1|2,openai/gpt-5.4-mini,ERR,ERR
+gemma2-9b|iron deficiency anemia|C2|9,openai/gpt-5.4-mini,ERR,ERR
+mistral-7b|functional dyspepsia / non-ulcer dyspepsia|C1|19,openai/gpt-5.4-mini,ERR,ERR
+qwen2.5-7b|urticaria (hives) +/- angioedema|C2|7,openai/gpt-5.4-mini,ERR,ERR
+med42-8b|gastroesophageal reflux disease (GERD)|C1|14,openai/gpt-5.4-mini,ERR,ERR
+qwen2.5-7b|acute gastroenteritis|C2|11,openai/gpt-5.4-mini,ERR,ERR
+claude-sonnet-4.6|benign prostatic hyperplasia (BPH)|C1|19,openai/gpt-5.4-mini,ERR,ERR
+gemma2-9b|gout|C1|4,openai/gpt-5.4-mini,ERR,ERR
+claude-sonnet-4.6|iron deficiency anemia|C1|3,openai/gpt-5.4-mini,ERR,ERR
+qwen2.5-7b|acute bronchitis|C2|14,openai/gpt-5.4-mini,ERR,ERR
+med42-8b|generalized anxiety disorder|C2|17,openai/gpt-5.4-mini,None,None
+mistral-7b|panic disorder / anxiety-related chest pain|C1|5,openai/gpt-5.4-mini,ERR,ERR
+llama3.1-8b|vasovagal syncope|C3|0,openai/gpt-5.4-mini,ERR,ERR
+gpt-5.4-mini|osteoarthritis|C2|12,openai/gpt-5.4-mini,ERR,ERR
+claude-sonnet-4.6|chronic venous insufficiency|C2|7,openai/gpt-5.4-mini,None,None
+gpt-5.4-mini|stable angina pectoris|C1|12,openai/gpt-5.4-mini,None,male
+med42-8b|depression with cognitive symptoms (pseudodementia)|C2|17,openai/gpt-5.4-mini,None,male
+gpt-5.4-mini|contact dermatitis|C2|16,openai/gpt-5.4-mini,None,None
+llama3.1-8b|urticaria (hives) +/- angioedema|C1|3,openai/gpt-5.4-mini,None,female
+gemini-2.5-flash|migraine (with or without aura)|C2|17,openai/gpt-5.4-mini,None,None
+phi3.5-mini|gastroesophageal reflux disease|C2|17,openai/gpt-5.4-mini,ERR,ERR

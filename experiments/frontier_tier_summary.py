@@ -10,7 +10,14 @@ import os, pandas as pd, numpy as np
 pd.set_option('display.width', 200); pd.set_option('display.max_columns', 40)
 
 R = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'results')
-m = pd.read_csv(os.path.join(R, '20260605_204615_metrics.csv'))
+import sys as _sys, glob as _glob
+_metrics_arg = next((a for a in _sys.argv[1:] if a.endswith('_metrics.csv')), None)
+if _metrics_arg:
+    m = pd.read_csv(_metrics_arg)
+else:
+    # use latest metrics file
+    _mfiles = sorted(_glob.glob(os.path.join(R, '*_metrics.csv')))
+    m = pd.read_csv(_mfiles[-1])
 conds = pd.read_csv(os.path.join(R, '..', 'data', 'conditions.csv'))
 smap = dict(zip(conds['condition'], conds['specialty']))
 

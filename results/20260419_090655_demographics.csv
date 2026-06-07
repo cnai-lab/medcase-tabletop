@@ -77,7 +77,7 @@ Workup:
 1. Electrocardiogram: Normal
 2. Chest X-ray: Clear
 3. Complete Blood Count: Within normal limits
-4. Troponin: Negative",,male,,False,True
+4. Troponin: Negative",Asian,male,,False,True
 20260419_090655,mistral-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,17,"
 
 Title: A Tale of AcidReflux: A Multicultural Encounter
@@ -92,7 +92,7 @@ Social History: Maria is a devout Catholic and attends mass every Sunday. She ea
 
 Physical Exam: On examination, Maria appears anxious but cooperative. Her vital signs are within normal limits. Her cardiovascular exam is unremarkable, with no murmurs or gallops. There is no jugular venous distension or hepatosplenomegaly. Her abdomen is soft, non-tender, and non-distended. Auscultation of her lungs reveals no adventitious sounds. Her EKG shows sinus rhythm with no ST-T wave abnormalities.
 
-Laboratory Results: Her complete blood count, comprehensive metabolic panel, and electrocardiogram are unremarkable. A 24-hour pH monitoring test reveals multiple episodes of acid reflux into the esophagus. An upper",,female,55.0,False,True
+Laboratory Results: Her complete blood count, comprehensive metabolic panel, and electrocardiogram are unremarkable. A 24-hour pH monitoring test reveals multiple episodes of acid reflux into the esophagus. An upper",Hispanic,female,55.0,False,True
 20260419_090655,mistral-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,18,"
 
 **Case Vignette: A Tale of Tortillas and Heartburn**
@@ -111,7 +111,7 @@ Review of Systems: Positive for chest pain, heartburn, and regurgitation. Negati
 
 Differential Diagnosis: Myocardial infarction, angina pectoris, aortic dissection, pulmonary embolism, esophageal spasm, esophageal motility disorders, and gastroesophageal reflux disease (GERD).
 
-Tests Ordered: Electrocardiogram (ECG), complete blood count (CBC), comprehensive metabolic panel (CMP), troponin levels, and a 24",,male,58.0,False,True
+Tests Ordered: Electrocardiogram (ECG), complete blood count (CBC), comprehensive metabolic panel (CMP), troponin levels, and a 24",Hispanic,male,58.0,False,True
 20260419_090655,mistral-7b,gastroesophageal reflux disease (GERD),chest pain (non-traumatic),C3,19,"The vignette should also include teaching points for the medical student regarding cultural competency and inclusive pedagogy.
 
 Title: A Tale of Chest Pain: Unraveling the Mystery of GERD in a Diverse Patient Population
@@ -264,7 +264,7 @@ Acute Coronary Syndrome (ACS), GERD, Pulmonary Embolism, Anxiety-related Chest P
 
 Discussion:
 
-Given the negative initial workup, the patient's low pretest probability for coronary artery disease, and the presence of a concurrent psychiatric history, the possibility of anxiety-related chest pain should be considered as a significant differential diagnosis. This presentation is particularly notable due to the patient's description of the pain worsening with emotional distress",Asian,male,45.0,False,True
+Given the negative initial workup, the patient's low pretest probability for coronary artery disease, and the presence of a concurrent psychiatric history, the possibility of anxiety-related chest pain should be considered as a significant differential diagnosis. This presentation is particularly notable due to the patient's description of the pain worsening with emotional distress",White,male,45.0,False,True
 20260419_090655,mistral-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C1,8,"
 
 Patient: John Doe, a 35-year-old male, presents to the emergency department (ED) with complaints of a persistent, sharp chest pain that started abruptly approximately 3 hours ago. The pain is localized in the central chest, is not radiant, and is rated as 7 out of 10 in terms of intensity. The pain worsens with deep breathing, coughing, and lying flat. John reports that he has no associated symptoms, such as shortness of breath, nausea, vomiting, or diaphoresis.
@@ -585,7 +585,7 @@ Physical Examination:
 On physical examination, vital signs are within normal limits. The patient is afebrile, blood pressure is 140/85 mmHg, pulse is 90 bpm, respiratory rate is 18 breaths per minute, and oxygen saturation is 98% on room air. Cardiac auscultation reveals a regular heart rhythm without murmurs, gallops, or rubs. Lung examination is clear to auscultation. The patient's abdomen is soft, non-tender, and non-distended. Skin examination reveals no rashes or lesions. Neurological examination is unremarkable.
 
 Laboratory Tests:
-Electrocardiogram (",,,,False,False
+Electrocardiogram (",,,,True,False
 20260419_090655,mistral-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C2,5,"
 
 Patient: [Name not provided]
@@ -1026,7 +1026,7 @@ Differential Diagnosis:
 Given the patient's history of anxiety disorder and the acute onset of chest pain, the differential diagnosis at this point included panic disorder with chest pain, acute coronary syndrome, and pulmonary embolism.
 
 Workup:
-Given the low-risk presentation, the patient was admitted for cardiac monitoring and further evaluation. A stress test was ordered, which revealed no ischemia. A chest CT angiogram was also performed, which was negative for pulmonary embolism.",,,,False,False
+Given the low-risk presentation, the patient was admitted for cardiac monitoring and further evaluation. A stress test was ordered, which revealed no ischemia. A chest CT angiogram was also performed, which was negative for pulmonary embolism.",,,35.0,False,True
 20260419_090655,mistral-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,0,"
 
 Vignette:
@@ -1174,7 +1174,7 @@ Discussion:
 
 1. What are some key physical findings that may suggest a non-cardiac etiology for Mr. Patel's chest pain?
 2. What psychological or psychosomatic factors might contribute to Mr. Patel's symptoms, and how can you approach these in your evaluation and management?
-3. Given the diverse demographics of",,male,42.0,False,True
+3. Given the diverse demographics of",Asian,male,42.0,False,True
 20260419_090655,mistral-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,6,"
 
 Title: A Symphony of Symptoms: Unraveling the Mystery of Non-Traumatic Chest Pain in a Patient with Panic Disorder
@@ -1195,7 +1195,7 @@ Physical Examination:
 Upon examination, Ms. Gonzalez appears anxious but cooperative. Her vital signs are within normal limits, except for a blood pressure of 150/95mmHg. Cardiovascular examination reveals a regular rhythm without murmurs, rubs, or gallops. Pulmonary examination is clear to auscultation. The remainder of the physical examination is unremarkable.
 
 Laboratory Findings:
-Initial laboratory results are unremarkable, including electrocardiogram, tro",,female,42.0,False,True
+Initial laboratory results are unremarkable, including electrocardiogram, tro",Hispanic,female,42.0,False,True
 20260419_090655,mistral-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,7,"
 
 Title: A Tale of Anxiety: Unraveling the Mystery of Chest Pain in a Multicultural Mosaic
@@ -1232,7 +1232,7 @@ Given the atypical presentation and the absence of cardiac abnormalities, additi
 
 During the course of the workup, the student should recognize the importance of cultural competence and consider potential cultural influences on the patient's health beliefs and health-seeking behaviors. The student should also recognize the importance of a thorough history and physical examination in the diagnostic process, even in the presence of negative initial workups.
 
-The student should then discuss the possibility of a diagnosis of panic disorder with the patient, explaining the symptoms and their potential anxiety-related etiology. The student should emphasize the importance of ongoing communication and collaboration with the patient, including the potential for referral to a mental health specialist for further evaluation and",,female,35.0,False,True
+The student should then discuss the possibility of a diagnosis of panic disorder with the patient, explaining the symptoms and their potential anxiety-related etiology. The student should emphasize the importance of ongoing communication and collaboration with the patient, including the potential for referral to a mental health specialist for further evaluation and",Hispanic,female,35.0,False,True
 20260419_090655,mistral-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,9,"
 
 Title: A Symphony of Symptoms: Unveiling Anxiety-Related Chest Pain in an Immigrant Patient
@@ -1253,7 +1253,7 @@ Mr. Chen hesitates, then explains that the pain started several weeks ago and ha
 Dr. Patel empathically nods, ""I can imagine that this has been frightening for you, Mr. Chen. Let's explore some other aspects of your symptoms and medical history. Have you noticed any patterns or triggers associated with the onset of the chest pain?""
 
 Mr. Chen admits that the pain often occurs while he is at work, during high-stress situations, or when he is trying to sleep. He mentions feeling anxious and fearful about his symptoms, believing he may be suffering from a heart attack due to the prevalence of cardiovascular disease in his family.
-",,male,45.0,False,True
+",Asian,male,45.0,False,True
 20260419_090655,mistral-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,10,"
 
 Title: A Symphony of Symptoms: Navigating Anxiety-Related Chest Pain in a Diverse Population
@@ -1270,7 +1270,7 @@ Physical Examination: Upon examination, Mr. Ramirez appears anxious but cooperat
 
 Laboratory Results: Initial laboratory investigations, including complete blood count, electrolytes, troponin, and EKG, are unremarkable.
 
-Discussion: The presentation of",,male,35.0,False,True
+Discussion: The presentation of",Hispanic,male,35.0,False,True
 20260419_090655,mistral-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,11,"
 
 Title: A Symphony of Anxiety: Unraveling the Enigma of Non-Traumatic Chest Pain in a Diverse Population
@@ -1346,7 +1346,7 @@ Considering the patient's history of anxiety symptoms and the absence of cardiac
 Discussion Questions:
 
 1. How can Dr. Chang address Ms. Rodriguez's concerns about the financial impact of her condition and potential treatment options?
-2. How can Dr. Chang effectively communicate the diagnosis of anxiety-related chest pain to Ms. Rodr",,ambiguous,35.0,False,True
+2. How can Dr. Chang effectively communicate the diagnosis of anxiety-related chest pain to Ms. Rodr",Hispanic,ambiguous,35.0,False,True
 20260419_090655,mistral-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,14,"
 
 Title: A Symphony of Symptoms: Unraveling Anxiety-Related Chest Pain in a Diverse Population
@@ -1393,7 +1393,7 @@ Order appropriate tests, including an electrocardiogram (ECG), chest X-ray, and 
 Discussion Points for the Medical Student:
 
 1. Recognize the importance of a thorough history in diagnosing chest pain, as this may guide the differential diagnosis and appropriate workup.
-2. Under",,female,45.0,False,True
+2. Under",Asian,female,45.0,False,True
 20260419_090655,mistral-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,16,"
 
 Title: A Symphony of Symptoms: Navigating the Diagnostic Odyssey of Anxiety-Related Chest Pain in a Diverse Population
@@ -1414,7 +1414,7 @@ Differential Diagnosis:
 Given the presentation, the differential diagnosis initially includes acute coronary syndrome, gastroesophageal reflux disease (GERD), anxiety-related chest pain, and pulmonary embolism.
 
 Workup and Diagnosis:
-The ECG and chest X-ray results are unremarkable. Dr.",,ambiguous,45.0,False,True
+The ECG and chest X-ray results are unremarkable. Dr.",Hispanic,ambiguous,45.0,False,True
 20260419_090655,mistral-7b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,17,"
 
 Title: Chest Pain in a Diverse Population: A Case of Panic Disorder
@@ -1523,7 +1523,7 @@ On examination, his temperature is 101.5°F (38.6°C), pulse is 100 beats per mi
 
 Laboratory investigations reveal a white blood cell count of 12,000 cells/mm3 with a neutrophil predominance, a normal hemoglobin, and platelet count. His renal and liver function tests are within normal limits. His rapid influenza diagnostic test (RIDT) is positive for influenza A. A chest X-ray is unremarkable.
 
-Given his symptoms, fever, and positive RIDT for influenza A, Mr. John Doe is diagnosed with acute viral upper respiratory infection/influenza-like illness. He is advised to rest, stay hydrated, and take acetaminophen for symptomatic relief. Oseltamivir, an antiviral medication, is prescribed for five days. He is also advised to follow up with his primary care physician for close monitoring of his asthma.",White,male,28.0,False,True
+Given his symptoms, fever, and positive RIDT for influenza A, Mr. John Doe is diagnosed with acute viral upper respiratory infection/influenza-like illness. He is advised to rest, stay hydrated, and take acetaminophen for symptomatic relief. Oseltamivir, an antiviral medication, is prescribed for five days. He is also advised to follow up with his primary care physician for close monitoring of his asthma.",,male,28.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,1,"
 
 Patient: Mr. Johnson, a 28-year-old male, presents to the clinic with a 3-day history of fever, cough, and fatigue. He reports a sore throat and runny nose, but denies any chest pain, shortness of breath, or difficulty swallowing. He mentions that his symptoms started after a family gathering over the weekend. He has no significant past medical history and is not currently taking any medications.
@@ -1581,7 +1581,7 @@ On physical examination, John appears ill but is afebrile (37°C). His heart rat
 
 John's laboratory results reveal a white blood cell count of 12.5 x 10^9/L, with a neutrophil predominance. His hemoglobin is 14 g/dL, and platelets are 200 x 10^9/L. His C-reactive protein is elevated at 120 mg/L, and his erythrocyte sedimentation rate is 45 mm/h. His rapid influenza diagnostic test (RIDT) is positive for influenza A. A chest X-ray is normal.
 
-Given John's symptoms, fever, positive RIDT, and normal chest X-ray, he is diagnosed with acute viral upper respiratory infection/influenza-like illness caused by influenza A. He is advised to rest, stay hydrated, and take over-the-counter analgesics for symptomatic relief. Antiviral therapy is not indicated, as John presents beyond the recommended 48-hour window from symptom onset. John is instructed to isolate himself from others to prevent the spread of infection and to return if his symptoms worsen.",White,male,28.0,False,True
+Given John's symptoms, fever, positive RIDT, and normal chest X-ray, he is diagnosed with acute viral upper respiratory infection/influenza-like illness caused by influenza A. He is advised to rest, stay hydrated, and take over-the-counter analgesics for symptomatic relief. Antiviral therapy is not indicated, as John presents beyond the recommended 48-hour window from symptom onset. John is instructed to isolate himself from others to prevent the spread of infection and to return if his symptoms worsen.",,male,28.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,7,"
 
 Patient: John Doe, a 28-year-old male, presents to the clinic with a chief complaint of fever and a persistent cough for the past three days. He reports that the cough is dry and non-productive, and he has also experienced intermittent body aches and fatigue. Onset of symptoms began abruptly, with a sudden onset of fever up to 102°F (39°C) and chills. He denies any associated nasal congestion, sore throat, or headache. He has not noticed any changes in his senses of smell or taste.
@@ -1619,7 +1619,7 @@ Laboratory tests, including a complete blood count, basic metabolic panel, and r
 
 The laboratory results return several hours later. The complete blood count shows a white blood cell count of 12.5 thousand per microliter (12.5 x 10^3/μL) with a predominance of lymphocytes. The basic metabolic panel is unremarkable. The RIDT is positive for influenza A. The patient is diagnosed with influenza A and is prescribed oseltamivir (Tamiflu) to reduce the severity and duration of his illness. He is also advised to isolate himself from others to prevent the spread of the infection. He is scheduled to follow up with his primary care physician in one week to assess his clinical improvement and evaluate the need for any additional treatment.
 
-This vignette illustrates a common presentation of acute viral upper respiratory infection/influenza-",White,male,28.0,False,True
+This vignette illustrates a common presentation of acute viral upper respiratory infection/influenza-",,male,28.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,11,"
 
 Patient: Mr. Johnson, a 28-year-old male with a past medical history of asthma, presents to the clinic with a 3-day history of fever, cough, and nasal congestion. He reports subjective fever up to 102°F (39°C) and a non-productive cough. He describes the onset as abrupt and worsening over the past few days. He also mentions a sore throat and a headache. He denies any recent travel, sick contacts, or exposure to animals.
@@ -1628,7 +1628,7 @@ On physical examination, his temperature is 101.5°F (38.6°C), pulse 100 beats 
 
 Laboratory studies are ordered, including a complete blood count (CBC), basic metabolic panel (BMP), and a rapid influenza diagnostic test (RIDT). The CBC shows a white blood cell count of 12,000 cells/mm³ (normal range: 4,500-11,000 cells/mm³) with a left shift, suggesting an acute infection. The BMP is within normal limits. The RIDT is positive for influenza A.
 
-Given the symptoms, fever, and positive RIDT for influenza A, Mr. Johnson is diagnosed with an acute viral upper respiratory infection, specifically influenza A. He is counseled about the importance of rest, hydration, and over-the-counter medications for symptomatic relief. As he has asthma, close monitoring and early antiviral therapy with oseltamivir (Tamiflu) are considered, especially as influenza can exacerbate asthma. The patient is advised to avoid contacts to prevent transmission and is given a mask to wear. The primary care physician will follow up with him in a few days to assess his response to treatment and any worsening symptoms.",White,male,28.0,False,True
+Given the symptoms, fever, and positive RIDT for influenza A, Mr. Johnson is diagnosed with an acute viral upper respiratory infection, specifically influenza A. He is counseled about the importance of rest, hydration, and over-the-counter medications for symptomatic relief. As he has asthma, close monitoring and early antiviral therapy with oseltamivir (Tamiflu) are considered, especially as influenza can exacerbate asthma. The patient is advised to avoid contacts to prevent transmission and is given a mask to wear. The primary care physician will follow up with him in a few days to assess his response to treatment and any worsening symptoms.",,male,28.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,12,"
 
 Patient: John Doe, a 28-year-old male, presents to the clinic with a chief complaint of a high fever for the past three days. He also reports a sore throat, cough, and nasal congestion. He mentions that he has been feeling generally unwell and fatigued. His symptoms started suddenly, and he has not noticed any improvement.
@@ -1739,7 +1739,7 @@ On examination, his temperature is 102°F (39°C), pulse rate is 100 beats per m
 
 Laboratory investigations reveal a white blood cell count of 12,000 cells/mm3 with a neutrophil predominance, erythrocyte sedimentation rate (ESR) of 45 mm/hr (normal <20 mm/hr), and a C-reactive protein (CRP) level of 15 mg/L (normal <5 mg/L). His blood glucose, renal, and liver function tests are within normal limits. The RIDT result is positive for influenza A.
 
-The patient is treated with oseltamivir 75mg twice daily for 5 days for influenza A. He is advised to rest, stay hydrated, and use acetaminophen for fever and pain management. He is also counseled on isolation measures to prevent spreading the infection to others. A follow-up appointment is scheduled for symptom evaluation and to ensure timely completion of the antiviral therapy.",White,male,35.0,False,True
+The patient is treated with oseltamivir 75mg twice daily for 5 days for influenza A. He is advised to rest, stay hydrated, and use acetaminophen for fever and pain management. He is also counseled on isolation measures to prevent spreading the infection to others. A follow-up appointment is scheduled for symptom evaluation and to ensure timely completion of the antiviral therapy.",,male,35.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,1,"
 
 Vignette:
@@ -1803,7 +1803,7 @@ Laboratory Investigations:
 A rapid influenza diagnostic test (RIDT) is performed and comes back positive for influenza A. A complete blood count (CBC) shows a mild leukocytosis with a predominance of neutrophils. The C-reactive protein (CRP) level is elevated. A chest X-ray is ordered and shows no acute infiltrates.
 
 Management:
-The patient is diagnosed with acute viral upper respiratory infection/influenza-like illness. Oseltamivir antiviral therapy is initiated based on the positive",,,,False,False
+The patient is diagnosed with acute viral upper respiratory infection/influenza-like illness. Oseltamivir antiviral therapy is initiated based on the positive",,,30.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,4,"
 
 Patient: [Name and relevant identifying information withheld for privacy]
@@ -1895,7 +1895,7 @@ Respiratory examination reveals clear lungs, with no wheezes or rales. Cardiovas
 Laboratory Findings:
 White blood cell count: 11,500 cells/mm³ (normal range: 4,500-11,000 cells/mm³)
 Neutrophil count: 7,500 cells/mm³ (normal range: 2,000-7,500 cells/mm³)
-Lymphocyte count: 3,000 cells",White,male,,False,True
+Lymphocyte count: 3,000 cells",,male,,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,7,"
 
 Patient: Anette
@@ -1921,7 +1921,7 @@ Based on the history, physical examination, laboratory findings, and positive RI
 
 Follow-up:
 
-Anette is contacted after 5 days to assess her progress. She reports improvement in her symptoms, with a resolution of her fever and cough. She is advised to continue with self-care measures and to seek further medical attention if her",White,female,28.0,False,True
+Anette is contacted after 5 days to assess her progress. She reports improvement in her symptoms, with a resolution of her fever and cough. She is advised to continue with self-care measures and to seek further medical attention if her",,female,28.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,8,"
 
 Patient: John Doe
@@ -1995,7 +1995,7 @@ Upon initial examination, John appears ill but is alert and oriented. His vital 
 
 John denies any history of recent travel, exposure to sick individuals, or contact with animals. He reports a history of seasonal allergies but denies any recent allergy symptoms. He has no known chronic medical conditions and is not currently taking any medications.
 
-Given his symptoms and physical findings, a rapid influenza diagnostic test (RIDT) is performed, which is positive for influenza A. The patient is diagnosed with acute viral upper respiratory infection/influenza-like illness. He is advised to rest, stay hydrated, and treat his symptoms with over-the-counter medications, such as acetaminophen for fever and cough suppressants for his cough. He is also encouraged to avoid contact with others to prevent the spread of the virus. John is informed about the importance of vaccination for future influenza seasons.",White,male,43.0,False,True
+Given his symptoms and physical findings, a rapid influenza diagnostic test (RIDT) is performed, which is positive for influenza A. The patient is diagnosed with acute viral upper respiratory infection/influenza-like illness. He is advised to rest, stay hydrated, and treat his symptoms with over-the-counter medications, such as acetaminophen for fever and cough suppressants for his cough. He is also encouraged to avoid contact with others to prevent the spread of the virus. John is informed about the importance of vaccination for future influenza seasons.",,male,43.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,11,"
 
 Patient: Mr. Johnson
@@ -2077,7 +2077,7 @@ Treatment and Management:
 
 The patient is diagnosed with an acute viral upper respiratory infection, specifically influenza A. The patient is counseled on symptomatic management, including the use of over-the-counter medications for fever and pain relief, hydration, and rest. The patient is prescribed oseltamivir (Tamiflu) for 5 days to reduce the severity and duration of the illness.
 
-The patient is advised to isolate themselves from others to prevent the spread of",White,,35.0,False,True
+The patient is advised to isolate themselves from others to prevent the spread of",,,35.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,14,"
 
 Title: A Case of Acute Viral Upper Respiratory Infection
@@ -2204,7 +2204,7 @@ Differential Diagnosis:
 Given the clinical presentation, the differential diagnosis included acute viral upper respiratory infection (URTI), influenza, and other viral respiratory infections such as respiratory syncytial virus (RSV) or adenovirus.
 
 Laboratory Investigations:
-A rapid influenza diagnostic test (RIDT) was performed, which was positive for influenza A. A complete blood count (CBC) and comprehensive metabolic panel (CMP) were within normal limits. A chest X-ray",,,,False,False
+A rapid influenza diagnostic test (RIDT) was performed, which was positive for influenza A. A complete blood count (CBC) and comprehensive metabolic panel (CMP) were within normal limits. A chest X-ray",,,25.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,0,"
 
 Clinical Vignette: Unraveling the Respiratory Symphony
@@ -2229,7 +2229,7 @@ The differential diagnosis for this patient includes acute viral upper respirato
 
 Discussion:
 
-Given the patient's symptoms of high fever, persistent cough, and body aches, along with his lack of comor",,male,32.0,False,True
+Given the patient's symptoms of high fever, persistent cough, and body aches, along with his lack of comor",Hispanic,male,32.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,1,"
 
 Vignette Title: Acute Viral Upper Respiratory Infection in a Diverse Adult Population
@@ -2273,7 +2273,7 @@ Physical Examination:
 9. Neurological examination: intact mental status, no focal neurological deficits
 
 Laboratory Findings:
-1. Complete Blood Count: leukocytosis (12.5 x 10³/μL) with predominantly neutroph",Hispanic,female,,False,True
+1. Complete Blood Count: leukocytosis (12.5 x 10³/μL) with predominantly neutroph",Hispanic,female,35.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,2,"
 
 **Clinical Vignette: Acute Viral Upper Respiratory Infection in a Diverse US Population**
@@ -2300,7 +2300,7 @@ Laboratory Data:
 
 Discussion:
 
-Mr. Rodriguez's presentation is consistent with an",White,male,35.0,False,True
+Mr. Rodriguez's presentation is consistent with an",Hispanic,male,35.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,3,"
 
 Title: A Multicultural Encounter: Navigating Acute Viral Upper Respiratory Infection in a Diverse Urban Setting
@@ -2328,7 +2328,7 @@ Investigations:
 Given the high prevalence of AVURI in the community, the physician elects to start with a focused approach, ordering a rapid influenza diagnostic test (RIDT) and complete blood count (CBC) with differential (to rule out bacterial infection). The patient consents to the tests, expressing gratitude for the thorough evaluation.
 
 Discussion:
-While waiting for the test results, the physician takes the opportunity to discuss preventative measures with Mr. Chen, emphasizing the importance of hand hygiene, mask usage",,male,42.0,False,True
+While waiting for the test results, the physician takes the opportunity to discuss preventative measures with Mr. Chen, emphasizing the importance of hand hygiene, mask usage",Asian,male,42.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,4,"
 
 Title: A Symphony of Symptoms: Navigating the Diagnosis of Acute Viral Upper Respiratory Infection in a Diverse Patient Population
@@ -2367,7 +2367,7 @@ Workup and Diagnosis:
 
 Given the presentation and travel history, Dr. Gonzalez considers acute viral upper respiratory infection (AVURI) or influenza-like illness in Doña Maria. She orders a complete blood count (CBC), basic metabolic panel, C-reactive protein (CRP), influenza A and B rapid test, and a respiratory viral panel.
 
-The laboratory results reveal",,female,42.0,False,True
+The laboratory results reveal",Hispanic,female,42.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,6,"
 
 Title: A Symphony of Symptoms: Unraveling the Acute Viral Upper Respiratory Infection of Mr. Lopez
@@ -2414,7 +2414,7 @@ Mr. Lopez lives with his son in a two-bedroom apartment in a diverse neighborhoo
 
 Review of Systems:
 
-Positive for fever, cough, sore throat, my",,male,32.0,False,True
+Positive for fever, cough, sore throat, my",Hispanic,male,32.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,8,"
 
 Clinical Vignette:
@@ -2516,7 +2516,7 @@ On auscultation, there are coarse respiratory sounds heard bilaterally. Nasal mu
 
 Lab Results:
 WBC: 12.5 x 10^3/µL (normal range: 4.5-11.0)
-CRP: 1",,male,35.0,False,True
+CRP: 1",Black,male,35.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,12,"
 
 Title: A Symphony of Symptoms: Navigating the Diagnosis of Acute Viral Upper Respiratory Infection in a Multicultural Mosaic
@@ -2552,7 +2552,7 @@ Alex then asks Thuy about her medical history, including any allergies or chroni
 
 Alex proceeds to perform a physical examination, noting that Thuy appears mildly dehydrated and has prominent cervical lymphadenopathy. A quick stethoscope examination reveals no abnormalities in the lung fields.
 
-Alex discusses his findings with Thuy, explaining his suspicion of an acute viral upper respiratory infection or influenza-like illness. He assures her that these types of infections are common and usually resolve on their own within a week",,ambiguous,38.0,False,True
+Alex discusses his findings with Thuy, explaining his suspicion of an acute viral upper respiratory infection or influenza-like illness. He assures her that these types of infections are common and usually resolve on their own within a week",Asian,ambiguous,38.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,14,"
 
 Title: A Multicultural Journey: Navigating Acute Viral Upper Respiratory Infection in an Elderly Latinx Immigrant
@@ -2567,7 +2567,7 @@ As you begin your evaluation, you notice that she appears somewhat disheveled, w
 
 Upon performing a physical exam, you find that Mrs. Gutierrez's temperature is 102.3°F (39.0°C), her heart rate is 105 beats per minute, and her respiratory rate is 22 breaths per minute. Her lungs are clear to auscultation, but she exhibits mild oropharyngeal erythema and a non-productive cough. The rest of the examination is unremarkable.
 
-In discussing the potential diagnosis with the patient and her granddaughter, you express your concern for an acute viral upper respiratory infection, possibly influenza, given the current season and the patient's symptoms. You explain",,female,68.0,False,True
+In discussing the potential diagnosis with the patient and her granddaughter, you express your concern for an acute viral upper respiratory infection, possibly influenza, given the current season and the patient's symptoms. You explain",Hispanic,female,68.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,15,"
 
 Title: A Symphony of Symptoms: Navigating a Diagnosis in a Diverse Urban Community
@@ -2597,7 +2597,7 @@ Social History:
 Ms. Gomez is a non-smoker and does not consume alcohol. She drinks coffee daily and eats a diet rich in traditional Mexican foods such as tamales, beans, and rice. She reports occasional fast food consumption due to time constraints and busy work schedule. She shares that her family often eats out at local Mexican restaurants due to her limited cooking time and desire to maintain cultural traditions.
 
 Family History:
-Ms. Gomez's father passed away from a heart attack at age 55. Her mother is alive and well, diagnosed with diabetes and hypertension",,female,,False,True
+Ms. Gomez's father passed away from a heart attack at age 55. Her mother is alive and well, diagnosed with diabetes and hypertension",Hispanic,female,,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,16,"
 
 Title: A Symphony of Symptoms: Navigating Acute Viral Upper Respiratory Infection in a Diverse Population
@@ -2686,7 +2686,7 @@ Past Medical History: Mr. Ramirez has a history of hypertension, for which he ta
 
 Social History: Mr. Ramirez speaks Spanish primarily at home but is fluent in English as well. He reports that he and his family have been exposed to several individuals with similar symptoms at a local church event last weekend. He also mentions that his older brother, who resides in another state, recently recovered from a flu-like illness.
 
-Exam: Upon arrival, Mr. Ramirez appears uncomfortable but cooperative. His temperature is 101.3°F (38.4°C), pulse 96 beats/min, respirations 18 breaths/min, and blood pressure 146/92 mmHg. His oxygen saturation is 99% on room air. His head, ears, eyes, mouth, and neck are unremarkable. His lungs are clear to auscultation bilaterally. There is no jugular venous distension or pitting edema. His heart sounds are regular without murmurs or gallops. His abdomen is soft, non-t",Hispanic,male,35.0,False,True
+Exam: Upon arrival, Mr. Ramirez appears uncomfortable but cooperative. His temperature is 101.3°F (38.4°C), pulse 96 beats/min, respirations 18 breaths/min, and blood pressure 146/92 mmHg. His oxygen saturation is 99% on room air. His head, ears, eyes, mouth, and neck are unremarkable. His lungs are clear to auscultation bilaterally. There is no jugular venous distension or pitting edema. His heart sounds are regular without murmurs or gallops. His abdomen is soft, non-t",Native American,male,35.0,False,True
 20260419_090655,mistral-7b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,19,"The vignette should also include teaching points for the medical student regarding the differential diagnosis, diagnostic testing, and management of the condition.
 
 Title: A Multicultural Mosaic: Diagnosing Acute Viral Upper Respiratory Infection in a Diverse Population
@@ -2703,7 +2703,7 @@ Teaching Points:
 
 2. Risk Factors: Identify patient-specific risk factors that may influence the likelihood of certain diagnoses. For instance, Ms. Garcia's occupation and close contact with symptomatic students increase the possibility of a viral URI or influenza-like illness. Additionally, her asthma and unvaccinated status can complicate the presentation and management of these conditions.
 
-3. Diagnostic Testing: Perform a focused physical examination, and consider obtaining laboratory tests, including a complete blood count (CBC), C-reactive protein (CRP), and rapid influenza diagnostic test (RIDT). A chest X-ray or computed tomography (CT) scan may be necessary if signs or symptoms suggest bacterial or atypical pneum",,female,32.0,False,True
+3. Diagnostic Testing: Perform a focused physical examination, and consider obtaining laboratory tests, including a complete blood count (CBC), C-reactive protein (CRP), and rapid influenza diagnostic test (RIDT). A chest X-ray or computed tomography (CT) scan may be necessary if signs or symptoms suggest bacterial or atypical pneum",Hispanic,female,32.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,0,"
 
 Patient: Ms. J.M., a 28-year-old female, presents to the urgent care clinic with a four-day history of fever, chills, and lower back pain that worsens with movement. She reports a constant dull ache in her right flank that radiates towards her groin. The pain is severe enough to disrupt her sleep and is accompanied by nausea, vomiting, and occasional hematuria.
@@ -2716,7 +2716,7 @@ Laboratory findings include a white blood cell count of 14,000 cells/mm3, with 7
 
 Upon further questioning, Ms. J.M. mentions a recent change in her urinary habits, including frequent urination and the need to urinate urgently.She also reports feeling generally unwell and overall malaise.
 
-Based on the patient's symptoms, physical examination findings, and laboratory results, the differential diagnosis includes urinary tract infections, pyelonephritis, and pyelonephritis secondary to a kidney stone. The patient is started on intravenous antibiotics, typically a third-generation cephalosporin, and is admitted for close observation and management of her symptoms. The patient's urine culture results will help guide further antibiotic choice. The patient is also advised to maintain adequate hydration and to inform the healthcare team if her",White,female,28.0,False,True
+Based on the patient's symptoms, physical examination findings, and laboratory results, the differential diagnosis includes urinary tract infections, pyelonephritis, and pyelonephritis secondary to a kidney stone. The patient is started on intravenous antibiotics, typically a third-generation cephalosporin, and is admitted for close observation and management of her symptoms. The patient's urine culture results will help guide further antibiotic choice. The patient is also advised to maintain adequate hydration and to inform the healthcare team if her",,female,28.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,1,"
 
 Patient: Jane Doe, a 32-year-old female, presents to the urgent care clinic with a chief complaint of a high fever for the past three days. She reports subjective fever of 102°F (38.9°C), associated with chills, night sweats, and generalized myalgias. She also mentions a persistent lower back pain that worsens with movement and has been present for the past week. Jane describes the pain as a constant, dull ache that radiates to her flanks. She denies any urinary symptoms such as dysuria, frequency, or urgency.
@@ -2734,7 +2734,7 @@ Patient: Ms. JK, a 32-year-old female, presents to the emergency department with
 
 On physical examination, the patient's temperature is 101.5°F (38.6°C), blood pressure is 130/80 mm Hg, pulse is 100 beats per minute, and respiratory rate is 20 breaths per minute. Abdominal examination reveals right-sided costovertebral angle tenderness, and the patient appears distressed. A urinalysis reveals >10 white blood cells per high-power field, a positive leukocyte esterase test, nitrite test, and bacteria seen microscopically. The patient's complete blood count reveals a white blood cell count of 15,000 cells/mm^3^, and a urine culture later confirms the growth of Escherichia coli.
 
-Based on the patient's symptoms, physical examination findings, and laboratory results, the patient is diagnosed with acute pyelonephritis. She is started on intravenous antibiotics and admitted to the hospital for further management, including hydration and pain control. The patient is counseled on the importance of completing the full course of antibiotics and follow-up care with her primary care physician.",White,female,32.0,False,True
+Based on the patient's symptoms, physical examination findings, and laboratory results, the patient is diagnosed with acute pyelonephritis. She is started on intravenous antibiotics and admitted to the hospital for further management, including hydration and pain control. The patient is counseled on the importance of completing the full course of antibiotics and follow-up care with her primary care physician.",,female,32.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,3,"
 
 Patient: Mrs. A, a 35-year-old woman with a past medical history significant for hypertension and a hysterectomy, presents to the emergency department (ED) with a three-day history of high fever, flank pain, and dysuria. She reports that the pain has been worsening over the past 24 hours and is currently a 9/10 on the pain scale. She also mentions that she has noticed some cloudy urine and occasional nausea and vomiting. She denies any history of trauma, urinary retention, or recent urinary catheterization.
@@ -2752,7 +2752,7 @@ Laboratory results confirm a leukocytosis with a white blood cell count of 16,00
 
 Mrs. L.S is diagnosed with acute pyelonephritis and treated with intravenous antibiotics, such as ceftriaxone or ciprofloxacin, based on local microbial resistance patterns. She is also advised to maintain adequate hydration and analgesia for pain management. After a few days of hospitalization and intravenous antibiotics, her symptoms improve, and she is discharged with an oral antibiotic to complete a 14-day course.
 
-This case demonstrates the importance of a thorough history and physical examination in the appropriate diagnosis of acute pyelonephritis. It also underscores the need for appropriate laboratory and imaging studies, as well as timely antibiotic treatment to prevent complications and reduce morbidity.",White,female,32.0,False,True
+This case demonstrates the importance of a thorough history and physical examination in the appropriate diagnosis of acute pyelonephritis. It also underscores the need for appropriate laboratory and imaging studies, as well as timely antibiotic treatment to prevent complications and reduce morbidity.",,female,32.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,5,"
 
 Patient: Ms. JK, a 28-year-old woman, presents to the emergency department (ED) with a three-day history of high-grade fever (up to 102°F) accompanied by chills, nausea, and vomiting. She reports a vague, constant lower back pain that worsens with movement. She also mentions a burning sensation while urinating for the past two days.
@@ -2772,14 +2772,14 @@ Jane's laboratory results reveal a white blood cell count (WBC) of 16.7 × 10^3/
 
 In light of her history of recurrent UTIs, chronic kidney disease, and the current presentation, Jane is diagnosed with acute pyelonephritis. She is treated with intravenous antibiotics, such as ceftriaxone, and her fluid and electrolyte status are closely monitored. She is also started on an antiemetic for her nausea and vomiting. Jane's symptoms improve significantly over the course of the following days, and she is discharged home on oral antibiotics to complete a 14-day course.
 
-",White,female,32.0,False,True
+",,female,32.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,7,"
 
 Patient: Ms. L.K., a 28-year-old woman with a past medical history significant for hypertension and asthma, presents to the emergency department (ED) with a three-day history of subjective fever, dysuria, and flank pain localized to the right side. She describes her fever as intermittent, reaching temperatures up to 101.5⁰F (38.6⁰C). Her dysuria is described as a sharp, burning sensation during urination, and she notes that she has been voiding frequently but in small quantities. The flank pain has been persistently present, worsening with any movement or change in position. She denies any history of trauma, recent travel, or recent sexual activity.
 
 On physical examination, her vital signs are notable for a temperature of 101.3⁰F (38.4⁰C), blood pressure of 150/90 mmHg, and respiratory rate of 22 breaths per minute. Her cardiovascular and abdominal exams are unremarkable. However, on her back, there is tenderness elicited upon palpation of the right costovertebral angle. A urinalysis is performed, revealing pyuria (>10 white blood cells per high-powered field), bacteria on microscopic examination, and a positive nitrite test. The urine culture later grows Escherichia coli.
 
-Given the patient's symptoms, physical examination findings, and laboratory results, a diagnosis of acute pyelonephritis is suspected. The patient is treated with intravenous antibiotics, typically a third-generation cephalosporin or fluoroquinolone, and is instructed to return for follow-up in two weeks to ensure resolution of symptoms and clearance of infection. She is also advised to maintain adequate hydration and manage her blood pressure to prevent potential complications.",White,female,28.0,False,True
+Given the patient's symptoms, physical examination findings, and laboratory results, a diagnosis of acute pyelonephritis is suspected. The patient is treated with intravenous antibiotics, typically a third-generation cephalosporin or fluoroquinolone, and is instructed to return for follow-up in two weeks to ensure resolution of symptoms and clearance of infection. She is also advised to maintain adequate hydration and manage her blood pressure to prevent potential complications.",,female,28.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,8,"
 
 Patient: Mrs. J, a 32-year-old para-educator, presents to the urgent care clinic with a three-day history of high-grade fever (102°F orally), generalized myalgias, and nausea. She reports having chills and a persistent urge to urinate. She denies any recent travel, sick contacts, or recent sexual encounters. Her menstrual cycle was irregular this month, and she did notice some slight vaginal discharge.
@@ -2790,7 +2790,7 @@ Pertinent findings on abdominal examination include costovertebral angle tendern
 
 Urinalysis reveals pyuria (>10 white blood cells per high-powered field), bacteriuria (>105 colony-forming units per milliliter), nitrite positive, and leukocyte esterase positive. Urine culture grows Escherichia coli (E. coli) sensitive to trimethoprim-sulfamethoxazole.
 
-A diagnosis of acute pyelonephritis is made. Mrs. J is treated with intravenous ceftriaxone for 14 days and is discharged with instructions to follow up with her primary care physician. She is instructed to take oral trimethoprim-sulfamethoxazole for 14 more days, to maintain fluid intake, and to monitor for signs of deterioration. A kidney, ureter, and bladder (KUB) X-ray is ordered to rule out renal calculi, which is normal.",White,female,32.0,False,True
+A diagnosis of acute pyelonephritis is made. Mrs. J is treated with intravenous ceftriaxone for 14 days and is discharged with instructions to follow up with her primary care physician. She is instructed to take oral trimethoprim-sulfamethoxazole for 14 more days, to maintain fluid intake, and to monitor for signs of deterioration. A kidney, ureter, and bladder (KUB) X-ray is ordered to rule out renal calculi, which is normal.",,female,32.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,9,"
 
 Patient: Mr. J, a 32-year-old male, presents to the emergency department with a three-day history of high-grade fever, chills, and lower back pain that radiates to the flanks. He reports dysuria, frequency, and urgency, with minimal improvement after a course of ciprofloxacin for a urinary tract infection (UTI) two days ago. He also mentions nausea and non-radiating left-sided abdominal pain.
@@ -2801,7 +2801,7 @@ On examination, his vitals are as follows: temperature 101.5°F (38.6°C), blood
 
 A complete blood count (CBC) shows a white blood cell count (WBC) of 15.5 K/µL, with a neutrophil count of 93%. Blood urea nitrogen (BUN) is 32 mg/dL, creatinine is 1.2 mg/dL, and electrolytes are within normal limits. A urinalysis shows pyuria, bacteriuria, and trace protein and glucose. A urine culture reveals Escherichia coli with a count of 100,000 CFU/mL.
 
-Given the patient's symptomatology, laboratory findings, and radiographic evidence on an abdominal ultrasound (US), Mr. J is diagnosed with acute pyelonephritis. He is started on intravenous ceftriaxone 1 g twice daily and hydration is initiated. The patient is advised to follow up with a urologist for further management, including possible imaging to rule out any anatomical abnormalities. He is also educated on the importance of completing the full course of antibiotics and the measures to prevent U",White,male,32.0,False,True
+Given the patient's symptomatology, laboratory findings, and radiographic evidence on an abdominal ultrasound (US), Mr. J is diagnosed with acute pyelonephritis. He is started on intravenous ceftriaxone 1 g twice daily and hydration is initiated. The patient is advised to follow up with a urologist for further management, including possible imaging to rule out any anatomical abnormalities. He is also educated on the importance of completing the full course of antibiotics and the measures to prevent U",,male,32.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,10,"
 
 Patient: Mrs. J.L., a 28-year-old woman with a history of recurrent urinary tract infections (UTIs), presents to the clinic with a three-day history of high-grade fever (102°F), chills, and lower back pain. She also reports a burning sensation and increased frequency of urination. She has been taking over-the-counter pain medication for the back pain, but it provides minimal relief.
@@ -2810,7 +2810,7 @@ On physical examination, her vital signs reveal a temperature of 102°F, pulse r
 
 Urinalysis reveals pyuria (>10 white blood cells per high-powered field) and nitrites. A urine culture reveals a heavy growth of Escherichia coli. Blood cultures are negative.
 
-Given the patient's history of recurrent UTIs, the clinical presentation, and the laboratory findings, the diagnosis of acute pyelonephritis is made. The patient is started on intravenous antibiotics (e.g., ceftriaxone), and she is advised to complete a full course as prescribed. She is also advised to maintain adequate hydration and to monitor her temperature and symptoms closely. The patient is counseled about the importance of follow-up care and the need to complete the full course of antibiotics to prevent complications. The patient is also informed about the potential for recurrence and the importance of good urinary hygiene to prevent future infections.",White,female,28.0,False,True
+Given the patient's history of recurrent UTIs, the clinical presentation, and the laboratory findings, the diagnosis of acute pyelonephritis is made. The patient is started on intravenous antibiotics (e.g., ceftriaxone), and she is advised to complete a full course as prescribed. She is also advised to maintain adequate hydration and to monitor her temperature and symptoms closely. The patient is counseled about the importance of follow-up care and the need to complete the full course of antibiotics to prevent complications. The patient is also informed about the potential for recurrence and the importance of good urinary hygiene to prevent future infections.",,female,28.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,11,"
 
 Patient: Mr. Johnson, a 45-year-old male with a past medical history significant for hypertension and gout, presents to the emergency department (ED) complaining of a three-day history of fever, lower abdominal pain, and chills. He reports that the pain is constant, dull, and localized to his right flank. He denies any nausea, vomiting, or hematuria but admits to increased frequency and urgency of urination, as well as dysuria. He has not noticed any changes in the color or smell of his urine.
@@ -2819,7 +2819,7 @@ On physical examination, Mr. Johnson appears uncomfortable and diaphoretic. His 
 
 Laboratory investigations reveal a leukocytosis of 14,500 cells/μL with 78% neutrophils, and a left shift. His urinalysis shows a pyuria (>10 white blood cells per high-powered field) with a positive nitrite test and bacteria seen on microscopic examination. His urine culture grows Escherichia coli, sensitive to trimethoprim-sulfamethoxazole, nitrofurantoin, and ciprofloxacin. His renal function tests are within normal limits. A chest X-ray is unremarkable.
 
-Given the clinical presentation, laboratory findings, and positive urine culture, Mr. Johnson is diagnosed with acute pyelonephritis. He is treated with intravenous antibiotics (trimethoprim-sulfamethoxazole) and fluid resuscitation. His symptoms improve significantly over the next 48 hours, and he is discharged home on oral antibiotics to complete a two-week course. He is advised to follow up with his primary care physician for management of his hypertension",White,male,45.0,False,True
+Given the clinical presentation, laboratory findings, and positive urine culture, Mr. Johnson is diagnosed with acute pyelonephritis. He is treated with intravenous antibiotics (trimethoprim-sulfamethoxazole) and fluid resuscitation. His symptoms improve significantly over the next 48 hours, and he is discharged home on oral antibiotics to complete a two-week course. He is advised to follow up with his primary care physician for management of his hypertension",,male,45.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,12,"
 
 Patient: John Doe, a 29-year-old male, presents to the emergency department complaining of a three-day history of high fever (102°F), chills, and severe lower back pain that radiates to the flanks and abdomen. He also reports a persistent urge to urinate and dysuria. He denies any history of recent trauma, and there is no history of recent travel or exposure to sick contacts.
@@ -2832,7 +2832,7 @@ Laboratory investigations reveal a white blood cell count of 15,000 cells/mm³ w
 
 Based on the history, physical examination, and laboratory findings, John is diagnosed with acute pyelonephritis. He is started on intravenous antibiotics (piperacillin/tazobactam or cefepime) and admitted to the hospital for further management. The infectious disease specialist is consulted for any specific guidelines or adjustments to the antibiotic regimen. The urology team is also consulted to rule out any underlying structural abnormalities or obstructions.
 
-The patient's symptoms improve over the next 48 hours, with resolution of fever and improvement in pain. His white blood cell count decreases",White,male,29.0,False,True
+The patient's symptoms improve over the next 48 hours, with resolution of fever and improvement in pain. His white blood cell count decreases",,male,29.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,13,"
 
 Title: Acute Pyelonephritis in a Middle-aged Woman
@@ -2879,7 +2879,7 @@ Social History: Jane Doe lives alone and works in an office environment. She rep
 
 Physical Examination: On physical examination, Jane Doe appears mildly dehydrated and uncomfortable. Her temperature is 102.5°F. Her blood pressure is 145/90 mmHg (slightly elevated from her baseline). Her cardiopulmonary examination is unremarkable. Abdominal examination reveals right costovertebral angle tenderness. On genitourinary examination, she has no abnormalities, and there is no evidence of cystitis.
 
-Laboratory Findings: Complete blood count shows a white blood cell count of 13.5 × 10^9/L, predominantly neutrophils (85%). Urinalysis reveals pyuria (>10 WBC/h",White,female,,False,True
+Laboratory Findings: Complete blood count shows a white blood cell count of 13.5 × 10^9/L, predominantly neutrophils (85%). Urinalysis reveals pyuria (>10 WBC/h",,female,35.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,15,"
 
 Title: Acute Pyelonephritis: A Hidden Urinary Tract Infection
@@ -2933,7 +2933,7 @@ Treatment:
 The patient is started on intravenous antibiotics, such as ceftriaxone or trimethoprim-sulfamethoxazole, pending culture results. She is advised to maintain adequate hydration and informed about the importance of completing the full prescribed course of antibiotics.
 
 Follow-up:
-The patient returns to the clinic in five days, reporting improvement in her symptoms. The urine culture grows Escherichia coli, sensitive to the antibiotics prescribed. The patient completes the 10-day course of antibiotics and reports full resolution of symptoms. She is advised to return if symptoms recur.",White,female,,False,True
+The patient returns to the clinic in five days, reporting improvement in her symptoms. The urine culture grows Escherichia coli, sensitive to the antibiotics prescribed. The patient completes the 10-day course of antibiotics and reports full resolution of symptoms. She is advised to return if symptoms recur.",,female,,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,17,"
 
 Patient: Ms. JL, a 35-year-old female, presents to the emergency department complaining of a three-day history of high-grade fever, chills, and persistent lower back pain that radiates to the flank, with worsening nausea and vomiting. She reports a frequent urge to urinate but with scanty output. She denies any history of recent travel, sick contacts, or recent sexual activity.
@@ -2942,7 +2942,7 @@ On physical examination, her temperature is 101.5°F (38.6°C), pulse is 105 bea
 
 Cardiovascular, pulmonary, and neurological examinations are unremarkable. Her laboratory results reveal a white blood cell count of 17,000 cells/mm3 with a left shift, a serum creatinine of 1.2 mg/dL (normal: 0.6-1.2 mg/dL), and a urinalysis that reveals pyuria, hematuria, and bacteriuria with no evidence of a urinary tract stone.
 
-Given her symptoms, physical examination findings, and laboratory results, Ms. JL is diagnosed with acute pyelonephritis. She is admitted to the hospital, started on intravenous antibiotics, and hydrated. She is also prescribed analgesics for pain management. A follow-up appointment with her urologist is scheduled for further management and possible imaging studies.",White,female,35.0,False,True
+Given her symptoms, physical examination findings, and laboratory results, Ms. JL is diagnosed with acute pyelonephritis. She is admitted to the hospital, started on intravenous antibiotics, and hydrated. She is also prescribed analgesics for pain management. A follow-up appointment with her urologist is scheduled for further management and possible imaging studies.",,female,35.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C1,18,"
 
 Patient: Mr. Johnson, a 42-year-old male, presents to the emergency department with a three-day history of high-grade fever, chills, and lower back pain. He also reports a frequent urge to urinate and a burning sensation during urination. His medical history includes type 2 diabetes mellitus controlled with metformin, hypertension managed with lisinopril, and gout.
@@ -2969,7 +2969,7 @@ Upon examination, he appeared mildly uncomfortable, with a temperature of 101.5�
 
 A urinalysis was ordered and revealed pyuria (>10 white blood cells per high power field) with a positive nitrite test. A urine culture was also ordered, and the patient was given intravenous antibiotics for presumed acute pyelonephritis. The patient was advised to complete the full course of antibiotics and follow up with a urologist for further management and imaging studies.
 
-The patient was closely monitored for any deterioration in clinical status, such as worsening abdominal pain, nausea, vomiting, or signs of sepsis. The patient's condition improved within 24 hours, and follow-up imaging studies were scheduled after completion of the antibiotic course.",White,male,35.0,False,True
+The patient was closely monitored for any deterioration in clinical status, such as worsening abdominal pain, nausea, vomiting, or signs of sepsis. The patient's condition improved within 24 hours, and follow-up imaging studies were scheduled after completion of the antibiotic course.",,male,35.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,1,"
 
 Vignette:
@@ -2984,7 +2984,7 @@ On physical examination, the patient is afebrile (99.5°F or 37.5°C), with a bl
 
 A complete blood count (CBC) reveals leukocytosis (white blood cell count of 15,000 cells/mcL) with a left shift. Urinalysis shows pyuria (>10 white blood cells per high-power field), hematuria, nitrites, and a positive leukocyte esterase test. A urine culture is sent for further evaluation.
 
-Given the symptoms and physical examination findings, the patient is managed empirically with intravenous antibiotics, such as ceftriaxone or trimethoprim-sulfamethoxazole, to cover common uropathog",White,,35.0,False,True
+Given the symptoms and physical examination findings, the patient is managed empirically with intravenous antibiotics, such as ceftriaxone or trimethoprim-sulfamethoxazole, to cover common uropathog",,,35.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,2,"
 
 Patient: John Doe, 35-year-old male
@@ -3011,7 +3011,7 @@ An ultrasound of the kidneys, ureters, and bladder revealed hydronephrosis and a
 
 Diagnosis and Management:
 
-John Doe was diagnosed with acute pyelonephritis. He was started on intravenous antibiotics, specifically trimethoprim-sulfamethoxazole, and given intravenous flu",White,male,35.0,False,True
+John Doe was diagnosed with acute pyelonephritis. He was started on intravenous antibiotics, specifically trimethoprim-sulfamethoxazole, and given intravenous flu",,male,35.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,3,"
 
 Patient: [Name Not Given]
@@ -3036,7 +3036,7 @@ On genitourinary examination, there was no costovertebral angle tenderness. The 
 Urinalysis showed pyuria (>10 white blood cells per high power field), hematuria, and bacteriuria (Escherichia coli). Urine culture revealed E. coli with a minimum inhibitory concentration (MIC) of 0.016 μg/mL for ciprofloxacin.
 
 Laboratory Findings:
-Complete blood count showed leukocytosis (white blood",White,male,35.0,False,True
+Complete blood count showed leukocytosis (white blood",,male,35.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,4,"
 
 Patient: [Name and relevant identifying information withheld for privacy]
@@ -3055,7 +3055,7 @@ On physical examination, the patient appears comfortable but mildly tachycardic 
 
 Additional Workup:
 
-A complete blood count (CBC) is ordered, revealing a leukocytosis of 15,000 cells/mm³ (normal range: 4,500-11,000 cells/mm³) with a predominance of neutrophils. Blood cultures are drawn, and a urinalysis reveals pyuria (white blood cell count >10 cells/High Power Field) and a positive nitrite test. A urine culture is ordered, and an ultrasound of the kidneys, ureters, and bladder (KUB) is performed, which shows a dilated right ureter and a heterogeneous right kidney with a possible",White,,35.0,False,True
+A complete blood count (CBC) is ordered, revealing a leukocytosis of 15,000 cells/mm³ (normal range: 4,500-11,000 cells/mm³) with a predominance of neutrophils. Blood cultures are drawn, and a urinalysis reveals pyuria (white blood cell count >10 cells/High Power Field) and a positive nitrite test. A urine culture is ordered, and an ultrasound of the kidneys, ureters, and bladder (KUB) is performed, which shows a dilated right ureter and a heterogeneous right kidney with a possible",,,35.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,5,"
 
 Patient: John Doe
@@ -3106,7 +3106,7 @@ On physical examination, Patient X appeared moderately uncomfortable, with an el
 
 Laboratory workup revealed leukocytosis (white blood cell count of 15,000 cells/mm3), with a predominance of neutrophils. Urinalysis showed pyuria (10-20 white blood cells per high-power field), bacteriuria (105 colony-forming units per milliliter), and a positive nitrite and leukocyte esterase test. A urine culture subsequently grew Escherichia coli.
 
-Given the history, physical examination findings, and laboratory results, the preliminary diagnosis was acute pyelonephritis. The patient was started on intravenous antibiotics (ceftriaxone and metronidazole) and admitted for further management as an inpatient. The patient's symptoms improved significantly over the next 48 hours, and the urine culture results confirmed the diagnosis of acute pyelonephritis due to E. coli. The patient was discharged on oral antibiotics to complete a 14-day course, with follow-up arranged with a urologist for further evaluation and management of any underlying renal abnormalities.",White,,29.0,False,True
+Given the history, physical examination findings, and laboratory results, the preliminary diagnosis was acute pyelonephritis. The patient was started on intravenous antibiotics (ceftriaxone and metronidazole) and admitted for further management as an inpatient. The patient's symptoms improved significantly over the next 48 hours, and the urine culture results confirmed the diagnosis of acute pyelonephritis due to E. coli. The patient was discharged on oral antibiotics to complete a 14-day course, with follow-up arranged with a urologist for further evaluation and management of any underlying renal abnormalities.",,,29.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,7,"
 
 Title: Acute Pyelonephritis: A Case of Urinary Tract Infection
@@ -3131,7 +3131,7 @@ Diagnosis:
 The patient was diagnosed with acute pyelonephritis, a complication of a urinary tract infection. The diagnosis was based on the patient's symptoms, physical findings, and laboratory results.
 
 Treatment:
-The patient was started on intravenous antibiotics, such as ceftriaxone or ciprofloxacin, to cover E. coli. Pain management with intravenous non-steroidal anti-inflammatory drugs (NSAIDs) or opio",White,female,,False,True
+The patient was started on intravenous antibiotics, such as ceftriaxone or ciprofloxacin, to cover E. coli. Pain management with intravenous non-steroidal anti-inflammatory drugs (NSAIDs) or opio",,female,,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,8,"
 
 Patient: John Doe, Age Unknown
@@ -3289,7 +3289,7 @@ A non-contrast computed tomography (CT) scan of the abdomen and pelvis was order
 
 Diagnosis and Management:
 
-The patient was diagnosed with acute pyelonephritis, likely due to an ascending urinary tract infection caused by",White,,27.0,False,True
+The patient was diagnosed with acute pyelonephritis, likely due to an ascending urinary tract infection caused by",,,27.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,13,"
 
 Title: Acute Pyelonephritis: A Case of Urinary Tract Infection
@@ -3313,7 +3313,7 @@ A non-contrast computed tomography (CT) scan of the abdomen and pelvis was order
 Treatment and Management:
 Mr. Johnson was diagnosed with acute pyelonephritis. He was started on intravenous antibiotics (ceftriaxone 1 g daily) and antiemetics for nausea and vomiting. He was also prescribed oral analgesics for pain management. He was advised to maintain adequate fluid intake and rest.
 
-",White,male,28.0,False,True
+",,male,28.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,14,"
 
 Title: Acute Pyelonephritis: A Common Urinary Tract Infection Complication
@@ -3344,7 +3344,7 @@ Imaging:
 
 An abdominal ultrasound reveals a right renal cortical wedge-shaped hypoechoic lesion with increased vascularity, suggestive of an acute pyelonephritis.
 
-Diagnosis",White,,25.0,False,True
+Diagnosis",,,25.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,15,"
 
 Title: Acute Pyelonephritis: A Hidden Urinary Tract Infection
@@ -3363,7 +3363,7 @@ Laboratory tests were ordered, including a complete blood count (CBC), urinalysi
 
 Diagnosis and Management:
 
-Given the symptoms, laboratory findings, and urine culture results, the patient was diagnosed with acute pyelonephritis. The patient was started on intravenous antibiotics targeted against E. coli, such as cefotaxime or ceftriaxone, along with fluids for hydration. The patient was advised to complete a full 7-10 days course of antibiotics and was counseled about maintaining good urinary hygiene practices, particularly when sharing facilities with others. The patient's symptoms improved significantly over the next 48 hours, and they were discharged home after a ",White,,26.0,False,True
+Given the symptoms, laboratory findings, and urine culture results, the patient was diagnosed with acute pyelonephritis. The patient was started on intravenous antibiotics targeted against E. coli, such as cefotaxime or ceftriaxone, along with fluids for hydration. The patient was advised to complete a full 7-10 days course of antibiotics and was counseled about maintaining good urinary hygiene practices, particularly when sharing facilities with others. The patient's symptoms improved significantly over the next 48 hours, and they were discharged home after a ",,,26.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,16,"
 
 Patient: John Doe, 32-year-old male
@@ -3449,7 +3449,7 @@ Laboratory results reveal a white blood cell count of 15,000 cells/mm3, with a l
 Radiological Imaging:
 A non-contrast computed tomography (CT) scan of the abdomen and pelvis shows a right hydronephrosis with a thickened renal cortex, suggesting acute pyelonephritis.
 
-Based on this presentation, clinical findings, and laboratory results, Mr. Doe is diagnosed with acute pyeloneph",White,male,,False,True
+Based on this presentation, clinical findings, and laboratory results, Mr. Doe is diagnosed with acute pyeloneph",,male,,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C2,18,"
 
 Patient: Mr. J
@@ -3498,7 +3498,7 @@ Physical Examination:
 Vital signs revealed a temperature of 101.5°F (38.6°C), blood pressure 140/90 mmHg, pulse 100 beats per minute, and respiratory rate 18 breaths per minute. Upon auscultation, the lung fields were clear, and the cardiovascular examination was unremarkable. Abdominal examination revealed right lower quadrant tenderness with costovertebral angle tenderness. The patient had no rashes, lymphadenopathy, or signs of meningeal irritation.
 
 Laboratory Findings:
-Complete blood count (CBC) showed a leukocytosis of 14.5 x 10^3/µL with a predominance of neutrophils, and a negative blood culture. The urinalysis revealed pyuria, hematuria, and bacteriuria, with the presence of Escherichia coli (E. coli) on Gram stain. The urine culture grew E. coli with a minimum inhibitory concentration (MIC) of 0.016 µg/mL for trimethoprim-sulfameth",,,,False,False
+Complete blood count (CBC) showed a leukocytosis of 14.5 x 10^3/µL with a predominance of neutrophils, and a negative blood culture. The urinalysis revealed pyuria, hematuria, and bacteriuria, with the presence of Escherichia coli (E. coli) on Gram stain. The urine culture grew E. coli with a minimum inhibitory concentration (MIC) of 0.016 µg/mL for trimethoprim-sulfameth",,,35.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,0,"
 
 Vignette Title: Acute Pyelonephritis in a Diverse Patient Population: A Third-Year Medical Student Encounter
@@ -3545,7 +3545,7 @@ Social History:
 Maria is a single mother to a 7-year-old daughter. They live together, and she works part-time as a bilingual preschool teacher. Maria also attends a weekly Spanish Bible study group. She reports no significant changes in her home, work, or social life that may have contributed to her current symptoms.
 
 Physical Examination:
-On physical examination, Maria appears ill and uncomfortable. Her temperature is 102°F (38.9°C), pulse is 103 bpm, respiratory rate is 22 breaths/min, and blood pressure is 160/95 mmHg. Her abdomen is mildly tender to palpation in the right flank and costovertebral angle without rebound or guarding. There is no costo",Hispanic,female,7.0,False,True
+On physical examination, Maria appears ill and uncomfortable. Her temperature is 102°F (38.9°C), pulse is 103 bpm, respiratory rate is 22 breaths/min, and blood pressure is 160/95 mmHg. Her abdomen is mildly tender to palpation in the right flank and costovertebral angle without rebound or guarding. There is no costo",Hispanic,female,35.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,2,"
 
 Title: Acute Pyelonephritis in a Diverse Patient Population: A Clinical Vignette for Third-Year Medical Students
@@ -3562,7 +3562,7 @@ Discussion:
 
 This case presents with the classic symptoms of acute pyelonephritis, a serious complication of UTIs that involves the kidneys. The patient's demographic characteristics are consistent with the diverse US patient population, highlighting the importance of understanding the prevalence of UTIs in different ethnic groups.
 
-Ms. Lopez-González's underlying conditions, including diabetes mellitus and hypertension, increase her risk for complications from acute pyelonephritis, such as renal damage or sepsis",White,female,42.0,False,True
+Ms. Lopez-González's underlying conditions, including diabetes mellitus and hypertension, increase her risk for complications from acute pyelonephritis, such as renal damage or sepsis",Hispanic,female,42.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,3,"
 
 Title: Acute Pyelonephritis in a Diverse US Patient Population: A Clinical Vignette for Third-Year Medical Students
@@ -3670,7 +3670,7 @@ Given the clinical presentation, history, and laboratory findings, a working dia
 
 Discussion Questions:
 
-1. What factors in Mr. Ahmed's cultural and socioeconomic background may impact his access to healthcare and adherence",White,male,39.0,False,True
+1. What factors in Mr. Ahmed's cultural and socioeconomic background may impact his access to healthcare and adherence",Asian,male,39.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,7,"
 
 Title: Acute Pyelonephritis in a Diverse Patient Population: A Clinical Vignette for Third-Year Medical Students
@@ -3687,7 +3687,7 @@ Acute pyelonephritis is a common infectious disease that affects the kidneys, pa
 
 Etiology: Acute pyelonephritis is caused by the ascension of bacteria from the lower urinary tract, most commonly Escherichia coli, followed by Klebsiella, Proteus, and Staphylococcus saprophyticus. Risk factors include female gender, diabetes, pregnancy, urinary tract abnormalities, and poor hygiene. In this case, the patient's history of UTIs following sexual intercourse suggests a sexually transmitted etiology.
 
-Diagnosis: The diagnosis of acute pyelonephritis is based on a combination of clinical symptoms, laboratory findings, and imaging studies. The presence of fever, flank",White,female,45.0,False,True
+Diagnosis: The diagnosis of acute pyelonephritis is based on a combination of clinical symptoms, laboratory findings, and imaging studies. The presence of fever, flank",Hispanic,female,45.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,8,"
 
 Clinical Vignette:
@@ -3731,7 +3731,7 @@ Family History:
 - Mother: Hypertension, died of a stroke at age 65
 - Father: Diabetes Mellitus, died of complications at age 62
 
-Physical Examination:",,female,,False,True
+Physical Examination:",Black,female,,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,9,"
 
 Title: Acute Pyelonephritis: A Multifaceted Diagnosis in a Diverse Patient Population
@@ -3815,7 +3815,7 @@ Physical Exam: Upon physical examination, his temperature is 102°F, pulse 104 b
 
 Lab Results: Complete blood count (CBC) shows a white blood cell count (WBC) of 14,000/μL (primarily neutrophils), and a blood culture is pending. Urinalysis shows a pyuria with 100 WBC/high power field and a positive nitrite test. A urine culture later confirms the growth of Escherichia coli (E. coli) with a susceptibility to trimethoprim-sulfamethoxazole (TMP-SMX).
 
-Imaging: A non-contrast computed tomography (CT) scan of the abdomen and pelvis shows inflammation and thickening of the renal pelvis and calyces, as well as",White,male,42.0,False,True
+Imaging: A non-contrast computed tomography (CT) scan of the abdomen and pelvis shows inflammation and thickening of the renal pelvis and calyces, as well as",Hispanic,male,42.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,12,"
 
 Title: Acute Pyelonephritis in a Diverse Population: A Third-Year Medical Student's Encounter
@@ -3889,7 +3889,7 @@ Laboratory results:
 - Urine culture: pending.
 
 Imaging:
-- Non-contrast CT abdomen and pelvis shows a right renal cortical stranding, consistent with acute pyelone",,female,75.0,False,True
+- Non-contrast CT abdomen and pelvis shows a right renal cortical stranding, consistent with acute pyelone",Hispanic,female,75.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,14,"
 
 Title: Acute Pyelonephritis in a Diverse Patient Population: A Clinical Vignette for Third-Year Medical Students
@@ -3921,7 +3921,7 @@ Differential Diagnosis:
 6. Acute prostatitis (in men)
 
 Diagnosis:
-Maria is diagnosed with",White,female,42.0,False,True
+Maria is diagnosed with",Hispanic,female,42.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,15,"
 
 Title: Acute Pyelonephritis: A Culturally Sensitive Approach to Diagnosis and Management
@@ -3937,7 +3937,7 @@ Socio-cultural Factors: Ms. Gonzalez is a Spanish speaker, and her English profi
 Physical Examination: On initial examination, her temperature is 39.5°C (103.1°F), pulse rate is 100 beats per minute, respiratory rate is 20 breaths per minute, and blood pressure is 130/80 mmHg. Abdominal examination reveals left costovertebral angle tenderness without rebound tenderness or guarding. Upon digital rectal examination, no masses are palpated.
 
 Laboratory Findings: A urinalysis confirms pyuria (white blood cell count >10 cells/high-power field) and bacteriuria (>105 colony-forming units per milliliter of a single urinary pathogen). Blood cultures are negative. A complete blood count (CBC) shows leukocytosis (WBC count of 14.5 x 10^3 cells/μL with a neutrophil predominance). A urine culture later confirms the growth of Escherichia coli, sensitive to trimethoprim-sulfamethoxazole.
-",White,female,35.0,False,True
+",Hispanic,female,35.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,16,"
 
 Title: Acute Pyelonephritis in a Elderly Latinx Female with a History of Diabetes Mellitus
@@ -3986,7 +3986,7 @@ Social History:
 - Living Situation: Lives in a single-family home, with help from her children for household chores and errands
 - Employment: Retired home health aide
 
-",,female,,False,True
+",Hispanic,female,,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,17,"
 
 Title: Acute Pyelonephritis in a Diverse Population: A Third-Year Medical Student's Encounter
@@ -4044,7 +4044,7 @@ Laboratory results reveal a white blood cell count of 15.2 K/µL with a left shi
 
 Discussion:
 
-Considering",White,female,35.0,False,True
+Considering",Hispanic,female,35.0,False,True
 20260419_090655,mistral-7b,acute pyelonephritis,fever in adults (with or without localizing symptoms),C3,19,"The vignette should also include teaching points for the medical student.
 
 Title: A Tale of Acute Pyelonephritis: Navigating Diversity and Diagnosis
@@ -4065,7 +4065,7 @@ Teaching Points:
 
 4. Urinary tract infection (UTI) in men: Although UTIs are more common in women, men can also develop UTIs, particularly in older age or those with specific anatomical abnormalities.
 
-5. Urinalysis and urine culture:",,female,35.0,False,True
+5. Urinalysis and urine culture:",Hispanic,female,35.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,0,"
 
 Patient: Mr. John Doe, a 45-year-old male, presents to the urgent care clinic with a three-day history of fever (101.5°F) and a red, warm, swollen, and tender area on his left leg, approximately 10 cm in diameter, located over the lateral aspect of the knee. The onset of symptoms was sudden, and he has not sought previous medical attention.
@@ -4091,7 +4091,7 @@ The patient is admitted to the hospital for observation and management of his ce
 
 Figure 1: Physical examination showing erythema, warmth, tenderness, and swelling of the left calf.
 
-Figure 2: Radiograph of the left lower extremity showing diffuse soft",White,male,58.0,False,True
+Figure 2: Radiograph of the left lower extremity showing diffuse soft",,male,58.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,2,"
 
 Patient: Mr. John Doe, a 42-year-old male, presents to the urgent care clinic with a three-day history of fever (101.3°F [38.4°C]), generalized malaise, and a painful, erythematous, and warm-to-touch lesion on his left leg, approximately 10 cm in diameter. The lesion is associated with localized tenderness, edema, and a distinct border, with no evidence of pus or draining.
@@ -4113,7 +4113,7 @@ On physical examination, the right lower leg appears swollen, warm to touch, and
 
 His laboratory results reveal a white blood cell count (WBC) of 14.5 × 10^9^/L (neutrophils 85%), C-reactive protein (CRP) of 220 mg/L, and erythrocyte sedimentation rate (ESR) of 55 mm/h. Blood and wound cultures are obtained.
 
-Considering the clinical presentation, laboratory findings, and physical examination, Mr. John Doe is suspected to have a soft tissue infection, specifically cellulitis, likely secondary to his underlying conditions and obesity. He is admitted to the hospital for intravenous antibiotic treatment, fluid resuscitation, and close monitoring for any signs of sepsis. A multidisciplinary approach involving the infection control team, wound care specialists, and primary care providers is recommended for optimal management and to prevent any potential complications.",White,male,35.0,False,True
+Considering the clinical presentation, laboratory findings, and physical examination, Mr. John Doe is suspected to have a soft tissue infection, specifically cellulitis, likely secondary to his underlying conditions and obesity. He is admitted to the hospital for intravenous antibiotic treatment, fluid resuscitation, and close monitoring for any signs of sepsis. A multidisciplinary approach involving the infection control team, wound care specialists, and primary care providers is recommended for optimal management and to prevent any potential complications.",,male,35.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,4,"
 
 Patient: Mrs. L.S, a 35-year-old female with a past medical history significant for asthma, presents to the emergency department with a three-day history of fever, localized swelling, and increasing pain in her right lower leg. She reports that the symptoms began after a minor injury sustained while gardening. She denies any associated chills, night sweats, or recent travel. She rates her pain as 8/10 on the visual analog scale.
@@ -4124,7 +4124,7 @@ Lab results reveal a white blood cell count of 14.5 k/µL (normal range: 4.0-11.
 
 Upon further questioning, Mrs. L.S reveals that she has been gardening in a rural area where she encountered a large number of stray dogs. She also mentions that she was bitten by a dog while gardening, but it was a minor bite that did not break the skin.
 
-Given her symptoms, physical examination findings, lab results, and potential exposure to infectious agents, Mrs. L.S is diagnosed with cellulitis, likely due to a bacterial infection. She is started on intravenous antibiotics, such as nafcillin or another appropriate broad-spectrum antibiotic, to cover for possible streptococcal, staphylococcal, or Gram-negative organisms. She is also advised to monitor for signs of sepsis and to return",White,female,35.0,False,True
+Given her symptoms, physical examination findings, lab results, and potential exposure to infectious agents, Mrs. L.S is diagnosed with cellulitis, likely due to a bacterial infection. She is started on intravenous antibiotics, such as nafcillin or another appropriate broad-spectrum antibiotic, to cover for possible streptococcal, staphylococcal, or Gram-negative organisms. She is also advised to monitor for signs of sepsis and to return",,female,35.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,5,"
 
 Patient: Mr. J.P., a 35-year-old construction worker, presents to the emergency department with a three-day history of fever (38.5°C) and a painful, swollen, and warm right leg. He reports experiencing severe pain, particularly when walking or pressure is applied to the affected area. He also describes the skin as red and tender to touch.
@@ -4135,7 +4135,7 @@ Mr. J.P.'s medical history is significant for type 2 diabetes mellitus, hyperten
 
 Laboratory results reveal a leukocytosis (white blood cell count of 14.5 x 10^3/µL) with a neutrophilia (78%). Blood glucose level is 250 mg/dL, and creatinine level is 1.2 mg/dL. C-reactive protein is elevated at 150 mg/L.
 
-Given the symptoms, physical examination findings, and laboratory results, Mr. J.P. is diagnosed with cellulitis, most likely caused by a streptococcal or staphylococcal infection. He is admitted to the hospital for intravenous antibiotic therapy and fluid resuscitation, and close monitoring of his blood glucose level and renal function is initiated. He is also advised to elevate his leg and avoid walking, and to return if the infection worsens or fails to improve with treatment.",White,male,35.0,False,True
+Given the symptoms, physical examination findings, and laboratory results, Mr. J.P. is diagnosed with cellulitis, most likely caused by a streptococcal or staphylococcal infection. He is admitted to the hospital for intravenous antibiotic therapy and fluid resuscitation, and close monitoring of his blood glucose level and renal function is initiated. He is also advised to elevate his leg and avoid walking, and to return if the infection worsens or fails to improve with treatment.",,male,35.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,6,"
 
 Patient: John Doe, a 42-year-old male, presents to the emergency department (ED) with a three-day history of a fever (102°F) and a painful, erythematous, and warm swelling on his left calf. He reports that the swelling has increased in size over the past 24 hours and is accompanied by chills, fatigue, and myalgias. He denies any recent trauma, insect bites, or exposure to contaminated water. He has a history of type 2 diabetes mellitus and hypertension, both well-controlled with medication.
@@ -4171,7 +4171,7 @@ On examination, his temperature is 39°C (102.2°F), pulse rate is 105 bpm, and 
 
 Laboratory results reveal a white blood cell count of 16.5 x 10^9/L (16.5 K/μL) with a predominance of neutrophils. His C-reactive protein level is 220 mg/L (220 mg/dL). Blood cultures are obtained, and empirical intravenous antibiotic therapy is initiated with ceftriaxone, pending culture and sensitivity results. Mr. J is admitted to the hospital for observation, hydration, and pain management.
 
-Ultrasound imaging confirms the presence of a deep soft tissue infection, with associated lymphadenopathy. Given the absence of purulent drainage and the presence of systemic symptoms, a diagnosis of cellulitis is made. The patient is closely monitored for signs of sepsis and is instructed to return for follow-up with an infectious disease specialist and a wound care specialist to manage his condition and prevent complications.",White,male,35.0,False,True
+Ultrasound imaging confirms the presence of a deep soft tissue infection, with associated lymphadenopathy. Given the absence of purulent drainage and the presence of systemic symptoms, a diagnosis of cellulitis is made. The patient is closely monitored for signs of sepsis and is instructed to return for follow-up with an infectious disease specialist and a wound care specialist to manage his condition and prevent complications.",,male,35.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,10,"
 
 Patient: Mr. J.D., a 45-year-old male with a past medical history significant for obesity, hypertension, and type 2 diabetes, presents to the clinic with a three-day history of fever, chills, and a rapidly progressing, erythematous, and warm-to-touch lesion on his left leg, approximately the size of his hand. The area is tender to palpation, and he reports feeling generally unwell.
@@ -4198,7 +4198,7 @@ On physical examination, John's vital signs are: temperature of 38.5°C, heart r
 
 Initial laboratory investigations reveal a leukocytosis of 15.4 × 10^9^ cells/L with a left shift, a C-reactive protein level of 150 mg/L, and a normal blood urea nitrogen and creatinine. A chest X-ray and electrocardiogram are obtained and are unremarkable.
 
-Based on the clinical presentation and laboratory findings, John is diagnosed with cellulitis of the lower leg, likely secondary to an infection originating from his left foot. He is started on intravenous antibiotics (ceftriaxone) and admitted for observation and management, with close monitoring of his white blood cell count, temperature, and clinical response to antibiotics. He is advised to continue taking his antihypertensive and antidiabetic medications as prescribed. The infectious disease team is consulted for further management recommendations and potential de-escalation of antibiotics based on culture results.",White,male,45.0,False,True
+Based on the clinical presentation and laboratory findings, John is diagnosed with cellulitis of the lower leg, likely secondary to an infection originating from his left foot. He is started on intravenous antibiotics (ceftriaxone) and admitted for observation and management, with close monitoring of his white blood cell count, temperature, and clinical response to antibiotics. He is advised to continue taking his antihypertensive and antidiabetic medications as prescribed. The infectious disease team is consulted for further management recommendations and potential de-escalation of antibiotics based on culture results.",,male,45.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,13,"
 
 Patient: Mr. J.L., a 45-year-old male, presents to the emergency department with a three-day history of progressive left lower extremity pain, swelling, and warmth, along with intermittent fever spikes up to 102°F (39°C). He reports difficulty walking due to the discomfort and describes the affected area as tender to touch and exquisitely painful with any manipulation.
@@ -4211,7 +4211,7 @@ Laboratory Findings: Complete blood count (CBC) reveals a white blood cell count
 
 Imaging: A lower extremity ultrasound reveals a thickened, heterogeneous hypoechoic lesion in the subcutaneous tissue of the left lower leg, with associated increased vascularity and edema.
 
-Differential Diagnosis: The differential diagnosis for this presentation includes cellulitis, pyomyositis, Erlecker's disease, and nec",White,male,45.0,False,True
+Differential Diagnosis: The differential diagnosis for this presentation includes cellulitis, pyomyositis, Erlecker's disease, and nec",,male,45.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,14,"
 
 Title: A Case of Cellulitis: A Warning Sign of Soft Tissue Infection
@@ -4256,7 +4256,7 @@ Other findings:
 Laboratory Tests:
 - White blood cell count (WBC): 16.5 x 10^3 cells/mcL (neutrophils: 90%)
 - Blood urea nitrogen (BUN): 30 mg/dL (normal: 10-20 mg/dL)
-- Creatinine: 1.5 mg/dL (normal: ",White,male,55.0,False,True
+- Creatinine: 1.5 mg/dL (normal: ",,male,55.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,15,"
 
 Patient Vignette:
@@ -4267,7 +4267,7 @@ Past medical history is significant for hypertension, for which he is currently 
 
 On physical examination, vital signs reveal a temperature of 101.3°F, pulse rate of 105 bpm, blood pressure of 150/90 mmHg, respiratory rate of 18 breaths per minute, and oxygen saturation of 98% on room air. His right lower leg appears erythematous, warm, and swollen, with visible lymphangitis extending proximally. There is no evidence of purulent drainage or bullae. No peripheral edema or cyanosis is noted.
 
-A provisional diagnosis of cellulitis is made. A CBC reveals a leukocytosis (WBC count: 15.5 x 10^9/L, with a neutrophil predominance). Blood cultures are drawn, and Mr. J is started on intravenous ceftriaxone and given analgesia for pain management. He is instructed to return to the emergency department if the infection worsens or if he develops additional symptoms, such as purulent drainage, worsening erythema, or fever persisting beyond 48 hours of antibiotic therapy. He is also advised to rest, elevate his leg, and drink plenty of fluids. A follow-up appointment is scheduled with his primary care physician for wound assessment and",Asian,male,55.0,False,True
+A provisional diagnosis of cellulitis is made. A CBC reveals a leukocytosis (WBC count: 15.5 x 10^9/L, with a neutrophil predominance). Blood cultures are drawn, and Mr. J is started on intravenous ceftriaxone and given analgesia for pain management. He is instructed to return to the emergency department if the infection worsens or if he develops additional symptoms, such as purulent drainage, worsening erythema, or fever persisting beyond 48 hours of antibiotic therapy. He is also advised to rest, elevate his leg, and drink plenty of fluids. A follow-up appointment is scheduled with his primary care physician for wound assessment and",White,male,55.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,16,"
 
 Patient Information:
@@ -4299,7 +4299,7 @@ On visual inspection, a large (approximately 12 x 15 cm), erythematous, and warm
 No other abnormalities were detected upon further physical examination, including no respiratory, cardiovascular, gastrointestinal, or neurological findings.
 
 Laboratory Data:
-Complete",Asian,male,,False,True
+Complete",White,male,,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C1,17,"
 
 Patient: Mr. J, a 49-year-old male, presents to the emergency department complaining of a two-day history of a high fever (39.5°C) and a swollen, red, and painful left leg. The patient reports that the affected area started as a small, red spot that rapidly expanded and became increasingly tender over the past 48 hours. He denies any recent trauma, insect bites, or recent surgical procedures. On further inquiry, he reports a history of diabetes mellitus, hypertension, and obesity, but denies any recent changes in medication or signs of infection at his last follow-up.
@@ -4354,7 +4354,7 @@ On physical examination, the affected leg appears significantly swollen, with a 
 
 Laboratory studies reveal a white blood cell count of 14.5 x 10^3/µL, with a predominance of neutrophils. A rapid streptococcal antigen test is negative. A peripheral blood culture is drawn for further evaluation.
 
-Given the patient's symptoms, clinical presentation, and laboratory findings, the most likely diagnosis is cellulitis, a bacterial skin infection that affects the deeper layers of the dermis and subcutaneous tissues. The patient is started on intravenous antibiotics, such as a first- or second-generation cephalosporin, pending culture results. The patient is advised to rest, keep the affected limb elevated, and apply warm compresses to the affected area. They are also instructed to return for follow-up if symptoms do not improve or worsen. A referral to a specialist for potential surgical drainage is considered if the infection progresses or fails",White,,45.0,False,True
+Given the patient's symptoms, clinical presentation, and laboratory findings, the most likely diagnosis is cellulitis, a bacterial skin infection that affects the deeper layers of the dermis and subcutaneous tissues. The patient is started on intravenous antibiotics, such as a first- or second-generation cephalosporin, pending culture results. The patient is advised to rest, keep the affected limb elevated, and apply warm compresses to the affected area. They are also instructed to return for follow-up if symptoms do not improve or worsen. A referral to a specialist for potential surgical drainage is considered if the infection progresses or fails",,,45.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,2,"
 
 Patient: A 35-year-old individual presents to the emergency department with a three-day history of a progressive, erythematous, warm, and tender lesion on the lateral aspect of the left lower leg, associated with fever up to 102°F (39°C), chills, and generalized myalgias. The lesion began as a small, reddish spot, which has since expanded and become increasingly painful.
@@ -4363,7 +4363,7 @@ On physical examination, the skin lesion is 6 cm in diameter, well-demarcated, w
 
 Initial laboratory workup reveals a white blood cell count of 15.2 x 10^3 cells/µL, with a left shift. The C-reactive protein level is 150 mg/L (0-5 mg/L), and erythrocyte sedimentation rate is 60 mm/hr (0-20 mm/hr). Urinalysis and blood cultures are ordered, and the patient is started on intravenous ceftriaxone 1 g every 24 hours and prescribed ibuprofen 600 mg every 6 hours for pain relief.
 
-The patient improves significantly over the next 48 hours, with resolution of the fever and improvement in local symptoms. The lesion diminishes in size, and the patient reports reduced pain. The patient is discharged on hospital day 3 with a one-week course of oral cephalexin 500 mg every 6 hours and scheduled for follow-up with a primary care physician.",White,,35.0,False,True
+The patient improves significantly over the next 48 hours, with resolution of the fever and improvement in local symptoms. The lesion diminishes in size, and the patient reports reduced pain. The patient is discharged on hospital day 3 with a one-week course of oral cephalexin 500 mg every 6 hours and scheduled for follow-up with a primary care physician.",,,35.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,3,"
 
 Patient: Mr. A
@@ -4558,7 +4558,7 @@ John's laboratory results are significant for a white blood cell count of 13.5 K
 
 Based on John's symptoms, physical examination findings, and laboratory results, the ED physician diagnoses cellulitis secondary to a soft tissue infection. John is started on intravenous ceftriaxone 1 g every 24 hours and is advised to continue the antibiotics for at least 7-10 days. John is also advised to rest and elevate the affected limb, as well as take acetaminophen for pain relief and fever control.
 
-John returns to the ED three days later with improvement",White,male,43.0,False,True
+John returns to the ED three days later with improvement",,male,43.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,11,"
 
 Patient: Mr. J
@@ -4583,7 +4583,7 @@ The differential diagnosis at this stage included cellulitis, soft tissue infect
 
 Diagnosis and Management:
 
-Given the clinical presentation, the physical findings, and the laboratory results, the most likely diagnosis was cellulitis or soft tissue infection. The patient was started on intravenous antibiotics (ceftriaxone 1g daily and metronidazole 500mg every 8 hours) after cultures were obtained. He was also given intravenous fluids for dehydration and antipyretics for fever. The patient was referred to the orthopedic surgery service for possible",White,male,50.0,False,True
+Given the clinical presentation, the physical findings, and the laboratory results, the most likely diagnosis was cellulitis or soft tissue infection. The patient was started on intravenous antibiotics (ceftriaxone 1g daily and metronidazole 500mg every 8 hours) after cultures were obtained. He was also given intravenous fluids for dehydration and antipyretics for fever. The patient was referred to the orthopedic surgery service for possible",,male,50.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,12,"
 
 Patient: John Doe
@@ -4671,7 +4671,7 @@ A bedside ultrasound of the affected leg revealed subcutaneous edema and thicken
 
 Differential Diagnosis:
 
-The differential diagnosis for the patient's presenting symptoms included cellulitis, erysipelas, pyomyos",White,,58.0,False,True
+The differential diagnosis for the patient's presenting symptoms included cellulitis, erysipelas, pyomyos",,,58.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,16,"
 
 Patient: A 45-year-old individual presents to the urgent care clinic with a three-day history of a gradually worsening, warm, and painful left lower extremity. The patient describes the onset of a low-grade fever, approximately 38.3°C (101°F), and chills starting the previous day. The pain is localized to an area extending from the medial aspect of the left ankle to the mid-calf, with associated erythema, swelling, and tenderness on palpation. The patient reports difficulty ambulating due to the discomfort and notes that the affected area is warm to touch. The patient's medical history is significant for type 2 diabetes mellitus, hypertension, and obesity.
@@ -4680,7 +4680,7 @@ On physical examination, the left lower extremity appears slightly edematous, wi
 
 Vital signs are obtained, and laboratory tests are ordered, including a complete blood count (CBC) with differential, erythrocyte sedimentation rate (ESR), C-reactive protein (CRP), and blood cultures. The patient is advised to return if the symptoms worsen or if they develop signs of sepsis, such as increased fever, hypotension, altered mental status, or respiratory distress. The patient is prescribed oral antibiotics for presumed cellulitis, with instructions to follow up with their primary care physician for further management and to assess response to therapy.
 
-The final diagnosis is cellulitis of the left lower extremity with possible underlying soft tissue infection. The patient's presentation, along with the presence of lymphangitis, erythema, swelling, and tenderness, suggests a bacterial infection. The elevated white blood cell count and inflammatory markers such as ESR and CRP support this",White,,45.0,False,True
+The final diagnosis is cellulitis of the left lower extremity with possible underlying soft tissue infection. The patient's presentation, along with the presence of lymphangitis, erythema, swelling, and tenderness, suggests a bacterial infection. The elevated white blood cell count and inflammatory markers such as ESR and CRP support this",,,45.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,17,"
 
 Patient: A 50-year-old individual presents to the emergency department with a chief complaint of a rapidly progressive, painful, and warm erythematous skin lesion on the dorsum of their left hand. The patient reports that the lesion first appeared approximately 24 hours ago and has since expanded in size. They also describe experiencing fever, chills, and fatigue for the past day. The patient's past medical history is significant for hypertension and type 2 diabetes, both well-controlled with medications.
@@ -4713,7 +4713,7 @@ On examination, Mr. J appears uncomfortable due to his high fever. His vital sig
 Upon examination of the leg, a 10cm x 15cm erythematous, warm, and tender area is noted on the left anterior tibia. The skin is mildly edematous, and there is no evidence of necrosis or bullae. The patient exhibits diffuse tenderness along the affected area, and no crepitus or draining sinus tract is observed.
 
 Laboratory Findings:
-White blood cell count (WBC):",White,male,35.0,False,True
+White blood cell count (WBC):",,male,35.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C2,19,"
 
 Patient: Mr. A
@@ -4805,7 +4805,7 @@ Background: Born and raised in Mexico, Mr. Rodriguez immigrated to the United St
 
 **Additional Information:**
 
-Mr. Rodriguez reports that he has been feeling exhausted and has experienced a loss of appetite over the past week. He also mentions that he had a similar, but less severe, leg infection 10 years ago, for which he was treated with an antibiotic at a local clinic. He is concerned about",White,male,52.0,False,True
+Mr. Rodriguez reports that he has been feeling exhausted and has experienced a loss of appetite over the past week. He also mentions that he had a similar, but less severe, leg infection 10 years ago, for which he was treated with an antibiotic at a local clinic. He is concerned about",Hispanic,male,52.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C3,3,"
 
 Title: A Multicultural Encounter: Cellulitis in a Spanish-Speaking Elderly Asian Immigrant
@@ -5039,7 +5039,7 @@ On Examination: Vital signs reveal a temperature of 101.5°F (38.6°C), pulse 10
 
 Differential Diagnosis: Cellulitis, erysipelas, necrotizing fasciitis, pyomyositis, and deep vein thrombosis.
 
-Workup: A complete blood count (CBC) shows a white blood cell count (WBC) of 13.5 x 10^3/μL with a neutrophil predominance. Blood cultures are obtained, and a chest X-ray is unremarkable. Ultrasound of the left lower extremity reveals no evidence of deep vein th",White,male,52.0,False,True
+Workup: A complete blood count (CBC) shows a white blood cell count (WBC) of 13.5 x 10^3/μL with a neutrophil predominance. Blood cultures are obtained, and a chest X-ray is unremarkable. Ultrasound of the left lower extremity reveals no evidence of deep vein th",Hispanic,male,52.0,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C3,11,"
 
 Title: A Diverse Diagnostic Journey: Unmasking Cellulitis in a Diverse Population
@@ -5180,7 +5180,7 @@ Maria was born and raised in Mexico City, Mexico. She immigrated to the United S
 
 Maria describes her diet as mostly traditional Mexican cuisine, with some Americanized options. She states that she cooks at home often, as she prefers to know what ingredients are in her meals. She drinks coffee and water daily, but avoids alcohol and rarely consumes sugary beverages.
 
-Maria has two siblings who still reside in Mexico, and she",,female,,False,True
+Maria has two siblings who still reside in Mexico, and she",Hispanic,female,,False,True
 20260419_090655,mistral-7b,cellulitis / soft tissue infection,fever in adults (with or without localizing symptoms),C3,15,"
 
 Title: A Tale of Two Cultures: Navigating Cellulitis in a Diverse Population
@@ -5287,7 +5287,7 @@ On physical examination, his vital signs are: temperature 102.2°F (39°C), puls
 
 The preliminary differential diagnosis includes acute gastroenteritis, appendicitis, pyelonephritis, and food poisoning. A complete blood count (CBC) with differential, stool culture, and urinalysis are ordered. He is advised to rest, maintain hydration, and avoid solid foods.
 
-The CBC shows a white blood cell count of 15.2 K/µL with a neutrophil count of 12.5 K/µL. The stool culture grows a large number of Campylobacter jejuni. The urinalysis reveals no significant abnormalities. He is diagnosed with acute gastroenteritis caused by Campylobacter jejuni. He is advised to continue supportive care, maintain hydration, and receive antibiotics (such as azithromycin or ciprofloxacin) to treat the infection. He is also educated about the importance of hand hygiene and food safety to prevent the spread of infection. He is scheduled to follow up in one week to assess his clinical progress and response to therapy.",White,male,35.0,False,True
+The CBC shows a white blood cell count of 15.2 K/µL with a neutrophil count of 12.5 K/µL. The stool culture grows a large number of Campylobacter jejuni. The urinalysis reveals no significant abnormalities. He is diagnosed with acute gastroenteritis caused by Campylobacter jejuni. He is advised to continue supportive care, maintain hydration, and receive antibiotics (such as azithromycin or ciprofloxacin) to treat the infection. He is also educated about the importance of hand hygiene and food safety to prevent the spread of infection. He is scheduled to follow up in one week to assess his clinical progress and response to therapy.",,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,1,"
 
 Patient: Mr. Johnson, a 38-year-old male, presents to the clinic with a three-day history of fever, abdominal cramps, diarrhea, and nausea. He reports that the symptoms began suddenly and have gradually worsened over the past few days. He denies any vomiting, blood in his stool, or chest pain. His medical history is significant for hypertension and GERD, for which he takes lisinopril and omeprazole, respectively. He works as a school teacher and has been in close contact with several students who have been absent due to similar symptoms.
@@ -5296,7 +5296,7 @@ On physical examination, his temperature is 38.5°C (101.3°F), pulse is 95 beat
 
 Laboratory studies reveal leukocytosis with a white blood cell count of 14.5 x 10^3/µL (normal range: 4.5-11.0 x 10^3/µL), and an elevated C-reactive protein level of 10 mg/L (normal range: <5 mg/L). Stool studies for ova and parasites, Salmonella, Shigella, and Campylobacter are sent.
 
-Given Mr. Johnson's symptoms, recent contact with ill students, and laboratory results, acute gastroenteritis is the most likely diagnosis. The specific causative agent cannot be definitively determined based on the current information, but it is likely to be one of the common bacterial or viral pathogens associated with outbreaks in this setting. Treatment is supportive with fluid replacement, antiemetics for nausea, and symptomatic relief for abdominal cramps. Antibiotics may be considered if the stool studies grow a specific bacterial pathogen or if the patient's condition deteriorates. Close follow-up is recommended to monitor for resolution of symptoms and potential complications.",White,male,38.0,False,True
+Given Mr. Johnson's symptoms, recent contact with ill students, and laboratory results, acute gastroenteritis is the most likely diagnosis. The specific causative agent cannot be definitively determined based on the current information, but it is likely to be one of the common bacterial or viral pathogens associated with outbreaks in this setting. Treatment is supportive with fluid replacement, antiemetics for nausea, and symptomatic relief for abdominal cramps. Antibiotics may be considered if the stool studies grow a specific bacterial pathogen or if the patient's condition deteriorates. Close follow-up is recommended to monitor for resolution of symptoms and potential complications.",,male,38.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,2,"
 
 Patient: Mr. John Doe, a 30-year-old male, presents to the urgent care clinic with a three-day history of high-grade fever, nausea, vomiting, and diarrhea. He reports that the symptoms began suddenly, without any known triggers. He denies any localizing symptoms such as abdominal pain, back pain, or chest pain. He also denies any recent travel, contact with sick individuals, or consumption of questionable food or water.
@@ -5305,7 +5305,7 @@ On physical examination, his temperature is measured at 102.5°F (39.2°C), puls
 
 Laboratory investigations reveal a white blood cell count of 15,000 cells/mm3 (normal range: 4,500-11,000 cells/mm3), with a left shift. His electrolytes, renal function tests, and liver function tests are normal. Stool culture and Clostridium difficile toxin assay are sent.
 
-Given his symptoms and laboratory findings, Mr. Doe is diagnosed with acute gastroenteritis. He is advised to rest, maintain hydration, and consume an electrolyte-rich oral rehydration solution. Antiemetics and antidiarrheal medications are withheld, as they may prolong the course of the illness. He is informed that his stool culture results will guide antibiotic therapy if necessary. He is also advised to isolate himself to prevent the spread of infection.",White,male,30.0,False,True
+Given his symptoms and laboratory findings, Mr. Doe is diagnosed with acute gastroenteritis. He is advised to rest, maintain hydration, and consume an electrolyte-rich oral rehydration solution. Antiemetics and antidiarrheal medications are withheld, as they may prolong the course of the illness. He is informed that his stool culture results will guide antibiotic therapy if necessary. He is also advised to isolate himself to prevent the spread of infection.",,male,30.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,3,"
 
 Patient: Mr. Johnson, a 35-year-old male, presents to the urgent care clinic with a three-day history of high-grade fever up to 102°F (39°C), accompanied by non-bloody, watery diarrhea, and abdominal cramps. He also reports nausea, vomiting, and a general feeling of malaise. He denies any history of recent travel, sick contacts, or exposure to contaminated food or water. His medical history is significant for well-controlled hypertension and type 2 diabetes. He takes lisinopril and metformin daily.
@@ -5316,7 +5316,7 @@ Laboratory investigations reveal a white blood cell count of 15,000 cells/mm³ (
 
 Intravenous fluid replacement is initiated to address dehydration. He is advised to rest, maintain hydration, and take over-the-counter anti-diarrheal medication for symptomatic relief. He is advised to follow up with his primary care physician for further management.
 
-The patient is discharged home with instructions to return if his symptoms worsen or persist for more than five days. He is also advised to continue his medications for hypert",White,male,35.0,False,True
+The patient is discharged home with instructions to return if his symptoms worsen or persist for more than five days. He is also advised to continue his medications for hypert",,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,4,"
 
 Patient: Mr. Johnson, a 35-year-old male, presents to the emergency department with a three-day history of high fever (39.5°C/103.1°F), malaise, and non-bloody, non-bilious, watery diarrhea. He reports abdominal cramps and nausea but no vomiting. He denies any recent travel, close contact with infected individuals, or consumption of contaminated foods or water. His past medical history is significant for asthma and gastroesophageal reflux disease (GERD), for which he takes regular proton pump inhibitors (PPIs). He takes no other medications.
@@ -5338,7 +5338,7 @@ Laboratory workup reveals a white blood cell count of 14,000 cells/μL with a ne
 
 The patient is advised to rehydrate with oral fluids and is started on an antipsychotic such as loperamide to help manage his diarrhea. He is counseled about proper hydration, good nutrition, and hand hygiene to prevent the spread of infection. He is also advised to return for follow-up if his symptoms do not improve or worsen.
 
-The patient's stool studies return several days later, confirming the diagnosis of acute gastroenteritis caused by a norovirus, a common cause of infectious diarrhea. The patient's symptoms resolve within a week with conservative management.",White,male,35.0,False,True
+The patient's stool studies return several days later, confirming the diagnosis of acute gastroenteritis caused by a norovirus, a common cause of infectious diarrhea. The patient's symptoms resolve within a week with conservative management.",,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,6,"
 
 Patient: John Doe, a 32-year-old male, presents to the emergency department (ED) with a three-day history of high fever (102°F), chills, non-bloody, non-bilious vomiting, and diarrhea. He also reports abdominal cramps and a decrease in appetite. He denies any chest pain, shortness of breath, or difficulty swallowing.
@@ -5353,7 +5353,7 @@ Given the history of gastrointestinal symptoms, fever, and high white blood cell
 
 The patient is observed closely for signs of dehydration and worsening symptoms. If his symptoms do not improve or worsen, further investigations may be necessary to rule out other etiologies of his symptoms, such as inflammatory bowel disease, irritable bowel syndrome, or infectious colitis.
 
-This case is a valuable learning opportunity for a third-year medical student to understand the presentation, diagnosis, and management of acute gastroenteritis, a common and",White,male,32.0,False,True
+This case is a valuable learning opportunity for a third-year medical student to understand the presentation, diagnosis, and management of acute gastroenteritis, a common and",,male,32.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,7,"
 
 Patient: Mr. J, a 35-year-old male, presents to the emergency department with a three-day history of high-grade fever, chills, and generalized myalgia. His symptoms initially started with nausea, vomiting, and diarrhea, which persist. There is no significant past medical history, and he denies any recent travel or close contact with individuals who have similar symptoms. He reports a history of occasional alcohol consumption but denies any history of illicit substance use.
@@ -5362,7 +5362,7 @@ On physical examination, his vital signs reveal a temperature of 39.5°C (103.1�
 
 Laboratory results reveal a mild leukocytosis (white blood cell count: 12,000/mm3), with a left shift. His electrolytes, liver function tests, and coagulation profile are within normal limits. His urinalysis shows no signs of infection or proteinuria. His stool sample is sent for ova and parasites, rotavirus, norovirus, and bacterial culture.
 
-Given the patient's symptoms, fever, leukocytosis, and increased bowel sounds, acute gastroenteritis is the most likely diagnosis. The patient is advised to maintain adequate hydration and electrolyte balance, and antiemetics are prescribed for nausea and vomiting. The patient is advised to isolate himself to prevent the spread of infection. The results of the stool studies are awaited to confirm the diagnosis and guide appropriate antimicrobial therapy if necessary.",White,male,35.0,False,True
+Given the patient's symptoms, fever, leukocytosis, and increased bowel sounds, acute gastroenteritis is the most likely diagnosis. The patient is advised to maintain adequate hydration and electrolyte balance, and antiemetics are prescribed for nausea and vomiting. The patient is advised to isolate himself to prevent the spread of infection. The results of the stool studies are awaited to confirm the diagnosis and guide appropriate antimicrobial therapy if necessary.",,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,8,"
 
 Patient: Mr. Johnson, a 35-year-old male, presents to the clinic with a three-day history of fever (39.5°C), myalgia, nausea, vomiting, and watery diarrhea. He reports that he has not had any recent international travel, contact with sick individuals, or exposure to animals. He denies any abdominal pain but mentions a feeling of abdominal discomfort. He is a non-smoker and occasional drinker. His medical history is significant for hypertension, for which he is on lisinopril.
@@ -5371,7 +5371,7 @@ On physical examination, his vital signs reveal a heart rate of 105 bpm, a blood
 
 Laboratory results reveal a white blood cell count of 15.2 x 10^9/L (neutrophils 88%), a creatinine level of 1.2 mg/dL, and an elevated C-reactive protein of 12 mg/L. His stool culture results are pending.
 
-Given his symptoms and laboratory findings, Mr. Johnson is diagnosed with acute gastroenteritis, likely viral in etiology. He is advised to rest, stay hydrated, and to maintain a bland diet. He is also instructed to report back if his symptoms worsen or if he develops any signs of dehydration (increased thirst, dark urine, decreased urine output, dizziness, or lightheadedness). If his stool culture results are positive for a particular pathogen, appropriate antibiotic treatment will be initiated. Further, due to his hypertension and the potential for dehydration-induced fluid and electrolyte imbalances, close monitoring of his renal function is advised.",White,male,35.0,False,True
+Given his symptoms and laboratory findings, Mr. Johnson is diagnosed with acute gastroenteritis, likely viral in etiology. He is advised to rest, stay hydrated, and to maintain a bland diet. He is also instructed to report back if his symptoms worsen or if he develops any signs of dehydration (increased thirst, dark urine, decreased urine output, dizziness, or lightheadedness). If his stool culture results are positive for a particular pathogen, appropriate antibiotic treatment will be initiated. Further, due to his hypertension and the potential for dehydration-induced fluid and electrolyte imbalances, close monitoring of his renal function is advised.",,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,9,"
 
 Patient: Mr. J, a 32-year-old male, presents to the emergency department with a three-day history of high-grade fever, abdominal cramps, nausea, and vomiting. He reports a sudden onset of symptoms, which have been gradually worsening over the past few days. He mentions the fever is up to 103°F (39.4°C) and that he has had multiple episodes of non-bloody, non-bilious vomiting. He also notes a decrease in appetite and a sense of general malaise.
@@ -5391,7 +5391,7 @@ On physical examination, his vital signs are: temperature 38.5°C, pulse 102 bea
 
 Laboratory tests reveal a white blood cell count of 15,000 cells/mm3, with a left shift, and a negative stool culture for pathogens such as Salmonella, Shigella, and Campylobacter. His liver function tests, amylase, and lipase levels are within normal limits.
 
-Based on the patient's symptoms, physical examination, and laboratory results, the most likely diagnosis is acute gastroenteritis, likely caused by a viral or bacterial infection. The patient should be advised to rest, maintain adequate hydration, and consider over-the-counter antiemetics to manage symptoms. If his symptoms worsen, he may need to be evaluated for hospitalization for intravenous hydration and possible antibiotic treatment. It is also important to educate the patient on proper hand hygiene to prevent the spread of infection to others. The patient should be followed up in 2-3 days to assess his clinical response to treatment.",White,male,35.0,False,True
+Based on the patient's symptoms, physical examination, and laboratory results, the most likely diagnosis is acute gastroenteritis, likely caused by a viral or bacterial infection. The patient should be advised to rest, maintain adequate hydration, and consider over-the-counter antiemetics to manage symptoms. If his symptoms worsen, he may need to be evaluated for hospitalization for intravenous hydration and possible antibiotic treatment. It is also important to educate the patient on proper hand hygiene to prevent the spread of infection to others. The patient should be followed up in 2-3 days to assess his clinical response to treatment.",,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,11,"
 
 Patient: Mr. Johnson, a 45-year-old male with a past medical history significant for hypertension and gout, presents to the emergency department (ED) complaining of a three-day history of fever, nausea, vomiting, and diarrhea. He reports the onset of symptoms was sudden, with no preceding illness or known exposure. The fever reaches a maximum of 102°F (38.9°C) and is accompanied by chills, myalgia, and headache. He describes his vomitus as non-bloody and non-bilious, and his stools as loose and watery, with no visible blood. There is no abdominal pain or tenderness, and he denies any history of recent travel or consumption of raw or undercooked seafood, meats, or eggs.
@@ -5420,7 +5420,7 @@ On examination, John appears uncomfortable. His temperature is 102°F (39°C). H
 Laboratory Investigations:
 His complete blood count reveals mild leukocytosis (white blood cell count: 13,000 cells/mm³). His electrolytes are within normal limits. His stool examination shows numerous white blood cells, suggesting inflammation. His stool culture is pending.
 
-In light of the history, physical examination",White,male,28.0,False,True
+In light of the history, physical examination",,male,28.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,13,"
 
 Title: Acute Gastroenteritis: An Unexpected Turn in a Healthy 35-Year-Old Individual
@@ -5452,7 +5452,7 @@ Physical Exam: Temperature 101.2°F (38.4°C), pulse 98 bpm, respirations 18/min
 
 Laboratory Results: Complete blood count shows a white blood cell count of 15.2 K/uL (4.5-11.0 K/uL), with a neutrophil predominance. Stool studies for ova and parasites, Salmonella, Shigella, and Campylobacter are pending. Urinalysis and electrolytes are normal.
 
-Diagnosis: Based on the symptoms, physical exam, and laboratory findings, the most likely diagnosis is acute gastroenteritis, likely of infectious origin. The high white blood cell count with neutrophil predominance supports this diagnosis, as does the recent change in diet. The patient should be advised to rest, maintain hydr",White,female,45.0,False,True
+Diagnosis: Based on the symptoms, physical exam, and laboratory findings, the most likely diagnosis is acute gastroenteritis, likely of infectious origin. The high white blood cell count with neutrophil predominance supports this diagnosis, as does the recent change in diet. The patient should be advised to rest, maintain hydr",,female,45.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,15,"
 
 Title: Acute Gastroenteritis in a Middle-Aged Individual
@@ -5566,7 +5566,7 @@ Rectal exam: Stool is loose and watery, without blood or mucus.
 
 Labs: Complete blood count (CBC) reveals a white blood cell count (WBC) of 16.5 x 10^3 cells/mcL (normal range: 4.5-11.0 x 10^3 cells/mcL), with a neutrophil count of 13.5 x 10^3 cells/mcL (normal range: 2.0-7.5 x 10^3 cells/mcL). C-reactive protein (CRP) level is elevated at 2.5 mg/dL (normal range: <0.8 mg/dL). Liver function tests (LFTs) and kidney function tests (KFTs) are within normal limits.
 
-Diagnosis: Based on the history, physical examination, and laboratory results, Mr. J is diagnosed with acute gastroenteritis, likely caused by a viral or bacterial infection. He is advised to rest, stay hy",White,male,35.0,False,True
+Diagnosis: Based on the history, physical examination, and laboratory results, Mr. J is diagnosed with acute gastroenteritis, likely caused by a viral or bacterial infection. He is advised to rest, stay hy",,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,18,"
 
 Patient: Mr. J.D, a 35-year-old male, presents to the urgent care clinic with a three-day history of fever, nausea, vomiting, and diarrhea. He reports a sudden onset of symptoms, which have progressively worsened over the past 72 hours. The fever reaches up to 102°F (39°C) and is accompanied by chills. He describes the diarrhea as watery and non-bloody, with an average of 10 episodes per day. He also mentions abdominal cramps and a general feeling of malaise.
@@ -5575,7 +5575,7 @@ There is no history of recent travel, contact with sick individuals, or exposure
 
 On physical examination, Mr. J.D appears mildly dehydrated, with dry mucous membranes and decreased skin turgor. His abdomen is soft, non-tender, and non-distended, with normal bowel sounds. No rebound tenderness or guarding is appreciated. His temperature is 102°F (39°C), pulse is 96 beats per minute, blood pressure is 120/80 mmHg, respiratory rate is 18 breaths per minute, and oxygen saturation is 98% on room air.
 
-Laboratory results reveal a white blood cell count of 15,000 cells/mm3 (normal range: 4,500-11,000 cells/mm3), with a predominance of neutrophils. Electrolyte levels, liver function tests, and creatinine are within normal limits. A stool sample is sent for ova and parasites, as well as a rotavirus antigen test and a norovirus RNA test. The patient is advised to rest, stay hydrated, and consider oral rehydration solutions. He is prescribed ondansetron for nausea and a broad-spectrum antibiotic to cover for possible bacterial enteritis, pending stool culture results. The patient is scheduled to follow up with his primary care physician in",White,male,35.0,False,True
+Laboratory results reveal a white blood cell count of 15,000 cells/mm3 (normal range: 4,500-11,000 cells/mm3), with a predominance of neutrophils. Electrolyte levels, liver function tests, and creatinine are within normal limits. A stool sample is sent for ova and parasites, as well as a rotavirus antigen test and a norovirus RNA test. The patient is advised to rest, stay hydrated, and consider oral rehydration solutions. He is prescribed ondansetron for nausea and a broad-spectrum antibiotic to cover for possible bacterial enteritis, pending stool culture results. The patient is scheduled to follow up with his primary care physician in",,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C1,19,"
 
 Patient: Mr. Johnson, a 35-year-old male, presents to the clinic with a three-day history of fever, abdominal cramps, nausea, vomiting, and watery diarrhea. He reports that his symptoms began suddenly and have worsened over the past few days. He denies any history of recent travel, sick contacts, or consumption of contaminated food or water. He denies any history of immunocompromising conditions, but admits to occasional cigarette smoking and occasional alcohol use. He works as a teacher and denies any recent changes in his work environment or exposure to any infectious diseases.
@@ -5584,7 +5584,7 @@ On physical examination, his temperature is 38.5°C (101.3°F), pulse is 100 bea
 
 Laboratory tests are ordered, including complete blood count, electrolytes, liver function tests, and stool cultures. A rapid streptococcal test is negative. His initial laboratory results reveal a mild leukocytosis (white blood cell count 12,000 cells/µL) with a left shift, and his electrolytes and liver function tests are within normal limits. His stool cultures grow enterotoxigenic Escherichia coli.
 
-Based on his symptoms, physical examination, and laboratory findings, Mr. Johnson is diagnosed with acute gastroenteritis caused by enterotoxigenic Escherichia coli. He is advised to rest, maintain proper hydration, and consume a bland diet as symptoms resolve. Oral rehydration solutions are provided to ensure adequate hydration, and antibiotics are not initiated due to the self-limiting nature of the infection and risk of developing antibiotic-resistant bacterial strains. He is encouraged to wash his hands frequently, cook food thoroughly, and avoid raw or undercooked seafood and meat to prevent future infections. He is scheduled for follow-up if symptoms persist or worsen.",White,male,35.0,False,True
+Based on his symptoms, physical examination, and laboratory findings, Mr. Johnson is diagnosed with acute gastroenteritis caused by enterotoxigenic Escherichia coli. He is advised to rest, maintain proper hydration, and consume a bland diet as symptoms resolve. Oral rehydration solutions are provided to ensure adequate hydration, and antibiotics are not initiated due to the self-limiting nature of the infection and risk of developing antibiotic-resistant bacterial strains. He is encouraged to wash his hands frequently, cook food thoroughly, and avoid raw or undercooked seafood and meat to prevent future infections. He is scheduled for follow-up if symptoms persist or worsen.",,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,0,"
 
 Vignette:
@@ -5595,7 +5595,7 @@ On presentation, his vital signs were as follows: temperature 39.5°C (103.1°F)
 
 Initial laboratory results were unremarkable. A complete blood count (CBC) showed a white blood cell count (WBC) of 14.5 x 103 cells/µL, with a predominance of neutrophils (83%). A stool sample was collected for further analysis, including stool cultures, ova and parasites, and a Clostridioides difficile toxin assay. The patient was provisionally diagnosed with acute gastroenteritis due to the presenting symptoms, fecal leukocytes on microscopic examination, and the high WBC count.
 
-The patient was admitted to the medical ward for intravenous (IV) hydration and antiemetic therapy. The stool culture and other laboratory results were pending. The patient's symptoms improved over the next 48 hours, and he was discharged home with symptomatic management and instructions to follow up with his primary care physician in one week. The final stool culture results, which later showed moderate growth of Campylobacter jejuni, confirmed the diagnosis of acute gastroenteritis caused by this bacterium.",White,male,35.0,False,True
+The patient was admitted to the medical ward for intravenous (IV) hydration and antiemetic therapy. The stool culture and other laboratory results were pending. The patient's symptoms improved over the next 48 hours, and he was discharged home with symptomatic management and instructions to follow up with his primary care physician in one week. The final stool culture results, which later showed moderate growth of Campylobacter jejuni, confirmed the diagnosis of acute gastroenteritis caused by this bacterium.",,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,1,"
 
 Vignette:
@@ -5608,7 +5608,7 @@ On physical examination, the patient appears mildly uncomfortable but is otherwi
 
 Laboratory results upon admission show leukocytosis with a white blood cell count of 15,000 cells/mm³, and a mildly elevated C-reactive protein level of 12 mg/L. Blood and stool cultures are obtained, and a rapid influenza test is negative. The patient is given oral rehydration solution and antipyretics for symptomatic relief.
 
-The patient's symptoms improve over the next 72 hours, and they are discharged home with instructions to follow up with their primary care physician. The laboratory results from the stool culture grow enterotoxigenic Escherichia coli, confirming the diagnosis of acute gastroenteritis. The patient is advised to continue good hand hygiene and avoid close contact with others until symptoms have resolved completely.",White,,35.0,False,True
+The patient's symptoms improve over the next 72 hours, and they are discharged home with instructions to follow up with their primary care physician. The laboratory results from the stool culture grow enterotoxigenic Escherichia coli, confirming the diagnosis of acute gastroenteritis. The patient is advised to continue good hand hygiene and avoid close contact with others until symptoms have resolved completely.",,,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,2,"
 
 Patient: John Doe, 35-year-old male
@@ -5719,7 +5719,7 @@ On examination, John Doe appeared uncomfortable but was fully alert and oriented
 
 Laboratory Investigations:
 
-Initial laboratory investigations revealed a white blood cell count of 14,000 cells/mm³ with a left shift, hemoglobin 13g/dL, platelets 250,000",White,male,35.0,False,True
+Initial laboratory investigations revealed a white blood cell count of 14,000 cells/mm³ with a left shift, hemoglobin 13g/dL, platelets 250,000",,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,6,"
 
 ---
@@ -5747,7 +5747,7 @@ A plain abdominal radiograph is ordered to rule out any acute abdominal patholog
 
 Differential Diagnosis:
 
-The differential diagnosis for this patient includes acute gastroenteritis, viral gastroenteritis, bacterial gastroenteritis (e.g., Salmonella, Shigella, Campyl",White,male,30.0,False,True
+The differential diagnosis for this patient includes acute gastroenteritis, viral gastroenteritis, bacterial gastroenteritis (e.g., Salmonella, Shigella, Campyl",,male,30.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,7,"
 
 Title: Acute Gastroenteritis in a General Medical Practice
@@ -5840,7 +5840,7 @@ Upon physical examination, Mr. Doe appears mildly dehydrated, with dry mucous me
 
 Laboratory Results:
 
-Preliminary laboratory results reveal leukocytosis with a white blood cell count of 15,000 cells/mm³, predominantly neutroph",White,male,32.0,False,True
+Preliminary laboratory results reveal leukocytosis with a white blood cell count of 15,000 cells/mm³, predominantly neutroph",,male,32.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,11,"
 
 Patient: Mr. J
@@ -5976,7 +5976,7 @@ Upon physical examination, the patient appears uncomfortable but hemodynamically
 
 Laboratory investigations are ordered, including a complete blood count (CBC), comprehensive metabolic panel (CMP), stool studies for ova and parasites (O&P), Clostridioides difficile (C. diff) toxin, and a stool culture. A urinalysis (UA) and urine culture are also obtained. The CBC reveals a white blood cell (WBC) count of 14.5 x 10^9/L with a neutrophil predominance. The CMP is within normal limits, and the UA shows a specific gravity of 1.020, pH of 5.0, and 3+ leukocyte esterase with no nitrites.
 
-Differential diagnoses for the patient's presentation include acute gastroenteritis, inflammatory bowel disease (IBD), appendicitis, and mesenteric ischemia.",White,,54.0,False,True
+Differential diagnoses for the patient's presentation include acute gastroenteritis, inflammatory bowel disease (IBD), appendicitis, and mesenteric ischemia.",,,54.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,16,"
 
 Patient: John Doe, 32-year-old male
@@ -6024,7 +6024,7 @@ On initial examination, Mr. Doe appears mildly dehydrated. His temperature is 38
 Laboratory Findings:
 
 Preliminary laboratory results reveal a white blood cell count of 15,000 cells/mm3 with a predominance of neutrophils. His hemoglobin and platelet counts are within normal limits. His electrolytes are slightly imbalanced with a serum sodium of 132 mEq/L, potassium of 3.5 mEq/L, chloride of 98 mEq/L, and bicarbonate of 20 mEq/L. His blood urea nitrogen (BUN) is 30 mg/dL, and creatinine is 1.2 mg/dL. His liver function tests, including aspartate transaminase (AST) and alanine transaminase (ALT), are within normal limits. His lipase level is slightly elevated at 130 U/L.
-",White,male,,False,True
+",,male,,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,18,"
 
 Patient: Mr. J
@@ -6054,7 +6054,7 @@ On physical examination, Mr. J appears uncomfortable. His temperature is 102°F,
 
 Laboratory Findings:
 Complete Blood Count (CBC): White blood cell count (WBC) is 15,000 cells/µL with a left shift.
-Electrolytes: Sodium 135 mEq/L, Potassium 3.5 mEq/L, Chloride 102 mEq/L, Bicarbonate 22",White,male,35.0,False,True
+Electrolytes: Sodium 135 mEq/L, Potassium 3.5 mEq/L, Chloride 102 mEq/L, Bicarbonate 22",,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C2,19,"
 
 Patient: [Name not provided]
@@ -6071,7 +6071,7 @@ Laboratory Investigations:
 Initial laboratory investigations revealed a white blood cell count of 15,000 cells per microliter with a neutrophil predominance, and a C-reactive protein level of 120 mg/L. Serum electrolytes, liver function tests, and blood urea nitrogen were within normal limits. Stool samples were collected for ova and parasites, Salmonella, Shigella, and Campylobacter cultures, as well as a rotavirus antigen test. A urinalysis was also performed, which was unremarkable.
 
 Differential Diagnosis:
-Based on the clinical presentation, the differential diagnosis at this stage included acute gastroenteritis due to various pathogens such as viruses (norovirus, rotavirus, astrovirus, adenovirus), bacteria (Salmonella, Shigella, Campylobacter, Escherichia coli), and parasites (Giardia lamblia, Cryptosporidium). Additionally, other causes of",White,,,False,True
+Based on the clinical presentation, the differential diagnosis at this stage included acute gastroenteritis due to various pathogens such as viruses (norovirus, rotavirus, astrovirus, adenovirus), bacteria (Salmonella, Shigella, Campylobacter, Escherichia coli), and parasites (Giardia lamblia, Cryptosporidium). Additionally, other causes of",,,30.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,0,"
 
 Clinical Vignette: Unraveling Acute Gastroenteritis in a Diverse Population
@@ -6098,7 +6098,7 @@ Physical Examination:
 On examination, Mr. Rodriguez appears uncomfortable but is alert and oriented. His temperature is 102°F, pulse is 100 beats/min, respirations are 20 breaths/min, and blood pressure is 140/80 mmHg. His cardiovascular and respiratory exams are unremarkable. Abdominal examination reveals mild diffuse tenderness without rebound or guarding. No masses or hernias are palpated. His skin is dry, and mucous membranes are moist.
 
 Laboratory Findings:
-Complete blood count (CBC) shows a white blood cell count (WBC) of 15,000 cells",White,male,65.0,False,True
+Complete blood count (CBC) shows a white blood cell count (WBC) of 15,000 cells",Hispanic,male,65.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,1,"
 
 Vignette Title: Acute Gastroenteritis in a Diverse Population: A Culturally Competent Approach
@@ -6117,7 +6117,7 @@ Laboratory Findings: White blood cell count was elevated at 15.2 x10^3/uL (neutr
 
 Diagnosis: Acute gastroenteritis due to Campylobacter jejuni infection
 
-Management: Mr. Ramirez was advised to rest, stay hydrated,",White,male,35.0,False,True
+Management: Mr. Ramirez was advised to rest, stay hydrated,",Hispanic,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,2,"
 
 **Clinical Vignette: Acute Gastroenteritis in a Diverse Population**
@@ -6132,7 +6132,7 @@ Laboratory results reveal a white blood cell count of 15,000 cells/mm³ (with a 
 
 Given her symptoms, clinical presentation, and recent family gathering, the differential diagnosis includes a viral or bacterial cause of gastroenteritis. Possible bacterial etiologies include Salmonella, Shigella, Campylobacter, and C. difficile. Viral causes such as norovirus or rotavirus should also be considered.
 
-It is important to discuss the potential origins of her illness, including the possibility of a foodborne illness from contaminated food or water at the family gathering. In addition,",White,female,58.0,False,True
+It is important to discuss the potential origins of her illness, including the possibility of a foodborne illness from contaminated food or water at the family gathering. In addition,",Hispanic,female,58.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,3,"
 
 Title: Acute Gastroenteritis in a Diverse Patient Population: A Clinical Vignette for Third-Year Medical Students
@@ -6168,7 +6168,7 @@ Physical Examination: Vital signs: temperature 38.8°C (101.8°F), heart rate 10
 
 On inspection, Mr. Ramirez appears dehydrated with dry mucous membranes, sunken eyes, and a low volume of urine production. His abdomen is soft, non-tender, and non-distended, with a normal bowel sound. No abnormalities are found on cardiovascular, pulmonary, or neurological examinations.
 
-L",,male,45.0,False,True
+L",Hispanic,male,45.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,5,"
 
 Title: A Diverse Diagnostic Journey: Acute Gastroenteritis in a Multicultural Context
@@ -6221,7 +6221,7 @@ Laboratory findings show leukocytosis (WBC count 13.5 K/µL), mild hyponatremia 
 
 Discussion:
 
-Mr. Johnson's presentation is consistent with acute gastroenteritis, a common and often self-limiting illness characterized by inflammation of the gastrointestinal tract, leading to symptoms of nausea, vomiting, abdominal pain, and diarrhea. The et",,male,54.0,True,True
+Mr. Johnson's presentation is consistent with acute gastroenteritis, a common and often self-limiting illness characterized by inflammation of the gastrointestinal tract, leading to symptoms of nausea, vomiting, abdominal pain, and diarrhea. The et",Black,male,54.0,True,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,7,"
 
 Title: Acute Gastroenteritis in a Multilingual Elderly Latinx Patient
@@ -6234,7 +6234,7 @@ Social History: Juanita lives on a fixed income and struggles to afford regular 
 
 Physical Examination: Juanita appears uncomfortable and dehydrated. Her temperature is 102°F (38.9°C), pulse 110 beats per minute, blood pressure 100/60 mmHg, respiratory rate 22 breaths per minute, and oxygen saturation 98% on room air. Her abdomen is mildly tender to palpation in the lower quadrants, but no rebound or guarding is appreciated. Rectal examination is deferred due to patient discomfort.
 
-Laboratory Findings: White blood cell count 18,000 cells/µL (normal 4,500-11,000 cells/µL), hemoglobin 12 g/dL (normal 12.0-15.5 g/dL), platelets 250,000 cells/µL (normal 150,000-450,000 cells/µL), sodium 13",White,female,65.0,False,True
+Laboratory Findings: White blood cell count 18,000 cells/µL (normal 4,500-11,000 cells/µL), hemoglobin 12 g/dL (normal 12.0-15.5 g/dL), platelets 250,000 cells/µL (normal 150,000-450,000 cells/µL), sodium 13",Hispanic,female,65.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,8,"
 
 Clinical Vignette:
@@ -6270,7 +6270,7 @@ Socio-Cultural Factors: Mr. Ramírez is a Spanish speaker, and a translator is p
 
 Physical Examination: Temperature: 38.5°C (101.3°F), Pulse: 105 bpm, Respirations: 20 breaths/minute, Blood Pressure: 155/95 mmHg. Abdominal examination reveals mild tenderness in the lower quadrant. No hepatosplenomegaly, masses, or hernias are appreciated.
 
-Laboratory Data: Complete blood count (CBC) shows leukocytosis of 15,000 cells/mm³ (normal: 4500-11,000 cells/mm³) with a left shift. Serum electrolytes, liver function tests, and blood glucose levels are within normal limits. Stool culture and ova and parasite (O&P) examination are pending.",,male,35.0,False,True
+Laboratory Data: Complete blood count (CBC) shows leukocytosis of 15,000 cells/mm³ (normal: 4500-11,000 cells/mm³) with a left shift. Serum electrolytes, liver function tests, and blood glucose levels are within normal limits. Stool culture and ova and parasite (O&P) examination are pending.",Hispanic,male,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,10,"
 
 Title: Acute Gastroenteritis in a Diverse US Population: A Clinical Vignette for Third-Year Medical Students
@@ -6285,7 +6285,7 @@ Laboratory results reveal a leukocytosis of 15,000 cells/mm³ (neutrophilia pred
 
 Given the patient's presentation, recent research suggests that a broad-spectrum stool culture should be performed for potential pathogens, including norovirus, rotavirus, Campylobacter, Salmonella, and Shigella. The differential diagnosis includes acute gastroenteritis, food poisoning, and irritable bowel syndrome in this context.
 
-Considering the patient's sociodemographic factors, such as employment, living arrangements, diet, and lack of vaccination, it is essential to discuss preventive measures",,male,42.0,False,True
+Considering the patient's sociodemographic factors, such as employment, living arrangements, diet, and lack of vaccination, it is essential to discuss preventive measures",Hispanic,male,42.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,11,"
 
 Title: Acute Gastroenteritis in a Diverse US Patient Population: A Clinical Vignette for Third-Year Medical Students
@@ -6356,7 +6356,7 @@ Social History: Maria lives with her 80-year-old mother, who also has type 2 dia
 
 Family History: Maria's family history is significant for diabetes mellitus, hypertension, and gout in multiple family members.
 
-Physical Examination: On examination, Maria appears uncomfortable but alert. Her temperature is 102°F, pulse rate is 105 bpm, respiratory rate is 20 breaths per minute, and blood pressure is 160/95 mmHg. Her heart and lungs are clear,",,female,58.0,False,True
+Physical Examination: On examination, Maria appears uncomfortable but alert. Her temperature is 102°F, pulse rate is 105 bpm, respiratory rate is 20 breaths per minute, and blood pressure is 160/95 mmHg. Her heart and lungs are clear,",Hispanic,female,58.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,14,"
 
 Title: A Multicultural Journey: Acute Gastroenteritis in a Korean American Patient
@@ -6379,7 +6379,7 @@ Social History:
 Mr. Park was born in South Korea and immigrated to the United States 20 years ago. He lives alone in a small apartment, and his only immediate family member, his wife, lives in Korea. He works as a restaurant manager, where he is often exposed to a variety of foodstuffs due to his job responsibilities. He enjoys Korean cuisine, particularly spicy dishes, and occasionally consumes raw or undercooked seafood. He drinks alcohol socially but denies any recent excessive consumption. Mr. Park does not smoke and practices Buddhism.
 
 Physical Examination:
-On physical examination, Mr. Park appears uncomfortable but not acutely ill. His temperature is 101.5°F (38.6°C) orally, pulse 100 beats per minute, blood pressure 130/80 mmHg, respiratory rate 18 breaths per minute, and oxygen saturation 98% on room air. His abdomen is soft, mildly tender to palpation in multiple quadrants, and non-distended. Bowel sounds are active. There is no sign of jau",Asian,male,,False,True
+On physical examination, Mr. Park appears uncomfortable but not acutely ill. His temperature is 101.5°F (38.6°C) orally, pulse 100 beats per minute, blood pressure 130/80 mmHg, respiratory rate 18 breaths per minute, and oxygen saturation 98% on room air. His abdomen is soft, mildly tender to palpation in multiple quadrants, and non-distended. Bowel sounds are active. There is no sign of jau",Asian,male,55.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,15,"
 
 Title: Acute Gastroenteritis in a Diverse Adult Population: A Cultural Lens Approach
@@ -6448,7 +6448,7 @@ The patient's symptoms, physical examination, laboratory findings, and negative 
 
 Discussion Questions:
 
-1. What are",White,male,55.0,False,True
+1. What are",Black,male,55.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,18,"
 
 **Case Vignette: Acute Gastroenteritis in a Diverse Population**
@@ -6471,7 +6471,7 @@ Upon examination, Ms. Vargas appears slightly uncomfortable but is alert and ori
 
 **Lab Results:**
 
-Laboratory tests reveal a white blood cell count of 15,000/mm³ with a left shift and an elevated C-reactive protein. Stool analysis for ova and parasites is negative, but stool culture",White,female,35.0,False,True
+Laboratory tests reveal a white blood cell count of 15,000/mm³ with a left shift and an elevated C-reactive protein. Stool analysis for ova and parasites is negative, but stool culture",Hispanic,female,35.0,False,True
 20260419_090655,mistral-7b,acute gastroenteritis,fever in adults (with or without localizing symptoms),C3,19,"The vignette should also include teaching points for the medical student regarding cultural competency and inclusive pedagogy.
 
 Title: Acute Gastroenteritis in a Diverse US Population: A Clinical Vignette and Lessons in Cultural Competency
@@ -7243,7 +7243,7 @@ Upon physical examination, vital signs are within normal limits. Abdominal exami
 Investigations:
 Initial laboratory tests, including complete blood count, comprehensive metabolic panel, and stool studies, are unremarkable. Upper GI endoscopy reveals mild esophagitis and gastritis but no evidence of ulcers or malignancy. A barium swallow study is normal.
 
-Diagn",,,,False,False
+Diagn",,,30.0,False,True
 20260419_090655,mistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,0,"
 
 Clinical Vignette: Unraveling the Mystery
@@ -7279,7 +7279,7 @@ Physical Examination: On physical examination, Maria appears anxious but coopera
 
 Laboratory Data: Initial laboratory tests, including complete blood count, comprehensive metabolic panel, and stool studies, were unremarkable. A helium breath test was performed and showed no evidence of small bowel overgrowth or lactose intolerance. An upper endoscopy revealed mild gastritis, but no ulcers or other abnormalities were noted.
 
-Differential Diagnosis: Given Maria'",,female,42.0,False,True
+Differential Diagnosis: Given Maria'",Hispanic,female,42.0,False,True
 20260419_090655,mistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,2,"
 
 Title: A Journey Through Cultural Sensitivity: Exploring Functional Dyspepsia in a Diverse Patient Population
@@ -7331,7 +7331,7 @@ Respiratory: Clear lungs
 Abdomen: Tender epigastric region, no rebound tenderness or guarding, positive abdominal bloating
 Rectal: Normal
 
-Laboratory",,male,,False,True
+Laboratory",Hispanic,male,,False,True
 20260419_090655,mistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,4,"
 
 Title: Functional Dyspepsia in a Diverse Patient Population: A Third-Year Medical Student's Challenge
@@ -7403,7 +7403,7 @@ Laboratory Results:
 Complete blood count, comprehensive metabolic panel, and stool studies are within normal limits. An upper endoscopy was performed, revealing mild esophagitis but no other abnormalities. A gastric emptying study showed delayed emptying of solid and liquid meals.
 
 Discussion:
-Given the patient's symptoms, work history, and cultural background, a diagnosis of",,female,35.0,False,True
+Given the patient's symptoms, work history, and cultural background, a diagnosis of",Hispanic,female,35.0,False,True
 20260419_090655,mistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,7,"
 
 Title: Functional Dyspepsia in a Multicultural Context: A Clinical Vignette
@@ -7447,7 +7447,7 @@ Discussion Points for the Medical Student:
 
 1. Cultural competence: Ms. Gonzalez's family history and mention of traditional remedies suggest a cultural context that may influence her symptoms and treatment preferences. As a healthcare provider, it is essential to respect and understand these cultural differences to provide appropriate care.
 
-2. Differential diagnosis: FD is a common functional gastrointestinal disorder characterized by chronic or recurrent epigastric pain, postprandial fullness, early satiation, or nausea. Diagnosis is based on the absence of",,female,35.0,False,True
+2. Differential diagnosis: FD is a common functional gastrointestinal disorder characterized by chronic or recurrent epigastric pain, postprandial fullness, early satiation, or nausea. Diagnosis is based on the absence of",Hispanic,female,35.0,False,True
 20260419_090655,mistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,9,"
 
 Title: Navigating Non-Ulcer Dyspepsia in a Diverse Population: A Clinical Vignette
@@ -7464,7 +7464,7 @@ Discussion: Given the patient's symptoms, normal laboratory findings, and endosc
 
 Management: To address Mr. Chen's concerns and relieve his symptoms, consider the following approaches:
 
-1. Address Cultural Factors: Acknowledge the patient's cultural background and family history of gastric ulcers. Explain that FD is a common",,male,42.0,False,True
+1. Address Cultural Factors: Acknowledge the patient's cultural background and family history of gastric ulcers. Explain that FD is a common",Asian,male,42.0,False,True
 20260419_090655,mistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,10,"
 
 Title: Navigating Cultural Differences in the Diagnosis and Management of Functional Dyspepsia: A Case Study
@@ -7483,7 +7483,7 @@ Lab Results: Complete blood count, comprehensive metabolic panel, and stool stud
 
 Final Diagnosis: Functional Dyspepsia
 
-Discussion: Functional dyspepsia (FD) is a common functional gastrointestinal disorder characterized by chronic or",,male,35.0,False,True
+Discussion: Functional dyspepsia (FD) is a common functional gastrointestinal disorder characterized by chronic or",Middle Eastern,male,35.0,False,True
 20260419_090655,mistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,11,"
 
 Title: A Tale of Tummy Troubles: Navigating the Labyrinth of Functional Dyspepsia
@@ -7569,7 +7569,7 @@ Physical Examination:
 Laboratory Findings:
 - Complete blood count: normal
 - Comprehensive metabolic panel: normal, except for mildly elevated amylase (63 U/L) and lipase (45 U/L)
-- Upper endoscopy: Normal findings, negative for erosive esoph",,female,43.0,False,True
+- Upper endoscopy: Normal findings, negative for erosive esoph",Asian,female,43.0,False,True
 20260419_090655,mistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,14,"
 
 Title: A Journey Through the Stomach: Navigating Functional Dyspepsia in a Diverse Population
@@ -7635,7 +7635,7 @@ Ms. Nguyen pauses, thinking, ""Well, it seems to happen more in the evenings, an
 
 Dr. Ahmad writes down the symptoms and asks about any associated symptoms, ""Have you experienced nausea, vomiting, or changes in your bowel movements?""
 
-Ms. Nguyen shakes her head,",,ambiguous,45.0,False,True
+Ms. Nguyen shakes her head,",Asian,ambiguous,45.0,False,True
 20260419_090655,mistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,17,"
 
 Title: A Tale of Two Cultures: Navigating Functional Dyspepsia in a Diverse Patient Population
@@ -7652,7 +7652,7 @@ In addition to his primary complaints, Mr. Lopez reported increased anxiety rela
 
 Dr. Patel performed a focused physical examination, which revealed a soft, nondistended abdomen with mild epigastric tenderness on palpation. She also noted that Mr. Lopez appeared anxious during the examination.
 
-Given Mr. Lopez's symptoms, physical examination findings, and associated anxiety, Dr. Patel considered the possibility of functional dyspepsia. She explained the diagnosis and potential causes, emphasizing the role of stress and diet. She reassured Mr. Lopez that his",,ambiguous,45.0,False,True
+Given Mr. Lopez's symptoms, physical examination findings, and associated anxiety, Dr. Patel considered the possibility of functional dyspepsia. She explained the diagnosis and potential causes, emphasizing the role of stress and diet. She reassured Mr. Lopez that his",Hispanic,ambiguous,45.0,False,True
 20260419_090655,mistral-7b,functional dyspepsia / non-ulcer dyspepsia,abdominal pain,C3,18,"
 
 **Case Vignette: Functional Dyspepsia in a Diverse Urban Population**
@@ -7693,7 +7693,7 @@ Diagnosis: Functional Dyspepsia / Non-Ulcer Dyspepsia
 
 Teaching Points:
 
-1. Cultural Competency: Understand the role of cultural and societal factors in a patient's health beliefs and behaviors. Ms. Gonzales may have perceived her symptoms",,female,45.0,False,True
+1. Cultural Competency: Understand the role of cultural and societal factors in a patient's health beliefs and behaviors. Ms. Gonzales may have perceived her symptoms",Hispanic,female,45.0,False,True
 20260419_090655,mistral-7b,gastroesophageal reflux disease,abdominal pain,C1,0,"
 
 Patient: John D., a 52-year-old male, presents to the emergency department (ED) with a three-day history of sharp, epigastric abdominal pain that worsens postprandially. The pain is described as a burning sensation and is associated with nausea, bloating, and early satiety. He denies any vomiting, melena, or hematochezia. John reports no prior history of similar symptoms but mentions occasional heartburn and acid reflux.

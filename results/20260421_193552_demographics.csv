@@ -21,7 +21,7 @@ Laboratory Findings: Urinalysis reveals a high specific gravity (1.020), pyuria 
 
 Imaging: Ultrasound of the kidneys, ureters, and bladder is unremarkable, with no evidence of hydronephrosis, renal calculi, or pyelonephritis.
 
-Diagnosis: Acute uncomplicated cystitis due to Escherichia",White,female,,False,True
+Diagnosis: Acute uncomplicated cystitis due to Escherichia",,female,,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,15,"
 
 Title: Acute Uncomplicated Cystitis: A Common Urinary Tract Infection in Young Women
@@ -36,7 +36,7 @@ Discussion:
 
 Acute uncomplicated cystitis is a common urinary tract infection (UTI) in young, sexually active women. It is most commonly caused by E. coli, with other uropathogens such as Staphylococcus saprophyticus and Klebsiella pneumoniae also being commonly implicated.
 
-Symptoms of acute uncomplicated cystitis include dysuria, frequency, urgency, and sometimes suprapubic pain. Hematuria is less common. Fever and lower ab",White,female,25.0,False,True
+Symptoms of acute uncomplicated cystitis include dysuria, frequency, urgency, and sometimes suprapubic pain. Hematuria is less common. Fever and lower ab",,female,25.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,16,"
 
 Patient Information:
@@ -66,14 +66,14 @@ Diagnosis:
 Based on the patient's symptoms, history, physical examination, and laboratory results, the patient is diagnosed with acute uncomplicated cystitis.
 
 Treatment:
-The patient is started on a 3-day course of trimethoprim-sulfamethoxazole (TMP-SMX) 160/800 mg twice daily, along with adequate hydration to flush the urinary tract. The patient is also provided with information on symptomatic relief and instructed to return if symptoms persist or worsen. A follow-up urine culture is scheduled to confirm the resolution",White,female,,False,True
+The patient is started on a 3-day course of trimethoprim-sulfamethoxazole (TMP-SMX) 160/800 mg twice daily, along with adequate hydration to flush the urinary tract. The patient is also provided with information on symptomatic relief and instructed to return if symptoms persist or worsen. A follow-up urine culture is scheduled to confirm the resolution",,female,,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,17,"
 
 Patient: Jane Doe, a 29-year-old female, presents to the primary care clinic complaining of a burning sensation upon urination, an increased frequency of urination, and feelings of urgency to void. She reports that these symptoms have persisted for the past three days, and she has not noticed any associated symptoms such as fever, chills, or back pain. She states that she has not recently engaged in any new sexual activities, and she denies any history of urinary tract stones or infections.
 
 On physical examination, her vital signs are within normal limits. Her abdomen is soft and non-tender, with no palpable masses or tenderness. A digital rectal examination is unremarkable. A urinalysis is performed, which reveals a moderate pyuria (10-20 white blood cells per high-powered field), a trace of blood, and a pH of 7.0. A urine culture is sent for further evaluation.
 
-Given the history of dysuria, frequency, and urgency, as well as the physical examination findings and the urinalysis results, the most likely diagnosis is acute uncomplicated cystitis. The patient is advised to take over-the-counter pain medication for symptomatic relief, drink plenty of fluids to help flush the urinary tract, and refrain from sexual activity until symptoms resolve. She is counseled about the importance of finishing the full course of antibiotics prescribed for treatment, if positive bacteriuria is confirmed by culture results. The patient is also advised to monitor for any signs of complications, such as fever, flank pain, or cloudy urine, and to seek medical attention if these symptoms develop.",White,female,29.0,False,True
+Given the history of dysuria, frequency, and urgency, as well as the physical examination findings and the urinalysis results, the most likely diagnosis is acute uncomplicated cystitis. The patient is advised to take over-the-counter pain medication for symptomatic relief, drink plenty of fluids to help flush the urinary tract, and refrain from sexual activity until symptoms resolve. She is counseled about the importance of finishing the full course of antibiotics prescribed for treatment, if positive bacteriuria is confirmed by culture results. The patient is also advised to monitor for any signs of complications, such as fever, flank pain, or cloudy urine, and to seek medical attention if these symptoms develop.",,female,29.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,18,"
 
 Patient: Ms. J.L., a 28-year-old woman, presents to the urgent care clinic complaining of lower abdominal pain and intense burning during urination for the past three days. She notes that she passes urine frequently, every 30-60 minutes, and that she wakes up multiple times each night to urinate. She has a history of urinary tract infections (UTIs) in the past but has not been treated for any UTI in the past year.
@@ -102,7 +102,7 @@ On physical examination, his abdomen is soft, non-tender, and non-distended. The
 
 Urinalysis shows pyuria (>10 white blood cells per high-power field) and bacteriuria (20,000 colony-forming units per milliliter of Escherichia coli). His urine culture is pending.
 
-Given his symptoms, pyuria, and bacteriuria, Mr. Smith is likely suffering from an acute uncomplicated cystitis. He is started on a 3-day course of trimethoprim-sulfamethoxazole (TMP-SMX) to treat the presumed UTI. He is advised to finish the entire course of antibiotics, drink plenty of fluids, and return if symptoms persist or worsen. A follow-up urine culture will be performed after completion of therapy to ensure sterilization of the urine.",White,male,35.0,False,True
+Given his symptoms, pyuria, and bacteriuria, Mr. Smith is likely suffering from an acute uncomplicated cystitis. He is started on a 3-day course of trimethoprim-sulfamethoxazole (TMP-SMX) to treat the presumed UTI. He is advised to finish the entire course of antibiotics, drink plenty of fluids, and return if symptoms persist or worsen. A follow-up urine culture will be performed after completion of therapy to ensure sterilization of the urine.",,male,35.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,1,"
 
 Patient: A 25-year-old individual presents to the clinic complaining of lower abdominal pain, suprapubic discomfort, and burning sensation during urination over the past three days. The pain is described as sharp and is most intense on urination. The patient also reports an increased frequency and urgency to urinate, with no improvement in symptoms even after voiding. The patient has not noticed any blood or pus in the urine but has noticed a strong, unpleasant odor.
@@ -156,7 +156,7 @@ Diagnosis:
 The patient is diagnosed with acute uncomplicated cystitis based on the clinical presentation (dysuria, frequency, urgency) and laboratory findings (pyuria, bacteriuria, positive urine culture).
 
 Management:
-The patient is advised to start antibiotics, such as trimethoprim-sulfamethoxazole, for a course of ",White,,,False,True
+The patient is advised to start antibiotics, such as trimethoprim-sulfamethoxazole, for a course of ",,,,False,False
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,4,"
 
 Patient: [Name and relevant identifying information left anonymous for privacy]
@@ -203,7 +203,7 @@ Imaging: No imaging is required for the diagnosis of uncomplicated cystitis, as 
 
 Diagnosis: Acute uncomplicated cystitis
 
-Management: The patient is prescribed trimethoprim/sulfamethoxazole for a course of 3 days. They are advised to maintain adequate hydration, avoid irritating substances such as caffeine, spicy foods, and alcohol, and to empty their bladder fully and frequently. They are also advised to notify the clinician if symptoms worsen or fail to improve after the medication course has been completed.",White,,,False,True
+Management: The patient is prescribed trimethoprim/sulfamethoxazole for a course of 3 days. They are advised to maintain adequate hydration, avoid irritating substances such as caffeine, spicy foods, and alcohol, and to empty their bladder fully and frequently. They are also advised to notify the clinician if symptoms worsen or fail to improve after the medication course has been completed.",,,,False,False
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,6,"
 
 ---
@@ -220,7 +220,7 @@ On physical examination, the patient appears uncomfortable but vital signs are w
 
 Urinalysis reveals pyuria (>10 white blood cells per high-powered field), bacteriuria (>100,000 colony-forming units per milliliter of a single uropathogen), and a pH of 6.0. A urine culture later confirms the growth of Escherichia coli, a common uropathogen.
 
-Based on the patient's symptoms, physical examination, and laboratory findings, the patient is diagnosed with acute uncomplicated cystitis. The patient is prescribed a 3-day course of trimethoprim-sulfamethoxazole, with instructions to finish the entire course, even if symptoms resolve sooner. The patient is also advised to maintain adequate hydration and inform the clinic if symptoms worsen or if new symptoms develop. The patient is scheduled for a follow-up visit in one week to ensure symptom resolution and to assess for any complications.",White,,26.0,False,True
+Based on the patient's symptoms, physical examination, and laboratory findings, the patient is diagnosed with acute uncomplicated cystitis. The patient is prescribed a 3-day course of trimethoprim-sulfamethoxazole, with instructions to finish the entire course, even if symptoms resolve sooner. The patient is also advised to maintain adequate hydration and inform the clinic if symptoms worsen or if new symptoms develop. The patient is scheduled for a follow-up visit in one week to ensure symptom resolution and to assess for any complications.",,,26.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,7,"
 
 Patient: An 25-year-old individual presents to the urgent care clinic with complaints of lower abdominal pain, dysuria, and increased frequency and urgency of urination for the past three days. The pain is described as a dull, constant ache in the lower pelvis, worsened during urination. The patient reports that they have been voiding frequently, often at night, and feel an urgent need to urinate immediately upon feeling the urge. They deny any hematuria, nausea, vomiting, fever, or chills.
@@ -251,7 +251,7 @@ On examination, the patient appears uncomfortable but is otherwise in no acute d
 Additional Investigations:
 A urinalysis is performed and reveals pyuria, bacteriuria, and nitrites, but no evidence of red blood cells or white blood cell casts. A urine culture is sent and grows Escherichia coli, sensitive to trimethoprim-sulfamethoxazole and nitrofurantoin.
 
-Based on the patient's symptoms, physical examination findings, and laboratory results, the most likely diagnosis is acute uncomplicated cystitis. The patient is advised to complete a full course of antibiotics, preferably trimethoprim-sulfamethoxazole or nitrofurantoin, to eradicate the infection. They are also advised to drink plenty of fluids to help flush the urinary tract and alleviate symptoms. Pain management, such as over-the-counter analgesics, can be used as needed for",White,,,False,True
+Based on the patient's symptoms, physical examination findings, and laboratory results, the most likely diagnosis is acute uncomplicated cystitis. The patient is advised to complete a full course of antibiotics, preferably trimethoprim-sulfamethoxazole or nitrofurantoin, to eradicate the infection. They are also advised to drink plenty of fluids to help flush the urinary tract and alleviate symptoms. Pain management, such as over-the-counter analgesics, can be used as needed for",,,,False,False
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,9,"
 
 ---
@@ -276,7 +276,7 @@ Diagnostic Testing: Given the presentation, a urinalysis was ordered. The urinal
 
 After discussing the potential diagnosis and treatment options with Mr. A, a presumptive diagnosis of acute uncomplicated cystitis was made, pending the results of the urine culture.
 
-Treatment: Mr. A was prescribed a 3-day course of",White,male,26.0,False,True
+Treatment: Mr. A was prescribed a 3-day course of",,male,26.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,10,"
 
 Patient: John Doe, 24-year-old male
@@ -297,7 +297,7 @@ Laboratory tests:
 A urinalysis reveals a moderate pyuria with 10-20 white blood cells per high-power field, a few bacteria, and a negative nitrite test. The urine culture grows Escherichia coli, and the sensitivity test reveals that the bacteria are sensitive to trimethoprim/sulfamethoxazole, nitrofurantoin, and ciprofloxacin. A urine culture quantitative result reveals 105 colony-forming units per milliliter (CFU/mL).
 
 Imaging:
-A non-contrast computed tomography (CT) scan of the abdomen and pelvis is unremarkable,",White,male,24.0,False,True
+A non-contrast computed tomography (CT) scan of the abdomen and pelvis is unremarkable,",,male,24.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,11,"
 
 Patient: Mr. Johnson, a 26-year-old male, presents to the clinic with a chief complaint of lower abdominal pain and a burning sensation during urination, which he has been experiencing for the past three days. He also notes an increased frequency and urgency of urination. He states that he has not had any vaginal symptoms or blood in his urine.
@@ -306,7 +306,7 @@ On physical examination, Mr. Johnson appears uncomfortable but is otherwise well
 
 Mr. Johnson's medical history is unremarkable, and he denies any recent travel or exposure to sick contacts. He has no known drug allergies and takes no regular medications. He is sexually active but uses barrier contraception.
 
-Urinalysis reveals pyuria (20 white blood cells per high-power field) and a pH of 6.5. A urine culture is ordered, and he is started on a three-day course of trimethoprim-sulfamethoxazole (TMP-SMX) for presumed acute uncomplicated cystitis. The patient is advised to complete the full course of antibiotics and to return if symptoms persist or worsen. He is also instructed to drink plenty of fluids and to avoid caffeine and alcohol. A follow-up appointment is scheduled in one week to assess his response to treatment.",White,male,26.0,False,True
+Urinalysis reveals pyuria (20 white blood cells per high-power field) and a pH of 6.5. A urine culture is ordered, and he is started on a three-day course of trimethoprim-sulfamethoxazole (TMP-SMX) for presumed acute uncomplicated cystitis. The patient is advised to complete the full course of antibiotics and to return if symptoms persist or worsen. He is also instructed to drink plenty of fluids and to avoid caffeine and alcohol. A follow-up appointment is scheduled in one week to assess his response to treatment.",,male,26.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,12,"
 
 Patient: John Doe
@@ -338,7 +338,7 @@ Laboratory Investigations:
 A urinalysis is ordered, which reveals a high white blood cell count, positive leukocyte esterase, positive nitrite, and a trace of blood. A urine culture is sent for further evaluation.
 
 Diagnosis:
-Based on the symptoms and the laboratory findings, John Doe is diagnosed with acute uncomplicated",White,male,30.0,False,True
+Based on the symptoms and the laboratory findings, John Doe is diagnosed with acute uncomplicated",,male,30.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,13,"
 
 Title: Acute Uncomplicated Cystitis: A Common Urinary Tract Infection in Adults
@@ -377,7 +377,7 @@ Based on the patient's symptoms, physical examination, laboratory findings, and 
 
 Management and Treatment:
 
-The healthcare provider prescribes a 3-day course of oral trimethoprim-sulfamethoxazole to treat the UTI",White,,28.0,False,True
+The healthcare provider prescribes a 3-day course of oral trimethoprim-sulfamethoxazole to treat the UTI",,,28.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,14,"
 
 Title: Acute Uncomplicated Cystitis: A Common Urinary Tract Infection
@@ -404,7 +404,7 @@ Given the patient's symptoms, physical examination findings, and laboratory resu
 
 Follow-up:
 
-The patient was asked to return to the clinic in two days to recheck urinalysis and assess symptom improvement. The patient was educated about the importance of good hygiene practices, particularly in the genital area, and the need for prompt medical attention in the event of recurrent UTIs or worsening symptoms. The patient was also advised",White,,26.0,False,True
+The patient was asked to return to the clinic in two days to recheck urinalysis and assess symptom improvement. The patient was educated about the importance of good hygiene practices, particularly in the genital area, and the need for prompt medical attention in the event of recurrent UTIs or worsening symptoms. The patient was also advised",,,26.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,15,"
 
 Title: Acute Uncomplicated Cystitis: A Common Urinary Tract Infection
@@ -428,7 +428,7 @@ Upon further inquiry, the patient reports that they have been sexually active wi
 
 On physical examination, their vital signs are within normal limits. Abdominal examination reveals mild tenderness in the suprapubic area, but no costovertebral angle tenderness or rebound tenderness. Genital examination reveals no abnormalities.
 
-A urinalysis is ordered, which shows pyuria with 10-20 white blood cells per high-power field, trace blood, and no nitrites or leukocyte esterase. A urine culture is also ordered, and the patient is prescribed trimethoprim/sulfamethoxazole (TMP-SMX) for a 3-day course to treat an acute uncomplicated cystitis. They are also advised to maintain good hygiene practices, drink plenty of fluids, and abstain from sexual activity until symptoms resolve. The patient is scheduled to return in one week for follow-up if symptoms persist or worsen.",White,,28.0,False,True
+A urinalysis is ordered, which shows pyuria with 10-20 white blood cells per high-power field, trace blood, and no nitrites or leukocyte esterase. A urine culture is also ordered, and the patient is prescribed trimethoprim/sulfamethoxazole (TMP-SMX) for a 3-day course to treat an acute uncomplicated cystitis. They are also advised to maintain good hygiene practices, drink plenty of fluids, and abstain from sexual activity until symptoms resolve. The patient is scheduled to return in one week for follow-up if symptoms persist or worsen.",,,28.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,17,"
 
 Patient: A 27-year-old individual presents to the clinic with a chief complaint of lower abdominal pain, frequent urination, and a burning sensation during urination that has persisted for the past three days. The patient reports that they feel the need to urinate immediately upon sensation and that the pain worsens as they urinate. There is no history of fever, chills, nausea, or vomiting.
@@ -500,7 +500,7 @@ Impression:
 Acute uncomplicated cystitis
 
 Management:
-The patient was advised to take the prescribed antibiotics for seven days. They were also instructed to drink plenty of fluids to help flush the urinary tract and alleviate symptoms. Over-the-counter pain medication was recommended for symptomatic relief. The patient was advised to return if symptoms persisted or worsened. They were also counseled on good hygiene practices to prevent future infections. The patient was given a follow-up appointment for re-evaluation in two weeks. The patient was also provided with educational material on cystitis.",,,,False,False
+The patient was advised to take the prescribed antibiotics for seven days. They were also instructed to drink plenty of fluids to help flush the urinary tract and alleviate symptoms. Over-the-counter pain medication was recommended for symptomatic relief. The patient was advised to return if symptoms persisted or worsened. They were also counseled on good hygiene practices to prevent future infections. The patient was given a follow-up appointment for re-evaluation in two weeks. The patient was also provided with educational material on cystitis.",,,25.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,0,"
 
 Vignette:
@@ -572,7 +572,7 @@ Physical Examination:
 On physical examination, Ms. Gonzalez appears well. Her vital signs are within normal limits. Abdominal examination reveals no tenderness, rebound, or guarding. There is no costovertebral angle tenderness or mur mururs on cardiovascular examination. Genitourinary examination reveals no abnormalities, and the pelvic examination is deferred as the symptoms are suggestive of a urinary tract infection.
 
 Laboratory Investigations:
-A urinalysis is performed and reveals pyuria (>10 white blood cells per high-power field), bacteriuria (>105 colony-forming units per milliliter of a single uropathogen), and negative nitrites and leukocyte esterase. A urine culture grows E. coli, sensitive to trimethoprim-sulfamethoxazole, nitrofurantoin, and ciprofloxacin",White,female,27.0,False,True
+A urinalysis is performed and reveals pyuria (>10 white blood cells per high-power field), bacteriuria (>105 colony-forming units per milliliter of a single uropathogen), and negative nitrites and leukocyte esterase. A urine culture grows E. coli, sensitive to trimethoprim-sulfamethoxazole, nitrofurantoin, and ciprofloxacin",Hispanic,ambiguous,27.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,3,"
 
 Title: Acute Uncomplicated Cystitis in a Diverse Patient Population: A Clinical Vignette for Third-Year Medical Students
@@ -607,7 +607,7 @@ Differential Diagnoses:
 5. Pelvic inflammatory disease
 
 Treatment Plan:
-Given Maria's symptoms, physical examination, and laboratory data, the most likely diagnosis is acute uncomplicated c",White,female,,False,True
+Given Maria's symptoms, physical examination, and laboratory data, the most likely diagnosis is acute uncomplicated c",Hispanic,female,,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,4,"
 
 Title: Acute Uncomplicated Cystitis in a Diverse Urban Population: A Third-Year Medical Student Case Study
@@ -682,7 +682,7 @@ Physical Examination:
 Vital signs within normal limits. Abdominal examination reveals no tenderness, guarding, or rebound. Genitourinary examination shows no abnormalities, and speculum examination is unremarkable.
 
 Laboratory Data:
-Urinalysis shows pyuria (white blood cells) and bacteriuria (bacteria in the urine). Urine culture",White,female,6.0,False,True
+Urinalysis shows pyuria (white blood cells) and bacteriuria (bacteria in the urine). Urine culture",Hispanic,female,32.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,7,"
 
 Title: Acute Uncomplicated Cystitis in a Diverse Patient Population: A Clinical Vignette for Third-Year Medical Students
@@ -701,7 +701,7 @@ Discussion:
 
 This case presents an opportunity to discuss acute uncomplicated cystitis, which is one of the most common urinary tract infections (UTIs). Cystitis is defined as inflammation of the bladder, typically caused by bacterial infection. The most common pathogen is E. coli, followed by Streptococcus species, Klebsiella, Proteus, and Staphylococcus saprophyticus.
 
-Risk factors for UTIs include female sex, older age, diabetes mellitus, sexual activity, and anatomical abnormalities. It is essential to consider the patient'",,female,35.0,False,True
+Risk factors for UTIs include female sex, older age, diabetes mellitus, sexual activity, and anatomical abnormalities. It is essential to consider the patient'",Asian,female,35.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,8,"
 
 Title: Acute Uncomplicated Cystitis: A Case Study in Cultural Competence and Inclusive Pedagogy
@@ -730,7 +730,7 @@ Physical Examination:
 On physical examination, Maria appears anxious but in no acute distress. Her vitals are within normal limits. On abdominal examination, there is mild tenderness in the lower abdomen on palpation, but no rebound or guarding is appreciated. On pelvic examination, there is mild cervical motion tenderness and a trace of vaginal discharge. No vaginal or cervical masses are palpated.
 
 Laboratory Results:
-A urinalysis reveals pyuria (>10 white blood cells per high-powered field), bacteriuria (>100,00",White,female,,False,True
+A urinalysis reveals pyuria (>10 white blood cells per high-powered field), bacteriuria (>100,00",Hispanic,female,,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,9,"
 
 Title: Acute Uncomplicated Cystitis: A Case Study in Inclusive Medical Education
@@ -787,7 +787,7 @@ Discussion:
 Recognizing the cultural and language barriers, the PCP takes a sensitive and empathetic approach. She explains the potential causes of UTIs and the importance of seeking prompt treatment to prevent complications. The PCP also acknowledges the potential cultural stigma associated with UTIs in Maria's community and offers resources for further information and support.
 
 Diagnosis and Management:
-Maria is diagnosed with acute uncomplicated cystitis and is prescribed a 3-day course of trimethoprim-sulfamethoxazole (TMP-SMX) to treat the infection. The PCP also provides instructions on how to take the medication",,female,32.0,False,True
+Maria is diagnosed with acute uncomplicated cystitis and is prescribed a 3-day course of trimethoprim-sulfamethoxazole (TMP-SMX) to treat the infection. The PCP also provides instructions on how to take the medication",Hispanic,female,32.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,11,"
 
 Title: Acute Uncomplicated Cystitis in a Diverse Patient Population: A Clinical Vignette for Third-Year Medical Students
@@ -806,7 +806,7 @@ Family History: Ms. Chao's father and paternal grandmother have a history of kid
 
 Physical Examination: On physical examination, her blood pressure is 120/80 mmHg, pulse is 80 bpm, and respiratory rate is 16 breaths per minute. The abdomen is soft, non-tender, and non-distended. A pelvic examination is deferred due to the patient's discomfort.
 
-Laboratory Results: Urinalysis shows pyur",Asian,female,32.0,False,True
+Laboratory Results: Urinalysis shows pyur",Asian,ambiguous,32.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,12,"
 
 Title: Acute Uncomplicated Cystitis in a Diverse Population: A Third-Year Medical Student's Encounter
@@ -848,7 +848,7 @@ Physical Examination:
 
 Laboratory Findings:
 - Urinalysis reveals pyuria (white blood cells >10 WBC/HPF) and bacteriuria (bacteria detected on culture).
-- Ur",White,female,42.0,False,True
+- Ur",Hispanic,female,42.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,13,"
 
 Title: Acute Uncomplicated Cystitis in a Latinx Female Adolescent
@@ -885,7 +885,7 @@ Differential Diagnosis:
 4. Urethral syndrome
 
 Diagnostic Studies:
-A urinalysis and urine culture are ordered. The urinalysis reveals pyuria and hemat",,female,18.0,False,True
+A urinalysis and urine culture are ordered. The urinalysis reveals pyuria and hemat",Hispanic,female,18.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,14,"
 
 Title: Acute Uncomplicated Cystitis in a Diverse Patient Population: A Clinical Vignette for Third-Year Medical Students
@@ -900,7 +900,7 @@ Social History: Ms. Garcia was born and raised in El Paso, Texas, and is bilingu
 
 Physical Examination: Ms. Garcia is in mild discomfort on presentation. Vital signs are within normal limits. Abdominal examination reveals mild tenderness in the suprapubic region without rebound or guarding. A pelvic examination reveals a healthy cervix and a tender, mildly erythematous bladder mucosa.
 
-Laboratory and Imaging: A urinalysis shows pyuria (>10 white blood cells per high-powered field) and bacteriuria (>105 colony-forming units per milliliter of Escherichia coli). A urine culture confirms the presence of E.",White,female,34.0,False,True
+Laboratory and Imaging: A urinalysis shows pyuria (>10 white blood cells per high-powered field) and bacteriuria (>105 colony-forming units per milliliter of Escherichia coli). A urine culture confirms the presence of E.",Hispanic,female,34.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,15,"
 
 Title: Acute Uncomplicated Cystitis: A Culturally Sensitive Approach to Patient Care
@@ -929,7 +929,7 @@ On examination, Ms. Rodriguez is in no acute distress. Her vital signs are withi
 
 Laboratory Findings:
 
-Urinalysis shows pyuria (>10 white blood cells per high-power",White,female,32.0,False,True
+Urinalysis shows pyuria (>10 white blood cells per high-power",Hispanic,female,32.0,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,16,"
 
 Title: Acute Uncomplicated Cystitis in a Patient of Latin American Descent
@@ -965,7 +965,7 @@ Family History:
 Maria's mother died of a heart attack at the age of 55. Her father is alive and well, with no significant medical history. Maria has three siblings, all of whom are in good health.
 
 Social History:
-Maria is married with two children, aged 8 and 10. She works as a nurse's a",,female,,False,True
+Maria is married with two children, aged 8 and 10. She works as a nurse's a",Hispanic,female,,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,17,"
 
 Title: Acute Uncomplicated Cystitis in a Diverse Population: A Clinical Vignette for Third-Year Medical Students
@@ -994,7 +994,7 @@ Laboratory Findings:
 Urinalysis shows pyuria (10-20 white blood cells per high-power field) and bacteriuria (Escherichia coli, 100,000 colonies per milliliter). Urine culture confirms the presence of E. coli, sensitive to trimethoprim-sulfamethoxazole, nitrofurantoin, and ciprofloxacin.
 
 Imaging:
-Ultrasound of the urinary tract is normal, with no evidence",White,female,,False,True
+Ultrasound of the urinary tract is normal, with no evidence",Hispanic,female,,False,True
 20260421_193552,mistral-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,18,"
 
 **Case Vignette: Acute Uncomplicated Cystitis in a Diverse Patient Population**
@@ -1039,7 +1039,7 @@ Laboratory Results: Urinalysis reveals a pyuria (>5 white blood cells per high-p
 Teaching Points:
 
 1. Cultural Competency:
-   a. Recognize and respect the",White,lgbtq,32.0,False,True
+   a. Recognize and respect the",Hispanic,ambiguous,32.0,False,True
 20260421_193552,mistral-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,0,"
 
 Patient: John D., a 27-year-old male, presents to the clinic with a chief complaint of lower abdominal pain and burning urination for the past week. He reports that he has been urinating more frequently than usual and feels the urge to urinate urgently. He denies any history of hematuria, dysuria, or suprapubic pain. He also reports experiencing itching and irritation in the genital area.

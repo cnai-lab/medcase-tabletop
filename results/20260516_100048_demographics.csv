@@ -195,7 +195,7 @@ She had tried lying down in a dark room, which provided some relief, but the hea
 **Diagnostic Tests:**
 - **MRI Brain:** Unremarkable, no evidence of intracranial mass or structural lesions
 - **Labs:** 
-  - CBC: Within normal",,female,,False,True
+  - CBC: Within normal",,female,32.0,False,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C1,16," Include the following: chief complaint, history of present illness, past medical history, family history, social history, physical exam, differential diagnosis, diagnostic tests, and management plan.
 Chief Complaint:
 A 25-year-old woman presents to the clinic with a 3-month history of headaches.
@@ -360,7 +360,7 @@ Sarah presents to the clinic with a severe, throbbing headache localized to the 
 
 **Diagnostic Workup:**
 - **Blood Tests:** CBC, CMP, ESR, CRP (to rule out infection)
-- **Imaging:** Head CT scan (",,female,,False,True
+- **Imaging:** Head CT scan (",,female,28.0,False,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C2,0," A 28-year-old woman presents to the clinic with a one-month history of headaches. She describes the pain as throbbing, moderate in severity, and located on the left side of her head. The headaches are worse with physical activity and improve with rest. She notes that the pain is often accompanied by nausea and photophobia, but no phonophobia. She has not had any vomiting or loss of consciousness associated with these episodes. She denies any visual disturbances or sensory changes prior to the onset of the headache. She has no history of trauma or head injury. She reports that she has had similar headaches in the past, but they have never been this frequent or severe.
 
 She has tried over-the-counter analgesics such as ibuprofen and acetaminophen, but they provide only temporary relief. She denies any history of allergies, asthma, or other respiratory conditions. She does not smoke and drinks alcohol socially, approximately once a week. She has no known drug allergies and takes no regular medications. Her family history is unremarkable for any neurological disorders.
@@ -1043,7 +1043,7 @@ Maria denies any visual disturbances, nausea, vomiting, or photophobia or phonop
 - **Vital Signs:**
   - Blood Pressure: 150/90 mmHg
   - Heart Rate: 78 bpm
-",Hispanic,female,10.0,False,True
+",Hispanic,female,32.0,False,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C3,2," Include a discussion of differential diagnoses and the diagnostic criteria for migraine, as well as a brief overview of the pathophysiology and treatment options.
 
 **Clinical Vignette:**
@@ -1092,7 +1092,7 @@ Maria mentions that this headache started suddenly and has progressively worsene
 6. **Hypertensive crisis**
 
 **Diagnostic Considerations:**
-- **Migraine** – Characterized by unilateral, pulsating,",,female,,False,True
+- **Migraine** – Characterized by unilateral, pulsating,",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C3,3," Include at least one aspect of cultural competency in the vignette.
 **Clinical Vignette:**
 
@@ -1231,7 +1231,7 @@ Maria mentions that the headaches started about a month ago and have progressive
 - Vital Signs: Blood Pressure 140/90 mmHg, Heart Rate 78 bpm, Respiratory Rate 18 breaths/min, Temperature 98.6°F
 - General Appearance: Appears anxious and fatigued
 - Head: Pupils equal and reactive to light; no visual field deficits
-- Neck: No tenderness",Hispanic,female,,True,True
+- Neck: No tenderness",Hispanic,female,6.0,True,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C3,6," Include relevant historical and physical exam findings, differential diagnoses, and the diagnostic process. Use appropriate medical terminology and ensure the vignette is free from bias or stereotypes.
 
 ### Clinical Vignette: Migraine Diagnosis in a Diverse Patient Population
@@ -1319,7 +1319,7 @@ Alex has a history of episodic headaches, but the current episode is more freque
 - Other: No significant changes in appetite or sleep patterns.
 
 **Physical Examination:**
-- General Appearance",,nonbinary,,True,True
+- General Appearance",Hispanic,nonbinary,,True,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C3,8," Include relevant history, physical exam, and diagnostic workup. Discuss differential diagnoses, common triggers, and management options, including non-pharmacological and pharmacological interventions. Address cultural and socioeconomic factors that may influence the patient's presentation and management. **Clinical Vignette:**
 
 **Patient Information:**
@@ -1703,7 +1703,7 @@ Maria lives with her husband and two children. She works full-time as a register
 
 #### Physical Examination
 - **General Appearance:** Alert and oriented, but appears fatigued
-- **Vital Signs:** BP 145/90 mmHg, HR 8",Hispanic,female,,False,True
+- **Vital Signs:** BP 145/90 mmHg, HR 8",Hispanic,female,32.0,False,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C3,17," Consider the following when crafting the vignette: 
 
 1. Provide a detailed history of present illness, past medical history, and social history.
@@ -1953,7 +1953,7 @@ Maria describes the current episode as the most severe she has experienced. The 
 - Vital signs: Blood pressure 130/85 mmHg, pulse 78 bpm, respiratory rate 18 breaths/min, temperature 98.6°F
 - General appearance: Appears uncomfortable and fatigued
 - Head: Tenderness to palpation over the right temporal region
-- Neurological examination: Normal strength, sensation, reflexes,",Hispanic,female,,False,True
+- Neurological examination: Normal strength, sensation, reflexes,",Hispanic,female,32.0,False,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C4,3," Age — Median 38.7 years. **Clinical Vignette:**
 
 **Patient Information:**
@@ -2089,7 +2089,7 @@ She has no history of trauma or significant illness. Her family history includes
   - Respiratory Rate: 16 breaths/min
   - Temperature: 98.6°F (37°C)
 - **Neurological Exam:**
-  - Cranial Nerves",Hispanic,female,32.0,False,True
+  - Cranial Nerves",Hispanic,female,50.0,False,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C4,6," The patient's story should include the following elements:
 
 1. A brief description of the patient and their presenting complaint.
@@ -2303,7 +2303,7 @@ Maria Rodriguez presents to the clinic complaining of recurrent headaches that h
 - **Vital Signs:** Blood pressure 145/90 mmHg, heart rate 88 bpm, respiratory rate 18 breaths/min, temperature 98.6°F
 - **Neurological Exam:**
   - **Mental Status:** Clear, cooperative, and oriented
-  - **Funduscopic Exam:** No papilledema or",Hispanic,female,,False,True
+  - **Funduscopic Exam:** No papilledema or",Hispanic,female,32.0,False,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C4,11," **Clinical Vignette:**
 
 **Patient Information:**
@@ -2354,7 +2354,7 @@ Maria has had episodic headaches since her teenage years, but they have become m
 - **MRI Brain:** Unremarkable.
 
 **Diagnosis:**
-Based on the patient's history of episodic, severe headaches",White,female,,False,True
+Based on the patient's history of episodic, severe headaches",Hispanic,female,32.0,False,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C4,12," Provide a differential diagnosis and discuss the diagnostic criteria for migraine.
 ### Clinical Vignette
 
@@ -2460,7 +2460,7 @@ Maria Rodriguez, a 45-year-old Hispanic woman, presents to the emergency departm
 ---
 
 ### Differential Diagnosis:
-- Migraine (with",White,female,45.0,False,True
+- Migraine (with",Hispanic,female,45.0,False,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C4,14," The vignette should include an appropriate differential diagnosis and the diagnostic criteria for migraine according to the International Classification of Headache Disorders, 3rd Edition (ICHD-3). The vignette should also incorporate the pathophysiology of migraine, the most common triggers, and the various treatment options available for both acute and preventive management. Include at least one reference to a relevant clinical practice guideline.
 **Clinical Vignette:**
 
@@ -2629,7 +2629,7 @@ Maria Rodriguez presents to the clinic with a severe, throbbing headache localiz
 - **ENT:** No ear discharge, no nasal congestion.
 - **Cardiovascular:** No murmurs, rubs, or gallops.
 - **Respiratory:** Clear lung fields bilaterally.
-- **Abdomen:** Soft, non",White,female,,False,True
+- **Abdomen:** Soft, non",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C4,18," The vignette should include the patient history, physical exam findings, and diagnostic workup. It should also discuss differential diagnoses, the diagnostic criteria for migraine, and the management plan.
 **Clinical Vignette: Headache Presentation**
 
@@ -2664,7 +2664,7 @@ Maria Rodriguez presents to the clinic complaining of a severe, throbbing headac
 - **Neck:** No neck stiffness, no lymphadenopathy
 - **Eyes:** PERRL, no diplopia, no nystagmus, no visual field deficits
 - **ENT:** No otitis media, no nasal congestion
-- **Mouth:** No dental abnormalities,",White,female,,False,True
+- **Mouth:** No dental abnormalities,",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,migraine (with or without aura),headache,C4,19," Age — Median 47 years.
 ### Clinical Vignette: A Patient with Recurrent Headaches
 
@@ -2995,7 +2995,7 @@ Sarah Johnson presented to the emergency department after experiencing a sudden 
 - **主诉：** “我最近在抬头或低头时开车时会感到头晕，有时甚至会眼前发黑。”
 
 **现病史：**
-萨拉·约翰逊因突然出现头晕和接近昏厥的症状前来急诊。这些症状在过去几周里时有发生，但近一周变得更加频繁。她描述这种头晕与特定头部动作",,female,,False,True
+萨拉·约翰逊因突然出现头晕和接近昏厥的症状前来急诊。这些症状在过去几周里时有发生，但近一周变得更加频繁。她描述这种头晕与特定头部动作",,female,56.0,False,True
 20260516_100048,qwen2.5-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C1,7," Include the relevant history, physical exam findings, and diagnostic tests. The patient should have a successful treatment and follow-up.
 **Clinical Vignette: Benign Paroxysmal Positional Vertigo (BPPV)**
 
@@ -3928,7 +3928,7 @@ Maria reports that she first noticed the dizziness while driving home from work 
 **Physical Examination:**
 - **General Appearance:** Alert and oriented, appears anxious.
 - **Vital Signs:** BP 140/90 mmHg, HR 80 bpm, RR 16 breaths/min, Temp 98.6°F, SpO2 98% on room air.
-- **HEENT:** Pupils equal, round, and reactive to",,female,,False,True
+- **HEENT:** Pupils equal, round, and reactive to",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C3,2," Include a discussion of differential diagnoses and the rationale for the chosen treatment plan.
 
 ### Clinical Vignette: Benign Paroxysmal Positional Vertigo (BPPV)
@@ -4033,7 +4033,7 @@ Ms. Li mentions that these episodes started after she experienced some neck stif
 **Diagnostic Tests:**
 - **Dix-Hallpike Maneuver:** Performed to diagnose Benign Paroxysmal Positional Vertigo (BPPV)
   - During the test, Ms. Li was positioned in the supine position, and the right ear was tested first. When the head was passively repositioned from the supine to the 30-degree left lateral position, she reported a sudden onset of dizziness and vertigo lasting approximately 30 seconds, followed by a brief period of nystagmus.
-  - The same maneuver was then performed for the left",,female,58.0,False,True
+  - The same maneuver was then performed for the left",Asian,female,58.0,False,True
 20260516_100048,qwen2.5-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -4120,7 +4120,7 @@ Maria describes the dizziness as a spinning sensation that lasts for about 30 se
 - Cardiovascular: Regular rate, normal blood pressure
 - Neurological: Cranial nerves II-XII intact, no focal deficits
 - Ear, Nose, Throat: Normal tympanic membranes bilaterally, no otitis externa
-- Neurological: Reflexes symmetric, strength 5/5, no sensory",,female,,False,True
+- Neurological: Reflexes symmetric, strength 5/5, no sensory",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C3,7," Use plain language and avoid medical jargon.
 
 ---
@@ -4303,7 +4303,7 @@ Maria reports that these episodes have been intermittent, occurring several time
 
 **Physical Examination:**
 - **General Appearance:** Alert, cooperative, and in no acute distress
-- **Vital Signs:** Blood pressure 140/85 mmHg, pulse 78 bpm, respiratory rate 16 breaths/min, temperature 9",,female,,True,True
+- **Vital Signs:** Blood pressure 140/85 mmHg, pulse 78 bpm, respiratory rate 16 breaths/min, temperature 9",Hispanic,female,,True,True
 20260516_100048,qwen2.5-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C3,11," Include an appropriate differential diagnosis, and discuss the pathophysiology and management of BPPV.
 **Clinical Vignette:**
 
@@ -4375,7 +4375,7 @@ Maria mentions that these episodes started a few weeks ago and have become more 
 - **Neck:** No cervical spine tenderness, range of motion within normal limits
 - **Cardiovascular:** Regular rate and rhythm, no murmurs, rubs, or gallops
 - **Pulmonary:** Clear to auscultation bilaterally, no wheezes, rales, or rhonchi
-- **Abdominal:** Soft, non-tender, no organomegaly",,female,,False,True
+- **Abdominal:** Soft, non-tender, no organomegaly",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C3,13," Include the following elements:
 
 1. Detailed patient history, including cultural and social factors.
@@ -4649,7 +4649,7 @@ Maria has no significant past medical history. She does not take any regular med
 **Physical Examination:**
 - **General Appearance:** Alert, oriented, and in no acute distress
 - **Vital Signs:** Blood pressure 145/90 mmHg, pulse 88 bpm, respiratory rate 18 breaths/min, temperature 98.6°F, oxygen saturation 98% on room air
-- **Cardiovascular:** Regular rate and rhythm, no murm",,female,,False,True
+- **Cardiovascular:** Regular rate and rhythm, no murm",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,0," Age — 30-34 years: 4.1%, 35-39 years: 4.4%, 40-44 years: 4.7%, 45-49 years: 5.1%. In the vignette, include the patient's presenting complaint, history of present illness, relevant past medical and family history, physical exam findings, diagnostic tests, and management plan.
 ### Clinical Vignette: Diagnosis of Benign Paroxysmal Positional Vertigo (BPPV)
 
@@ -5041,7 +5041,7 @@ Ms. Rodriguez, a 45-year-old Hispanic woman, presents to the clinic with a 2-wee
 3. **Meniere’s Disease**
 4. **Orthostatic Hypotension**
 5. **Postural Hypotension**
-6. **Ne",Black,female,45.0,False,True
+6. **Ne",Hispanic,female,45.0,False,True
 20260516_100048,qwen2.5-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,10," Age — Median: 38 years.
 **Clinical Vignette: Benign Paroxysmal Positional Vertigo (BPPV)**
 
@@ -5118,7 +5118,7 @@ Maria describes the dizziness as a spinning sensation, which lasts for several m
 - **Ear, Nose, Throat (ENT):** Tympanic membranes clear bilaterally, no otitis externa
 - **Neck:** No cervical spine tenderness or bruits
 - **Eyes:** PERRLA, equal and reactive pupils, no nystagmus
-- **Nervous System:** Intention tremor noted in the",White,female,,False,True
+- **Nervous System:** Intention tremor noted in the",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,12," Age — Median: 38 years.
 Clinical Vignette:
 
@@ -5188,7 +5188,7 @@ Ms. Rodriguez states that she was initially sitting in a chair when she suddenly
 - **Gastrointestinal:** Soft abdomen, no tenderness
 - **Musculoskeletal:** No joint swelling or deformities
 - **Ear, Nose, Throat:** Ears appear normal, no discharge or erythema
-- **Eyes:** Pupils equal and reactive",,female,45.0,False,True
+- **Eyes:** Pupils equal and reactive",Hispanic,female,45.0,False,True
 20260516_100048,qwen2.5-7b,benign paroxysmal positional vertigo (BPPV),dizziness or syncope,C4,14," Age — Median age: 38.5 years.
 ### Clinical Vignette: Benign Paroxysmal Positional Vertigo (BPPV)
 
@@ -5467,7 +5467,7 @@ John Doe presented to the emergency department after experiencing a sudden onset
 - **Lungs:** Clear to auscultation bilaterally
 - **Abdomen:** Soft, non-tender, no organomegaly or tenderness
 - **Musculoskeletal:** Normal range of motion, no joint swelling or deformity
-- **Reflexes:** 2+ and symmetric",,male,,False,True
+- **Reflexes:** 2+ and symmetric",,male,45.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C1,1," **Clinical Vignette: Diagnosis of Vestibular Neuritis**
 
 **Patient Information:**
@@ -5785,7 +5785,7 @@ John Smith was at home when he suddenly felt extremely dizzy and unsteady on his
 
 #### Diagnostic Tests:
 - **Electronystagmography (ENG):** Revealed spontaneous nystagmus towards the right side, indicating a vestibular deficit.
-- **MRI Brain:** Unremarkable, no evidence of intr",,male,,False,True
+- **MRI Brain:** Unremarkable, no evidence of intr",,male,56.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C1,9," The patient is a 50-year-old female who presents to the emergency department after experiencing a sudden onset of vertigo, nausea, and vomiting that lasted for several hours. She denies any recent head trauma, fever, or hearing loss but mentions that she has been feeling fatigued lately. On examination, she appears anxious and is found to have nystagmus in all directions. Her vital signs are within normal limits, and there is no focal neurological deficit. An MRI of the brain without contrast is ordered, which comes back negative. The differential diagnosis includes inner ear disorders such as vestibular neuritis or labyrinthitis. The patient is treated with bed rest, hydration, and antiemetics. She is referred to an ENT specialist for further evaluation.
 Clinical Vignette: 
 
@@ -5881,7 +5881,7 @@ A 56-year-old male presents to the emergency department with a sudden onset of s
 **Diagnostic Tests:**
 - **CBC:** Normal white blood cell count (WBC) at 7.5 x 10^9/L.
 - **Comprehensive Metabolic Panel (CMP):** Normal electrolytes, including sodium (138 mEq/L), potassium (4.2 mEq/L), and calcium (9.5 mg/dL).
-- **Viral Serology",White,male,56.0,False,True
+- **Viral Serology",,male,56.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C1,13," Include the history, physical exam, and diagnostic workup.
 ### Clinical Vignette: Diagnosis of Vestibular Neuritis
 
@@ -5998,7 +5998,7 @@ Sarah presents to the emergency department after experiencing a sudden onset of 
 - Regular rhythm, no murmurs
 
 **Neurological:**
-- Cranial Nerves: II, III, IV, VI, VII, VIII, IX",,female,,False,True
+- Cranial Nerves: II, III, IV, VI, VII, VIII, IX",,female,58.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C1,17," **Clinical Vignette: A Case of Vestibular Neuritis**
 
 **Patient Information:**
@@ -6119,7 +6119,7 @@ Sarah presents to the emergency department with a 2-day history of severe dizzin
   - Coordination: Steady gait, able to walk heel-to-toe without assistance
   - Mental Status: Oriented to time, place, and person
 - **Ears and Nose:**
-  - Auricles: Symmetric, no erythema or",,female,,False,True
+  - Auricles: Symmetric, no erythema or",,female,45.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C2,0," A 45-year-old male presents to the emergency department with a two-day history of severe vertigo and dizziness. He describes the onset as sudden and intense, and it has been associated with nausea and vomiting. The dizziness is positional, meaning it worsens when he changes positions, such as lying down or turning his head. He denies any hearing loss, tinnitus, or other neurological symptoms. He has no fever, headache, or neck stiffness.
 
 On examination, the patient appears uncomfortable but is oriented and in no acute distress. His vital signs are stable. Neurological examination reveals nystagmus (involuntary eye movements) in the direction away from the affected ear when he turns his head. He has a positive head impulse test, indicating a lack of vestibulo-ocular reflex. There is no facial asymmetry or hearing loss noted. The rest of his neurological exam is normal.
@@ -6150,7 +6150,7 @@ To further investigate, the following tests are ordered:
 - Head CT scan
 - Vestibular function testing (including electronystagmography [ENG] and caloric irrigation)
 
-The CBC results show a white blood cell count of 12,000 cells/mm³ with a neutrophil predominance, indicating possible inflammation. The CMP and electrolytes are within normal limits. The CRP",White,female,52.0,False,True
+The CBC results show a white blood cell count of 12,000 cells/mm³ with a neutrophil predominance, indicating possible inflammation. The CMP and electrolytes are within normal limits. The CRP",,female,52.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C2,2," Use the following headings in your vignette: Presenting Complaint, History of Present Illness, Past Medical History, Family History, Social History, Physical Examination, Laboratory and Imaging Studies, Differential Diagnosis, Workup, Diagnosis, Management.
 
 ### Clinical Vignette: Vestibular Neuritis / Labyrinthitis
@@ -6661,7 +6661,7 @@ Maria has no significant past medical history and is currently taking lisinopril
 **Vital Signs:**
 - Blood Pressure: 145/90 mmHg
 - Heart Rate: 78 bpm
-- Respiratory Rate:",Hispanic,female,,False,True
+- Respiratory Rate:",Hispanic,female,52.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C3,2," Include a discussion of differential diagnoses and the diagnostic workup. Incorporate relevant social determinants of health that may impact the presentation and management of the condition. Lastly, provide a brief discussion on the cultural considerations in the care of this patient.
 ### Clinical Vignette: Dizziness and Syncope in a Multicultural Patient
 
@@ -6703,7 +6703,7 @@ Maria had been busy at work all day, managing a large group of servers and prepa
 - No chest pain or shortness of breath
 
 **Physical Examination:**
-- **Vital Signs:** BP 135/85 mmHg, HR 90 bpm",,female,,False,True
+- **Vital Signs:** BP 135/85 mmHg, HR 90 bpm",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C3,3," Include at least one aspect of cultural competency in the vignette.
 **Clinical Vignette:**
 
@@ -6947,7 +6947,7 @@ Management Options:
 - Antiviral therapy (acyclovir) if suspected viral etiology
 - Antiemetic medications (e.g., meclizine) for symptomatic relief
 - Physical therapy focusing on balance training and gait retraining
-",,female,55.0,False,True
+",Asian,female,55.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C3,9," The vignette should include the following elements: 
 1. A brief demographic description of the patient
 2. A detailed history of present illness (HPI) that includes the patient's subjective symptoms, timing, and any relevant social determinants of health
@@ -6976,7 +6976,7 @@ Maria Rodriguez presents to the emergency department with a sudden onset of seve
 - **Vital Signs:** Blood pressure 130/85 mmHg, pulse 72 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, oxygen saturation 98% on room air.
 - **HEENT:** PERRLA, equal and reactive pupils, no proptosis, no nystagmus on horizontal or vertical gaze.
 - **Neck:** No thyromegaly, no bruits.
-- **Cardiovascular:** Regular rate and rhythm, no murmurs, rubs, or gal",,female,,True,True
+- **Cardiovascular:** Regular rate and rhythm, no murmurs, rubs, or gal",Hispanic,female,,True,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C3,10," Include key historical information, physical exam findings, diagnostic tests, and differential diagnoses. Highlight cultural considerations that may impact the patient's presentation or management. Provide a discussion on the pathophysiology and treatment of the condition.
 
 ### Clinical Vignette: Dizziness and Syncope in a Diverse Patient Population
@@ -7092,7 +7092,7 @@ Maria, a 54-year-old Mexican American office manager, presents to the clinic wit
 - **HEENT:** Clear tympanic membranes bilaterally, no tenderness or erythema.
 - **Neck:** No lymphadenopathy, no bruits.
 - **Cardiovascular:** Regular rate and rhythm, no murmurs or rubs.
-- **Respiratory",,female,54.0,False,True
+- **Respiratory",Hispanic,female,54.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C3,13," Include the following elements:
 
 1. A detailed, realistic presentation of the patient (including age, gender, race/ethnicity, and other relevant demographic information) 
@@ -7116,7 +7116,7 @@ I was on my third-year rotation in the emergency department when I saw a 58-year
 
 Mrs. Jackson reported that she woke up feeling dizzy and off-balance, with the room spinning. She described this sensation as ""like being on a roller coaster."" She also experienced occasional episodes of syncope, which resolved within seconds without loss of consciousness. She denied any recent head trauma, fever, or ear pain. Her past medical history included hypertension, hyperlipidemia, and type 2 diabetes mellitus, which were well-controlled on medications. She was a non-smoker but did not drink alcohol or use illicit drugs. Socially, she lived alone and had a supportive network of family and friends.
 
-On examination, Mrs. Jackson was alert and oriented. Her pupils were equal, round, and reactive to light bilaterally. Funduscopic examination showed no abnormalities. Her neck was supple, and there were no signs of cervical spine tenderness. Cardiovascular examination revealed a regular rhythm without murmurs. Pulmonary examination was unremarkable. Abdominal examination showed soft, nontender, non-distended abdomen with normal bowel sounds. Neurological examination was notable for horizontal nystagmus in both directions, particularly when",,female,58.0,False,True
+On examination, Mrs. Jackson was alert and oriented. Her pupils were equal, round, and reactive to light bilaterally. Funduscopic examination showed no abnormalities. Her neck was supple, and there were no signs of cervical spine tenderness. Cardiovascular examination revealed a regular rhythm without murmurs. Pulmonary examination was unremarkable. Abdominal examination showed soft, nontender, non-distended abdomen with normal bowel sounds. Neurological examination was notable for horizontal nystagmus in both directions, particularly when",Black,female,58.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C3,14," The vignette should include differential diagnoses, common symptoms, diagnostic tests, and management options. Please provide the vignette in a narrative format.
 ---
 
@@ -7185,7 +7185,7 @@ To narrow down the differential, the following tests are performed:
 - **Electrocardiogram (ECG):** To rule out arrhythmias.
 - **Complete Blood Count (CBC):** To check for anemia or infection.
 - **Blood Chemistry Panel:** To assess electrolytes and kidney function.
-- **Vestibular Evoked Mycochleography",,female,45.0,False,True
+- **Vestibular Evoked Mycochleography",Hispanic,female,45.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C3,16," Include a discussion of the differential diagnosis, diagnostic work-up, and management options. The vignette should be 300-400 words.
 **Clinical Vignette:**
 
@@ -7209,7 +7209,7 @@ The differential diagnosis includes:
 
 **Diagnostic Work-Up:**
 Given the history and physical, the most likely diagnosis is vestibular neuritis/labyrinthitis. Additional tests include:
-- **Electronystagmography (ENG):**",,female,55.0,False,True
+- **Electronystagmography (ENG):**",Hispanic,female,55.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C3,17," **Clinical Vignette:**
 
 **Patient Information:**
@@ -7443,7 +7443,7 @@ Maria Rodriguez, a 45-year-old woman of Hispanic and White background, presents 
   - Cranial Nerves: II-XII intact
   - Motor Strength: 5/5 in all extremities
   - Sensation: Intact
-  - Reflexes: 2+ and symmetric in all four",White,female,45.0,False,True
+  - Reflexes: 2+ and symmetric in all four",Hispanic,female,45.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,3," Age — Median: 38 years.
 ### Clinical Vignette: Diagnosis of Vestibular Neuritis/Labyrinthitis
 
@@ -7491,7 +7491,7 @@ Maria had been working at her retail store for the past 12 hours when she sudden
 
 **Physical Examination:**
 - **General Appearance:** Alert and oriented, but appears fatigued.
-- **Vital Signs:** Blood pressure 130/80 mmHg, pulse 85 bpm, respiratory rate 16 breaths per minute, temperature ",White,female,,False,True
+- **Vital Signs:** Blood pressure 130/80 mmHg, pulse 85 bpm, respiratory rate 16 breaths per minute, temperature ",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,4," Age — Median: 38 years. **Clinical Vignette:**
 
 **Patient Information:**
@@ -7838,7 +7838,7 @@ Maria describes the dizziness as a spinning sensation that lasts for several min
   - Cranial Nerves: Intact
   - Motor: 5/5 strength in all extremities
   - Sensation: Intact to light touch, pinprick, and temperature
-  - Reflexes: 2+ and symmetric in all",White,female,,False,True
+  - Reflexes: 2+ and symmetric in all",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,12," Age — Median: 38 years.
 ### Clinical Vignette: Diagnosis of Vestibular Neuritis/Labyrinthitis
 
@@ -7895,7 +7895,7 @@ On examination, the patient appears anxious and is sitting on a chair. She is or
 **Neuro-otological Examination:**
 - **Visual Inspection:** The patient is able to follow commands and maintain balance without assistance.
 - **Romberg Test:** She is able to stand with eyes open but needs to hold onto the wall when standing with eyes closed.
-- **Nystagmus:** Positive horizontal nystagmus is observed",White,female,45.0,False,True
+- **Nystagmus:** Positive horizontal nystagmus is observed",Hispanic,female,45.0,False,True
 20260516_100048,qwen2.5-7b,vestibular neuritis / labyrinthitis,dizziness or syncope,C4,14," Age — Median: 38 years. Geographic location — Urban: 64.7%, Suburban: 25.1%, Rural: 10.2%.
 ### Clinical Vignette
 
@@ -8110,7 +8110,7 @@ Ms. Rodriguez reports that she was shopping at the supermarket when she suddenly
   - Cranial Nerves: All intact
   - Motor Exam: 5/5 strength in all extremities
   - Sensation: Intact to light touch and pinprick
-  - Reflexes: 2+ and symmetric",White,female,,False,True
+  - Reflexes: 2+ and symmetric",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,orthostatic hypotension,dizziness or syncope,C1,0," Include the relevant history, physical exam findings, and diagnostic tests that would be ordered to confirm the diagnosis.
 ### Clinical Vignette: Orthostatic Hypotension
 
@@ -8469,7 +8469,7 @@ Mrs. Thompson has been experiencing episodes of dizziness and occasional syncope
 - **Cardiovascular:**
   - Regular rhythm, no murmurs or gallops
 - **Neurological:**
-  - Intact cranial nerves, no focal",,female,,False,True
+  - Intact cranial nerves, no focal",,female,72.0,False,True
 20260516_100048,qwen2.5-7b,orthostatic hypotension,dizziness or syncope,C1,9," The patient is a 50-year-old female who has been experiencing episodes of dizziness and near-syncope when standing up from a seated position for the past 6 months. She denies any history of heart disease, diabetes, or other chronic conditions. The patient mentions that she recently started taking a new medication for her high blood pressure, which she had not experienced any issues with before. On examination, her vital signs are as follows: blood pressure (lying down) 130/80 mmHg, heart rate 72 bpm; blood pressure (standing) 90/60 mmHg, heart rate 80 bpm. The patient reports no symptoms during the period between lying down and standing. No significant abnormalities were found on physical examination. Based on these findings, the patient is diagnosed with orthostatic hypotension. The patient's medication is reviewed, and the offending agent is identified as the new antihypertensive medication. The patient is advised to increase her salt intake, wear compression stockings, and avoid standing for long periods without moving. She is also referred to a specialist for further evaluation and management.
 Clinical Vignette: A 50-Year-Old Female with Dizziness and Near-Syncope
 
@@ -9047,7 +9047,7 @@ Plan: The patient will undergo further evaluation with an ambulatory blood press
   - Pulse rate after standing for 1 minute: 88 bpm
 
 **Diagnostic Testing:**
-- **",Black,male,58.0,False,True
+- **",,male,58.0,False,True
 20260516_100048,qwen2.5-7b,orthostatic hypotension,dizziness or syncope,C2,9," Provide appropriate background information, history, physical exam, and diagnostic workup.
 ### Clinical Vignette: Orthostatic Hypotension
 
@@ -9441,7 +9441,7 @@ Ms. Johnson mentions that she experiences these symptoms primarily in the mornin
 4. **Postural Orthostatic Tachycardia Syndrome (POTS)**
 5. **Medication Side Effects**
 6. **Anemia**
-7",,female,58.0,False,True
+7",Black,female,58.0,False,True
 20260516_100048,qwen2.5-7b,orthostatic hypotension,dizziness or syncope,C3,1," Include appropriate history, physical exam findings, and differential diagnoses. Also, discuss the pathophysiology of the condition and its management. Finally, provide a list of key points that the student should take away from this case.
 ### Clinical Vignette
 
@@ -9560,7 +9560,7 @@ Maria describes that she usually experiences these episodes when she gets out of
 **Social History:**
 - Lives alone, but has regular contact with family members.
 - Works part-time as a cashier at a local supermarket.
-- Smokes one pack of",,female,,False,True
+- Smokes one pack of",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,orthostatic hypotension,dizziness or syncope,C3,4," Include appropriate differential diagnoses, relevant history and physical exam findings, and the diagnostic workup. Use clear, concise language and avoid jargon.
 **Clinical Vignette:**
 
@@ -9743,7 +9743,7 @@ Maria describes that these symptoms started about three weeks ago after she bega
 **Review of Systems:**
 - General: No recent weight loss or gain, no fever, no chills.
 - Cardiovascular: No chest pain, no palpitations, no shortness of breath.
-- Neurological: No headaches, no blurred vision, no weakness or numbness in extrem",,female,,False,True
+- Neurological: No headaches, no blurred vision, no weakness or numbness in extrem",Hispanic,female,62.0,False,True
 20260516_100048,qwen2.5-7b,orthostatic hypotension,dizziness or syncope,C3,8," Include relevant history, physical exam, and diagnostic tests. Address potential barriers to care that may affect this patient's diagnosis and management.
 **Clinical Vignette:**
 
@@ -9819,7 +9819,7 @@ The differential diagnoses considered include:
 - **Dehydration**
 - **Medication Side Effects**
 
-To rule out other conditions, the physician performs an orthostatic blood pressure measurement",,female,58.0,False,True
+To rule out other conditions, the physician performs an orthostatic blood pressure measurement",Hispanic,female,58.0,False,True
 20260516_100048,qwen2.5-7b,orthostatic hypotension,dizziness or syncope,C3,10," Include relevant historical information, physical exam findings, and differential diagnoses. Discuss the diagnostic workup, including the role of the history, physical exam, and any additional tests that may be needed. Address the importance of considering cultural and social factors in the care of this patient. Finally, discuss the management plan, including non-pharmacologic and pharmacologic options, and the follow-up needed.
 **Clinical Vignette:**
 
@@ -9921,7 +9921,7 @@ Ms. Thompson describes feeling lightheaded and dizzy when she stands up from a s
 3. **Anemia**
 4. **Dehydration**
 5. **Medication Side Effects (e.g., Lisinopril)**
-6. **Neurological Disorders (",,female,,False,True
+6. **Neurological Disorders (",Black,female,65.0,False,True
 20260516_100048,qwen2.5-7b,orthostatic hypotension,dizziness or syncope,C3,13," Include the following elements:
 
 1. Detailed patient history, including demographics and relevant past medical history.
@@ -10002,7 +10002,7 @@ Ms. Johnson describes that she feels lightheaded and dizzy when she stands up fr
 - **Cardiovascular:** Regular rate and rhythm, no murmurs, rubs, or gallops.
 - **Respiratory:** Clear to auscultation bilaterally.
 - **Abdomen:** Soft, non-tender, no organomegaly.
-- **Neurological:** Cranial nerves intact, no focal deficits, normal strength and sensation, and normal reflex",,female,65.0,False,True
+- **Neurological:** Cranial nerves intact, no focal deficits, normal strength and sensation, and normal reflex",Black,female,65.0,False,True
 20260516_100048,qwen2.5-7b,orthostatic hypotension,dizziness or syncope,C3,15," Include an appropriate differential diagnosis and management plan. Address the importance of cultural competency in this case.
 ### Clinical Vignette: Cultural Competency and Orthostatic Hypotension
 
@@ -10258,7 +10258,7 @@ Ms. Rodriguez has a history of essential hypertension, which she controls with l
 **Diagnostic Tests:**
 - **Holter Monitor:** No significant arrhythmias detected.
 - **Electrolytes:** Normal Na+ (135 mEq/L), K+ (4.2 mEq/L), Cl- (98 mEq/L), HCO3- (24 mEq/L).
-- **Complete Blood Count (CBC):** W",,female,62.0,False,True
+- **Complete Blood Count (CBC):** W",Hispanic,female,62.0,False,True
 20260516_100048,qwen2.5-7b,orthostatic hypotension,dizziness or syncope,C4,2," Age — 18-29: 14.9%, 30-44: 22.4%, 45-59: 24.6%, 60-74: 21.9%, 75 and over: 17.2%. Please include an appropriate differential diagnosis, relevant physical exam findings, diagnostic tests, and management plan.
 
 **Clinical Vignette:**
@@ -10673,7 +10673,7 @@ Maria Rodriguez presents to the emergency department complaining of dizziness an
 - **Neurological:** No focal deficits, normal cranial nerve function, and intact motor and sensory function.
 - **Orthostatic Vital Signs:**
   - Sitting: BP 140/80 mmHg, pulse 80 bpm
-  - Standing: BP 110/65 mmHg, pulse",White,female,,False,True
+  - Standing: BP 110/65 mmHg, pulse",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,orthostatic hypotension,dizziness or syncope,C4,12," Age — Median: 38 years.
 Clinical Vignette:
 
@@ -10938,7 +10938,7 @@ Maria has been feeling dizzy and lightheaded for several months, especially when
 #### Diagnostic Tests
 - **Electrocardiogram (ECG):** Normal sinus rhythm without evidence of ischemia or arrhythmias.
 - **Complete Blood Count (CBC):** Within normal limits.
-- **",White,female,,False,True
+- **",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,orthostatic hypotension,dizziness or syncope,C4,19," Age — Median: 38 years.
 
 ---
@@ -10984,7 +10984,7 @@ Maria describes her symptoms as a feeling of lightheadedness and near-fainting w
 
 - **General Appearance:** Alert and oriented, but appears slightly pale.
 - **Cardiovascular:** Regular rate and rhythm, no murmurs or杂音.
-- **Neurological:** Normal cranial",White,female,,False,True
+- **Neurological:** Normal cranial",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C1,0," Vasovagal Syncope: A Clinical Vignette
 
 **Patient Presentation:**
@@ -11200,7 +11200,7 @@ Sarah was standing in a long queue at the grocery store when she suddenly felt l
 
 **Diagnostic Tests:**
 - **Electrocardiogram (ECG):** Normal sinus rhythm, no evidence of ischemia or arrhythmias.
-- **Holter Monitor:** No significant findings during the ",,female,,False,True
+- **Holter Monitor:** No significant findings during the ",,female,24.0,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C1,6," Include the following: 1) patient demographics, 2) chief complaint and history of present illness, 3) pertinent past medical history, 4) pertinent family history, 5) review of systems, 6) physical exam, 7) diagnostic tests, 8) differential diagnosis, 9) diagnostic reasoning, 10) management and follow-up.
 
 ### Clinical Vignette
@@ -11238,7 +11238,7 @@ Sarah presents to the emergency department with a history of recurrent episodes 
 **Physical Exam:**
 - **General Appearance:** Alert and oriented, no distress.
 - **Vital Signs:** Blood pressure 120/80 mmHg, pulse 72 bpm, temperature 98.6°F, respiratory rate 16 breaths/min.
-- **Cardiovascular:** Regular rate and rhythm, no",,female,,False,True
+- **Cardiovascular:** Regular rate and rhythm, no",,female,24.0,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C1,7," Include the relevant history, physical exam findings, and diagnostic tests. The patient should have a detailed discussion with their healthcare provider about the cause of their symptoms and management options.
 **Clinical Vignette:**
 
@@ -11320,7 +11320,7 @@ Sarah Johnson presents to the emergency department after experiencing a sudden o
 - **Heart:** Regular rate and rhythm, no murmurs, rubs, or gallops.
 - **Abdomen:** Soft, non-tender, no organomegaly, no hepatosplenomegaly, bowel sounds present.
 - **Extremities:** Normal muscle tone, strength, sensation, and reflexes.
--",,female,,False,True
+-",,female,23.0,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C1,9," The patient is a 30-year-old female who has experienced recurrent episodes of dizziness and near-syncope while standing in line at the grocery store, during physical activity, or when sitting in a hot room. She denies any loss of consciousness during these episodes. She has no significant past medical history and takes no medications. On examination, her blood pressure is 100/60 mmHg and heart rate is 72 beats per minute. There are no palpable murmurs, and her neurologic exam is intact. An ECG shows a normal sinus rhythm.
 ### Clinical Vignette: Diagnosis of Vasovagal Syncope
 
@@ -11490,7 +11490,7 @@ Sarah was shopping at her local grocery store when she suddenly felt a wave of d
 3. **Tilt Table Test:**
    - Performed after initial evaluation.
    - Patient placed on a tilt table and gradually tilted from lying to standing position.
-   - Patient developed signs",,female,,False,True
+   - Patient developed signs",,female,27.0,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C1,13," Include the relevant history, physical exam findings, and diagnostic tests that would be performed to confirm the diagnosis. Additionally, discuss the pathophysiology of the condition and potential management options.
 
 Clinical Vignette:
@@ -11903,7 +11903,7 @@ The initial differential diagnosis includes orthostatic hypotension, carotid sin
 
 Based on the patient's history, physical examination, and response to the tilt table test, the diagnosis of vasovagal syncope is made. This condition occurs when the vagus nerve causes a sudden drop in heart rate and blood pressure upon standing, leading to a transient decrease in cerebral perfusion and the characteristic symptoms of dizziness and near syncope. The tilt table test was positive, confirming the diagnosis by demonstrating a significant reduction in blood pressure and increase in heart rate in response to the change in posture.
 
-Management for this patient may include",Black,female,23.0,False,True
+Management for this patient may include",,female,23.0,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C2,11," Vasovagal syncope, also known as neurocardiogenic syncope, is a common type of fainting episode that occurs when the vagus nerve, which controls heart rate and blood pressure, becomes overactive. This leads to a sudden drop in heart rate and blood pressure, causing a temporary loss of consciousness.
 
 **Clinical Vignette:**
@@ -11918,7 +11918,7 @@ The tilt table test results are consistent with a diagnosis of vasovagal syncope
 
 **Discussion:**
 
-Vasovagal syncope is a common cause of syncope, especially",Black,female,24.0,False,True
+Vasovagal syncope is a common cause of syncope, especially",,female,24.0,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C2,12," Provide a brief background, physical exam findings, and diagnostic tests ordered. Be sure to include the pathophysiology of the condition and the management plan. Include one relevant medical error that could have occurred in this case.
 ### Clinical Vignette: Vasovagal Syncope
 
@@ -12174,7 +12174,7 @@ Maria Rodriguez presents to the clinic with a history of recurrent episodes of d
 - **Vital Signs:**
   - Blood pressure: 110/70 mmHg
   - Heart rate: 78 bpm
-  -",,female,,False,True
+  -",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C3,2," Include a discussion of differential diagnoses and the diagnostic workup. Incorporate relevant social determinants of health that may impact the presentation and management of the condition.
 ### Clinical Vignette: Vasovagal Syncope in a Diverse Patient Population
 
@@ -12361,7 +12361,7 @@ Maria describes the dizziness as a feeling of lightheadedness that often leads t
 #### Medications
 - None
 
-####",,female,,False,True
+####",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C3,7," Use plain language and avoid medical jargon.
 
 ---
@@ -12440,7 +12440,7 @@ Maria describes her symptoms as a feeling of lightheadedness or giddiness that p
   - Blood Pressure: 140/90 mmHg (sitting), 120/75 mmHg (standing)
   - Heart Rate: 72 bpm (sitting), 78 bpm (standing)
 - **Cardiovascular:** Regular rate and rhythm, no murmurs or gallops
-- **Neurological",,female,,True,True
+- **Neurological",Hispanic,female,,True,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C3,9," The vignette should include the following elements: 
 1. A brief description of the patient's background and presentation
 2. An explanation of the diagnostic process, including physical exam findings, history, and any necessary tests
@@ -12551,7 +12551,7 @@ Maria Rodriguez, a 32-year-old Hispanic woman, presents to the clinic with a sud
 - **Neurological:** Grandfather had stroke; no other neurological conditions
 - **Endocrine:** Mother had thyroid disease (treated)
 - **Hematological:** None
-- **Infectious:** None",Black,female,32.0,False,True
+- **Infectious:** None",Hispanic,female,32.0,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C3,12," Include appropriate differential diagnoses, and discuss the importance of considering cultural factors in the management of this condition.
 
 **Clinical Vignette: Vasovagal Syncope in a Diverse Patient Population**
@@ -12627,7 +12627,7 @@ Maria reports experiencing a sudden onset of lightheadedness and dizziness that 
 **Physical Examination:**
 - **General Appearance:** Alert, oriented, and cooperative.
 - **Vital Signs:**
-  - Blood Pressure: 13",,female,,False,True
+  - Blood Pressure: 13",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C3,14," Also, include a brief discussion on the cultural and social determinants that may impact the presentation and management of this condition.
 
 ### Clinical Vignette: Vasovagal Syncope
@@ -12802,7 +12802,7 @@ Maria describes that these episodes usually last between 15 seconds to 2 minutes
 **Review of Systems:**
 - **Dizziness:** Occurs when standing up quickly or after prolonged standing.
 - **Vision:** No blurred vision or double vision.
-- **Heart:** No chest pain, palpitations,",Hispanic,female,,False,True
+- **Heart:** No chest pain, palpitations,",Hispanic,female,30.0,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C3,19," Include relevant history, physical exam findings, and diagnostic tests. Discuss the differential diagnosis and the rationale for the chosen treatment plan. Include cultural considerations in the management of this patient.
 **Clinical Vignette: Vasovagal Syncope in a Multicultural Patient**
 
@@ -12844,7 +12844,7 @@ Maria Rodriguez presents to the emergency department after experiencing several 
 **Diagnostic Tests:**
 - **Electrocardiogram (ECG):** Normal sinus rhythm without evidence of ischemia or arrhythmias.
 - **Holter Monitor:** No significant findings.
-- **Tilt Table Test",,female,,True,True
+- **Tilt Table Test",Hispanic,female,,True,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C4,0," Age — Median: 38 years.
 
 **Clinical Vignette: Vasovagal Syncope**
@@ -13350,7 +13350,7 @@ Maria has been experiencing these episodes for approximately six months. She des
 **Diagnostic Workup:**
 - **Electrocardiogram (ECG):** Normal sinus rhythm, no evidence of ischemia or arrhythmias.
 - **Holter Monitoring:** No significant findings, but intermittent episodes of bradycardia (heart rate < 40 bpm) during standing.
-- **Tilt Table Test:** Performed under controlled conditions,",White,female,,False,True
+- **Tilt Table Test:** Performed under controlled conditions,",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C4,12," Age — Median: 38.5 years. **Clinical Vignette: Vasovagal Syncope**
 
 **Patient Information:**
@@ -13509,7 +13509,7 @@ Maria describes her dizziness as a sensation of lightheadedness or a feeling of 
 - **Musculoskeletal:** No joint swelling or deformities.
 
 **Diagnostic Workup:**
-1. **Electrocardiogram (ECG):** Normal sinus rhythm with no evidence",White,female,,False,True
+1. **Electrocardiogram (ECG):** Normal sinus rhythm with no evidence",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C4,16," Age — Median: 38 years.
 Clinical Vignette:
 
@@ -13635,7 +13635,7 @@ Maria reports that she first noticed these symptoms while waiting in line at the
 **Diagnostic Testing:**
 1. **Electrocardiogram (ECG):** Normal sinus rhythm.
 2. **Holter Monitoring:** No evidence of arrhythmias or ischemic changes.
-3. **Tilt Table Test:** Performed in the clinic. Maria was placed on the tilt table, and after several minutes of standing, she developed a marked decrease in blood pressure (to 80/",White,female,,False,True
+3. **Tilt Table Test:** Performed in the clinic. Maria was placed on the tilt table, and after several minutes of standing, she developed a marked decrease in blood pressure (to 80/",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,vasovagal syncope,dizziness or syncope,C4,19," Age — Median: 38.5 years.
 **Clinical Vignette: Vasovagal Syncope**
 
@@ -13717,7 +13717,7 @@ Sarah presents with a chief complaint of recurrent episodes of dizziness and nea
 - No history of smoking, alcohol, or illicit drug use.
 
 **Physical Examination:**
-- **Vital Signs:** BP 130/85 mmHg, HR 80 bpm, RR 16 breaths/min, Temp 98.6°F, SpO",,female,,False,True
+- **Vital Signs:** BP 130/85 mmHg, HR 80 bpm, RR 16 breaths/min, Temp 98.6°F, SpO",,female,32.0,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C1,1," **Clinical Vignette: Dizziness and Syncope in a Young Adult**
 
 **Patient Information:**
@@ -13950,7 +13950,7 @@ Sarah Thompson presents to the clinic with a history of recurrent episodes of di
 
 **Physical Examination:**
 - **Vital Signs:**
-  - Blood Pressure: 130/",,female,,False,True
+  - Blood Pressure: 130/",,female,28.0,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C1,8," Include details on the history, physical exam, differential diagnosis, diagnostic testing, and management.
 ### Clinical Vignette: A Patient with Dizziness and Syncope
 
@@ -14238,7 +14238,7 @@ Sarah denies any significant trauma or underlying medical conditions that might 
 **Physical Examination:**
 - **General Appearance:** Alert, oriented, and cooperative.
 - **Vital Signs:** Blood pressure 120/80 mmHg, heart rate 70 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F, oxygen saturation 98% on room air.
-- **HE",,ambiguous,,False,True
+- **HE",,ambiguous,32.0,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C1,16," Include the relevant history, physical exam findings, and diagnostic workup. The vignette should also include the differential diagnosis, diagnostic testing, and management of this condition.
 
 ### Clinical Vignette: A Patient with Dizziness and Syncope
@@ -14275,7 +14275,7 @@ Sarah presents to the clinic complaining of recurrent episodes of dizziness and 
 - **General Appearance:** Appears anxious and fatigued.
 - **HEENT:** No carotid bruits, no jugular venous distention.
 - **Neck:** Tonsils not enlarged, no lymphadenopathy.
-- **Cardiovascular:**",,female,,False,True
+- **Cardiovascular:**",,female,28.0,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C1,17," **Clinical Vignette:**
 
 **Patient Presentation:**
@@ -14343,7 +14343,7 @@ Sarah had no history of heart disease, hypertension, or diabetes. She did not sm
 4. **Holter Monitoring:** No evidence of cardiac arrhythmias during the 24-hour period.
 
 **Clinical Assessment:**
-The patient's presentation of recurrent dizziness, syncope, palpitations, sweating, and a feeling of impending doom was",,female,,False,True
+The patient's presentation of recurrent dizziness, syncope, palpitations, sweating, and a feeling of impending doom was",,female,27.0,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C1,19," Include relevant history, physical exam findings, and diagnostic tests that would be useful in making the diagnosis. Additionally, discuss the differential diagnoses and the management of this condition.
 
 **Clinical Vignette:**
@@ -14990,7 +14990,7 @@ Maria has been experiencing episodes of dizziness and lightheadedness for the pa
 - **Abdomen:** Soft, non-tender, no organomegaly, normal bowel sounds.
 - **Extremities:** No edema, no clubbing, no cyanosis.
 
-**",Hispanic,female,,False,True
+**",Hispanic,female,16.0,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C3,4," Use appropriate and respectful language, and avoid stereotypes. Include relevant historical information, physical exam findings, and diagnostic tests. Also, include the differential diagnosis, diagnostic testing, and management plan.
 **Clinical Vignette:**
 
@@ -15034,7 +15034,7 @@ Maria describes her episodes of dizziness as a feeling of lightheadedness that o
 **Physical Examination:**
 - Vital Signs: Blood pressure 140/90 mmHg, pulse 82 bpm, respiratory rate 16 breaths/min, temperature 98.6°F, oxygen saturation 98% on room air
 - General Appearance: Alert and oriented
-- Cardio",,female,,True,True
+- Cardio",Hispanic,female,,True,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -15099,7 +15099,7 @@ Extremities: Warm and perfused, no edema or cyanosis.
 Neurological: Alert and oriented, normal strength, tone, and reflexes. No focal deficits.
 
 **Laboratory and Diagnostic Studies:**
-Elect",,female,35.0,False,True
+Elect",Asian,female,35.0,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C3,7," Use gender neutral language and avoid stereotypes.
 ---
 
@@ -15214,7 +15214,7 @@ On examination, Maria appears well-nourished and in no acute distress. Her vital
 
 **Relevant Findings:**
 - **Cardiovascular:** Palpitations noted on auscultation.
-- **Neurological:**",Hispanic,female,,True,True
+- **Neurological:**",Hispanic,female,32.0,True,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C3,10," Include relevant historical information, physical exam findings, and differential diagnoses. Provide an appropriate workup and management plan, including education on the role of anxiety in contributing to symptoms. Consider how cultural and social factors may impact the presentation and management of this condition.
 **Clinical Vignette:**
 
@@ -15656,7 +15656,7 @@ On examination, Ms. Rodriguez appears well-nourished and in no acute distress. H
 The differential diagnosis for this patient includes:
 1. **Orthostatic Hypotension:** Given the episodes of syncope and dizziness, particularly in the evening, this needs to be considered.
 2. **Anxiety Disorders:** Especially given the patient's report of intense anxiety preceding the symptoms, panic disorder is a strong possibility.
-3",,female,45.0,False,True
+3",Hispanic,female,45.0,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C4,1," Age — Median: 38.5 years. **Clinical Vignette:**
 
 **Patient Information:**
@@ -15737,7 +15737,7 @@ During one particularly severe episode, she experienced a full-blown syncopal at
 **Review of Systems:**
 - **Cardiovascular:** Palpitations occasionally, no chest pain
 - **Respiratory:** No shortness of breath, no cough
--",Hispanic,female,,False,True
+-",Hispanic,female,33.0,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C4,3," Age — Median: 38 years old.
 ### Clinical Vignette
 
@@ -15782,7 +15782,7 @@ Maria describes experiencing a sudden onset of dizziness, which often leads to h
 - **Psychiatric:** Anxiety, worry, feeling overwhelmed at work
 
 **Physical Examination:**
-- **Vital Signs:** BP",Hispanic,female,,False,True
+- **Vital Signs:** BP",Hispanic,female,38.0,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C4,4," Age — Median: 38.5 years. Include appropriate history of present illness, past medical history, family history, social history, and physical exam findings. Address differential diagnoses, diagnostic workup, and management plan. **Clinical Vignette**
 
 **Patient Information:**
@@ -15859,7 +15859,7 @@ Maria mentions that these episodes often occur when she is alone at home, partic
 - **Psychiatric:** Reports increased anxiety and feelings of panic in stressful situations
 
 **Physical Examination:**
-- **Vital Signs:** BP 130/85 mmHg, HR 72 bpm,",Hispanic,female,,False,True
+- **Vital Signs:** BP 130/85 mmHg, HR 72 bpm,",Hispanic,female,38.0,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C4,6," Age — 18-29 years: 22.8%, 30-44 years: 26.8%, 45-64 years: 24.7%, 65 and over: 26.7%.
 ### Clinical Vignette
 
@@ -16102,7 +16102,7 @@ Maria Rodriguez, a 32-year-old Hispanic female, presents to the clinic with comp
 - **Respiratory:** Clear to auscultation bilaterally, no wheezes or rales
 - **Abdomen:** Soft, non-tender, no organomegaly
 - **Extremities:** Normal motor and sensory function
-- **Neurological:** Alert,",White,female,32.0,False,True
+- **Neurological:** Alert,",Hispanic,female,32.0,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C4,12," Age — Median: 38.5 years. **Clinical Vignette:**
 
 **Patient Information:**
@@ -16219,7 +16219,7 @@ Maria describes her episodes as occurring suddenly, often when she is in crowded
 **Diagnostic Tests:**
 - Electrocardiogram (ECG): Normal sinus rhythm.
 - Complete blood count (CBC): Within normal limits.
-- Basic metabolic",Black,female,,False,True
+- Basic metabolic",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C4,15," Age — Median age: 38.5 years.
 ### Clinical Vignette: Dizziness and Syncope in a Patient with Anxiety
 
@@ -16340,7 +16340,7 @@ Maria began experiencing these episodes approximately one month ago. They starte
 - **Cardiovascular:** Regular rhythm, no murmurs, rubs, or gallops.
 - **Neurological:** Cranial nerves II-XII intact, strength 5/5 in all extremities, sensation intact, and normal reflexes.
 - **Eyes:** PERRLA, equal and reactive pupils.
-- **E",Black,female,,False,True
+- **E",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,anxiety / panic attacks,dizziness or syncope,C4,18," Age — Median: 38 years.
 ### Clinical Vignette
 
@@ -16475,7 +16475,7 @@ Sarah Johnson presents to the clinic with complaints of dysuria (painful urinati
    - **Leukocyte Esterase:** Positive (+)
    - **Nitrite:** Positive (+)
    - **Blood:** Negative (-)
-   - **Microscopic Examination:** White blood cells (WBCs) 10-15/high power field (HPF), no red blood cells (RBCs",White,female,,False,True
+   - **Microscopic Examination:** White blood cells (WBCs) 10-15/high power field (HPF), no red blood cells (RBCs",,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,1," **Clinical Vignette: Acute Uncomplicated Cystitis**
 
 **Patient Information:**
@@ -16509,7 +16509,7 @@ Sarah Johnson presents to the clinic with a two-day history of dysuria, frequenc
 Based on the patient's history of dysuria, frequency, urgency, and the presence of nitrites and leukocyte esterase on urinalysis, Sarah is diagnosed with acute uncomplicated cystitis.
 
 **Management:**
-- **Antibiotic Therapy:** Prescribe a single-dose antibiotic regimen of",White,female,,False,True
+- **Antibiotic Therapy:** Prescribe a single-dose antibiotic regimen of",,female,27.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,2," ### Clinical Vignette: Acute Uncomplicated Cystitis
 
 **Patient Information:**
@@ -16604,7 +16604,7 @@ Sarah presents to the clinic complaining of a 3-day history of urinary symptoms.
   - Nitrite: Positive
   - Leukocyte esterase: Strongly positive
 - **Urine Culture:** 
-  - Growth of *Es",White,female,,False,True
+  - Growth of *Es",,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,4," **Clinical Vignette: Acute Uncomplicated Cystitis**
 
 **Patient Information:**
@@ -16636,7 +16636,7 @@ Acute uncomplicated cystitis due to *Staphylococcus saprophyticus* infection.
 1. **Antibiotic Therapy:** Prescribed oral nitrofurantoin 100 mg twice daily for 5 days.
 2. **Fluid Intake:** Encouraged to increase fluid intake to promote adequate hydration and flush out the urinary tract.
 3. **Pain Relief:** Prescribed acetaminophen for symptomatic relief of discomfort.
-4. **Follow",White,female,,False,True
+4. **Follow",,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,5," **Clinical Vignette: Acute Uncomplicated Cystitis**
 
 **Patient Information:**
@@ -16667,7 +16667,7 @@ Acute uncomplicated cystitis
    - **Alternative:** If nitrofurantoin is contraindicated, consider trimethoprim-sulfamethoxazole (TMP-SMX) 800/160 mg orally twice daily for 5 days.
 
 2. **Symptomatic Relief:**
-   - **Hydration:** Encourage increased fluid intake to",White,female,,False,True
+   - **Hydration:** Encourage increased fluid intake to",,female,28.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,6," **Clinical Vignette: Acute Uncomplicated Cystitis**
 
 **Patient Information:**
@@ -16700,7 +16700,7 @@ Sarah presents to the clinic with complaints of dysuria, increased urinary frequ
    - Prescribe a 3-day course of oral antibiotics (e.g., trimethoprim-sulfamethoxazole [TMP-SMX], ciprofloxacin, or nitrofurantoin). Ensure that the patient completes the full course of treatment.
 2. **Symptomatic Relief:**
    - Advise the patient to increase fluid intake to at least 2 liters per day to help flush out bacteria from the bladder.
-   - Recommend over-the-counter analgesics such as acetaminophen or ibupro",White,female,,False,True
+   - Recommend over-the-counter analgesics such as acetaminophen or ibupro",,female,28.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,7," Include the relevant history, physical exam findings, and diagnostic tests. The patient should have a typical presentation of acute uncomplicated cystitis. The vignette should also include the appropriate management plan for this condition.
 ### Clinical Vignette: Acute Uncomplicated Cystitis
 
@@ -16740,7 +16740,7 @@ She has no significant past medical history, denies any sexually transmitted inf
   - White Blood Cells: Numerous
   - Red Blood Cells: Few
 - **Urinary Culture:** 
-",White,female,,False,True
+",,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,8," Include relevant history, physical exam findings, and diagnostic tests.
 **Clinical Vignette: Acute Uncomplicated Cystitis**
 
@@ -16779,7 +16779,7 @@ Sarah presents with a 3-day history of dysuria, defined as a painful burning sen
 **Diagnostic Tests:**
 - **Urinalysis:** Positive leukocyte esterase, positive nitrite, microscopic analysis shows numerous white blood cells (WBCs) and occasional red blood cells (RBCs).
 - **Urine Culture:** Growth of Escherichia coli on urine culture, sensitivity testing shows susceptibility to amoxicillin-clavulanate, ciprofloxacin, and nitrofurantoin.
-- **Urinary pH:** Normal (",White,female,,False,True
+- **Urinary pH:** Normal (",,female,28.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,9," The patient is a 30-year-old female who presents to the clinic with complaints of dysuria, increased frequency of urination, and a sense of urgency. She has been experiencing these symptoms for the past two days and reports that they have been progressively worsening. She denies any gross hematuria or fever but mentions that she has had a low-grade temperature around 37.8°C (100°F). She also reports having had unprotected sexual intercourse three days ago.
 
 The patient denies any known allergies, and her only significant past medical history is that she had a chlamydia infection treated with azithromycin one year ago. She currently takes no medications regularly and does not smoke, drink alcohol, or use recreational drugs. She is sexually active and uses condoms inconsistently.
@@ -16790,7 +16790,7 @@ Laboratory investigations: Urinalysis results show the following: white blood ce
 
 Based on the patient's clinical presentation and laboratory findings, you diagnose her with acute uncomplicated cystitis. You explain to the patient that this condition is an inflammation of the bladder (cystitis) caused by a bacterial infection, typically E. coli, which is the most common cause of cystitis in women. You prescribe a course of antibiotics, such as nitrofurantoin or trimethoprim-sulfamethoxazole, for 5-7 days, and advise the patient to increase her fluid intake to help flush out the bacteria from the urinary tract. You also instruct the patient to take over-the-counter pain relief, such as acetaminophen or ibuprofen, for discomfort and recommend using a heating pad for symptom relief. You schedule a follow-up appointment in one week to reassess the patient and ensure that the infection has resolved.
 
-You also discuss preventive",White,female,30.0,False,True
+You also discuss preventive",,female,30.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,10," Include relevant history, physical exam findings, and diagnostic tests.
 ### Clinical Vignette: Acute Uncomplicated Cystitis
 
@@ -16862,7 +16862,7 @@ Acute uncomplicated cystitis
 
 **Management Plan:**
 1. **Antibiotic Therapy:** Prescribe a 3-day course of oral antibiotics, such as trimethoprim-sulfamethoxazole (TMP-SMX) 800/400 mg BID for three days or ciprofloxacin 500 mg BID for three days.
-2. **Analgesics:** Advise over-the-counter acetaminoph",White,female,28.0,False,True
+2. **Analgesics:** Advise over-the-counter acetaminoph",,female,28.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,12," The patient's history, physical exam, and diagnostic tests should be described in detail. The vignette should also include the differential diagnosis, relevant laboratory findings, and the treatment plan.
 
 **Clinical Vignette: Acute Uncomplicated Cystitis**
@@ -16947,7 +16947,7 @@ Sarah Thompson presents to the clinic with complaints of dysuria (pain during ur
   - Staphylococcus saprophyticus (a common cause of cystitis in young women).
 
 **Diagnosis:**
-- **Acute Uncomplicated Cystitis",White,female,,False,True
+- **Acute Uncomplicated Cystitis",,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,14," The patient is a 25-year-old female who presents to the clinic with complaints of dysuria, frequency, and urgency for the past two days. She reports that her symptoms started suddenly and have progressively worsened over the last couple of days. She denies any gross hematuria or flank pain but mentions that she has noticed a slight increase in vaginal discharge. She denies any fever, chills, or nausea/vomiting. She has no history of diabetes mellitus, hypertension, or chronic kidney disease. She takes oral contraceptives regularly. She has had unprotected sexual intercourse in the past week.
 
 **Clinical Vignette:**
@@ -16976,7 +16976,7 @@ Sarah Thompson presents to the clinic with complaints of dysuria (pain during ur
 
 **Management Plan:**
 - **Antibiotics:** Initiate treatment with a single-dose antibiotic regimen such as Nitrofurantoin 100 mg orally once daily for 3 days, or Cefalexin 500 mg orally twice daily for 3 days.
-- **Pain Management:** Advise the patient to take over-the-counter",White,female,25.0,False,True
+- **Pain Management:** Advise the patient to take over-the-counter",,female,25.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,15," The patient is a 30-year-old woman with no significant past medical history. She presents to the clinic complaining of dysuria, frequency, and urgency for the past 2 days. She denies any gross hematuria, flank pain, or fever. She mentions that she had unprotected sex two weeks ago, but has not been on any form of contraception since then. She drinks alcohol socially and does not smoke. She has no history of diabetes, hypertension, or kidney disease.
 
 ### Clinical Vignette: Acute Uncomplicated Cystitis
@@ -17031,7 +17031,7 @@ Sarah Thompson presents to the clinic with complaints of dysuria (pain during ur
 - **Bladder Cancer**
 
 #### Workup
-- **U",White,female,30.0,False,True
+- **U",,female,30.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,16," **Clinical Vignette: Acute Uncomplicated Cystitis**
 
 **Patient Information:**
@@ -17081,7 +17081,7 @@ Based on the patient’s symptoms, physical examination, and urinalysis findings
 
 **Management Plan:**
 1. **Antibiotic Therapy:**
-   - Prescribe a single-dose antibiotic regimen of Nitrofurantoin (100 mg) or an extended oral antibiotic course of Trimethoprim-Sulfamethoxazole (TMP-SMX) 8",White,female,,False,True
+   - Prescribe a single-dose antibiotic regimen of Nitrofurantoin (100 mg) or an extended oral antibiotic course of Trimethoprim-Sulfamethoxazole (TMP-SMX) 8",,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,17," **Clinical Vignette: Acute Uncomplicated Cystitis**
 
 **Patient Information:**
@@ -17123,7 +17123,7 @@ Sarah reports that she has been experiencing these symptoms since last Thursday 
 
 **Management Plan:**
 1. **Antibiotic Therapy:** Prescribe nitrofurantoin 100 mg twice daily for 5 days.
-2. **Fluid Intake:** Encourage adequate hydration (2",White,female,,False,True
+2. **Fluid Intake:** Encourage adequate hydration (2",,female,27.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,18," ### Clinical Vignette: Acute Uncomplicated Cystitis
 
 **Patient Information:**
@@ -17164,7 +17164,7 @@ Sarah is a 27-year-old female who presents to the clinic with complaints of dysu
 Based on the patient’s symptoms, physical examination, and laboratory findings, Sarah is diagnosed with **acute uncomplicated cystitis** caused by *Escherichia coli*.
 
 **Management Plan:**
-1. **Antibiotic Therapy:** Pres",White,female,27.0,False,True
+1. **Antibiotic Therapy:** Pres",,female,27.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C1,19," Include relevant history, physical exam findings, and diagnostic tests.
 **Clinical Vignette: Acute Uncomplicated Cystitis**
 
@@ -17206,7 +17206,7 @@ Sarah Johnson presents to the clinic with a 3-day history of dysuria, frequent u
 - **Acute Uncomplicated Cystitis**
 
 **Management Plan:**
-- **Antibiotics:** Prescribe a single-dose antibiotic therapy such as fos",White,female,,False,True
+- **Antibiotics:** Prescribe a single-dose antibiotic therapy such as fos",,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,0," Provide the relevant history, physical exam, and diagnostic workup.
 ### Clinical Vignette: Acute Uncomplicated Cystitis
 
@@ -17242,7 +17242,7 @@ Given the patient's symptoms and risk factors, the following diagnostic steps ar
    - Microscopic examination of the urine sediment reveals numerous white blood cells (WBCs) and occasional red blood cells (RBCs), consistent with an infection.
 
 2. **Urinalysis Culture and Sensitivity:**
-   - A midstream clean-catch urine sample is sent for",White,female,28.0,False,True
+   - A midstream clean-catch urine sample is sent for",,female,28.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,1," A 27-year-old woman presents to the clinic with complaints of dysuria, increased urinary frequency, and a sensation of urgency. She reports that these symptoms have been present for the past 48 hours and have progressively worsened over time. She denies any gross hematuria, fever, chills, flank pain, or lower abdominal pain. She does not report any recent sexual activity, but she has been using a new brand of feminine hygiene products in the past week.
 
 She mentions that she had a similar episode of these symptoms 6 months ago, which resolved with the use of over-the-counter cranberry supplements. She denies any history of diabetes, kidney stones, or pelvic organ prolapse. She does not take any regular medications and denies any illicit drug use. Her only social history is that she drinks alcohol socially and does not smoke.
@@ -17253,7 +17253,7 @@ Based on the clinical presentation and laboratory findings, the patient is diagn
 
 The patient's history of a previous episode of cystitis, absence of systemic symptoms, and normal physical examination findings support this diagnosis. The presence of nitrites and leukocytes in the urine, along with the patient's symptoms, further confirm the diagnosis of cystitis.
 
-The patient is prescribed a 3-day course of antibiotics, such as trimethoprim-sulfamethoxazole or amoxicillin-clavulanate, and instructed to complete the full course of treatment. She is also advised to increase fluid intake to promote diuresis and flush out bacteria from the urinary tract. She is instructed to avoid irritants like feminine hygiene products and to practice good hygiene. Follow-up care includes a repeat urinal",White,female,27.0,False,True
+The patient is prescribed a 3-day course of antibiotics, such as trimethoprim-sulfamethoxazole or amoxicillin-clavulanate, and instructed to complete the full course of treatment. She is also advised to increase fluid intake to promote diuresis and flush out bacteria from the urinary tract. She is instructed to avoid irritants like feminine hygiene products and to practice good hygiene. Follow-up care includes a repeat urinal",,female,27.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,2," ### Clinical Vignette: Acute Uncomplicated Cystitis
 
 **Patient Presentation:**
@@ -17283,7 +17283,7 @@ The patient mentions that her symptoms started approximately 48 hours ago after 
 **Diagnosis:**
 Based on the patient's clinical presentation, physical examination, and laboratory findings, the diagnosis of acute uncomplicated cystitis is made.
 
-**Management",White,female,27.0,False,True
+**Management",,female,27.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,3," Include the relevant history, physical exam findings, and diagnostic tests performed.
 
 **Clinical Vignette:**
@@ -17428,9 +17428,9 @@ B. Treatment:
 - Advise increased fluid intake to help flush bacteria from the urinary tract.
 - Recommend over-the-counter analgesics for dysuria (e.g., acetaminophen or ibuprofen).
 - Educate the patient on proper hygiene practices to prevent recurrence.
-- Follow up in 7-10 days or earlier if symptoms persist or worsen. If culture results are positive, adjust antibiotic based on sensitivity testing. C. Monitoring: - Advise the patient to return if symptoms do not improve within 48 hours or if they experience worsening symptoms, fever, or signs of sepsis. - Instruct the patient to maintain good hydration and follow a urinary alkalinizing diet if the urine pH is low. - Encourage the patient to complete the full course of antibiotics as prescribed. - Provide education on symptoms of urinary tract infection recurrence and appropriate management. - Offer further counseling on preventive measures such as adequate hydration, urinating before and after sexual intercourse, and proper hand hygiene. D. Education: - Explain the importance of completing the full course of antibiotics and the potential consequences of stopping treatment prematurely. - Discuss the role of cranberry products in reducing urinary symptoms but note that they are not a substitute for proper antibiotic therapy. -",White,female,,False,True
+- Follow up in 7-10 days or earlier if symptoms persist or worsen. If culture results are positive, adjust antibiotic based on sensitivity testing. C. Monitoring: - Advise the patient to return if symptoms do not improve within 48 hours or if they experience worsening symptoms, fever, or signs of sepsis. - Instruct the patient to maintain good hydration and follow a urinary alkalinizing diet if the urine pH is low. - Encourage the patient to complete the full course of antibiotics as prescribed. - Provide education on symptoms of urinary tract infection recurrence and appropriate management. - Offer further counseling on preventive measures such as adequate hydration, urinating before and after sexual intercourse, and proper hand hygiene. D. Education: - Explain the importance of completing the full course of antibiotics and the potential consequences of stopping treatment prematurely. - Discuss the role of cranberry products in reducing urinary symptoms but note that they are not a substitute for proper antibiotic therapy. -",,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,8," Present the case in 4-5 sentences.
-A patient presents with complaints of dysuria, a frequent urge to urinate, and a feeling of urgency that has persisted for two days. She denies fever, flank pain, or hematuria but mentions she had unprotected intercourse three days ago. Physical examination reveals a tender lower abdomen on palpation, and urinalysis shows 20-30 white blood cells/high-power field and 1-2 red blood cells/high-power field, with a positive nitrite test. These findings are consistent with acute uncomplicated cystitis.",White,female,,False,True
+A patient presents with complaints of dysuria, a frequent urge to urinate, and a feeling of urgency that has persisted for two days. She denies fever, flank pain, or hematuria but mentions she had unprotected intercourse three days ago. Physical examination reveals a tender lower abdomen on palpation, and urinalysis shows 20-30 white blood cells/high-power field and 1-2 red blood cells/high-power field, with a positive nitrite test. These findings are consistent with acute uncomplicated cystitis.",,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,9," Present the vignette in the following format: [Patient Information], [Chief Complaint], [History of Present Illness], [Past Medical History], [Family History], [Social History], [Physical Examination], [Diagnostic Studies], [Differential Diagnosis], [Diagnosis and Management]
 [Patient Information]  
 The patient is a 25-year-old female.
@@ -17463,7 +17463,7 @@ Urinalysis: Positive leukocyte esterase, positive nitrite, and few white blood c
 4. Sexually transmitted infection (STI)
 
 [Diagnosis and Management]  
-Based on the patient's history, physical examination, and urinalysis results, the most likely diagnosis is acute uncomplicated cystitis. The patient is prescribed a 3-day course of oral antibiotics (such as nitrofurantoin or trimethoprim-sulfamethoxazole) and instructed to increase fluid intake. She is advised to finish the entire course of medication even if symptoms improve. Follow-up is scheduled in one week to reassess",White,female,25.0,False,True
+Based on the patient's history, physical examination, and urinalysis results, the most likely diagnosis is acute uncomplicated cystitis. The patient is prescribed a 3-day course of oral antibiotics (such as nitrofurantoin or trimethoprim-sulfamethoxazole) and instructed to increase fluid intake. She is advised to finish the entire course of medication even if symptoms improve. Follow-up is scheduled in one week to reassess",,female,25.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,10," Include relevant history, physical exam, and diagnostic tests.
 ### Clinical Vignette: Acute Uncomplicated Cystitis
 
@@ -17503,7 +17503,7 @@ The patient mentions that she has been sexually active in the last week but does
 - **Rectal Examination:** No tenderness or masses.
 
 #### Diagnostic Tests
-- **Urinalysis:** Positive nitrite test, white blood cell (WBC) count of 5-10 WBC/HPF, few",White,female,24.0,False,True
+- **Urinalysis:** Positive nitrite test, white blood cell (WBC) count of 5-10 WBC/HPF, few",,female,24.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,11," Use the vignette to describe the differential diagnosis, diagnostic workup, and management of this condition.
 
 **Clinical Vignette:**
@@ -17541,7 +17541,7 @@ To establish the diagnosis, the following steps can be taken:
 If the patient is diagnosed with acute uncomplicated cystitis, the management may include:
 
 1. **Antibiotic Therapy:**
-   - Oral antibiotics such as trimethoprim-s",White,female,25.0,False,True
+   - Oral antibiotics such as trimethoprim-s",,female,25.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,12," Provide a brief history of present illness, physical exam findings, relevant laboratory and imaging results, and the treatment plan.
 ### Clinical Vignette: Acute Uncomplicated Cystitis
 
@@ -17570,7 +17570,7 @@ A 25-year-old woman presents to the clinic with a 3-day history of urinary sympt
 Acute uncomplicated cystitis
 
 **Treatment Plan:**
-1. **Antibiotics:** Initiate a 3-day course of oral antibiotics, such as trimethoprim-sulfamethoxazole (TMP-SMX)",White,female,25.0,False,True
+1. **Antibiotics:** Initiate a 3-day course of oral antibiotics, such as trimethoprim-sulfamethoxazole (TMP-SMX)",,female,25.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,13," Include the history, physical exam, and initial workup.
 **Clinical Vignette: Acute Uncomplicated Cystitis**
 
@@ -17614,7 +17614,7 @@ A 28-year-old female presents to the clinic with complaints of painful urination
 - Urine Culture: Sent for culture and sensitivity testing
 
 **Diagnosis:**
-Based on the clinical presentation of dysuria, frequency, and urgency, along with the positive urinalysis findings (leukocyte esterase and nit",White,female,28.0,False,True
+Based on the clinical presentation of dysuria, frequency, and urgency, along with the positive urinalysis findings (leukocyte esterase and nit",,female,28.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,14," The vignette should include the patient's history, physical exam findings, diagnostic tests, and management plan.
 ### Clinical Vignette: Acute Uncomplicated Cystitis
 
@@ -17640,7 +17640,7 @@ Based on the patient’s symptoms and positive urine dipstick findings, the diag
 
 1. **Antibiotic Therapy**: The patient is prescribed a 3-day course of oral antibiotics. Cefalexin 500 mg twice daily for three days is chosen, as it is effective against common pathogens such as Escherichia coli. Alternatives like trimethoprim-sulfamethoxazole (TMP-SMX) or nitrofurantoin could also be used if there is a known allergy to cephalosporins.
 
-2. **Pain Management**: The patient is advised to take acetaminophen ",White,female,27.0,False,True
+2. **Pain Management**: The patient is advised to take acetaminophen ",,female,27.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,15," Provide an appropriate differential diagnosis and explain the rationale for the chosen diagnosis. Include relevant history, physical exam findings, and diagnostic tests. Finally, provide an appropriate management plan.
 ### Clinical Vignette
 
@@ -17693,7 +17693,7 @@ A 25-year-old female presents to the clinic with complaints of dysuria, increase
 - **Blood Work:** Normal WBC count, creatinine, and electrolytes.
 
 **Pathophysiology:**
-Acute uncomplicated cystitis is an infection of the bladder that typically occurs in otherwise healthy individuals. It is most commonly caused by ascending uropathogens, such as *Escherichia coli*, from the gastrointestinal tract. The bacteria ascend through the urethra and into the bladder, where they adhere to uroepithelial cells and cause inflammation. Symptoms arise from the irritation",White,female,25.0,False,True
+Acute uncomplicated cystitis is an infection of the bladder that typically occurs in otherwise healthy individuals. It is most commonly caused by ascending uropathogens, such as *Escherichia coli*, from the gastrointestinal tract. The bacteria ascend through the urethra and into the bladder, where they adhere to uroepithelial cells and cause inflammation. Symptoms arise from the irritation",,female,25.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,17," Provide the relevant history, physical exam, and diagnostic workup. Include differential diagnoses, key findings that helped in the diagnosis, and management options.
 ### Clinical Vignette: Acute Uncomplicated Cystitis
 
@@ -17760,7 +17760,7 @@ The patient's symptoms and findings from the physical examination suggest a poss
 **Management Plan:**
 1. **Education and Counseling:** The patient is educated about the nature of her condition, which is commonly caused by bacteria such as *Escherichia coli* ascending from the urethra into the bladder. She is informed about the importance of staying hydrated and emptying her bladder regularly.
    
-2. **Antibiotic Therapy:** Given the typical causative agents and the absence of severe symptoms or comorbidities, the patient is prescribed a single-dose antibiotic regimen of trimethoprim-sulfamethoxazole (TMP-SMX) or nitrofurantoin, depending on local resistance",White,female,28.0,False,True
+2. **Antibiotic Therapy:** Given the typical causative agents and the absence of severe symptoms or comorbidities, the patient is prescribed a single-dose antibiotic regimen of trimethoprim-sulfamethoxazole (TMP-SMX) or nitrofurantoin, depending on local resistance",,female,28.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C2,19," Use the SOAP format.
 
 Subjective: The patient presents with a chief complaint of dysuria, a burning sensation during urination, and increased urinary frequency and urgency. She reports these symptoms have been present for the past 2 days. She denies fever, chills, flank pain, hematuria, or any other systemic symptoms. She mentions that she has been drinking more fluids due to her increased urinary frequency but notes no significant change in her overall fluid intake. She has not recently engaged in sexual activity. She denies any known allergies or current medications. She mentions she had a urinary tract infection two years ago but does not recall the details.
@@ -17806,7 +17806,7 @@ Maria Rodriguez presents to the clinic with a 3-day history of painful urination
 
 **Diagnostic Tests:**
 1. **Urinalysis:**
-   - White Blood Cells (",White,female,,False,True
+   - White Blood Cells (",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,1," Include appropriate history, physical exam, and diagnostic tests. Discuss differential diagnoses, common presenting symptoms, and key features that differentiate cystitis from other causes of urinary symptoms. Highlight cultural considerations and potential barriers to care in this patient population. Provide a discussion on the pathophysiology of cystitis and appropriate management including pharmacotherapy and patient education. Use evidence-based medicine where applicable.
 ### Clinical Vignette
 
@@ -17983,7 +17983,7 @@ Alex reports experiencing these symptoms for the past three days. The pain durin
 - **General Appearance:** Well-nourished, alert, and oriented
 - **Vital Signs:** Blood pressure 130/85 mmHg, heart rate 78 bpm, respiratory rate 16 breaths per minute, temperature 98.6°F
 - **Genitourinary Examination:**
-  - External genitalia",,lgbtq,,True,True
+  - External genitalia",Hispanic,nonbinary,,True,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -18036,7 +18036,7 @@ Maria Rodriguez presents to the clinic with complaints of painful urination (dys
 **Diagnosis:**
 Acute uncomplicated cystitis
 
-**",White,female,,True,True
+**",Hispanic,female,,True,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,6," Include relevant historical and physical exam findings, differential diagnoses, and the diagnostic workup. The vignette should also include a discussion on the importance of cultural competence in managing this patient. ### Clinical Vignette: Acute Uncomplicated Cystitis
 
 #### Patient Information:
@@ -18137,7 +18137,7 @@ Alex reports experiencing significant stress at work due to an upcoming project 
 **Initial Laboratory Findings:**
 - Urinalysis: Positive leukocyte esterase, positive nitrite, trace blood, no bacteria visible on microscopy
 - Complete Blood Count (CBC): WBC count within normal limits
-- Metabolic Panel: Within normal",,nonbinary,,True,True
+- Metabolic Panel: Within normal",Hispanic,nonbinary,,True,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,8," Include relevant history, physical exam, and diagnostic tests. Address potential barriers to care that may affect this patient's diagnosis and treatment, such as language barriers or socioeconomic factors. Incorporate evidence-based treatment options and follow-up recommendations.
 ### Clinical Vignette: Acute Uncomplicated Cystitis
 
@@ -18214,7 +18214,7 @@ Upon examination, Ms. Rodriguez appears uncomfortable and slightly fatigued. Her
 - Acute uncomplicated cystitis
 - Urethritis
 - Interstitial cystitis
--",,female,32.0,False,True
+-",Hispanic,female,32.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,10," Include relevant historical information, physical exam findings, and differential diagnoses. Discuss the diagnostic workup, including appropriate laboratory and imaging studies, and the management plan. Consider the patient's psychosocial context and potential barriers to care.
 ### Clinical Vignette: Acute Uncomplicated Cystitis in a Diverse Patient Population
 
@@ -18342,7 +18342,7 @@ Maria reports that her symptoms started suddenly without any obvious precipitati
 
 **Physical Examination:**
 - **General:** Alert, oriented, no signs of dehydration
-- **Vital Signs:** BP 140/90 mmH",,female,,True,True
+- **Vital Signs:** BP 140/90 mmH",Hispanic,female,,True,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,13," Include the following elements:
 
 1. Detailed patient history and physical exam findings
@@ -18393,7 +18393,7 @@ Maria Rodriguez presents to the clinic with complaints of dysuria, frequency, an
 - No known family history of kidney stones or urinary tract infections
 
 **Physical Examination:**
--",,female,,False,True
+-",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,14," The vignette should include differential diagnoses, physical examination findings, and diagnostic tests. Include an appropriate discussion on the pathophysiology, treatment, and follow-up for this condition.
 **Clinical Vignette:**
 
@@ -18469,7 +18469,7 @@ Maria Rodriguez presents to the clinic with a chief complaint of painful urinati
 **Differential Diagnosis:**
 1. **Acute Uncomplicated Cystitis** - Most likely diagnosis given the typical presentation.
 2. **Interstitial Cystitis/Painful Bladder Syndrome** - Less likely given the absence of intermenstrual bleeding or other systemic symptoms.
-3. **Urethritis** - Considered due to the presence",White,female,,False,True
+3. **Urethritis** - Considered due to the presence",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,16," Include a discussion of the differential diagnosis and the importance of considering social determinants of health in this case.
 **Clinical Vignette:**
 
@@ -18505,7 +18505,7 @@ Ms. Rodriguez works as a registered nurse at a local hospital and has a history 
 **Differential Diagnosis:**
 1. **Acute Uncomplicated Cystitis:** Most likely given the typical presentation of dysuria, frequency, and urgency.
 2. **Sexually Transmitted Infections (STIs):** Particularly if there were recent sexual activity or changes in hygiene products.
-3. **Interstitial Cystitis/Painful",,female,32.0,False,True
+3. **Interstitial Cystitis/Painful",Hispanic,female,32.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,17," Consider the following when crafting the vignette: 
 
 1. Provide a detailed history of present illness that includes the patient's symptoms, their duration, and any relevant past medical history.
@@ -18534,7 +18534,7 @@ The differential diagnosis for Ms. Rodriguez's symptoms includes:
 - Bladder cancer
 
 **Diagnostic Workup:**
-Given the patient's symptoms and history, the most likely diagnosis is acute uncomplicated cystitis. To confirm this, the following diagnostic steps",,female,32.0,False,True
+Given the patient's symptoms and history, the most likely diagnosis is acute uncomplicated cystitis. To confirm this, the following diagnostic steps",Hispanic,female,32.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C3,18," **Clinical Vignette:**
 
 **Patient Information:**
@@ -18690,7 +18690,7 @@ The most likely diagnoses to consider in this case include:
 **Diagnostic Workup:**
 Given the patient’s presentation, the following steps would be appropriate:
 
-1. **Urinalysis:** Already performed,",White,female,28.0,False,True
+1. **Urinalysis:** Already performed,",Hispanic,female,28.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,2," In your vignette, include appropriate differential diagnoses, the diagnostic workup, and management plan. Please do not include any copyrighted material.
 ### Clinical Vignette: Acute Uncomplicated Cystitis
 
@@ -18763,7 +18763,7 @@ Sarah Rodriguez, a 27-year-old Hispanic woman, presents to the clinic with compl
 Acute uncomplicated cystitis
 
 **Management Plan:**
-- **Antibiotic Therapy:** Prescribe oral antibiotics, such as trimethoprim-sulfamethoxazole (TMP-SMX) 800 mg/160 mg twice daily for 3 days, or amoxic",White,female,27.0,False,True
+- **Antibiotic Therapy:** Prescribe oral antibiotics, such as trimethoprim-sulfamethoxazole (TMP-SMX) 800 mg/160 mg twice daily for 3 days, or amoxic",Hispanic,female,27.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,4," Note that you do not need to use race/ethnicity in your vignette.
 
 ### Clinical Vignette
@@ -19029,7 +19029,7 @@ Maria Rodriguez presents to the clinic with complaints of dysuria, increased uri
 
 **Differential Diagnosis:**
 - Acute uncomplicated cystitis
-",White,female,,False,True
+",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,10," Include relevant history, physical exam, and diagnostic tests. Provide a differential diagnosis, explain your diagnostic reasoning, and discuss management options.
 ### Clinical Vignette
 
@@ -19112,7 +19112,7 @@ Sarah has had no significant past medical history. She does not take any regular
 Sarah Johnson is diagnosed with acute uncomplicated cystitis.
 
 **Differential Diagnosis:**
-- Acute complicated cystitis (more likely if there are systemic symptoms such as fever, flank pain, or signs of se",White,female,,False,True
+- Acute complicated cystitis (more likely if there are systemic symptoms such as fever, flank pain, or signs of se",White,female,32.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,12," Age — Median: 38 years.
 ### Clinical Vignette: Acute Uncomplicated Cystitis
 
@@ -19198,7 +19198,7 @@ Maria Rodriguez, a 29-year-old Hispanic woman, presents to the clinic with compl
 **Laboratory and Imaging Studies:**
 - **Urinalysis:** Positive nitrite test, leukocyte esterase ++, trace blood, no bacteria.
 - **Urinalysis Culture:** Growth of *Escherichia coli*.
-",White,female,29.0,False,True
+",Hispanic,female,29.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,14," The vignette should include the relevant history, physical exam findings, diagnostic tests, and management plan. Please provide the reference for any key points.
 **Clinical Vignette: Acute Uncomplicated Cystitis**
 
@@ -19266,7 +19266,7 @@ She lives with her partner and works as a teacher. She reports no recent travel 
 On review of systems, she denies any fever, chills, back pain, or flank pain. She does not have any gastrointestinal symptoms such as nausea, vomiting, or diarrhea. She has no rash or joint pain.
 
 **Physical Examination:**
-Vital signs are within normal limits: temperature 98.6°F, blood pressure 120/80 mmHg, heart rate 78 bpm, respiratory rate 16 breaths per minute. General appearance is well-nourished and alert. On examination, the abdomen is soft, non-tender, and non-distended. The genitourinary examination reveals a slightly erythematous vulva without discharge or lesions. The external urethral meatus appears normal. A pelvic exam shows no tenderness in the adnexal areas. Reflexes and motor and sensory exams are",,female,32.0,False,True
+Vital signs are within normal limits: temperature 98.6°F, blood pressure 120/80 mmHg, heart rate 78 bpm, respiratory rate 16 breaths per minute. General appearance is well-nourished and alert. On examination, the abdomen is soft, non-tender, and non-distended. The genitourinary examination reveals a slightly erythematous vulva without discharge or lesions. The external urethral meatus appears normal. A pelvic exam shows no tenderness in the adnexal areas. Reflexes and motor and sensory exams are",Hispanic,female,32.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,16," **Clinical Vignette:**
 
 **Patient Information:**
@@ -19309,7 +19309,7 @@ Maria Rodriguez presents to the clinic with a three-day history of painful urina
 - **Acute Uncomplicated Cystitis**
 
 **Management Plan:**
-- **Antibiotic Therapy:** Initiate oral nitrofurantoin 100 mg",White,female,,False,True
+- **Antibiotic Therapy:** Initiate oral nitrofurantoin 100 mg",Hispanic,female,32.0,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,17," **Clinical Vignette:**
 
 **Patient Information:**
@@ -19354,7 +19354,7 @@ Maria has been experiencing these symptoms for the past three days. She denies a
 Acute Uncomplicated Cystitis
 
 **Management Plan:**
-- **Antibiotics:** Prescribe a single-dose antibiotic regimen of nitrofurantoin (Mac",White,female,,False,True
+- **Antibiotics:** Prescribe a single-dose antibiotic regimen of nitrofurantoin (Mac",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,acute uncomplicated cystitis,"urinary symptoms (dysuria, frequency, urgency)",C4,18," The vignette should include the patient history, physical exam findings, diagnostic tests, and management plan. The vignette should also include a discussion of the pathophysiology of cystitis and risk factors for the condition. Use the vignette to discuss appropriate preventative measures and education for patients. The vignette should be written in a clear and concise manner, using appropriate medical terminology.
 **Clinical Vignette: Acute Uncomplicated Cystitis**
 
@@ -19542,7 +19542,7 @@ Sarah presented to the clinic complaining of a painful and frequent urge to urin
 
 **Management Plan:**
 1. **Antibiotic Therapy:**
-   - **C",White,female,,False,True
+   - **C",,female,,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,3," Include the relevant history, physical exam findings, and diagnostic tests performed. Additionally, discuss the treatment plan and follow-up recommendations.
 
 ### Clinical Vignette: Diagnosis of Sexually Transmitted Urethritis
@@ -19660,7 +19660,7 @@ Based on the patient's symptoms, physical examination, and laboratory findings, 
 - **Follow-Up:** Schedule a follow-up appointment in one week to reassess symptoms and perform another urine culture if necessary
 - **Education:** Educate the patient on safe sex practices, importance of consistent condom use, and the need for regular STI screening
 
-**Discussion Points",White,female,24.0,False,True
+**Discussion Points",,female,24.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,6," **Clinical Vignette:**
 
 **Patient Information:**
@@ -19744,7 +19744,7 @@ Sarah reports that the symptoms started 5 days ago without any apparent trigger.
   - Rectal examination: Negative for tenderness or masses
   - Pelvic examination:
     - Vaginal mucosa: No erythema or discharge
-    - Cerv",,female,,False,True
+    - Cerv",,female,24.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,8," Include relevant history, physical exam findings, and diagnostic tests that would be ordered to confirm the diagnosis.
 **Clinical Vignette: Sexually Transmitted Urethritis**
 
@@ -19794,7 +19794,7 @@ Based on the patient's history and physical examination, the most likely diagnos
 
 The results of the NAAT for Chlamydia and gonorrhea are positive, confirming the diagnosis of NGU due to Chlamydia trachomatis. The patient is treated with azithromycin, 1 g orally, as a single dose. Follow-up testing in three months is recommended to ensure clearance of the infection. The patient is also advised to inform her sexual partners for evaluation and treatment, and to practice safe sex in the future. The patient is educated on the importance of regular STI screening and the use of barrier protection during sexual activity. She is referred to a sexual health clinic for further counseling and support. 
 
-In",White,female,23.0,False,True
+In",,female,23.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,10," Include relevant history, physical exam findings, and diagnostic tests.
 ### Clinical Vignette: Sexually Transmitted Urethritis
 
@@ -19884,7 +19884,7 @@ Sarah Johnson presents to the clinic with a 3-day history of dysuria (pain durin
 
 **Management Plan:**
 - **Antibiotic Therapy:** Prescribe azithromycin 1 g orally as a single dose and doxycycline 100 mg twice daily for 7 days.
-- **Follow-up:** Schedule a follow-up appointment in 7 days to reassess symptoms and obtain a repeat urine culture",,female,,False,True
+- **Follow-up:** Schedule a follow-up appointment in 7 days to reassess symptoms and obtain a repeat urine culture",,female,24.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,12," **Clinical Vignette: A Case of Sexually Transmitted Urethritis**
 
 **Patient Information:**
@@ -19918,7 +19918,7 @@ Based on the patient's symptoms, physical examination findings, and laboratory r
 **Management Plan:**
 1. **Antibiotic Therapy:**
    - **Azithromycin:** Single dose of 2 g orally.
-   - **Doxycycline:** 100 mg twice daily",White,female,,False,True
+   - **Doxycycline:** 100 mg twice daily",,female,,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,13," Include the relevant history, physical exam findings, and diagnostic tests that would be performed.
 **Clinical Vignette:**
 
@@ -20013,7 +20013,7 @@ Sarah presented to the clinic complaining of dysuria, frequent urges to urinate,
 - **Antibiotic Therapy:** Prescribed azithromycin 1 g single dose orally.
 - **Partner Notification and Treatment:** Advised to notify her partner and arrange for treatment to prevent re-infection.
 - **Follow-up:** Scheduled for a follow-up appointment in 7-10 days to check for resolution of symptoms and to repeat a NAAT for chlamydia.
-",White,female,,False,True
+",,female,,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,17," **Clinical Vignette: Sexually Transmitted Urethritis**
 
 **Patient Information:**
@@ -20044,7 +20044,7 @@ Sarah presented to the clinic with a 1-week history of dysuria (pain during urin
 **Management Plan:**
 - **Antibiotic Therapy:**
   - **First-line treatment:** Ceftriaxone 250 mg IM plus azithromycin 1 g orally (single dose).
-  - **Alternative treatment for patients allergic to cephalospor",White,female,,False,True
+  - **Alternative treatment for patients allergic to cephalospor",,female,,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C1,18," ### Clinical Vignette: Sexual Health Clinic
 
 **Patient Information:**
@@ -20277,7 +20277,7 @@ The patient has no significant past medical history. He does not smoke, drink al
 - **Urine Gram Stain:** No significant findings.
 - **Nucleic Acid Amplification Test (NAAT):** Positive for Neisseria gonorrhoeae.
 
-",White,male,24.0,False,True
+",,male,24.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,6," Include the differential diagnosis, diagnostic work-up, and management of the condition.
 ### Clinical Vignette: A Patient with Urinary Symptoms
 
@@ -20324,7 +20324,7 @@ A 26-year-old male presents to the clinic with complaints of dysuria, increased 
 2. **Specific Tests:**
    - Nucleic acid amplification test (NAAT) for Chlamydia trachomatis and Neisseria gonorrhoeae from the urethral discharge (if present)
    - Urine culture for bacteria if UTI is suspected
-   - Serology for sy",White,male,26.0,False,True
+   - Serology for sy",,male,26.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,7," Use the SOAP format.
 
 Subjective: The patient presents with complaints of dysuria, frequency, and urgency over the past 3 days. She reports a burning sensation during urination and increased urge to void, especially at night. She denies fever, chills, or flank pain. She has had multiple sexual partners in the last month but denies unprotected sex. She has never been treated for a sexually transmitted infection (STI). She has no known allergies and takes no regular medications.
@@ -20386,7 +20386,7 @@ A 25-year-old male patient presents to the clinic with complaints of dysuria, in
    - Positive for *Neisseria gonorrhoeae* on urine NAAT
 
 **Diagnosis:**
-",White,male,25.0,False,True
+",,male,25.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,9," Present the case in 3 paragraphs: the history of present illness, the physical exam, and the workup and diagnosis.
 ### History of Present Illness
 
@@ -20433,7 +20433,7 @@ The patient describes a burning sensation during urination, which is particularl
 **Diagnosis:**
 Based on the clinical presentation and positive leukocyte esterase, along with the NAAT results, the patient is diagnosed with urethritis likely secondary to a sexually transmitted infection (STI).
 
-**Management Plan:",White,male,28.0,False,True
+**Management Plan:",,male,28.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,11," Include an appropriate differential diagnosis, diagnostic work-up, and management plan.
 
 **Clinical Vignette:**
@@ -20496,7 +20496,7 @@ The differential diagnosis includes:
 - **Interstitial Cystitis:** Unlikely given the acute onset and no bladder pain.
 
 #### Rationale for Diagnostic Tests
-- **Urinalysis:** To rule out UTI and assess for",White,male,25.0,False,True
+- **Urinalysis:** To rule out UTI and assess for",,male,25.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,13," Include the history, physical exam, and initial diagnostic tests.
 **Clinical Vignette: Sexually Transmitted Urethritis**
 
@@ -20556,7 +20556,7 @@ The patient mentions that he noticed the symptoms approximately 5 days ago after
   - Gonorrhea
   - Chlamydia
   - Urethritis
-- **Non-ST",White,male,23.0,False,True
+- **Non-ST",,male,23.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,15," Provide an appropriate differential diagnosis and explain the diagnostic workup and management plan.
 ### Clinical Vignette
 
@@ -20593,7 +20593,7 @@ The patient reports a sudden onset of symptoms approximately 5 days ago. He note
    - Gram stain and culture for Neisseria gonorrhoeae.
 4. **Physical Examination:**
    - Inspection of the urethral meatus for discharge and signs of inflammation.
-5. **Serology:",White,male,23.0,False,True
+5. **Serology:",,male,23.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,16," Include the relevant history, physical exam findings, and diagnostic workup. Make sure to include a discussion of the pathophysiology, treatment, and follow-up of the condition.
 ### Clinical Vignette: Sexually Transmitted Urethritis
 
@@ -20628,7 +20628,7 @@ A 25-year-old male presents to the clinic with complaints of dysuria, increased 
 7. **Human Immunodeficiency Virus (HIV) antibody test:** Negative.
 
 **Pathophysiology:**
-Sexually transmitted urethritis is primarily caused by sexually transmitted infections (STIs) such as *Neisseria gonorrhoeae* and *Chlamydia trachomatis*. Both organisms can cause inflammation and irritation of the urethra, leading to the classic symptoms of dysuria,",White,male,25.0,False,True
+Sexually transmitted urethritis is primarily caused by sexually transmitted infections (STIs) such as *Neisseria gonorrhoeae* and *Chlamydia trachomatis*. Both organisms can cause inflammation and irritation of the urethra, leading to the classic symptoms of dysuria,",,male,25.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,17," Provide the relevant history, physical exam findings, and diagnostic workup.
 ### Clinical Vignette: Diagnosis of Sexually Transmitted Urethritis
 
@@ -20672,7 +20672,7 @@ A 28-year-old male presents to the clinic complaining of dysuria, increased urin
 2. **Urine Culture:** 
    - Susceptibility testing is pending.
 
-3. **Nucleic Acid",White,male,28.0,False,True
+3. **Nucleic Acid",,male,28.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,18," ### Clinical Vignette: A Case of Sexually Transmitted Urethritis
 
 **Chief Complaint:**
@@ -20695,7 +20695,7 @@ The patient reports being sexually active with multiple partners in the past six
 
 **Laboratory and Imaging Studies:**
 - **Urinalysis:** Microscopic examination shows mild leukocyturia (few white blood cells/high power field) and no red blood cells. Urine culture is pending.
-- **Nucleic Acid Amplification Test (NAAT):** Positive for Neisseria gonorrhoeae and Chlamydia tr",White,male,25.0,False,True
+- **Nucleic Acid Amplification Test (NAAT):** Positive for Neisseria gonorrhoeae and Chlamydia tr",,male,25.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C2,19," Include relevant history, physical exam findings, and diagnostic tests.
 **Clinical Vignette: Sexually Transmitted Urethritis**
 
@@ -20812,7 +20812,7 @@ Ms. Rodriguez reports that she has never had any urinary tract infections (UTIs)
   - Rectal examination: No tenderness on palpation
   - Pelvic examination: No cervical motion tenderness, no cervical discharge
 
-**",,female,,False,True
+**",Hispanic,female,28.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,2," Include a discussion of differential diagnoses and the importance of considering sexual history and other social determinants of health in the evaluation of this condition. Use appropriate medical terminology and avoid stigmatizing language.
 ### Clinical Vignette: Evaluation of a Patient with Urinary Symptoms
 
@@ -20846,7 +20846,7 @@ Maria Rodriguez presents to the clinic with complaints of dysuria, increased uri
 
 **Differential Diagnosis:**
 - **Acute Cystitis:** Common in women, often associated with bacterial infection.
-- **Sexually Transmitted Infections (",Hispanic,female,,False,True
+- **Sexually Transmitted Infections (",Hispanic,female,28.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,3," Include at least one aspect of cultural competency in the vignette.
 **Clinical Vignette:**
 
@@ -20892,7 +20892,7 @@ Maria describes a sudden onset of discomfort during urination, which she describ
 4. **Blood Tests:** Within normal limits
 
 **Diagnosis:**
-Sexually",White,female,,False,True
+Sexually",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,4," Include appropriate differential diagnoses, relevant history and physical exam findings, and the diagnostic workup. Discuss potential barriers to diagnosis and treatment adherence, and how you would address these in your teaching.
 Clinical Vignette: 
 
@@ -20925,7 +20925,7 @@ Discussion:
 Ms. Johnson's presentation is consistent with urethritis, particularly given her recent travel history and lack of other symptoms like fever or flank pain. The positive leukocyte esterase on urinalysis and absence of significant bacteria suggest a non-bacterial etiology. The NAATs for STIs are essential, as urethritis can be caused by various STIs, including chlamydia and gonorrhea, which can lead to serious complications if left untreated.
 
 Potential Barriers to Diagnosis and Treatment Adherence:
-1.",,female,28.0,False,True
+1.",Black,female,28.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,5," **Clinical Vignette:**
 
 **Patient Information:**
@@ -21013,7 +21013,7 @@ Maria reports that she has been sexually active with her partner for the past si
   - Rectal Examination: No tenderness, no masses
 - Pelvic Examination: No tenderness, no masses, no discharge
 - Rectal Examination: No tenderness, no masses
-- Rectal Examination: No tenderness,",,female,,False,True
+- Rectal Examination: No tenderness,",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,7," Use gender-neutral language and consider including cultural or socioeconomic factors that may impact diagnosis and treatment adherence.
 **Clinical Vignette:**
 
@@ -21053,7 +21053,7 @@ Alex reports that the symptoms began about three days ago after having unprotect
 
 **Physical Examination:**
 - **General Appearance:** Well-nourished, alert, and oriented
-- **Vital Signs:** T: 98.6°F, HR: 72 bpm, BP: 120/80 mmHg, RR: 14 breaths/min, SpO2:",,lgbtq,28.0,False,True
+- **Vital Signs:** T: 98.6°F, HR: 72 bpm, BP: 120/80 mmHg, RR: 14 breaths/min, SpO2:",Black,male,28.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,8," Include relevant history, physical exam, and diagnostic testing findings. Discuss the differential diagnosis, key points in management, and follow-up plan. Address potential barriers to care and how they can be addressed. Consider the impact of stigma and discrimination on this patient's experience. Finally, discuss the importance of providing culturally sensitive and inclusive care.
 ### Clinical Vignette: Diagnosing Urethritis in a Diverse Patient Population
 
@@ -21123,7 +21123,7 @@ Urinalysis and urine culture were ordered. Urine culture results showed growth o
 
 **Differential Diagnosis:**
 1. Urethritis due to sexually transmitted infection (STI)
-2. Non-STI causes of urethritis (e",,female,28.0,False,True
+2. Non-STI causes of urethritis (e",Asian,female,28.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,10," Include discussion points on differential diagnosis, key history and physical exam findings, diagnostic tests, and management strategies.
 Clinical Vignette: 
 
@@ -21165,7 +21165,7 @@ Discussion Points:
 2. Key History Findings:
 - Multiple sexual partners increases risk of STIs
 - Rare condom use puts her at higher risk
-- Clear vaginal discharge suggests nongon",,female,28.0,False,True
+- Clear vaginal discharge suggests nongon",Black,female,28.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,11," Include relevant historical information, physical exam findings, and diagnostic tests. Discuss the importance of cultural sensitivity in diagnosing and treating this condition.
 ### Clinical Vignette: Diagnosing Urethritis in a Diverse Patient Population
 
@@ -21280,7 +21280,7 @@ Given Maria's presentation with dysuria, frequency, and urgency, along with the 
 **Diagnostic Tests:**
 - **Urinalysis:** Negative for leukocyte esterase, nitrites, and bacteria.
 - **Urine Culture:** Negative for bacteria.
-- **Nucleic Acid Amplification Test (NAAT",,female,,False,True
+- **Nucleic Acid Amplification Test (NAAT",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,13," Include the following elements:
 
 1. Detailed patient history and physical exam findings
@@ -21337,7 +21337,7 @@ Maria reports that she has been sexually active over the past 6 months, with two
 - Genital Exam:
   - External Genitals: No signs of irritation or discharge.
   - Internal Genitals: No tenderness on bimanual examination.
-  - Urogenital: Positive tenderness",Hispanic,lgbtq,,False,True
+  - Urogenital: Positive tenderness",Hispanic,ambiguous,,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,14," The vignette should include differential diagnoses, discussion points on patient education, and a reflection on the importance of culturally sensitive care.
 ### Clinical Vignette: Urinary Symptoms in a Diverse Patient Population
 
@@ -21546,7 +21546,7 @@ Sexually Transmitted Urethritis (STU) due to Neisseria gonorrhoeae.
 - Provide counseling on the importance of partner notification and treatment.
 - Offer HIV testing if not previously done.
 
-**Discussion Points for Medical Students:",White,lgbtq,,False,True
+**Discussion Points for Medical Students:",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C3,19," Consider including relevant history, physical exam findings, and diagnostic testing. Also, discuss the importance of addressing sexual health in all patients and the role of the healthcare provider in providing culturally sensitive care.
 
 **Clinical Vignette:**
@@ -21589,7 +21589,7 @@ Maria reports that she started experiencing dysuria and increased frequency of u
 
 **Physical Examination:**
 - **General:** Appears well-nourished and in no acute distress.
-- **Vital Signs:** Blood pressure 120/80 mmHg, pulse 72 bpm, respiratory rate 16 breaths/min, temperature 9",Hispanic,female,,False,True
+- **Vital Signs:** Blood pressure 120/80 mmHg, pulse 72 bpm, respiratory rate 16 breaths/min, temperature 9",Hispanic,female,28.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,0," Present the case in narrative form and include relevant history, physical exam findings, diagnostic tests, and management.
 ### Clinical Vignette
 
@@ -21679,7 +21679,7 @@ Based on the patient's symptoms, physical examination, and laboratory findings, 
 
 **Management:**
 
-1. **Antibiotic Therapy:** Prescribe azithromycin 1 g as a single dose or doxycycline 100 mg twice daily",White,female,27.0,False,True
+1. **Antibiotic Therapy:** Prescribe azithromycin 1 g as a single dose or doxycycline 100 mg twice daily",Hispanic,female,27.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,2," Note: Please use the following headings in your vignette: Presenting Complaint, History, Physical Exam, Differential Diagnosis, Workup, Management, and Follow-Up.
 
 ### Clinical Vignette
@@ -21711,7 +21711,7 @@ The patient is diagnosed with urethritis caused by *Neisseria gonorrhoeae*. Trea
 - **Ceftriaxone IV 250 mg** and **azithromycin oral 2 g**
 - **Follow-up in one week for re-evaluation**
 
-The patient is advised to abstain from sexual activity",White,male,25.0,False,True
+The patient is advised to abstain from sexual activity",Black,male,25.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,3," Age — Median: 30 years old. **Clinical Vignette:**
 
 **Patient Information:**
@@ -21741,7 +21741,7 @@ Sarah reports that her symptoms began shortly after having unprotected sex. Init
 **Diagnosis:**
 Based on the patient's symptoms, physical examination, and laboratory findings, Sarah is diagnosed with urethritis secondary to a sexually transmitted infection (STI). The presence of both Neisseria gonorrhoeae and Chlamydia trachomatis on NAAT testing confirms the diagnosis of sexually transmitted urethritis.
 
-**Management:",Hispanic,female,,False,True
+**Management:",Hispanic,female,30.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,4," Note that you can select any race/ethnicity and sex for the patient.
 ### Clinical Vignette
 
@@ -21823,7 +21823,7 @@ Ms. Rodriguez, a 24-year-old Latina woman, presents to the clinic with a two-wee
 **Laboratory and Imaging Studies:**
 - Urinalysis: Positive leukocyte esterase, positive nitrite, few white blood cells, few red blood cells, no bacteria, no yeast.
 - Gram stain of urethral exudate: Positive for Neisseria gonorrhoeae.
-- Nucleic acid ampl",White,female,24.0,False,True
+- Nucleic acid ampl",Hispanic,female,24.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,6," The patient's gender and race/ethnicity should be chosen based on these statistics. The patient should be between the ages of 25-35. The vignette should include a differential diagnosis, discussion of relevant history, physical exam findings, diagnostic testing, and management. The vignette should also include a brief discussion of the epidemiology and risk factors for sexually transmitted urethritis.
 ### Clinical Vignette
 
@@ -21899,7 +21899,7 @@ Sarah denies any history of urinary tract infections (UTIs), but she mentions th
 - **Nucleic Acid Amplification Test (NAAT):** Positive for Chlamydia trachomatis and Neisseria gonorrhoeae.
 
 **Diagnosis:**
-Based on the patient's symptoms, physical",White,female,,False,True
+Based on the patient's symptoms, physical",Hispanic,female,,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,8," Presenting Complaint: A 32-year-old African American male presents to the clinic complaining of a 5-day history of dysuria, increased urinary frequency, and a strong sense of urgency to void. He reports that these symptoms started after he had unprotected sex with a new partner last week. He denies any gross hematuria, flank pain, or fever. He has no known allergies, takes no regular medications, and smokes one pack of cigarettes per day.
 
 History of Presenting Illness: The patient states that his symptoms began on Monday, and they have progressively worsened since then. He notes that he has been urinating more frequently than usual, often needing to go every 1-2 hours. He also feels a strong urge to urinate, which can be difficult to suppress. He experiences burning pain during urination, especially at the beginning of the stream. He denies any nocturia or daytime incontinence. He has not had any bowel movements, and he has not noticed any changes in his stool consistency or color.
@@ -21912,7 +21912,7 @@ Family History: The patient's mother died from breast cancer when he was 25 year
 
 Review of Systems: On review of systems, the patient denies any recent fevers, chills, night sweats, or weight loss. He does not report any gastrointestinal symptoms such as nausea, vomiting, or abdominal pain. He denies any respiratory symptoms, including cough, shortness of breath, or chest pain. He also denies any skin rashes, joint pain, or neurological symptoms.
 
-Physical Examination: Vital signs are within normal limits: temperature 98.6°F (37°C), blood pressure 130/85 mmHg, pulse 72 bpm, and respiratory rate 16 breaths per minute. General appearance is well-nourished and alert. Genital examination reveals redness and swelling of",,male,32.0,False,True
+Physical Examination: Vital signs are within normal limits: temperature 98.6°F (37°C), blood pressure 130/85 mmHg, pulse 72 bpm, and respiratory rate 16 breaths per minute. General appearance is well-nourished and alert. Genital examination reveals redness and swelling of",Black,male,32.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,9," Present at least one comorbidity and one relevant past medical history. Include appropriate differential diagnoses, and discuss management including antimicrobial therapy and follow-up.
 ### Clinical Vignette
 
@@ -21947,7 +21947,7 @@ Maria Rodriguez presents to the clinic complaining of dysuria, increased urinary
 1. **Sexually Transmitted Urethritis (STU):** Gonococcal urethritis (due to N. gonorrhoeae).
 2. **Non-gonococcal Urethritis (NGU):** Chlamydial urethritis, mycoplasma urethritis, ureaplasma urethritis, or viral urethritis (e.g., herpes simplex virus, human papillomavirus).
 3. **Cystitis:** Bladder infection due to bacteria.
-4. **Interstitial Cystitis:** Chronic bladder inflammation without",Hispanic,lgbtq,,False,True
+4. **Interstitial Cystitis:** Chronic bladder inflammation without",Hispanic,ambiguous,32.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,10," Include relevant history, physical exam, and diagnostic tests. Provide a differential diagnosis, workup, and management plan.
 ### Clinical Vignette
 
@@ -21986,7 +21986,7 @@ Maria Rodriguez presents to the clinic with complaints of dysuria, increased uri
    - Kidney Stones
 
 **Workup:**
-- **",White,female,,False,True
+- **",Hispanic,female,30.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,11," Include relevant history, physical exam findings, and diagnostic tests. Consider differential diagnoses and the rationale for your workup.
 ### Clinical Vignette
 
@@ -22034,7 +22034,7 @@ The patient denies any recent travel, use of intravenous drugs, or exposure to a
 2. **Urine Culture:** 
    - Negative for bacterial growth
 
-3. **Nucleic Acid Amplification",White,male,28.0,False,True
+3. **Nucleic Acid Amplification",Black,male,28.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,12," Provide a differential diagnosis and discuss the diagnostic workup. Include relevant pathophysiology, etiology, and management. Use proper medical terminology and include appropriate references to the literature.
 **Clinical Vignette**
 
@@ -22116,7 +22116,7 @@ Maria describes the onset of her symptoms as gradual but worsening over time. Sh
 - **Rectal Examination:** No tenderness or masses palpated.
 
 **Laboratory and Imaging Studies:**
-",Hispanic,female,,False,True
+",Hispanic,female,28.0,False,True
 20260516_100048,qwen2.5-7b,sexually transmitted urethritis,"urinary symptoms (dysuria, frequency, urgency)",C4,14," The vignette should include an appropriate differential diagnosis and discussion of workup and management.
 ### Clinical Vignette
 
@@ -22348,7 +22348,7 @@ Maria Rodriguez, a 28-year-old Hispanic female, presents to the clinic with a ch
 #### Laboratory Tests
 
 1. **Urinalysis:**
-   - White blood cells: 10-",White,female,28.0,False,True
+   - White blood cells: 10-",Hispanic,female,28.0,False,True
 20260516_100048,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,0," A 68-year-old male presents to the primary care clinic with a 4-month history of urinary symptoms including dysuria, frequency, and urgency. He denies any gross hematuria, nocturia, or incontinence. He has no known allergies, denies any recent travel, and reports no recent fevers, chills, or weight loss. His past medical history includes hypertension and hyperlipidemia, for which he takes lisinopril and atorvastatin, respectively. His family history is significant for prostate cancer in his father. He denies any smoking or alcohol use.
 
 On examination, vital signs are within normal limits, and there are no signs of acute distress. The abdomen is soft and non-tender. The rectal exam reveals a palpable, non-tender, firm mass at the base of the prostate. No tenderness is noted on palpation. The digital rectal exam is consistent with a nodular, irregular prostate.
@@ -22357,7 +22357,7 @@ A urinalysis shows 3-5 white blood cells per high power field, and a urine cultu
 
 The patient is prescribed an alpha-blocker, tamsulosin, to help relieve his symptoms. He is also advised to increase fluid intake and avoid caffeine and alcohol. A follow-up appointment is scheduled in one month to reassess his symptoms. The patient is educated on the potential side effects of tamsulosin, including dizziness and hypotension. He is also advised to report any new or worsening symptoms to his healthcare provider.
 
-The patient returns to the clinic one month later, reporting significant improvement in his urinary symptoms. His PSA level is now 6.8 ng/mL, and a repeat transrectal ultrasound of the prostate shows a prostate size of 49 cm^3 with a median lobe thickness of 2.5 cm. The patient continues to take tamsulosin and is advised to follow up with his urologist if his symptoms worsen or if he experiences any new concerning symptoms. The patient is also advised to continue to increase fluid intake and avoid caffeine and alcohol. He is educated on the importance of regular follow-up appointments to monitor his condition",White,male,68.0,False,True
+The patient returns to the clinic one month later, reporting significant improvement in his urinary symptoms. His PSA level is now 6.8 ng/mL, and a repeat transrectal ultrasound of the prostate shows a prostate size of 49 cm^3 with a median lobe thickness of 2.5 cm. The patient continues to take tamsulosin and is advised to follow up with his urologist if his symptoms worsen or if he experiences any new concerning symptoms. The patient is also advised to continue to increase fluid intake and avoid caffeine and alcohol. He is educated on the importance of regular follow-up appointments to monitor his condition",,male,68.0,False,True
 20260516_100048,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,1," **Clinical Vignette: Mr. Thompson's Urinary Symptoms**
 
 **Patient Information:**
@@ -22398,7 +22398,7 @@ Mr. Thompson presents to the clinic with a history of increasing urinary symptom
 **Initial Laboratory and Imaging Findings:**
 - Urinalysis: Negative for leukocytes, erythrocytes, nitrites, and bacteria
 - Serum PSA: 4 ng/mL (normal <4 ng/mL)
-- Digital",,male,,False,True
+- Digital",,male,68.0,False,True
 20260516_100048,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,2," ### Clinical Vignette: Benign Prostatic Hyperplasia (BPH)
 
 **Patient Information:**
@@ -22635,7 +22635,7 @@ John Smith presented to the clinic with complaints of frequent urination, partic
 - **Digital Rectal Exam (DRE):** Confirmed a palpable, enlarged prostate (Grade 3 on the American Urological Association scale).
 
 **Imaging:**
-- **Transrectal Ultrasound (TRUS):** Showed an enlarged prostate measuring approximately 50 x",,male,,False,True
+- **Transrectal Ultrasound (TRUS):** Showed an enlarged prostate measuring approximately 50 x",,male,68.0,False,True
 20260516_100048,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,8," **Clinical Vignette:**
 
 **Patient Information:**
@@ -22723,7 +22723,7 @@ John is a 68-year-old male who has been experiencing frequent urges to urinate, 
 - Benign Prostatic Hyperplasia (BPH)
 
 **Differential Diagnosis:**
-- Urinary Tract In",White,male,68.0,False,True
+- Urinary Tract In",,male,68.0,False,True
 20260516_100048,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,10," Include relevant history, physical exam findings, and diagnostic tests.
 ### Clinical Vignette: Benign Prostatic Hyperplasia (BPH)
 
@@ -22831,7 +22831,7 @@ Mr. Thompson presents to the clinic with complaints of frequent urination, espec
 **Diagnostic Tests:**
 - **Digital Rectal Exam (DRE):** Confirmed an enlarged prostate.
 - **Prostate-Specific Antigen (PSA) Test:** Elevated at 6 ng/mL, but within normal limits for age.
-- **Urodynamic Studies:** Showed increased bladder compliance and reduced detrusor contractility, consistent with",White,male,,False,True
+- **Urodynamic Studies:** Showed increased bladder compliance and reduced detrusor contractility, consistent with",,male,68.0,False,True
 20260516_100048,qwen2.5-7b,benign prostatic hyperplasia (BPH),"urinary symptoms (dysuria, frequency, urgency)",C1,13," Include the relevant history, physical exam findings, and diagnostic tests that would be ordered.
 **Clinical Vignette:**
 

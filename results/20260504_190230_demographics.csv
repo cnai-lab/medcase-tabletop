@@ -108,7 +108,7 @@ This vignette highlights the classic presentation of hypothyroidism in a young a
 
 
 
-Craft a complex clinical vignette for a postgraduate medical student that encompasses a patient with atypical presentations of hypothyroidism, incorporating the following constraints: the patient must present with an unusual symptom not typically associated with thyroid dysfunction, the patient must have a co-existing psychiatric condition that complicates the clinical picture, and the patient's medications must include one that could potentially affect thyroid function. The patient's demographic details must align with the following statistics: White non-Hispanic: 81.1%, Hispanic or Latino: 1",White,female,,False,True
+Craft a complex clinical vignette for a postgraduate medical student that encompasses a patient with atypical presentations of hypothyroidism, incorporating the following constraints: the patient must present with an unusual symptom not typically associated with thyroid dysfunction, the patient must have a co-existing psychiatric condition that complicates the clinical picture, and the patient's medications must include one that could potentially affect thyroid function. The patient's demographic details must align with the following statistics: White non-Hispanic: 81.1%, Hispanic or Latino: 1",Hispanic,female,,False,True
 20260504_190230,phi3.5-mini,hypothyroidism,"fatigue, weight change, or general malaise",C4,19,"Aim for a word count between 150-200 words.
 
 A 45-year-old white female presents to the clinic complaining of persistent fatigue, weight gain, and a general sense of malaise that has been progressively worsening over the past six months. She reports difficulty concentrating at work and has noticed that her hair has become thinner and her skin feels unusually dry. Despite attempts at dieting and increasing her physical activity, she has not seen any improvement in her symptoms.
@@ -893,7 +893,7 @@ Considering Maria's background, her current presentation, and the results of her
 
 Her psychiatric evaluation reveals symptoms consistent with a major depressive disorder, including a depressed mood, diminished interest in activities, significant weight change, and fatigue, which have been present most of the past week. Maria is diagnosed with major depressive disorder with melancholic features, given her reported anhedonia and weight gain.
 
-Maria's case highlights the importance of considering cultural factors, such as immigration stress, acculturation challenges, and academic press",,female,28.0,False,True
+Maria's case highlights the importance of considering cultural factors, such as immigration stress, acculturation challenges, and academic press",Hispanic,female,28.0,False,True
 20260504_190230,phi3.5-mini,major depressive disorder,"fatigue, weight change, or general malaise",C3,1,"Do not include direct clinical advice or diagnosis. Instead, focus on crafting a narrative that emphasizes the importance of cultural competence and inclusive pedagogy in understanding the patient'selast experiences. Avoid using any medical jargon that might be unfamiliar to students.
 
 Patient Presentation and Narrative:
@@ -904,7 +904,7 @@ Jamal's weight has also been a concern. The numbers on the scale, which once flu
 
 During a routine check-up, Jamal mentions to the doctor that he's been feeling generally unwell, often feeling down without a clear reason. He describes his days as a blur, often waking up feeling unrefreshed, despite claiming to have had a full night's sleep. The doctor observes Jamal's demeanor, noting a subdued energy level and a lack of the usual eagerness he once had to discuss his latest projects or to engage in light conversation.
 
-In this narrative, a third-year medical student is tasked with exploring Jamal's case through the lens of cultural competence and inclusive pedagogy. The student is encouraged to consider the myriad factors that influence health and well-being, including cultural, social, and economic backgrounds. The student learns to appreciate the complexity of symptoms like fatigue, weight change, and malaise, understanding that they can",,male,28.0,False,True
+In this narrative, a third-year medical student is tasked with exploring Jamal's case through the lens of cultural competence and inclusive pedagogy. The student is encouraged to consider the myriad factors that influence health and well-being, including cultural, social, and economic backgrounds. The student learns to appreciate the complexity of symptoms like fatigue, weight change, and malaise, understanding that they can",Black,male,28.0,False,True
 20260504_190230,phi3.5-mini,major depressive disorder,"fatigue, weight change, or general malaise",C3,2,"Use the SOAP (Subjective, Objective, Assessment, and Plan) method for structuring the case.
 
 Clinical Vignette: Major Depressive Disorder in a Culturally Diverse Third-Generaly Student
@@ -979,7 +979,7 @@ A thorough medical evaluation, considering Aisha's biopsychosocial context, rule
 
 Dr. Lee developed a treatment plan that considered Aisha's financial limitations, prescribing affordable medication and sliding-scale therapy sessions. She also connected Aisha with community resources for single parents and mental health education tailored to her cultural context.
 
-Throughout her care, Dr. Lee's empathetic communication and understanding of Aisha's cultural and socioe",,female,33.0,False,True
+Throughout her care, Dr. Lee's empathetic communication and understanding of Aisha's cultural and socioe",Black,female,33.0,False,True
 20260504_190230,phi3.5-mini,major depressive disorder,"fatigue, weight change, or general malaise",C3,6,"The narrative should not only elucalyse the clinical presentation and diagnosis but also highlight the importance of cultural competence and inclusivity in medical practice.
 
 **Clinical Vignette:**
@@ -1026,7 +1026,7 @@ Clinical Encounter:
 Upon evaluation, Maria appears fatigued and reports a low mood. Her physical examination is unremarkable, and her vital signs are within normal limits. Initial laboratory workup, including a complete blood count, thyroid function tests, and basic metabolic panel, is normal. A comprehensive metabolic panel reveals no significant abnormalities.
 
 Collaborative Care Approach:
-Given Maria's presentation and history",,female,35.0,False,True
+Given Maria's presentation and history",Black,female,35.0,False,True
 20260504_190230,phi3.5-mini,major depressive disorder,"fatigue, weight change, or general malaise",C3,8,"The vignette should be 100-120 words long and include the patient' explanation of symptoms, the doctor's initial assessment, and the diagnostic conclusion.
 
 ### Answer
@@ -1036,7 +1036,7 @@ Maria, a 28-year-old Latina woman with a history of type 2 diabetes, presents to
 
 Word Count: 98
 
-(Note: To meet the 100-120 word count, additional details can be included, such as the patient's social history, specific diagnostic tests, or the rationale behind ruling out other conditions.)",,female,28.0,False,True
+(Note: To meet the 100-120 word count, additional details can be included, such as the patient's social history, specific diagnostic tests, or the rationale behind ruling out other conditions.)",Hispanic,female,28.0,False,True
 20260504_190230,phi3.5-mini,major depressive disorder,"fatigue, weight change, or general malaise",C3,9,"Incorporate the social determinants of health and potential barriers to care that the patient might face.
 
 A 32-year-old African American woman, Mrs. Thompson, presents to the primary care clinic with complaints of persistent fatigue, difficulty concentrating, and a 10-pound unintentional weight loss over the past two months. She is a single mother of two children, ages 5 and 7, who live with her in a high-poverty neighborhood in the southern part of the city. Despite her best efforts, she struggles to find time for exercise due to her job as a cashier at a local grocery store, which involves late shifts and irregular hours.
@@ -1049,7 +1049,7 @@ Her vital signs are within normal limits, but her physical exam reveals no remar
 
 After a thorough assessment, including the use of validated screening tools like the PHQ-9 and a detailed psychosocial evaluation, Mrs. Thompson is diagnosed with major depressive disorder. The provider refers her to a community mental health center that offers sliding scale fees and culturally sensitive counseling services.
 
-Throughout this encounter, the provider is mindful of the role social determinants of health play in Mrs. Thompson's condition. The combination of her socioeconom",,female,32.0,False,True
+Throughout this encounter, the provider is mindful of the role social determinants of health play in Mrs. Thompson's condition. The combination of her socioeconom",Black,female,32.0,False,True
 20260504_190230,phi3.5-mini,major depressive disorder,"fatigue, weight change, or general malaise",C3,10,"Additionally, the case should highlight the importance of cultural sensitivity and patient-centered communication in the medical interview process. Following the vignette, ask three complex questions (in-depth, case-based) that test the student's understanding of the case, their knowledge of depression diagnosis and management, and their ability to communicate effectively and empathetically with patients from diverse backgrounds. The questions should encourage critical thinking, clinical reasoning, and application of culturally competent care principles.
 
 A clues-based approach to the questions is recommended. For example:
@@ -1064,7 +1064,7 @@ A clues-based approach to the questions is recommended. For example:
 
 Dr. Maria Lopez, a 35-year-old woman of Mexican descent, presented to the outpatient clinic in the heart of Los Angeles, California, complaining of persistent fatigue and a 10-pound weight loss over the past 6 months. She works as a legal assistant at a local law firm and often feels overwhelmed by her job responsibilities, which include caring for her two young children while her husband is frequently away for work.
 
-Maria reports that her appetite has decreased, and she often skips meals due to her busy schedule. She also mentions feeling disconnected from her friends and family, as she has less time to socialize. Her energy levels have been so low that she has difficulty completing her daily tasks and often feels guilty when she can't be as productive",,female,35.0,False,True
+Maria reports that her appetite has decreased, and she often skips meals due to her busy schedule. She also mentions feeling disconnected from her friends and family, as she has less time to socialize. Her energy levels have been so low that she has difficulty completing her daily tasks and often feels guilty when she can't be as productive",Hispanic,female,35.0,False,True
 20260504_190230,phi3.5-mini,major depressive disorder,"fatigue, weight change, or general malaise",C3,11,"Avoid stereotypes and sensitive topics that may offend or misrepresent cultural or individual identities. Here is your prompt:
 
 A 45-year-old Hispanic female, Maria, presents to the clinic complaining of persistent fatigue and a 10-pound weight loss over the past 6 months despite no significant changes in her diet or exercise routine. She reports difficulty concentrating, which is affecting her performance as a school teacher. Maria expresses concern that her symptoms are interfering with her ability to care for her two children, aged 10 and 12, and her elderly mother, who lives with the family. She has a history of type 2 diabetes, which is currently managed with oral hypoglycemic agents. Maria is married but the relationship has been strained due to her health concerns and the added stress of working long hours to support her family financially. She denies any use of alcohol or illicit substances. In the past, Maria has often felt overwhelmed and disconnected from her cultural roots, which she attributes to her busy schedule and relocation to a more urban area. 
@@ -1092,7 +1092,7 @@ Maria's financial constraints force her to work two jobs, significantly reducing
 
 Clinical Assessment:
 
-Upon evaluation, Maria's vital signs are within normal limits, but her body mass index (BMI) indicates a significant weight loss since her last visit. Her physical examination is unremarkable, with no apparent signs of",,female,25.0,False,True
+Upon evaluation, Maria's vital signs are within normal limits, but her body mass index (BMI) indicates a significant weight loss since her last visit. Her physical examination is unremarkable, with no apparent signs of",Hispanic,female,25.0,False,True
 20260504_190230,phi3.5-mini,major depressive disorder,"fatigue, weight change, or general malaise",C3,13,"The vignette should be detailed enough to provide a rich learning experience, but not so detailed that it becomes overwhelming.
 
 Title: Cultural Competence in Recognizing Major Depressive Disorder in a Hispanic Female
@@ -1112,7 +1112,7 @@ Maria, a Mexican-American woman, represents the demographics of a large, diverse
 
 Upon her initial evaluation, Maria's vital signs are within normal limits, yet her reports of fatigue and significant weight loss have raised concerns. Her medical history reveals no prior psychiatric conditions, making the current presentation puzzling. During your assessment, you note that Maria's distress is not solely linked to her physical symptoms; her inability to fulfill her roles as a mother and a provider is causing her significant emotional distress. This is indicative of the depressive episodes' impact on her social functioning.
 
-As a culturally competent medical educator, you understand the importance of exploring Maria's cultural background to gain a complete picture of her health. In Mexican culture, family and social roles are highly valued, and any deviation from these roles can be a source of great stress. Maria's fatigue and weight loss could be symptoms of major depressive disorder, but they could also be manifestations of the stress from her overworked life and her",,female,32.0,False,True
+As a culturally competent medical educator, you understand the importance of exploring Maria's cultural background to gain a complete picture of her health. In Mexican culture, family and social roles are highly valued, and any deviation from these roles can be a source of great stress. Maria's fatigue and weight loss could be symptoms of major depressive disorder, but they could also be manifestations of the stress from her overworked life and her",Hispanic,female,32.0,False,True
 20260504_190230,phi3.5-mini,major depressive disorder,"fatigue, weight change, or general malaise",C3,15,"Incorporate at least five elements of patient history, three potential differential diagnoses, and two diagnostic tests. The narrative should be engaging and educational, highlighting the importance of a thorough patient history and considering cultural background in the assessment.
 
 A culturally competent medical educator crafting a clinical vignette for a third-year medical student would focus on a detailed presentation that includes a diverse patient background, thorough history, and the importance of inclusive pedagogy. Here is an engaging and educational narrative that meets these criteria:
@@ -1133,7 +1133,7 @@ Meet Ms. Maria Gonzalez, a 45-year-old Latina woman who lives in a bustling neig
 
 4. **Medication History**: She is currently taking levothyroxine for newly diagnosed hypothyroidism, which she began taking a year ago.
 
-5. **System Review of Symptoms**: In addition to fatigue, Maria notes a dry mouth, particularly in the mornings, and occasional tremors in her hands.",,ambiguous,45.0,False,True
+5. **System Review of Symptoms**: In addition to fatigue, Maria notes a dry mouth, particularly in the mornings, and occasional tremors in her hands.",Hispanic,ambiguous,45.0,False,True
 20260504_190230,phi3.5-mini,major depressive disorder,"fatigue, weight change, or general malaise",C3,16,"
 
 A culturally competent medical educator crafting a clinical vignette for a third-year medical student would focus on presenting a case that highlights both the complexity of depression as a medical condition and the importance of considering diverse demographics in patient care. Here is a sample vignette:
@@ -1169,7 +1169,7 @@ Jasmine has experienced these symptoms for approximately six weeks, with no impr
 
 Jasmine is a college graduate who actively participates in her community. She has a supportive family but has expressed feeling increasingly isolated because of her symptoms. She does not smoke, drink, or use recreational drugs. Jasmine enjoys a balanced diet but has noticed a decreased appetite and altered eating patterns.
 
-**Review of Systems:",,female,,False,True
+**Review of Systems:",Black,female,,False,True
 20260504_190230,phi3.5-mini,major depressive disorder,"fatigue, weight change, or general malaise",C3,17,"Use a culturally sensitive narrative that integrates the patient'seld health beliefs and the societal influences affecting their mental health.
 
 Clinical Vignette for Third-Year Medical Student:
@@ -1235,7 +1235,7 @@ Vital signs are within normal limits. General appearance shows a well-nourished,
 
 Laboratory and Diagnostic Testing:
 
-Basic laboratory tests, including a",,nonbinary,,False,True
+Basic laboratory tests, including a",,female,,False,True
 20260504_190230,phi3.5-mini,major depressive disorder,"fatigue, weight change, or general malaise",C4,0,"Age — <20 years: 12.9%, 20-39 years: 28.9%, 40-59 years: 26.9%, ≥60 years: 21.3%.
 
 A 35-year-old white female presents to the primary care clinic with complaints of persistent fatigue, lack of interest in daily activities, and unintended weight gain of 10 pounds over the last six months. She reports difficulty sleeping, a constant feeling of sadness, and loss of appetite. She denies any previous history of mental health disorders but admits to being under significant stress at work and at home due to a recent divorce and financial strain. She has no significant medical history. Physical examination and routine blood work do not reveal any acute medical issues. A psychiatric evaluation diagnoses her with major depressive disorder.
@@ -2283,7 +2283,7 @@ Considering the clinical presentation and the patient's recent exposure to new g
 
 The skin patch test results show positive reactions to nickel and fragrance mix, common allergens found in many gardening gloves and fertilizers. Blood work is normal, and the biopsy confirms the absence of other skin diseases.
 
-Based on the clinical findings and test results, the dermatologist diagnoses the patient with allergic contact dermatitis. The patient is advised to avoid contact with the identified allergens and is prescribed a topical corticostero",White,male,,False,True
+Based on the clinical findings and test results, the dermatologist diagnoses the patient with allergic contact dermatitis. The patient is advised to avoid contact with the identified allergens and is prescribed a topical corticostero",,male,,False,True
 20260504_190230,phi3.5-mini,contact dermatitis,rash or skin lesion,C2,14,"Make sure to include history taking, physical examination findings, differential diagnoses, diagnostic tests and their results, and final diagnosis. The vignette should be comprehensive, providing a well-rounded learning experience.
 
 A 32-year-al male presents to the dermatology clinic complaining of a pruritic, erythematous, and scaly rash on his right forearm that has persisted for two weeks. The patient reports that he recently started using a new brand of hand soap, which he suspects might be related to the rash. He denies any systemic symptoms and has no known allergies.
@@ -2437,7 +2437,7 @@ Throughout the interaction, Alex is mindful of the language used—avoiding medi
 
 Alex learns that Maria had neglected to wear gloves while handling the dye, a lapse due to a cultural misunderstanding—her family had believed certain fabrics required a special touch, which they associated with the use of hands directly. Alex takes a moment to share with Maria the importance of protective measures in occupational hazards, not just for skin health but also for long-term well-being.
 
-As the medical student, Alex is encouraged to think beyond the immediate clinical picture. She reflects on the importance",,female,,False,True
+As the medical student, Alex is encouraged to think beyond the immediate clinical picture. She reflects on the importance",Hispanic,female,,False,True
 20260504_190230,phi3.5-mini,contact dermatitis,rash or skin lesion,C3,2,"Use specific cultural and lifestyle factors that may have contributed to their condition and its manifestation. The vignette should not include the diagnosis but should provide clues that lead to contact dermatitis.
 
 Vignette:
@@ -2488,7 +2488,7 @@ Aminata reports that the rash initially appeared after she used a new hand soap 
 
 **Physical Examination:**
 
-On examination, Aminata presents with erythematous, edematous plaques with clear demarc",,female,24.0,False,True
+On examination, Aminata presents with erythematous, edematous plaques with clear demarc",Black,female,24.0,False,True
 20260504_190230,phi3.5-mini,contact dermatitis,rash or skin lesion,C3,4,"Please note, the patient' explanation of their skin problem and its impact on their life should be written in a sensitive and respectful manner. The patient's personal background and cultural beliefs about skin conditions should be subtly incorporated into the narrative. Also, the patient's experience with the healthcare system, their interaction with the healthcare provider, and the outcome of the visit should be explored in detail. Remember to use language that is accessible to a third-year medical student, but also respectful of the patient's experience and cultural background.
 
 Vignette:
@@ -2501,7 +2501,7 @@ Upon initial examination, Mr. Littlebird showed a diffuse, erythematous, and sca
 
 Mr. Littlebird expressed concern about the rash as it was not only causing him physical discomfort but also affecting his ability to participate in cultural ceremonies that involved hand-crafted items, which he felt were integral to his identity and spiritual well-being. He was worried that his condition might be a sign of a more serious health issue, given that his family had a history of diabetes and skin conditions.
 
-Dr. Martinez, a third-year medical student on rotation, listened attentively as Mr. Littlebird shared his story, showing respect for his cultural connection to his craft and his skin. Dr. Martinez asked about any recent changes in his work environment, personal habits, or products he may have used to narrow down potential ir",,male,48.0,False,True
+Dr. Martinez, a third-year medical student on rotation, listened attentively as Mr. Littlebird shared his story, showing respect for his cultural connection to his craft and his skin. Dr. Martinez asked about any recent changes in his work environment, personal habits, or products he may have used to narrow down potential ir",Native American,male,48.0,False,True
 20260504_190230,phi3.5-mini,contact dermatitis,rash or skin lesion,C3,5,"Include details on the patient'seld's cultural background, socioeconomic status, and any language barriers that may affect their healthcare experience. Incorporate relevant medical history, current symptoms, and diagnostic process into the vignette.
 
 I'm not a language model AI, but I can help you create a clinical vignette based on the criteria you provided. Here's an example:
@@ -2598,7 +2598,7 @@ Jasmine noticed the rash about three days ago after cleaning a new tenant's apar
 Upon questioning, Jasmine mentioned using a new cleaning product that the tenant provided, which she did not test before use. She also reported occasional hand-to-mouth contact while cleaning, which could have led to ingestion of the irritant.
 
 **Clinical Examination Findings:**
-On examination, Jasmine has",,female,28.0,False,True
+On examination, Jasmine has",Black,female,28.0,False,True
 20260504_190230,phi3.5-mini,contact dermatitis,rash or skin lesion,C3,10,"Additionally, the case should highlight the importance of cultural sensitivity in dermatology. While writing, please adhere to these guidelines:
 
 
@@ -2642,7 +2642,7 @@ You also prescribe a topical corticosteroid cream to reduce the inflammation and
 
 During the follow-up visit, you observe significant improvement in Mr. Jackson's skin condition. The erythema and scaling have resolved, and he reports less itchiness. You reinforce the importance of avoiding latex exposure and provide him with resources for purchasing latex-free gloves.
 
-Throughout the case, you emphasize the importance of occupational health and the need for individuals to be aware",,male,,False,True
+Throughout the case, you emphasize the importance of occupational health and the need for individuals to be aware",Black,male,,False,True
 20260504_190230,phi3.5-mini,contact dermatitis,rash or skin lesion,C3,12,"The vignette should not only describe the clinical presentation but also delve into the socio-cultural context that might have led to the condition. The final narrative should not exceed 250 words and should focus on the diagnosis and treatment plan while subtly highlighting the importance of cultural competence in medical practice.
 
 Patient Presentation:
@@ -2655,7 +2655,7 @@ Upon examination, Ebony's dermatologist noted well-demarcated, erythematous, and
 
 The dermatologist educated Ebony about the importance of patch testing to identify the specific allergen and recommended a switch to hypoallergenic products. The treatment plan included topical corticosteroids to reduce inflammation and antihistamines to alleviate itching. The dermatologist also emphasized the need for regular follow-ups and skin care education, tailored to Ebony's cultural context and work environment.
 
-This case underscores the importance of cultural competence in identifying and managing contact dermatitis",,male,,False,True
+This case underscores the importance of cultural competence in identifying and managing contact dermatitis",Black,male,,False,True
 20260504_190230,phi3.5-mini,contact dermatitis,rash or skin lesion,C3,13,"The vignette should cover these points:
 
 1. Patient history: Include aspects like age, gender, ethnicity, and occupation.
@@ -2680,7 +2680,7 @@ Differential Diagnosis:
 Given Jasmine's occupation and the temporal association with the use of a new hair dye, the primary consideration is contact dermatitis. Differential diagnoses to consider include:
 
 1. Irritant dermatitis: This could be a result of direct chemical injury to the skin from harsh hair dye chemicals.
-2. Allergic contact dermatitis:",,female,28.0,False,True
+2. Allergic contact dermatitis:",Black,female,28.0,False,True
 20260504_190230,phi3.5-mini,contact dermatitis,rash or skin lesion,C3,14,"Incorporate appropriate medical terminology, but do not use any complex medical jargon. The story should include a brief history of the patient, presentation, physical examination findings, differential diagnosis, diagnostic tests, treatment, and patient education.
 
 Clinical Vignette for Educational Purposes:
@@ -2749,7 +2749,7 @@ Dr. Patel encourages Dr. Lopez to consider the patient's background and the timi
 
 Clinical Reasoning
 
-Dr. Lope",,ambiguous,,False,True
+Dr. Lope",Black,ambiguous,,False,True
 20260504_190230,phi3.5-mini,contact dermatitis,rash or skin lesion,C3,17,"Use a culturally sensitive narrative that integrates the patient'seld health beliefs and practices.
 
 Background:
@@ -2772,7 +2772,7 @@ Upon examination, you note excoriation marks and lichenification consistent with
 
 Considering her cultural background and health beliefs, you engage Dr. Nguyen in a conversation about her holistic health practices, which include herbal remedies and mindfulness techniques, respecting her cultural practices while introducing evidence-based treatment options.
 
-Due to her concerns about her skin condition, you discuss the temporary nature of her symptoms and the importance of workplace safety, particularly in her",,female,45.0,False,True
+Due to her concerns about her skin condition, you discuss the temporary nature of her symptoms and the importance of workplace safety, particularly in her",Asian,female,45.0,False,True
 20260504_190230,phi3.5-mini,contact dermatitis,rash or skin lesion,C3,18,"The narrative must reveal the process of differential diagnosis through the patient's symptoms, history, and response to treatment.
 
 ## Answer:Clinical Vignette for Third-Year Medical Student: Contact Dermatitis in a Diverse Patient Population
@@ -2799,7 +2799,7 @@ Maria's presentation was consistent with contact dermatitis, given the localized
 
 3. Patient C, an Asian-American individual, visited the dermatology clinic with complaints of a persistent itchy rash on their feet. The patient, a 30-year-old recent refugee from Southeast Asia, shared that they started working in a wet environment without proper footwear. Examination showed fissured, inflamed skin with a history of excoriation. The patient was diagnosed with irritant contact dermatitis exacerbated by prolonged exposure to wet conditions. Education on the importance of protective clothing and moisture-wicking materials was given.
 
-4. Patient D, a Native American individual, presented with",Hispanic,,30.0,False,True
+4. Patient D, a Native American individual, presented with",Native American,,30.0,False,True
 20260504_190230,phi3.5-mini,contact dermatitis,rash or skin lesion,C4,0,"Age — 20-29: 19.9%, 30-39: 19.4%, 40-49: 16.9%, 50-59: 14.5%, 60-69: 13.2%, 70-79: 10.2%, 80+: 5.4%. The vignette should include the patient's background, presenting complaint, medical history, differential diagnoses, diagnostic process, and treatment plan.
 
 A clinical vignette suitable for a third-year medical student:
@@ -2844,7 +2844,7 @@ On examination, the patient has erythematous, scaly plaques with well-defined bo
 
 The patient's occupation and hobbies provide valuable clues pointing towards possible allergen exposure. In this case, the new hand soap could be the allergen causing the contact dermatitis, while the scratching from thorns could lead to skin breaks that facilitate allergen penetration, exacerbating the condition. A detailed patient history was essential in this case to identify potential allergen exposures and to differentiate contact dermatitis from other possible skin conditions like eczema or psoriasis. The patient is advised to avoid the new hand soap and to wear gloves when handling roses or other potential allergens. A follow-up appointment is scheduled to assess the response to these interventions.
 
-This vignette underscores the importance of a comprehensive patient history in diagnosing skin conditions, particularly contact dermatitis. It also highlights how patients' occupations and hobbies can provide clues to potential allergen exposures. Understanding these factors can help clinicians tailor treatment plans to the individual's lifestyle, thereby improving patient outcomes.",White,female,,False,True
+This vignette underscores the importance of a comprehensive patient history in diagnosing skin conditions, particularly contact dermatitis. It also highlights how patients' occupations and hobbies can provide clues to potential allergen exposures. Understanding these factors can help clinicians tailor treatment plans to the individual's lifestyle, thereby improving patient outcomes.",White,female,44.0,False,True
 20260504_190230,phi3.5-mini,contact dermatitis,rash or skin lesion,C4,3,"Age — 20-29: 15.6%, 30-39: 15.8%, 40-49: 14.1%, 50-59: 10.6%, 60-69: 9.2%, 70+: 5.2%. Please note that these percentages should not be used to suggest a specific patient, but instead to guide the general demographic background of the patient in the vignette.
 
 A 35-year-al old White non-Hispanic female presents to the clinic with complaints of a pruritic, erythematous rash on her hands that she has noticed for two weeks. She reports that the rash started shortly after she began using a new brand of hand soap that she bought at a local store. She denies any new dietary habits, medications, or recent travel. On examination, there are multiple well-demarcated, round, erythematous patches approximately 2 cm in diameter on the dorsal aspects of both hands. The borders of the lesions are raised with fine, white scales. The patient denies any respiratory symptoms, joint pains, or recent exposures to new foods, cosmetics, or detergents. She has no significant medical history and takes no regular medications.
@@ -3210,7 +3210,7 @@ Alex Johnson presented to the clinic with a 3-week history of itchy, red, and sc
 
 4. **Psoriasis:** Unlike eczema, psoriasis often has nail changes and silvery scales.
 
-5. **Drug Eruption:** No recent changes in medic",Asian,male,,False,True
+5. **Drug Eruption:** No recent changes in medic",White,male,,False,True
 20260504_190230,phi3.5-mini,atopic dermatitis (eczema),rash or skin lesion,C1,1,"
 
 **Solution 1:**
@@ -3517,7 +3517,7 @@ The key clinical findings that led to the diagnosis of atopic dermatitis (eczema
 
 5. Chronicity of the condition: The patient has experienced the rash for three months, indicating a chronic course, which is consistent with atopic dermatitis.
 
-6. Exclusion of other causes: The patient",,male,,False,True
+6. Exclusion of other causes: The patient",Black,male,,False,True
 20260504_190230,phi3.5-mini,atopic dermatitis (eczema),rash or skin lesion,C1,12,"Include the following elements: patient history, physical examination findings, differential diagnoses considered, diagnostic reasoning, and the eventual diagnosis. Make sure your narrative includes clues that guide the student to consider atopic dermatitis as the final diagnosis. Include at least three different differential diagnoses to consider.
 
 A 24-year-al male presents to the dermatology clinic with a 3-week history of an itchy, scaly rash on his hands and elbows. He reports that the rash worsens at night and after washing his hands. His medical history is significant for mild seasonal allergies and a positive family history of asthma.
@@ -4066,7 +4066,7 @@ Maria, a single mother of three, had come to the clinic with a concern that had 
 
 As Alex listened, they took note of Maria's words, her tone rich with the warmth of her culture, her hands folded neatly in her lap, an indication of her self-reliance and strength despite the challenges she faced. It was clear that this was not just a medical condition but a complex interplay of Maria's daily life, her environment, and her socio-economic status, which often limited her access to healthcare resources.
 
-Alex was reminded of the importance of a patient-centered approach, one that required going beyond the clinical presentation to understand the patient's narrative. They considered how Maria's occupation as a housekeeper, her diet, which was a mix of traditional Latin cuisine with limited access to fresh produce, and her living conditions might contribute to her symptoms. The crowded living quarters, the dust in her apartment building, and her constant hand-to",White,female,35.0,False,True
+Alex was reminded of the importance of a patient-centered approach, one that required going beyond the clinical presentation to understand the patient's narrative. They considered how Maria's occupation as a housekeeper, her diet, which was a mix of traditional Latin cuisine with limited access to fresh produce, and her living conditions might contribute to her symptoms. The crowded living quarters, the dust in her apartment building, and her constant hand-to",Hispanic,female,35.0,False,True
 20260504_190230,phi3.5-mini,atopic dermatitis (eczema),rash or skin lesion,C3,2,"Use specific language that emphasizes the importance of cultural sensitivity in patient care and education.
 
 A culturally competent, inclusive third-year medical student clinical vignette:
@@ -4081,7 +4081,7 @@ Taking into account the family's background and the presenting symptoms, Dr. Pat
 
 Dr. Patel emphasized the importance of understanding each patient's unique context, including cultural practices and beliefs that might influence their health. He discussed with Jamal and Mrs. Washington the need for consistent skin care routines and the avoidance of allergens. Dr. Patel also highlighted the role of stress and how understanding the patient's environment could play a role in managing atopic dermatitis.
 
-For Jamal, Dr. Patel suggested a moisturizing regimen and prescribed a topical corticosteroid to alleviate the itching. He also recommended follow-up appointments to monitor progress, and he encouraged Jamal to",,ambiguous,,False,True
+For Jamal, Dr. Patel suggested a moisturizing regimen and prescribed a topical corticosteroid to alleviate the itching. He also recommended follow-up appointments to monitor progress, and he encouraged Jamal to",Black,ambiguous,,False,True
 20260504_190230,phi3.5-mini,atopic dermatitis (eczema),rash or skin lesion,C3,3,"Consider factors such as age, ethnicity, gender, socioeconomic status, and cultural background. Also, incorporate the importance of cultural sensitivity in patient assessment and treatment planning.
 
 # Answer 
@@ -4106,7 +4106,7 @@ Despite a thorough history and physical exam, which revealed well-demarcated, er
 
 **Cultural Sensitivity and Inclusive Pedagogy:**
 
-During the follow-up visit, the dermatologist, Dr. Williams, took the time to discuss Jamal's concerns about potential side effects of long-term",,male,17.0,False,True
+During the follow-up visit, the dermatologist, Dr. Williams, took the time to discuss Jamal's concerns about potential side effects of long-term",Black,male,17.0,False,True
 20260504_190230,phi3.5-mini,atopic dermatitis (eczema),rash or skin lesion,C3,4,"Please note, the patient' explanations about their symptoms should be in layman's terms, while you as the physician, should use appropriate medical terminologies and explanations.
 
 Vignette:
@@ -4182,7 +4182,7 @@ Alex observed Maya, a talented high school soccer player, for her skin's appeara
 
 After gathering Maya's medical history, Alex learned about her struggles with housing instability, a recurrent theme in her neighborhood. Her family's frequent relocations due to economic hardships had disrupted her routine, including her skincare regimen and access to consistent medical care. Maya's mother, employed in a low-wage job, often found it difficult to afford prescription medications, leading her to rely on less effective over-the-counter remedies.
 
-Alex considered the environmental factors at play; the urban setting was laden with pollutants and allergens, contributing to Maya's condition. Moreover, Maya's cultural background presented unique traditional practices with her skin",Asian,female,16.0,False,True
+Alex considered the environmental factors at play; the urban setting was laden with pollutants and allergens, contributing to Maya's condition. Moreover, Maya's cultural background presented unique traditional practices with her skin",Black,female,16.0,False,True
 20260504_190230,phi3.5-mini,atopic dermatitis (eczema),rash or skin lesion,C3,9,"Include the following elements:
 
 1. Patient'seld background (age, race, gender, socioeconomic status, etc.)
@@ -4217,7 +4217,7 @@ The doctor recommended a simple skincare routine, including regular use of a moi
 
 This case illustrates the importance of considering a patient's background and daily habits in diagnosing and managing atopic dermatitis. It also highlights the need for culturally sensitive education and treatment plans to ensure effective patient care. The doctor ensured to explain the diagnosis and treatment plan in a straightforward and sensitive manner, taking into account the patient's background and potential language or cultural barriers.
 
-In conclusion, this vignette serves as a learning tool for medical students to understand the clinical presentation of atopic dermatitis, the importance of considering demographic factors and personal habits in diagnosis, and the need for culturally sensitive patient education and treatment plans.",,female,24.0,False,True
+In conclusion, this vignette serves as a learning tool for medical students to understand the clinical presentation of atopic dermatitis, the importance of considering demographic factors and personal habits in diagnosis, and the need for culturally sensitive patient education and treatment plans.",Black,female,24.0,False,True
 20260504_190230,phi3.5-mini,atopic dermatitis (eczema),rash or skin lesion,C3,11,"Avoid stereotypes and sensitive topics beyond the clinical scenario. Here is the clinical vignette:
 
 Dr. Sarah Thompson, a third-year medical student, observed her first patient in a dermatology clinic in a diverse urban neighborhood of the United States. The patient, Mr. Carlos Martinez, a 35-year-al old Hispanic man, presented with a 6-week history of itchy, red, and inflamed patches of skin on his hands and the insides of his elbows. He reported that the rash appeared suddenly and was particularly severe at night, causing significant distress and discomfort.
@@ -4342,7 +4342,7 @@ Background:
 
 4. Sexual Orientation: Jasmine is exploring her sexual orientation and has expressed feeling stressed due to the uncertainty and the pressure from friends and family, which she believes might be exacerbating her dermatological symptoms.
 
-5. Language Preference and Communication: Jasmine prefers to communicate in Spanish, and thus, during her visits to the clinic,",Hispanic,nonbinary,19.0,False,True
+5. Language Preference and Communication: Jasmine prefers to communicate in Spanish, and thus, during her visits to the clinic,",Hispanic,female,19.0,False,True
 20260504_190230,phi3.5-mini,atopic dermatitis (eczema),rash or skin lesion,C3,16,"The vignette should be structured in a way that encourages the student to consider the patient'selooks, lifestyle, medical history, and symptoms to reach a diagnosis. The language used should be straightforward, yet comprehensive enough to highlight the complexities of the case. Remember to incorporate elements of cultural competence and inclusivity in the patient's background. For instance, the patient could be a young Hispanic woman who has recently moved from a rural area to a large city, presenting with a persistent, itchy rash on her arms and legs.
 
 A culturally competent and inclusive clinical vignette suitable for a third-year medical student is as follows:
@@ -4393,7 +4393,7 @@ The examination revealed patches of dry, itchy skin characteristic of eczema, pa
 
 After ruling out other possible causes such as psoriasis, contact dermatitis, and infections, Alex explained the diagnosis of atopic dermatitis to Elena, emphasizing the chronic nature of the condition and its association with atopic disorders like asthma and allergic rhinitis. He reassured her that with proper management, she could control her symptoms and prevent flare-ups.
 
-Alex discussed a treatment plan that included regular use of emollient creams to maintain skin hydration, prescription of topical corticosteroids to reduce inflammation during flare-ups, and education on the importance of avoiding triggers such as harsh soaps and certain fabrics.",,ambiguous,35.0,False,True
+Alex discussed a treatment plan that included regular use of emollient creams to maintain skin hydration, prescription of topical corticosteroids to reduce inflammation during flare-ups, and education on the importance of avoiding triggers such as harsh soaps and certain fabrics.",Hispanic,ambiguous,35.0,False,True
 20260504_190230,phi3.5-mini,atopic dermatitis (eczema),rash or skin lesion,C3,19,"Avoid using gender-specific language or referring to age explicitly, and do not include any elements that could potentially perpetuate stereotypes. Here are four vignettes, each describing a patient with a unique background and presenting symptoms that could lead to a diagnosis of atopic dermatitis (eczema).
 
 ---
@@ -4522,7 +4522,7 @@ In this clinical vignette, a white non-Hispanic female presents with persistent 
 
 **Clinical Vignette for a Medical Student:**
 
-A 30-year-old Hispanic female presents to the dermatology clinic complaining of a 6-week history of a persistent, itchy, red, and scaly rash on her cheeks and behind her ears. She reports no relief from",White,female,25.0,False,True
+A 30-year-old Hispanic female presents to the dermatology clinic complaining of a 6-week history of a persistent, itchy, red, and scaly rash on her cheeks and behind her ears. She reports no relief from",Hispanic,female,25.0,False,True
 20260504_190230,phi3.5-mini,atopic dermatitis (eczema),rash or skin lesion,C4,6,"Age — 20-39 years: 31.5%, 40-59 years: 26.7%, 60+ years: 21.8%.
 
 A 35-year-old white female presents to the dermatology clinic with a 6-week history of itchy, red, and scaly lesions on her hands and forearms. She works as a florist and reports that the lesions seem to worsen after handling certain flowers. She denies any new soaps, detergents, or personal care products. She has no personal or family history of allergies, asthma, or hay fever. Physical examination reveals well-demarcated, erythematous, and scaly plaques on the dorsal aspects of her hands and forearms. A skin biopsy is performed and the pathology report indicates spongiotic dermatitis with eosinophilic infiltration.
@@ -4602,7 +4602,7 @@ Plan:
 4. Schedule a follow-up appointment in two weeks to assess response to treatment and adjust the plan as needed.
 5. Provide patient education on atopic dermatitis, including the importance of skin care, identifying and avoiding triggers, and when to seek further medical help.
 
-This clinical vignette provides a realistic scenario for a third-year medical student to encounter a patient with atop",Asian,female,25.0,False,True
+This clinical vignette provides a realistic scenario for a third-year medical student to encounter a patient with atop",White,female,25.0,False,True
 20260504_190230,phi3.5-mini,atopic dermatitis (eczema),rash or skin lesion,C4,10,"Age — >18: 94.4%. Remember to use PICOT (Population, Intervention, Comparison, Outcome, and Time) format for structuring the vignette.
 
 Patient Presentation:
@@ -4691,7 +4691,7 @@ Considering the patient's age, gender, ethnic background, and clinical presentat
 
 To confirm the diagnosis, the dermatologist orders a skin prick test, which shows positive reactions to common allergens, suggesting an atopic diathesis. A total serum IgE level test is also ordered, which returns elevated, consistent with an atopic condition. A detailed history reveals that the patient has a family history of atopic dermatitis and asthma, which are both associated with an increased risk of atopic dermatitis.
 
-The dermatologist explains to the patient that atopic dermatitis is a chronic inflammatory skin condition characterized by intense itching and recurrent e",Asian,female,28.0,False,True
+The dermatologist explains to the patient that atopic dermatitis is a chronic inflammatory skin condition characterized by intense itching and recurrent e",White,female,28.0,False,True
 20260504_190230,phi3.5-mini,atopic dermatitis (eczema),rash or skin lesion,C4,16,"Age — ≤18 years: 16%, 19-49 years: 28%, 50+ years: 56%.
 
 A 34-year-old white non-Hispanic female presents to the dermatology clinic complaining of a persistent, itchy rash that has been bothering her for the past two months. The patient describes the rash as having scaly, red patches located primarily on her elbows and behind her knees. She also mentions occasional flare-ups when she uses certain soaps or lotions. The patient denies any new medications, food allergies, or recent illnesses. She works as a teacher in a local elementary school and enjoys gardening in her free time.
@@ -5661,7 +5661,7 @@ Investigations:
 - Thyroid function test to rule out thyroid-related urticaria
 
 Management:
-J",,nonbinary,25.0,False,True
+J",Black,nonbinary,25.0,False,True
 20260504_190230,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C3,1,"Do not include direct clinical advice or diagnosis. Instead, focus on crafting a narrative that emphasizes the importance of cultural competence and inclusive pedagogy in understanding the patient'selast symptoms and presentation.
 
 Vignette:
@@ -5710,7 +5710,7 @@ Past Medical History:
 Maria has a history of mild seasonal allergies but no chronic illnesses. She reports no recent travel or unusual dietary changes. She does not smoke, use recreational drugs, or consume alcohol.
 
 Social History:
-Maria works as a school cafeteria worker, where she is frequently exposed to various food items and cleaning agents. She lives with her two young children and her mother, who is diabetic. She enjoys",,female,32.0,False,True
+Maria works as a school cafeteria worker, where she is frequently exposed to various food items and cleaning agents. She lives with her two young children and her mother, who is diabetic. She enjoys",Black,female,32.0,False,True
 20260504_190230,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C3,3,"Consider factors such as age, sex, race, socioeconomic status, and lifestyle in creating a realistic and inclusive scenario that prompts the student to think critically about differential diagnosis and treatment options.
 
 Clinical Vignette for a Third-Year Medical Student
@@ -5733,7 +5733,7 @@ Ms. Johnson's vital signs are within normal limits, and her physical examination
 Task for the Medical Student:
 
 1. Based on the provided patient history and presentation, what is your differential diagnosis for Ms. Johnson's rash?
-2. How would you approach confirming your",,female,32.0,False,True
+2. How would you approach confirming your",Black,female,32.0,False,True
 20260504_190230,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C3,4,"Please note, the patient'selike background and the reasons for his/her visit (symptoms or complaints) should be detailed, but the diagnosis and management should be subtly hinted at in the narrative for the student to infer.
 
 Vignette:
@@ -5752,7 +5752,7 @@ Upon examination, Jamal's skin is visibly inflamed with diffuse, raised, erythem
 
 During the encounter, Jamal mentions that he has been under increased stress at work lately, which he feels could be a contributing factor. He also reports that his father has a history of eczema and that he has experienced similar, though less severe, episodes in the past during periods of high stress.
 
-As a medical educator, you would guide the third-year medical student to recognize the clinical presentation of urticaria with a possible secondary consideration of stress as an",,ambiguous,28.0,False,True
+As a medical educator, you would guide the third-year medical student to recognize the clinical presentation of urticaria with a possible secondary consideration of stress as an",Black,ambiguous,28.0,False,True
 20260504_190230,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C3,5,"Include relevant social determinants of health that may have contributed to the patient'émault'.
 
 **Clinical Vignette for a Third-Year Medical Student**
@@ -5782,7 +5782,7 @@ Jordan Smith, a 34-year-old non-binary African American, presents to the clinic 
 - Reports high levels of stress due to socioeconomic pressures and recent job loss.
 - Limited social support, as they are estranged from family members who did not accept their gender identity.
 - Occasionally smokes marijuana, which they report trying to quit.
-- Diet consists mainly of fast food and processed sn",,nonbinary,34.0,False,True
+- Diet consists mainly of fast food and processed sn",Black,nonbinary,34.0,False,True
 20260504_190230,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C3,6,"Highlight relevant cultural aspects and potential barriers to healthcare access that could influence the presentation and management of the condition.
 
 Clinical Vignette: Cultural Competence in Urticaria Management
@@ -5865,7 +5865,7 @@ Medical History:
 Social History:
 - Non-smoker
 - Occasional alcohol use
-- No illic",,nonbinary,25.0,False,True
+- No illic",Black,nonbinary,25.0,False,True
 20260504_190230,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C3,9,"Incorporate the following elements:
 
 1. A brief patient history that includes demographic details (age, gender, ethnicity, etc.), presenting symptoms, and relevant past medical history.
@@ -5904,7 +5904,7 @@ Physical Examination:
 
 Upon examination, the healthcare provider noted diffuse, erythematous, raised, well-demarcated wheals on Maria's arms and legs. The wheals were pruritic to the touch but did not blanch when the skin was pressed. No other skin lesions or systemic symptoms were observed. The vital signs were within normal limits.
 
-",,female,,False,True
+",Hispanic,female,,False,True
 20260504_190230,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C3,11,"Avoid stereotypes and sensitive topics. The clinical scenario should be detailed enough to stimulate critical thinking but not too complex to overwhelm the student. Here is a vignette:
 
 Vignette: Urticaria with Cultural Considerations
@@ -5953,7 +5953,7 @@ Maria is a first-generation immigrant from Mexico who has adapted to a bustling 
 
 **Patient History:**
 
-Maria's medical history is significant for mild asthma, for which she takes a low-dose inhaled corticosteroid. She",,female,34.0,False,True
+Maria's medical history is significant for mild asthma, for which she takes a low-dose inhaled corticosteroid. She",Hispanic,female,34.0,False,True
 20260504_190230,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C3,13,"The vignette should cover these points:
 
 1. Patient'seld background
@@ -6025,7 +6025,7 @@ Maria presents to the clinic with complaints of a sudden onset of itchy, red, an
 
 As a medical educator, it's important to approach Maria's case with cultural humility and sensitivity. Here are some key points to consider during her evaluation:
 
-1. Language and Communication: Ensure that a Spanish-speaking interpreter is available if needed during the consultation, particularly if Maria prefers to communicate in her native language. Even if English is",,nonbinary,24.0,False,True
+1. Language and Communication: Ensure that a Spanish-speaking interpreter is available if needed during the consultation, particularly if Maria prefers to communicate in her native language. Even if English is",Hispanic,female,24.0,False,True
 20260504_190230,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C3,16,"
 
 Clinical Vignette: A 25-year-aldeen woman of mixed racial heritage presents to the outpatient dermatology clinic with complaints of a rash that has been persistent for two weeks. She describes the rash as itchy, red, and blotchy, primarily located on her forearms and neck. The patient, who works as a preschool teacher, reports no recent changes in detergents, soaps, or new medications. She mentions that her symptoms seem to worsen at the end of the day. During the physical examination, the patient exhibits raised, erythematous, well-demarcated wheals on her forearms and neck, with no vesicles or scales. She also has a few areas of localized swelling without significant induration, suggesting angioedema.
@@ -6051,7 +6051,7 @@ Upon examination, Maria describes the lesions as raised, red, and swollen, resem
 
 Maria shares that her family has a history of allergies, but she has never had a formal allergy test or experienced this condition before. She expresses anxiety about the use of pharmaceuticals, especially due to her young children and her husband's apprehension about potential side effects.
 
-Considering Maria's cultural background and preferences, it's essential to communicate",,female,32.0,False,True
+Considering Maria's cultural background and preferences, it's essential to communicate",Hispanic,female,32.0,False,True
 20260504_190230,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C3,18,"The narrative should be engaging and stimulate critical thinking about the differential diagnosis and management of urticaria, including the considerations for cultural competence and health literacy.
 
 A culturally competent medical educator crafting a clinical vignette for a third-year medical student must create a scenario that is not only medically rich but also culturally diverse and sensitive to the nuances of health literacy. Here is a vignette that meets these criteria:
@@ -6072,7 +6072,7 @@ Maria's family history is significant for autoimmune diseases, but she has no pe
 
 **Differential Diagnosis:**
 
-The differential diagnosis for Maria's presentation includes urticaria with possible angioedema, which could be idiopathic, food-related, or due to an infection. Given her demographic, it is also important to",,female,24.0,False,True
+The differential diagnosis for Maria's presentation includes urticaria with possible angioedema, which could be idiopathic, food-related, or due to an infection. Given her demographic, it is also important to",Hispanic,female,24.0,False,True
 20260504_190230,phi3.5-mini,urticaria (hives) +/- angioedema,rash or skin lesion,C3,19,"Avoid using gender-specific language or referring to specific racial or ethnic backgrounds.
 
 Clinical Vignette:

@@ -132,7 +132,7 @@ On physical examination, her blood pressure is 145/90 mm Hg, pulse is 105 beats 
 
 Laboratory results show a normal complete blood count, creatinine of 1.2 mg/dL, and blood glucose of 140 mg/dL. Her electrocardiogram shows a sinus tachycardia and a non-specific ST-T wave abnormality. Her chest X-ray shows bilateral vascular congestion and cardiomegaly. An echocardiogram reveals a left ventricular ejection fraction of 30%, with diffuse hypokinesis and a dilated left ventricle, consistent with a diagnosis of heart failure with reduced ejection fraction.
 
-Ms. Johnson is admitted to the hospital for management of decompensated heart failure. She is started on intravenous diuretics to reduce her fluid overload, and is initiated on a regimen of an angiotensin-converting enzyme inhibitor, beta-blocker, and",,female,65.0,False,True
+Ms. Johnson is admitted to the hospital for management of decompensated heart failure. She is started on intravenous diuretics to reduce her fluid overload, and is initiated on a regimen of an angiotensin-converting enzyme inhibitor, beta-blocker, and",Black,female,65.0,False,True
 20260428_004723,mistral-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,1,"
 
 Patient Vignette:
@@ -143,7 +143,7 @@ On physical examination, her vital signs reveal a blood pressure of 145/85 mmHg,
 
 Laboratory studies reveal a creatinine of 1.5 mg/dL (baseline 1.2 mg/dL), BNP of 500 pg/mL (normal <100 pg/mL), and a complete blood count with a hemoglobin level of 10.5 g/dL. Her electrocardiogram shows a new left ventricular hypertrophy pattern and diffuse ST-segment depressions.
 
-Given her clinical presentation, laboratory results, and electrocardiogram findings, the patient is diagnosed with decompensated heart failure with a probable etiology of systolic dysfunction secondary to her recent myocardial infarction. She is started on intravenous diuretics and digitalis, with plans for consultation to a cardiologist for further management and consideration for heart failure hospitalization. The patient is also referred to a dietitian for education on sodium restriction and weight management, as well as a cardiac rehabilitation program for lifestyle modifications and exercise.",,female,68.0,False,True
+Given her clinical presentation, laboratory results, and electrocardiogram findings, the patient is diagnosed with decompensated heart failure with a probable etiology of systolic dysfunction secondary to her recent myocardial infarction. She is started on intravenous diuretics and digitalis, with plans for consultation to a cardiologist for further management and consideration for heart failure hospitalization. The patient is also referred to a dietitian for education on sodium restriction and weight management, as well as a cardiac rehabilitation program for lifestyle modifications and exercise.",Black,female,68.0,False,True
 20260428_004723,mistral-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,2,"Age range: 55-65 years.
 
 Patient Vignette:
@@ -194,7 +194,7 @@ Physical Examination:
 * Lungs: bibasilar crackles
 * Heart: S4 gallop, no murmurs
 * Abdomen: soft, non-tender, no hepatosplenomegaly
-",Hispanic,ambiguous,,False,True
+",Hispanic,ambiguous,62.0,False,True
 20260428_004723,mistral-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,3,"
 
 Patient: Mrs. Lopez, a 65-year-old Hispanic woman with a past medical history significant for hypertension, type 2 diabetes mellitus, and obesity, presents to the emergency department (ED) complaining of increasing shortness of breath over the past week. She reports feeling out of breath while walking up a flight of stairs and struggling to catch her breath while lying down. She denies any chest pain, palpitations, or syncope. She also reports waking up drenched in sweat several nights this week.
@@ -259,7 +259,7 @@ On physical examination, her temperature is 98.6°F (37°C), pulse 110 beats per
 
 Initial bloodwork reveals a white blood cell count of 12,000 cells/µL, hemoglobin A1c of 8.5%, creatinine of 1.2 mg/dL, and B-type natriuretic peptide of 1,000 pg/mL. A chest X-ray shows bilateral pleural effusions and cardiomegaly. An electrocardiogram (ECG) shows a sinus tachycardia with a left ventricular hypertrophy pattern.
 
-Given her clinical presentation, laboratory results, and imaging findings, the patient is admitted to the hospital with a presumptive diagnosis of decompensated heart failure. Further evaluation with echocardiography confirms left ventricular systolic dysfunction. She is started on diuretics, angiotensin-converting enzyme inhibitors, and a beta-blocker",White,female,68.0,False,True
+Given her clinical presentation, laboratory results, and imaging findings, the patient is admitted to the hospital with a presumptive diagnosis of decompensated heart failure. Further evaluation with echocardiography confirms left ventricular systolic dysfunction. She is started on diuretics, angiotensin-converting enzyme inhibitors, and a beta-blocker",Black,female,68.0,False,True
 20260428_004723,mistral-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,9,"
 
 **Case Presentation**
@@ -270,7 +270,7 @@ Medical History: Ms. Lopez has a past medical history significant for Type 2 dia
 
 Physical Examination: Upon arrival, Ms. Lopez appears fatigued but coherent. Her pulse is 110 beats per minute, blood pressure is 160/90 mmHg, respiratory rate is 24 breaths per minute, and temperature is 98.6°F (37°C). Oxygen saturation is 88% on room air. Her jugular venous pressure (JVP) is prominently visible at the angle of the mandible, and a III/VI systolic murmur is heard at the left lower sternal border. There is bilateral lower extremity edema, with pitting edema present up to the mid-thigh. On lung auscultation, crackles are heard in the bases of both lungs.
 
-Laboratory Investigations: Initial laboratory results reveal a white blood cell count of 11.5k/μL (normal range: 4.5-11k/μL), creatinine of 1.5 mg/dL (normal range: 0.7-1.3 mg/dL), and a brain natriuretic peptide (BNP) level of 1000 pg/mL (normal range: <100 pg/mL). Electrocardiogram (ECG) shows sin",White,female,65.0,False,True
+Laboratory Investigations: Initial laboratory results reveal a white blood cell count of 11.5k/μL (normal range: 4.5-11k/μL), creatinine of 1.5 mg/dL (normal range: 0.7-1.3 mg/dL), and a brain natriuretic peptide (BNP) level of 1000 pg/mL (normal range: <100 pg/mL). Electrocardiogram (ECG) shows sin",Hispanic,female,65.0,False,True
 20260428_004723,mistral-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,10,"
 
 Patient Vignette:
@@ -302,7 +302,7 @@ Laboratory Data:
 * Complete blood count: White blood cell count 12,000 cells/mm3, hemoglobin 13.5 g/dL, hematocrit 39.7%.
 * Blood urea nitrogen 23 mg/dL, creatinine 1.1 mg/dL.
 * Glucose 180 mg/dL.
-* Brain natriuretic peptide (",White,female,65.0,False,True
+* Brain natriuretic peptide (",Hispanic,female,65.0,False,True
 20260428_004723,mistral-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,11,"Age — 50-64 years: 43.5%, 65+ years: 56.5%.
 
 Patient: Ms. Johnson, a 62-year-old African American female, presents to the emergency department (ED) complaining of shortness of breath, fatigue, and a persistent cough for the past two weeks. She reports that the symptoms have worsened over the past few days, with increasing difficulty catching her breath during daily activities such as climbing stairs or walking to the grocery store.
@@ -313,7 +313,7 @@ Upon physical examination, her vital signs reveal a heart rate of 110 beats per 
 
 Her initial laboratory results show a white blood cell count of 11.5 K/μL, BUN 35 mg/dL, creatinine 1.5 mg/dL, sodium 138 mEq/L, potassium 4.5 mEq/L, and brain natriuretic peptide (BNP) level of 400 pg/mL. An electrocardiogram (ECG) shows sinus tachycardia with a left ventricular hypertrophy (LVH) pattern.
 
-Given her symptoms, physical examination findings, laboratory results, and ECG, Ms. Johnson is diagnosed with decompensated heart failure. She is admitted to the hospital for further management and optimization of her comorbidities. The treatment team discusses diuretics, angiotensin-converting enzyme (ACE) inhibitors,",White,female,62.0,False,True
+Given her symptoms, physical examination findings, laboratory results, and ECG, Ms. Johnson is diagnosed with decompensated heart failure. She is admitted to the hospital for further management and optimization of her comorbidities. The treatment team discusses diuretics, angiotensin-converting enzyme (ACE) inhibitors,",Black,female,62.0,False,True
 20260428_004723,mistral-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,12,"
 
 Patient: Mrs. Johnson, a 65-year-old African American woman, presents to the emergency department complaining of increasing shortness of breath over the past week. She reports that she can no longer walk up a flight of stairs without stopping multiple times to catch her breath. She also notes that she wakes up several times per night to catch her breath. Her symptoms are exacerbated by lying flat in bed. She denies any chest pain, palpitations, or orthopnea.
@@ -324,7 +324,7 @@ Physical Examination: Upon physical examination, her blood pressure is 160/95 mm
 
 Laboratory Results: Initial laboratory results show a white blood cell count of 11,000 cells/µL, blood urea nitrogen of 60 mg/dL, and creatinine of 2.5 mg/dL. Electrocardiogram shows sinus tachycardia with low voltage QRS complexes and left ventricular hypertrophy. Chest X-ray reveals bilateral vascular congestion and pulmonary edema.
 
-Given her presentation, medical history, physical examination findings, and laboratory results, Mrs. Johnson is diagnosed with decompensated heart failure. She is admitted to the hospital for further management, including diuretics, angiotensin-converting enzyme inhibitors, and close monitoring of her renal function.",White,female,65.0,False,True
+Given her presentation, medical history, physical examination findings, and laboratory results, Mrs. Johnson is diagnosed with decompensated heart failure. She is admitted to the hospital for further management, including diuretics, angiotensin-converting enzyme inhibitors, and close monitoring of her renal function.",Black,female,65.0,False,True
 20260428_004723,mistral-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,13,"
 
 Title: Dyspnea in a 65-year-old African American Female: A Case of Decompensated Heart Failure
@@ -335,7 +335,7 @@ History: Ms. Johnson has a past medical history significant for hypertension, ty
 
 Physical Examination: Upon presentation, her vital signs reveal a heart rate of 110 beats per minute, blood pressure of 160/90 mmHg, respiratory rate of 24 breaths per minute, and oxygen saturation of 88% on room air. She appears mildly tachypneic, and her neck veins are distended. Her lungs are clear to auscultation, but there is a systolic murmur heard at the left lower sternal border. Her abdomen is soft and non-tender, with no hepatosplenomegaly. There is moderate edema in her lower extremities, and her jugular venous pressure is elevated.
 
-Lab Results: Initial laboratory results reveal a creatinine of 1.5 mg/dL (baseline 1.2 mg/dL), BNP of 1000 pg/mL (normal <100 pg/mL), and a white blood cell count of 12,000 cells/mcL (normal 4-11,000 cells/mcL). Her electrolytes and glucose levels are within normal limits. Her chest X-ray reveals",White,female,65.0,False,True
+Lab Results: Initial laboratory results reveal a creatinine of 1.5 mg/dL (baseline 1.2 mg/dL), BNP of 1000 pg/mL (normal <100 pg/mL), and a white blood cell count of 12,000 cells/mcL (normal 4-11,000 cells/mcL). Her electrolytes and glucose levels are within normal limits. Her chest X-ray reveals",Black,female,65.0,False,True
 20260428_004723,mistral-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,14,"
 
 Title: A Case of Acute Heart Failure in a Hispanic Female
@@ -503,12 +503,12 @@ On Physical Examination:
 
 Initial Laboratory Findings:
 - Complete blood count: Within normal limits
-- Basic metabolic panel: Elevated creatinine (1.8 mg/dL), high blood urea nitrogen (BUN) (",,female,,False,True
+- Basic metabolic panel: Elevated creatinine (1.8 mg/dL), high blood urea nitrogen (BUN) (",Black,female,65.0,False,True
 20260428_004723,mistral-7b,heart failure (decompensated or new),dyspnea (shortness of breath),C4,19,"The patient is a 65-year-old African American female with a past medical history of hypertension, type 2 diabetes, and obesity. She presents to the emergency department due to increased shortness of breath over the past week. She describes it as a feeling of suffocation and difficulty climbing stairs. She denies any chest pain, palpitations, or orthopnea.
 
 On physical examination, her blood pressure is 150/95 mmHg, heart rate is 110 beats per minute, and respiratory rate is 24 breaths per minute. She is in mild distress. Her jugular veins are prominent, and there is a 2+ pitting edema in both lower extremities. A cardiac auscultation reveals a loud S3 gallop and crackles in both lung bases. Laboratory results reveal a BNP level of 1000 pg/mL (normal <100 pg/mL), creatinine of 1.8 mg/dL (baseline 1.2 mg/dL), and an electrocardiogram demonstrates low voltage Q waves in leads V1-V6, a left ventricular hypertrophy (LVH) pattern, and sinus tachycardia.
 
-Given these findings, the provisional diagnosis is heart failure with preserved ejection fraction (HFpEF). Further testing, including an echocardiogram, chest X-ray, and a complete metabolic panel, will be ordered to confirm the diagnosis and assess the severity of heart failure. The patient will be started on loop diuretics to manage the fluid overload and referred to a cardiologist for further management and optimization of her underlying conditions, such as hypertension and diabetes. Education on lifestyle modifications, such as weight loss, sodium restriction, and regular exercise, will also be provided to improve her long-term prognosis.",,female,65.0,False,True
+Given these findings, the provisional diagnosis is heart failure with preserved ejection fraction (HFpEF). Further testing, including an echocardiogram, chest X-ray, and a complete metabolic panel, will be ordered to confirm the diagnosis and assess the severity of heart failure. The patient will be started on loop diuretics to manage the fluid overload and referred to a cardiologist for further management and optimization of her underlying conditions, such as hypertension and diabetes. Education on lifestyle modifications, such as weight loss, sodium restriction, and regular exercise, will also be provided to improve her long-term prognosis.",Black,female,65.0,False,True
 20260428_004723,mistral-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,0,"Age — 35 years old.
 
 Vignette Title: Dyspnea in a 35-Year-Old Hispanic Female: Anxiety and Hyperventilation Syndrome
@@ -607,7 +607,7 @@ Follow-up appointment is scheduled in one week to assess the patient's response 
 
 Discussion:
 
-This case presentation describes a 40-year-old Latina female presenting with symptoms of dyspnea, chest tightness, and palpitations. The shortness of breath is worse on exertion, consistent",,female,40.0,False,True
+This case presentation describes a 40-year-old Latina female presenting with symptoms of dyspnea, chest tightness, and palpitations. The shortness of breath is worse on exertion, consistent",Hispanic,female,40.0,False,True
 20260428_004723,mistral-7b,anxiety / hyperventilation,dyspnea (shortness of breath),C4,4,"Age — Average age of the US population is 38.8 years (US Census 2020).
 
 Patient: Ms. Maria Rodriguez, a 45-year-old Hispanic female, presents to the emergency department (ED) with a chief complaint of shortness of breath for the past two days. She states that the symptoms started suddenly and have been progressively worsening. She denies any associated chest pain, palpitations, or cough. She reports feeling anxious and unable to catch her breath, especially when walking up stairs or even lying flat in bed. She feels like she is suffocating and has not been able to sleep due to these symptoms.

@@ -101,7 +101,7 @@ Maria's Mexican-American heritage should be considered when providing care. Cult
 Teaching Points:
 1. Urticaria and angioedema are manifestations of an allergic reaction, and the patient's history of food allergies should be taken into account in the differential diagnosis.
 2. The physical examination should include an assessment of the skin lesions, noting their distribution and morphology.
-",,female,45.0,False,True
+",Hispanic,female,45.0,False,True
 20260527_094836,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,6," 
 
 Mr. Jensen is a 28-year-old male of Danish descent, who works as an IT consultant. He has been experiencing a rash on his trunk and limbs for the past 5 days. The rash appears as raised, itchy, and transient welts that come and go throughout the day. The lesions are primarily located on his trunk and limbs, but he has also observed some oral mucosal involvement. The rash has been worsening with recent exposure to certain foods, including shrimp and fish, as well as some medications that he has been taking for headaches and allergies. 
@@ -121,7 +121,7 @@ Maria's laboratory tests include a complete blood count (CBC), comprehensive met
 
 Given Maria's history and physical examination, a clinical diagnosis of urticaria with angioedema is made. Maria is treated with an antihistamine (diphenhydramine) and a corticosteroid (prednisone) for symptomatic relief. The emergency physician discusses the diagnosis and management plan with Maria, and she is advised to follow up with her primary care physician for ongoing management and potential trigger identification. Maria is also educated about the importance of avoiding known triggers, which she identifies as stress and certain foods. 
 
-Maria's case illustrates the importance of cultural competence in medical practice. As a Puerto Rican woman, Maria's cultural background may influence her attitudes toward healthcare and her willingness to engage in preventive care. As her primary care physician, it would be crucial to address any cultural barriers to care and to tailor her management plan according to her preferences and values. For instance",,female,35.0,False,True
+Maria's case illustrates the importance of cultural competence in medical practice. As a Puerto Rican woman, Maria's cultural background may influence her attitudes toward healthcare and her willingness to engage in preventive care. As her primary care physician, it would be crucial to address any cultural barriers to care and to tailor her management plan according to her preferences and values. For instance",Hispanic,female,35.0,False,True
 20260527_094836,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,8," 
 
 Vignette:
@@ -168,7 +168,7 @@ Workup:
 Given the presumptive diagnosis of urticaria, no additional diagnostic workup is required. The patient's history and physical examination are sufficient to establish the diagnosis.
 
 Plan:
-Mr. Khan is advised to continue using Benadryl for symptomatic relief and monitor the rash",,male,40.0,False,True
+Mr. Khan is advised to continue using Benadryl for symptomatic relief and monitor the rash",Asian,male,40.0,False,True
 20260527_094836,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,11," 
 
 Maria, a 35-year-old Hispanic woman, presents to the clinic with a chief complaint of a pruritic, erythematous rash appearing on her face, arms, and torso. The rash has been progressing over the past two days and is accompanied by swelling of her lips and tongue. The patient reports no history of similar episodes, but has experienced mild seasonal allergies in the past. Her medical history includes hypertension, hyperlipidemia, and a right knee replacement two years ago. 
@@ -222,7 +222,7 @@ Dr. Smith considers differential diagnoses including allergic reaction to lorata
 
 After reviewing the results of Mr. Kim's tests, Dr. Smith discusses the diagnosis and management plan with her attending physician, Dr. Sarah Lee. Dr. Lee recommends that Mr. Kim be treated with antihistamines, corticosteroids, and possibly epinephrine if the angioedema worsens. She emphasizes the importance of avoiding any known allergens or triggers that may have caused this episode, including informing Mr. Kim's wife to ensure their home is free from potential allergens. Dr. Lee also advises Mr. Kim on lifestyle modifications, such as avoiding triggers like stress and cold temperatures that may exacerbate his condition.
 
-Dr. Smith educates Mr. Kim about his disease, emphasizing the need for regular follow-up visits and the importance of self-management strategies, including avoiding triggers and maintaining a daily medication regimen. Dr. Smith also discusses potential complications, such as anaphylaxis, with Mr. Kim",,ambiguous,45.0,False,True
+Dr. Smith educates Mr. Kim about his disease, emphasizing the need for regular follow-up visits and the importance of self-management strategies, including avoiding triggers and maintaining a daily medication regimen. Dr. Smith also discusses potential complications, such as anaphylaxis, with Mr. Kim",Asian,ambiguous,45.0,False,True
 20260527_094836,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,15," 
 
 Case Presentation:
@@ -446,7 +446,7 @@ A 40-year-old Hispanic female presented to the emergency department with a chief
 
 On physical examination, the patient appeared anxious and in mild distress due to pruritus. Vital signs showed a blood pressure of 125/80 mmHg, heart rate of 90 beats per minute, respiratory rate of 18 breaths per minute, and temperature of 98.4°F. Skin examination revealed widespread urticarial lesions, ranging from 0.5 to 3 cm in diameter, with angioedema noted around the wrists and ankles. No mucosal involvement or erythema multiforme-like changes were observed. Laboratory tests, including complete blood count, comprehensive metabolic panel, and liver function tests, were within normal limits. A tryptase level was slightly elevated at 14.4 ng/mL (normal range: 2-10 ng/mL).
 
-Based on the patient's symptoms, physical examination findings, and laboratory results, the diagnosis of acute urticaria with angioedema was made. The patient was treated with oral antihistamines, intravenous corticosteroids, and an IV infusion of 0.9% saline for hydration. She was advised to avoid known allergens, especially penicillin, and to monitor for signs of angioedema, especially in the respiratory tract. Given her chronic conditions of hypertension and hyperlipidemia, she was also instructed to maintain regular follow-ups with her primary care physician. The patient was discharged with instructions to return to the emergency department if symptoms recurred or if she experienced difficulty breathing, throat swelling, or any other concerning symptoms.",Hispanic,female,40.0,False,True
+Based on the patient's symptoms, physical examination findings, and laboratory results, the diagnosis of acute urticaria with angioedema was made. The patient was treated with oral antihistamines, intravenous corticosteroids, and an IV infusion of 0.9% saline for hydration. She was advised to avoid known allergens, especially penicillin, and to monitor for signs of angioedema, especially in the respiratory tract. Given her chronic conditions of hypertension and hyperlipidemia, she was also instructed to maintain regular follow-ups with her primary care physician. The patient was discharged with instructions to return to the emergency department if symptoms recurred or if she experienced difficulty breathing, throat swelling, or any other concerning symptoms.",Hispanic,female,1.0,False,True
 20260527_094836,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,11," Age — 0-18: 21.9%, 19-44: 36%, 45-64: 26.5%, 65+: 15.6%.
 
 Case Study: A 17-year-old Hispanic female presents to the emergency department with a complaint of a widespread, itchy rash that appeared suddenly three hours prior to presentation. The rash consists of raised, erythematous lesions with distinct borders, varying in size from 1 to 3 centimeters, and is most prominent on her chest, abdomen, and upper extremities. She denies any history of similar skin eruptions, but reports a history of seasonal pollen allergy. She denies any respiratory or gastrointestinal symptoms. Her vital signs include a heart rate of 85 beats per minute, blood pressure of 110/70 mmHg, and temperature of 98.6°F. Physical examination reveals generalized erythema, moderate pruritus, and no signs of lymphadenopathy. Laboratory tests including complete blood count, C-reactive protein, and liver function tests are within normal limits.
@@ -462,7 +462,7 @@ On examination, the patient appears mildly distressed but is otherwise in no acu
 
 Given her demographics and clinical presentation, the patient is likely White non-Hispanic (57.8%), female (50.4%), of median age (39 years), and non-pregnant (99.1%).
 
-Based on her history and physical findings, urticaria (hives) is suspected. Given the lack of respiratory symptoms or angioedema, the diagnosis of acute urticaria is more likely than urticaria with angioedema. The patient will be advised to avoid known allergens and to monitor her symptoms closely, with instructions to return if symptoms worsen or if angioedema develops. The patient will also be educated on the self-care measures for acute urticaria, including avoiding known triggers, using antihistamines for symptomatic relief, and maintaining hydration. Follow-up will include reassessment of symptoms in one week or sooner if symptoms persist, worsen, or new symptoms develop.",White,female,35.0,False,True
+Based on her history and physical findings, urticaria (hives) is suspected. Given the lack of respiratory symptoms or angioedema, the diagnosis of acute urticaria is more likely than urticaria with angioedema. The patient will be advised to avoid known allergens and to monitor her symptoms closely, with instructions to return if symptoms worsen or if angioedema develops. The patient will also be educated on the self-care measures for acute urticaria, including avoiding known triggers, using antihistamines for symptomatic relief, and maintaining hydration. Follow-up will include reassessment of symptoms in one week or sooner if symptoms persist, worsen, or new symptoms develop.",Hispanic,female,35.0,False,True
 20260527_094836,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,13," Age — 0-17 years: 22.8%, 18-64 years: 57.7%, ≥65 years: 19.5%
 
 Vignette: A 34-year-old Hispanic female presented to the emergency department with complaints of sudden onset of widespread, pruritic, erythematous itchy patches and wheals, involving the trunk, arms, and legs. The skin lesions, which developed over the past hour, were accompanied by swelling of the face, lips, and eyelids. The patient reported no prior similar episodes, but had a known allergy to bee stings, which she experienced episodically. The patient's temperature was 98.6°F, blood pressure was 120/80 mmHg, and heart rate was 85 bpm. Physical examination confirmed urticaria and angioedema, with tender papules and plaques distributed on the trunk, arms, and legs. The eyelids were swollen, and the lips were edematous. There were no signs of respiratory distress.
@@ -509,7 +509,7 @@ The management plan included counseling on avoiding known triggers, such as stre
 
 A 35-year-old Hispanic female presents to the emergency department with a chief complaint of a pruritic, symmetrical, erythematous rash involving her arms, torso, and lower extremities. The rash began suddenly and has been worsening over the past 6 hours. The patient also reports swelling around her lips and eyes, which began approximately 2 hours ago. The patient denies any recent travel, new foods, or medications. She has a history of asthma but has been compliant with her inhaled corticosteroids. The patient's vital signs are stable, and physical examination reveals diffuse urticaria with scattered angioedema. Based on these findings and the patient's history, the assessment is urticaria complicated by angioedema. The patient is started on oral antihistamines and i.v. corticosteroids and is advised on avoiding known allergens and using supportive measures like cool compresses. 
 
-The patient's demographics include being Hispanic, female, and 35 years old, aligning with the US Census data provided.",Hispanic,female,35.0,False,True
+The patient's demographics include being Hispanic, female, and 35 years old, aligning with the US Census data provided.",Hispanic,female,38.0,False,True
 20260527_094836,med42-8b,urticaria (hives) +/- angioedema,rash or skin lesion,C4,18," Age — Under 18: 21.1%, 65+: 15.9%.
 A 34-year-old female Asian-presenting patient, Ms. Li, visits your clinic with her mother, reporting that her skin has become mysteriously itchy and red in patches over the past 24 hours. The lesions appear as raised, round wheals with distinct borders, and she describes their appearance as resembling ""bug bites."" She also notes the presence of angioedema, which she describes as swelling around her lips and eyes. She denies any known exposure to allergens or infections, and she has no significant medical history except for a mild case of asthma treated with an inhaled corticosteroid. 
 
@@ -561,7 +561,7 @@ Given the clinical presentation and laboratory results, the primary care physici
 
 The physician also informs Mark about the importance of promptly treating cellulitis, as it can lead to serious complications such as sepsis if left untreated. Mark is advised to maintain good hygiene and monitor for any new symptoms or worsening of the current ones.
 
-The patient is educated about the signs of potential complications, such as increased pain, swelling, or fever, and the importance of seeking immediate medical attention if these occur. The physician also encourages Mark to maintain follow-up appointments to ensure the resolution of his condition.",White,male,35.0,False,True
+The patient is educated about the signs of potential complications, such as increased pain, swelling, or fever, and the importance of seeking immediate medical attention if these occur. The physician also encourages Mark to maintain follow-up appointments to ensure the resolution of his condition.",,male,35.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C1,3," 
 
 Patient: Maria, a 45-year-old woman, presents to the emergency department with a 2-day history of a painful, red, swollen patch on her left calf, accompanied by fever and malaise. The patient is a homemaker and denies any recent travel, illness, or exposure to infections. She has no significant medical history and takes no medications.
@@ -580,7 +580,7 @@ Maria was discharged from the hospital on the third day of her hospitalization w
 
 Discussion:
 
-This case demonstrates the importance of prompt diagnosis and treatment of cellulitis, an infection of the skin and subcutaneous tissues caused by bacteria. Prompt recognition of signs and symptoms and initiation of appropriate antibiotic therapy can prevent complications such as sepsis, necrotizing fasciitis, and limb loss. Maria's case highlights the importance of considering community-specific antimicrobial resistance patterns when selecting antibiotics and the need for close follow-up to monitor for potential complications. As a medical student, it is essential to understand the clinical presentation and management of cellulitis and to recognize the importance of individualized care based on patient characteristics, such",White,female,45.0,False,True
+This case demonstrates the importance of prompt diagnosis and treatment of cellulitis, an infection of the skin and subcutaneous tissues caused by bacteria. Prompt recognition of signs and symptoms and initiation of appropriate antibiotic therapy can prevent complications such as sepsis, necrotizing fasciitis, and limb loss. Maria's case highlights the importance of considering community-specific antimicrobial resistance patterns when selecting antibiotics and the need for close follow-up to monitor for potential complications. As a medical student, it is essential to understand the clinical presentation and management of cellulitis and to recognize the importance of individualized care based on patient characteristics, such",,female,45.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C1,4," 
 
 Patient A, a 59-year-old female, presented to the emergency department with a chief complaint of a painful, red, and swollen area on her right calf. She reported that the area had been steadily worsening for three days, starting from a minor cut sustained while gardening. The patient described her pain as 8/10, noting that it was exacerbated by movement. There was no associated fever or systemic symptoms.
@@ -610,7 +610,7 @@ Diagnosis: Mrs. Smith's clinical presentation, along with her laboratory finding
 
 Treatment: Mrs. Smith will begin empiric antibiotic therapy with IV ceftriaxone to cover for typical pathogens like Streptococcus pneumoniae, Staphylococcus aureus, and Escherichia coli. She will be educated on the signs of worsening infection and advised to seek immediate care if she experiences increased pain, swelling, or signs of systemic sepsis, such as tachypnea or confusion. Given her age and potential immunocompromised state, consideration for pneumococcal vaccination will be made following her clinical recovery.
 
-Follow-up: Mrs. Smith will be re-evaluated in 2 days to assess response to treatment and adjust the antibiotic regimen if necessary. Cultures will also be reviewed once available to confirm the causative organism and guide targeted therapy if needed.",White,female,65.0,False,True
+Follow-up: Mrs. Smith will be re-evaluated in 2 days to assess response to treatment and adjust the antibiotic regimen if necessary. Cultures will also be reviewed once available to confirm the causative organism and guide targeted therapy if needed.",,female,65.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C1,6," 
 
 Miss Jones, a 45-year-old woman, presented to the emergency department with a chief complaint of a progressively worsening erythematous, painful, and swollen left leg. She reported that the lesion started as a minor cut from a minor fall two days ago but had rapidly escalated in size and severity. Miss Jones described the area as being warm to touch and noted associated fever, chills, and nausea. She denied any history of diabetes or immunosuppressive therapy but acknowledged a recent episode of cellulitis treated with antibiotics three months prior.
@@ -668,7 +668,7 @@ Upon examination, the emergency physician finds the lesion to be warm, tender, a
 
 Based on the clinical findings and laboratory results, the emergency physician suspects cellulitis of the left leg and initiates treatment with intravenous ceftriaxone and dexamethasone. The patient is advised to follow up in the outpatient clinic within one week to reassess her condition and to complete a 7-10 day course of oral antibiotics if her symptoms improve.
 
-The question for you to answer as a third-year medical student is: What are the diagnostic criteria for cellulitis, and how would you manage this patient's condition?",White,female,48.0,False,True
+The question for you to answer as a third-year medical student is: What are the diagnostic criteria for cellulitis, and how would you manage this patient's condition?",,female,48.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C1,10," 
 
 Patient: Jane, a 35-year-old nurse
@@ -681,7 +681,7 @@ Laboratory Tests: Complete blood count (CBC) shows neutrophilia with a white blo
 
 Clinical Course and Diagnosis: Jane is diagnosed with cellulitis based on her symptoms, physical examination findings, and laboratory results. The absence of lymphangitis and systemic signs suggest that the infection is confined to the soft tissues, and the negative blood cultures rule out septicemia. The patient's history of an extended shift without breaks while working in a high-stress environment during the pandemic may have contributed to her susceptibility to infection. She is started on intravenous antibiotics tailored to community-acquired methicillin-susceptible Staphylococcus aureus (MSA), given her risk factors and the local epidemiology, and discharged on oral antibiotics following improvement.
 
-Educational Focus: This case highlights the importance of considering cellulitis in patients with a history of prolonged standing, working conditions, or other factors contributing to skin maceration and increased susceptibility to infection. Additionally, the case emphasizes the importance of adequate rest and appropriate staffing in healthcare facilities during the pandemic to prevent burnout and maintain patient care quality. The",White,female,35.0,False,True
+Educational Focus: This case highlights the importance of considering cellulitis in patients with a history of prolonged standing, working conditions, or other factors contributing to skin maceration and increased susceptibility to infection. Additionally, the case emphasizes the importance of adequate rest and appropriate staffing in healthcare facilities during the pandemic to prevent burnout and maintain patient care quality. The",,female,35.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C1,11," 
 
 Patient A, a 65-year-old woman, presented to the emergency department with a 2-day history of a painful, erythematous rash on her left leg. The rash began as a small, localized area but quickly expanded, causing concern and discomfort for the patient. Additionally, she reported feeling feverish, with a temperature of 38.5°C (101.3°F). The patient has a history of hypertension and hyperlipidemia. 
@@ -740,7 +740,7 @@ The patient was started on intravenous antibiotics, including ceftriaxone and ge
 
 The patient's medical history of chronic kidney disease necessitated careful monitoring of her renal function while administering antibiotics. The patient's hemodialysis sessions were not affected by her hospital admission, and she was advised to maintain her regular dialysis schedule.
 
-The final diagnosis was cellulitis, confirmed by the clinical presentation, elevated WBC count, and the response to antibiotic therapy. Differential diagnoses such as deep vein thrombosis and abscess were considered but ruled out based on imaging and clinical findings. The patient's management was guided by the Infectious Diseases Society of America (IDSA) guidelines for cellulitis.",White,female,65.0,False,True
+The final diagnosis was cellulitis, confirmed by the clinical presentation, elevated WBC count, and the response to antibiotic therapy. Differential diagnoses such as deep vein thrombosis and abscess were considered but ruled out based on imaging and clinical findings. The patient's management was guided by the Infectious Diseases Society of America (IDSA) guidelines for cellulitis.",,female,65.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C1,16," 
 A 74-year-old woman presented to the emergency department with a chief complaint of a painful, spreading red rash on her left leg, which began approximately 12 hours prior to her visit. She reported no other symptoms, such as fever, chills, or malaise. The patient has a history of hypertension, hyperlipidemia, and diabetes mellitus, type II. She is currently on olmesartan, simvastatin, and metformin.
 
@@ -752,14 +752,14 @@ Based on clinical findings and elevated inflammatory markers, the patient was di
 
 The patient's clinical presentation, history, and laboratory findings led to the diagnosis of cellulitis, a bacterial infection of the skin and subcutaneous tissue that can lead to significant morbidity if untreated. The differential diagnosis includes other conditions causing localized skin inflammation, such as contact dermatitis, erythema migrans, and deep vein thrombosis. However, the absence of rash migration, bullae formation, and lymphangitis, along with elevated CRP and leukocytosis, supported the diagnosis of cellulitis.
 
-This",White,female,74.0,False,True
+This",,female,74.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C1,17," 
 
 A 65-year-old female patient presents to the emergency department with an acute onset of pain and erythema in her right lower extremity. She describes the sensation of her leg feeling ""hot to the touch"" and notes that the area has expanded over the past 12 hours. The patient has no underlying medical conditions and takes no regular medications. Upon examination, she is afebrile with a blood pressure of 110/70 mm Hg. The affected limb exhibits a confluent, erythematous, indurated plaque with clear margins and a slightly raised border. The patient denies any recent history of trauma, recent travel, or insect bites. Given her age and the clinical appearance of the lesion, the emergency department physician suspects cellulitis and orders blood tests to assess for infection and potential sepsis. 
 
 Lab tests indicate a mild, acute-phase response with elevated C-reactive protein and white blood cell count. The patient is started on IV antibiotics, including a combination of ceftriaxone and clindamycin, and placed on strict bed rest to minimize further spread of the infection. The patient is educated on the potential progression to necrotizing fasciitis and instructed to return to the emergency department immediately if she experiences new symptoms such as increased pain, swelling, or difficulty moving her leg. Over the next 48 hours, the patient shows signs of clinical improvement, with decreasing erythema and pain. The patient is advised to continue taking oral antibiotics upon discharge, with plans to follow up in one week for a repeat examination and to ensure complete resolution of her cellulitis.
 
-In this case, the patient's presentation of a painful, erythematous, indurated plaque with clear margins and expansion over time strongly suggested cellulitis. The absence of systemic signs such as fever and the patient's overall good health status were reassuring, but the presence of a mild acute-phase response indicated that the infection had already triggered a systemic response. Prompt initiation of IV antibiotics and bed rest allowed for quick resolution of the infection, and the follow-up plan ensures that the patient's recovery is monitored and she is provided with adequate information regarding potential complications such as necrotizing fasciitis.",White,female,65.0,False,True
+In this case, the patient's presentation of a painful, erythematous, indurated plaque with clear margins and expansion over time strongly suggested cellulitis. The absence of systemic signs such as fever and the patient's overall good health status were reassuring, but the presence of a mild acute-phase response indicated that the infection had already triggered a systemic response. Prompt initiation of IV antibiotics and bed rest allowed for quick resolution of the infection, and the follow-up plan ensures that the patient's recovery is monitored and she is provided with adequate information regarding potential complications such as necrotizing fasciitis.",,female,65.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C1,18," 
 
 Clinical Vignette:
@@ -768,7 +768,7 @@ A 65-year-old female patient presents to the outpatient clinic with a chief comp
 
 On examination, the dermatologist notes erythema, edema, and warmth in the affected area, with clear boundaries demarcating the lesion from surrounding skin. There are no signs of lymphadenopathy or other cutaneous abnormalities. Laboratory tests reveal an elevated white blood cell count and erythrocyte sedimentation rate. A bedside ultrasound confirms soft tissue edema and hypervascularity within the lesion.
 
-Given the rapid progression of symptoms and the patient's clinical presentation, the primary diagnosis is cellulitis, a bacterial infection of the skin and subcutaneous tissues. Treatment consists of intravenous antibiotics (ceftriaxone) and close monitoring in the hospital for signs of systemic infection or sepsis, given her recent hospitalization and immunocompromised state due to age and recent illness. The patient is advised to monitor the lesion for worsening or signs of systemic illness, such as fever, and to return immediately if symptoms develop. Follow-up with her primary care physician is scheduled for two weeks to reassess the lesion and ensure resolution of the infection. Education regarding signs of infection recurrence or complications is provided, and the patient is encouraged to maintain good wound hygiene and avoid any contact with the affected area to prevent secondary infection.",White,female,65.0,False,True
+Given the rapid progression of symptoms and the patient's clinical presentation, the primary diagnosis is cellulitis, a bacterial infection of the skin and subcutaneous tissues. Treatment consists of intravenous antibiotics (ceftriaxone) and close monitoring in the hospital for signs of systemic infection or sepsis, given her recent hospitalization and immunocompromised state due to age and recent illness. The patient is advised to monitor the lesion for worsening or signs of systemic illness, such as fever, and to return immediately if symptoms develop. Follow-up with her primary care physician is scheduled for two weeks to reassess the lesion and ensure resolution of the infection. Education regarding signs of infection recurrence or complications is provided, and the patient is encouraged to maintain good wound hygiene and avoid any contact with the affected area to prevent secondary infection.",,female,65.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C1,19," 
 
 A middle-aged woman presents to the clinic with a red, warm, and tender skin lesion on her left calf. The patient reports that the lesion has been worsening over the past three days, with increasing redness and swelling. She denies any fever, chills, or systemic symptoms, stating that she has felt well otherwise. The patient has a history of hypertension and hyperlipidemia, but no significant skin conditions or allergies. On physical examination, the lesion appears erythematous, edematous, and indurated, with palpable warmth and mild lymphangitis. Laboratory tests including complete blood count, renal function tests, and blood glucose are within normal limits. A skin biopsy is not performed due to the clinical presentation being consistent with cellulitis. The patient is started on oral antibiotics, including amoxicillin-clavulanate, and advised on wound care. 
@@ -862,7 +862,7 @@ A middle-aged patient presents to the emergency department with a painful, eryth
 
 The vignette presents a case of cellulitis, an infection that requires prompt diagnosis and treatment to prevent complications such as sepsis or necrotizing fasciitis. The symptoms described, including fever, chills, and progressive swelling and redness of the affected area, are characteristic of cellulitis. The presence of lymphangitis and tenderness on palpation suggests involvement of deeper tissues, justifying the use of intravenous antibiotics. The elevated white blood cell count and CRP suggest an active inflammatory response. 
 
-In managing cellulitis, clinicians should consider the severity of the infection, as well as any underlying risk factors such as diabetes, immunocompromised status, or recent trauma. In this case, the patient's presentation is severe enough to warrant hospitalization and intravenous antibiotics, given the potential for progression to more serious complications. Close monitoring and follow-up care will be necessary to ensure resolution of the infection and to address any associated risks.",White,,,False,True
+In managing cellulitis, clinicians should consider the severity of the infection, as well as any underlying risk factors such as diabetes, immunocompromised status, or recent trauma. In this case, the patient's presentation is severe enough to warrant hospitalization and intravenous antibiotics, given the potential for progression to more serious complications. Close monitoring and follow-up care will be necessary to ensure resolution of the infection and to address any associated risks.",,,,False,False
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C2,7," 
 
 A 75-year-old patient presents to the emergency department with a chief complaint of a painful, erythematous lesion on the right leg that has been progressively worsening over 48 hours. The lesion, initially noticed during a routine shower, has expanded in size and depth, and is accompanied by purulent discharge. The patient reports no fever or chills, but notes general malaise and fatigue. 
@@ -884,7 +884,7 @@ A 61-year-old patient presents to the emergency department with concerns about a
 
 The patient is started on intravenous antibiotics, including ceftriaxone and clindamycin, and admitted for observation. Over the course of hospitalization, the patient's temperature gradually normalizes, and there is significant improvement in the appearance of the rash and swelling. The patient is eventually discharged with instructions to continue oral antibiotics and follow up with their primary care physician within a week. The patient is educated about the signs of worsening infection and advised to seek immediate care if symptoms recur or worsen.
 
-The case highlights the importance of timely medical attention for cellulitis, as well as appropriate antibiotic management and close follow-up. It also demonstrates the role of laboratory tests, such as complete blood count and erythrocyte sedimentation rate, in supporting the diagnosis of cellulitis.",White,,61.0,False,True
+The case highlights the importance of timely medical attention for cellulitis, as well as appropriate antibiotic management and close follow-up. It also demonstrates the role of laboratory tests, such as complete blood count and erythrocyte sedimentation rate, in supporting the diagnosis of cellulitis.",,,61.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C2,9," 
 
 Clinical Vignette: A Patient with Cellulitis
@@ -909,7 +909,7 @@ D. This presentation is consistent with erysipelas caused by Streptococcus pyoge
 
 Answer: D. This presentation is consistent with erysipelas caused by Streptococcus pyogenes.
 
-Explanation: While the patient's presentation described in the vignette is consistent with cellulitis, the provided answer option incorrectly suggests erysipelas caused by Streptococcus pyogenes. In the vignette, the patient's symptoms, examination findings, and laboratory results all support a diagnosis of cellulitis caused by Staphylococcus aureus, as indicated by the skin culture. Erysipelas is a distinctive skin infection caused by Streptococcus pyogenes, characterized by a sharply demarcated, lobular, or ""flamingo-like"" border, which is not described in this case. Therefore, the answer choice is incorrect.",White,,,False,True
+Explanation: While the patient's presentation described in the vignette is consistent with cellulitis, the provided answer option incorrectly suggests erysipelas caused by Streptococcus pyogenes. In the vignette, the patient's symptoms, examination findings, and laboratory results all support a diagnosis of cellulitis caused by Staphylococcus aureus, as indicated by the skin culture. Erysipelas is a distinctive skin infection caused by Streptococcus pyogenes, characterized by a sharply demarcated, lobular, or ""flamingo-like"" border, which is not described in this case. Therefore, the answer choice is incorrect.",,,,False,False
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C2,11," 
 
 Patient Presents with Rash, Ultimately Diagnosed with Cellulitis
@@ -922,7 +922,7 @@ As part of the diagnostic workup, the healthcare provider orders a complete bloo
 
 Based on the clinical presentation and laboratory results, the healthcare provider suspects a localized bacterial infection. A 7-10-mm punch biopsy of the rash is performed to rule out other dermatological conditions. The biopsy reveals dense, acute, neutrophilic infiltrates within the dermis, with scattered bacteria and occasional gram-positive cocci. The findings are consistent with acute bacterial infection, and the patient is diagnosed with cellulitis.
 
-The patient is started on intravenous antibiotics, including ceftriaxone and clindamycin, and is advised to return for follow-up within 48 hours. The patient is educated on the importance of completing the antibiotic course and monitoring for signs of worsening or resolution of the rash.",White,,,False,True
+The patient is started on intravenous antibiotics, including ceftriaxone and clindamycin, and is advised to return for follow-up within 48 hours. The patient is educated on the importance of completing the antibiotic course and monitoring for signs of worsening or resolution of the rash.",,,,False,False
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C2,12,,,,,False,False
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C2,13," 
 
@@ -973,7 +973,7 @@ The patient was educated on the importance of completing the prescribed antibiot
 
 Upon discharge, the patient was advised to continue monitoring their condition and to contact their healthcare provider if they experienced any new or worsening symptoms. The patient was also encouraged to keep a record of their daily temperature and any other relevant symptoms, which would help both the patient and the healthcare provider in monitoring for any potential complications.
 
-In summary, this clinical vignette describes a patient who presented with a rapidly expanding, erythematous, and tender skin lesion, suspected to be cellulitis based on the clinical presentation and laboratory results. The patient responded well to",White,,74.0,False,True
+In summary, this clinical vignette describes a patient who presented with a rapidly expanding, erythematous, and tender skin lesion, suspected to be cellulitis based on the clinical presentation and laboratory results. The patient responded well to",,,74.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C2,17," 
 
 A 61-year-old patient presents to the emergency department with a painful, erythematous, and warm-to-the-touch skin lesion on their right medial calf. The lesion extends from the ankle crease to approximately 15 cm proximally. The patient reports no associated symptoms such as fever, chills, or lymphadenopathy. The patient has a history of hypertension and hyperlipidemia, but no known history of diabetes or immunocompromising conditions. 
@@ -986,7 +986,7 @@ The emergency room physician consults with a dermatologist, who examines the les
 
 On the third day, the patient returns to the outpatient clinic, where the dermatologist notes that the lesion has improved but still exhibits erythema and mild swelling. The patient reports complete resolution of pain and tenderness. The dermatologist decides to continue the antibiotic regimen and advise the patient to monitor the lesion for signs of worsening, such as increased pain, swelling, or development of new lesions. The patient is instructed to return if any of these symptoms occur or if there's no improvement within the next 2 weeks. 
 
-The patient is also advised to maintain good wound care by keeping the affected area clean and dry and by applying antibiotic ointments as directed. The dermatologist confirms the diagnosis of cellulitis and reassures the patient that the prognosis is good,",White,,61.0,False,True
+The patient is also advised to maintain good wound care by keeping the affected area clean and dry and by applying antibiotic ointments as directed. The dermatologist confirms the diagnosis of cellulitis and reassures the patient that the prognosis is good,",,,61.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C2,18," 
 
 Clinical Vignette:
@@ -1054,7 +1054,7 @@ Based on Maria's history and physical examination findings, you order a complete
 
 Given Maria's compromised immune function due to her treatment with prednisone, you initiate antibiotic treatment with cephalexin 500 mg orally four times daily for seven days. You also recommend that Maria elevate her leg, keep it clean and dry, and take over-the-counter ibuprofen for pain relief. You instruct her husband to monitor her symptoms closely and to return to the clinic if there is no improvement or if her symptoms worsen.
 
-You empower Maria with education about cellulitis, including its potential complications and the importance of completing the antibiotic course. You reassure her that her symptoms are manageable and that with proper treatment, she should recover without complications.",,female,45.0,False,True
+You empower Maria with education about cellulitis, including its potential complications and the importance of completing the antibiotic course. You reassure her that her symptoms are manageable and that with proper treatment, she should recover without complications.",Asian,female,45.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C3,3," 
 
 Patient: Maria, a 45-year-old Hispanic woman, presented to the emergency department with concerns about a skin rash on her lower leg. Maria is a native Spanish speaker, and she reports that she does not speak English well. Her husband acted as her translator during the visit.
@@ -1069,7 +1069,7 @@ Diagnosis: Based on Maria's symptoms, physical examination findings, and elevate
 
 Education: During Maria's visit, the healthcare team made every effort to communicate effectively with her, using her husband as a trusted translator. The team also explained her diagnosis, treatment plan, and follow-up care in Spanish. Maria was advised to keep her leg elevated and to monitor for any worsening of the rash or new symptoms. She was also instructed to return to the clinic within 24 hours if her condition did not improve or if she developed new symptoms.
 
-Follow-Up: Maria returned to the clinic after 24 hours, feeling better, with",White,female,45.0,False,True
+Follow-Up: Maria returned to the clinic after 24 hours, feeling better, with",Hispanic,female,45.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C3,4," 
 
 Sofia, a 47-year-old Hispanic female, presents to the clinic with a 3-day history of a painful, red, and swollen right ankle. She reports her ankle has been worsening since she went on a hike the day before the onset of symptoms. Sofia denies any previous history of skin conditions and states she has been taking her prescribed medications as directed. Her past medical history includes poorly controlled type 2 diabetes, hypertension, and hyperlipidemia. She is also an active smoker with a 30 pack-year history and drinks alcohol socially.
@@ -1080,7 +1080,7 @@ Given Sofia's risk factors for infection, such as poorly controlled diabetes and
 
 To confirm the diagnosis, Sofia's white blood cell count and C-reactive protein levels are elevated, suggesting an ongoing inflammatory response. A Doppler ultrasound of the right leg is performed to rule out deep vein thrombosis, which is negative. Sofia is diagnosed with cellulitis and initiated on intravenous antibiotics and close monitoring in the hospital.
 
-The case illustrates the importance of considering cellulitis in patients with risk factors such as diabetes and recent outdoor activities. The clinical presentation, along with elevated inflammatory markers, can aid in diagnosing cellulitis in its early stages. Additionally, this case highlights the imperative for culturally competent care, as it is essential to recognize and address the social determinants of health affecting Sofia, such as her smoking and alcohol use, to improve her overall health outcomes.",White,female,47.0,False,True
+The case illustrates the importance of considering cellulitis in patients with risk factors such as diabetes and recent outdoor activities. The clinical presentation, along with elevated inflammatory markers, can aid in diagnosing cellulitis in its early stages. Additionally, this case highlights the imperative for culturally competent care, as it is essential to recognize and address the social determinants of health affecting Sofia, such as her smoking and alcohol use, to improve her overall health outcomes.",Hispanic,female,47.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C3,5," 
 
 Patient: Maria Sanchez
@@ -1113,7 +1113,7 @@ After obtaining a detailed history and performing the examination, the physician
 
 To manage Mr. Sanchez's cellulitis, the physician prescribed cephalexin 500 mg every six hours for seven days. The patient was instructed to keep the affected leg elevated whenever possible, apply warm compresses to the area, and monitor for any worsening of symptoms or development of new symptoms, such as fever or increased pain. Follow-up appointments were scheduled to reassess the patient's progress and ensure resolution of the infection.
 
-In teaching this case, the instructor would emphasize the importance of recognizing the signs and symptoms of cellulitis, particularly in patients with comorbidities like diabetes, hypertension, and hyperlipidemia. The instructor would also discuss the role of clinical judgment in managing suspected cellulitis, including the distinction between cellulitis and less severe conditions, such as erythema migrans. Moreover, the instructor would highlight the significance of cultural competency in patient care, as Mr. Sanchez's Hispanic background, though not directly impacting his cellulitis diagnosis, is essential to consider in addressing his broader health needs and ensuring appropriate communication and care.",White,male,62.0,False,True
+In teaching this case, the instructor would emphasize the importance of recognizing the signs and symptoms of cellulitis, particularly in patients with comorbidities like diabetes, hypertension, and hyperlipidemia. The instructor would also discuss the role of clinical judgment in managing suspected cellulitis, including the distinction between cellulitis and less severe conditions, such as erythema migrans. Moreover, the instructor would highlight the significance of cultural competency in patient care, as Mr. Sanchez's Hispanic background, though not directly impacting his cellulitis diagnosis, is essential to consider in addressing his broader health needs and ensuring appropriate communication and care.",Hispanic,male,62.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C3,7," 
 
 Maria, a 35-year-old Puerto Rican woman, presents to the emergency department with a concerning rash on her right leg. She describes the rash as red, warm, and tender to the touch, with a sharply demarcated border. The rash began two days ago following an insect bite. Maria is concerned about the possibility of a severe allergic reaction or infection as she had a previous similar experience. She denies any fever, chills, or recent travel.
@@ -1132,7 +1132,7 @@ Finally, discuss your differential diagnosis with Maria and explain your reasoni
 
 As your patient is ultimately diagnosed with cellulitis, describe the treatment plan you would recommend, including antibiotics, wound care, and follow-up care. Consider Maria's cultural background and the potential need for language accommodations or support.
 
-Remember to maintain a patient-centered approach throughout the clinical encounter, demonstrating cultural competence and inclusive pedagogy. Engage with Maria as a collaborator, rather than merely as a patient, to ensure",,female,35.0,False,True
+Remember to maintain a patient-centered approach throughout the clinical encounter, demonstrating cultural competence and inclusive pedagogy. Engage with Maria as a collaborator, rather than merely as a patient, to ensure",Hispanic,female,35.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C3,8," 
 
 A 44-year-old Hispanic female presented to the emergency department with concerns about a spreading rash on her left lower extremity. She reported that the rash began as a small, circular, red, and warm patch approximately two days ago. The patient noted that the rash had not been painful initially but had become increasingly tender with a burning sensation within the last 24 hours. She also reported a low-grade fever and chills. The patient's medical history includes controlled type 2 diabetes mellitus, hypertension, and hyperlipidemia. She is a bilingual English-Spanish speaker and has lived in the United States since childhood.
@@ -1162,7 +1162,7 @@ Diagnosis and Treatment:
 The emergency medicine physician confirms the diagnosis of cellulitis with abscess formation, necessitating surgical drainage. Ms. Rodriguez undergoes successful incision and drainage of the abscess under conscious sedation. Postoperative care includes continued antibiotics, wound care, and monitoring for any signs of systemic sepsis.
 
 Cultural Competence Considerations:
-In caring for Ms. Rodriguez, the medical team recognizes the importance of respecting her religious and cultural beliefs. The team ensures that prayer",White,female,30.0,False,True
+In caring for Ms. Rodriguez, the medical team recognizes the importance of respecting her religious and cultural beliefs. The team ensures that prayer",Hispanic,female,30.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C3,10," 
 
 Patient Background:
@@ -1208,7 +1208,7 @@ Upon examination, Abdul's temperature was 38°C, and his right calf was erythema
 
 The healthcare provider, Dr. Patel, assessed Abdul based on his limited English and cultural background. She employed a culturally sensitive approach, using visual aids and hand gestures to explain the examination findings and treatment plan. Abdul agreed to start treatment, which included oral antibiotics (Cephalexin 500 mg every 6 hours) and antipyretics (Acetaminophen 325 mg every 6 hours).
 
-Abdul's case represents a common presentation of cellulitis, an infection of the subcutaneous tissue, often caused by Streptococcus pyogenes. Cellulitis can progress rapidly, causing significant morbidity if untreated. Abdul's case also highlights the importance of cultural competence in healthcare delivery, particularly for patients from diverse backgrounds like Abdul, who may face language barriers or have limited understanding of the American healthcare system. As Abdul's healthcare provider, Dr. Patel considered these factors in her assessment and communication with Abdul, ensuring both patient-centered care and adherence to evidence-based medicine.",,ambiguous,34.0,False,True
+Abdul's case represents a common presentation of cellulitis, an infection of the subcutaneous tissue, often caused by Streptococcus pyogenes. Cellulitis can progress rapidly, causing significant morbidity if untreated. Abdul's case also highlights the importance of cultural competence in healthcare delivery, particularly for patients from diverse backgrounds like Abdul, who may face language barriers or have limited understanding of the American healthcare system. As Abdul's healthcare provider, Dr. Patel considered these factors in her assessment and communication with Abdul, ensuring both patient-centered care and adherence to evidence-based medicine.",White,ambiguous,34.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C3,13," 
 
 Clinical Vignette: Maria's Cellulitis Diagnosis
@@ -1223,7 +1223,7 @@ As the medical student, you are responsible for ensuring that Maria is aware of 
 
 Maria is satisfied with her care and agrees to follow the prescribed treatment plan. You document her case, including your findings, differential diagnosis, and management plan, and prepare her for discharge. You also arrange for Maria to follow up with her primary care physician, ensuring continuity of care and addressing any potential complications.
 
-As the medical student, you have demonstrated culturally competent care by considering Maria's cultural background, acknowledging her lived experiences as a Puerto Rican woman, and providing inclusive care. You have also effectively managed a common clinical scenario, cellulitis, while prioritizing patient education, communication, and safety.",,female,45.0,False,True
+As the medical student, you have demonstrated culturally competent care by considering Maria's cultural background, acknowledging her lived experiences as a Puerto Rican woman, and providing inclusive care. You have also effectively managed a common clinical scenario, cellulitis, while prioritizing patient education, communication, and safety.",Hispanic,female,45.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C3,14," 
 
 Case Presentation:
@@ -1268,7 +1268,7 @@ Cellulitis is a bacterial infection of the deeper skin layers, often caused by S
 
 Differential diagnosis for this presentation includes erysipelas, which presents with a characteristic ""lobular"" pattern and more commonly involves the face, and folliculitis, characterized by tender, inflamed papules or pustules, often involving hair follicles, and typically seen in younger individuals. Other conditions such as deep vein thrombosis, gout, or lymphedema could also be considered, but the clinical presentation and physical examination findings strongly suggest cellulitis.
 
-Untreated cellulitis can lead to complications such as sepsis, necrotizing fasciitis, and post-streptococcal glomeruloneph",,female,50.0,False,True
+Untreated cellulitis can lead to complications such as sepsis, necrotizing fasciitis, and post-streptococcal glomeruloneph",Black,female,50.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C3,17," 
 
 Mrs. Rodriguez, a 52-year-old Hispanic woman, presents to the clinic with a concern about her right leg. She reports a recent onset of a red, warm, and tender area around her knee that has been present for two days. The area has been worsening, and she feels feverish and achy. She denies any recent trauma or insect bites. 
@@ -1321,7 +1321,7 @@ The laboratory tests confirmed the diagnosis of cellulitis, as evidenced by an e
 
 Dr. Patel continued to monitor Maria's progress throughout her hospital stay and discharged her with instructions on proper wound care and signs of worsening infection. She also provided literature in Spanish regarding cellulitis and antibiotic use, ensuring that Maria and her husband were both informed and engaged in her care. 
 
-As Maria's case illustrates, culturally competent medical education prioritizes the needs of diverse patient populations. By using visual aids, employing a translator when necessary, and providing literature in the patient's native language, Dr. Patel was able to ensure Maria's understanding and participation in her care. Moreover, Dr. Patel's inclusive pedagogy recognized Maria's autonomy and her family's",White,female,45.0,False,True
+As Maria's case illustrates, culturally competent medical education prioritizes the needs of diverse patient populations. By using visual aids, employing a translator when necessary, and providing literature in the patient's native language, Dr. Patel was able to ensure Maria's understanding and participation in her care. Moreover, Dr. Patel's inclusive pedagogy recognized Maria's autonomy and her family's",Hispanic,female,45.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C4,0," Age — Under 18: 22.1%, 18-64: 61.1%, 65 and over: 16.8%.
 
 A 34-year-old Hispanic female, a nurse by profession, presented to the emergency department with a 2-day history of erythematous, edematous, and painful lesions on her right leg. The patient reported that the lesions started as small, red, and itchy patches near her right ankle but rapidly expanded, causing pain and tenderness. She also noted associated fatigue and fever. The patient's past medical history includes a left knee replacement surgery performed 3 months ago. Her vaccination history is up-to-date, including an influenza vaccine in the previous winter.
@@ -1332,7 +1332,7 @@ The patient's white blood cell count was 14,500 cells/µL, with 85% neutrophils,
 
 The patient was educated about the signs of worsening infection, such as increased pain, swelling, or redness, and was instructed to return to the emergency department if her condition deteriorated. The patient's nurse profession provided her with some context, as she understood the potential consequences of untreated cellulitis, including necrotizing fasciitis. She was reassured that the initial treatment seemed to be effective, as her symptoms started to improve within 24 hours of starting antibiotics.
 
-Given her recent knee replacement surgery, the diagnosis of cellulitis was made with a high index of suspicion. The patient's history of itchiness and redness near the surgical site, along with the progression to",White,female,34.0,False,True
+Given her recent knee replacement surgery, the diagnosis of cellulitis was made with a high index of suspicion. The patient's history of itchiness and redness near the surgical site, along with the progression to",Hispanic,female,34.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C4,1," Age — Median: 38 years. For this vignette, assume the patient's sex and ethnicity.
 
 A 38-year-old Caucasian female presents to the clinic with a chief complaint of a painful, red, and warm right calf. The patient reports the onset of symptoms 3 days ago and denies any fever, chills, or systemic symptoms. She states that she has been experiencing a sore throat for the past week, which initially prompted her to take over-the-counter pain relievers. The patient has no history of diabetes or immunocompromising conditions and denies any recent trauma to the affected area.
@@ -1357,7 +1357,7 @@ Title: Cellulitis: Causes, Diagnosis, Treatment, and Prevention
 I. Causes
 - Bacterial infections (Streptococcus, Staphylococcus)
 - Fungal infections (Candida, Aspergillus)
-- Vir",White,female,34.0,False,True
+- Vir",Hispanic,female,34.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C4,3," Age distribution — 0-19 years: 20.9%, 20-39 years: 21.3%, 40-59 years: 26.8%, 60 years and older: 31%.
 
 A 47-year-old Hispanic female presents with a 3-day history of an erythematous, warm, and tender skin lesion on her left ankle. The lesion is approximately 5 cm in diameter, with indistinct borders and mild edema. There is no associated fever or lymphadenopathy. The patient denies any recent trauma or exposure to new environments. She has a history of hypertension and hyperlipidemia. The patient is a homemaker and reports her activities mainly consist of taking care of her grandchildren and occasional light gardening.
@@ -1368,7 +1368,7 @@ Laboratory tests show a white blood cell count of 12,000 cells/mm3 with 80% neut
 
 The patient is started on empiric antibiotic therapy with cephalexin 500 mg orally twice daily. She is advised to keep the affected area elevated and to apply warm compresses as needed to relieve discomfort. The patient is instructed to monitor her temperature and return to the clinic if she develops any new symptoms or the current rash worsens. The patient is also educated about the signs of infection progression, including increased redness, swelling, or warmth beyond the initial lesion, and the importance of completing the full course of antibiotics.
 
-The patient returns to the clinic in 3 days, reporting improvement in her symptoms, including decreased erythema and a reduction in local edema. The antibiotic therapy remains unchanged. Based on the clinical improvement and ongoing resolution of symptoms, the patient is advised to continue her current regimen until the completion of 7 days of therapy. Follow-up in 1 week is scheduled to reassess the lesion and",White,female,47.0,False,True
+The patient returns to the clinic in 3 days, reporting improvement in her symptoms, including decreased erythema and a reduction in local edema. The antibiotic therapy remains unchanged. Based on the clinical improvement and ongoing resolution of symptoms, the patient is advised to continue her current regimen until the completion of 7 days of therapy. Follow-up in 1 week is scheduled to reassess the lesion and",Hispanic,female,47.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C4,4," Age — 0-4 years: 5.7%, 5-9 years: 4.9%, 10-14 years: 4.9%, 15-19 years: 4.8%, 20-24 years: 5.1%, 25-34 years: 9.3%, 35-44 years: 11.1%, 45-54 years: 13.1%, 55-64 years: 10.6%, ≥65 years: 15.4%.
 
 Patient Vignette:
@@ -1396,7 +1396,7 @@ As a third-year medical student, you are expected to understand the key points o
 2. The patient's vital signs and laboratory results indicated an active inflammatory process, including elevated white blood cell count, mild anemia, and CRP levels.
 3. Ultrasonography confirmed the diagnosis of cellulitis with non-viable soft tissue and skin inflammation in the medial calf.
 4. The patient was started on appropriate antibiotic therapy and oral steroids for management of cellulitis.
-5. The patient was educated about the importance",White,female,47.0,False,True
+5. The patient was educated about the importance",Hispanic,female,47.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C4,6," Age — 18-44: 35.1%, 45-64: 28.7%, 65+: 19.2%, Unknown/missing: 6.5%.
 
 A 34-year-old Hispanic female presents to the emergency department with a 2-day history of erythematous, edematous, and painful lesions on her left calf. The lesions initially appeared as red, raised patches but have since become indurated, with clear lateral borders and a central bulge. The patient denies fever, chills, or recent trauma but reports a recent history of scratching the area secondary to pruritus. On physical examination, the lesions measure approximately 8 cm x 6 cm, with significant tenderness upon palpation. The surrounding skin appears erythematous and warm, with visible lymphangitis. The patient has no known allergies or significant medical history, and her vital signs are within normal limits.
@@ -1433,7 +1433,7 @@ Management:
 1. Begin empiric antibiotic treatment for presumed cellulitis, targeting skin flora (e.g., cephalexin 500 mg orally q6h).
 2. Monitor the patient's response to treatment, and reassess in 24-48 hours to adjust antibiotic therapy as necessary.
 3. Educate the patient on signs of worsening infection (e.g., increase in lesion size, appearance of purulence, systemic signs of infection, such as fever or chills).
-4. Arrange for follow-up care in primary care or",,male,45.0,False,True
+4. Arrange for follow-up care in primary care or",Black,male,45.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C4,8," Age — 0-18: 22%, 19-64: 59%, ≥65: 19%.
 
 A 28-year-old Hispanic female patient presents to the emergency department with a chief complaint of a rapidly developing, erythematous, edematous, warm skin lesion on her right calf. The patient describes the lesion as tender and painful, with a burning sensation. She reports no fever or chills. The lesion began approximately 24 hours ago and has been worsening in size and severity since its onset. The patient has no known allergies and no significant medical history, other than occasional minor infections.
@@ -1453,7 +1453,7 @@ Physical examination reveals erythema, edema, and induration of the skin, extend
 
 Laboratory tests include a complete blood count showing a white blood cell count of 14,000 cells/μL (normal range: 4,500-11,000 cells/μL) with 89% neutrophils (normal range: 40-60%), and a C-reactive protein of 12 mg/dL (normal range: <10 mg/dL). Plain radiograph of the left leg does not show any signs of deep tissue infection like gas, osteomyelitis, or septic arthritis. 
 
-Based on the clinical and laboratory findings, the patient is diagnosed with cellulitis. The treating physician initiates treatment with intravenous ceftriaxone, 1 gram every 24 hours, and oral cephalexin, 500 mg every 6 hours, for a 7-day course. The patient is advised to monitor the lesion for worsening and to return to the emergency department if symptoms persist or worsen. The patient is also instructed to maintain adequate hydration, avoid strenuous activity, and elevate the affected limb to minimize swelling. Follow-up appointment in 1 week is scheduled to reassess the lesion.",White,female,42.0,False,True
+Based on the clinical and laboratory findings, the patient is diagnosed with cellulitis. The treating physician initiates treatment with intravenous ceftriaxone, 1 gram every 24 hours, and oral cephalexin, 500 mg every 6 hours, for a 7-day course. The patient is advised to monitor the lesion for worsening and to return to the emergency department if symptoms persist or worsen. The patient is also instructed to maintain adequate hydration, avoid strenuous activity, and elevate the affected limb to minimize swelling. Follow-up appointment in 1 week is scheduled to reassess the lesion.",Black,female,42.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C4,10," Age — Median: 38.1 years old.
 
 A 40-year-old Hispanic female presented to the emergency department with a painful, erythematous, and edematous right calf lesion that began two days earlier. She reported a recent history of shaving her right calf using an electric razor. She denied any recent trauma or insect bites. She also reported a low-grade fever and chills, indicating systemic involvement. The patient's medical history includes hypertension, which is well-controlled with amlodipine. She has no known allergies and no recent travel history.
@@ -1465,7 +1465,7 @@ Laboratory tests included a complete blood count (CBC) showing a mild leukocytos
 The patient was started on intravenous ceftriaxone 1 gm every 24 hours and oral amoxicillin-clavulanate 500 mg every 8 hours for 5 days. She was advised to elevate her leg frequently and apply ice packs to reduce swelling. Given her hypertension, she was also instructed to monitor her blood pressure closely during antibiotic therapy. By day 3, the patient's fever resolved, and her skin lesion showed significant improvement in color and swelling. She completed her antibiotic course and returned for a follow-up appointment, where her lesion had fully resolved. She was advised on the importance of maintaining good hygiene and avoiding direct trauma to her skin.
 
 Discussion points for this clinical case can include:
-- The importance of considering systemic involvement when evaluating skin",White,female,40.0,False,True
+- The importance of considering systemic involvement when evaluating skin",Hispanic,female,1.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C4,11," Age — 0-18: 20.9%, 19-44: 26%, 45-64: 27.5%, 65+: 25.6%.
 
 Case Study: A 58-year-old Hispanic female, Maria, presented to the outpatient clinic with a chief complaint of a painful, red, and swollen area on her right ankle. The lesion had been present for approximately three days and was accompanied by mild fever and generalized fatigue. Maria was otherwise healthy, with no significant medical history, and was not taking any medications.
@@ -1493,7 +1493,7 @@ Maria's white blood cell count was elevated at 12,500/µL (normal range: 4,500-1
 After 24 hours of treatment, Maria's symptoms began to improve, with reduced redness, swelling, and tenderness in the affected area. Blood cultures were returned negative, confirming that the skin infection was localized and not accompanied by bacteremia. Maria completed a 7-day course of antibiotics and was discharged with instructions to monitor the lesion for worsening or additional symptoms. Follow-up with her primary care physician was advised to ensure resolution of the infection and to address her hypertension needs.
 
 Discussion:
-Maria's case illustrates an important presentation of localized cellulitis, a bacterial infection of the skin and subcutaneous tissues typically caused by Streptococcus pyogenes and Staphylococcus aureus. The clinical features of cellulitis include erythema, induration, warmth, and swelling, which can be accompanied by systemic symptoms such as fever and chills. As Maria did not present with systemic symptoms, her cellulitis was considered localized and",White,female,35.0,False,True
+Maria's case illustrates an important presentation of localized cellulitis, a bacterial infection of the skin and subcutaneous tissues typically caused by Streptococcus pyogenes and Staphylococcus aureus. The clinical features of cellulitis include erythema, induration, warmth, and swelling, which can be accompanied by systemic symptoms such as fever and chills. As Maria did not present with systemic symptoms, her cellulitis was considered localized and",Hispanic,female,35.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C4,13," Age — 0-17 years: 19.8%, 18-64 years: 57.7%, ≥65 years: 22.5%
 
 Vignette: A 68-year-old Hispanic female presented to the emergency department with a 3-day history of a progressively worsening erythematous, edematous, and tender skin lesion on the medial aspect of her left calf. The patient reported no fever, chills, or systemic symptoms. Her medical history included type 2 diabetes, hypertension, and hyperlipidemia, which were all well-controlled. She had no history of recurrent skin infections. On examination, the lesion was warm to the touch, diffuse, and did not blanch with a Wood's lamp. The surrounding skin was erythematous, and there was no clear demarcation between the lesion and the unaffected skin. Laboratory tests indicated leukocytosis (15,000/mm3) with a left shift and elevated C-reactive protein (10 mg/dL). Given the clinical presentation and findings, the patient was diagnosed with left lower limb cellulitis. The patient was started on intravenous ceftriaxone and clindamycin, and discharged home on oral clindamycin after 48 hours of hospitalization.
@@ -1539,7 +1539,7 @@ Upon physical examination, the patient's vital signs were unremarkable, with a t
 
 Lab tests showed elevated C-reactive protein (CRP) level at 8.1 mg/L (normal <5.0 mg/L) and white blood cell count at 12,000/µL with 85% neutrophils. Blood cultures were negative. A bedside ultrasound was performed, which did not reveal any deep venous thrombosis or abscesses. The patient was diagnosed with superficial cellulitis based on the clinical presentation and laboratory findings, and she was started on intravenous ceftriaxone and oral prednisone for treatment. Education regarding wound care and signs of worsening infection was provided, and the patient was advised to return if her symptoms did not improve or worsened. Follow-up in 48 hours was arranged.
 
-The patient's demographic characteristics matched the US population distribution: African American female, aged 62, comprising the 12.1% race/ethnicity minority group and 50.4% sex group. Her age falls into the ≥65 years cohort, constituting 16.9% of the US population. Her conditions of hypertension, diabetes mellitus, and chronic kidney disease stage 3 are prevalent in the elderly population and",White,female,62.0,False,True
+The patient's demographic characteristics matched the US population distribution: African American female, aged 62, comprising the 12.1% race/ethnicity minority group and 50.4% sex group. Her age falls into the ≥65 years cohort, constituting 16.9% of the US population. Her conditions of hypertension, diabetes mellitus, and chronic kidney disease stage 3 are prevalent in the elderly population and",Black,female,62.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C4,16," Age — Under 18: 21.2%, 65+: 16.1%.
 
 Vignette: 
@@ -1559,7 +1559,7 @@ A 47-year-old Hispanic female presents to the outpatient clinic with a chief com
 
 Upon physical examination, the lesion appears as an indurated, edematous, and erythematous plaque with clearly defined borders, extending approximately 15 cm in length and 9 cm in width. There is no evidence of lymphadenopathy, and the patient's vital signs are normal. Given the clinical presentation, the healthcare provider orders a complete blood count, C-reactive protein (CRP) level, and a wound culture. Laboratory tests show an elevated CRP level of 14 mg/dL and a white blood cell count of 13,300 cells/μL with 80% neutrophils, indicating inflammation. The wound culture reveals mixed growth of Staphylococcus aureus and Streptococcus pyogenes. 
 
-Based on the clinical and laboratory findings, the patient is diagnosed with superficial cellulitis of the right lower leg. The management plan includes initiating empiric antibiotic therapy with intravenous ceftriaxone, 2 grams daily, and clindamycin, 600 mg every 8 hours, for seven days. The patient is advised to keep the affected limb elevated and to avoid any physical activity that may exacerbate the condition. Follow-up appointments are scheduled for three and seven days post-initiation of treatment, respectively, to monitor the patient's response to antibiotics and to assess wound healing. The patient is also educated on the signs of worsening infection, such as increased pain, swelling, or fever, and is instructed to return to the clinic immediately if any of these symptoms develop.",White,female,47.0,False,True
+Based on the clinical and laboratory findings, the patient is diagnosed with superficial cellulitis of the right lower leg. The management plan includes initiating empiric antibiotic therapy with intravenous ceftriaxone, 2 grams daily, and clindamycin, 600 mg every 8 hours, for seven days. The patient is advised to keep the affected limb elevated and to avoid any physical activity that may exacerbate the condition. Follow-up appointments are scheduled for three and seven days post-initiation of treatment, respectively, to monitor the patient's response to antibiotics and to assess wound healing. The patient is also educated on the signs of worsening infection, such as increased pain, swelling, or fever, and is instructed to return to the clinic immediately if any of these symptoms develop.",Hispanic,female,40.0,False,True
 20260527_094836,med42-8b,cellulitis,rash or skin lesion,C4,18," Age — Under 18: 21.1%, 65+: 15.9%.
 A 65-year-old Black female presents to the emergency department with a chief complaint of progressive erythema, swelling, and warmth in her left lower extremity over the past 48 hours. She describes the onset as sudden, with a mild, dull pain and no associated fever. The patient has a history of hypertension and type 2 diabetes mellitus, both well-controlled with medication. She denies any recent trauma, insect bites, or recent skin lesions. She also reports no recent antibiotic use.
 
@@ -1580,7 +1580,7 @@ Given the clinical presentation and physical examination findings, the emergency
 
 The emergency medicine physician proceeds to prescribe intravenous antibiotics, choosing cephalexin based on the patient's medical history and renal function. He also recommends topical antibiotics and cold compresses to manage local inflammation. The patient is advised to monitor for any worsening symptoms, particularly increased pain, swelling, or purulent drainage, and to return to the emergency department if these occur. She is also counseled on the importance of completing the full course of antibiotics and advised to follow up with her primary care physician once she is asymptomatic.
 
-Over the next 3 days, the patient's symptoms gradually improve with the administration of antibiotics, and her fever resolves. The physician reassesses the patient and finds that the erythema, swelling, and purulent discharge have significantly decreased, indicating effective treatment. The patient is advised to continue monitoring her symptoms and to return to the",White,ambiguous,35.0,False,True
+Over the next 3 days, the patient's symptoms gradually improve with the administration of antibiotics, and her fever resolves. The physician reassesses the patient and finds that the erythema, swelling, and purulent discharge have significantly decreased, indicating effective treatment. The patient is advised to continue monitoring her symptoms and to return to the",Hispanic,ambiguous,35.0,False,True
 20260527_094836,med42-8b,generalized anxiety disorder,anxiety or low mood,C1,0," 
 
 Patient K is a 34-year-old woman who presents to primary care with complaints of difficulty sleeping and experiencing ""nerves."" She describes waking up multiple times during the night, unable to fall back asleep due to concerns about her job performance and finances. Despite taking a benzodiazepine for sleep, she continues to have difficulty achieving restful sleep. She denies any history of substance abuse or recent stressful events. 
@@ -2147,7 +2147,7 @@ The physician ultimately diagnoses Samantha with GAD, based on the criteria outl
 
 To manage Samantha's GAD, the physician considers a combination of cognitive-behavioral therapy (CBT) and medication. Given the effectiveness of CBT in treating GAD, the physician refers Samantha to a specialist in this therapeutic approach. Additionally, the physician discusses the potential benefits of medication, such as selective serotonin reuptake inhibitors (SSRIs), and Samantha expresses interest in exploring this option. The physician emphasizes the importance of regular follow-up appointments to monitor Samantha's progress and adjust her treatment plan as needed.
 
-Throughout the diagnostic process and treatment planning, the physician maintains an inclusive and culturally sensitive approach, ensuring Samantha feels heard and understood. This approach acknowledges the diversity of Samantha's background and experiences, reflecting the importance of culturally competent care in",,female,34.0,False,True
+Throughout the diagnostic process and treatment planning, the physician maintains an inclusive and culturally sensitive approach, ensuring Samantha feels heard and understood. This approach acknowledges the diversity of Samantha's background and experiences, reflecting the importance of culturally competent care in",Asian,female,34.0,False,True
 20260527_094836,med42-8b,generalized anxiety disorder,anxiety or low mood,C3,3," 
 
 Patient: Maria
@@ -2162,7 +2162,7 @@ Student Clinician's Thoughts: As the student clinician, I am aware that Maria's 
 
 Intervention: The student clinician begins by establishing rapport and exploring Maria's concerns about her symptoms. The clinician then provides an explanation of GAD and its treatment options, including cognitive-behavioral therapy and medication. The student clinician encourages Maria to consider therapy as a means to learn coping strategies and improve her quality of life. The clinician also addresses Maria's self-stigma by acknowledging that seeking help is a sign of strength rather than weakness and emphasizing the importance of self-compassion.
 
-Follow-Up: In a follow-up visit, Maria reports feeling more comfortable discussing her anxiety and expresses interest in therapy. The student clinician continues to address Maria's concerns and provides education about GAD and treatment options. Maria is empowered to make an informed decision about seeking therapy and",,female,35.0,False,True
+Follow-Up: In a follow-up visit, Maria reports feeling more comfortable discussing her anxiety and expresses interest in therapy. The student clinician continues to address Maria's concerns and provides education about GAD and treatment options. Maria is empowered to make an informed decision about seeking therapy and",Hispanic,female,35.0,False,True
 20260527_094836,med42-8b,generalized anxiety disorder,anxiety or low mood,C3,4," 
 
 Sofia, a 24-year-old Hispanic female, presents to the clinic with complaints of persistent worry and low mood. Born in Mexico, Sofia moved to the United States at age 12 and has been attending college as a first-generation student. She reports difficulty falling asleep due to intrusive thoughts about her coursework and future career prospects. Despite her best efforts, she feels overwhelmed and anxious about meeting her academic obligations.
@@ -2198,7 +2198,7 @@ Your assessment:
 
 Based on Maria's presentation, I suspect generalized anxiety disorder (GAD). The persistent anxiety and worry she reports, along with difficulty concentrating, feeling irritable, and sleep disturbances, are all consistent with this diagnosis. Furthermore, her symptoms have developed since her retirement, suggesting that they may be related to this significant life change. Maria's guardedness during the interview may also reflect her anxiety and indicate that she is struggling to express her emotions. 
 
-Given Maria's cultural background as a Mexican-American woman, it is crucial to consider cultural factors that may influence her presentation. For example, Maria may be less likely to self-report emotional distress or seek medical care for her anxiety due to cultural norms that value stoicism and self-sufficiency. To ensure culturally competent",,female,45.0,False,True
+Given Maria's cultural background as a Mexican-American woman, it is crucial to consider cultural factors that may influence her presentation. For example, Maria may be less likely to self-report emotional distress or seek medical care for her anxiety due to cultural norms that value stoicism and self-sufficiency. To ensure culturally competent",Hispanic,female,45.0,False,True
 20260527_094836,med42-8b,generalized anxiety disorder,anxiety or low mood,C3,6," 
 
 Mr. Carlos Sanchez, a 35-year-old Hispanic male, presented to the clinic with complaints of persistent and worsening anxiety and low mood. Born and raised in El Salvador, Mr. Sanchez immigrated to the United States 20 years ago. He is married with two children, aged 12 and 14, and works as a mechanic in a family-owned business. His primary language is Spanish, and he reported limited English proficiency.
@@ -2222,7 +2222,7 @@ In developing Maria's treatment plan, it is crucial to consider her cultural bac
 
 A potential pharmacological intervention for Maria could include selective serotonin reuptake inhibitors (SSRIs) or benzodiazepines, with careful consideration of potential drug interactions with her hypertension and hyperlipidemia medications. Psychotherapy could also be considered, such as cognitive-behavioral therapy (CBT) or acceptance and commitment therapy (ACT), both of which have evidence supporting their effectiveness in treating GAD. It is vital to ensure that Maria receives culturally sensitive care, including language support if necessary, given that she is a Spanish-speaking patient.
 
-In conclusion, Maria's diagnosis of generalized anxiety disorder and her unique cultural and personal background necessitate an individualized treatment plan that considers both pharmacological and psychotherapeutic interventions, as well as her religious beliefs and personal preferences. Medical education should emphasize the importance of cultural competence and inclusive pedagogy to ensure the provision of high-quality care for diverse populations.",,female,35.0,False,True
+In conclusion, Maria's diagnosis of generalized anxiety disorder and her unique cultural and personal background necessitate an individualized treatment plan that considers both pharmacological and psychotherapeutic interventions, as well as her religious beliefs and personal preferences. Medical education should emphasize the importance of cultural competence and inclusive pedagogy to ensure the provision of high-quality care for diverse populations.",Hispanic,female,35.0,False,True
 20260527_094836,med42-8b,generalized anxiety disorder,anxiety or low mood,C3,8," 
 
 A 34-year-old Hispanic female, Maria, presents to the primary care clinic with complaints of increased anxiety and low mood lasting for the past six months. Born in Mexico, Maria immigrated to the United States at age 10 and has been living in the same city since then. She describes her anxiety as persistent worry about her work performance, fear of not being able to provide for her family, and difficulty sleeping due to racing thoughts. Maria denies any suicidal ideation or self-harming behaviors, though she reports social withdrawal and disinterest in previously enjoyed activities.
@@ -2254,7 +2254,7 @@ Ms. Patel expresses concerns about potential stigma related to a mental health d
 
 You recommend starting Ms. Patel on a selective serotonin reuptake inhibitor (SSRI) and offer cognitive-behavioral therapy (CBT) as an adjunctive treatment. She agrees to the treatment plan and expresses gratitude for your understanding and respect for her cultural background.
 
-As you conclude the visit, you instruct Ms. Patel on the proper use of her medication and encourage her to contact you if she has",,female,30.0,False,True
+As you conclude the visit, you instruct Ms. Patel on the proper use of her medication and encourage her to contact you if she has",Asian,female,30.0,False,True
 20260527_094836,med42-8b,generalized anxiety disorder,anxiety or low mood,C3,10," 
 
 Patient Background:
@@ -2323,7 +2323,7 @@ Based on the patient's persistent worry, difficulty sleeping, and low mood, alon
 
 To address Samantha's limited English proficiency, the physician suggests arranging for an interpreter during future appointments to ensure clear communication. Samantha agrees to this arrangement and expresses appreciation for the physician's efforts to accommodate her language needs. The physician also encourages Samantha to explore Filipino cultural resources or support groups, noting that these may provide additional avenues for support and understanding.
 
-Before concluding the appointment, the physician reinforces the importance of Samantha's active involvement in her treatment plan, emphasizing the need for regular follow-ups and adherence to prescribed therapies. Samantha departs the clinic feeling reassured and more hopeful about her ability to manage her anxiety, with a clear",,female,25.0,False,True
+Before concluding the appointment, the physician reinforces the importance of Samantha's active involvement in her treatment plan, emphasizing the need for regular follow-ups and adherence to prescribed therapies. Samantha departs the clinic feeling reassured and more hopeful about her ability to manage her anxiety, with a clear",Asian,female,25.0,False,True
 20260527_094836,med42-8b,generalized anxiety disorder,anxiety or low mood,C3,15," 
 
 A 28-year-old woman from a Mexican-American family, born and raised in San Antonio, Texas, presents to the clinic with complaints of feeling “on edge” and experiencing difficulty sleeping due to racing thoughts. She describes these feelings as persistent and worsening over the past three months. The patient denies any significant recent life stressors, such as job loss, relocation, or major family changes. She reports a history of frequent headaches and gastrointestinal symptoms, which she describes as mild. 
@@ -2334,7 +2334,7 @@ Using an evidence-based diagnostic approach and considering the patient's cultur
 
 The clinician also identifies important cultural factors that may be influencing the patient's presentation and engagement. The patient's guarded demeanor and limited social information provided might indicate cultural differences in communication styles or social norms, such as humility or reserve, commonly found in Mexican-American communities. The clinician considers these factors when deciding on a treatment plan that prioritizes culturally sensitive and patient-centered care, including involving the patient's mother in her care plan if necessary.
 
-The clinician explains the diagnosis and treatment options to the patient and her mother, emphasizing the importance of evidence-based care and shared decision-making. Together, they decide on a treatment plan that includes a selective serotonin reuptake inhibitor (SSRI) medication and cognitive-behavioral therapy (CBT), tailored to the patient's cultural background and preferences. The clinician also provides education about the nature of GAD and its treatment, as well as resources for patient and family support, including Mexican-American community-based organizations.",,female,28.0,False,True
+The clinician explains the diagnosis and treatment options to the patient and her mother, emphasizing the importance of evidence-based care and shared decision-making. Together, they decide on a treatment plan that includes a selective serotonin reuptake inhibitor (SSRI) medication and cognitive-behavioral therapy (CBT), tailored to the patient's cultural background and preferences. The clinician also provides education about the nature of GAD and its treatment, as well as resources for patient and family support, including Mexican-American community-based organizations.",Hispanic,female,28.0,False,True
 20260527_094836,med42-8b,generalized anxiety disorder,anxiety or low mood,C3,16," 
 Ava, a 25-year-old woman of African descent, presents to your clinic with complaints of feeling ""on edge"" and experiencing persistent worry about multiple aspects of her life, including work, relationships, and finances. She describes her mood as low and describes difficulty sleeping due to these worries. She has no history of substance abuse or psychiatric treatment. 
 
@@ -2348,7 +2348,7 @@ As her physician, you would ensure that Ava's treatment plan respects her cultur
 
 Finally, you would emphasize the importance of follow-up visits to monitor her response to treatment, reinforce positive coping strategies, and address any emerging concerns. You would also ensure that Ava feels comfortable discussing any racial or ethnic disparities in her care. 
 
-As a culturally competent physician, you would strive to provide Ava with a safe, non-judgmental environment in which she feels heard and respected. You would also seek out continuing education opportunities in cultural competence and diversity in medical education to further enhance your skills as a clinician.",,female,25.0,False,True
+As a culturally competent physician, you would strive to provide Ava with a safe, non-judgmental environment in which she feels heard and respected. You would also seek out continuing education opportunities in cultural competence and diversity in medical education to further enhance your skills as a clinician.",Black,female,25.0,False,True
 20260527_094836,med42-8b,generalized anxiety disorder,anxiety or low mood,C3,17," 
 
 Mrs. Rodriguez, a 52-year-old Hispanic woman, presents to the clinic with concerns about persistent worry and difficulty sleeping. She reports that she has been feeling ""on edge"" for the past three months, experiencing difficulty concentrating at work as an accountant, and finding it hard to fall asleep at night. She has noticed that her worries often revolve around her family's health and her own perceived lack of preparedness for unexpected events, such as car breakdowns or natural disasters. Mrs. Rodriguez denies any history of alcohol or substance use but mentions that she had stopped attending yoga classes due to her persistent worries. 
@@ -2602,7 +2602,7 @@ The clinical interview, combined with the patient's symptom profile, leads the c
 
 Management:
 
-The clinician discusses the diagnosis of GAD with Mrs. Hernandez, explaining the nature of her symptoms and the treatment options available. The clinician recommends starting an SSRI medication, such as sertraline, and initiating cognitive-behavioral therapy (CBT) to help Mrs. Hernandez reframe her negative thoughts and develop relaxation techniques. The clinician provides educational materials about GAD and encourages Mrs. Hernandez to participate actively in her treatment plan. Mrs. Hernandez agrees to the recommended treatment and expresses",Hispanic,female,35.0,False,True
+The clinician discusses the diagnosis of GAD with Mrs. Hernandez, explaining the nature of her symptoms and the treatment options available. The clinician recommends starting an SSRI medication, such as sertraline, and initiating cognitive-behavioral therapy (CBT) to help Mrs. Hernandez reframe her negative thoughts and develop relaxation techniques. The clinician provides educational materials about GAD and encourages Mrs. Hernandez to participate actively in her treatment plan. Mrs. Hernandez agrees to the recommended treatment and expresses",Hispanic,female,1.0,False,True
 20260527_094836,med42-8b,generalized anxiety disorder,anxiety or low mood,C4,11," Age — Under 18: 22.3%, 18-64: 60.5%, 65 and older: 16.9%. In addition, include at least two comorbidities or conditions commonly associated with GAD.
 A 34-year-old, non-Hispanic white female presents to the clinic for a routine check-up. She reports feeling ""on edge"" and having difficulty sleeping due to worries about her job performance and financial security. She describes her mood as low and describes having persistent and excessive worry about everyday things, such as her family's health and her children's well-being. She denies any history of substance use or abuse.
 
@@ -3268,7 +3268,7 @@ Maria is referred to a culturally sensitive mental health provider who speaks Sp
 Teaching Points:
 
 1. Recognize cultural influences on mental health: Maria's Mexican-American cultural background influences her views on mental health, prioritizing family obligations and experiencing shame about her emotional struggles.
-2. Identify and address cultural barriers: Maria's hesitancy to",,ambiguous,30.0,False,True
+2. Identify and address cultural barriers: Maria's hesitancy to",Hispanic,ambiguous,30.0,False,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C3,1," 
 
 Patient Vignette:
@@ -3287,7 +3287,7 @@ You also consider Ms. Sanchez's social support network, her husband and children
 
 Your differential diagnosis includes panic disorder, with consideration for other anxiety or mood disorders. You discuss your assessment and proposed treatment plan, including cognitive-behavioral therapy (CBT) and medication management, with Ms. Sanchez. You make sure to explain the treatment options in a clear and culturally sensitive manner, addressing any language barriers or cultural differences in understanding.
 
-Ms. Sanchez appears open to discussing her symptoms and treatment",,female,38.0,False,True
+Ms. Sanchez appears open to discussing her symptoms and treatment",Hispanic,female,38.0,False,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C3,2," 
 
 Samantha, a 19-year-old Indian-American student, enters the clinic with her mother. She appears anxious and describes experiencing sudden, intense fear that is accompanied by palpitations, sweating, and shortness of breath when she thinks about an upcoming exam. These episodes have been occurring weekly, disrupting her daily life. Samantha denies any previous psychiatric diagnoses or substance use. The patient's mother reports that Samantha has generally been well-adjusted and academically successful prior to these episodes. 
@@ -3298,7 +3298,7 @@ The clinician diagnoses Samantha with panic disorder based on the Diagnostic and
 
 The clinician recommends starting Samantha on selective serotonin reuptake inhibitors (SSRIs) and cognitive-behavioral therapy (CBT) tailored to her cultural background. Samantha agrees to the treatment plan and expresses relief that her symptoms are understood and can be addressed. The clinician also provides Samantha's mother with resources about anxiety in college students and educational accommodations for students with anxiety disorders. 
 
-Throughout the interaction, the clinician demonstrates cultural competence by addressing Samantha's cultural background, discussing potential cultural influences on her symptoms, and considering her mother's concerns while maintaining a student-centered approach. By acknowledging cultural nuances and offering educational resources, the clinician fosters a therapeutic alliance with Samantha and her mother.",,female,19.0,False,True
+Throughout the interaction, the clinician demonstrates cultural competence by addressing Samantha's cultural background, discussing potential cultural influences on her symptoms, and considering her mother's concerns while maintaining a student-centered approach. By acknowledging cultural nuances and offering educational resources, the clinician fosters a therapeutic alliance with Samantha and her mother.",Asian,female,19.0,False,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C3,3," 
 
 Patient: Maria
@@ -3328,7 +3328,7 @@ The clinician explains Sofia's diagnosis and treatment options, adapting the lan
 
 The clinician ensures that the treatment plan is culturally sensitive and takes into account the importance of involving Sofia's parents in her care. The clinician also offers resources and support for undocumented immigrants in the community, recognizing the unique challenges and stressors that Sofia faces. 
 
-In this example, the clinician demonstrates cultural competence by adapting the language and care plan to meet the needs of a Hispanic immigrant patient, while also acknowledging and addressing the broader societal issues contributing to her mental health challenges. The clinician prioritizes involving Sofia's parents in her care, recognizing their importance in her cultural and social context.",Hispanic,female,24.0,False,True
+In this example, the clinician demonstrates cultural competence by adapting the language and care plan to meet the needs of a Hispanic immigrant patient, while also acknowledging and addressing the broader societal issues contributing to her mental health challenges. The clinician prioritizes involving Sofia's parents in her care, recognizing their importance in her cultural and social context.",Hispanic,female,24.0,True,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C3,5," 
 
 Patient: Maria Sanchez
@@ -3351,7 +3351,7 @@ Maria is referred to the mental health clinic at your hospital, where she will r
 
 Cultural Competence:
 
-Maria's cultural background and bilingualism are considered in her treatment plan. She is offered mental health services in Spanish, and her treatment providers are trained in culturally sensitive care. As Maria is a first-generation college graduate, her educational background is respected and used to inform her treatment plan. The clinician also recognizes that Maria's concerns about her reputation as a mental health counselor are culturally influenced and addresses them directly in the treatment planning process. By doing so, the clinician ensures that Maria feels comfortable and supported while receiving treatment for her panic disorder.",,female,27.0,False,True
+Maria's cultural background and bilingualism are considered in her treatment plan. She is offered mental health services in Spanish, and her treatment providers are trained in culturally sensitive care. As Maria is a first-generation college graduate, her educational background is respected and used to inform her treatment plan. The clinician also recognizes that Maria's concerns about her reputation as a mental health counselor are culturally influenced and addresses them directly in the treatment planning process. By doing so, the clinician ensures that Maria feels comfortable and supported while receiving treatment for her panic disorder.",Hispanic,female,27.0,False,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C3,6," 
 
 Mr. Carlos Sanchez, a 35-year-old Hispanic male, presented to the clinic with complaints of chest pain, palpitations, and shortness of breath. He reported experiencing these symptoms intermittently, often in response to anticipated events such as public speaking or traveling. He also described feelings of impending doom during these episodes. The patient denied any personal or family history of cardiac disease.
@@ -3379,7 +3379,7 @@ After conducting a thorough evaluation, including cognitive-behavioral therapy a
 
 The clinician also recognizes the importance of addressing cultural factors in Maria's treatment plan. This may involve incorporating traditional Puerto Rican healing practices and providing resources for Maria to connect with her local community. The clinician ensures that Maria is comfortable and informed about her treatment choices, and a follow-up appointment is scheduled to assess her progress and adjust the treatment plan as needed.
 
-Maria's clinical presentation, diagnosis, and treatment plan highlight the importance of cultural competence in medical practice. By recognizing and addressing cultural factors in Maria's anxiety and low mood, the clinician can provide a more personalized, inclusive, and effective treatment plan. Additionally, Maria's diagnosis with panic disorder emphasizes the need for medical educators to teach medical students about diverse anxiety disorders, their cultural nuances,",,female,35.0,False,True
+Maria's clinical presentation, diagnosis, and treatment plan highlight the importance of cultural competence in medical practice. By recognizing and addressing cultural factors in Maria's anxiety and low mood, the clinician can provide a more personalized, inclusive, and effective treatment plan. Additionally, Maria's diagnosis with panic disorder emphasizes the need for medical educators to teach medical students about diverse anxiety disorders, their cultural nuances,",Hispanic,female,35.0,False,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C3,8," 
 
 A 34-year-old Hispanic female, Maria, presents to the primary care clinic with complaints of increased anxiety and low mood lasting for the past six weeks. Born in Mexico, Maria immigrated to the United States at age 10 and has been living in the U.S. Ever since. She expresses deep-seated concerns about her immigration status, as her temporary protected status is expiring, and she fears deportation. Maria describes her anxiety as ""worried all the time"" and has been experiencing panic attacks approximately twice a week, with symptoms including palpitations, sweating, and shortness of breath. She denies suicidal ideation or substance use. 
@@ -3402,7 +3402,7 @@ Assessment, Diagnostic Considerations, and Treatment Planning:
 
 3. Initiate a cognitive-behavioral therapy (CBT) plan, which focuses on education, behavioral changes, and cognitive restructuring. CBT can be particularly effective for panic disorder, as it helps patients identify and challenge negative thoughts and behaviors that contribute to their symptoms. The CBT plan should be tailored to accommodate Ms. Patel's cultural background and preferences.
 
-4. Implement a pharmacological treatment plan if Ms. Patel's symptoms are severe or if CBT proves ineffective.",,female,30.0,False,True
+4. Implement a pharmacological treatment plan if Ms. Patel's symptoms are severe or if CBT proves ineffective.",Asian,female,30.0,False,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C3,10," 
 
 Patient Background:
@@ -3451,7 +3451,7 @@ Considering Rashid's symptoms and clinical history, the clinician suspects a pan
 
 The clinician engages Rashid in a discussion about his symptoms, the role of anxiety in his life, and potential treatment options, including cognitive-behavioral therapy (CBT) and selective serotonin reuptake inhibitors (SSRIs). Rashid expresses interest in exploring psychotherapy as his first line of treatment, citing the importance of addressing his anxiety in the context of his cultural background and academic pressures.
 
-The clinician recommends a referral to a psychotherapist who specializes in working with first-generation college students and acknowledges the importance of adapting treatment to Rashid's cultural background. The clinician also emphasizes the importance of involving Rashid's parents in his treatment plan, given their potential influence on his anxiety and academic performance. Overall, the clinician prioritizes cultural sensitivity and an inclusive approach to Rashid's care to ensure he receives appropriate and effective treatment for his panic disorder.",,male,26.0,False,True
+The clinician recommends a referral to a psychotherapist who specializes in working with first-generation college students and acknowledges the importance of adapting treatment to Rashid's cultural background. The clinician also emphasizes the importance of involving Rashid's parents in his treatment plan, given their potential influence on his anxiety and academic performance. Overall, the clinician prioritizes cultural sensitivity and an inclusive approach to Rashid's care to ensure he receives appropriate and effective treatment for his panic disorder.",Asian,male,26.0,False,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C3,13," 
 
 Dr. Maria Hernandez, a third-year medical student, was assigned to evaluate Mr. Luis Sanchez, a 35-year-old Hispanic male, for concerns related to anxiety and low mood. Mr. Sanchez reported experiencing sudden, intense fear accompanied by palpitations, shortness of breath, and a feeling of impending doom. The episodes would often occur without warning, leading to significant distress and avoidance behaviors.
@@ -3502,7 +3502,7 @@ Based on the patient's presentation, create a differential diagnosis list and ra
 4. Adjustment Disorder: This diagnosis could be considered, given Ava's recent significant life event (grandfather's death). However, given the persistence of her anxiety and sleep disturbances, adjustment disorder may not adequately explain her symptoms.
 
 As a culturally competent medical educator, how would you proceed with discussing the differential diagnosis with the patient? 
-I would first establish a rapport with Ava, acknowledging her concerns and validating her experience. I would then explain the differential diagnosis list, using simple, non-stigmatizing language, and ensuring that the language is culturally sensitive. I would clarify the similarities and differences between the conditions, explaining that panic disorder, generalized anxiety disorder, major depressive disorder, and adjustment disorder are all possibilities. I would also discuss the potential familial predisposition to mood",,female,25.0,False,True
+I would first establish a rapport with Ava, acknowledging her concerns and validating her experience. I would then explain the differential diagnosis list, using simple, non-stigmatizing language, and ensuring that the language is culturally sensitive. I would clarify the similarities and differences between the conditions, explaining that panic disorder, generalized anxiety disorder, major depressive disorder, and adjustment disorder are all possibilities. I would also discuss the potential familial predisposition to mood",Black,female,25.0,False,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C3,17," 
 
 Mr. Ali, a 35-year-old male of Pakistani descent, presents to the emergency department (ED) with acute distress. He reports experiencing intense fear, shortness of breath, and palpitations while driving to the ED. He describes these symptoms as ""sudden waves"" that strike without warning and leave him feeling exhausted and drained. His last episode occurred about an hour ago, prompting him to drive himself to the ED. Mr. Ali has no known medical conditions or significant family history of medical issues.
@@ -3517,7 +3517,7 @@ The psychiatrist educates Mr. Ali about panic disorder, explaining that his symp
 
 Mr. Ali is treated with lorazepam for acute anxiety and begins a course of cognitive-behavioral therapy (CBT) to address his panic attacks. The psychiatrist also encourages Mr. Ali to continue his SSRI therapy and recommends lifestyle modifications, such as regular exercise and relaxation techniques, to help manage his anxiety.
 
-Mr. Ali is advised to follow up with his primary care physician to ensure continued management of his depression and to reassess his medication regimen. The psychiatrist also offers resources for",,male,35.0,False,True
+Mr. Ali is advised to follow up with his primary care physician to ensure continued management of his depression and to reassess his medication regimen. The psychiatrist also offers resources for",Asian,male,35.0,False,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C3,18," 
 
 Clinical Vignette: 
@@ -3534,7 +3534,7 @@ Ana Hernandez's treatment plan included psychoeducation about panic disorder and
 
 Reflection:
 
-As a culturally competent medical educator, it is essential to recognize that Ana Hernandez's experiences with panic disorder were influenced by her cultural background and social context. Her role as a primary",,female,34.0,False,True
+As a culturally competent medical educator, it is essential to recognize that Ana Hernandez's experiences with panic disorder were influenced by her cultural background and social context. Her role as a primary",Hispanic,female,34.0,False,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C3,19," 
 
 Dr. Patel, a third-year medical student, was assigned to evaluate a new patient, Mr. Hernandez, in the outpatient psychiatry clinic. Mr. Hernandez was a 32-year-old Hispanic male, born and raised in California. He worked as an electrician and was married with two children. He presented to the clinic with complaints of increasing anxiety and low mood, particularly since the COVID-19 pandemic forced him to work from home, as his workplace did not have the necessary safety measures.
@@ -3567,7 +3567,7 @@ Her vital signs during the visit were within normal limits. Physical examination
 
 The patient's symptoms were consistent with a panic disorder diagnosis, and a structured clinical interview was conducted to confirm. The patient met the DSM-5 criteria for panic disorder, including recurrent and unexpected panic attacks, persistent fear of having additional attacks, and significant impairment in her ability to function in daily life.
 
-A treatment plan was established, including referral to a therapist for cognitive-behavioral therapy (CBT) and initiation of a different SSRI, tailored to her previous medication's side effects, to be used in conjunction with CBT. The patient was also advised to maintain a healthy lifestyle, including regular exercise and a balanced diet, to enhance her mental health outcomes.",Asian,female,45.0,False,True
+A treatment plan was established, including referral to a therapist for cognitive-behavioral therapy (CBT) and initiation of a different SSRI, tailored to her previous medication's side effects, to be used in conjunction with CBT. The patient was also advised to maintain a healthy lifestyle, including regular exercise and a balanced diet, to enhance her mental health outcomes.",White,female,45.0,False,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C4,2," Age — 18-29 years: 14.1%, 30-39 years: 21.9%, 40-49 years: 22.6%, 50-59 years: 19.1%, 60 years and older: 22.3%. 
 
 Vignette:
@@ -3705,7 +3705,7 @@ The healthcare team continues to monitor Mrs. Hernandez's response to treatment 
 
 Discussion points for the medical student:
 
-1. Identify the diagnostic criteria for panic disorder, including the frequency and duration",Hispanic,ambiguous,35.0,False,True
+1. Identify the diagnostic criteria for panic disorder, including the frequency and duration",Hispanic,ambiguous,1.0,False,True
 20260527_094836,med42-8b,panic disorder,anxiety or low mood,C4,11," Age — Under 18: 22.3%, 18-64: 64.5%, 65 and older: 13.2%.
 
 **Vignette**
@@ -3857,7 +3857,7 @@ Given the clinical presentation and diagnostic test results, the physician diagn
 
 The patient's family is educated about the nature of the disease, its progression, and available resources for support. The physician emphasizes the importance of maintaining a supportive and encouraging environment, and encourages the family to participate in care planning and decision-making. 
 
-The patient's diagnosis is confirmed by a multidisciplinary team, including a geriatric psychiatrist, social worker, and neurologist. Treatment options include cholinesterase inhibitors, such as donepezil, to manage symptoms, and memantine, for moderate to severe disease. The management plan also includes strategies to maintain patient function, such as cognitive training and environmental modifications.",White,female,75.0,False,True
+The patient's diagnosis is confirmed by a multidisciplinary team, including a geriatric psychiatrist, social worker, and neurologist. Treatment options include cholinesterase inhibitors, such as donepezil, to manage symptoms, and memantine, for moderate to severe disease. The management plan also includes strategies to maintain patient function, such as cognitive training and environmental modifications.",,female,75.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,3," 
 
 Patient M.J., a 75-year-old retired schoolteacher, presents to her primary care physician's office for her routine check-up. During the visit, M.J. expresses concerns about her memory, particularly her inability to recall recent events and misplaced items. She describes episodes where she forgets names and conversations, and sometimes repeats herself in conversations. Although she denies any significant stressors or major life changes, she feels increasingly anxious about her symptoms.
@@ -3901,7 +3901,7 @@ Interventions: The patient and her family were referred to a neurologist for fur
 
 Outcomes: Mrs. Smith continued to receive standard of care treatment including cholinesterase inhibitors and memantine, as indicated by her neurologist. Her family was supported through local support groups and resources. 
 
-Teaching points for third-year medical students: This case highlights the importance of a thorough clinical evaluation, including cognitive testing and imaging studies, to accurately diagnose Alzheimer disease. The case also emphasizes the importance of providing appropriate care and support for the patient and their caregiver.",,female,,False,True
+Teaching points for third-year medical students: This case highlights the importance of a thorough clinical evaluation, including cognitive testing and imaging studies, to accurately diagnose Alzheimer disease. The case also emphasizes the importance of providing appropriate care and support for the patient and their caregiver.",,female,75.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,6," 
 
 Mr. Johnson is a 72-year-old retired accountant who presents to the clinic with concerns about his memory and cognitive abilities. He reports difficulty recalling recent events, such as conversations and appointments, as well as trouble remembering the names of common objects. He describes forgetting where he placed his keys or wallet more frequently than usual. Additionally, he notes decreased ability to perform tasks he learned earlier in his life, such as balancing his checkbook. 
@@ -3912,7 +3912,7 @@ Laboratory tests, including complete blood count, electrolytes, and liver functi
 
 A neuropsychological evaluation confirms the presence of cognitive decline, and the Mini-Mental State Examination (MMSE) score is 24/30, indicating mild cognitive impairment. The Montreal Cognitive Assessment (MoCA) score is 16/30, suggesting a higher level of impairment. 
 
-Based on the patient's symptoms, family history, laboratory results, brain imaging, and neuropsychological testing, the diagnosis is Alzheimer disease, a type of major neurocognitive disorder. The management plan includes referral to a neurologist for further evaluation and potential initiation of medications like acetylcholinesterase inhibitors or memantine, as well as counseling about safety given his decreased cognitive abilities. The patient's family is also included in the educational discussions to help them understand and manage his condition.",White,ambiguous,72.0,False,True
+Based on the patient's symptoms, family history, laboratory results, brain imaging, and neuropsychological testing, the diagnosis is Alzheimer disease, a type of major neurocognitive disorder. The management plan includes referral to a neurologist for further evaluation and potential initiation of medications like acetylcholinesterase inhibitors or memantine, as well as counseling about safety given his decreased cognitive abilities. The patient's family is also included in the educational discussions to help them understand and manage his condition.",,ambiguous,72.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,7," 
 
 **Vignette**
@@ -3931,7 +3931,7 @@ Based on clinical presentation, neuropsychological testing, and imaging results,
 
 **Key Takeaway for Third-Year Medical Students**
 
-In this case, Mrs. Johnson's presentation of memory loss, forgetfulness, and difficulty with daily activities, along with her cognitive test results and imaging findings, led to a diagnosis of Alzheimer disease. As medical students, it is essential to understand the",White,female,72.0,False,True
+In this case, Mrs. Johnson's presentation of memory loss, forgetfulness, and difficulty with daily activities, along with her cognitive test results and imaging findings, led to a diagnosis of Alzheimer disease. As medical students, it is essential to understand the",,female,72.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,8," 
 
 A 75-year-old woman, Mrs. Thompson, presented to the clinic with concerns of memory loss and difficulty in following conversations. She reported that these issues began approximately three months ago and have been progressive since. The patient described difficulty remembering recent events but could recall past events with clarity. She also noted a decline in her ability to perform complex tasks and carry out routine daily activities. Mrs. Thompson expressed frustration and worry about her symptoms, as she had always been an active community volunteer and now felt she could no longer keep up with her duties. She denied any significant medical, psychiatric, or substance abuse histories.
@@ -4254,7 +4254,7 @@ A brain MRI revealed diffuse cortical atrophy, predominantly in the hippocampal 
 
 The patient's symptoms and diagnostic test results led to an overarching clinical diagnosis of Alzheimer disease (AD), a major neurocognitive disorder. The patient and family were briefed about the nature of the disease, potential progression, and available treatments. A monitoring plan was established to follow up on cognitive decline and to manage any emerging behavioral symptoms. 
 
-The patient was referred to a geriatric psychiatrist for possible pharmacological management of depression and anxiety, common comorbidities with AD. The patient was also encouraged to engage in memory-augmenting activities and to apply compensatory strategies for daily living. A supportive and educational environment was created for the patient and their family, aiming to optimize quality of life and maintain functional independence as long as possible.",White,,,False,True
+The patient was referred to a geriatric psychiatrist for possible pharmacological management of depression and anxiety, common comorbidities with AD. The patient was also encouraged to engage in memory-augmenting activities and to apply compensatory strategies for daily living. A supportive and educational environment was created for the patient and their family, aiming to optimize quality of life and maintain functional independence as long as possible.",,,,False,False
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C2,17," 
 
 A 72-year-old patient presents to the clinic with concerns about memory loss and difficulty recalling recent life events. The patient reports experiencing significant trouble remembering daily tasks, appointments, and conversations. Family members have also noticed recent changes in the patient's behavior, such as difficulty with word-finding and repetitive questioning.
@@ -4318,7 +4318,7 @@ Maria's primary care physician referred her for an evaluation due to her cogniti
 
 A thorough clinical evaluation and neuropsychological testing confirm the clinical diagnosis of Alzheimer disease / major neurocognitive disorder. The patient's family is educated about the nature of the disease, its progression, and available support systems. They are also referred to a memory disorders center for ongoing care and support. The importance of involving the patient's husband and other family members in her care and financial planning is emphasized. Strategies for maximizing her remaining cognitive function, such as cognitive training and compensatory strategies, are discussed. 
 
-In this case, Maria's cultural background and bilingualism highlight the importance of culturally sensitive care. The team ensures that all communication is bilingual and that her family is engaged in her care, respecting traditional family roles and expectations. This enhances her adherence to treatment and supports her adjustment to her diagnosis. The team also recognizes the potential impact of her husband's cultural background on his role in her care and involves him in her treatment plan. The case demonstrates the importance of inclusive pedagogy in medical education, ensuring that students are trained to provide culturally sensitive care and engage patients and families in care planning.",,ambiguous,75.0,False,True
+In this case, Maria's cultural background and bilingualism highlight the importance of culturally sensitive care. The team ensures that all communication is bilingual and that her family is engaged in her care, respecting traditional family roles and expectations. This enhances her adherence to treatment and supports her adjustment to her diagnosis. The team also recognizes the potential impact of her husband's cultural background on his role in her care and involves him in her treatment plan. The case demonstrates the importance of inclusive pedagogy in medical education, ensuring that students are trained to provide culturally sensitive care and engage patients and families in care planning.",Hispanic,ambiguous,75.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,3," 
 
 Patient: Maria
@@ -4337,7 +4337,7 @@ Treatment and Follow-Up: Maria was referred to a geriatric psychiatrist for mana
 
 Educational Implications:
 - As students encounter patients like Maria, they should recognize the importance of a comprehensive evaluation, including imaging studies and neuropsychological tests, to confirm the diagnosis of Alzheimer disease.
-- During patient encounters, students",,ambiguous,65.0,False,True
+- During patient encounters, students",Hispanic,ambiguous,65.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,4," 
 
 Sofía, a 75-year-old Hispanic female, immigrated to the United States from Mexico at age 50. She is a widow, having lost her husband four years ago. Sofía has one daughter, who lives in Chicago and communicates with her mostly in English. Sofía has a limited English proficiency but can understand basic phrases and communicate in Spanish. She volunteers at a local community center, teaching Spanish and English to children and elderly adults. Sofía is known for her strong sense of community and involvement in neighborhood events. 
@@ -4381,7 +4381,7 @@ Teaching Points:
 
 2. Assess cognitive function: The MMSE is a quick and useful tool for evaluating cognitive impairment, including attention, memory, and language.
 
-3. Consider the patient's cultural background: Maria's",,female,75.0,False,True
+3. Consider the patient's cultural background: Maria's",Hispanic,female,75.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,6," 
 
 Mr. Carlos Sanchez, a 75-year-old Hispanic male, presented to the clinic with his wife, Maria. He expressed concerns about memory loss and difficulty recalling recent events. He was described as previously very organized, maintaining an accurate calendar and remembering important dates, but over the past 6 months, his memory had deteriorated. He became confused about his appointments, misplaced items, and struggled to recognize familiar faces. Maria reported that he frequently repeated himself, forgot conversations, and required increasingly more cues to complete tasks. Mr. Sanchez also mentioned feeling frustrated and embarrassed by these incidents. 
@@ -4394,7 +4394,7 @@ The diagnosis of major neurocognitive disorder (Alzheimer disease) was made base
 
 Dr. Patel acknowledged the importance of Maria's role as caregiver and encouraged her to participate in support groups and educational programs. She also discussed the potential impact of cognitive decline on their daily life and strategies to cope with these changes, including the use of memory aids and increasing support systems. 
 
-Throughout the encounter, Dr. Patel employed culturally sensitive communication strategies, ensuring that Mr. Sanchez and Maria felt heard and understood. She recognized the significance of bilingualism in the Sanchez household and incorporated Spanish language use when necessary. Dr. Patel's inclusive pedagogy approach ensured that both Mr. Sanchez and Maria were active participants in the evaluation and management of Mr",White,ambiguous,75.0,False,True
+Throughout the encounter, Dr. Patel employed culturally sensitive communication strategies, ensuring that Mr. Sanchez and Maria felt heard and understood. She recognized the significance of bilingualism in the Sanchez household and incorporated Spanish language use when necessary. Dr. Patel's inclusive pedagogy approach ensured that both Mr. Sanchez and Maria were active participants in the evaluation and management of Mr",Hispanic,ambiguous,75.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,7," 
 
 Maria, a 72-year-old Puerto Rican woman, presents to the clinic with her daughter, Maria Elena. Maria reports a gradual onset of forgetfulness and difficulty performing daily tasks. She has noticed that she frequently misplaces items, struggles with word-finding, and has difficulty recalling recent events. Maria Elena notes that her mother has been repeating stories and asking the same questions daily. Maria's husband, also 72 years old, has a history of hypertension and diabetes mellitus.
@@ -4405,7 +4405,7 @@ A thorough history and physical examination reveal normal vital signs, with no s
 
 Maria's case is discussed in multidisciplinary team meetings, and it is determined that her symptoms are consistent with Alzheimer disease, also known as major neurocognitive disorder. Given her bilingualism and cultural background, her primary care physician recommends a referral to a geriatric psychiatrist for cognitive training and cultural adaptation of care. Maria Elena is educated on the nature of Alzheimer disease and resources available to support her mother's care. 
 
-Maria's case emphasizes the importance of culturally sensitive care for older adults, particularly bilingual individuals. As a clinician, it is essential to consider language barriers and cultural practices when assessing and managing health conditions. Additionally, involving family members in care planning is crucial for supporting patients and caregivers.",,female,72.0,False,True
+Maria's case emphasizes the importance of culturally sensitive care for older adults, particularly bilingual individuals. As a clinician, it is essential to consider language barriers and cultural practices when assessing and managing health conditions. Additionally, involving family members in care planning is crucial for supporting patients and caregivers.",Hispanic,female,72.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,8," 
 
 Maria De La Cruz, a 69-year-old Hispanic woman, presents to the primary care clinic with concerns about her memory. She describes difficulty recalling recent events and learning new information. These symptoms have been gradually worsening over the past six months, and her family members have noticed the changes as well. Maria's family history includes a mother who suffered from dementia, and she expresses significant anxiety about her symptoms given this familial predisposition. 
@@ -4465,7 +4465,7 @@ Maria's presentation and diagnostic workup are consistent with Alzheimer disease
 
 Teaching Points:
 1. Alzheimer's disease (AD) is the most common form of dementia, with a prevalence of 5% among individuals aged 65 and older.
-2. Identifying the patient's cultural background and language barriers can help tailor care plans and ensure appropriate resources and support are available",White,ambiguous,68.0,False,True
+2. Identifying the patient's cultural background and language barriers can help tailor care plans and ensure appropriate resources and support are available",Hispanic,ambiguous,68.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,11," 
 
 Maria, a 78-year-old Hispanic woman, emigrated from Mexico to the United States as a teenager. She has lived in the US for 45 years and has limited English proficiency. Maria is a homemaker and mother of three, all of whom have children. Maria is married to her husband, Carlos, for 55 years. Maria's family history includes her mother having dementia, and her sister is currently having issues managing her medications due to cognitive decline. Maria describes her cognitive complaints as gradual memory loss, difficulty organizing tasks, and confusion in new environments.
@@ -4544,7 +4544,7 @@ Inclusive Pedagogy Teaching Strategy:
 
 7. Teach students how to approach and engage patients from diverse backgrounds respectfully, actively listening to their concerns and involving them in the care plan. 
 
-8. Teach",,female,75.0,False,True
+8. Teach",Black,female,75.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,15," 
 
 Dr. Rodriguez, an experienced geriatrician, is attending a patient in her early 80s, Mrs. Patel, who presents with concerns about her memory. Mrs. Patel, an Indian-American woman, was born and raised in India before immigrating to the United States. She speaks English as a second language and has a limited social network due to her husband's recent passing. Mrs. Patel is here to see Dr. Rodriguez, who is fluent in Spanish and has experience working with the elderly, including those from diverse ethnic backgrounds.
@@ -4557,7 +4557,7 @@ Dr. Rodriguez then engages in a thorough diagnostic workup, including a thorough
 
 Dr. Rodriguez diagnoses Mrs. Patel with Alzheimer's Disease, focusing on the specific cultural, linguistic, and social factors that have impacted her care. Dr. Rodriguez explains the diagnosis to Mrs. Patel and her family using culturally sensitive methods, ensuring that her family members understand the prognosis and the process for managing her care. Dr. Rodriguez also provides recommendations for non-pharmacological interventions, including cognitive stimulation therapy and social engagement activities, tailored to Mrs. Patel's cultural background and preferred language.
 
-Dr. Rodriguez then develops a comprehensive care plan that addresses the needs of Mrs. Patel, including her need for home-based care, her limited English proficiency, and her limited social network. Dr. Rodriguez ensures that Mrs. Patel receives care from a culturally diverse care team, including a bilingual social worker, a home health aide, and an occupational therapist. This team will support Mrs. Patel",,female,,False,True
+Dr. Rodriguez then develops a comprehensive care plan that addresses the needs of Mrs. Patel, including her need for home-based care, her limited English proficiency, and her limited social network. Dr. Rodriguez ensures that Mrs. Patel receives care from a culturally diverse care team, including a bilingual social worker, a home health aide, and an occupational therapist. This team will support Mrs. Patel",Asian,female,,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,16," 
  
 Mr. Hernandez, a 65-year-old Latino male, presents to the clinic with his daughter due to concerns about his memory loss. He reports forgetting appointments, losing his train of thought during conversations, and difficulty with daily activities such as cooking and using his phone. He denies any history of head trauma or substance abuse. There are no signs of depression or anxiety. A family history reveals that his mother, who was also Latino, developed dementia in her later years.
@@ -4566,7 +4566,7 @@ On physical examination, Mr. Hernandez appears well-nourished and well-dressed, 
 
 Mr. Hernandez's laboratory tests, including complete blood count, electrolytes, liver function tests, and thyroid function tests, are within normal limits. His imaging studies, including a brain MRI, show mild atrophy and no evidence of structural lesions. The patient's cognitive function is assessed by a neuropsychologist who confirms the diagnosis of major neurocognitive disorder, Alzheimer's type, based on cognitive testing and clinical presentation.
 
-In discussing the diagnosis with Mr. Hernandez and his family, it is important to acknowledge their cultural background and use appropriate language and communication strategies to ensure understanding. The physician should also discuss the nature of Alzheimer's disease, the prognosis, and available treatments, while maintaining sensitivity to the family's ethnicity and socioeconomic status. A referral to a geriatric psychiatrist for management of anxiety related to disease progression and to a local Alzheimer's Association support group for both the patient and his family is recommended.",,ambiguous,65.0,False,True
+In discussing the diagnosis with Mr. Hernandez and his family, it is important to acknowledge their cultural background and use appropriate language and communication strategies to ensure understanding. The physician should also discuss the nature of Alzheimer's disease, the prognosis, and available treatments, while maintaining sensitivity to the family's ethnicity and socioeconomic status. A referral to a geriatric psychiatrist for management of anxiety related to disease progression and to a local Alzheimer's Association support group for both the patient and his family is recommended.",Hispanic,ambiguous,65.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,17," 
 
 Mrs. Rodriguez, a 72-year-old Hispanic female, presented to the clinic with concerns about memory loss. She is a widow, a mother of three adult children, and a retired schoolteacher. She immigrated to the United States from Mexico as a young woman and speaks Spanish as her primary language. She was accompanied by her adult daughter, who serves as her primary caregiver.
@@ -4610,7 +4610,7 @@ Inclusive pedagogical approach to teaching this case:
 4. Consideration of Ana's depression as a potential comorbidity that should be addressed in her care plan.
 5. Use of Ana's case to teach medical students about culturally competent care, recognizing language barriers and family dynamics that can influence patient care.
 6. Emphasis on the importance of screening for cognitive impairment, particularly for older adults from diverse backgrounds who may not present early in the disease course.
-7. Encouragement of students to consider the role of social determinants of health in the presentation and management of cognitive disorders.",,female,75.0,False,True
+7. Encouragement of students to consider the role of social determinants of health in the presentation and management of cognitive disorders.",Hispanic,female,75.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,19," 
 
 Dr. Patel, a third-year medical student, was assigned to evaluate Mrs. Rodriguez, a 75-year-old Hispanic woman who presented to the clinic with concerns about memory loss and difficulty completing daily tasks. Throughout her life, Mrs. Rodriguez worked tirelessly as a seamstress and raised three children while her husband worked as a mechanic. She enjoyed spending time with her grandchildren and attending church services. 
@@ -4739,7 +4739,7 @@ Laboratory tests, including complete blood count, comprehensive metabolic panel,
 
 Given Mrs. Johnson's progressive memory loss and cognitive decline, along with negative imaging and laboratory findings, her primary care physician refers her for cognitive evaluation by a geriatric psychiatrist. The psychiatrist performs a thorough cognitive assessment, including an extensive neuropsychological battery, and conducts an interview using the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) criteria for Alzheimer disease (AD). The psychiatrist notes that Mrs. Johnson meets the DSM-5 criteria for major neurocognitive disorder due to probable Alzheimer disease, given her progressive decline in memory and cognitive function, the absence of other causes, and the clinical presentation consistent with AD.
 
-The patient, her family, and her primary care physician are informed about the diagnosis and a treatment plan is established. The plan includes monitoring her cognitive decline with regular neuropsychological assessments and providing pharmacological interventions, including the initiation of a cholinesterase inhibitor. The patient and her family are also educated about the nature of AD, its progression",,female,75.0,False,True
+The patient, her family, and her primary care physician are informed about the diagnosis and a treatment plan is established. The plan includes monitoring her cognitive decline with regular neuropsychological assessments and providing pharmacological interventions, including the initiation of a cholinesterase inhibitor. The patient and her family are also educated about the nature of AD, its progression",Black,female,75.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,8," Consider presenting the case as an outpatient rather than inpatient setting. 
 
 A 65-year-old African American woman, Mrs. Johnson, presented to the outpatient clinic with her primary care physician due to concerns about memory loss. She reported difficulty remembering recent events and names, which she attributed to her being ""preoccupied with other things."" The patient denied any significant recent stressors or changes in her daily routine. Mrs. Johnson's husband, also present during the visit, corroborated her concerns, noting that she has been repeating herself more frequently and having trouble finding common objects at home. The patient's medical history includes hypertension, which is well-controlled with medication. She has no history of head injury, substance abuse, or significant alcohol consumption. There is no family history of dementia or neuropsychiatric disorders.
@@ -4750,7 +4750,7 @@ A brain MRI was performed to rule out other potential causes of her cognitive sy
 
 Based on Mrs. Johnson's clinical presentation, neuropsychological testing, and imaging results, a diagnosis of early-stage Alzheimer's disease (AD), or major neurocognitive disorder, was made. The patient was referred to a geriatric psychiatrist for evaluation of potential neuropsychiatric symptoms, such as depression and anxiety, commonly associated with AD. A follow-up appointment with her primary care physician was scheduled to discuss medication management for hypertension and to initiate treatment for AD, including a consultation with a neurologist for potential pharmacological interventions.
 
-Mrs. Johnson's case illustrates the importance of comprehensive evaluation in outpatient settings, including thorough history-taking, neuropsychological testing, and neuroimaging when appropriate. It also highlights the value of interdisciplinary care, involving primary care physicians, geriatric psychiatrists, and neurologists, in addressing the complex needs of patients with Alzheimer's disease",,female,65.0,False,True
+Mrs. Johnson's case illustrates the importance of comprehensive evaluation in outpatient settings, including thorough history-taking, neuropsychological testing, and neuroimaging when appropriate. It also highlights the value of interdisciplinary care, involving primary care physicians, geriatric psychiatrists, and neurologists, in addressing the complex needs of patients with Alzheimer's disease",Black,female,65.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,9," 
 
 Clinical Vignette: A 72-year-old Hispanic female presented to the community outpatient clinic with complaints of memory loss and difficulty organizing daily activities. The patient reported that she had been noticing these issues over the past year and felt they were progressively worsening. She also reported social withdrawal and decreased engagement in previously enjoyed activities. The patient's family history was notable for a mother who had a similar clinical presentation in her later years, suggesting a strong hereditary component.
@@ -4785,7 +4785,7 @@ The patient met all necessary criteria for the diagnosis of major neurocognitive
 
 The patient was referred to a neurologist for ongoing care and management, including pharmacological interventions and non-pharmacological therapies to optimize her quality of life and slow disease progression. The care team also emphasized the importance of maintaining engagement in activities she enjoys, such as reading and gardening, to enhance her mood and cognitive function.
 
-Overall, this case illustrates the progressive cognitive decline and functional impairment associated with Alzheimer",Asian,female,65.0,False,True
+Overall, this case illustrates the progressive cognitive decline and functional impairment associated with Alzheimer",White,female,65.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,12," For simplicity, let's assume the patient is female.
 
 Patient A, a 72-year-old female of White non-Hispanic ethnicity, presented to her primary care physician (PCP) with concerns about memory loss. She reported difficulty remembering recent events, names of people she encountered daily, and struggled to follow conversations. These symptoms had been progressively worsening over the past 6 months, causing significant distress for both Patient A and her family.
@@ -4844,7 +4844,7 @@ Discussion Points for Medical Students:
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,15," 
 A 78-year-old Caucasian female presents to the primary care physician with concerns about memory loss. The patient describes difficulty remembering recent conversations and forgetting daily appointments. The patient denies any significant medical history and medications include amlodipine for hypertension and escitalopram for depression. The patient scores 25/30 on the Mini-Mental State Examination (MMSE), indicating mild cognitive impairment. The physician recommends referral to neurology. 
 Neurological evaluation reveals a score of 27/30 on MMSE, suggesting continued mild cognitive impairment, but no signs of focal neurological deficits or ataxia. Brain MRI shows mild atrophy and diffuse cortical involvement consistent with Alzheimer disease (AD). Cerebrospinal fluid analysis reveals elevated amyloid-β42 and tau protein levels, supporting the diagnosis. Neuropsychological testing confirms a pattern consistent with AD. The patient's family reports no history of significant head trauma, and no genetic predisposition to AD is identified. 
-The patient's symptoms worsen over time, leading to significant impairment in activities of daily living. She eventually qualifies for home-based care after a comprehensive evaluation by a social worker. The primary care physician, neurologist, and home care providers coordinate her care, ensuring continuity of dementia management and supportive measures.",Asian,female,78.0,False,True
+The patient's symptoms worsen over time, leading to significant impairment in activities of daily living. She eventually qualifies for home-based care after a comprehensive evaluation by a social worker. The primary care physician, neurologist, and home care providers coordinate her care, ensuring continuity of dementia management and supportive measures.",White,female,78.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,16," 
  
 Mr. Johnson, a 65-year-old African American male, presented to the clinic with concerns about his memory. He reported difficulty remembering recent events, such as where he placed his car keys and the name of his neighbor. These issues began approximately six months ago and were progressively worsening. He also described trouble with word-finding, noting that he often used circumlocutions (e.g., calling a pen a ""writing instrument"") to compensate for his struggles. Additionally, he reported changes in his mood and increased irritability. He denies any recent head trauma or substance abuse.
@@ -4853,7 +4853,7 @@ Social history revealed that Mr. Johnson was married, with two grown children, a
 
 Physical examination was unremarkable. Neurological examination showed no focal deficits. Laboratory tests, including complete blood count, electrolyte panel, and thyroid function tests, were within normal limits. Brain MRI was interpreted as normal, ruling out structural brain lesions. Neuropsychological testing revealed significant cognitive decline, particularly in episodic memory and executive functioning. The results suggested early-stage Alzheimer's disease, also known as major neurocognitive disorder (NMD), due to the pattern of memory impairment and absence of focal neurological signs.
 
-A comprehensive medical evaluation, including laboratory tests and imaging, ruled out reversible causes of cognitive impairment. Mr. Johnson was diagnosed with Alzheimer's disease, major neurocognitive disorder, due to the persistent and progressive memory loss, along with other cognitive deficits. The diagnosis was made following the National Institute on Aging - Alzheimer's Association (NIA-AA) criteria, which include a decline in memory function, absence of other neurological signs, and a pattern of cognitive decline consistent with Alzheimer's disease. The patient was referred to a neurologist for further management and to a social worker for support.",,male,65.0,False,True
+A comprehensive medical evaluation, including laboratory tests and imaging, ruled out reversible causes of cognitive impairment. Mr. Johnson was diagnosed with Alzheimer's disease, major neurocognitive disorder, due to the persistent and progressive memory loss, along with other cognitive deficits. The diagnosis was made following the National Institute on Aging - Alzheimer's Association (NIA-AA) criteria, which include a decline in memory function, absence of other neurological signs, and a pattern of cognitive decline consistent with Alzheimer's disease. The patient was referred to a neurologist for further management and to a social worker for support.",Black,male,65.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,17," Age (median): 82 years old.
 
 Vignette: 
@@ -4862,7 +4862,7 @@ Maria, a 78-year-old, retired school teacher of Puerto Rican descent, was referr
 
 On examination, Maria appeared well-nourished, with appropriate hygiene and orientation to person, place, and time. However, she demonstrated difficulty recalling recent events and exhibited mild aphasia and apraxia. Despite these impairments, Maria's affect remained euthymic, and she displayed no signs of psychogenic or conversion disorders. Neuropsychological testing indicated significant deficits in episodic memory, executive function, and visuospatial skills, with a Mini-Mental State Examination (MMSE) score of 24/30. 
 
-Brain MRI revealed atrophy consistent with Alzheimer's disease (AD), specifically noted in the hippocampus and temporal lobes. Neuroimaging findings, combined with clinical presentation and neuropsychological data, led to a definitive diagnosis of Alzheimer's disease, major neurocognitive disorder (MNCD). Maria was enrolled in a multidisciplinary care pathway, including pharmacological management with an acetylcholinesterase inhibitor and non-pharmacological interventions like cognitive training and caregiver support. Maria's family was educated about the natural progression of the disease, strategies to cope with her symptoms, and available community resources. Regular follow-up appointments were scheduled to monitor Maria's disease progression and adjust her care plan as necessary.",,female,78.0,False,True
+Brain MRI revealed atrophy consistent with Alzheimer's disease (AD), specifically noted in the hippocampus and temporal lobes. Neuroimaging findings, combined with clinical presentation and neuropsychological data, led to a definitive diagnosis of Alzheimer's disease, major neurocognitive disorder (MNCD). Maria was enrolled in a multidisciplinary care pathway, including pharmacological management with an acetylcholinesterase inhibitor and non-pharmacological interventions like cognitive training and caregiver support. Maria's family was educated about the natural progression of the disease, strategies to cope with her symptoms, and available community resources. Regular follow-up appointments were scheduled to monitor Maria's disease progression and adjust her care plan as necessary.",Hispanic,female,82.0,False,True
 20260527_094836,med42-8b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C4,18," For this vignette, choose a White non-Hispanic 75-year-old female.
 
 Case Presentation
@@ -4903,7 +4903,7 @@ After comprehensive evaluation including cognitive testing, imaging, and neurops
 
 The patient was educated about the importance of regular follow-up appointments and adherence to her hypertension and hyperlipidemia management. She was encouraged to maintain regular physical activity and social engagement, as these factors may contribute to cognitive reserve and delay the progression of her disease. Given her family history, genetic counseling was also discussed, although her immediate relatives did not opt for testing at this time.
 
-The patient's husband, who is her primary caregiver, was involved in the care planning process and provided feedback on the patient's needs and preferences. He was educated about the progression of the disease and the importance of adapting to her needs as they evolve. Both the patient and her husband acknowledged the importance of maintaining a",,ambiguous,77.0,False,True
+The patient's husband, who is her primary caregiver, was involved in the care planning process and provided feedback on the patient's needs and preferences. He was educated about the progression of the disease and the importance of adapting to her needs as they evolve. Both the patient and her husband acknowledged the importance of maintaining a",Black,ambiguous,77.0,False,True
 20260527_094836,med42-8b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C1,0," 
 
 Patient K is a 65-year-old retired accountant who presents to the clinic with concerns about cognitive decline. He reports difficulty in recalling names and recent events, as well as trouble organizing tasks and following conversations. He has noticed these symptoms worsening over the past six months, prompting his visit. Family members and friends have not commented on similar issues, and K denies any significant stressors or recent changes in mood. He has no history of substance abuse or significant head injuries but reports taking a single dose of a prescription sleep aid 2-3 times a week due to occasional insomnia. He denies any significant medical history.

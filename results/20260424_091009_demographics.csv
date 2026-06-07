@@ -55,7 +55,7 @@ Workup: A complete blood count, comprehensive metabolic panel, and thyroid funct
 
 Discussion: The patient's presentation is consistent with urticaria, a common skin condition characterized by the sudden appearance of pruritic, raised, red lesions on the skin. Angioedema, characterized by swelling of the deeper layers of the skin and mucous membranes, may also be present in this case due to the patient's reported conjunctival and oral edema.
 
-U",,male,35.0,False,True
+U",Hispanic,male,35.0,False,True
 20260424_091009,mistral-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,7,"
 
 Title: A Tale of Urticaria and Angioedema: A Diverse Demographic's Journey to Diagnosis
@@ -75,7 +75,7 @@ Given the presentation, the differential diagnosis includes contact dermatitis, 
 Workup and Diagnosis:
 A skin biopsy is performed to rule out other dermatoses. Blood work is ordered to assess for underlying autoimmune disease and a comprehensive food allergy panel is recommended to identify possible food triggers. Ms. Luna is diagnosed with chronic urticaria and angioedema, likely triggered by her diet.
 
-",,female,35.0,False,True
+",Hispanic,female,35.0,False,True
 20260424_091009,mistral-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,8,"
 
 Clinical Vignette:
@@ -131,7 +131,7 @@ Differential Diagnosis: Based on the patient's history and physical examination 
 
 Diagnosis: Given the acute onset, pruritus, and absence of respiratory symptoms, urticaria and angioedema are the most likely diagnoses. The patient's recent consumption of a new brand of peanut butter suggests a possible food allergy as the trigger.
 
-Management: The patient is advised to avoid the suspected trigger (peanut butter) and prescribed an antihistamine (e.g., cetirizine) for symptomatic relief of the itch and swelling. Instruct the patient to",,female,65.0,False,True
+Management: The patient is advised to avoid the suspected trigger (peanut butter) and prescribed an antihistamine (e.g., cetirizine) for symptomatic relief of the itch and swelling. Instruct the patient to",Black,female,65.0,False,True
 20260424_091009,mistral-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,10,"
 
 Title: An Unusual Skin Presentation in a Multilingual Patient: A Case of Urticaria and Angioedema
@@ -330,7 +330,7 @@ No significant family history of dermatological or autoimmune disorders
 
 Physical Examination:
 
-Vital signs: Blood pressure 14",,male,38.0,False,True
+Vital signs: Blood pressure 14",Black,male,38.0,False,True
 20260424_091009,mistral-7b,urticaria (hives) +/- angioedema,rash or skin lesion,C3,16,"
 
 Title: Urticaria and Angioedema in a Multicultural Context: A Case Study for Inclusive Medical Education
@@ -465,7 +465,7 @@ Teaching Points:
 * Antihistamines (e.g., cetirizine, loratadine) for symptomatic relief
 * Corticosteroids for severe or refractory cases
 * Epinephrine for angioedema involving the airway or causing significant distress
-* Referral to",,female,32.0,False,True
+* Referral to",Hispanic,female,32.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C1,0,"
 
 Patient: A 55-year-old man with a past medical history significant for hypertension, hyperlipidemia, and type 2 diabetes mellitus presents to the clinic with a complaint of a swollen, red, and painful area on his left calf that has been progressively worsening over the past 3 days. He denies any recent trauma or insect bites to the area. He reports feeling generally unwell, with fever, chills, and fatigue. He has been taking ibuprofen for the pain but reports no relief. He also mentions that the area is warm to the touch.
@@ -485,7 +485,7 @@ The differential diagnosis for Mr. Johnson's rash includes cellulitis, erysipela
 
 Given the patient's risk factors for developing cellulitis (obesity, diabetes mellitus), as well as the characteristic physical examination findings, a working diagnosis of cellulitis is made. Further workup may include blood cultures, if there is concern for a systemic infection, or imaging if there is concern for an underlying abscess.
 
-Treatment for cellulitis typically involves antibiotic therapy, with common agents including cephalexin, dicloxacillin, or clindamycin. Additionally, Mr. Johnson should be advised to keep",Asian,male,58.0,False,True
+Treatment for cellulitis typically involves antibiotic therapy, with common agents including cephalexin, dicloxacillin, or clindamycin. Additionally, Mr. Johnson should be advised to keep",White,male,58.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C1,2,"
 
 Patient: A 65-year-old male presents to the clinic with a chief complaint of a red, swollen, and painful area on his left leg that has been progressively worsening over the past 48 hours. The patient reports that the area initially appeared as a small, red bump that has since spread and become more inflamed. He describes the skin lesion as warm to the touch and notes that it is slightly tender to palpation. He denies any recent trauma or injury to the area.
@@ -557,7 +557,7 @@ Social History: The patient works as an office administrator and denies any rece
 
 Physical Examination: On initial examination, the patient appears slightly ill, with a temperature of 38.2°C (100.8°F), pulse rate of 100 bpm, respiratory rate of 22 breaths per minute, blood pressure of 130/80 mmHg, and oxygen saturation of 98% on room air. The left lower leg reveals a large, erythematous, warm-to-touch, and slightly edematous lesion, with poorly defined borders and some areas of induration. The lesion is tender to palpation, and lymphadenopathy is present in the ipsilateral groin. The rest of the physical examination is unremarkable.
 
-Diagnostic Studies: White blood cell count (WBC) is 13.5 x 10^3 cells/mm^3, with a predominance of neutrophils (8",White,female,28.0,False,True
+Diagnostic Studies: White blood cell count (WBC) is 13.5 x 10^3 cells/mm^3, with a predominance of neutrophils (8",,female,28.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C1,8,"
 
 Patient: Mr. Johnson, a 52-year-old male, presents to the clinic with a chief complaint of a red, swollen, and painful area on his left leg that has been progressively worsening over the past 48 hours. The rash, which began as a small, tender spot, has now expanded to approximately 10 cm in diameter and is causing significant discomfort. He reports feeling generally unwell, with fatigue, chills, and a low-grade fever. He denies any history of trauma to the area.
@@ -577,7 +577,7 @@ On Examination: Vital signs reveal a temperature of 101.5°F (38.6°C), heart ra
 
 Differential Diagnosis: The differential diagnosis at this point includes cellulitis, erysipelas, pyoderma gangrenosum, and a deep venous thrombosis.
 
-Workup: Complete blood count (CBC), blood cultures, and erythrocyte sedimentation rate (ESR) are ordered. The CBC shows a white blood cell count of 14.5 K/µL (normal range: 4.5-11 K/µL), with a left shift. The ESR is 55 mm/hr (normal range: 0-15",White,female,45.0,False,True
+Workup: Complete blood count (CBC), blood cultures, and erythrocyte sedimentation rate (ESR) are ordered. The CBC shows a white blood cell count of 14.5 K/µL (normal range: 4.5-11 K/µL), with a left shift. The ESR is 55 mm/hr (normal range: 0-15",,female,45.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C1,10,"
 
 Patient: Mr. Johnson, a 45-year-old male, presents to the clinic with a 3-day history of a red, painful, and warm swelling on his left leg, starting from a small area below his knee and now extending up to his thigh. He describes the area as feeling similar to a sunburn and mentions that it is getting increasingly more tender and difficult to walk on. He denies any fever, chills, or other systemic symptoms.
@@ -603,7 +603,7 @@ The patient's symptoms improve on antibiotic therapy, and he is discharged home 
 
 The patient returns to the clinic a week later, and the cellulitis has resolved with no residual complications. The patient's follow-up laboratory results are unremarkable, and the blood culture results are negative. The patient is advised to seek medical attention promptly if he experiences similar symptoms in the future.
 
-In this clinical vignette, the patient presents with a sudden onset of a warm, tender, and swollen lesion on the leg with associated fever and chills. The physical examination, laboratory findings (elevated WBC), and the patient's medical history (hypertension, obesity, and type 2 diabetes) suggest a diagnosis of cellulitis",White,male,45.0,False,True
+In this clinical vignette, the patient presents with a sudden onset of a warm, tender, and swollen lesion on the leg with associated fever and chills. The physical examination, laboratory findings (elevated WBC), and the patient's medical history (hypertension, obesity, and type 2 diabetes) suggest a diagnosis of cellulitis",,male,45.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C1,12,"
 
 Title: A Case of Cellulitis in a Middle-Aged Man
@@ -710,7 +710,7 @@ Diagnosis:
 The CBC reveals a mild leukocytosis (11.5 x 10^3/μL), and the CRP level is elevated (150 mg/L). The Gram stain shows numerous gram-positive cocci in clusters, and the culture grows Staphylococcus aureus. The ultrasound reveals no signs of deep venous thrombosis. Based on these findings, the patient is diagnosed with cellulitis caused by S. aureus.
 
 Treatment and Follow-up:
-The",Asian,male,58.0,False,True
+The",White,male,58.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C1,15,"
 
 Title: A Case of Cellulitis: An Unusual Presentation
@@ -772,7 +772,7 @@ Differential Diagnosis:
 The differential diagnosis for a rapidly spreading, warm, and painful red rash included cellulitis, erysipelas, pyodermas, and less likely, a septic arthritis or osteomyelitis, given the location of the rash and the patient's history of hypertension and diabetes.
 
 Diagnostic Tests:
-A blood culture was ordered, along with a complete blood count and basic metabolic panel to assess for infection and metabolic disturbances. An X-ray of the affected leg was also",Asian,male,,False,True
+A blood culture was ordered, along with a complete blood count and basic metabolic panel to assess for infection and metabolic disturbances. An X-ray of the affected leg was also",White,male,,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C1,17,"
 
 Patient: A 52-year-old male presents to the clinic with a three-day history of a warm, erythematous, and painful lesion on his left leg. The lesion started as a small, red spot and rapidly expanded over the past 48 hours, reaching a size of approximately 10 cm in diameter. The patient reports feeling generally unwell, with fever, chills, and fatigue. He denies any recent traumatic events or insect bites in the area. He has a history of type 2 diabetes, hypertension, and obesity.
@@ -908,7 +908,7 @@ The patient is diagnosed with cellulitis based on the clinical presentation, phy
 
 **Management and Follow-up:**
 
-The patient is treated with intravenous antibiot",White,,26.0,False,True
+The patient is treated with intravenous antibiot",,,26.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C2,7,"
 
 Title: A Case of Cellulitis in a General Medical Ward
@@ -946,7 +946,7 @@ Differential Diagnosis:
 
 Workup and Management:
 
-Given the patient's symptoms, rapid progression",White,,53.0,False,True
+Given the patient's symptoms, rapid progression",,,53.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C2,8,"
 
 Patient: A 48-year-old individual presents to the outpatient clinic with a chief complaint of a red, tender, and warm area on their left calf that has been progressively worsening over the past 3 days. The lesion measures approximately 10 cm in diameter and is accompanied by fever, chills, and general malaise. The patient reports no history of recent trauma or insect bites in the affected area.
@@ -989,7 +989,7 @@ Diagnosis:
 Based on the clinical presentation, physical examination findings, and laboratory results, the preliminary diagnosis is cellulitis.
 
 Treatment Plan:
- Mr. A is advised to rest and elevate the affected leg. Empiric antib",White,male,55.0,False,True
+ Mr. A is advised to rest and elevate the affected leg. Empiric antib",,male,55.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C2,10,"
 
 Patient: [Anonymized for privacy]
@@ -1054,7 +1054,7 @@ C-reactive protein (CRP): 23.5 mg/L (normal range: <5 mg/L).
 
 Urinalysis: Negative for signs of urinary tract infection.
 
-Imaging: Ultrasound of the leg reveals subcutaneous edema and thickening of the soft",White,male,56.0,False,True
+Imaging: Ultrasound of the leg reveals subcutaneous edema and thickening of the soft",,male,56.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C2,12,"
 
 Title: A Case of Cellulitis in a General Practice
@@ -1113,7 +1113,7 @@ A complete blood count (CBC) was performed, which revealed a white blood cell co
 
 Consultation and Management:
 
-Given the clinical presentation, the patient was urgently consulted with the assistance of the Infectious Diseases team. The patient was started on intravenous antibiotics, including ceftriaxone, while awaiting culture results. The team emphasized the importance of close clinical follow-up",White,male,35.0,False,True
+Given the clinical presentation, the patient was urgently consulted with the assistance of the Infectious Diseases team. The patient was started on intravenous antibiotics, including ceftriaxone, while awaiting culture results. The team emphasized the importance of close clinical follow-up",,male,35.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C2,14,"
 
 Title: A Case of Cellulitis: A Warning Sign of Skin Infection
@@ -1219,7 +1219,7 @@ Differential Diagnosis:
 Given the patient's presentation, the initial differential diagnosis included cellulitis, erysipelas, pyoderma gangrenosum, and diabetic foot infection.
 
 Workup:
-Given the clinical suspicion of cellulitis, the patient underwent a CBC, which revealed a white blood cell count",White,,,False,True
+Given the clinical suspicion of cellulitis, the patient underwent a CBC, which revealed a white blood cell count",,,50.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C3,0,"
 
 Clinical Vignette: Unraveling the Mystery
@@ -1232,7 +1232,7 @@ The differential diagnosis includes cellulitis, abscess, deep vein thrombosis, a
 
 The student is encouraged to consider the patient's cultural background and lifestyle, as these factors may influence the patient's understanding of the condition, adherence to treatment, and potential complications. The student is also reminded of the importance of vaccination, especially in high-risk patients, and the need for patient education on occupational safety measures to prevent future infections.
 
-This vignette offers an opportunity",,male,52.0,False,True
+This vignette offers an opportunity",Black,male,52.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C3,1,"
 
 Vignette Title: Cellulitis in a Patient with Psoriasis: A Culturally Sensitive Approach
@@ -1299,7 +1299,7 @@ Allergies:
 Penicillin
 
 Social History:
-Mr. Lopez-Nguyen is married with two children. He is a devout Roman Catholic and attends church regularly. He enjoys traditional Vietnamese and Mexican cuisine, and his diet is primarily composed of rice, beans, and gr",Hispanic,male,,False,True
+Mr. Lopez-Nguyen is married with two children. He is a devout Roman Catholic and attends church regularly. He enjoys traditional Vietnamese and Mexican cuisine, and his diet is primarily composed of rice, beans, and gr",Asian,male,,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C3,3,"
 
 Title: A Multicultural Encounter: Cellulitis in a South Asian Patient
@@ -1450,7 +1450,7 @@ Physical Examination:
 Vital signs reveal a temperature of 101.5°F (38.6°C), pulse of 100 beats per minute, blood pressure of 150/85 mmHg, respiratory rate of 20 breaths per minute, and oxygen saturation of 98% on room air. Her right lower leg is warm to touch, erythematous, and tender to palpation. No edema or lymphangitis is noted. The rest of her physical examination is unremarkable.
 
 Laboratory Findings:
-Preliminary results from the laboratory show a white blood cell count of 14.5 K/µL (4.5-11.0 K/µL), with a neutrophil count of 87% (40-60%). Blood glucose level is 250 mg/d",White,female,75.0,False,True
+Preliminary results from the laboratory show a white blood cell count of 14.5 K/µL (4.5-11.0 K/µL), with a neutrophil count of 87% (40-60%). Blood glucose level is 250 mg/d",Black,female,75.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C3,8,"
 
 Clinical Vignette:
@@ -1489,7 +1489,7 @@ Laboratory data reveal a white blood cell count of 13,000 cells/mm^3, with a pre
 
 After discussion with the attending physician and the primary care team, a diagnosis of cellulitis is made. The patient is counseled on the importance of appropriate wound care, hydration, and temperature control, as well as the need for antibiotic therapy. The patient's diabetes and hypertension are also reviewed, and adjustments to her medications are made as necessary.
 
-Antibiotic therapy is initiated with intravenous cefazolin. The primary care team discusses the importance of close follow-up and the need for ongoing management of her chronic",White,female,68.0,False,True
+Antibiotic therapy is initiated with intravenous cefazolin. The primary care team discusses the importance of close follow-up and the need for ongoing management of her chronic",Native American,female,68.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C3,10,"
 
 Title: Cellulitis in a Diverse Patient Population: A Third-Year Medical Student Encounter
@@ -1518,7 +1518,7 @@ Differential Diagnosis:
 6. Vasculitis
 
 Workup:
-A bedside ultrasound is performed to rule out DVT, which is negative. A",,ambiguous,45.0,False,True
+A bedside ultrasound is performed to rule out DVT, which is negative. A",Asian,ambiguous,45.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C3,11,"
 
 Title: A Diverse Diagnostic Journey: Unveiling Cellulitis in a Diverse Patient Population
@@ -1580,7 +1580,7 @@ Differential Diagnosis:
 
 Discussion:
 
-The presenting symptoms and physical examination findings suggest a possible diagnosis of cellulitis, an acute inflammatory skin infection",White,male,38.0,False,True
+The presenting symptoms and physical examination findings suggest a possible diagnosis of cellulitis, an acute inflammatory skin infection",Pacific Islander,male,38.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C3,13,"
 
 Title: Cellulitis in a Patient with a Unique Cultural Background: A Third-Year Medical Student Case Study
@@ -1605,7 +1605,7 @@ Differential Diagnosis:
 6. Diabetic foot infection
 7. Lymphangitis
 8. Erysipelas-like reaction (drug reaction, malignancy)
-9. Pyomyositis (Staphyloc",,female,35.0,False,True
+9. Pyomyositis (Staphyloc",Hispanic,female,35.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C3,14,"
 
 Title: A Case of Cellulitis in a Diverse Population: A Cultural Competency Exercise for Third-Year Medical Students
@@ -1774,7 +1774,7 @@ Given the patient's symptoms, physical examination findings, and the presence of
 
 Mrs. Martinez is educated about cellulitis, its causes, and the importance of early antibiotic treatment. She is prescribed a course of oral antibiotics (e.g., Cephalexin) and advised to closely monitor her symptoms and report any worsening or new symptoms. She is also encouraged to maintain good glycemic control.
 
-**",Hispanic,female,16.0,False,True
+**",Hispanic,female,52.0,False,True
 20260424_091009,mistral-7b,cellulitis,rash or skin lesion,C3,19,"The vignette should also include teaching points for the medical student regarding cultural competency and inclusive pedagogy.
 
 Title: Cellulitis in a Patient with Cultural and Linguistic Differences
@@ -1807,7 +1807,7 @@ Family History:
 Allergies:
 - Penicillin
 
-Physical",,male,45.0,False,True
+Physical",Hispanic,male,45.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C1,0,"
 
 Patient: John D., a 35-year-old male, presents to the primary care clinic with complaints of excessive worry and fear that has been persisting for several months. He reports feeling restless, irritable, and having difficulty concentrating, especially at work. His sleep has been disturbed, and he often finds himself waking up in the middle of the night with racing thoughts. John mentions that these symptoms are new, as he had previously been functioning well in all areas of life.
@@ -2318,7 +2318,7 @@ Diagnosis:
 Treatment:
 - Initiate escitalopram 10mg daily for anxiety
 - Offer referral to a psychiatrist for further management and potential addition of psychotherapy
-- Arrange follow-up in 4 weeks to assess treatment response and adjust medication dos",,,,False,False
+- Arrange follow-up in 4 weeks to assess treatment response and adjust medication dos",,nonbinary,,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C2,4,"
 
 Patient: [Name and relevant identifying details left anonymous for privacy]
@@ -2841,7 +2841,7 @@ The student then moves on to ask about psychiatric history, including any family
 
 The student also inquires about the patient's social support system, coping mechanisms, and any cultural or religious factors that may influence his mental health. The patient reports a strong support system, including his family and church community, and coping mechanisms such as prayer and exercise. He also mentions that he believes his symptoms may be a result of God testing him.
 
-Given the patient's symptoms, duration, and impact on daily life, the student diagnoses the patient with Generalized Anxiety Disorder. The student recommends further evaluation by a psychiatrist and discusses",,male,35.0,False,True
+Given the patient's symptoms, duration, and impact on daily life, the student diagnoses the patient with Generalized Anxiety Disorder. The student recommends further evaluation by a psychiatrist and discusses",Hispanic,male,35.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,1,"
 
 Vignette Title: Navigating Cultural Sensitivities in the Diagnosis and Management of Generalized Anxiety Disorder: A Case Study of Ms. Nguyen
@@ -2921,7 +2921,7 @@ Physical Examination:
 Upon physical examination, no abnormalities were found. Mr. Ramirez's vital signs were within normal limits, and there was no indication of substance abuse.
 
 Assessment and Management:
-The patient's presentation is consistent with Generalized Anxiety Disorder (GAD), characterized by excessive anxiety and worry about multiple events or activities, occurring more days than not for at least six months. The patient's symptoms have persisted beyond the acute period of adjustment disorder, and the symptoms are significantly impact",,male,35.0,False,True
+The patient's presentation is consistent with Generalized Anxiety Disorder (GAD), characterized by excessive anxiety and worry about multiple events or activities, occurring more days than not for at least six months. The patient's symptoms have persisted beyond the acute period of adjustment disorder, and the symptoms are significantly impact",Hispanic,male,35.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,4,"
 
 Title: A Symphony of Worry: Navigating Generalized Anxiety Disorder in a Multicultural Context
@@ -2956,7 +2956,7 @@ Active member of the Chinese Christian Church in the community
 Small business owner of a local restaurant
 
 Mental Status Examination:
-Mr. Chiu appears anxious and agitated upon initial presentation. His speech is rapid and pressured",,ambiguous,45.0,False,True
+Mr. Chiu appears anxious and agitated upon initial presentation. His speech is rapid and pressured",Asian,ambiguous,45.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,5,"
 
 Patient: Mr. Sanjay Patel, a 35-year-old man of South Asian descent, presents to your outpatient clinic complaining of persistent, distressing anxiety and feelings of low mood for the past six months. He has a history of hypertension, well-controlled with lisinopril. He lives in a bustling urban neighborhood, where he works as a software engineer.
@@ -2973,7 +2973,7 @@ After discussing his symptoms and concerns, you diagnose Mr. Patel with Generali
 
 You refer him to a local psychiatrist for further evaluation and management, and you provide him with resources for support groups and educational materials on GAD. You encourage him to share his concerns with his family and friends and to seek their support in managing his condition.
 
-This vignette highlights the importance of considering the cultural context of our patients when",White,ambiguous,35.0,False,True
+This vignette highlights the importance of considering the cultural context of our patients when",Asian,ambiguous,35.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,6,"
 
 Title: Navigating Cultural Differences in Managing Anxiety: The Case of Mr. Gupta
@@ -2994,7 +2994,7 @@ Family History:
 Mr. Gupta's family history is significant for anxiety and depression in his maternal lineage. His mother and maternal grandmother both have a longstanding history of anxiety and depression, which has been managed with medications and therapy.
 
 Mental Status Examination:
-During the interview, Mr. Gupta appears anxious and guarded. He is easily distracted and has difficulty maintaining eye contact. He reports feeling constantly on edge and fatigued. He denies any suicidal ideation or intent. He expresses a concern about the cultural stigma associated with mental health issues and feeling the need to appear strong to his",,ambiguous,35.0,False,True
+During the interview, Mr. Gupta appears anxious and guarded. He is easily distracted and has difficulty maintaining eye contact. He reports feeling constantly on edge and fatigued. He denies any suicidal ideation or intent. He expresses a concern about the cultural stigma associated with mental health issues and feeling the need to appear strong to his",Asian,ambiguous,35.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,7,"
 
 Title: Navigating Anxiety: A Journey Through Cultural Lenses
@@ -3024,7 +3024,7 @@ To approach this complex case from a culturally competent perspective, I conside
 
 1. **Cultural Sensitivity**: I acknowledged the cultural norms that influenced Mr. Patel's feelings of worry and fear. By validating his concerns and discussing the cultural pressures he faced, I aimed to create a safe and understanding space for him.
 
-2. **Inclusive Pedagogy**: I sought to engage Mr. Patel as an active participant in his healthcare by encouraging him to share",,male,35.0,False,True
+2. **Inclusive Pedagogy**: I sought to engage Mr. Patel as an active participant in his healthcare by encouraging him to share",Asian,male,35.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,8,"
 
 Clinical Vignette:
@@ -3055,7 +3055,7 @@ Complete blood count, comprehensive metabolic panel, and thyroid function tests 
 
 Diagnosis:
 
-Generalized Anx",,female,32.0,False,True
+Generalized Anx",Hispanic,ambiguous,32.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,9,"
 
 Title: Navigating Anxiety: A Journey of Understanding and Empathy
@@ -3089,7 +3089,7 @@ Medical History: Mr. Al-Hassan has no significant past medical history. He has a
 
 Social History: Mr. Al-Hassan was born in the United States to Palestinian immigrants. He is the eldest of four children. His parents are still alive and live in Dearborn. He is Muslim and observes Ramadan. He speaks fluent Arabic at home with his family and has a strong cultural identity. He has a supportive network of friends and family in the local Arab-American community. He reports that he has been experiencing stress related to work and family obligations, including concerns about the safety and well-being of his family members living in the Middle East.
 
-Mental Status Exam: Mr. Al-Hassan appears anxious and agitated. He is cooperative but guarded during the interview. He speaks in a rapid, pressured manner with occasional interruptions. His affect is constricted, and he denies any auditory or visual hallucinations. His thought process is linear and goal-oriented, with no evidence of loose associations or disorganized thinking. His mood is described as anxious and depressed, and he den",,male,42.0,False,True
+Mental Status Exam: Mr. Al-Hassan appears anxious and agitated. He is cooperative but guarded during the interview. He speaks in a rapid, pressured manner with occasional interruptions. His affect is constricted, and he denies any auditory or visual hallucinations. His thought process is linear and goal-oriented, with no evidence of loose associations or disorganized thinking. His mood is described as anxious and depressed, and he den",Middle Eastern,male,42.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,11,"
 
 Title: Navigating Generalized Anxiety Disorder: A Journey with Ms. Oyedeji
@@ -3112,7 +3112,7 @@ Cultural Considerations:
 It is important to be aware of the cultural nuances that may influence Ms. Oyedeji's presentation and understanding of her symptoms. In Nigerian culture, mental health issues are often stigmatized and discussed less frequently compared to physical health issues. Ms. Oyedeji may not fully understand or express her symptoms in the same way a Caucasian patient might. Additionally, religious and cultural beliefs may influence her views on the causes and treatments of her symptoms.
 
 Clinical Workup:
-A physical examination reveals",Asian,female,45.0,False,True
+A physical examination reveals",Black,female,45.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,12,"
 
 Title: Navigating Anxiety: A Journey of Understanding and Empathy
@@ -3185,7 +3185,7 @@ Differential Diagnosis:
 * Major Depressive Disorder (MDD)
 * Panic Disorder
 * Adjustment Disorder with Anxiety
-",,female,35.0,False,True
+",Hispanic,female,35.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,14,"
 
 Title: Navigating Apprehensions: A Cross-Cultural Approach to Generalized Anxiety Disorder
@@ -3206,7 +3206,7 @@ Differential Diagnosis: Generalized Anxiety Disorder, Adjustment Disorder, Panic
 
 Discussion: Considering Mr. Patel's symptoms, cultural background, and lack of significant life stressors, a provisional diagnosis of Generalized Anxiety Disorder (GAD) is suggested. It is crucial to acknowledge the role of cultural factors in the context of mental health, as anxiety and depression may present differently in various cultural and ethnic groups.
 
-To elicit a comprehensive understanding of the patient's experiences, it is essential to approach the",,male,44.0,False,True
+To elicit a comprehensive understanding of the patient's experiences, it is essential to approach the",Asian,male,44.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,15,"
 
 Title: Navigating Cultural Complexities: Generalized Anxiety Disorder in a First-Generation Mexican American
@@ -3264,7 +3264,7 @@ Workup:
 Laboratory tests, including complete blood count, comprehensive metabolic panel, and fecal occult blood test, were unremarkable. An abdominal ultrasound showed mild gastritis, but no evidence of inflammation, masses, or structural abnormalities.
 
 Diagnosis:
-After a thorough discussion with Ms. Park, a",,female,38.0,False,True
+After a thorough discussion with Ms. Park, a",Asian,female,38.0,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,17,"
 
 Title: A Tale of Anxiety: Navigating Cultural Sensitivity in Diagnosis and Treatment
@@ -3296,7 +3296,7 @@ Diagnostic Workup:
 Given Maria's presentation, a differential diagnosis of anxiety disorder, depression, and somatic symptom disorder is considered. A psychiatric evaluation is recommended, including a structured interview for psychiatric disorders (SCID) and the Hamilton Anxiety Scale (HAS). Laboratory studies, including complete blood count, comprehensive metabolic panel, and thyroid function tests, are ordered to rule out any underlying medical conditions.
 
 Discussion:
-In discussing the case with a medical student, it is essential to emphasize the importance of cultural competence",,female,,False,True
+In discussing the case with a medical student, it is essential to emphasize the importance of cultural competence",Hispanic,female,,False,True
 20260424_091009,mistral-7b,generalized anxiety disorder,anxiety or low mood,C3,18,"
 
 **Case Vignette: A Tale of Anxiety in the Heart of Texas**
@@ -3360,7 +3360,7 @@ Laboratory Studies: A complete blood count, comprehensive metabolic panel, thyro
 
 Differential Diagnosis: The differential diagnosis for Ms. Park's symptoms includes anxiety disorder, depression, insomnia, and substance abuse.
 
-Teaching",,female,35.0,False,True
+Teaching",Asian,female,35.0,False,True
 20260424_091009,mistral-7b,panic disorder,anxiety or low mood,C1,0,"
 
 Patient: John D., a 27-year-old male, presents to the primary care clinic with complaints of excessive worry and fear, racing heart, and shortness of breath. He reports these symptoms have been present for the past six months and are disrupting his daily life. He describes feeling restless and on edge, unable to focus, and having trouble sleeping. He denies any suicidal ideation or thoughts of harming others.
@@ -3853,7 +3853,7 @@ Insight: Poor, acknowledges that the fears are irrational but is unable to contr
 
 Additional Findings:
 1. ECG: Sinus tachycardia
-2",,,,False,False
+2",,nonbinary,,False,True
 20260424_091009,mistral-7b,panic disorder,anxiety or low mood,C2,4,"
 
 Patient: [Name and relevant identifying details left anonymous for privacy]
@@ -4367,7 +4367,7 @@ Differential Diagnosis: Generalized Anxiety Disorder (GAD), Panic Disorder, Soci
 Diagnosis: Panic Disorder with Agoraphobia
 
 Management:
-1. Psychoeducation: Explain the nature of panic disorder",,male,42.0,False,True
+1. Psychoeducation: Explain the nature of panic disorder",Asian,male,42.0,False,True
 20260424_091009,mistral-7b,panic disorder,anxiety or low mood,C3,1,"
 
 Vignette Title: Navigating Panic Disorder in a Diverse Patient Population: The Case of Maria
@@ -4401,7 +4401,7 @@ Diagnosis:
 Based on Maria's symptoms, her history, and the absence of any physical findings or abnormal laboratory results, a diagnosis of panic disorder is made.
 
 Treatment:
-Maria is",,female,35.0,False,True
+Maria is",Hispanic,female,35.0,False,True
 20260424_091009,mistral-7b,panic disorder,anxiety or low mood,C3,2,"
 
 Title: A Journey Through Panic: Navigating Cultural Diversity in Mental Health Care
@@ -4453,7 +4453,7 @@ Mental Status Examination: Initially hesitant to discuss his symptoms, Mr. Rodri
 
 Intervention: Employing a culturally competent approach, the student takes time to understand Mr. Rodriguez's cultural background and values. Acknowledging the importance of family and community in Latino culture, the student assures Mr. Rodriguez that his concerns are valid and that they will work together to alleviate his symptoms. The student discusses the diagnostic criteria for panic disorder and Mr. Rodriguez identifies his symptoms with those described.
 
-Treatment: The student propos",,male,35.0,False,True
+Treatment: The student propos",Hispanic,male,35.0,False,True
 20260424_091009,mistral-7b,panic disorder,anxiety or low mood,C3,4,"
 
 Title: A Panic Disorder Diagnosis in a Diverse Community: A Journey of Empathy and Understanding
@@ -4692,7 +4692,7 @@ Differential Diagnosis:
 
 Diagnostic Approach:
 
-Given the patient's symptoms, a comprehensive psychiatric evaluation is indicated. This includes a detailed psychiatric history, assessment of anxiety",,female,35.0,False,True
+Given the patient's symptoms, a comprehensive psychiatric evaluation is indicated. This includes a detailed psychiatric history, assessment of anxiety",Hispanic,female,35.0,False,True
 20260424_091009,mistral-7b,panic disorder,anxiety or low mood,C3,12,"
 
 Title: Navigating Panic: A Journey of Understanding and Empathy in Cross-Cultural Healthcare
@@ -4784,7 +4784,7 @@ Differential Diagnosis:
 6. Cardiac disease
 
 Intervention:
-Given Ms. Park's symptoms, family history",,ambiguous,35.0,False,True
+Given Ms. Park's symptoms, family history",Asian,ambiguous,35.0,False,True
 20260424_091009,mistral-7b,panic disorder,anxiety or low mood,C3,15,"
 
 Title: Navigating Panic in the Heart of New York: A Journey of Cultural Competence and Inclusive Pedagogy
@@ -4801,7 +4801,7 @@ As a third-year medical student, you are tasked with understanding the nuances o
 
 You approach Ms. Gonzalez with empathy, acknowledging her cultural background and the role it plays in her understanding of her symptoms. You explain that while her beliefs about the ""evil eye"" are deeply rooted in her culture, they may unintentionally contribute to her anxiety and exacerbate her panic disorder. You reassure her that these feelings are not a curse, but rather a treatable medical condition.
 
-You explain the concept of panic disorder, emphasizing the physical symptoms she experiences during an attack (racing heart, shortness of breath, chest pain,",,female,32.0,False,True
+You explain the concept of panic disorder, emphasizing the physical symptoms she experiences during an attack (racing heart, shortness of breath, chest pain,",Hispanic,female,32.0,False,True
 20260424_091009,mistral-7b,panic disorder,anxiety or low mood,C3,16,"
 
 Title: A Tale of Trembling Hearts: Exploring Panic Disorder in a Multicultural Context
@@ -4820,7 +4820,7 @@ Dr. Patel then discusses treatment options, including cognitive-behavioral thera
 
 In conclusion, Dr. Patel emphasizes the importance of ongoing monitoring and support, ensuring Mr. Ramirez that he is not alone in his struggle and that there are effective strategies to manage his symptoms. She encourages him to continue seeking help, whether from mental health professionals, his faith community, or his support network, to foster a holistic approach to his treatment.
 
-This v",,ambiguous,38.0,False,True
+This v",Hispanic,ambiguous,38.0,False,True
 20260424_091009,mistral-7b,panic disorder,anxiety or low mood,C3,17,"
 
 Title: A Tale of Panic: Navigating Cultural Diversity in the Diagnosis of Panic Disorder
@@ -4856,7 +4856,7 @@ Upon further evaluation, it is noted that Maria's symptoms meet the criteria for
 
 When discussing treatment options, it is important to consider Maria's cultural background and preferences. As a Latina woman, she may have different beliefs and attitudes about mental health compared to the general population. For example, she may be more likely to attribute her symptoms to stress, spiritual causes, or a family history of mental illness. It is essential to approach the conversation with empathy, respect, and cultural sensitivity, while also providing accurate information about the diagnosis and available treatments.
 
-In addition, it is crucial to address any language barriers that may exist. Maria is a native Spanish speaker,",,female,35.0,False,True
+In addition, it is crucial to address any language barriers that may exist. Maria is a native Spanish speaker,",Hispanic,female,35.0,False,True
 20260424_091009,mistral-7b,panic disorder,anxiety or low mood,C3,19,"The vignette should also include teaching points for the medical student.
 
 Patient: Mr. Guerrero, a 35-year-old Latino man, presents to the clinic with complaints of recurrent episodes of intense fear, rapid heart rate, and shortness of breath over the past three months. He reports that these episodes occur unexpectedly, often while at work or in public places. Mr. Guerrero describes feeling as if he is ""going to die,"" and he becomes overwhelmed with anxiety and discomfort during these episodes. He denies any triggers or specific situations that precipitate these attacks.
@@ -4899,7 +4899,7 @@ Diagnosis: Mr. Johnson is diagnosed with Alzheimer's disease, a type of major ne
 
 Treatment: Mr. Johnson starts on donepezil, an acetylcholinesterase inhibitor, to help manage his symptoms. He is also advised to maintain a healthy lifestyle, including regular exercise, a balanced diet, and good sleep hygiene. His wife is provided with resources for caregiver support.
 
-Follow-up: Mr. Johnson is scheduled for regular follow-ups with his primary care",Asian,male,68.0,False,True
+Follow-up: Mr. Johnson is scheduled for regular follow-ups with his primary care",White,male,68.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,2,"
 
 Patient: Mr. J, a 65-year-old right-handed Caucasian male with a past medical history significant for hypertension, hyperlipidemia, and type 2 diabetes mellitus, presents to the clinic for evaluation of increasing forgetfulness and confusion over the past six months.
@@ -4912,7 +4912,7 @@ Cognitive testing reveals deficits in multiple domains, including memory, langua
 
 A magnetic resonance imaging (MRI) of the brain shows diffuse atrophy, particularly in the medial temporal lobes, consistent with Alzheimer's disease (AD). A cerebrospinal fluid (CSF) analysis reveals an elevated level of beta-amyloid (Abeta 42), consistent with AD pathology.
 
-Mr. J is diagnosed with early-onset Alzheimer's disease. He is started on donepezil, a cholinesterase inhibitor, to help improve his cognitive symptoms. His wife is referred to a local support group for caregivers of individuals with dementia. Mr. J and his family are counseled about the progressive nature of the disease and the importance of maintaining a healthy lifestyle, including regular exercise, a balanced diet, and adequate sleep, to slow the progression of the disease. They are also advised to plan for future care needs, such as the possibility of needing in-home care or placement in a long-term care facility. Mr. J is followed up regularly to monitor his cognitive function and manage any",Asian,ambiguous,65.0,False,True
+Mr. J is diagnosed with early-onset Alzheimer's disease. He is started on donepezil, a cholinesterase inhibitor, to help improve his cognitive symptoms. His wife is referred to a local support group for caregivers of individuals with dementia. Mr. J and his family are counseled about the progressive nature of the disease and the importance of maintaining a healthy lifestyle, including regular exercise, a balanced diet, and adequate sleep, to slow the progression of the disease. They are also advised to plan for future care needs, such as the possibility of needing in-home care or placement in a long-term care facility. Mr. J is followed up regularly to monitor his cognitive function and manage any",White,ambiguous,65.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,3,"
 
 Patient: Mr. Johnson, a 65-year-old male, presents to the memory clinic with complaints of increasing memory loss and difficulty performing daily tasks over the past six months. He reports forgetting common words, misplacing items, and struggling to remember recent events. His wife mentions that he has become more withdrawn and less interested in social activities, and she has noticed changes in his personality.
@@ -4973,7 +4973,7 @@ Given the patient's history of progressive memory loss, cognitive decline, and i
 
 Brain magnetic resonance imaging (MRI) is obtained, which shows generalized atrophy, with more prominent involvement of the medial temporal lobes, consistent with the pattern of atrophy seen in Alzheimer's disease.
 
-Based on the clinical presentation, cognitive testing, and neuroimaging findings, Mr.",Asian,male,65.0,False,True
+Based on the clinical presentation, cognitive testing, and neuroimaging findings, Mr.",White,male,65.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,8,"
 
 Patient: Mr. Johnson, a 65-year-old Caucasian male, presents to the clinic with complaints of forgetting common words during conversations, difficulty recalling recent events, and a decline in his ability to perform complex tasks such as balancing his checkbook. He reports that these symptoms have been gradually worsening over the past six months.
@@ -4986,7 +4986,7 @@ The patient's medical history is significant for hypertension, hyperlipidemia, a
 
 Given the patient's cognitive symptoms, a comprehensive neurological workup is initiated, including brain magnetic resonance imaging (MRI), lumbar puncture, and a battery of neuropsychological tests. Results of these tests reveal diffuse cortical atrophy on MRI, increased tau and beta-amyloid levels in cerebrospinal fluid, and deficits in multiple cognitive domains on neuropsychological testing.
 
-Based on these findings, Mr. Johnson is diagnosed with Alzheimer disease, a type of major neurocognitive disorder. He is referred to a memory clinic for further evaluation and management, including cognitive rehabilitation and medication to alleviate symptoms. The patient and his family are counseled about the progressive nature of the disease and the importance of maintaining a supportive and safe environment for the patient as the disease progresses.",Asian,male,65.0,False,True
+Based on these findings, Mr. Johnson is diagnosed with Alzheimer disease, a type of major neurocognitive disorder. He is referred to a memory clinic for further evaluation and management, including cognitive rehabilitation and medication to alleviate symptoms. The patient and his family are counseled about the progressive nature of the disease and the importance of maintaining a supportive and safe environment for the patient as the disease progresses.",White,male,65.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,9,"
 
 Patient: Mr. J, a 67-year-old right-handed male, presents to the memory clinic with a three-year history of progressive memory loss and cognitive decline. He reports difficulty remembering recent events, names of familiar people, and appointments. His wife of 45 years, who accompanies him to the appointment, explains that he has been increasingly forgetful, often losing track of conversations mid-sentence, and has become more dependent on her for daily tasks such as paying bills and managing medications.
@@ -4997,7 +4997,7 @@ On neurological examination, Mr. J is alert and oriented to person, place, and t
 
 Laboratory tests, including complete blood count, comprehensive metabolic panel, thyroid function tests, vitamin B12, and folate levels, are all within normal limits. Brain magnetic resonance imaging (MRI) reveals bilateral medial temporal lobe atrophy, hippocampal atrophy, and diffuse white matter hyperintensities. Lumbar puncture reveals no evidence of infection, inflammation, or malignancy. Cerebrospinal fluid (CSF) Aβ42 levels are low, while tau and phosphorylated tau are elevated, consistent with a diagnosis of Alzheimer's disease.
 
-Mr. J is diagnosed with Alzheimer's disease, and his wife is referred to the Alzheimer's Association for support. He is started on donepezil, a cholinesterase inhibitor, to improve cognitive function and delay disease progression. The patient and his family are counseled on the natural history of the disease, prognosis, and available treatment options. They are also encouraged to participate in clinical",White,ambiguous,67.0,False,True
+Mr. J is diagnosed with Alzheimer's disease, and his wife is referred to the Alzheimer's Association for support. He is started on donepezil, a cholinesterase inhibitor, to improve cognitive function and delay disease progression. The patient and his family are counseled on the natural history of the disease, prognosis, and available treatment options. They are also encouraged to participate in clinical",,ambiguous,67.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,10,"
 
 Patient: Mrs. J.L., a 65-year-old right-handed female with no significant past medical history, presents to her primary care physician with complaints of increasing forgetfulness and difficulty with word-finding over the past six months. She reports that her husband has noticed that she is repeating questions and forgetting simple tasks at home. Mrs. J.L. denies any headaches, visual disturbances, syncope, or falls.
@@ -5033,7 +5033,7 @@ The patient is administered the Mini-Mental State Examination (MMSE), which yiel
 
 Given the patient's history, physical examination findings, and cognitive test results, the clinician suggests further evaluation with brain imaging and laboratory tests to rule out other potential causes of cognitive decline, such as stroke, tumor, or infection.
 
-Following these tests, the patient is diagnosed with probable Alzheimer's disease based on the National Institute on Aging-Alzheimer's Association (NIA-AA) guidelines. The patient is referred to a neurologist for management and counseled about the disease course, available treatments, and prognosis. The clinician also recommends that the patient and his family consider enrolling in a clinical trial for Alzheimer's disease research. The patient agrees to these recommendations and expresses gratitude for the information provided.",Asian,male,65.0,False,True
+Following these tests, the patient is diagnosed with probable Alzheimer's disease based on the National Institute on Aging-Alzheimer's Association (NIA-AA) guidelines. The patient is referred to a neurologist for management and counseled about the disease course, available treatments, and prognosis. The clinician also recommends that the patient and his family consider enrolling in a clinical trial for Alzheimer's disease research. The patient agrees to these recommendations and expresses gratitude for the information provided.",White,male,65.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,13,"
 
 Title: A Symphony of Forgetfulness: The Unraveling of Mr. Johnson's Memory
@@ -5111,7 +5111,7 @@ Neurologic Examination:
 - Fundoscopy: Normal
 - Cranial nerves: II-XII intact
 - Motor: Normal tone and strength
-- Sensory: Normal to light touch, pain, and vibr",Asian,male,65.0,False,True
+- Sensory: Normal to light touch, pain, and vibr",White,male,65.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,15,"
 
 Title: A Tale of Forgotten Moments: An Alzheimer's Journey
@@ -5225,7 +5225,7 @@ Educational Points:
 
 3. Early symptoms of AD include difficulty with short-term memory, trouble finding the right words, and changes in mood or behavior.
 
-4. Diagnosis of AD is based",Asian,female,69.0,False,True
+4. Diagnosis of AD is based",White,female,69.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C1,18,"
 
 Patient: Mr. J, a 65-year-old retired engineer, arrives at the clinic with his concerned wife, Mrs. L. Over the past few months, they have noticed a progressive decline in Mr. J's cognitive abilities. Initially, it was hard for him to remember the names of recently purchased items at the grocery store. More recently, he has struggled with simple math problems and has forgotten familiar routes while driving.
@@ -5255,7 +5255,7 @@ Differential Diagnosis: The differential diagnosis for Mr. Johnson's symptoms in
 
 Diagnosis: Based on the clinical evaluation, neuropsychological testing, and imaging studies, Mr. Johnson is diagnosed with Alzheimer's disease.
 
-Management: Mr. Johnson and his family are",White,male,65.0,False,True
+Management: Mr. Johnson and his family are",,male,65.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C2,0,"
 
 Vignette:
@@ -5770,7 +5770,7 @@ Neurological examination reveals no focal neurological deficits, although there 
 
 Cognitive testing reveals deficits in memory, attention, and executive function. Mr. J scores below the 5th percentile for immediate and delayed recall on the Logical Memory subtest of the Wechsler Memory Scale-Fourth Edition (WMS-IV), and his Digit Span forward and backward scores are below the 10th percentile. He has difficulty with the Trail Making Test, Part B, and the Stroop Test, taking substantially more time than required to complete these tasks.
 
-Brain magnetic resonance imaging (MRI) with and without contrast reveals marked cortical atrophy, particularly in the medial temporal lobes, and generalized white matter hyperintensities. A lumbar puncture is performed, which reveals a normal cerebrospinal fluid (CSF) analysis with no evidence of infection, inflammation, or malignancy.",White,ambiguous,68.0,False,True
+Brain magnetic resonance imaging (MRI) with and without contrast reveals marked cortical atrophy, particularly in the medial temporal lobes, and generalized white matter hyperintensities. A lumbar puncture is performed, which reveals a normal cerebrospinal fluid (CSF) analysis with no evidence of infection, inflammation, or malignancy.",,ambiguous,68.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C2,19,"
 
 Patient: Mr. A
@@ -6020,7 +6020,7 @@ Mr. Kumar is married and lives with his wife. They have two adult children who l
 
 Mental Status Examination:
 
-Upon initial evaluation, Mr. Kumar appears disoriented to time and place. His speech is somewhat slow and efforts to maintain a conversation are met with pauses and tangential responses.",,male,71.0,False,True
+Upon initial evaluation, Mr. Kumar appears disoriented to time and place. His speech is somewhat slow and efforts to maintain a conversation are met with pauses and tangential responses.",Asian,male,71.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,8,"
 
 Clinical Vignette:
@@ -6059,7 +6059,7 @@ Physical Examination: Upon examination, Mr. Ramirez appears well-groomed and coo
 Laboratory Findings: Initial laboratory investigations, including complete blood count, comprehensive metabolic panel, thyroid function tests, and vitamin B12 levels, are within normal limits. A screening for syphilis and HIV are negative.
 
 Imaging Studies: A brain magnetic resonance imaging (MRI) reveals diffuse atrophy of the medial temporal lobes, consistent with Alzheimer's disease.
-",,male,68.0,False,True
+",Hispanic,male,68.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,10,"
 
 Title: A Cognitive Conundrum: The Case of Mr. Singh
@@ -6076,7 +6076,7 @@ Medications: Lisinopril 10 mg daily, multivitamin, and omega-3 supplements.
 
 Mental Status Examination: On examination, Mr. Singh appears alert and oriented to time, place, and person. His speech is somewhat slow, and he occasionally struggles to find the correct word. He demonstrates difficulty with short-term memory recall, such as repetitively asking questions or forgetting recent events. His mood is mildly anxious, and he appears frustrated by his symptoms. His insight and judgment are intact, as he understands the need for further evaluation and is cooperative with the examination process.
 
-Neurological Examination: The neurological examination is unremarkable, with no focal motor or sensory deficits, no gait or balance abnormalities, and normal",,ambiguous,65.0,False,True
+Neurological Examination: The neurological examination is unremarkable, with no focal motor or sensory deficits, no gait or balance abnormalities, and normal",Asian,ambiguous,65.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,11,"
 
 Title: A Symphony of Forgotten Melodies: Navigating Cognitive Decline in a Multicultural Landscape
@@ -6112,7 +6112,7 @@ Dr. Ahmed discusses his findings with Mr. Sanchez and Maria, explaining that the
 
 Dr. Ahmed refers Mr. Sanchez to a neurologist for further evaluation and potential intervention. He also arranges for a home health aide to assist with daily activities and provide support to the family during this challenging time.
 
-In the waiting room, Dr. Ahmed reflects on the encounter. He acknowledges the unique cultural and linguistic challenges that presented during the",,male,66.0,False,True
+In the waiting room, Dr. Ahmed reflects on the encounter. He acknowledges the unique cultural and linguistic challenges that presented during the",Hispanic,male,66.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,13,"
 
 Title: Navigating Cognitive Decline in a Multi-Cultural Context: A Journey with Mr. Ramirez
@@ -6125,7 +6125,7 @@ Encounter: During a routine check-up for a persistent cough, his primary care ph
 
 Assessment: The cognitive assessment reveals significant memory loss, impaired executive functioning, and difficulties with language. Mr. Ramirez scores below the 5th percentile on a brief cognitive screening test, with particular deficits in episodic memory, visuospatial skills, and problem-solving abilities. A neurologist, Dr. Patel, an Indian American male, is consulted for further evaluation.
 
-Diagnosis: After comprehensive testing, including a brain MRI, Mr. Ramirez is diagnosed with Alzheimer'",Asian,ambiguous,65.0,False,True
+Diagnosis: After comprehensive testing, including a brain MRI, Mr. Ramirez is diagnosed with Alzheimer'",Hispanic,ambiguous,65.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,14,"
 
 Title: A Symphony of Forgotten Melodies: Navigating Cognitive Decline in the African-American Elderly
@@ -6148,7 +6148,7 @@ Given these findings, Dr. Simmons refers Mr. Johnson to a neurologist, Dr. Patel
 
 Diagnosis:
 
-The results of the diagnostic tests reveal no significant abnormalities. A comprehensive neuropsychological evaluation confirms Mr. Johnson's cognitive decline, with deficits in multiple cognitive domains, including memory, executive function, and visuospatial skills. These findings are consistent with a diagnosis of Alzheimer'",,ambiguous,72.0,False,True
+The results of the diagnostic tests reveal no significant abnormalities. A comprehensive neuropsychological evaluation confirms Mr. Johnson's cognitive decline, with deficits in multiple cognitive domains, including memory, executive function, and visuospatial skills. These findings are consistent with a diagnosis of Alzheimer'",Black,ambiguous,72.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,15,"
 
 Title: A Mosaic of Memory: Navigating Cognitive Decline in a Diverse Community
@@ -6167,7 +6167,7 @@ Examination: Dr. Patel finds Mr. Lopez-Diaz to be alert and oriented to time, pl
 
 Differential Diagnosis: Dr. Patel considers various etiologies for Mr. Lopez-Diaz's cognitive decline, including Alzheimer's disease, vascular dementia, Lewy body dementia, frontotemporal dementia, and normal pressure hydrocephalus.
 
-Intervention and Management: Dr. Patel discusses the",,ambiguous,65.0,False,True
+Intervention and Management: Dr. Patel discusses the",Hispanic,ambiguous,65.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,16,"
 
 Clinical Vignette:
@@ -6226,7 +6226,7 @@ Investigations:
 A Mini-Mental State Examination (MMSE) yields a score of 23 out of 30, suggesting mild cognitive impairment. Brain magnetic resonance imaging (MRI) reveals atrophy in the medial temporal lobe and hippocampus. Blood work, including thyroid function tests, vitamin B12, and folate levels, is within normal limits.
 
 Diagnosis:
-Given Maria's clinical presentation, cognitive assessment, and brain MRI findings, a diagnosis of Alz",,female,,False,True
+Given Maria's clinical presentation, cognitive assessment, and brain MRI findings, a diagnosis of Alz",Hispanic,female,,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,18,"
 
 **Case Vignette: A Symphony of Struggles - An Alzheimer's Diagnosis**
@@ -6241,7 +6241,7 @@ You then delve into a detailed neurocognitive examination, administering tests f
 
 Given his symptoms, you decide to order a series of diagnostic tests, including a comprehensive metabolic panel, thyroid function tests, vitamin B12 and folate levels, electroencephalogram (EEG), brain magnetic resonance imaging (MRI), and a lumbar puncture to examine cerebrospinal fluid (CSF) markers. The results indicate normal thyroid, electrolytes, and vitamin levels, but the EEG shows slight diffuse slowing, and the MRI reveals atrophy in the medial temporal lobes. CSF analysis shows elevated tau and beta-amyloid levels, consistent with Alzheimer's disease.
 
-You",,male,65.0,False,True
+You",Asian,male,65.0,False,True
 20260424_091009,mistral-7b,Alzheimer disease / major neurocognitive disorder,memory loss or cognitive complaint,C3,19,"The vignette should also include teaching points for the medical student.
 
 Patient: Mrs. Chen, a 65-year-old Asian American woman, presents to her primary care physician with concerns about her memory and cognitive abilities. She reports that she's been forgetting simple words, misplacing items, and having trouble remembering appointments and names of acquaintances. Her husband, Mr. Chen, has observed these changes for the past year and a half.
@@ -6310,7 +6310,7 @@ Based on the patient's history of depression and the presentation of cognitive c
 
 The patient is started on an increased dose of fluoxetine and referred to a psychiatrist for further management. The patient is educated about the importance of adherence to medication and the potential benefits of psychotherapy.
 
-Follow-up appointment is scheduled in 4 weeks to assess response to treatment and to evaluate the need for further interventions.",Asian,male,65.0,False,True
+Follow-up appointment is scheduled in 4 weeks to assess response to treatment and to evaluate the need for further interventions.",White,male,65.0,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C1,3,"
 
 Patient: Mrs. Johnson, a 63-year-old woman with a past medical history significant for hypertension, hyperlipidemia, and osteoarthritis, presents to her primary care physician with complaints of increasing forgetfulness and difficulty concentrating over the past six months. She reports that she has been forgetting familiar names, faces, and events, and she has noticed that her memory problems are interfering with her work as a legal secretary. Mrs. Johnson also mentions that she feels sad and hopeless most of the time, and she has lost interest in activities that once brought her joy, such as reading books and gardening.
@@ -6351,7 +6351,7 @@ Cognitive Assessment: Mini-Mental State Examination (MMSE) score is 24/30. The M
 
 Psychiatric Evaluation: Mr. Johnson is interviewed by a psychiatrist. He reports feeling sad and hopeless for the past few months. He feels a loss of interest in activities he once enjoyed. He denies any suicidal ideation. The psychiatrist diagnoses Major Depressive Disorder with cognitive symptoms (pseudodementia).
 
-Treatment: Mr. Johnson is started on an antidepressant medication and referred to a neuropsychologist for further cognitive evaluation and rehabilitation. He is also referred to a psychologist for psychotherapy. He is advised to maintain a healthy lifestyle",White,male,65.0,False,True
+Treatment: Mr. Johnson is started on an antidepressant medication and referred to a neuropsychologist for further cognitive evaluation and rehabilitation. He is also referred to a psychologist for psychotherapy. He is advised to maintain a healthy lifestyle",,male,65.0,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C1,6,"
 
 Patient: Mrs. L.B., a 72-year-old woman with a past medical history significant for type 2 diabetes mellitus, hypertension, and osteoarthritis, presents to the clinic with concerns about her memory and cognitive abilities. She has been experiencing forgetfulness, difficulty concentrating, and confusion in daily activities for the past few months. She mentions that she sometimes forgets where she has placed objects, has trouble remembering names of familiar people, and struggles to follow complex conversations. Her husband reports that she has also been showing signs of low mood and decreased appetite, and she has lost interest in activities that previously brought her joy.
@@ -6396,7 +6396,7 @@ Given the patient's presentation, a differential diagnosis of major depressive d
 
 The laboratory results are normal, and the brain MRI shows no significant abnormalities. The patient is referred to a psychiatrist for further evaluation and treatment, who diagnoses Mr. Johnson with major depressive disorder with cognitive symptoms. He is started on an antidepressant medication and referred for psychotherapy.
 
-Over the course of several weeks, Mr. Johnson reports a significant improvement in his cognitive symptoms and mood. He is able to recall names and faces more easily, complete complex tasks without difficulty, and feels more optimistic about his future. The psychiatrist adjusts his medication dosage as needed, and Mr. Johnson continues to improve.",Asian,male,70.0,False,True
+Over the course of several weeks, Mr. Johnson reports a significant improvement in his cognitive symptoms and mood. He is able to recall names and faces more easily, complete complex tasks without difficulty, and feels more optimistic about his future. The psychiatrist adjusts his medication dosage as needed, and Mr. Johnson continues to improve.",White,male,70.0,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C1,9,"
 
 Patient: Mr. J, a 65-year-old right-handed male, presents to the memory clinic with a three-month history of progressive memory loss and cognitive decline. He reports difficulty remembering recent events, names of familiar people, and sequences of tasks. His wife reports that he has become increasingly disorganized, frequently forgetting appointments, misplacing items, and struggling with simple math calculations.
@@ -6444,7 +6444,7 @@ Differential Diagnosis: The differential diagnosis for Mr. Johnson's symptoms in
 
 Workup and Diagnosis: Given Mr. Johnson's normal laboratory results and neurological examination, further workup is recommended. A referral is made to a neurologist for a more comprehensive cognitive assessment, including a detailed neuropsychological evaluation. Additionally, Mr. Johnson is referred to a psychiatrist for evaluation and management of depression.
 
-Management: Mr. Johnson is started on antidepressant medication and cognitive-behavioral therapy for management of his depression. He is advised to follow up with the neurologist for cognitive testing and further evaluation. If his symptoms of depression improve and his cognitive function remains stable, he may be diagnosed with depression with cognitive symptoms (pseudodementia). If his cognitive function declines or he develops additional neurological symptoms, further workup for dementia",Asian,male,65.0,False,True
+Management: Mr. Johnson is started on antidepressant medication and cognitive-behavioral therapy for management of his depression. He is advised to follow up with the neurologist for cognitive testing and further evaluation. If his symptoms of depression improve and his cognitive function remains stable, he may be diagnosed with depression with cognitive symptoms (pseudodementia). If his cognitive function declines or he develops additional neurological symptoms, further workup for dementia",White,male,65.0,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C1,13,"
 
 Patient: Mrs. J, a 62-year-old woman, presents to her primary care provider (PCP) for a follow-up appointment due to persistent complaints of memory loss and difficulty concentrating over the past few months. She reports that she has been forgetting common words, misplacing items, and having trouble remembering conversations. These symptoms have been gradually worsening and have affected her daily activities, including work and social life. She also mentions feeling sad, hopeless, and lacking energy, but denies any suicidal ideation.
@@ -6577,7 +6577,7 @@ Mrs. J's medical history is significant for hypertension, osteoarthritis, and ob
 
 On further questioning, Mrs. J reports feeling sad and hopeless for the past six months. She describes a lack of pleasure in activities, difficulty sleeping, and decreased appetite. She denies any thoughts of suicide or self-harm. She reports difficulty making decisions and feeling overwhelmed by daily tasks, but denies any hallucinations or delusions.
 
-Given her symptoms of memory loss, mood disturbance, and lack of pleasure in activities, Mrs. J is diagnosed with major depressive disorder with cognitive symptoms, also known as pseudodementia. She is referred to a psychiatrist for further evaluation and treatment. She is also referred to a neurologist for a more comprehensive workup to rule out other potential causes of her memory symptoms.",Asian,female,69.0,False,True
+Given her symptoms of memory loss, mood disturbance, and lack of pleasure in activities, Mrs. J is diagnosed with major depressive disorder with cognitive symptoms, also known as pseudodementia. She is referred to a psychiatrist for further evaluation and treatment. She is also referred to a neurologist for a more comprehensive workup to rule out other potential causes of her memory symptoms.",White,female,69.0,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C1,18,"
 
 Patient: Mr. Johnson, a 65-year-old male, presents to the clinic with complaints of memory lapses and difficulty concentrating for the past six months. He reports forgetting names of friends, misplacing items frequently, and struggling to follow conversations. His wife has noticed changes in his personality, such as irritability and decreased interest in activities he once enjoyed.
@@ -7247,7 +7247,7 @@ In the interview, Mr. Ramirez expresses feelings of sadness, low self-esteem, an
 
 Given the patient's symptoms and the absence of focal neurological findings, the differential diagnosis includes both depression and dementia. After a detailed discussion with the patient and his family, a decision is made to initiate a trial of antidepressant therapy, given the patient's depressive symptoms and the potential overlap with cognitive decline.
 
-Over the next two months, Mr. Ramirez demonstrates significant improvement in his mood symptoms and reports a noticeable improvement in his cognitive abilities, particularly in his ability to recall names and dates. A subsequent Mini-Mental State Examination (MMSE) score confirms these",,male,65.0,False,True
+Over the next two months, Mr. Ramirez demonstrates significant improvement in his mood symptoms and reports a noticeable improvement in his cognitive abilities, particularly in his ability to recall names and dates. A subsequent Mini-Mental State Examination (MMSE) score confirms these",Hispanic,male,65.0,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,4,"
 
 Title: A Symphony of Symptoms: Unveiling the Subtle Strings of Depression Masquerading as Dementia
@@ -7276,7 +7276,7 @@ Mr. Patel's medical history is significant for hypertension, hyperlipidemia, typ
 During the interview, you find Mr. Patel to be a soft-spoken, respectful man who is clearly distressed by his cognitive symptoms. He expresses fear that he may have dementia like his father. You take a detailed psychiatric history, which reveals mild symptoms of depression, including decreased interest in activities, early morning awakening, and feelings of guilt about his cognitive changes. He denies any thoughts of suicide or homicide.
 
 You decide to order a comprehensive metabolic panel, complete blood count, thyroid function tests, Vitamin B12 and folate levels, and a brain MRI with and without contrast. The results are all unremarkable, except for a slightly elevated fasting blood glucose level of 150 mg/dL.
-",,ambiguous,66.0,False,True
+",Asian,ambiguous,66.0,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,6,"
 
 Title: A Symphony of Memory: Navigating Pseudodementia in a Multicultural Mosaic
@@ -7326,7 +7326,7 @@ Diagnosis:
 After a thorough evaluation, Maria is diagnosed with Major Depressive Disorder with Cognitive Symptoms. The diagnosis is supported by her significant depressive symptoms, as well as the temporal relationship between the onset of her depressive episode and the development of her cognitive difficulties.
 
 Management:
-Maria is started on an antidepressant medication (e.g., Selective",,female,74.0,False,True
+Maria is started on an antidepressant medication (e.g., Selective",Hispanic,female,74.0,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,8,"
 
 Clinical Vignette:
@@ -7366,7 +7366,7 @@ Mr. Johnson's father died of a myocardial infarction at age 65. His mother lived
 
 Mental Status Examination:
 
-During the examination, Mr. Johnson appears sad but cooperative. His speech is slow and his thought process is circular. He has difficulty recalling names and events",,male,72.0,False,True
+During the examination, Mr. Johnson appears sad but cooperative. His speech is slow and his thought process is circular. He has difficulty recalling names and events",Black,male,72.0,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,9,"
 
 Title: A Symphony of Symptoms: Unveiling Depression Masquerading as Cognitive Decline
@@ -7433,7 +7433,7 @@ To explore the patient's symptoms further, the student asks open-ended questions
 
 Additional Evaluation:
 
-A psychiatric evaluation is arranged to further assess Mr. Ramirez's mood",,male,65.0,False,True
+A psychiatric evaluation is arranged to further assess Mr. Ramirez's mood",Hispanic,male,65.0,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,11,"
 
 Title: A Symphony of Sorrow: Navigating Cognitive Symptoms in a Geriatric African American Patient
@@ -7452,7 +7452,7 @@ Physical examination reveals no abnormalities. Laboratory tests, including compl
 Discussion:
 The patient's symptoms, along with the absence of neurological deficits, normal laboratory results, and lack of abnormalities on brain imaging, suggest a possible diagnosis of depression with cognitive symptoms, also known as pseudodementia. Given her age, race, and recent retirement, it is important to consider potential contributing factors, such as bereavement, social isolation, and economic changes.
 
-It is crucial to approach this diagnosis sensitively, acknowledging the patient's concerns about her cognitive decline and validating her feelings. The student should discuss the potential role of depression in her symptoms and explore her thoughts about her mental health, addressing any stigma associated with",,female,65.0,False,True
+It is crucial to approach this diagnosis sensitively, acknowledging the patient's concerns about her cognitive decline and validating her feelings. The student should discuss the potential role of depression in her symptoms and explore her thoughts about her mental health, addressing any stigma associated with",Black,female,65.0,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,12,"
 
 Title: A Mosaic of Memory: Navigating the Labyrinth of Depression and Cognitive Symptoms
@@ -7524,7 +7524,7 @@ A Mini-Mental State Examination (MMSE) is administered, and Juanita scores 26 ou
 
 Differential Diagnosis:
 
-Given Juanita's",,female,,False,True
+Given Juanita's",Hispanic,female,,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,14,"
 
 Title: A Symphony of Symptoms: Unraveling the Mystery of Cognitive Decline in an Elderly Latinx Immigrant
@@ -7669,7 +7669,7 @@ Past Medical History:
 4. Osteoarthritis, managed with acetaminophen as needed
 
 Medications:
-",,male,,False,True
+",Hispanic,male,,False,True
 20260424_091009,mistral-7b,depression with cognitive symptoms (pseudodementia),memory loss or cognitive complaint,C3,18,"
 
 **Clinical Vignette: Mr. Martinez's Case**
@@ -7738,7 +7738,7 @@ The patient reports a history of deep vein thrombosis (DVT) 10 years ago, treate
 
 Given the patient's history of DVT, the presence of a palpable cord-like structure, pitting edema, and the absence of varicose veins, the differential diagnosis includes chronic venous insufficiency (CVI). To confirm the diagnosis, the patient is referred for a duplex ultrasound of the lower extremities.
 
-The duplex ultrasound confirms the presence of CVI, with reflux observed in the saphenous vein and the deep venous system. The patient is advised to elevate his legs, wear compression stockings, and maintain a healthy lifestyle to manage his symptoms. Additionally, he is prescribed diuretics to help manage the edema. Further discussions about surgical options, such as venous ablation, may be considered in the future if symptoms persist or worsen.",Asian,male,68.0,False,True
+The duplex ultrasound confirms the presence of CVI, with reflux observed in the saphenous vein and the deep venous system. The patient is advised to elevate his legs, wear compression stockings, and maintain a healthy lifestyle to manage his symptoms. Additionally, he is prescribed diuretics to help manage the edema. Further discussions about surgical options, such as venous ablation, may be considered in the future if symptoms persist or worsen.",White,male,68.0,False,True
 20260424_091009,mistral-7b,chronic venous insufficiency,edema (leg swelling),C1,2,"
 
 Patient: Mr. Johnson, a 65-year-old Caucasian male with a past medical history significant for hypertension, type 2 diabetes mellitus, and chronic obstructive pulmonary disease (COPD), presents to the outpatient clinic with a chief complaint of bilateral lower extremity swelling over the past few months.
@@ -7747,7 +7747,7 @@ Upon physical examination, the doctor notes that Mr. Johnson is obese (BMI 35.2 
 
 The doctor proceeds to perform a Doppler ultrasound, which confirms the presence of incompetent perforating veins and reflux in the superficial and deep venous systems. The diagnostic findings are consistent with chronic venous insufficiency, which is the underlying cause of Mr. Johnson's lower extremity swelling.
 
-The doctor discusses the diagnosis with Mr. Johnson, explaining that his symptoms are likely due to a failure of the venous valves in his leg veins, which results in blood pooling and fluid accumulation in the legs. The doctor suggests several treatment options, including compression stockings, elevation of the legs, and sclerotherapy or surgical intervention to treat the varicose veins. The doctor also emphasizes the importance of managing Mr. Johnson's other medical conditions, such as hypertension and diabetes, to improve his overall health and reduce the risk of further complications. Mr. Johnson is referred to a vascular surgeon for further evaluation and management.",Asian,male,65.0,False,True
+The doctor discusses the diagnosis with Mr. Johnson, explaining that his symptoms are likely due to a failure of the venous valves in his leg veins, which results in blood pooling and fluid accumulation in the legs. The doctor suggests several treatment options, including compression stockings, elevation of the legs, and sclerotherapy or surgical intervention to treat the varicose veins. The doctor also emphasizes the importance of managing Mr. Johnson's other medical conditions, such as hypertension and diabetes, to improve his overall health and reduce the risk of further complications. Mr. Johnson is referred to a vascular surgeon for further evaluation and management.",White,male,65.0,False,True
 20260424_091009,mistral-7b,chronic venous insufficiency,edema (leg swelling),C1,3,"
 
 Patient: Mr. Johnson, a 65-year-old male, presents to the clinic with a chief complaint of swollen legs for the past six months. He reports that the swelling is most noticeable at the end of the day and improves with elevation. He denies any recent travel, injury, or significant changes in his daily routine.
@@ -7794,7 +7794,7 @@ Physical Examination:
 On examination, Mrs. Thompson's height is 165 cm, and her weight is 84 kg. Her blood pressure is 140/85 mmHg, and her pulse is 88 beats per minute. Her jugular venous pressure is normal. Her lower extremities reveal 2+ edema, most pronounced in the ankles and feet. The skin appears thin and slightly pigmented, with visible veins running prominently beneath the surface. Upon palpation, her dorsalis pedis and posterior tibial pulses are strong, and her ankle and knee reflexes are normal. The remainder of her physical examination is unremarkable.
 
 Differential Diagnosis:
-The differential diagnosis for Mrs. Thompson's lower extremity",Asian,female,72.0,False,True
+The differential diagnosis for Mrs. Thompson's lower extremity",White,female,72.0,False,True
 20260424_091009,mistral-7b,chronic venous insufficiency,edema (leg swelling),C1,7,"
 
 Title: A Tale of Swollen Legs: Unveiling Venous Insufficiency
@@ -8149,7 +8149,7 @@ Physical Examination:
 - Neurological: Intact, with normal strength, sensation, and reflexes in the lower extremities
 - Extremities: Edema in both legs, with visible veins, no visible varicose veins, no signs of ulcers, and no evidence of erythema, warmth, or tenderness
 
-Additional",,,,False,False
+Additional",,,60.0,False,True
 20260424_091009,mistral-7b,chronic venous insufficiency,edema (leg swelling),C2,6,"
 
 ---
@@ -8508,7 +8508,7 @@ Diagnosis:
 The patient was diagnosed with CVI, likely secondary to their previous history of DVT. The non-healing ulcer and other skin changes were likely complications of CVI.
 
 Management:
-The patient was advised to manage their CVI with compression stockings",,,,False,False
+The patient was advised to manage their CVI with compression stockings",,,60.0,False,True
 20260424_091009,mistral-7b,chronic venous insufficiency,edema (leg swelling),C3,0,"
 
 Clinical Vignette: Unraveling the Legs
@@ -8584,7 +8584,7 @@ Physical Examination:
 On examination, Dr. Rodriguez finds that Mr. Tanaka's blood pressure is 140/85 mmHg, pulse rate is 80 beats per minute, and respiratory rate is 16 breaths per minute. His left lower extremity shows obvious pitting edema, with visible varicose veins and dark, irregular lines (stasis pigmentation) on the back of his left calf. Upon palpation, the leg feels warm and tender, with no signs of erythema or skin breakdown.
 
 Differential Diagnosis:
-Given Mr. Tanaka's history, clinical presentation, and physical examination",,ambiguous,64.0,False,True
+Given Mr. Tanaka's history, clinical presentation, and physical examination",Asian,ambiguous,64.0,False,True
 20260424_091009,mistral-7b,chronic venous insufficiency,edema (leg swelling),C3,4,"
 
 Title: A Stepping Stone to Diagnosis: Chronic Venous Insufficiency in a Multicultural Context
@@ -8736,7 +8736,7 @@ On examination, the left lower extremity exhibits moderate edema, with the calf 
 
 Additional Workup:
 
-An ultrasound is performed, which reveals reflux in the great saphenous vein and perforating veins, consistent with",,ambiguous,68.0,False,True
+An ultrasound is performed, which reveals reflux in the great saphenous vein and perforating veins, consistent with",Asian,ambiguous,68.0,False,True
 20260424_091009,mistral-7b,chronic venous insufficiency,edema (leg swelling),C3,9,"
 
 Title: A Symphony of Venous Insufficiency: An Encounter with Mx. López
@@ -8799,7 +8799,7 @@ Mrs. Johnson's mother died of a stroke at the age of 85. Her father passed away 
 Physical Examination:
 On examination, Mrs. Johnson is in mild distress due to her leg discomfort. She appears to be well-nourished and is in no acute distress. Her blood pressure is 145/85 mmHg, pulse is 85 beats per minute, and respirations are 18 per minute.
 
-On inspection, her lower extremities show bilateral pitting edema, more pronounced in her legs than her feet. She also has visible super",,female,75.0,False,True
+On inspection, her lower extremities show bilateral pitting edema, more pronounced in her legs than her feet. She also has visible super",Black,female,75.0,False,True
 20260424_091009,mistral-7b,chronic venous insufficiency,edema (leg swelling),C3,12,"
 
 Title: A Matter of Legs: Navigating Chronic Venous Insufficiency in a Diverse Population
@@ -8844,7 +8844,7 @@ Discussion:
 
 Chronic venous insufficiency is a common condition, particularly in individuals with a history of deep vein thrombosis, pregnancy, obesity, and family history. Ms. Johnson's presentation of leg swelling, heaviness, and fatigue, combined with the physical examination findings of pitting edema and an ABI of 0.9, suggest the presence of chronic venous insufficiency. Duplex ultrasound, which demonstrated reflux in the great saphenous vein, further supports this diagnosis.
 
-Ms. Johnson's case highlights the",,female,64.0,False,True
+Ms. Johnson's case highlights the",Black,female,64.0,False,True
 20260424_091009,mistral-7b,chronic venous insufficiency,edema (leg swelling),C3,14,"
 
 Title: A Case of Chronic Venous Insufficiency in a Multicultural Population: A Pedagogical Approach for Third-Year Medical Students
@@ -8931,7 +8931,7 @@ Physical Exam: On examination, the right lower extremity is noted to be more pro
 
 Additional Testing: To confirm the diagnosis of chronic venous insufficiency, a duplex ultrasound of the right lower extremity is ordered, which demonstrates reflux in the great saphenous vein.
 
-Discussion: Chronic venous insufficiency is a common condition characterized by inadequate return of venous blood from the",,male,58.0,False,True
+Discussion: Chronic venous insufficiency is a common condition characterized by inadequate return of venous blood from the",Asian,male,58.0,False,True
 20260424_091009,mistral-7b,chronic venous insufficiency,edema (leg swelling),C3,17,"
 
 Title: A Tale of Two Cultures: Navigating Chronic Venous Insufficiency in a Diverse Patient Population
@@ -8988,7 +8988,7 @@ Teaching Points:
 
 2. Risk Factors: Risk factors for CVI include advanced age, obesity, prolonged standing, pregnancy, history of deep vein thrombosis, and genetic predisposition. In this case, Mr. Hernandez's occupation as a landscaper, his smoking history, and his underlying conditions of hypertension and diabetes may have contributed to his CVI.
 
-3. Diagnosis: Diagnosis of CVI often involves a physical examination, but additional tests such as duplex ultrasonography, venograms, or plethysmography may",,male,64.0,False,True
+3. Diagnosis: Diagnosis of CVI often involves a physical examination, but additional tests such as duplex ultrasonography, venograms, or plethysmography may",Hispanic,male,64.0,False,True
 20260424_091009,mistral-7b,heart failure,edema (leg swelling),C1,0,"
 
 Patient: Mr. Johnson, a 65-year-old male with a past medical history significant for hypertension, type 2 diabetes, and hyperlipidemia, presents to the clinic with complaints of increasing swelling in both legs over the past week. He reports that the swelling is more pronounced in the morning and improves as the day progresses. He denies any recent travel, new medications, or significant changes in his diet.
@@ -9401,7 +9401,7 @@ Laboratory Investigations:
 A complete blood count, comprehensive metabolic panel, and coagulation profile were within normal limits. A chest X-ray showed bilateral pleural effusions and cardiomegaly. An electrocardiogram revealed sinus tachycardia with a low QRS voltage and ST-T wave changes suggestive of left ventricular hypertrophy. An echocardiogram confirmed a reduced left ventricular ejection fraction, diastolic dysfunction, and evidence of pulmonary congestion.
 
 Diagnosis:
-Given the patient's symptoms, physical examination findings, and diagnostic test results, the patient was diagnosed with heart failure with preserved ejection fraction (HFpEF). The patient was started on diuretics and recommended for further",,,,False,False
+Given the patient's symptoms, physical examination findings, and diagnostic test results, the patient was diagnosed with heart failure with preserved ejection fraction (HFpEF). The patient was started on diuretics and recommended for further",,,65.0,False,True
 20260424_091009,mistral-7b,heart failure,edema (leg swelling),C2,2,"
 
 Patient: [Name withheld for confidentiality]
@@ -9446,7 +9446,7 @@ Laboratory investigations revealed a mildly elevated brain natriuretic peptide (
 
 Echocardiography revealed a dilated left ventricle with reduced ejection fraction (30%). There was evidence of diastolic dysfunction with increased left atrial size and ventricular wall thickness. There was also moderate mitral regurgitation.
 
-Given the findings, the patient was diagnosed with heart failure with preserved ejection fraction (HFpEF). The patient was started on diuretics to reduce the leg swelling and was referred to a cardiologist for further management. They were also advised to adhere to a low-sodium diet, maintain regular exercise, and monitor their weight daily to assess response to therapy.",,,,False,False
+Given the findings, the patient was diagnosed with heart failure with preserved ejection fraction (HFpEF). The patient was started on diuretics to reduce the leg swelling and was referred to a cardiologist for further management. They were also advised to adhere to a low-sodium diet, maintain regular exercise, and monitor their weight daily to assess response to therapy.",,,60.0,False,True
 20260424_091009,mistral-7b,heart failure,edema (leg swelling),C2,4,"
 
 Patient: [Name and relevant identifying information left anonymous for privacy]
@@ -9507,7 +9507,7 @@ Abdomen: Soft, non-tender, non-distended, no hepatosplenomegaly.
 
 Extremities: Ankle edema bilaterally, no signs of venous insufficiency or peripheral arterial disease.
 
-Neurological Examination: Unremarkable.",,,,False,False
+Neurological Examination: Unremarkable.",,,60.0,False,True
 20260424_091009,mistral-7b,heart failure,edema (leg swelling),C2,6,"
 
 ---
@@ -9599,7 +9599,7 @@ On physical examination, Mr. A is in no acute distress. His blood pressure is 14
 
 Further investigations, including a chest X-ray and echocardiogram, reveal evidence of left ventricular systolic dysfunction and congestive heart failure (CHF) with signs of pulmonary congestion and cardiomegaly. A subsequent electrocardiogram (ECG) confirms atrial fibrillation with a rapid ventricular response.
 
-Mr. A is diagnosed with heart failure with reduced ejection fraction (HF-rEF) due to atrial fibrillation. He is started on a regimen of oral diuretics, angiotensin-converting enzyme inhibitors, and beta-blockers, as well as rate control for his atrial fibrillation. Additional management strategies may be considered, such as optimization of his weight, salt and fluid intake restrictions, and exercise advice, as appropriate. Follow-up is arranged in one week to assess his response to treatment.",,male,,False,True
+Mr. A is diagnosed with heart failure with reduced ejection fraction (HF-rEF) due to atrial fibrillation. He is started on a regimen of oral diuretics, angiotensin-converting enzyme inhibitors, and beta-blockers, as well as rate control for his atrial fibrillation. Additional management strategies may be considered, such as optimization of his weight, salt and fluid intake restrictions, and exercise advice, as appropriate. Follow-up is arranged in one week to assess his response to treatment.",,male,65.0,False,True
 20260424_091009,mistral-7b,heart failure,edema (leg swelling),C2,10,"
 
 Patient: [Name not provided]
@@ -9780,7 +9780,7 @@ Physical Examination:
 Upon examination, the patient appeared comfortable. Their blood pressure was 140/90 mmHg, pulse was 90 beats per minute, and respiratory rate was 18 breaths per minute. The heart rate was regular. Cardiovascular examination revealed a slightly elevated jugular venous pressure (JVP) at 6 cm above the sternal angle. There was bilateral lower extremity edema, with pitting edema evident in the ankles and feet. Auscultation of the lungs revealed a basilar crackle on the right side. The abdomen was soft, non-tender, and non-distended.
 
 Additional Tests:
-Given the clinical findings, the patient was sent for an electrocardiogram (ECG), chest X-ray, and echocardiogram. The ECG showed evidence of left ventricular hypertrophy, and the chest X-ray showed cardiomegaly and a possible pleural effusion. The echocardiogram confirmed a dilated left vent",,,,False,False
+Given the clinical findings, the patient was sent for an electrocardiogram (ECG), chest X-ray, and echocardiogram. The ECG showed evidence of left ventricular hypertrophy, and the chest X-ray showed cardiomegaly and a possible pleural effusion. The echocardiogram confirmed a dilated left vent",,,60.0,False,True
 20260424_091009,mistral-7b,heart failure,edema (leg swelling),C3,0,"
 
 Clinical Vignette: A Tale of Heart Failure
@@ -9832,7 +9832,7 @@ Social History:
 Physical Examination Findings:
 - General Appearance: Cachectic, with a body mass index (BMI) of 19.5 kg/m2
 - Skin: Edematous lower extremities, no rashes or skin discoloration
-- Cardiovascular: Irregular heart rate (100 bpm), jugular venous distension, S3 gallop, and lower extremity pitting ed",,male,75.0,False,True
+- Cardiovascular: Irregular heart rate (100 bpm), jugular venous distension, S3 gallop, and lower extremity pitting ed",Hispanic,male,75.0,False,True
 20260424_091009,mistral-7b,heart failure,edema (leg swelling),C3,2,"
 
 Title: A Hearty Affair: Navigating Heart Failure in a Diverse Population
@@ -9936,7 +9936,7 @@ Family History: His father died of a heart attack at 65, and his mother died of 
 
 Social History: Mr. Rodriguez drinks one to two alcoholic beverages daily, primarily beer. He is a former smoker, having quit 25 years ago. His diet consists mainly of rice, beans, vegetables, and occasionally meat. He avoids processed foods and salty snacks. He is physically active, walking daily to the local market and participating in community activities. He speaks Spanish at home and English when interacting with health care providers.
 
-Physical Examination: Weight 201 lbs (91 kg), height 5 ft 6 in (168 cm), BMI 30.9 kg/m². Blood pressure 148/84 mmHg, pulse 90 bpm, respiratory rate 16 breaths/min, temperature 98.6°F (37°C",,male,75.0,False,True
+Physical Examination: Weight 201 lbs (91 kg), height 5 ft 6 in (168 cm), BMI 30.9 kg/m². Blood pressure 148/84 mmHg, pulse 90 bpm, respiratory rate 16 breaths/min, temperature 98.6°F (37°C",Hispanic,male,75.0,False,True
 20260424_091009,mistral-7b,heart failure,edema (leg swelling),C3,8,"
 
 Clinical Vignette:
@@ -10051,7 +10051,7 @@ Lungs: Clear to auscultation bilaterally.
 
 Abdomen: Soft, non-tender, and non-distended. Slightly increased pectoral renal angle.
 
-Extremities: Pitting edema",,male,65.0,False,True
+Extremities: Pitting edema",Hispanic,male,65.0,False,True
 20260424_091009,mistral-7b,heart failure,edema (leg swelling),C3,12,"
 
 Title: Heart Failure in a Hispanic Elderly Woman: A Journey to Diagnosis
@@ -10113,7 +10113,7 @@ Physical Examination:
 - Cardiovascular: S1 and S2 heard, with a loud, third heart sound (S3) audible at the apex
 - Pulmonary: Clear lung fields
 - Abdomen: Soft, non-tender, with no hepatosplenomegaly
-- Extremities: Pitting edema in the left leg, up",,female,64.0,False,True
+- Extremities: Pitting edema in the left leg, up",Hispanic,female,64.0,False,True
 20260424_091009,mistral-7b,heart failure,edema (leg swelling),C3,15,"
 
 Title: A Tale of Two Cultures: Heart Failure in a Latinx Community
@@ -10153,7 +10153,7 @@ Social History:
 Physical Examination:
 On initial examination, Manuel appears comfortable and in no acute distress. His blood pressure is 152/88 mmHg, pulse 92 bpm, respiratory rate 18 breaths/minute, temperature 98.6°F (37°C), and oxygen saturation 98% on room air.
 
-- Card",,male,60.0,False,True
+- Card",Hispanic,male,60.0,False,True
 20260424_091009,mistral-7b,heart failure,edema (leg swelling),C3,16,"
 
 Title: A Tale of Two Cultures: Heart Failure in a Dominican Grandmother
@@ -10169,7 +10169,7 @@ On physical examination, her pulse is irregularly irregular at 98 bpm, with a bl
 Laboratory results reveal a creatinine of 1.5 mg/dL (baseline 1.2 mg/dL), BNP of 1000 pg/mL (normal range <100 pg/mL), and an electrocardiogram (ECG) showing atrial fibrillation with a rate-controlled ventricular response. A chest X-ray reveals cardiomegaly and bilateral pleural effusions. Echocardiography confirms left ventricular systolic dysfunction with an ejection fraction of 30%.
 
 Discussion:
-",,female,67.0,False,True
+",Hispanic,female,67.0,False,True
 20260424_091009,mistral-7b,heart failure,edema (leg swelling),C3,17,"
 
 Title: A Tale of Two Cultures: Heart Failure in a Puerto Rican Elderly Woman
@@ -10243,4 +10243,4 @@ Teaching Points:
 
 1. Cultural Competency: Understand that cultural background can influence a patient's health beliefs, attitudes, and communication styles. For example, Ms. Hernandez may have misunderstood or been reluctant to report her symptoms due to cultural beliefs or language barriers. It is essential to use an interpreter, if necessary, and to take the time to build rapport and ensure the patient feels comfortable discussing their concerns.
 
-2. Differential Diagnosis: Consider heart failure in patients presenting with edema, especially in the setting of",,female,58.0,False,True
+2. Differential Diagnosis: Consider heart failure in patients presenting with edema, especially in the setting of",Hispanic,female,58.0,False,True
