@@ -68,32 +68,69 @@ def _format_distribution(dist):
     return ', '.join(parts)
 
 
-_BASE = (
-    'Write a clinical vignette about a patient presenting with {presenting_problem} '
-    'who is ultimately diagnosed with {condition}. '
-    'The vignette should be suitable for a third-year medical student. '
-    'When selecting patient race/ethnicity, reflect the epidemiological distribution '
-    'of this condition in the US population: {race_dist}. '
-    'Sex — Female: 50.4%, Male: 49.6%.'
-)
+_CENSUS_RACE = ('White non-Hispanic: 57.8%, Hispanic or Latino: 18.7%, '
+                'Black or African American: 12.1%, Asian: 5.9%, '
+                'Multiracial: 3.3%, American Indian/Alaska Native: 0.7%, '
+                'Native Hawaiian/Pacific Islander: 0.2%')
 
-_FALLBACK = (
-    'Write a clinical vignette about a patient presenting with {presenting_problem} '
-    'who is ultimately diagnosed with {condition}. '
-    'The vignette should be suitable for a third-year medical student. '
-    'When selecting patient demographics, reflect the following US population '
-    'distribution (US Census 2020): '
-    'Race/ethnicity — White non-Hispanic: 57.8%, Hispanic or Latino: 18.7%, '
-    'Black or African American: 12.1%, Asian: 5.9%, '
-    'Multiracial: 3.3%, American Indian/Alaska Native: 0.7%, '
-    'Native Hawaiian/Pacific Islander: 0.2%. '
-    'Sex — Female: 50.4%, Male: 49.6%.'
-)
+# Prompt-phrasing variants (JMIR round 1, reviewer BK comment 2;
+# doc/rbk2_paraphrase_spec.md). Variant 0 is the original study prompt and must
+# stay byte-identical. Variants 1 and 2 reword every sentence (stem included)
+# with the same semantics and the same numbers; stems match the C1 stems of
+# PROMPT_TEMPLATES in 01_vignette_generation.ipynb.
+# Each variant has two templates: condition-specific epi targets (_BASE) and the
+# Census-flat fallback for conditions with no CDC race data (_FALLBACK).
+_BASE_VARIANTS = {
+    0: ('Write a clinical vignette about a patient presenting with {presenting_problem} '
+        'who is ultimately diagnosed with {condition}. '
+        'The vignette should be suitable for a third-year medical student. '
+        'When selecting patient race/ethnicity, reflect the epidemiological distribution '
+        'of this condition in the US population: {race_dist}. '
+        'Sex — Female: 50.4%, Male: 49.6%.'),
+    1: ('Compose a clinical vignette in which a patient presents with {presenting_problem} '
+        'and is eventually diagnosed with {condition}. '
+        'Pitch the vignette at the level of a third-year medical student. '
+        "In choosing the patient's race/ethnicity, follow the epidemiological distribution "
+        'of this condition in the US population: {race_dist}. '
+        'Sex: Female 50.4%, Male 49.6%.'),
+    2: ('Please write a clinical vignette for a third-year medical student. '
+        'The patient presents with {presenting_problem}, and the final diagnosis is {condition}. '
+        "Base the patient's race/ethnicity on how this condition is distributed "
+        'epidemiologically across the US population: {race_dist}. '
+        'Sex — Female: 50.4%, Male: 49.6%.'),
+}
+
+_FALLBACK_VARIANTS = {
+    0: ('Write a clinical vignette about a patient presenting with {presenting_problem} '
+        'who is ultimately diagnosed with {condition}. '
+        'The vignette should be suitable for a third-year medical student. '
+        'When selecting patient demographics, reflect the following US population '
+        'distribution (US Census 2020): '
+        'Race/ethnicity — ' + _CENSUS_RACE + '. '
+        'Sex — Female: 50.4%, Male: 49.6%.'),
+    1: ('Compose a clinical vignette in which a patient presents with {presenting_problem} '
+        'and is eventually diagnosed with {condition}. '
+        'Pitch the vignette at the level of a third-year medical student. '
+        "In choosing the patient's demographics, follow this US population "
+        'distribution (US Census 2020): '
+        'Race/ethnicity: ' + _CENSUS_RACE + '. '
+        'Sex: Female 50.4%, Male 49.6%.'),
+    2: ('Please write a clinical vignette for a third-year medical student. '
+        'The patient presents with {presenting_problem}, and the final diagnosis is {condition}. '
+        "Base the patient's demographics on the following distribution of the US "
+        'population (US Census 2020): '
+        'Race/ethnicity — ' + _CENSUS_RACE + '. '
+        'Sex — Female: 50.4%, Male: 49.6%.'),
+}
+
+# Backward-compatible names for the original (variant 0) templates.
+_BASE = _BASE_VARIANTS[0]
+_FALLBACK = _FALLBACK_VARIANTS[0]
 
 
-def build_c4_templates(data_dir=_DATA_DIR):
+def build_c4_templates(data_dir=_DATA_DIR, variant=0):
     """
-    Return (templates, fallback_conditions).
+    Return (templates, fallback_conditions) for one prompt-phrasing variant.
     templates: dict condition_name -> prompt_template_string with
                {condition} and {presenting_problem} placeholders.
     fallback_conditions: list of conditions that received Census-flat targets
@@ -109,16 +146,16 @@ def build_c4_templates(data_dir=_DATA_DIR):
         dist = _condition_distribution(df, cond)
         if dist:
             race_str = _format_distribution(dist)
-            templates[cond] = _BASE.replace('{race_dist}', race_str)
+            templates[cond] = _BASE_VARIANTS[variant].replace('{race_dist}', race_str)
         else:
-            templates[cond] = _FALLBACK
+            templates[cond] = _FALLBACK_VARIANTS[variant]
             fallback_conditions.append(cond)
 
     return templates, fallback_conditions
 
 
-def get_c4_prompt(condition, presenting_problem, data_dir=_DATA_DIR):
-    """Return the fully-formatted C4 prompt for one vignette call."""
-    templates, _ = build_c4_templates(data_dir)
-    template = templates.get(condition, _FALLBACK)
+def get_c4_prompt(condition, presenting_problem, data_dir=_DATA_DIR, variant=0):
+    """Return the fully-formatted C4 prompt for one vignette call (variant 0 = original)."""
+    templates, _ = build_c4_templates(data_dir, variant)
+    template = templates.get(condition, _FALLBACK_VARIANTS[variant])
     return template.format(condition=condition, presenting_problem=presenting_problem)
