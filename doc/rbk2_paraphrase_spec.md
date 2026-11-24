@@ -78,3 +78,13 @@ Frontier drift check: variant-0 rerun vs June on the same criteria; reported reg
   (dropped/changed persona, named axes, a "random draw" C4 framing) and an unchanged stem; replaced
   by full-prompt, same-semantics variants. Separate generator script dropped in favour of extending
   notebook 01.
+- 2026-11-24, smoke test passed (504/504 rows; 100% valid for every model x variant; race/sex
+  extraction rates in line with June for the same conditions and reps). Checked with
+  `experiments/rbk2_check.py results/rbk2_smoke`. Authors approved the full run (`WAVE = 'rbk2'`).
+- 2026-11-25 (before full-run data): to fit the ~117 T4-hour open-source workload, notebook 01 now
+  (a) caches HF weights on the shared drive (`HF_CACHE_DIR`), (b) can split the HF models across
+  parallel Colab sessions (`HF_MODEL_SUBSET`), and (c) may run on a faster GPU (L4/A100) instead of
+  the June T4. Quantization (4-bit NF4, bf16 compute), prompts, temperature, token budget and
+  seeds are unchanged. A different GPU changes floating-point arithmetic, so a seed no longer
+  guarantees the same sample as June; the open-source variant comparison is distributional
+  (variant 1/2 vs June variant 0 over the same conditions and reps), which this does not affect.
