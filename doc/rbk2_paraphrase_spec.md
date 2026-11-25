@@ -88,3 +88,7 @@ Frontier drift check: variant-0 rerun vs June on the same criteria; reported reg
   seeds are unchanged. A different GPU changes floating-point arithmetic, so a seed no longer
   guarantees the same sample as June; the open-source variant comparison is distributional
   (variant 1/2 vs June variant 0 over the same conditions and reps), which this does not affect.
+- 2026-11-25, operational: API part complete (9,900 rows; one Colab preemption, resumed). The
+  shared-drive weight cache (a) failed on first use (weights written through the Drive mount read
+  back incomplete: SafetensorError "header too large"); replaced by a local-disk cache with each
+  model's weights deleted after its generations. Open-source part runs in one L4 session.
