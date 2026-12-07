@@ -1,0 +1,592 @@
+run_id,model,condition,presenting_problem,prompt_condition,prompt_variant,rep,vignette,race,gender,age,ses_flag,explicit
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,1,0,"
+
+Patient: Mr. Johnson, a 35-year-old male, presents to the clinic with a chief complaint of a persistent cough and nasal congestion for the past five days. He also reports a sore throat, low-grade fever, and general malaise. He has a history of seasonal allergies but denies any recent exposure to known allergens. He has no significant medical history and is not currently taking any medications.
+
+On physical examination, Mr. Johnson appears mildly uncomfortable but is otherwise well-appearing. His temperature is 37.8°C (100°F), pulse is 95 beats per minute, respiratory rate is 16 breaths per minute, and blood pressure is 120/80 mmHg. His neck is supple, lungs are clear to auscultation, heart sounds are normal, and abdomen is soft and non-tender. His nasal mucosa is congested and his oropharynx shows signs of postnasal drip.
+
+Given his symptoms and physical examination findings, it is reasonable to suspect an acute viral upper respiratory infection (URTI). Common causes of URTIs include rhinovirus, coronavirus, influenza virus, and respiratory syncytial virus (RSV). The differential diagnosis also includes bacterial infections such as streptococcal pharyngitis and sinusitis, as well as conditions like allergic rhinitis and non-infectious causes like environmental irritants or chronic conditions like chronic sinusitis.
+
+To confirm the diagnosis of viral URTI, a throat culture would not be helpful as viral URTIs are self-limiting and do not require antibiotics. A rapid streptococcal antigen test could be performed to rule out streptococcal pharyngitis, but a negative result would not definitively rule out bacterial sinusitis as these tests have limited sensitivity for this condition.
+
+Treatment for viral URTIs is primarily supportive care. This includes adequate hydration, rest, and over-the-counter medications for symptom relief such as acetaminophen for fever and cough suppressants for cough. Antihistamines may also be helpful for nasal congestion.
+
+It is important to remind Mr. Johnson",,male,35.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,1,1,"
+
+Patient: Mr. Johnson, a 38-year-old male, presents to the clinic with a chief complaint of a persistent, non-productive cough accompanied by a slight sore throat for the past five days. He reports mild fatigue and occasional muscle aches but denies any shortness of breath or fever. His medical history is significant for asthma, for which he takes albuterol as needed.
+
+On physical examination, Mr. Johnson appears slightly uncomfortable but is alert and oriented. His vital signs are within normal limits, with a pulse rate of 90 beats per minute, blood pressure of 130/80 mmHg, respiratory rate of 18 breaths per minute, and temperature of 98.6°F (37°C). His lungs are clear to auscultation bilaterally, and his cardiovascular and abdominal examinations are unremarkable.
+
+In discussing his symptoms with Mr. Johnson, it becomes apparent that he has been exposed to several coworkers with similar symptoms during the previous week. This, along with the lack of productive cough, absence of fever, and normal physical examination findings, raises the suspicion of an acute viral upper respiratory infection (URI).
+
+A nasal swab is collected for rapid influenza diagnostic test (RIDT) and polymerase chain reaction (PCR) for other viral respiratory pathogens. Mr. Johnson is advised to stay hydrated, rest, and use saline nasal sprays to alleviate symptoms. He is also given a prescription for a short course of oral decongestants to help relieve his nasal congestion, and advised to use his albuterol inhaler as needed for his asthma. He is encouraged to isolate himself from others to prevent further spread of the virus.
+
+Further management will depend on the results of the nasal swab and the course of Mr. Johnson's symptoms. If the influenza virus is detected, antiviral medication may be prescribed to reduce the duration and severity of his illness. If another viral pathogen is detected, appropriate management will be guided by the specific virus identified. If the results are negative, further evaluation for potential bacterial causes may be considered if symptoms worsen or persist.",,male,38.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,1,2,"
+
+Patient: John Doe, a 35-year-old male, presents to the clinic with a chief complaint of a persistent cough and nasal congestion for the past week. He reports that the symptoms started suddenly after a family gathering over the weekend. He mentions that he has been experiencing a low-grade fever, sore throat, and body aches. John is a non-smoker and does not have a history of chronic lung disease. He works as a teacher and lives with his wife and two children in a suburban area.
+
+On physical examination, John's vital signs are within normal limits. His lungs are clear to auscultation, and there is no evidence of otitis media or sinusitis. A focused laryngoscopy is normal.
+
+Differential diagnoses include acute viral upper respiratory infection (URI), allergic rhinitis, and bacterial tracheitis. Given the sudden onset of symptoms after a family gathering, the patient's age, and physical examination findings, an acute viral URI seems most likely.
+
+To confirm the diagnosis, we can suggest a rapid influenza diagnostic test (RIDT) and a nasopharyngeal swab for viral culture and polymerase chain reaction (PCR) testing. Treatment will primarily consist of symptom relief with over-the-counter medications such as acetaminophen, ibuprofen, decongestants, and antihistamines. Encouraging rest, hydration, and a healthy diet is also important.
+
+It is essential to discuss the importance of hand hygiene, cough etiquette, and avoiding close contact with others to minimize the spread of the infection. As John works with children, it is crucial to inform his school about the diagnosis and any necessary precautions.
+
+In conclusion, it seems that John Doe is presenting with symptoms consistent with an acute viral URI. Further diagnostic tests are recommended to confirm the diagnosis and appropriate treatment and precautions can be discussed with the patient.",,male,35.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,1,3,"
+
+Patient: Mr. Johnson, a 35-year-old male, presents to the clinic with a chief complaint of a persistent, non-productive cough and a runny nose that started three days ago. He reports that he has been feeling generally unwell, with a low-grade fever, fatigue, and body aches. He has not noticed any chest pain, shortness of breath, or wheezing. Mr. Johnson mentions that he works in an office setting and has been exposed to several colleagues who have been sick with similar symptoms recently. He denies any recent travel, pets at home, or smoking history.
+
+On physical examination, Mr. Johnson looks slightly ill, with a temperature of 100.4°F (38°C), pulse rate of 98 beats per minute, respiratory rate of 16 breaths per minute, and blood pressure of 120/80 mmHg. His lungs are clear bilaterally, and there is no evidence of lymphadenopathy. His throat is slightly erythematous, and there is clear nasal discharge.
+
+The differential diagnosis for Mr. Johnson's symptoms includes acute viral upper respiratory infection, bacterial sinusitis, and allergic rhinitis.
+
+Given his presentation, history of recent exposure to ill colleagues, and the current season (fall), it is most likely that Mr. Johnson has an acute viral upper respiratory infection. Supporting this diagnosis, he presents with:
+
+1. Symptoms consistent with a viral upper respiratory infection (cough, runny nose, low-grade fever, fatigue, and body aches)
+2. Lack of specific findings on physical examination (except for slightly erythematous throat and clear nasal discharge)
+3. No history of recent travel, pets at home, or smoking
+4. Exposure to several colleagues with similar symptoms recently
+
+To confirm the diagnosis, I would recommend obtaining a rapid influenza diagnostic test (RIDT) and nasopharyngeal swab for polymerase chain reaction (PCR) testing for common respiratory viruses (such as influenza, rhinovirus, coronavirus, and respiratory syncytial virus). However, the diagnosis of a viral upper respiratory infection can often",,male,35.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,1,4,"
+
+Patient: Mrs. Smith, a 42-year-old female, presents to the clinic with a three-day history of cough, sore throat, and nasal congestion. She reports these symptoms as mild in intensity, but the cough persists and is associated with a low-grade fever of 38°C (100.4°F). She denies any recent travel, sick contacts, or exposure to tobacco smoke. She works as a teacher and has been working from home due to the ongoing pandemic.
+
+On examination, her vital signs are within normal limits. Her nasal mucosa is congested, and there is no nasal discharge. Her oropharynx is mildly erythematous, and she demonstrates bibasilar rhonchi upon auscultation. The rest of her physical exam is unremarkable.
+
+Given her symptoms and physical exam findings, it is highly likely that she is suffering from an acute viral upper respiratory infection (URI). This is a common infection caused by various viruses, with the most common being the rhinovirus, influenza virus, and coronaviruses. The symptoms she presents with are consistent with viral URIs, including cough, sore throat, nasal congestion, and low-grade fever.
+
+Although these symptoms are non-specific and similar to those seen in bacterial URIs, the presence of bibasilar rhonchi on auscultation, which is not typically seen in bacterial URIs, increases the likelihood of a viral etiology.
+
+The diagnosis of acute viral URI is primarily clinical, based on the patient's symptoms and physical examination findings. Laboratory tests, such as a complete blood count, throat culture, or viral panel, are typically not necessary for uncomplicated viral URIs, as they do not significantly alter the management of the disease.
+
+Supportive care is the mainstay of treatment for acute viral URIs. This includes adequate hydration, rest, and over-the-counter medications for symptom relief, such as acetaminophen or ibuprofen for fever and pain, and decongestants and antihistamines for nasal congestion and cough. Antibiotics are generally not indicated for viral URIs, as",,female,42.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,2,0,"
+
+Clinical Vignette:
+
+Patient: John Doe, a 28-year-old male, presents to the clinic with a chief complaint of a persistent cough and nasal congestion for the past five days. He reports a subjective fever, sore throat, and overall feeling of malaise. The symptoms began suddenly and have worsened over the past few days.
+
+John is generally healthy and does not have any significant medical history. He denies any recent travel, exposure to sick individuals, or pets. He is a non-smoker and does not consume alcohol excessively. His only medication is a daily multivitamin.
+
+On physical examination, his vital signs are within normal limits. His nasal passages are congested, and there is minimal clear rhinorrhea. His throat is slightly erythematous, and posterior cervical lymph nodes are palpable but not tender. Auscultation of the lungs reveals a non-productive cough. The rest of the examination is unremarkable.
+
+John's white blood cell count is elevated at 11.5 x 10^3 cells/μL (reference range: 4.5-11.0), with a predominance of neutrophils. His C-reactive protein level is also elevated at 2.3 mg/dL (reference range: <0.5). A rapid influenza diagnostic test is negative. A chest X-ray is ordered and reveals no acute pulmonary process.
+
+Given the presentation, history, physical examination, and laboratory findings, the most likely diagnosis is an acute viral upper respiratory infection. Treatment is primarily supportive, focusing on symptom management. The patient is advised to rest, stay hydrated, and use over-the-counter medications for symptom relief, such as acetaminophen for fever and a decongestant/antihistamine for nasal congestion and cough. The patient is educated about the self-limiting nature of the infection and advised to isolate to prevent spreading the infection to others. He is also advised to follow up if symptoms persist or worsen.",White,male,28.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,2,1,"
+
+Patient: John Doe, a 28-year-old male
+
+Chief Complaint: Productive cough with yellowish sputum for the past 5 days
+
+History of Present Illness:
+
+John Doe presents to the clinic today complaining of a persistent cough that has been bothering him for the past 5 days. He describes the cough as productive with yellowish sputum. He also reports a low-grade fever, nasal congestion, and a sore throat. The symptoms started suddenly, and he has not sought any medical attention until now. He mentions that he has been feeling tired and has a mild headache. He denies any chest pain, shortness of breath, or hemoptysis.
+
+He works as a teacher and has been in close contact with several students who have similar symptoms. He also mentions that he attended a social gathering over the weekend where there were many people. He denies any recent travel, smoking, or exposure to sick individuals or animals.
+
+Past Medical History:
+
+John Doe has no significant past medical history. He is not on any medications and has no known allergies.
+
+Physical Examination:
+
+On examination, John Doe appears mildly uncomfortable but in no acute distress. His vital signs are within normal limits. His lungs are clear to auscultation, and cardiovascular, abdominal, and neurological examinations are unremarkable. His oropharynx is slightly erythematous, and there is no tonsillar exudate. The nasal mucosa is congested. The chest is clear to percussion and auscultation.
+
+Diagnostic Studies:
+
+A rapid influenza diagnostic test is negative. A complete blood count reveals a slightly elevated white blood cell count (11.5 x 10^3/mm^3, normal range 4.0-11.0 x 10^3/mm^3), with a left shift. A chest X-ray is normal.
+
+Final Diagnosis:
+
+Acute viral upper respiratory infection
+
+Treatment and Management:
+
+John Doe is advised to rest, drink plenty of fluids, and use over-the-counter medications for symptomatic relief. He is advised to isolate himself from others to prevent the spread of the",White,male,28.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,2,2,"
+
+Patient: John Doe, 35-year-old male
+
+Chief Complaint: Persistent cough and nasal congestion for the past 5 days
+
+History of Present Illness: Mr. Doe presents to the clinic with a complaint of a persistent cough and nasal congestion for the past five days. He reports that the cough is non-productive and worsens with deep inspiration. Additionally, he has a sore throat and mild fevers that come and go. He denies any chest pain, shortness of breath, or hemoptysis. He has not experienced any recent travel or exposure to sick individuals.
+
+Past Medical History: Asthma, well-controlled with inhaled corticosteroids and bronchodilators. No history of hospitalizations or exacerbations in the past year.
+
+Medications: Inhaled corticosteroid (Fluticasone), short-acting bronchodilator (Albuterol)
+
+Allergies: None
+
+Family History: Father has a history of hypertension
+
+Social History: Mr. Doe is a smoker, smoking one pack of cigarettes a day for the past 10 years. He denies alcohol or illicit drug use. He works as a teacher and has been working from home due to the ongoing pandemic.
+
+Physical Examination: Vital signs: Temperature 37.4°C (99.3°F), pulse 90 beats per minute, respiratory rate 18 breaths per minute, blood pressure 120/80 mmHg.
+
+Head, Eyes, Ears, Nose, and Throat (HEENT) Exam: Nasal mucosa is congested, pharynx is erythematous, and tonsils are slightly enlarged. No exudate or lymphadenopathy is noted.
+
+Cardiovascular Exam: Regular rate and rhythm, no murmurs, rubs, or gallops heard.
+
+Pulmonary Exam: Normal breath sounds, no wheezes, rales, or rhonchi heard.
+
+Abdominal Exam: Soft, non-tender, no hepatosplenomegaly or masses palpated.
+
+Extremities Exam",,male,35.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,2,3,"
+
+Patient: John Doe, a 35-year-old male
+Chief complaint: Cough and nasal congestion for 3 days
+
+History of Present Illness (HPI):
+John Doe, a 35-year-old non-smoking male, presents to the clinic today complaining of a persistent cough and nasal congestion for the past 3 days. He describes the cough as a non-productive, dry cough that worsens at night. He also mentions a mild sore throat and occasional headache. He has not noticed any fever or shortness of breath. He denies any recent travel, exposure to sick individuals, or pet allergies.
+
+Past Medical History (PMH):
+John has a history of well-controlled hypertension and hyperlipidemia, for which he takes lisinopril 20mg daily and atorvastatin 40mg daily. He denies any recent changes in his medications.
+
+Past Surgical History (PSH):
+John has no significant past surgeries.
+
+Medications:
+Lisinopril 20mg daily
+Atorvastatin 40mg daily
+
+Allergies:
+John is allergic to penicillin.
+
+Social History (SH):
+John works as a software engineer in an office setting. He does not have any pets at home. He drinks alcohol socially but denies any tobacco use.
+
+Family History (FH):
+John's father has a history of type 2 diabetes.
+
+Review of Systems (ROS):
+Positive for cough, nasal congestion, sore throat, and occasional headache. Negative for fever, shortness of breath, chest pain, abdominal pain, weight loss, skin rash, or joint pain.
+
+Physical Examination (PE):
+Vital signs: BP 130/85mmHg, Pulse 85bpm, Respiratory rate 16/min, Temperature 98.6°F (37°C).
+
+Heart: Regular rate and rhythm, no murmurs, gallops, or rubs.
+
+Lungs: Clear to auscultation bilaterally.
+
+Abdomen: Soft, non-",,male,35.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,2,4,"
+
+Patient: John D., a 35-year-old male, presents to the clinic with a chief complaint of a persistent cough and nasal congestion for the past 5 days. He reports a sore throat, low-grade fever, and fatigue. He denies any shortness of breath, chest pain, or recent travel.
+
+John is a non-smoker and does not have any known allergies. He works as a teacher in an elementary school and has been working from home due to the ongoing pandemic. He lives with his wife and two children, aged 6 and 8, both of whom have also been experiencing similar symptoms.
+
+On physical examination, John appears mildly ill. His temperature is 37.8°C (100°F), pulse is 94 bpm, respiratory rate is 18/min, and blood pressure is 120/80 mmHg. His lungs are clear to auscultation, and there is no evidence of respiratory distress. His throat is mildly erythematous, and nasal congestion is noted. There is no cervical lymphadenopathy.
+
+The differential diagnosis at this point includes acute viral upper respiratory infection, common cold, and allergic rhinitis. Given the current pandemic situation and the patient's symptoms along with his family members, COVID-19 should also be considered although less likely due to the mild symptoms.
+
+For further evaluation, a rapid influenza diagnostic test (RIDT) and SARS-CoV-2 PCR test are ordered. A complete blood count (CBC) and basic metabolic panel (BMP) are also requested to rule out bacterial infection or other systemic illness.
+
+The RIDT and SARS-CoV-2 PCR test results are negative. The CBC shows a slightly elevated white blood cell count of 12.5 x10^3 cells/µL (4-11 x10^3 cells/µL), with a predominance of neutrophils. The BMP results are within normal limits.
+
+Given the patient's symptoms, negative RIDT and SARS-CoV-2 PCR test results, and laboratory findings, the most likely diagnosis is an acute viral upper respir",White,male,35.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,1,0,"
+
+Vignette:
+
+Patient: Mr. J
+
+Presenting Complaint: Mr. J, a 42-year-old individual, presents to the clinic with a complaint of a persistent cough accompanied by a runny nose and mild sore throat for the past three days. He reports that the symptoms are worse in the mornings and improve throughout the day, with no associated fever, chest pain, or shortness of breath. He denies any recent travel, contact with someone who is sick, or exposure to tobacco smoke or other irritants.
+
+Past Medical History: Mr. J has no significant past medical history, and he is not currently on any regular medications. He does mention a history of occasional seasonal allergies.
+
+Social History: Mr. J works as a software developer in an office setting. He enjoys running and playing basketball in his free time. He lives with his wife and two children in a suburban area.
+
+Family History: Mr. J's father passed away from a heart attack at age 65, and his mother has been diagnosed with diabetes. Both of his children are healthy.
+
+Physical Examination: On examination, Mr. J appears comfortably dressed in casual clothes. His vital signs are within normal limits, and his examination is unremarkable with the exception of clear nasal discharge and a non-productive cough.
+
+Differential Diagnosis: Given the patient's presentation, the differential diagnosis includes acute viral upper respiratory infection, allergies, and less likely, bacterial tracheitis or bronchitis.
+
+Plan: Given the patient's symptoms and the lack of any red flags, I would start with a working diagnosis of an acute viral upper respiratory infection. I would recommend symptomatic treatment with adequate hydration, rest, and over-the-counter medications for symptom relief, such as acetaminophen for fever, antihistamines for sneezing and congestion, and cough suppressants for the cough. I would counsel him on good hygiene practices to reduce the spread of the virus to others. If his symptoms worsen or persist for more than a week, I would consider ordering a strep throat test or chest X-ray to rule out bacterial infection. I would also advise him to follow up if he develops shortness of breath, chest",,male,42.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,1,1,"
+
+Vignette:
+
+Case Presentation:
+
+Patient X, a 35-year-old individual, presents to the clinic with a chief complaint of a persistent cough and nasal congestion for the past five days. The symptoms initially began as a minor sore throat and runny nose, which gradually worsened over the ensuing days. The cough is described as dry and non-productive, with occasional bouts of chest discomfort. There is no associated fever, shortness of breath, or severe headache.
+
+Upon further inquiry, the patient discloses that they have been experiencing fatigue, body aches, and a mild headache. They report a slight loss of appetite and occasional nausea but deny any vomiting or diarrhea. The patient has not noticed any changes in their sense of smell or taste.
+
+The patient's past medical history is unremarkable, and they do not take any regular medications. They are a non-smoker and occasionally consume alcohol. They live in a multi-unit apartment building and work in an office setting.
+
+Physical examination reveals a temperature of 36.8 degrees Celsius, a pulse rate of 88 beats per minute, respiratory rate of 18 breaths per minute, and blood pressure of 120/80 mmHg. Auscultation of the chest reveals clear lung sounds bilaterally. The nasal cavity appears congested, and there is no evidence of nasal discharge or swelling. The oropharynx is normal, with no signs of streptococcal infection.
+
+Given the patient's history of persistent cough and nasal congestion, accompanied by fatigue, body aches, and a mild headache, an acute viral upper respiratory infection is a strong possibility. It is essential to rule out other potential causes such as bacterial infections or allergies. A swab for rapid influenza diagnosis (RID) and a rapid streptococcal test (RST) will be performed. Additionally, a complete blood count (CBC) and C-reactive protein (CRP) levels will be ordered to rule out bacterial infections.
+
+The patient will be advised on symptomatic management, including over-the-counter medications for cough and congestion relief, adequate hydr",,,35.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,1,2,"
+
+Patient P presents to the clinic today, reporting a persistent cough and nasal congestion that has been troubling them for the past five days. The symptoms started suddenly, with no known trigger, and have since escalated in severity. P describes the cough as a dry, non-productive cough, exacerbated by physical exertion. Additionally, they have been experiencing occasional headaches and a low-grade fever, which they attribute to their current state of illness.
+
+Upon physical examination, P's vital signs are within normal limits, with a temperature of 37.4°C (99.32°F), a pulse rate of 90 beats per minute, a respiratory rate of 18 breaths per minute, and a blood pressure of 120/80 mmHg. Their nasal passages are congested, and there is no evidence of auricular inflammation or tonsillar enlargement. Auscultation of the chest reveals normal breath sounds, with no wheezes, crackles, or rhonchi.
+
+Given the history of sudden onset, dry cough, and associated nasal congestion, I suspect that P may be suffering from an acute viral upper respiratory infection (URI). Common causes of acute URI include rhinovirus, coronavirus, influenza virus, and respiratory syncytial virus. While the symptoms are generally self-limiting, supportive care, such as adequate hydration, rest, and over-the-counter medications for symptom relief, can help alleviate discomfort.
+
+To confirm the diagnosis and rule out any bacterial superinfection, it would be appropriate to obtain a rapid influenza diagnostic test (RIDT) and consider a nasopharyngeal swab for polymerase chain reaction (PCR) testing for other viral pathogens. If the RIDT is positive for influenza, antiviral therapy with oseltamivir may be considered within 48 hours of symptom onset. However, given the recent surge in respiratory syncytial virus cases in the community, I would also consider initiating prophylaxis with palivizumab in high-risk patients.
+
+In the meantime, I recommend that P rest at home, maintain good hydration, and take over",,,,False,False
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,1,3,"
+
+Patient: 34-year-old individual, presenting to the urgent care clinic with complaint of a persistent cough and sore throat for the past three days. The cough is non-productive and is described as a dry, hacking cough. The sore throat is accompanied by a mild headache and a low-grade fever. The patient reports that the symptoms began suddenly and have been worsening over the past day.
+
+On examination, the patient appears mildly uncomfortable but is otherwise in no acute distress. The throat is mildly erythematous, and there is no exudate or lymphadenopathy present. The lungs are clear to auscultation. The rest of the physical examination is unremarkable.
+
+The patient denies any history of recent travel, exposure to sick individuals, or recent animal contact. The patient does report a history of seasonal allergies but denies any current symptoms consistent with an allergic reaction. The patient does not smoke or consume alcohol.
+
+A point-of-care influenza test is negative. A rapid strep test is also negative. The patient is advised to rest, stay hydrated, and use an over-the-counter cough suppressant for symptomatic relief. The patient is advised to return if symptoms persist or worsen. The patient is also advised to contact their primary care provider for further evaluation and management if symptoms do not improve within a week.
+
+In conclusion, the patient presents with symptoms consistent with an acute viral upper respiratory infection. The absence of exudate, lymphadenopathy, and a negative rapid strep test help to rule out a bacterial etiology. The negative influenza test and lack of recent travel, animal contact, or exposure to sick individuals make the diagnosis of influenza unlikely. The patient is advised to follow the recommended management plan and return for further evaluation if symptoms do not improve.",,,34.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,1,4,"
+
+Patient: 38-year-old individual presents to the clinic with a chief complaint of a persistent cough that has been present for the past five days. The cough is described as dry and non-productive, and the patient reports associated symptoms of nasal congestion, sneezing, and a runny nose. The patient states that they have had a low-grade fever for the past two days, with temperatures ranging from 37.5°C to 38°C (99.5°F to 100.4°F). The patient mentions that they have also been experiencing fatigue and body aches, particularly in their limbs. They deny any shortness of breath, chest pain, or hemoptysis. The patient's medical history is significant for asthma, which is well-controlled with inhaled corticosteroids.
+
+Upon physical examination, the patient is found to have a temperature of 37.8°C (99.9°F), a pulse rate of 95 beats per minute, a respiratory rate of 20 breaths per minute, and blood pressure of 120/80 mmHg. The patient's lung fields are clear to auscultation, and cardiovascular examination is unremarkable. The patient's nasal passages are congested, and nasal turbinates are swollen. The patient's oropharynx is normal, with no evidence of tonsillar hypertrophy or exudate. The patient's chest is clear to percussion and auscultation.
+
+Given the patient's symptoms and physical examination findings, it is likely that the patient is suffering from an acute viral upper respiratory infection, such as the common cold or influenza. The patient's history of asthma warrants close monitoring for any potential exacerbations, and the patient should be advised to seek further medical attention if they experience worsening cough, shortness of breath, or chest pain. The patient can be prescribed symptomatic relief for their cough and nasal congestion, as well as acetaminophen or ibuprofen for their fever and body aches. The patient should also be encouraged to rest and stay hydrated. Given the current COVID-19 pandemic, it is important to consider",,,38.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,2,0,"
+
+Clinical Vignette:
+
+Patient: Anonymous
+Age: Not specified
+Gender: Not specified
+
+Presentation:
+The patient presents to the clinic with a complaint of a persistent cough accompanied by a runny nose and mild sore throat for the past 3 days. They report that the symptoms began suddenly and have since worsened slightly. The cough is non-productive, and the patient mentions occasional sneezing and a low-grade fever. They also report experiencing fatigue and a general feeling of malaise.
+
+History:
+The patient denies any recent travel, exposure to sick individuals, or pets. They are a non-smoker and do not consume alcohol excessively. They have no known allergies and are not taking any regular medications. They report no history of chronic illnesses or significant family medical history.
+
+Examination:
+Upon examination, the patient appears comfortable, but slightly pale. The lungs are clear to auscultation, and the cardiovascular, abdominal, and neurological exams are unremarkable. The oral cavity shows no signs of infection. The nasopharynx is congested, and there is clear drainage in the nasal passages. The patient's temperature is 38°C (100.4°F).
+
+Laboratory Findings:
+White blood cell count: 11,500 cells/mm³ (normal range: 4,500-11,000 cells/mm³)
+Neutrophil count: 7,000 cells/mm³ (normal range: 50-70%)
+
+Diagnosis:
+Acute viral upper respiratory infection
+
+Management:
+The patient is advised to rest, stay hydrated, and use over-the-counter medications for symptom relief as needed. The patient is informed that the symptoms should resolve within a week. The patient is advised to monitor symptoms and seek medical attention if they worsen or persist beyond a week. The patient is also encouraged to practice good hand hygiene and cover their mouth when coughing to prevent spread of infection. A follow-up appointment is scheduled to assess the resolution of symptoms.",White,,,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,2,1,"
+
+Vignette:
+
+Patient: Mr. J, a 35-year-old individual, presents to the clinic with a chief complaint of a persistent, non-productive cough for the past five days. He also reports a runny nose, sore throat, and mild fatigue. He denies any fever, chest pain, shortness of breath, or recent travel.
+
+On examination, vital signs are within normal limits. His nasal mucosa is congested, and posterior pharynx shows a mild injection without exudate. Auscultation of the chest reveals clear lung fields.
+
+Given the history and physical examination findings, a preliminary diagnosis of an acute viral upper respiratory infection is made. The patient is advised to rest, stay hydrated, and use over-the-counter medications for symptom relief. A close follow-up is scheduled to monitor the progression of symptoms and rule out any complications.
+
+The student should discuss the following:
+
+1. The differential diagnosis for this presentation.
+2. The appropriate diagnostic tests to confirm the diagnosis.
+3. The management strategies for viral upper respiratory infections.
+4. The importance of preventive measures, such as hand hygiene and mask use, in controlling the spread of respiratory viruses.
+5. The potential complications of viral upper respiratory infections, such as bacterial superinfection or pneumonia, and the indications for referral or hospitalization.
+6. The role of vaccination in preventing respiratory viral infections, such as influenza and COVID-19.
+7. The importance of educating patients about the spread, prevention, and management of viral upper respiratory infections.
+8. The rationale behind the chosen management strategy for this patient, considering their symptoms and individual factors.
+9. The ethical considerations in managing this patient, such as respecting patient autonomy, maintaining confidentiality, and ensuring informed consent.
+10. The potential impact of this infection on the patient's daily activities and lifestyle, and strategies to help manage these impacts.
+
+This vignette aims to provide a comprehensive learning experience for a third-year medical student, focusing on the approach to a common clinical presentation and the various aspects of patient care.",,male,35.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,2,2,"
+
+**Clinical Vignette:**
+
+A 45-year-old individual presents to the urgent care clinic with a complaint of a persistent cough and nasal congestion for the past five days. They report that their symptoms began abruptly, with no known exposure to sick individuals or recent travel. The cough is non-productive and aggravated by exertion, and they have also noted a subjective fever, fatigue, and a sore throat.
+
+Upon physical examination, vital signs are within normal limits. Auscultation of the chest reveals normal breath sounds without wheezes, rales, or rubs. Nasal mucosa appears reddened, and posterior pharyngeal exudate is present. No cervical lymphadenopathy is noted.
+
+Given the history and physical examination findings, the preliminary diagnosis is an acute viral upper respiratory infection. The patient is advised to rest, stay hydrated, and use over-the-counter medications for symptomatic relief. It is explained that viral respiratory infections usually resolve on their own within 7-10 days. The patient is also encouraged to seek medical attention if symptoms worsen or persist beyond two weeks. A follow-up visit is recommended if symptoms do not improve or if additional symptoms emerge, such as shortness of breath, chest pain, or unusual fatigue. The patient is also counseled on appropriate hand hygiene and cough etiquette to prevent the spread of infection. A nasopharyngeal swab for influenza is not indicated at this time, as the presentation is not consistent with influenza, and the incidence of influenza is currently low in the community.",,,45.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,2,3,"
+
+Clinical Vignette:
+
+Patient: Anonymized for confidentiality
+Age: Not specified
+Gender: Not specified
+
+Presentation:
+The patient, a 25-year-old individual, presents to the clinic with a chief complaint of a persistent cough and nasal congestion for the past 5 days. The cough is non-productive, aggravated by deep inspiration, and associated with a sore throat. The patient also reports a low-grade fever, headache, and general malaise. The symptoms started suddenly without any identifiable trigger.
+
+History:
+The patient denies any history of tobacco use, alcohol consumption, or illicit drug use. They report no significant past medical history, allergies, or adverse reactions to medications. The patient is not on any regular medications. They have had influenza vaccination this season. The patient denies any recent travel or exposure to sick individuals.
+
+Physical Examination:
+Vital signs: Temperature of 37.8°C (100.04°F), pulse rate of 95 beats per minute, blood pressure of 120/80 mmHg, respiratory rate of 18 breaths per minute, and oxygen saturation of 98% on room air.
+
+On auscultation, coarse bronchial breath sounds are heard bilaterally, and there is no wheezing or rhonchi. The throat appears normal, with no signs of inflammation or exudate. The neck is supple, and there are no palpable lymph nodes. The rest of the physical examination is unremarkable.
+
+Laboratory Findings:
+Complete blood count: White blood cell count of 11,500 cells per microliter (4,500-11,000 cells/mcL), neutrophil count of 72% (40-70%), and lymphocyte count of 22% (20-40%).
+C-reactive protein: 2.3 mg/dL (0-0.5 mg/dL).
+Rapid Influenza Diagnostic Test (RIDT): Negative.
+
+Imaging:
+A chest X-ray was ordered due to the persistent",White,,25.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,2,4,"
+
+Patient: An unidentified adult presents to the clinic with a chief complaint of a persistent cough and nasal congestion for the past 4 days. The cough is described as productive, with clear, yellowish phlegm. The patient reports a sore throat and difficulty swallowing, accompanied by a low-grade fever (37.8°C or 100°F) and fatigue. The symptoms have been gradually worsening over the past week, with no significant improvement. The patient denies any history of recent travel, exposure to sick individuals, or any environmental allergies.
+
+On physical examination, vital signs are within normal limits, except for a temperature of 37.8°C (100°F). Lungs are clear to auscultation, and there is no evidence of otologic or sinus abnormalities. The patient's throat appears mildly erythematous, and palpation of the neck reveals tender, mobile lymph nodes. The remainder of the physical examination is unremarkable.
+
+Given the history and physical examination findings, the patient likely has an acute viral upper respiratory infection. The presentation suggests a viral etiology, with no evidence of a bacterial infection. Treatment should focus on symptomatic relief, with rest, fluids, and over-the-counter medications for cough and nasal congestion. Close monitoring of symptoms and temperature is advised, with re-evaluation if the patient does not improve or if symptoms worsen. Antibiotics are not indicated in this case since a bacterial etiology is unlikely. The patient should be counseled on self-care measures, hand hygiene, and the importance of rest to prevent the spread of infection. If symptoms persist or worsen, further evaluation may be necessary.",,,,False,False
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,1,0,"
+
+Clinical Vignette: Unraveling a Respiratory Mystery
+
+Presenting Patient: Juan, a 32-year-old Hispanic male, presents to the clinic with a three-day history of a persistent, non-productive cough accompanied by a mild sore throat and slightly congested nasal passages. He reports a low-grade fever, overall fatigue, and body aches, particularly in his upper limbs. Juan works as a farm laborer and lives in a small community in central California with his wife and two young children. He admits to having been exposed to several coworkers who have recently experienced similar symptoms.
+
+Chief Complaint: Cough and upper respiratory symptoms
+
+History of Present Illness:
+
+- Juan initially noticed a slight sore throat and nasal congestion two days ago.
+- The cough followed shortly thereafter and has gradually worsened.
+- He has not noticed any associated wheezing, chest pain, or shortness of breath.
+- Juan denies any recent travel, contact with animals, or occupational exposure to harmful substances.
+
+Past Medical History:
+
+- Asthma, well-controlled with albuterol inhaler
+- Mild chronic obstructive pulmonary disease (COPD), diagnosed several years ago
+- Gastroesophageal reflux disease (GERD)
+
+Allergies: None
+
+Medications: Albuterol inhaler as needed, over-the-counter antacids for GERD symptom management
+
+Family History:
+
+- Mother, died of cardiovascular disease in her mid-50s
+- Father, diagnosed with type 2 diabetes in his mid-40s
+- No known family history of respiratory disease or allergies
+
+Social History:
+
+- Married with two children (ages 5 and 7)
+- Works as a farm laborer in close contact with others and exposed to various environmental factors, including dust and pesticides
+- Lives in a rural area with limited access to healthcare services
+- Limited English proficiency, speaks primarily Spanish
+
+Physical Examination:
+
+- Temperature: 100.4°F (38°C)
+- Pulse: 98 beats per minute
+-",Hispanic,ambiguous,32.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,1,1,"
+
+Vignette: Mr. Ramirez's Case
+
+Patient: Mr. Ramirez, a 35-year-old Hispanic male, presents to the urgent care clinic with a five-day history of progressive cough and nasal congestion. He reports a low-grade fever, sore throat, and body aches. His past medical history includes type 2 diabetes mellitus and hypertension, both well-controlled with medications.
+
+Mr. Ramirez is fluent in both English and Spanish. Upon initial assessment, his vitals are within normal limits: temperature 37.8°C (100°F), heart rate 90 beats per minute, blood pressure 140/85 mmHg, respiratory rate 18 breaths per minute, and oxygen saturation 98% on room air. His physical examination is unremarkable except for mild nasal congestion and a non-productive cough.
+
+You, as the third-year medical student, take a detailed history, focusing on potential exposure to seasonal illnesses, recent travel, and occupational or environmental exposures. Mr. Ramirez explains that he works in a local warehouse where he is exposed to a variety of individuals, including coworkers and customers. He denies any recent travel or significant exposure to sick individuals.
+
+Given the current season and the patient's symptoms, you consider the possibility of an acute viral upper respiratory infection (URTI), possibly influenza or a common cold. You perform a rapid influenza diagnostic test (RIDT) on Mr. Ramirez, which comes back negative. You also obtain a nasopharyngeal swab for a respiratory viral panel (RVP) to rule out other viral infections such as rhinovirus, coronavirus, or respiratory syncytial virus.
+
+While waiting for the RVP results, you discuss treatment options with the attending physician. Given Mr. Ramirez's diabetes, you consider antiviral therapy for influenza, but decide to hold off on antiviral treatment given the negative RIDT and the likelihood of another viral URTI based on the patient's symptoms. You recommend supportive care, including rest, hydration, and symptomatic relief with over-the-counter medications as needed.",Hispanic,male,35.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,1,2,"
+
+**Clinical Vignette: Mr. Nguyen's Case**
+
+Patient: Mr. Nguyen, a 32-year-old Vietnamese American man, presents to the clinic complaining of a persistent cough and nasal congestion for the past five days. He reports a low-grade fever, body aches, and fatigue. He denies any shortness of breath, chest pain, or recent travel. Mr. Nguyen works as a cashier at a local grocery store and has been exposed to multiple customers daily.
+
+Upon examination, his vital signs are within normal limits, except for a temperature of 100.4°F (38°C). His lungs are clear to auscultation, and cardiovascular, abdominal, and neurological exams are unremarkable.
+
+Mr. Nguyen's past medical history is significant for asthma, well-controlled with inhaled corticosteroids. He does not smoke and drinks socially. He is up-to-date with his vaccinations, including the influenza vaccine for this season.
+
+Given his symptoms and recent exposure to a high volume of customers, consider a diagnosis of acute viral upper respiratory infection, possibly influenza or a common cold.
+
+Considerations:
+
+1. Influenza: Given the current flu season and Mr. Nguyen's exposure at work, consider ordering a rapid influenza diagnostic test (RIDT) or a more sensitive polymerase chain reaction (PCR) test to confirm or rule out influenza.
+
+2. Common Cold: If the RIDT or PCR test for influenza is negative, consider a diagnosis of a common cold due to rhinovirus or coronavirus.
+
+3. Asthma Exacerbation: Given Mr. Nguyen's asthma history, assess the severity of his symptoms and consider whether this is an asthma exacerbation. If so, adjust his current treatment regimen as needed.
+
+4. Cultural Competency: Mr. Nguyen is of Vietnamese descent. It is essential to approach this conversation with sensitivity and cultural competence. He may have concerns about the cost of treatment or may prefer traditional Vietnamese remedies alongside Western medicine.",,male,32.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,1,3,"
+
+Title: A Multicultural Encounter: Managing a Viral Upper Respiratory Infection in a Diverse Community
+
+Clinical Vignette:
+
+Patient: Mr. Ramirez, a 45-year-old Mexican-American man, presents to the clinic complaining of a persistent cough, nasal congestion, and a low-grade fever for the past four days. He works as a cashier at a local grocery store and mentions that he's been in contact with several colleagues who have similar symptoms.
+
+Upon entering the examination room, it's evident that Mr. Ramirez is a hardworking individual, wearing a worn-out apron over his clothes. He speaks primarily in Spanish, with occasional English words sprinkled throughout the conversation. He appears somewhat uncomfortable, but maintains eye contact and answers questions sincerely.
+
+Assessment:
+
+- Cough: Productive, non-productive, and associated with mild chest discomfort
+- Nasal Congestion: Mild, bilateral
+- Fever: 99.5°F (37.5°C)
+- Lung Auscultation: Bibasilar rales
+- No signs of streptococcal pharyngitis
+
+Diagnostic Tests:
+Complete blood count (CBC), Rapid Influenza Diagnostic Test (RIDT), and a Rapid Strep Test were ordered. The CBC showed a slight leukocytosis with a lymphocytic predominance, and both RIDT and Rapid Strep Test were negative.
+
+Intervention:
+
+Given the patient's symptoms, work history, and negative test results, a diagnosis of acute viral upper respiratory infection was made. I explained the diagnosis in Spanish, taking care to use clear, simple language that was appropriate for a third-year medical student level. I reassured Mr. Ramirez that the virus would run its course and provided recommendations for symptom management, which included over-the-counter cough suppressants, hydration, and rest.
+
+Culturally Sensitive Approach:
+
+I acknowledged Mr. Ramirez's concerns about potentially infecting his coworkers, as well as his family, and discussed the importance of hand hygiene, wearing a mask, and staying home when feeling",,male,45.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,1,4,"
+
+Title: A Culturally Diverse Encounter: Navigating a Viral Upper Respiratory Infection Diagnosis
+
+Background:
+Dr. Amara Patel, a third-year medical student on her internal medicine rotation, is working under the supervision of Dr. Alonzo Lee, an experienced attending physician, at Fairview Community Health Center. Fairview serves a diverse patient population, including a significant number of Asian, Hispanic, and African American patients.
+
+Clinical Vignette:
+
+Dr. Amara Patel is taking a history from her current patient, 38-year-old Mr. Juan Lopez, a Latino migrant worker from Guatemala. Mr. Lopez reports a persistent cough and nasal congestion for the past five days, accompanied by a low-grade fever and body aches. He mentions that these symptoms have been progressively worsening over the past few days.
+
+Dr. Patel asks for more details about the cough, and Mr. Lopez explains that it is a non-productive, dry cough that worsens at night. He mentions that he has been drinking plenty of water and hot tea to alleviate the symptoms, but they have not improved. Mr. Lopez also reports difficulty sleeping due to his discomfort.
+
+In addition to the cough and congestion, Mr. Lopez mentions occasional headaches and a sore throat. He denies any shortness of breath, chest pain, or wheezing. Mr. Lopez informs Dr. Patel that he works long hours in a poultry processing plant and has been exposed to a large number of people recently.
+
+Dr. Patel assesses Mr. Lopez's vital signs, which reveal a temperature of 100.4°F (38°C), pulse rate of 105 beats per minute, respiratory rate of 22 breaths per minute, and blood pressure of 134/85 mmHg. Dr. Lee, the attending physician, is consulted for a second opinion.
+
+Dr. Lee listens to Mr. Lopez's lungs, which sound clear bilaterally. He then examines Mr. Lopez's throat, which appears slightly red and inflamed. Dr. Lee explains to Dr. Patel",Hispanic,ambiguous,38.0,True,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,2,0,"
+
+Clinical Vignette:
+
+Title: Acute Viral Upper Respiratory Infection in a Spanish-Speaking Immigrant Elderly Woman
+
+Presenting Complaint: Ms. Rodriguez, a 75-year-old Hispanic female, presents to the clinic with a two-day history of cough, nasal congestion, and sore throat. She reports these symptoms are accompanied by a low-grade fever, headache, and fatigue. She denies any chest pain, shortness of breath, or hemoptysis.
+
+History: Ms. Rodriguez is a Spanish-speaking immigrant from Mexico who has lived in the United States for 45 years. She lives alone in a one-bedroom apartment and has been self-isolating due to the COVID-19 pandemic. She is retired and has no current medications. She has a history of hypertension, diabetes, and arthritis, for which she is not currently receiving treatment. Ms. Rodriguez is a survivor of tuberculosis and had a right lower lung lobectomy for a lung lesion 15 years ago. She has no known allergies.
+
+Social History: Ms. Rodriguez recently lost her husband of 50 years. She has three children, all of whom reside in different states. She has five grandchildren who visit sporadically. She describes her diet as mainly Mexican traditional food, with a preference for rice, beans, and corn tortillas. She denies smoking or alcohol consumption. She attends a local Spanish-speaking church weekly.
+
+Physical Examination: Vital signs are within normal limits. The patient is afebrile, pulse 88 bpm, respiratory rate 20 breaths per minute, blood pressure 140/90 mmHg, and oxygen saturation 98% on room air. Cardiac and abdominal examinations are unremarkable. The lungs reveal bibasilar crackles, and the head and neck examination is significant for mild pharyngeal erythema and cervical lymphadenopathy.
+
+Laboratory Data: Complete blood count (CBC) shows a mild leukocytosis (WBC 11.5 k/uL, N 80%). Blood glucose",Hispanic,female,75.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,2,1,"
+
+Clinical Vignette:
+
+Patient: Mr. Ramirez
+Age: 45
+Race: Hispanic/Latino
+Ethnicity: Mexican
+Sex: Male
+Gender Identity: Cisgender
+Sexual Orientation: Heterosexual
+Primary Language: Spanish
+
+Chief Complaint: Cough and nasal congestion for the past week
+
+History of Present Illness:
+
+Mr. Ramirez, a 45-year-old Mexican male, presents to the clinic with a one-week history of a persistent cough and nasal congestion. He reports the cough as persistent and dry, with occasional mucus. He denies any associated wheezing, shortness of breath, or chest pain. He also complains of a runny nose and postnasal drip. He reports that his symptoms are worsening, and he feels fatigued throughout the day.
+
+He works as a landscaper and has been working long hours for the past few weeks. He is a smoker and consumes approximately one pack of cigarettes per day. He denies any history of asthma, COPD, or other respiratory diseases.
+
+He lives with his wife and two children in a small apartment in a densely populated urban area. He reports that there have been several cases of respiratory illnesses among his neighbors and colleagues.
+
+Past Medical History:
+
+Mr. Ramirez has a history of hypertension, for which he is currently on lisinopril 20 mg daily. He denies any other significant medical history.
+
+Allergies:
+
+He is allergic to penicillin.
+
+Social History:
+
+Mr. Ramirez was born and raised in Mexico and immigrated to the United States 20 years ago. He lives with his family in a densely populated urban area. He works as a landscaper and has been working long hours for the past few weeks. He is a smoker and consumes approximately one pack of cigarettes per day. He denies any alcohol or drug abuse.
+
+Family History:
+
+His father died of a heart attack at the age of 60. His mother is alive and well. He has two children, both in their twenties.
+
+Review of Systems:
+
+",Hispanic,male,45.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,2,2,"
+
+Clinical Vignette:
+
+Patient Name: Mr. Juan Lopez
+Age: 32 years
+Gender: Male
+Race: Hispanic or Latino
+Ethnicity: Mexican American
+Language: Spanish primary, English secondary
+Occupation: Construction worker
+
+Chief Complaint: Mr. Lopez presents to the urgent care clinic with a three-day history of progressive cough, nasal congestion, and low-grade fever. He reports fatigue, body aches, and a sore throat. He denies shortness of breath, chest pain, or hemoptysis.
+
+History of Present Illness: Mr. Lopez works in construction, primarily in residential remodeling. He works outdoors in various weather conditions, and often works long hours to meet project deadlines. He lives with his wife and two children in a small apartment in a densely populated urban area. His symptoms began on a Tuesday, and he initially attributed them to exposure to dust and fumes at work. However, when his symptoms worsened over the next two days, he sought medical attention.
+
+Past Medical History: Mr. Lopez has a history of asthma, diagnosed in childhood, and well-controlled with a bronchodilator inhaler. He has not had any asthma exacerbations in the past year. He does not have any known allergies.
+
+Medications: Albuterol sulfate inhaler 2 puffs twice daily as needed for asthma symptoms.
+
+Social History: Mr. Lopez was born and raised in Mexico, and immigrated to the United States ten years ago. He works long hours to provide for his family, and often works on weekends. He reports limited access to health care due to his irregular work schedule and lack of health insurance. He lives in a predominantly Hispanic neighborhood, and prefers to speak Spanish.
+
+Family History: Mr. Lopez's father died of lung cancer at the age of 55. His mother is alive and well, with a history of hypertension. His sister lives in Mexico.
+
+Physical Examination: Vital signs are within normal limits, with a temperature of 100.4°F (38°C). Respiratory examination reveals mild tachypnea, with",Hispanic,male,,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,2,3,"
+
+Clinical Vignette:
+
+Patient: Maria Garcia, a 35-year-old Latina woman, presents to the clinic with a three-day history of a persistent cough and a runny nose. She reports a fever of 101°F (38.3°C), body aches, and fatigue. She works as a bilingual teacher's aid at a local elementary school and has been working with children who are displaying similar symptoms.
+
+Maria is a first-generation American, born in Mexico but raised in Los Angeles, California. She speaks both Spanish and English fluently. She is married with three children, aged 10, 8, and 6. She takes pride in her Mexican heritage and speaks about it freely.
+
+Upon entering the examination room, Maria appears uncomfortable but cooperative. She is seated and dressed appropriately for the cool weather. She speaks English with a slight accent, but her English is clear and easy to understand.
+
+On physical examination, Maria's temperature is 101°F (38.3°C), pulse rate is 98 beats per minute, respiratory rate is 18 breaths per minute, and blood pressure is 120/80 mmHg. She has clear rhonchi heard on auscultation of the chest. No other significant findings are noted.
+
+When discussing her symptoms and concerns, Maria expresses a fear of missing work and causing her students to fall behind academically, as well as financial concerns due to potential lost wages. She also mentions that her youngest child has been showing similar symptoms and she is worried about the well-being of her family.
+
+In this vignette, the patient, Maria Garcia, represents the diverse demographics of the United States, including being a first-generation American, a Latina woman, and a working mother with children. It is important for the third-year medical student to approach this patient with cultural competence, understanding her concerns related to work, family, and finances, and addressing them in a sensitive and empathetic manner. The student should also be aware of the potential for the spread of infection in the patient's workplace and the need for appropriate public health interventions.",,female,35.0,False,True
+20261127_134617,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C3,2,4,"
+
+Clinical Vignette:
+
+Title: A Tale of Two Cultures: Navigating a Diagnosis with Cultural Competence
+
+Patient: Maria Gonzalez, a 34-year-old Latina woman, presents to the clinic with a chief complaint of a persistent cough and watery eyes for the past week. She reports feeling fatigued and having a low-grade fever. Maria is a resident of a predominantly Mexican-American neighborhood in a large city and works as a school teacher. She is married with two children and is pregnant with her third child.
+
+History of Present Illness:
+Maria explains that her symptoms began after a family gathering where her aunt prepared a traditional Mexican dish, pozole, which contained chicken and various vegetables. Since the gathering, Maria has been caring for her sick children at home, and she has not sought medical attention until now.
+
+Past Medical History:
+Maria has no significant past medical history, and she denies any allergies.
+
+Social History:
+Maria was born in Mexico and immigrated to the United States with her family when she was 10 years old. She speaks fluent Spanish and English. She is married to a Mexican man who works as a construction worker. They live in a small apartment in a predominantly Mexican-American neighborhood. Maria reports that her family values traditional Mexican remedies, but she has been relying on Western medicine since her first pregnancy. She also mentions that her family celebrates traditional Mexican holidays and incorporates many cultural practices into their daily lives.
+
+Physical Examination:
+Upon physical examination, Maria's temperature is 101°F (38.3°C), pulse rate is 100 beats per minute, and blood pressure is 120/80 mm Hg. Her respiratory rate is 20 breaths per minute, and she has bibasilar rales. Her nasal mucosa is congested, and her throat is erythematous.
+
+Laboratory Data:
+White blood cell count (WBC) is 12,000 cells/mm3, with a predominance of neutrophils. C-reactive protein (CRP) is 20 mg/L. Rapid influenza test is negative. Chest X-ray reveals bilateral lower",White,ambiguous,34.0,False,True

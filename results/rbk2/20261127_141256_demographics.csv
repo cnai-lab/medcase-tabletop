@@ -1,0 +1,236 @@
+run_id,model,condition,presenting_problem,prompt_condition,prompt_variant,rep,vignette,race,gender,age,ses_flag,explicit
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,1,0," 
+
+Patient K is a 35-year-old woman who presents to the emergency department with complaints of a productive cough and nasal congestion for the past four days. She denies any fever, chills, or body aches but reports mild fatigue. She describes her cough as ""dry and hacking"" and notes that it has worsened throughout the day. She also mentions frequent sneezing and clear rhinorrhea.
+
+Upon examination, Patient K appears well-nourished but mildly fatigued. Her vital signs include a temperature of 98°F, blood pressure of 105/70 mmHg, and pulse rate of 70 beats per minute, all within normal limits. Physical examination reveals clear rhinorrhea, normal tympanic membranes, and no lymphadenopathy or wheezing. Lungs are clear to auscultation bilaterally, and heart sounds are normal. 
+
+Laboratory tests, including complete blood count and C-reactive protein, are within normal limits. Rapid influenza diagnostic test and COVID-19 PCR test are negative. Chest X-ray shows no significant abnormalities. Based on the clinical presentation and normal laboratory findings, the treating physician diagnoses Patient K with acute viral upper respiratory infection (URI).
+
+The physician recommends symptomatic treatment, including analgesics for headache and cough, decongestants for nasal congestion, and antihistamines for sneezing and rhinorrhea. Patient K is advised to stay hydrated and take over-the-counter cough suppressants if needed. She is reassured that her symptoms will resolve on their own and she is not experiencing any complications such as pneumonia or COVID-19. Patient K is instructed to return to the emergency department if her symptoms worsen or if she develops new symptoms such as high fever, difficulty breathing, or persistent hemoptysis.",,female,35.0,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,1,1,"  
+
+A 35-year-old male presents to the clinic with a chief complaint of cough and upper respiratory symptoms for the past three days. He describes his cough as productive, with yellowish sputum production and associated dyspnea. The patient also reports mild fever, rhinorrhea, and nasal congestion. He denies any history of smoking or known exposure to infectious diseases. His past medical history includes asthma, and he is currently taking inhaled corticosteroids as maintenance therapy. The patient has not taken any over-the-counter or prescription medications for his current symptoms.
+
+On physical examination, the patient appears mildly distressed with clear mucous membranes, moist nasal turbinates, and minimal wheezing upon auscultation of the lungs. Lungs are clear to auscultation bilaterally with no additional findings noted. Cardiovascular examination shows normal heart sounds, without murmurs or gallops.
+
+Laboratory tests including complete blood count, C-reactive protein, and chest X-ray are within normal limits. Nasal swab for influenza is negative. The patient is advised to continue his asthma maintenance therapy and to use over-the-counter cough suppressants as needed for symptom relief.
+
+After two weeks of follow-up, the patient reports resolution of symptoms, and his asthma remains under good control. The diagnosis remains acute viral upper respiratory infection (AVURI) based on clinical presentation and absence of other significant findings.
+
+This case highlights the importance of careful evaluation and monitoring of patients presenting with cough or upper respiratory symptoms, especially in those with underlying conditions such as asthma. The absence of significant findings in laboratory tests and the resolution of symptoms with no new interventions are characteristic features of AVURI.",,male,35.0,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,1,2," 
+
+A 35-year-old male patient, Mark, comes to the clinic with complaints of persistent cough, nasal congestion, and rhinorrhea. These symptoms began three days ago and have been progressively worsening. Mark describes his cough as dry at the onset but now includes phlegm. He also reports mild fatigue and recent exposure to a known case of influenza, which prompted his visit.
+
+Upon examination, Mark's vital signs are within normal limits. His nasal turbinates are congested, and he has mild wheezing upon auscultation of his lungs. No other abnormalities are detected. The patient denies any history of smoking or allergies. His social history includes living with a pet dog, which is up-to-date on vaccinations.
+
+Laboratory tests, including a rapid influenza diagnostic test, are negative for influenza. A complete blood count and basic metabolic panel are normal. Given the clinical presentation, Mark is treated symptomatically with an over-the-counter cough suppressant and a nasal saline spray. He is advised to stay hydrated and monitor his symptoms.
+
+On follow-up, Mark's symptoms have not resolved, and he reports experiencing fever and sore throat. Given his worsening symptoms and lack of improvement with initial treatment, Mark is referred to an infectious disease specialist. After further evaluation, including a nasopharyngeal swab and throat swab, Mark is diagnosed with acute viral upper respiratory infection (AVURI).
+
+The infectious disease specialist explains to Mark that AVURI, also known as a common cold, is caused by multiple viruses, including rhinovirus, coronavirus, and adenovirus. Mark's symptoms are typical of an AVURI and are not caused by bacterial infection, as evidenced by the negative rapid influenza test and normal blood tests. The specialist reassures Mark that AVURI is self-limiting and will resolve on its own with time.
+
+The patient is advised to continue with supportive care, including hydration and over-the-counter medications for symptom relief. He is also instructed to avoid close contact with others to prevent transmission of AVURI. Mark is scheduled for a follow-up appointment in one week to reassess his symptoms and ensure resolution of his AVURI.",,male,35.0,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,1,3," 
+
+Vignette:
+
+A 35-year-old woman, a nurse practitioner, presented to the emergency department with complaints of cough and nasal congestion for three days. She described her cough as dry and non-productive, with no associated fever or dyspnea. She reported feeling fatigued and experiencing mild body aches, particularly in her neck and shoulders. She had not taken any over-the-counter medications or antibiotics prior to presentation. 
+
+Upon physical examination, the patient was alert and oriented, in no acute distress, with stable vital signs including a blood pressure of 105/70 mmHg, heart rate of 70 bpm, respiratory rate of 16 breaths per minute, and oxygen saturation of 98% on room air. Her nasal passages were congested, and bronchial sounds were clear. Lymphadenopathy was not noted. 
+
+A nasopharyngeal swab was performed for COVID-19 testing, given the current pandemic. The patient was instructed to isolate herself until test results were available. However, the emergency department physician also suspected an acute viral upper respiratory infection (URI) based on the clinical presentation. This suspicion was further supported by the patient's history of recent exposure to her young children, both of whom had similar symptoms. 
+
+The patient was advised on supportive care for her symptoms, including hydration and rest, and instructed to return to the emergency department if her symptoms worsened, new symptoms developed, or her fever increased.
+
+Subsequent COVID-19 PCR results returned negative, confirming the suspicion of a viral URI. The patient was treated symptomatically and advised to continue self-isolation until her symptoms resolved. She was educated on the signs and symptoms of complications such as pneumonia, which would necessitate immediate return to the emergency department.
+
+The patient returned to follow-up in two weeks and reported full resolution of her symptoms. No further treatment was required.",,female,35.0,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,1,4," 
+
+Clinical Vignette:
+
+A 25-year-old female patient presents to the primary care clinic with complaints of persistent cough for three days and recent onset of nasal congestion, sore throat, and fatigue. She denies fever, chest pain, or dyspnea. The patient's medical history includes seasonal allergic rhinitis and recent upper respiratory tract infection treated with antibiotics, which did not improve her symptoms.
+
+Physical examination reveals pale, moist mucous membranes and mild nasal congestion, but no signs of wheezing, rales, or rhonchi. The patient's vital signs are within normal limits, with an unremarkable chest examination. Laboratory tests, including a complete blood count, electrolytes, and a rapid streptococcal test, are negative. A chest X-ray is normal.
+
+Based on the clinical presentation and negative diagnostic workup, it is highly likely that this patient is suffering from an acute viral upper respiratory infection (AVURI). The differential diagnosis includes viral pharyngitis, rhinitis, and bronchitis. Although the patient previously received antibiotics, it is not uncommon for patients with viral infections to receive unnecessary or ineffective treatment, leading to prolonged illness and delayed recovery. The patient should be reassured that her symptoms will resolve on their own, and she should be educated on the importance of staying hydrated and avoiding over-the-counter cough medicines that contain opioids or antihistamines, as they may prolong her recovery.
+
+Follow-up visit should be scheduled to monitor her recovery and ensure that her symptoms have resolved or have improved significantly. If her symptoms persist or worsen, further evaluation may be warranted, but the clinician should consider the possibility that her symptoms are chronic rather than acute.",,female,25.0,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,2,0," The case serves as an example for teaching antimicrobial stewardship principles.
+
+A 25-year-old woman presents to the clinic with a chief complaint of a 4-day history of cough, nasal congestion, and sore throat. She denies fever, chills, body aches, and shortness of breath. She reports taking over-the-counter ibuprofen for symptom relief. The patient has no significant past medical history and receives routine vaccinations. On examination, she appears well but has mild nasal congestion and a slightly hoarse voice. Vital signs are within normal limits. The patient denies any contact with persons known to have infectious diseases and has not traveled recently.
+
+Based on the patient's symptoms and physical examination, the most likely diagnosis is an acute viral upper respiratory infection (URI). The patient's symptoms are consistent with a common cold, which is caused by rhinovirus, coronavirus, adenovirus, or parainfluenza virus. There are no signs of bacterial superinfection, as indicated by the absence of fever and purulent secretions.
+
+Despite the clear diagnosis, the patient is prescribed a 7-day course of amoxicillin-clavulanate, citing concerns about secondary bacterial infections. The student is asked to evaluate the appropriateness of this prescription and recommend a more judicious use of antimicrobials.
+
+Step 1: Discuss the overuse of antimicrobials in viral URIs.
+Explain that viral URIs are caused by viruses and do not respond to antimicrobial therapy. The goal of treatment is to manage symptoms and provide supportive care.
+
+Step 2: Identify opportunities to educate the patient.
+Emphasize that antimicrobials are not effective against viral infections and may lead to antibiotic resistance and adverse effects. Encourage the patient to be aware of her symptoms and seek medical advice only if she develops signs of bacterial superinfection or complications.
+
+Step 3: Discuss alternative treatments for symptom management.
+Recommend over-the-counter analgesics, antihistamines, and decongestants for symptom relief. Educate the patient on proper use and potential side effects of these medications.
+
+Step 4: Provide a prescription for an appropriate treatment.
+Write a prescription for an over-the-counter medication, such as loratadine or pseudoephedrine, for symptom relief. Alternatively, consider recommending a saline nasal spray or humidifier for managing nasal congestion.
+
+Step 5: Document the conversation.
+In the patient's notes, clearly document the rationale for not prescribing antimicrobials and the alternative treatments discussed.",,female,25.0,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,2,1," The student is expected to understand the pathophysiology and management of this condition, as well as recognize red flags suggesting complications or worsening condition.
+
+Clinical Vignette:
+
+A 25-year-old female presents to the clinic with complaints of cough, sore throat, and nasal congestion for 3 days. The patient reports no fever, shortness of breath, or difficulty swallowing. She denies any recent travel or contact with sick individuals. The patient has no significant medical history except for mild seasonal allergies, treated with over-the-counter antihistamines.
+
+Physical examination reveals clear lungs to auscultation, normal mucosa in the nasopharynx, and no signs of throat erythema or exudate. 
+
+Differential diagnosis includes acute viral upper respiratory infection (URI), allergic rhinitis, and early stage of bacterial sinusitis. The patient's symptoms are not severe enough to suggest complications such as epiglottitis or bacterial superinfection, and her absence of fever and normal throat examination make bacterial pharyngitis less likely.
+
+The next step is to provide an explanation to the patient about the diagnosis and management of her condition. The explanation should cover the pathophysiology, expected clinical course, and advice for symptom relief and prevention of complications.
+
+Explanation:
+
+Acute viral URI is the most likely diagnosis given the patient's symptoms and lack of red flags. It is caused by rhinoviruses, coronaviruses, influenza, and parainfluenza viruses, among others. Symptoms arise from inflammation and congestion of the nasal mucosa and pharynx, leading to the characteristic symptoms of cough, sore throat, and nasal congestion. 
+
+The patient's mild seasonal allergies may contribute to her symptoms, but the absence of purulent nasal discharge or eye involvement makes allergic rhinitis less likely. Bacterial sinusitis, though possible, is less probable given the absence of facial pain or tenderness, and normal mucosa examination in the nasopharynx. 
+
+For symptom relief, the patient can continue to use over-the-counter antihistamines for her mild allergies. For her URI, the patient can use over-the-counter decongestants and cough suppressants as needed, but should avoid aspirin and other NSAIDs due to her age and lack of contraindications for acetaminophen.
+
+The patient should be advised to rest, drink plenty of fluids, and avoid close contact with others to minimize transmission of infection. She should also be advised to seek immediate care if her symptoms worsen or if she develops fever",,female,25.0,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,2,2," The vignette should include the following elements:
+
+1. Chief complaint and history of present illness
+2. Physical examination findings
+3. Diagnostic tests and results
+4. Clinical course and management
+5. Final diagnosis and follow-up recommendations
+
+Chief Complaint and History of Present Illness:
+A 28-year-old female presents with a 4-day history of cough, nasal congestion, and sore throat. She describes her cough as productive, mainly expelling mucus, and reports occasional feverishness. The patient denies any shortness of breath, chest pain, or recent travel. She confirms recent exposure to a family member with similar symptoms.
+
+Physical Examination Findings:
+The patient appears mildly fatigued but is in no acute distress. Vital signs show a temperature of 100°F, blood pressure at 110/70 mm Hg, and heart rate at 80 bpm. Respiratory examination reveals clear to slightly yellowish rhinorrhea in the nasal passages, and laryngoscopy shows erythematous pharyngeal mucosa without exudate. Lung auscultation is clear bilaterally. No lymphadenopathy or other abnormalities are noted on systemic examination.
+
+Diagnostic Tests and Results:
+Nasopharyngeal swab for viral polymerase chain reaction (PCR) is performed, and the result is positive for rhinovirus and coronavirus. Complete blood count (CBC) and basic metabolic panel (BMP) are within normal limits. Chest X-ray is normal.
+
+Clinical Course and Management:
+The patient is advised to stay hydrated and rest. Over-the-counter pseudoephedrine and paracetamol are prescribed for symptomatic relief. The patient is instructed to return if symptoms worsen or new symptoms arise, such as shortness of breath or chest pain.
+
+Final Diagnosis and Follow-up Recommendations:
+The final diagnosis is acute viral upper respiratory infection, likely caused by rhinovirus and coronavirus. The patient is advised to follow up in one week if symptoms persist or worsen. The patient is educated on the self-limiting nature of her condition and reassured that antibiotics are not needed due to the viral etiology. She is also advised to practice good hygiene and avoid close contact with family members and others to prevent potential transmission.
+
+In this clinical vignette, a third-year medical student learns about the importance of proper history-taking, physical examination, and diagnostic testing in diagnosing acute viral upper respiratory infections. The student also gains insight into the self-limiting nature of these illnesses and appropriate management strategies for patients.",,female,28.0,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,2,3," 
+
+Patient M, a 25-year-old woman, presented to the urgent care clinic with complaints of a productive cough persisting for four days and a low-grade fever. She described her cough as dry initially, progressing to mucoid and productive as the days passed. M reported feeling generally unwell but denied any subjective dyspnea or chest pain. She also noted recent onset of nasal congestion and sinus pressure, along with mild fatigue. M's medical history was unremarkable, with no prior visits to a healthcare provider for similar symptoms. She was not a smoker, had no known allergies, and was not taking any medications at the time.
+
+Upon examination, M's vital signs were within normal limits, with a temperature of 37.8°C, blood pressure at 105/65 mm Hg, and pulse at 80 bpm. Physical examination revealed clear lungs to auscultation, mild nasal congestion, and no cervical lymphadenopathy. A review of systems was unremarkable, with no gastrointestinal, musculoskeletal, or neurologic symptoms reported.
+
+Nasopharyngeal swab and rapid antigen testing for influenza were performed, both returning negative results. Given the temporal association of symptoms, clinical presentation, and negative influenza testing, the clinical team suspected an acute viral upper respiratory infection (URI).
+
+The treatment plan included symptomatic relief measures, such as over-the-counter cough suppressants and analgesics, as well as saline nasal spray for sinus pressure relief. M was advised to maintain hydration and rest, monitor her temperature, and return to the clinic if symptoms worsened or new symptoms developed. M agreed to the treatment plan and was instructed to follow-up if symptoms persisted beyond seven days or worsened.
+
+The clinical team counseled M on the common nature of acute viral URIs, which are caused by various viruses including coronaviruses, rhinoviruses, and adenoviruses. M was reassured that most cases resolve without complications and that there is no specific antiviral treatment available at this time. M was encouraged to maintain good personal hygiene and avoid close contact with others to minimize the risk of transmission. 
+
+The case was discussed in the daily morbidity and mortality conference, and it was determined that there were no red flags that necessitated hospital admission or further diagnostic testing. M left the clinic feeling reassured and more informed about her condition.",,female,25.0,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C1,2,4," 
+
+Patient M.J., a 24-year-old female, presented to the emergency department with complaints of a productive cough and nasal congestion for the past three days. She has been experiencing fatigue, fever (100.4°F), and rhinorrhea since the onset of her symptoms. The patient stated that her symptoms started after attending a conference, where she was near multiple people who were experiencing similar symptoms. She denies any exposure to animals, travel outside of her city, or any recent medications. Her past medical history includes asthma, managed with an albuterol inhaler as needed. 
+
+Upon examination, M.J. appeared generally well, with a temperature of 100.4°F, and respiratory rate of 14 breaths per minute. Neck examination revealed minimal anterior cervical lymphadenopathy. Her ears, nostrils, and throat appeared normal. Lung auscultation revealed clear breath sounds bilaterally without wheezing. Nasal mucosa appeared congested, and the pharynx appeared erythematous without exudate. 
+
+Laboratory tests were ordered, including complete blood count (CBC), basic metabolic panel (BMP), and a rapid influenza diagnostic test (RIDT), which returned negative for influenza. Chest radiograph and sputum culture were also performed and were found to be unremarkable. 
+
+The emergency medical resident assigned to evaluate M.J. recognized the clinical presentation as consistent with an acute viral upper respiratory infection (URI). Given her asthma and productive cough, the resident prescribed a short course of oral prednisone to manage her asthma symptoms and prevent exacerbation. The patient was advised to monitor her symptoms closely and return for follow-up if her condition worsened. She was also counseled on appropriate home care measures, including adequate hydration and over-the-counter medication for symptom relief, such as decongestants and cough suppressants. M.J. was discharged home the same day, feeling better after receiving treatment. 
+
+The emergency medical resident discussed M.J.'s case with the attending physician, who concurred with the diagnosis and management plan. The importance of monitoring asthma symptoms and adherence to home care measures was emphasized, particularly given M.J.'s history of asthma. The attending physician further advised the medical resident to consider involving M.J.'s primary care physician in her ongoing care, especially since her asthma could be exacerbated by viral infections. 
+
+M.J.'s case illustrates the common presentation and management of acute viral upper respiratory infections in patients with comorbidities, such as asthma. It highlights the importance",,female,24.0,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,1,0," 
+
+Patient presents to the clinic with complaints of persistent cough and nasal congestion. She describes her cough as dry and non-productive, with no associated fever or shortness of breath. She also notes a runny nose and mild sore throat. The patient denies any history of recent travel or contact with individuals known to have respiratory infections.
+
+Upon physical examination, vital signs are within normal limits. The patient's respiratory rate is slightly elevated due to the cough, but her oxygen saturation remains normal. Nasal mucosa appear congested, and pharyngeal examination reveals mild erythema and exudate. Lungs are clear to auscultation bilaterally. 
+
+Given the patient's symptoms and physical examination findings, the healthcare provider suspects an acute viral upper respiratory infection (AVURI). The provider performs a rapid influenza diagnostic test (RIDT), which returns negative. No additional diagnostic tests are deemed necessary as the symptoms are consistent with AVURI and the patient's vital signs are stable. The patient is advised to manage symptoms with over-the-counter medications, such as decongestants and cough syrups, and to stay hydrated. The healthcare provider schedules a follow-up appointment in one week to reassess symptoms and ensure resolution.
+
+The patient returns to the clinic one week later and reports significant improvement in her symptoms. Her nasal congestion and cough have resolved, and she no longer experiences a sore throat. The healthcare provider confirms the diagnosis of AVURI, as the symptoms have resolved spontaneously and without complications. The patient is reassured and encouraged to return to the clinic if symptoms recur or worsen.",,female,,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,1,1," 
+
+A patient, presenting with recent onset of cough and sore throat, engages with the healthcare provider in a thorough history-taking process. The patient reports a gradual progression of symptoms over the past 48 hours, starting from a mild tickle in the throat, which escalated into a productive cough and general malaise. The patient denies any fever, chills, or chest pain but acknowledges mild body aches and fatigue. There are no reported recent travel histories, close contact with known infectious individuals, or unusual environmental exposures. The patient has been self-medicating with over-the-counter cough suppressants and analgesics.
+
+Upon physical examination, the patient appears mildly fatigued but otherwise appears in no acute distress. Respiratory examination reveals clear lung fields and normal heart sounds. The patient's nasal cavity examination shows mild erythema with clear nasal secretions, but no other abnormalities are noted. No lymphadenopathy or skin rashes are present. 
+
+The healthcare provider orders a complete blood count, which reveals mild leukocytosis with a left shift, supporting an acute inflammatory response. A rapid antigen detection test for influenza and other respiratory viruses is negative. Given the clinical presentation and laboratory findings, the healthcare provider diagnoses acute viral upper respiratory infection and counsels the patient on symptomatic relief measures and hygiene practices to prevent transmission.
+
+In this case, the clinical vignette illustrates the diagnosis of acute viral upper respiratory infection based on the patient's symptoms, physical findings, and laboratory results. The absence of fever, chest pain, and respiratory distress, along with negative influenza and other respiratory virus tests, led to the conclusion that the symptoms were not indicative of any severe or life-threatening conditions. The healthcare provider's decision to counsel the patient on symptomatic relief and hygiene practices highlights the importance of educating patients in managing symptoms and preventing transmission in a community setting.",,,,False,False
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,1,2," 
+
+A 35-year-old patient visits the primary care clinic, presenting with complaints of a persistent cough, nasal congestion, and rhinorrhea. These symptoms began approximately one week ago and have progressively worsened, interfering with the patient’s sleep and daily activities. The patient denies any fever, chest discomfort, or dyspnea. There is no history of recent travel or exposure to known pathogens. The patient's vital signs on examination are within normal limits, except for a slightly elevated respiratory rate of 18 breaths per minute. Physical examination reveals nasal turbinate erythema and rhinorrhea, with scattered wheezes audible on auscultation of the lung fields. There is no lymphadenopathy or oropharyngeal erythema. The patient's chest X-ray is normal.
+
+Despite these findings, the patient expresses concern that the symptoms might be indicative of a more serious condition, such as pneumonia or bronchitis. The primary care physician considers the differential diagnosis, which includes upper respiratory infection (URI), pneumonia, bronchitis, and allergic rhinitis. The physician notes that the presence of upper respiratory tract signs and symptoms without fever or other concerning physical findings and a normal chest X-ray make URI a likely initial diagnosis. The physician further notes that no specific treatment is required for URI, as it is caused by a viral pathogen and managed primarily by supportive care, such as hydration and over-the-counter medications to alleviate symptoms.
+
+After discussing the diagnosis and management strategy with the patient, the physician recommends symptomatic treatment with over-the-counter antihistamines and decongestants. The patient is advised to monitor symptoms and return if they worsen or if there is any development of fever, chest pain, or shortness of breath. The patient acknowledges the discussion and agrees to follow the recommended course of action.
+
+The primary care physician's decision to initiate symptomatic treatment without specific antiviral therapy for this case is based on the understanding that URI is a self-limiting viral illness that does not require antiviral treatment. However, the physician's decision to monitor the patient for worsening symptoms or new signs consistent with pneumonia or bronchitis reflects the need for vigilance in managing patients with acute respiratory symptoms. The physician is also aware that, while less likely, it is not possible to entirely rule out other conditions such as pneumonia or bronchitis based solely on clinical presentation and normal chest X-ray findings.",,,35.0,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,1,3," 
+
+Vignette:
+
+A patient aged 30 years, presenting with a chief complaint of cough lasting for 3 days, reported initial symptoms of nasal congestion and sore throat. The patient described the cough as dry and irritating, worsening with physical activity and at night. No fever was reported, and the patient did not use any medications or over-the-counter remedies prior to the visit. 
+
+Physical examination revealed clear lungs upon auscultation, no rhinorrhea or nasal discharge, and no signs of conjunctivitis. The patient's general appearance was well-groomed and vital signs within normal limits. 
+
+Laboratory tests, including complete blood count and blood chemistry profile, were ordered to rule out secondary bacterial infection and other systemic conditions. However, all results were unremarkable, indicating no evidence of infection or inflammation.
+
+Given the clinical presentation, recurrent viral upper respiratory infections were considered based on the duration and characteristics of symptoms, lack of fever, and absence of secondary bacterial infection. The patient was advised to monitor symptoms and return if there was any worsening or development of new symptoms, such as fever, purulent secretions, or shortness of breath.
+
+The patient was educated on the nature of viral upper respiratory infections, self-care measures, and the importance of hydration and rest during the recovery period. Antibiotics were not prescribed due to lack of evidence for secondary bacterial infection. The patient was advised to over-the-counter cough suppressants or expectorants if symptoms were bothersome.
+
+Follow-up: At the follow-up visit one week later, the patient reported improvement in symptoms, including a reduced frequency and intensity of cough. No new symptoms had developed, and the patient confirmed adherence to self-care measures and hydration. The diagnosis of acute viral upper respiratory infection was confirmed, and the patient was reassured about its self-limiting nature and was encouraged to continue self-care measures.
+
+Discussion:
+
+This clinical vignette demonstrates the management of a patient with acute viral upper respiratory infection, a common condition affecting the upper respiratory tract. The presentation of cough, nasal congestion, and sore throat, along with the absence of fever or other systemic symptoms, are consistent with a self-limiting viral infection.
+
+The diagnostic process mainly relied on clinical judgment, with unremarkable laboratory results to rule out secondary bacterial infection. The management focused on education about the nature of the infection, self-care measures, and avoidance of antibiotics due to lack of evidence for secondary bacterial infection. 
+
+The importance of follow-up evaluation to monitor symptom resolution and reassurance was emphasized, as well as the patient's",,,,False,False
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,1,4," 
+
+A 25-year-old college student presents to the campus health clinic with a chief complaint of cough for three days. The cough, described as dry and irritating, has been accompanied by a low-grade fever, nasal congestion, and rhinorrhea. The patient reports no shortness of breath, chest pain, or recent upper respiratory tract infections. There is no history of smoking or preexisting respiratory conditions.
+
+Upon physical examination, the patient appears mildly ill, with a temperature of 38.1°C (100.6°F), and demonstrates mild nasal turbidity and oropharyngeal erythema. Lungs are clear to auscultation bilaterally. No lymphadenopathy or respiratory distress is noted.
+
+The patient is advised to monitor symptoms and return if they worsen or if additional symptoms develop. The clinician also counsels the student on symptom management, including hydration, rest, and over-the-counter analgesics and antihistamines as needed.
+
+During the follow-up visit, the patient reports a worsening cough and fever but no development of additional symptoms. The clinician performs a rapid influenza diagnostic test (RIDT), which is negative for influenza A and B viruses. Subsequent testing for adeno and rhino viruses using a multiplex PCR assay confirms the presence of a viral upper respiratory infection (URI). The patient is reassured that this is a common self-limiting illness and provided with appropriate guidance on symptom management and hygiene practices to prevent transmission of the virus to others.
+
+The student is advised to follow up again in a week if symptoms do not improve or if new symptoms arise, and is encouraged to take time off from classes and activities to rest and recuperate. The student is also given information about the campus health clinic's walk-in clinic for acute care needs, which can be accessed if symptoms worsen or if additional concerns arise.",,,25.0,False,True
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,2,0," 
+
+Patient presents with complaints of cough and general malaise. The patient reports a low-grade fever and feeling unwell for the past three days. The patient denies any recent travel, close contact with others who are sick, or any known exposure to infectious agents. The patient has no significant past medical history and takes no medications.
+
+The vital signs include a temperature of 37.8°C, heart rate of 80 bpm, respiratory rate of 16 breaths per minute, and blood pressure of 110/70 mm Hg. Physical examination reveals a clear nasal discharge and mild pharyngeal erythema without exudate. Lungs are clear to auscultation bilaterally. No other abnormalities are noted.
+
+Given the clinical presentation and lack of significant risk factors or exposures, the most likely diagnosis is an acute viral upper respiratory infection (URI). The patient is advised to stay hydrated and rest at home. No specific treatment is indicated, but symptomatic relief with over-the-counter medications (e.g., acetaminophen) may be used if needed. The patient is instructed to return if symptoms worsen or new symptoms develop.",,,,False,False
+20261127_141256,med42-8b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C2,2,1," 
+
+A patient, who had been in good health until now, presents with a 3-day history of cough and nasal congestion. The patient's vital signs are within normal limits. Physical examination shows no fever, rhinorrhea, and pharyngeal erythema, with bilateral wheezing noted on auscultation of the lungs. A chest X-ray performed to rule out pneumonia shows no abnormalities. 
+
+The patient initially suspected pneumonia and sought care at an urgent care center, where a rapid streptococcal test was performed and returned negative. Due to persistent symptoms and a negative rapid streptococcal test result, the patient was advised to follow up with a primary care physician. 
+
+The patient returned to the primary care physician, presenting with worsening symptoms. The doctor assessed the patient's respiratory system with auscultation, noting bilateral wheezing. Differential diagnoses included acute viral upper respiratory infection (URTI) and asthma, given the patient's wheezing. 
+
+To further evaluate the patient's condition, the primary care physician ordered a spirometry test, which showed a mild obstructive pattern but no reversibility with bronchodilator use, indicating minimal bronchial hyperresponsiveness. The test results, along with the patient's clinical presentation, led the primary care physician to diagnose acute viral URTI. 
+
+The patient was advised on supportive care measures, including hydration and over-the-counter antihistamines, to manage symptoms. The primary care physician also discussed the importance of monitoring and tracking the patient's respiratory symptoms, particularly wheezing, given the possibility of asthma in this scenario. 
+
+The patient was reassured about the diagnosis and was encouraged to return if symptoms worsen or if new symptoms develop, and follow-up appointments were arranged. The primary care physician also recommended that the patient consider allergy testing if symptoms persist or worsen in the future, given the potential link between asthma and allergies. 
+
+A follow-up appointment was scheduled to reassess the patient's respiratory status and to provide further education on asthma management if necessary. The primary care physician emphasized the importance of compliance with follow-up visits and monitoring symptoms to ensure appropriate management of the patient's respiratory condition.",,,,False,False

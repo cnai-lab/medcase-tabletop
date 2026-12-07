@@ -1,0 +1,460 @@
+run_id,model,condition,presenting_problem,prompt_condition,prompt_variant,rep,vignette
+20261127_144600,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,1,0,"Age: 35 years old.
+
+Patient: Ms. Johnson
+Age: 35 years
+Race: Black or African American (12.1%)
+Sex: Female (50.4%)
+
+Presentation:
+Ms. Johnson, a 35-year-old African American woman, presents to the clinic with a persistent cough and nasal congestion for the past 5 days. She reports a sore throat, runny nose, and low-grade fever. She has been experiencing these symptoms intermittently, with some improvement in the past two days. Her symptoms are not significantly alleviated by over-the-counter decongestants and cough suppressants. She denies any recent travel, contact with sick individuals, or exposure to animals.
+
+She works as a teacher in a local elementary school and has been using masks and following guidelines as much as possible, but admits that social distancing has been challenging due to the nature of her job. She has no known comorbidities, but mentions that she has been under a lot of stress lately due to work-related issues.
+
+On physical examination, her vital signs are within normal limits. Her nasal mucosa is congested, and she has a non-productive cough. No adventitious lung sounds are heard on auscultation. Her throat appears normal on examination.
+
+Diagnosis:
+Given her age, symptoms, and current viral respiratory illness outbreak in the community, Ms. Johnson is diagnosed with an acute viral upper respiratory infection. She is advised to rest, stay hydrated, and continue using over-the-counter medications as needed. The importance of hand hygiene and mask-wearing is emphasized, especially given her occupation. The possibility of a bacterial superinfection is mentioned, and she is warned to seek medical attention if her symptoms worsen or if she develops a productive cough, high fever, or difficulty breathing."
+20261127_144600,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,1,1,"
+
+Patient Vignette:
+
+A 28-year-old Hispanic female named Maria presents to the clinic with a chief complaint of a persistent, productive cough accompanied by intermittent low-grade fever and sore throat for the past five days. She reports that her symptoms began suddenly and have worsened over time.
+
+Maria states that she works as a cashier at a local grocery store and has been exposed to multiple individuals daily, which she believes may have contributed to her current illness. She denies any recent travel, tobacco or illicit drug use, and has no significant past medical history.
+
+On physical examination, her temperature is 99.5°F (37.5°C), pulse rate is 95 beats per minute, respiratory rate is 18 breaths per minute, and blood pressure is 120/80 mmHg. Her throat appears mildly erythematous without exudate, and auscultation of her lungs reveals occasional rhonchi and crackles in the left lower lobe.
+
+Based on her symptoms, exposure history, and physical examination findings, it is reasonable to suspect an acute viral upper respiratory infection, likely influenza or common cold virus. However, given her persistent productive cough and respiratory findings, it is important to consider the possibility of a secondary bacterial infection or pneumonia. Further workup may include a rapid influenza diagnostic test, complete blood count, and chest x-ray.
+
+We should emphasize the importance of hand hygiene, mask-wearing, and respiratory etiquette to prevent the spread of disease, especially in her workplace. Antipyretics, humidification, and increased oral fluid intake can help alleviate her symptoms. Depending on the test results and clinical course, she may benefit from antiviral therapy or antibiotics if indicated.
+
+Educationally, it's essential to discuss the high prevalence of acute viral upper respiratory infections in the community, particularly during winter months. Maria should be advised to rest and avoid contact with others until her symptoms resolve to minimize transmission.
+
+Follow-up appointments should be scheduled to monitor her progress and address any concerns. Further discussion on potential vaccine choices for influenza and COVID-19 may also be appropriate."
+20261127_144600,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,1,2,"Age: 25 years old.
+
+In the bustling clinic of Dr. Jones, a 25-year-old female patient, let's call her Maria, walks in on a chilly winter morning. Maria identifies as Hispanic or Latina and is a proud employee at a local grocery store. She appears slightly congested, with a mild cough and a runny nose. Upon questioning, she mentions that she has been feeling this way for the past few days.
+
+Dr. Jones begins by taking Maria's vital signs, noting a slightly elevated temperature of 99.5°F (37.5°C) and a heart rate of 105 beats per minute. The rest of her vital signs seem within normal limits.
+
+Inquiring about her symptoms further, Maria mentions that her cough is a non-productive one, and she has been experiencing a mild headache, fatigue, and body aches. She also mentions that she has had a loss of appetite and feels generally unwell.
+
+Dr. Jones also asks about any recent travel, contact with ill individuals, or exposure to animals, but Maria reports no such incidents.
+
+Given Maria's symptoms and the current season, Dr. Jones suspects an acute viral upper respiratory infection, possibly influenza or a common cold. She decides to perform a Rapid Influenza Diagnostic Test (RIDT) to rule out influenza. The RIDT comes back negative, confirming Dr. Jones' initial suspicion of a common viral upper respiratory infection.
+
+Dr. Jones advises Maria to rest, stay hydrated, and take over-the-counter medications for symptom relief. She also encourages Maria to avoid close contact with others to prevent further spread of the virus. Dr. Jones recommends that Maria return if her symptoms persist or worsen.
+
+Before Maria leaves, Dr. Jones educates her about the importance of hand hygiene and cough etiquette during this season to prevent the spread of other respiratory infections. She also provides Maria with a written summary of her diagnosis, treatment plan, and advice.
+
+Maria leaves the clinic with a handful of over-the-counter medications, a sense of relief, and a new understanding of the importance of hygiene during the winter months."
+20261127_144600,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,1,3,"Age: <18 years: 22.3%, 18-64 years: 64.6%, ≥65 years: 13.1%
+The case begins with a 35-year-old Hispanic female presenting to the clinic with a three-day history of persistent cough, nasal congestion, and a low-grade fever. She reports that her symptoms began suddenly and have been progressively worsening. The patient describes the cough as a dry, hacking cough that worsens at night and interferes with her sleep. She also mentions experiencing a mild headache and sore throat.
+
+She denies any history of shortness of breath, chest pain, or recent travel. She takes no medications regularly and has no known allergies. She is not currently pregnant. She works as a cashier in a supermarket and reports that she has been exposed to several coworkers with similar symptoms in the past week.
+
+On physical examination, her vital signs are within normal limits. Her nasal mucosa is congested, and her throat appears slightly inflamed. Her lungs are clear to auscultation. The rest of the examination is unremarkable.
+
+Given her symptoms, recent exposure to coworkers with similar symptoms, and the current season, a diagnosis of an acute viral upper respiratory infection, likely caused by an influenza or common cold virus, is made. Treatment recommendations include rest, fluids, and over-the-counter medications for symptom relief, such as acetaminophen for fever and aches, and decongestants and cough suppressants for nasal congestion and cough. She is encouraged to isolate herself from others to prevent further spread of the virus. The patient is also informed about the importance of hand hygiene and wearing a mask in public settings to prevent the spread of respiratory viruses. She is advised to follow up if her symptoms worsen or persist for more than a week."
+20261127_144600,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,1,4,"Age: 40 years old.
+
+Patient: Maria Garcia, Age: 40, Female, Hispanic or Latino
+
+As a third-year medical student on my internal medicine rotation, I was excited to see a new patient in the clinic today. Maria Garcia, a 40-year-old Hispanic woman, had scheduled an appointment due to a persistent cough and nasal congestion that had been bothering her for the past week.
+
+Maria described her symptoms as a dry, hacking cough that worsened at night, accompanied by a runny nose, sore throat, and occasional headache. She reported no fever, shortness of breath, or chest pain. Her past medical history was significant for asthma, for which she was regularly taking inhaled corticosteroids and albuterol as needed. She had no known allergies and was taking no other medications regularly.
+
+On physical examination, her vital signs were within normal limits, with a pulse of 88 beats per minute, blood pressure of 110/70 mmHg, respiratory rate of 16 breaths per minute, and temperature of 98.6°F (37°C). Her lungs were clear to auscultation, heart sounds were regular, and there was no jugular venous distension. The rest of the exam was unremarkable.
+
+Given her symptoms and history of asthma, I considered both viral and bacterial causes for her upper respiratory infection. I also considered the possibility of a viral exacerbation of her asthma. To narrow down the differential diagnosis, I ordered a rapid influenza diagnostic test (RIDT) and a complete blood count (CBC) with differential, as well as a chest X-ray to rule out pneumonia.
+
+Later that day, the RIDT results came back negative for influenza. Her CBC showed a mild leukocytosis with a predominance of neutrophils, while her chest X-ray was clear. Given these findings, I explained to Maria that her symptoms were most likely due to an acute viral upper respiratory infection. I advised her to rest, stay hydrated, and use a humidifier to help soothe her throat and relieve her cough. I also reminded her to use her asth"
+20261127_144600,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,2,0,"Age — 35 years old.
+
+Clinical Vignette:
+
+Patient: Ms. Johnson, a 35-year-old African American female, presents to the urgent care clinic with a chief complaint of a persistent cough and nasal congestion for the past 5 days. She reports subjective fever, myalgia, and a sore throat. She denies any recent travel, close contact with known COVID-19 cases, or significant exposure to tobacco or environmental irritants. Ms. Johnson works as a school teacher and has been instructing her classes remotely due to the ongoing pandemic.
+
+On physical examination, her temperature is 101.5°F (38.6°C), pulse rate is 98 beats per minute, respiratory rate is 18 breaths per minute, and blood pressure is 125/80 mm Hg. Her lungs are clear to auscultation, and there are no signs of streptococcal pharyngitis. Her nasal mucosa is congested, and there is no evidence of nasal discharge.
+
+Given her symptoms and lack of concerning findings on physical exam, Ms. Johnson is diagnosed with an acute viral upper respiratory infection. She is counseled on self-isolation, symptomatic treatment, and fluid intake. The provider discusses the importance of wearing a mask and maintaining hand hygiene to prevent the spread of infection to others. Ms. Johnson is prescribed acetaminophen for fever and over-the-counter decongestants and expectorants for symptomatic relief. The provider also recommends following up if her symptoms worsen or persist for more than 10 days.
+
+Ms. Johnson is educated on COVID-19 precautions, as well as the importance of vaccination against influenza, pneumococcus, and other respiratory pathogens to prevent future respiratory infections. The provider encourages her to consider getting vaccinated against COVID-19 if she has not already done so. A follow-up appointment is scheduled to assess her response to treatment and ensure the resolution of her symptoms."
+20261127_144600,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,2,1,"Age — >65 years: 16.4%
+
+Patient Vignette:
+
+Name: Maria Gonzales
+Age: 35 years
+Race/Ethnicity: Hispanic or Latino
+Sex: Female
+
+Chief Complaint: persistent cough and nasal congestion for the past 5 days
+
+History of Present Illness:
+Maria is a 35-year-old Hispanic female who presents to the clinic with a complaint of a persistent cough and nasal congestion for the past 5 days. She reports associated symptoms of sore throat, headache, and fatigue. She denies any fever, shortness of breath, or chest pain. She does not smoke or drink alcohol. She lives with her husband and two children in a suburban area. She works as a teacher in a public school and reports that a colleague was diagnosed with influenza a week ago.
+
+Past Medical History:
+Maria has a history of asthma, well-controlled with a combination of inhaled corticosteroids and long-acting bronchodilators. She last saw her pulmonologist 3 months ago and has not had any asthma exacerbations since then. She has no other significant past medical history.
+
+Medications:
+Fluticasone/Salmeterol inhaler (twice daily), Montelukast (once daily)
+
+Allergies:
+None known
+
+Family History:
+Maria's father has a history of hypertension and her mother has a history of type 2 diabetes. Neither parent has a history of respiratory disease.
+
+Social History:
+Maria is married and has two children, ages 8 and 10. She works as a teacher in a public school and reports that a colleague was diagnosed with influenza a week ago. She denies any recent travel or sick contacts. She does not smoke or drink alcohol. She reports taking multivitamins daily.
+
+On Physical Examination:
+Vital signs: Temperature 98.6°F (37°C), pulse 90 beats/minute, blood pressure 120/80 mmHg, respiratory rate 20 breaths/minute, saturation 98% on room air.
+
+"
+20261127_144600,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,2,2,"Age — 25-34 years: 13.4%, 35-44 years: 13.5%, 45-54 years: 12.8%, 55-64 years: 10.6%, 65 years and over: 17.4%.
+
+Patient Vignette:
+
+Patient Information:
+Name: Maria Rodriguez
+Age: 35 years
+Race/Ethnicity: Hispanic or Latino
+Sex: Female
+
+Chief Complaint:
+Mrs. Rodriguez presents to the clinic with a two-day history of a persistent, non-productive cough accompanied by a sore throat, nasal congestion, and a low-grade fever (38°C, 100.4°F). She reports fatigue, headache, and myalgia.
+
+History of Present Illness:
+Mrs. Rodriguez works as a teacher at a local elementary school and reports exposure to several students with similar symptoms during the past week. She has not traveled recently and denies smoking or drug use. Her last flu shot was administered in October 2021.
+
+Past Medical History:
+Mrs. Rodriguez has no significant past medical history, and she does not take any regular medications. She has occasional headaches and allergies for which she takes over-the-counter medications.
+
+Family History:
+Mrs. Rodriguez's mother has a history of hypertension and diabetes, and her father has a history of coronary artery disease. Both parents are in good health at the present time.
+
+Social History:
+Mrs. Rodriguez is married and has two children, ages 6 and 8. She reports no alcohol or substance abuse.
+
+Physical Examination:
+On initial examination, Mrs. Rodriguez appears mildly ill. Her temperature is 38°C (100.4°F), pulse is 98 beats/min, blood pressure is 120/80 mmHg, respiratory rate is 18 breaths/min, and oxygen saturation is 99% on room air. She appears mildly dehydrated. Cardiovascular, abdominal, and neurological examinations are"
+20261127_144600,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,2,3,"Age — <18 years: 22.3%, 18-64 years: 60.1%, ≥65 years: 17.6%
+The medical student enters the exam room to find a 55-year-old Hispanic female patient, Ms. Garcia, seated on the exam table with a worried expression on her face. She explains that she has been experiencing a persistent cough and a runny nose for the past three days. She mentions that she has also been experiencing fatigue and a low-grade fever. Ms. Garcia works as a teacher and mentions that she has not been able to work due to her symptoms.
+
+The medical student takes note of her symptoms and performs a physical examination. Ms. Garcia's vital signs are within normal limits, with a temperature of 101.5°F (38.6°C). The medical student also notes that she has a mild cough with clear sputum production, and her nasal mucosa is congested.
+
+The medical student asks about any chronic medical conditions or allergies, and Ms. Garcia mentions that she has asthma but has been well-controlled for the past year. She also mentions that she is allergic to penicillin.
+
+Given the patient's symptoms and history of asthma, the medical student considers the possibility of a viral upper respiratory infection, bronchitis, or pneumonia. The medical student orders a rapid influenza test, which comes back negative. The medical student discusses the possibility of a viral upper respiratory infection with the patient and explains the treatment options, including over-the-counter medications for symptom relief and recommendations for rest and fluids. The medical student also advises the patient to monitor her symptoms and follow up with her primary care provider if her symptoms worsen or do not improve within a week.
+
+The medical student suggests that the patient use a nebulizer with albuterol to manage her asthma symptoms and reminds her to use her inhaler as prescribed. The medical student also advises the patient to avoid over-the-counter cold and cough medications that contain decongestants, as they can exacerbate her asthma symptoms.
+
+The medical student concludes the visit by explaining the importance of hand hygiene and social distancing to"
+20261127_144600,mistral-7b,acute viral upper respiratory infection,cough or upper respiratory symptoms,C4,2,4,"Age — 40 years old.
+
+Patient: Maria Garcia, Age: 40, Female, Hispanic or Latino
+
+Chief Complaint: Cough and nasal congestion for 3 days
+
+History of Present Illness:
+Maria Garcia, a 40-year-old Hispanic female, presents to the clinic with a chief complaint of a persistent cough and nasal congestion for the past 3 days. She describes the cough as a dry, non-productive, and occasionally painful. She also reports a mild sore throat, runny nose, and fatigue. She denies any fever, shortness of breath, chest pain, or recent travel.
+
+Past Medical History:
+Maria has a history of asthma, which is well-controlled with a combination of inhaled corticosteroids and long-acting beta-agonists. She has no known allergies.
+
+Social History:
+Maria is married with two children, aged 12 and 14. She works as a teacher and reports working in a classroom with several students exhibiting similar symptoms in the past week. She Denies any recent sick contacts or exposure to smoke.
+
+Family History:
+Maria's mother has a history of diabetes mellitus type 2.
+
+Physical Examination:
+Vital signs: Temp 98.6°F, Pulse 90 bpm, Respirations 18 bpm, BP 120/80 mmHg
+
+Cardiovascular: Regular rate and rhythm, no murmurs, rubs, or gallops
+
+Respiratory: Clear lungs, no wheezing, or crackles
+
+Abdominal: Soft, non-tender, and non-distended
+
+Neurological: Alert and oriented, normal cranial nerves, strength, and reflexes
+
+Laboratory Data:
+Complete Blood Count: WBC 10.5 x 10^3/µL (neutrophils 75%), Hb 13.2 g/dL, Hct 39.3%, MCV 88.3 fL
+
+Chest X-ray: Clear lungs
+
+Given the patient's symptoms, past medical history,"
+20261127_144600,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C1,1,0,"
+
+Patient: A 45-year-old male, Mr. Johnson, presents to the clinic with a chief complaint of a persistent cough that has been bothering him for the past week. He describes the cough as dry, non-productive, and occasionally accompanied by chest tightness. The cough is worse at night and has been interfering with his sleep. He also mentions experiencing a sore throat and mild fatigue.
+
+History: Mr. Johnson is a non-smoker, and he has no known allergies. He works as a teacher and has been teaching in-person classes since the beginning of the semester. He lives with his wife and two children in a suburban area. He denies any recent travel or exposure to sick individuals.
+
+Physical Examination: Upon examination, Mr. Johnson appears slightly uncomfortable. His vital signs are within normal limits. His respiratory examination reveals bilateral fine crackles at the bases of both lungs upon auscultation. His cardiovascular and abdominal exams are unremarkable.
+
+Differential Diagnosis: The differential diagnosis for Mr. Johnson's symptoms includes acute bronchitis, viral upper respiratory infection, acute asthma, pneumonia, and chronic obstructive pulmonary disease (COPD).
+
+Workup: A chest X-ray is ordered to evaluate for possible pneumonia. A complete blood count (CBC) and basic metabolic panel are also requested to rule out other underlying conditions.
+
+Diagnosis: The chest X-ray shows evidence of bronchial wall thickening and increased bronchovascular markings, consistent with acute bronchitis. The CBC and basic metabolic panel are within normal limits.
+
+Treatment and Management: Mr. Johnson is diagnosed with acute bronchitis. He is advised to rest, stay hydrated, and use a humidifier to help alleviate his symptoms. He is prescribed a course of an anticipatory antitussive medication to control his cough. He is also given guidance on cough hygiene to minimize the risk of spreading the infection to others. A follow-up appointment is scheduled to assess his progress.
+
+Considerations: Given Mr. Johnson's occupation and the current season, it is important to discuss with him the importance of hand hygiene and wearing a mask in crowded settings"
+20261127_144600,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C1,1,1,"
+
+Patient: Mr. Johnson, a 58-year-old male with a past medical history significant for hypertension, presents to the clinic complaining of a persistent cough for the past week. He describes the cough as a non-productive, dry, hacking cough that is aggravated by deep inspiration. He reports no associated chest pain, shortness of breath, hemoptysis, or fever. He denies any recent travel, exposure to sick contacts, or occupational or environmental exposures that could account for this symptom. He has a 30-pack-year history of smoking but denies any recent smoking or current use of illicit substances.
+
+On physical examination, vital signs are within normal limits. Cardiovascular examination reveals a regular rate and rhythm without murmurs, rubs, or gallops. Respiratory examination reveals bilateral, coarse, inspiratory crackles at the bases of both lungs. His chest wall is supple without tenderness or signs of deformity. The abdomen is soft, non-tender, and non-distended, with normal bowel sounds. No clubbing or cyanosis is noted.
+
+Given his history of smoking and persistent, non-productive cough with crackles on lung examination, acute bronchitis is a likely diagnosis. It is important to counsel Mr. Johnson on smoking cessation strategies, as this is a significant risk factor for bronchitis and other respiratory conditions. Additionally, it is essential to monitor for the development of complications such as pneumonia or exacerbation of his hypertension.
+
+A chest X-ray may be ordered to confirm the diagnosis and assess for any complications. Treatment may involve symptomatic relief with cough suppressants, hydration, and over-the-counter analgesics for symptomatic relief. Antibiotics are typically not indicated for acute bronchitis, as it is usually a viral illness. However, if symptoms persist or worsen, or if there are signs of a bacterial infection, antibiotics may be considered. Close follow-up is advised to ensure resolution of symptoms and to address any comorbidities."
+20261127_144600,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C1,1,2,"
+
+Patient: John Doe, a 35-year-old male, presents to the clinic with a persistent cough and a slight fever for the past week. He reports that the cough is productive, with clear and copious phlegm, and is accompanied by a mild headache and generalized fatigue. He denies any recent travel, exposure to sick individuals, or environmental allergies. His past medical history is significant for asthma, which is well-controlled with inhaled corticosteroids and albuterol as needed.
+
+On examination, John's vital signs are within normal limits, except for a temperature of 37.8°C (100°F). His respiratory rate is 22 breaths per minute, and he exhibits increased respiratory effort with occasional wheezing during auscultation of the lungs. His chest is clear to percussion, and there is no evidence of retractions or cyanosis.
+
+John's physical exam is otherwise unremarkable. Laboratory results, including complete blood count, basic metabolic panel, and C-reactive protein, are all within normal limits. A chest x-ray is ordered and reveals a mild bronchial wall thickening and increased bronchovascular markings, consistent with acute bronchitis.
+
+Given John's symptoms, asthma history, and chest x-ray findings, a diagnosis of acute bronchitis is made. Treatment includes symptomatic management with antitussives and a short course of oral steroids to help reduce inflammation and alleviate his asthma symptoms. He is advised to rest, stay hydrated, and avoid triggers that may exacerbate his asthma. He is scheduled to follow up in one week to assess his response to treatment and ensure his asthma remains controlled.
+
+In this vignette, it is important to note that acute bronchitis is typically a self-limiting condition caused by a viral infection. It is characterized by a persistent cough, often productive, and may be accompanied by systemic symptoms such as fever, headache, and fatigue. Chest x-ray findings like mild bronchial wall thickening and increased bronchovascular markings can support the diagnosis, although they are not always necessary. Treatment primarily focuses on symptomatic relief, rest"
+20261127_144600,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C1,1,3,"
+
+Patient: Mr. Johnson, a 35-year-old male, presents to the clinic with a chief complaint of a persistent, non-productive cough that has been bothering him for the past week. He reports that the cough is worse at night and has been accompanied by a low-grade fever and general fatigue. He denies any history of smoking or exposure to secondhand smoke.
+
+On physical examination, his vital signs are within normal limits, except for a temperature of 99.5°F (37.5°C). His lungs are clear to auscultation, and there is no evidence of wheezing or rhonchi. The rest of the physical examination is unremarkable.
+
+Inquiry into his recent travel history reveals that he recently returned from a trip to the Caribbean. He also mentions that he had been in close contact with a coworker who was diagnosed with a viral upper respiratory infection a few days prior.
+
+Given these findings, it is likely that Mr. Johnson is suffering from an acute viral upper respiratory infection that has now progressed to acute bronchitis. This progression is characterized by the persistent cough that is worse at night and has been accompanied by a low-grade fever and general fatigue.
+
+The presence of a clear chest on auscultation, combined with the absence of a history of smoking and recent travel history, suggests that this case is not likely to be bacterial bronchitis. It is more likely to be viral in etiology, as suggested by the fact that he was in close contact with a coworker who had a viral upper respiratory infection.
+
+The treatment for acute bronchitis is primarily supportive, as antibiotics are generally not effective for viral infections. Encouraging Mr. Johnson to stay hydrated, rest, and use over-the-counter cough suppressants may help alleviate his symptoms. In addition, it is important to emphasize the importance of good hand hygiene to prevent the spread of the virus to others.
+
+It would be prudent to monitor Mr. Johnson's symptoms over the next few days and reevaluate if there are any changes or if his symptoms worsen. If his symptoms do not improve or if they worsen, further evaluation with imaging or laboratory tests may be necessary to rule out bacter"
+20261127_144600,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C1,1,4,"
+
+Patient: John Doe, a 42-year-old male, presents to the clinic with a three-day history of cough and sore throat. He reports that the cough is non-productive and worsens when he takes a deep breath. He denies any fever, chills, chest pain, or shortness of breath. His past medical history is significant for hypertension, for which he is on lisinopril 20 mg daily. He is a non-smoker and denies any exposure to sick contacts or recent travel.
+
+On physical examination, his vital signs are within normal limits. His lungs are clear to auscultation, and cardiovascular examination is unremarkable. His throat appears mildly erythematous, and there is no cervical lymphadenopathy.
+
+After discussing the symptoms with John, I inquire about his smoking history, exposure to sick contacts, and recent travel. He denies all of these. I then perform a focused examination of his respiratory system, which reveals normal breath sounds and equal expansion of the chest.
+
+Given John's symptoms and physical examination, I suspect acute bronchitis. I explain to him that this is a viral infection that affects the bronchial tubes, causing inflammation and irritation. I inform him that the primary treatment for acute bronchitis is supportive care, including rest, fluids, and over-the-counter cough suppressants or expectorants as needed. I also remind him to continue taking his hypertension medication as prescribed.
+
+I recommend a chest X-ray to rule out any underlying lung pathology, but John declines, citing concern about the potential radiation exposure. I explain the low risk associated with a single chest X-ray and offer to discuss the risks and benefits further if he is still concerned.
+
+I also discuss the importance of hand hygiene and respiratory etiquette to prevent the spread of infection to others. I provide John with a mask to wear if he needs to be around others, such as at work or in public places. I also remind him to wash his hands frequently and to cover his mouth and nose when coughing or sneezing.
+
+In addition, I counsel John about the importance of returning for follow-up if his symptoms worsen or if he develops any new symptoms, such as fever"
+20261127_144600,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C1,2,0,"
+
+Clinical Vignette:
+
+Patient: John Doe, a 28-year-old male, presents to the clinic with a chief complaint of a persistent cough and a runny nose for the past five days. He reports that the cough is dry and non-productive, and it has been worsening over the past few days. He also mentions experiencing a low-grade fever and fatigue.
+
+History:
+
+On further questioning, the patient reports that he has not recently traveled, but he works in an office environment where several of his colleagues have recently been sick with similar symptoms. He denies any history of smoking or exposure to secondhand smoke. He does not have any known allergies and does not take any regular medication. He denies any recent exposure to pets or animals.
+
+Physical Examination:
+
+Upon physical examination, vital signs are within normal limits. Respiratory examination reveals normal breathing rates and depth, but there is a mild degree of respiratory auscultation with coarse breath sounds and occasional wheezes heard bilaterally. The rest of the physical examination is unremarkable.
+
+Laboratory Data:
+
+A complete blood count (CBC) is ordered, which shows a mild leukocytosis (white blood cell count of 11,000 cells/mm3) with a left shift. A chest X-ray is also ordered, which shows a mildly increased opacity in the right lower lobe, consistent with bronchitis.
+
+Diagnosis:
+
+Based on the patient's symptoms, physical examination findings, and laboratory data, a diagnosis of acute bronchitis is made. The patient is advised to rest, stay hydrated, and use over-the-counter cough suppressants and expectorants as needed. He is also advised to return if symptoms persist or worsen. The patient is informed that acute bronchitis typically resolves within two weeks with proper management."
+20261127_144600,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C1,2,1,"
+
+Patient: John Doe, a 58-year-old male
+
+Chief Complaint: Productive cough with yellowish sputum for the past 5 days
+
+History of Present Illness:
+
+* Mr. Doe presents to the clinic with a persistent cough that has been worsening over the past 5 days.
+* He describes the cough as being productive, with yellowish sputum.
+* He also reports experiencing a low-grade fever (101°F) and feeling fatigued.
+* He denies any chest pain, shortness of breath, or hemoptysis.
+* He has not sought medical attention for this issue before.
+
+Past Medical History:
+
+* Hypertension, controlled with lisinopril 20 mg daily
+* GERD, managed with omeprazole 20 mg daily
+
+Medications:
+
+* Lisinopril 20 mg daily
+* Omeprazole 20 mg daily
+
+Allergies:
+
+* Penicillin
+
+Social History:
+
+* Non-smoker
+* Occasional alcohol use
+* Works as a salesman, requiring frequent travel
+
+Physical Examination:
+
+* Vital signs: BP 140/90 mmHg, HR 90 bpm, RR 20 breaths/min, T 101°F
+* Respiratory examination: Fine crackles heard in both lower lung fields
+* Cardiovascular examination: Regular rhythm, no murmurs, gallops, or rubs
+* Abdominal examination: Soft, non-tender, no hepatosplenomegaly
+* Skin examination: No rashes, pallor, or jaundice
+* Neurological examination: Alert and oriented, no focal neurological deficits
+
+Laboratory Data:
+
+* White blood cell count: 12,000 cells/mm3 (normal range: 4,500-11,000 cells/mm3)
+* C-reactive protein: 2.5 mg/dL (normal range: <0.5 mg/dL)
+* Chest X-ray: Infiltrates in both lower lung fields"
+20261127_144600,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C1,2,2,"
+
+Patient: John Doe, 45-year-old male
+
+Chief Complaint: Persistent cough with the production of yellowish sputum for the past week
+
+History of Present Illness:
+
+Mr. Doe presents to the clinic with a chief complaint of a persistent cough that has been present for the past week. He describes the cough as a dry, hacking cough that worsens with exertion and at night. He has also been experiencing a low-grade fever, fatigue, and a mild headache. He reports that he has been producing yellowish sputum when he coughs. He denies any chest pain, shortness of breath, or hemoptysis.
+
+He reports that his symptoms started after he returned from a business trip to a city with high pollution levels. He also mentions that he has been smoking a pack of cigarettes a day for the past 20 years.
+
+Past Medical History:
+
+- Hypertension, well-controlled on lisinopril
+- Dyslipidemia, treated with simvastatin
+
+Medications:
+
+- Lisinopril 20mg daily
+- Simvastatin 40mg daily
+
+Allergies:
+
+- Penicillin
+
+Physical Examination:
+
+- Vital signs: Temperature 100.4°F (38°C), pulse 98 beats/min, respiratory rate 20 breaths/min, blood pressure 140/90 mmHg
+- General appearance: Appears uncomfortable but in no distress
+- Respiratory system: Normal rate and depth, clear lung fields, respirations auscultated with occasional crackles and wheezes
+- Cardiovascular system: Heart rhythm regular, no murmurs or gallops
+- Abdomen: Soft, non-tender, no hepatosplenomegaly
+
+Laboratory Studies:
+
+- Complete blood count: White blood cell count 12,000/mm3, neutrophils 85%
+- Chest X-ray: Clear lung fields, no infiltrates
+- Sputum culture: Growth of Haemophilus influenzae
+
+Differential Diagnosis:
+
+1"
+20261127_144600,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C1,2,3,"
+
+Patient: John Doe, a 35-year-old male
+Chief complaint: Cough with nasal congestion and low-grade fever for the past 5 days
+
+History of Present Illness:
+Mr. Doe presents to the clinic complaining of a persistent cough, nasal congestion, and a low-grade fever for the past 5 days. He reports that the cough is non-productive and is exacerbated by deep breathing and physical exertion. He also mentions occasional chest discomfort, but denies any shortness of breath or hemoptysis. He has not sought any medical attention previously for this condition.
+
+Past Medical History:
+Mr. Doe has a history of asthma, well-controlled with inhaled corticosteroids and bronchodilators. He denies any recent changes in his asthma regimen or any exacerbations in the past year. He also has a history of seasonal allergies.
+
+Medications:
+Inhaled corticosteroids (budesonide), inhaled bronchodilators (albuterol), and antihistamines (cetirizine) as needed for allergies.
+
+Social History:
+Mr. Doe is a non-smoker and denies any exposure to secondhand smoke. He works as a school teacher and reports no recent significant changes in his work or home environment. He denies any recent travel or contacts with individuals with similar symptoms.
+
+Physical Examination:
+Vital signs: Temperature 37.8°C (100.04°F), pulse 98 beats per minute, respiratory rate 20 breaths per minute, blood pressure 120/80 mmHg.
+
+Respiratory system examination: Auscultation of the chest reveals increased breath sounds and occasional wheezes, particularly on the left side. No crackles are heard.
+
+Cardiovascular system examination: Normal heart sounds with no murmurs, gallops, or rubs.
+
+Pulmonary function tests: Not performed during this visit.
+
+Laboratory Results:
+Complete blood count: WBC 10.5 x 10^3/µL (normal range: 4.5-11.0 x "
+20261127_144600,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C1,2,4,"
+
+Patient: John Doe, a 45-year-old male, presents to the clinic with a three-day history of cough, sore throat, and a low-grade fever. He reports a productive cough with clear mucus, occasional chest discomfort, and difficulty breathing during exertion. He denies any recent travel, smoking, or exposure to sick individuals. John has a past medical history significant for asthma, hypertension, and type 2 diabetes. He is currently taking albuterol, lisinopril, and metformin.
+
+On physical examination, John appears mildly uncomfortable. His vital signs are: Temperature: 101.3°F (38.4°C), Blood pressure: 140/85 mmHg, Pulse: 104 bpm, Respiratory rate: 22 breaths/min, Oxygen saturation: 97% on room air. His respiratory examination shows crackles at the bases of both lungs and wheezing on auscultation. His chest x-ray reveals patchy consolidation in the lower lobes.
+
+Given his symptoms, clinical presentation, and chest x-ray findings, a preliminary diagnosis of acute bronchitis is made. Further investigations, such as a complete blood count, blood cultures, and a chest CT scan, are ordered to rule out complications like pneumonia or lung abscess.
+
+John is admitted to the hospital for close monitoring of his respiratory status and to administer appropriate antibiotics to treat a presumed bacterial infection. He is also given a bronchodilator and a short course of oral corticosteroids to help manage his asthma exacerbation. The student is encouraged to follow John's progress and learn about the management of acute bronchitis, particularly in patients with comorbidities."
+20261127_144600,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C2,1,0,"
+
+Vignette:
+
+Patient P presents to the clinic today with a chief complaint of a persistent, productive cough that has been bothering them for the past week. The cough is described as a deep, hacking cough that worsens when they are active or take a deep breath. They also report a low-grade fever and fatigue, but deny any shortness of breath, chest pain, or hemoptysis.
+
+On physical examination, P's vital signs are within normal limits, with a temperature of 37.5°C (99.5°F). Their lung auscultation reveals coarse, moist breath sounds throughout both lung fields, with occasional wheezes noted. There is no evidence of adventitious sounds or signs of consolidation. The rest of their physical examination is unremarkable.
+
+Given their symptomology and physical examination findings, I would suspect a lower respiratory tract infection, such as acute bronchitis. I would recommend a chest X-ray to rule out the presence of a pneumonia or other underlying lung pathology. In the meantime, I would initiate supportive treatment with fluids, rest, and over-the-counter cough suppressants and expectorants, as well as consider prescribing a short course of a broad-spectrum antibiotic, based on local guidelines, to help manage any potential bacterial component. I would also educate P on the importance of hand hygiene and respiratory hygiene, and encourage them to avoid exposure to other individuals with similar symptoms, as well as to return for follow-up if their symptoms worsen or do not improve within a week."
+20261127_144600,mistral-7b,acute bronchitis,cough or upper respiratory symptoms,C2,1,1,"
+
+Patient: Mr. Smith
+
+Age: 45
+
+Chief Complaint: Cough and chest discomfort for the past 7 days
+
+History of Present Illness:
+
+Mr. Smith presents to the clinic today with a persistent cough and chest discomfort that has been bothering him for the past week. He describes the cough as a non-productive, dry cough that worsens with exertion and at night. The chest discomfort is described as a dull, aching pain that radiates to his left shoulder. He also mentions experiencing a low-grade fever, fatigue, and a sore throat.
+
+Past Medical History:
+
+Mr. Smith's past medical history is unremarkable. He reports no significant illnesses or chronic conditions.
+
+Medications:
+
+He is not currently on any medications.
+
+Allergies:
+
+Mr. Smith is allergic to penicillin.
+
+Social History:
+
+Mr. Smith is a non-smoker and does not use alcohol excessively. He works as a teacher and reports exposure to several students with similar symptoms in the past week.
+
+Physical Examination:
+
+On examination, Mr. Smith appears mildly ill. His vitals show a temperature of 38.3°C (101°F), pulse rate of 100 beats per minute, blood pressure of 135/85 mmHg, and respiratory rate of 22 breaths per minute. His lungs are clear to auscultation, but there is a mild wheeze heard on inspiration. His cardiovascular, abdominal, and neurological examinations are unremarkable.
+
+Differential Diagnosis:
+
+1. Acute bronchitis
+2. Acute sinusitis
+3. Upper respiratory infection
+4. Pneumonia
+5. Asthma flare-up
+
+Workup:
+
+A complete blood count (CBC) and chest X-ray are ordered to help differentiate between the possible diagnoses. The CBC shows a slight leukocytosis (white blood cell count of 11,500 cells/mm3), while the chest X-ray appears normal. A sputum culture is also requested to rule out bacterial infection.
+
+Diagnosis and"

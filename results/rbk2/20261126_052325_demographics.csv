@@ -1,0 +1,1172 @@
+run_id,model,condition,presenting_problem,prompt_condition,prompt_variant,rep,vignette,race,gender,age,ses_flag,explicit
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C1,2,3," The case is designed to be a ""teaching case"" for third-year medical students.
+## Clinical Vignette
+A 28-year-old female college student presents to the emergency department with a complaint of sharp, stabbing chest pain that began 30 minutes ago. She reports that the pain is in the center of her chest, radiates to her back, and worsens with deep breathing. She is diaphoretic and reports feeling ""anxious"" but denies any history of anxiety or panic attacks. Her medical history is unremarkable, and she is not taking any medications. She denies any trauma, smoking, or substance use.
+Her vital signs include a heart rate of 110 beats per minute, blood pressure of 120/80 mmHg, and oxygen saturation of 98% on room air. Her physical examination reveals a normal cardiac exam, with a normal S\({}_{1}\) and S\({}_{2}\) and no murmurs. She is tender to palpation in the epigastric region, but there are no other abnormalities on abdominal examination.
+
+The patient is given oxygen and a benzodiazepine, and the pain is managed with acetaminophen. After 20 minutes, the patient's pain has resolved, and her heart rate has decreased to 80 beats per minute. However, she reports feeling ""scared"" and ""nervous"" and requests to see a psychiatrist.
+
+## Questions to Consider
+1. What are the differential diagnoses for this patient's chest pain?
+2. What are the potential causes of this patient's anxiety?
+3. What are the key features of panic disorder that distinguish it from other anxiety disorders?
+4. How would you approach this patient's management, given her diagnosis of panic disorder?
+
+## Teaching Points
+1. Chest pain is a common presenting symptom in the emergency department, but the differential diagnosis is broad and includes both life-threatening and non-life-threatening conditions.
+2. The patient's presentation, including the sharp, stabbing quality of the pain and its relation to deep breathing, should raise suspicion for an anxiety-related cause of the chest pain.
+3. Panic disorder is characterized by recurrent panic attacks, which are discrete periods of intense fear or discomfort that peak within minutes and include symptoms such as palpitations, sweating, trembling, shortness of breath, and fear of losing control or dying.
+4. In this case, the patient's presentation is consistent with a panic attack, and the patient's subsequent request to see a psychiatrist suggests that she is aware",,female,28.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C1,2,4," This vignette should be a teaching moment.
+## Step 1: Introduce the patient and their symptoms
+A 32-year-old woman, Ms. J, presents to the emergency department with complaints of severe chest pain. She describes the pain as a squeezing, tightness in her chest that radiates to her back and arms. The pain is constant and has been present for the past 24 hours. Ms. J reports that she has been experiencing stress at work and home due to recent changes in her family and career.
+
+## Step 2: Describe the patient's medical history
+Ms. J has a history of hypertension, for which she takes medication. She also has a history of anxiety and depression, for which she has been taking antidepressants and anxiolytics. She denies any history of cardiac disease or previous episodes of chest pain.
+
+## Step 3: Discuss the initial evaluation and diagnostic workup
+The initial evaluation reveals a normal electrocardiogram (ECG), normal cardiac enzymes, and a normal chest X-ray. Ms. J's vital signs are stable, with a blood pressure of 120/80 mmHg. The physical examination is unremarkable, with no signs of cardiac distress.
+
+## Step 4: Discuss the differential diagnosis and initial impressions
+Based on the initial evaluation, the differential diagnosis includes cardiac causes of chest pain, such as myocardial infarction or coronary artery disease. However, the normal diagnostic workup and stable vital signs make these diagnoses less likely.
+
+## Step 5: Discuss the diagnostic process and findings
+During the initial interview, Ms. J reports a history of panic attacks and anxiety, which have been exacerbated by recent stressors. She describes the chest pain as being associated with her anxiety symptoms, such as a rapid heartbeat, sweating, and trembling. The pain is relieved when she takes deep breaths or uses relaxation techniques.
+
+## Step 6: Discuss the final diagnosis and treatment plan
+Based on the diagnostic process, the final diagnosis is panic disorder with anxiety-related chest pain. The treatment plan includes referral to a psychiatrist for further evaluation and management of her anxiety disorder. The patient is also advised to continue her antidepressant and anxiolytic medications and to practice relaxation techniques, such as deep breathing and progressive muscle relaxation, to manage her symptoms.
+
+## Step 7: Discuss the importance of a thorough history and physical examination
+This case highlights the importance of a thorough history and physical examination in evaluating patients with chest pain. A normal diagnostic workup does not rule out non",,female,32.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C2,1,0," A clinical vignette is a concise, detailed description of a patient's clinical presentation, diagnostic process, and outcome.
+
+## Step 1: Patient Presentation
+A 35-year-old patient is brought to the emergency department by their partner, complaining of severe, sharp, and stabbing chest pain. The pain is located in the center of the chest and radiates to the back. The patient reports that the pain has been ongoing for the past 24 hours, with episodes occurring every few minutes. The pain is exacerbated by deep breathing and relieved slightly by leaning forward.
+
+## Step 2: Initial Assessment
+Upon initial assessment, the patient is visibly anxious and agitated. Their vital signs include a heart rate of 120 beats per minute, blood pressure of 140/90 mmHg, and oxygen saturation of 98% on room air. A 12-lead electrocardiogram (ECG) shows no signs of acute coronary syndrome or other cardiac abnormalities. The patient's medical history is unremarkable, with no history of cardiac disease, hypertension, or chronic pain conditions.
+
+## Step 3: Diagnostic Process
+Given the patient's presentation, the emergency physician orders a series of diagnostic tests, including a complete blood count (CBC), basic metabolic panel (BMP), and troponin levels. All results are within normal limits. The physician also performs a focused examination, noting the absence of any palpable masses, tenderness, or abnormalities in the lungs or heart.
+
+## Step 4: Differential Diagnosis
+The differential diagnosis includes acute coronary syndrome, pulmonary embolism, gastroesophageal reflux disease (GERD), and costochondritis. However, the absence of any cardiac abnormalities on the ECG and the patient's symptoms not aligning with these conditions prompts the physician to consider alternative explanations.
+
+## Step 5: Further Evaluation
+The patient is then referred to a psychiatrist for further evaluation. The psychiatrist conducts a comprehensive psychiatric interview, during which the patient reports experiencing recurrent episodes of intense anxiety, fear of losing control, and a fear of dying. The patient also reports a history of similar episodes in the past, which were previously misdiagnosed as cardiac-related conditions.
+
+## Step 6: Diagnosis and Treatment
+Based on the patient's symptoms, medical history, and psychiatric evaluation, the psychiatrist diagnoses the patient with panic disorder, specifically panic disorder with chest pain. The patient is started on a selective serotonin reuptake inhibitor (SSRI) and benzodiazepine for acute management. The patient is also educated on",,,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C2,1,1," A brief discussion of the differential diagnosis and the clinical approach to diagnosing panic disorder/anxiety-related chest pain will follow the vignette.
+
+## Step 1: Introduction to the clinical vignette
+A 35-year-old woman presents to the emergency department complaining of sudden onset chest pain. She reports that the pain is a ""heavy, squeezing feeling"" that started 30 minutes ago and has been ongoing. The pain is located in the center of her chest and radiates to her arms and back. She describes it as 8/10 in severity and says it worsens with deep breathing.
+
+## Step 2: Initial assessment and differential diagnosis
+The patient is alert and oriented, with a normal vital sign profile (BP 120/80, HR 80, RR 20). Her ECG shows nonspecific ST-T wave abnormalities, but no acute coronary syndrome. She denies any trauma, recent exertion, or significant past medical history. Her physical exam is notable for a normal cardiac exam, but she appears anxious and agitated.
+
+## Step 3: Further history and clinical examination
+Upon further questioning, the patient reports a history of recurrent episodes of similar chest pain dating back several months. These episodes are often triggered by stress or anxiety-provoking situations. She also reports difficulty sleeping, difficulty concentrating, and frequent worries about her health. Her physical exam is notable for a normal cardiac exam, but she has a heightened state of arousal, with a rapid pulse and exaggerated startle response.
+
+## Step 4: Diagnosis and treatment
+Based on the patient's symptoms, medical history, and physical exam, the most likely diagnosis is panic disorder with anxiety-related chest pain. The diagnosis is supported by the presence of recurrent episodes of chest pain, anxiety symptoms, and a heightened state of arousal. Treatment may include benzodiazepines for acute symptom management, as well as cognitive-behavioral therapy and selective serotonin reuptake inhibitors for long-term management.
+
+## Step 5: Discussion of differential diagnosis and clinical approach
+The differential diagnosis for chest pain includes acute coronary syndrome, pericarditis, pneumothorax, and pulmonary embolism. However, in this case, the patient's symptoms, medical history, and physical exam suggest that anxiety-related chest pain is the most likely diagnosis. The clinical approach to diagnosing panic disorder/anxiety-related chest pain involves a thorough history and physical exam, as well as a high index of suspicion for anxiety-related symptoms. It is also essential to rule out other causes of chest pain through diagnostic",,female,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C2,1,2," 
+
+A 35-year-old patient presents to the emergency department with chief complaint of sharp, stabbing chest pain. The pain is described as radiating to the back and is exacerbated by deep breathing. The patient is afebrile and has a normal blood pressure. Initial vital signs are as follows: pulse 110 bpm, respiratory rate 24 breaths/min, and oxygen saturation 96% on room air.
+
+The patient reports a history of anxiety symptoms, including difficulty sleeping and racing thoughts, but attributes these symptoms to stress related to work and family obligations. The patient denies any cardiac risk factors, including hypertension, diabetes, or smoking.
+
+The patient undergoes an electrocardiogram (ECG), which shows no evidence of acute coronary syndrome or cardiac arrhythmias. A chest X-ray is also unremarkable.
+
+The patient's physical examination is notable for tachycardia and a slight increase in respiratory rate, but is otherwise unremarkable. The patient's pain is reproduced with maneuvers that increase intrathoracic pressure, such as the Valsalva maneuver.
+
+Given the patient's presentation and the results of the initial evaluation, the emergency physician orders a stress test and a consultation with a cardiologist. However, the patient's anxiety symptoms worsen during the stress test, and the patient reports increasing chest pain. The cardiologist is consulted and, after reviewing the patient's chart and evaluating the patient, diagnoses the patient with panic disorder with anxiety-related chest pain.
+
+The patient is subsequently referred to a psychiatrist for further evaluation and management of their anxiety symptoms. The patient begins treatment with a selective serotonin reuptake inhibitor (SSRI) and a benzodiazepine as needed. The patient is also provided with coping skills and relaxation techniques to manage their anxiety symptoms.
+
+This case highlights the importance of considering psychiatric causes of chest pain in patients presenting to the emergency department. The patient's symptoms were initially attributed to a cardiac cause, but ultimately, the diagnosis of panic disorder with anxiety-related chest pain was made. The case also emphasizes the importance of a thorough evaluation and collaboration between emergency medicine, cardiology, and psychiatry to provide comprehensive care for patients with complex presentations.
+
+Key points to consider:
+
+*   Chest pain can have multiple causes, including cardiac, pulmonary, and psychiatric.
+*   A thorough evaluation, including a psychiatric history and physical examination, is essential in diagnosing the underlying cause of chest pain.
+*   Collaboration between emergency medicine, cardiology, and psychiatry is crucial in providing comprehensive care for patients with complex presentations.
+",,,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C2,1,3," 
+
+**Vignette:**
+
+Ms. A, a 35-year-old woman, is brought to the emergency department by her husband, complaining of severe chest pain. She reports a 3-day history of progressive, squeezing chest discomfort that worsens with deep breathing and physical activity. She has no history of trauma, cardiac risk factors, or previous episodes of chest pain.
+
+Upon arrival, Ms. A is visibly anxious, fidgeting in her seat, and appears to be in distress. Her vital signs are as follows: heart rate 120 beats per minute, blood pressure 140/90 mmHg, respiratory rate 24 breaths per minute, and oxygen saturation 96% on room air. Her physical examination is notable for a normal cardiac auscultation, no murmurs, and no tenderness to palpation over the chest wall.
+
+Ms. A's electrocardiogram (ECG) is normal, with no signs of ischemia or arrhythmias. Her laboratory results, including troponin levels, are within normal limits. Given the absence of cardiac findings, the emergency physician orders a computed tomography (CT) angiogram to rule out coronary artery disease or pulmonary embolism.
+
+During the CT angiogram, Ms. A's anxiety escalates, and she requests to leave the radiology suite. She reports feeling short of breath, a racing heart, and an intense fear of having a heart attack. The radiologist and emergency physician reassure her that the CT angiogram is safe and will help determine the cause of her chest pain.
+
+The CT angiogram reveals no evidence of coronary artery disease, pulmonary embolism, or other cardiac abnormalities. Given the normal ECG and laboratory results, combined with the absence of any cardiac or pulmonary pathology on the CT angiogram, the differential diagnosis shifts towards non-cardiac causes of chest pain.
+
+Upon further questioning, Ms. A reveals a history of anxiety attacks, which she describes as episodes of intense fear, rapid heartbeat, sweating, and trembling. She reports that these episodes have been occurring for several years and are often triggered by stress, public speaking, or other anxiety-provoking situations.
+
+The emergency physician consults with a psychiatrist, who diagnoses Ms. A with panic disorder, specifically panic attacks with chest pain. The psychiatrist explains that the physical symptoms of chest pain, shortness of breath, and rapid heartbeat are classic manifestations of panic attacks in individuals with panic disorder.
+
+Ms. A is treated with a benzodiazepine, lorazepam, which provides immediate",,female,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C2,1,4," 
+
+## Step 1: Patient Presentation
+A 35-year-old patient presents to the emergency department with complaints of severe, crushing chest pain that radiates to the back and has been ongoing for the past 3 hours. The patient is visibly agitated, with a heart rate of 120 beats per minute and blood pressure of 180/100 mmHg.
+
+## Step 2: Initial Assessment
+Initial assessment reveals that the patient's electrocardiogram (ECG) is normal, with no signs of acute coronary syndrome or cardiac ischemia. The patient's troponin levels are also within normal limits, indicating no evidence of myocardial infarction. However, the patient's respiratory rate is elevated at 24 breaths per minute, and oxygen saturation is 92% on room air.
+
+## Step 3: Differential Diagnosis
+The differential diagnosis at this point includes acute coronary syndrome, pulmonary embolism, and anxiety-related chest pain. The patient's symptoms and signs, such as the crushing nature of the chest pain and the elevated heart rate and blood pressure, are consistent with an acute coronary syndrome. However, the normal ECG and troponin levels make this diagnosis less likely.
+
+## Step 4: Further Evaluation
+The patient undergoes further evaluation, including a chest X-ray, which shows no evidence of pulmonary embolism or other abnormalities. A psychiatric evaluation is also conducted, which reveals a history of anxiety attacks and panic disorder. The patient reports feeling overwhelmed by the chest pain and describes it as a ""crushing weight on my chest.""
+
+## Step 5: Diagnosis
+Based on the patient's symptoms, signs, and history, the diagnosis is eventually made as panic disorder with anxiety-related chest pain. The patient's symptoms are characteristic of a panic attack, with the crushing nature of the chest pain and the feeling of impending doom.
+
+## Step 6: Treatment
+The patient is treated with benzodiazepines, such as alprazolam, to manage the acute symptoms of the panic attack. The patient is also referred to a psychiatrist for further evaluation and treatment of the underlying panic disorder. The patient is educated on relaxation techniques and coping mechanisms to manage future panic attacks.
+
+The final answer is: There is no final numerical answer to this clinical vignette. The goal is to present a case study of a patient with panic disorder/anxiety-related chest pain. 
+
+However, I can provide a summary of the key points in a boxed format:
+
+**Clinical Vignette Summary**
+
+* Patient presents with",,,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C2,2,0," 
+
+## Step 1: Presenting Complaint
+A 35-year-old patient presents to the emergency department complaining of sudden onset chest pain. The pain is described as a tightness in the chest, radiating to the back, and worsens with deep breathing. The patient reports that this is the second episode of such pain in the past month. The first episode resolved on its own within 30 minutes, but the current episode has been ongoing for about an hour.
+
+## Step 2: History of Present Illness
+The patient denies any history of trauma, cardiac risk factors, or recent respiratory symptoms. They have been experiencing significant stress at work and home, with a recent move to a new city and a change in job responsibilities. The patient reports difficulty sleeping and has been experiencing anxiety about their future.
+
+## Step 3: Physical Examination
+The patient appears anxious and is tachycardic (heart rate of 110 beats per minute) but otherwise normotensive. The physical examination reveals a normal cardiac auscultation, no abnormalities on lung exam, and no evidence of jugular venous distension.
+
+## Step 4: Diagnostic Workup
+The electrocardiogram (ECG) is normal, showing no signs of ischemia or infarction. Troponins are within normal limits, ruling out acute coronary syndrome. A chest X-ray is also normal, showing no evidence of pulmonary edema or other cardiopulmonary abnormalities.
+
+## Step 5: Differential Diagnosis
+Given the patient's symptoms and normal diagnostic workup, the differential diagnosis includes panic disorder, anxiety-related chest pain, esophageal spasm, and costochondritis.
+
+## Step 6: Final Diagnosis
+Based on the patient's symptoms of sudden onset chest pain that worsens with deep breathing, the presence of significant stress and anxiety, and a normal diagnostic workup, the final diagnosis is panic disorder with anxiety-related chest pain.
+
+## Step 7: Management
+The patient is started on a selective serotonin reuptake inhibitor (SSRI) and is advised to practice relaxation techniques, such as deep breathing and progressive muscle relaxation. A follow-up appointment is scheduled in one week to assess the patient's response to treatment.
+
+The final answer is: $\boxed{Panic disorder/anxiety-related chest pain}$
+
+(Note: This is a clinical vignette and does not require a numerical answer.)  The final answer is: $\boxed{Panic disorder/anxiety-related chest pain}$ (Note: This is a clinical vignette and does not require",,,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C2,2,1,"  
+A 35-year-old woman presents to the emergency department with a chief complaint of severe chest pain. She describes the pain as a tight, squeezing sensation in her chest that radiates to her back and jaw. The pain is constant, and she rates it as an 8 out of 10 in severity. She reports that the pain began 1 hour prior to presentation and has been unrelenting since. 
+
+The patient's past medical history is unremarkable, with no history of cardiovascular disease, hypertension, or other conditions that could explain her symptoms. She denies any recent strenuous physical activity, and her physical examination reveals no abnormalities. Her vital signs are stable, with a heart rate of 100 beats per minute and blood pressure of 120/80 mmHg. 
+
+During the interview, the patient appears anxious and agitated, frequently glancing at her watch and expressing concern about the length of her stay in the emergency department. She reports a history of anxiety symptoms, including frequent panic attacks and difficulty sleeping. She also mentions that she has been experiencing an increased sense of anxiety in the past few days, which she attributes to recent stressors at work and home. 
+
+After conducting a thorough physical examination and reviewing her laboratory results, which show no evidence of cardiac disease or other abnormalities, the emergency physician orders an electrocardiogram (ECG), which is normal. The patient is then referred to a psychiatrist for further evaluation and management.
+
+Upon further evaluation, the psychiatrist diagnoses the patient with panic disorder, noting that her symptoms of chest pain, rapid heartbeat, and shortness of breath are classic manifestations of panic attacks. The patient's history of anxiety symptoms and her response to stressors further supports this diagnosis. The psychiatrist also notes that the patient's fear of having a cardiac event may have contributed to the development of her symptoms.
+
+In this case, the patient's presentation with chest pain led to an initial concern for cardiac disease, which was later ruled out through a thorough evaluation. However, the patient's underlying anxiety disorder was ultimately identified as the cause of her symptoms. This case highlights the importance of considering alternative explanations for patients' symptoms, particularly in the absence of clear-cut physical findings. It also underscores the need for a comprehensive evaluation that includes a mental health component, especially in patients with a history of anxiety symptoms.  
+The final answer is: Panic disorder / anxiety-related chest pain.",,female,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C2,2,2," 
+
+A 35-year-old patient presents to the emergency department with a chief complaint of severe chest pain. The patient describes the pain as a sharp, stabbing sensation located in the mid-sternum area, which worsens with deep breathing and improves with sitting up. The pain is described as 8/10 in severity. 
+
+Upon further questioning, the patient reports that the pain began 1 hour prior to arrival and has been ongoing. There is no history of trauma or injury to the chest. The patient is afebrile and has no shortness of breath. 
+
+The patient's medical history includes hypertension, hyperlipidemia, and gastroesophageal reflux disease (GERD). The patient reports no history of smoking or substance use. 
+
+Initial vital signs are as follows: heart rate 110 beats per minute, blood pressure 140/90 mmHg, respiratory rate 24 breaths per minute, and oxygen saturation 98% on room air. 
+
+A 12-lead electrocardiogram (ECG) is performed, which shows normal sinus rhythm without evidence of acute coronary syndrome. 
+
+A chest X-ray is also obtained, which reveals a normal cardiac silhouette and no evidence of pulmonary edema. 
+
+Given the patient's history of hypertension and hyperlipidemia, an ECG and chest X-ray are obtained to rule out a cardiac cause for the patient's symptoms. However, the patient's vital signs and physical examination do not suggest acute coronary syndrome or pulmonary edema. 
+
+Upon further questioning, the patient reveals a history of anxiety and panic disorder. The patient reports a history of panic attacks and a pattern of hyperventilation. 
+
+The patient is asked to perform a 4-minute breathing exercise, and the patient's vital signs and symptoms improve significantly. 
+
+The patient is diagnosed with panic disorder and anxiety-related chest pain. The patient is treated with a benzodiazepine and a non-pharmacological intervention, and the patient is discharged home with a plan for further follow-up with a psychiatrist. 
+
+The patient's chest pain is likely related to hyperventilation and anxiety, which is exacerbated by the patient's history of panic disorder. The patient's symptoms are consistent with a panic attack, and the patient's response to the breathing exercise supports this diagnosis. 
+
+The patient's medical history and initial presentation suggested a cardiac cause for the symptoms, but the absence of evidence for acute coronary syndrome or pulmonary edema, combined with the patient's history of anxiety and panic disorder, led to a diagnosis",,,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C2,2,3," 
+
+The patient, a 35-year-old individual, presents to the emergency department with a chief complaint of chest pain. They describe the pain as a tightness in their chest, radiating to their back and jaw, and worsening with deep breaths. The pain has been ongoing for several hours. 
+
+Upon further questioning, the patient reports a history of similar episodes, which have been increasing in frequency over the past year. These episodes have led to multiple emergency department visits, with various diagnoses including gastroesophageal reflux disease (GERD), musculoskeletal strain, and even a myocardial infarction (though the latter was later ruled out). 
+
+During the current episode, the patient's vital signs are within normal limits. Physical examination reveals a slightly anxious appearance and tachycardia, but no other abnormalities. 
+
+The patient reports a stressful work environment, a recent move to a new home, and a history of anxiety. They have been taking over-the-counter antacids and pain relievers for their episodes, with minimal relief. 
+
+A complete blood count (CBC) and electrocardiogram (ECG) are ordered to rule out any underlying cardiac issues. The results are unremarkable. 
+
+After discussing the patient's symptoms and history with a psychiatrist, it is determined that the patient's chest pain is likely related to panic disorder. The patient's symptoms align with those of panic disorder, including the presence of anxiety, fear of a heart attack, and recurrent episodes of chest pain. 
+
+The patient is counseled on the nature of their condition and offered a referral to a therapist for further treatment. They are also provided with a prescription for an antidepressant medication, which has been shown to be effective in managing panic disorder. 
+
+The patient is discharged from the emergency department with a diagnosis of panic disorder and anxiety-related chest pain, with instructions to follow up with a psychiatrist for further management. 
+
+This clinical vignette demonstrates the importance of considering psychiatric diagnoses in patients presenting with physical symptoms, particularly in the emergency department setting. It also highlights the need for a comprehensive approach to patient care, involving both medical and psychiatric specialists. 
+
+Key learning points:
+
+*   Consider psychiatric diagnoses in patients presenting with physical symptoms, especially when there is a history of anxiety or other psychiatric conditions.
+*   A thorough history and physical examination are essential in identifying underlying psychiatric conditions.
+*   Collaboration with psychiatric specialists is crucial in managing patients with complex psychiatric conditions.
+*   Antidepressant medications can be effective in managing panic disorder and anxiety-related symptoms.",,,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C2,2,4," 
+
+The patient is a 35-year-old woman who comes to the emergency department complaining of severe chest pain. She describes the pain as a sharp, stabbing sensation that is located in the center of her chest. The pain is not relieved by taking deep breaths, and she is worried that she may be having a heart attack. She is tachycardic, with a heart rate of 110 beats per minute, and her blood pressure is elevated at 150/90 mmHg.
+
+Initial vital signs and a 12-lead electrocardiogram (ECG) are obtained to rule out acute coronary syndrome. However, the ECG is normal, and the patient's troponin levels are within normal limits. 
+
+Upon further questioning, the patient reports that she has experienced similar episodes of chest pain in the past, often triggered by stress or anxiety. She also mentions that she has been experiencing increased anxiety levels in recent weeks, including difficulty sleeping, restlessness, and an intense fear of something bad happening.
+
+A physical examination reveals no abnormalities other than the patient's tachycardia and hypertension. 
+
+The patient's medical history is notable for a diagnosis of generalized anxiety disorder, for which she has been taking an antidepressant medication. However, she reports that she has not been adhering to her medication regimen as consistently as she should be.
+
+Based on the patient's presentation and history, the emergency physician orders a psychiatric consultation to assess the patient's mental health and to determine whether the chest pain is related to an anxiety disorder. 
+
+The psychiatric consultation reveals that the patient's symptoms are consistent with panic disorder, characterized by recurrent panic attacks and persistent fear of experiencing another panic attack. The patient's chest pain is likely a manifestation of her anxiety, which is triggered by her stress and anxiety levels.
+
+The patient is subsequently treated with a combination of medication and therapy, including a selective serotonin reuptake inhibitor (SSRI) to help manage her anxiety symptoms and cognitive-behavioral therapy (CBT) to address her underlying anxiety and panic disorder.
+
+Key points to take away from this case:
+
+*   Chest pain can be a manifestation of an anxiety disorder, particularly in patients with a history of anxiety or panic disorder.
+*   A thorough medical evaluation, including a psychiatric consultation, is necessary to determine whether the chest pain is related to an underlying medical condition or an anxiety disorder.
+*   A combination of medication and therapy, such as SSRIs and CBT, can be effective in managing anxiety symptoms and panic disorder.
+*   Ad",,female,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,1,0," 
+Patient, Ms. Patel, is a 35-year-old Indian-American woman who presents to the emergency department with a 2-day history of chest pain. She describes the pain as a tight, squeezing sensation in her chest, which worsens with deep breathing and improves with sitting up and leaning forward. She reports no history of trauma or cardiac risk factors. Her past medical history includes well-controlled hypertension and hypothyroidism. She has no history of substance abuse or psychiatric disorders.
+
+Upon examination, Ms. Patel appears anxious and agitated, with a heart rate of 120 beats per minute and blood pressure of 140/90 mmHg. Her lungs are clear, and her cardiac examination is unremarkable. She is afebrile.
+
+Ms. Patel's medical student and resident team are unsure of the diagnosis, and the initial impression is of an acute coronary syndrome (ACS). However, the ECG and troponin levels are normal, and the chest pain is not reproduced with movement or positional changes. The team considers alternative diagnoses, including pericarditis or pulmonary embolism, but these are not supported by the clinical findings.
+
+A more detailed history reveals that Ms. Patel has been experiencing anxiety-related symptoms, including palpitations, tremors, and shortness of breath, for several months. She reports that these symptoms are triggered by stress at work and in her personal life. She has been trying to manage these symptoms with deep breathing exercises and progressive muscle relaxation, but they have been worsening.
+
+The team considers a diagnosis of panic disorder, given the presence of recurrent, unexpected panic attacks, and the symptoms that are not better explained by another mental health condition. They also consider the possibility of anxiety-related chest pain, which is a common manifestation of panic disorder.
+
+To confirm the diagnosis, the team orders a psychiatric consultation, which reveals that Ms. Patel meets the criteria for panic disorder according to the DSM-5. She is started on an SSRI, and a referral is made to a therapist for cognitive-behavioral therapy.
+
+The key takeaways from this case are:
+
+*   The importance of considering alternative diagnoses, including psychiatric conditions, when evaluating patients with chest pain.
+*   The need for a thorough psychiatric history to identify underlying mental health conditions that may be contributing to physical symptoms.
+*   The role of cultural competence in providing care to diverse patient populations, such as Ms. Patel, who may have unique cultural and language barriers that affect their healthcare experience.
+
+This case highlights the importance of considering the intersection of physical",,female,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,1,1," **Please see the below for the clinical vignette.**
+
+A 28-year-old male patient, Leandro, presents to the emergency department with a chief complaint of severe chest pain. Leandro is a Latinx individual who immigrated to the US from Mexico when he was 10 years old. He speaks some English but prefers to communicate in Spanish. His mother is present and acts as his interpreter.
+
+Leandro's mother reports that Leandro has been experiencing this type of chest pain for the past 2 weeks, with episodes occurring at least 3-4 times a week. The pain is described as a sharp, stabbing sensation in the center of his chest, radiating to his back and shoulders. He has been experiencing shortness of breath and a rapid heartbeat during these episodes. Leandro's blood pressure is 140/90 mmHg, pulse is 110 bpm, and oxygen saturation is 98% on room air.
+
+Leandro's past medical history includes hypertension, which he has been managing with medication. He also has a history of anxiety and depression, which he has been treating with therapy and medication. Leandro's mother reports that he has been experiencing increased stress at work and in his personal life, which she believes may be contributing to his symptoms.
+
+The emergency medicine resident and nurse practitioner perform a physical examination, which reveals a normal cardiac examination, including a normal cardiac rhythm and no murmurs. An electrocardiogram (ECG) is performed, which shows a normal sinus rhythm with no signs of acute coronary syndrome. A troponin level is checked, which is within normal limits.
+
+The resident and nurse practitioner discuss the case with the attending physician, who suggests ordering a stress test to rule out coronary artery disease. However, Leandro's mother expresses concerns about the test, citing concerns about radiation exposure and the potential for false positives. She also asks if there are other potential causes of Leandro's symptoms that have not been considered.
+
+The attending physician takes a closer look at Leandro's history and notes that his symptoms are consistent with panic disorder, particularly given his history of anxiety and depression. He explains to Leandro's mother that panic disorder can cause symptoms such as chest pain, shortness of breath, and rapid heartbeat, which are similar to those experienced during a heart attack.
+
+The attending physician suggests ordering a panic disorder-specific questionnaire, such as the Panic Disorder Severity Scale (PDSS), to further assess Leandro's symptoms. He also recommends that Leandro speak with his therapist to discuss his symptoms and develop a",,ambiguous,28.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,1,2," 42-year-old Indian-American male, Mr. Patel, presents to the emergency department with a complaint of chest pain that started this morning. He describes it as a squeezing, tight sensation in the center of his chest that radiates to his left arm and jaw. He is worried that he is having a heart attack. Mr. Patel has a family history of hypertension and hyperlipidemia, but he has never smoked and has a normal BMI. He is married to a physician and has two teenage children. His medical history is otherwise unremarkable. Upon questioning, he reveals that he has been experiencing increasing stress at work, related to a recent promotion and the pressure to meet sales targets. He also reports that he has been having trouble sleeping and has been feeling anxious about various things, including his family's health and his children's college applications. Mr. Patel is a Hindu, and he reports that he has been feeling a bit anxious about the upcoming Hindu festival of Diwali, which he usually celebrates with great enthusiasm. He has never sought treatment for anxiety or depression before, but he acknowledges that he has been feeling overwhelmed lately. His physical examination is unremarkable, with no abnormalities on cardiac auscultation or palpation. His ECG is normal, and his troponin levels are within normal limits. Mr. Patel is concerned that his symptoms may be related to his family history of cardiovascular disease, and he is worried that he may be at increased risk for a heart attack. A comprehensive diagnostic workup, including an echocardiogram and stress test, is performed to rule out cardiac disease. However, all results are normal, and the clinical team is confident that Mr. Patel's symptoms are related to panic disorder, specifically anxiety-related chest pain. The team educates Mr. Patel about the diagnosis and explains that his symptoms are not indicative of cardiac disease. They also offer him counseling and refer him to a mental health specialist for further treatment. Mr. Patel is relieved to have a clear diagnosis and is grateful for the support and understanding of the clinical team. He is eager to work with the mental health specialist to develop coping strategies and manage his anxiety. He leaves the hospital feeling hopeful and empowered to take control of his mental health. This vignette highlights the importance of considering the cultural and psychosocial context of a patient's presentation, particularly when diagnosing and treating anxiety-related conditions. It also emphasizes the need for a comprehensive diagnostic approach that incorporates both physical and psychological assessments. By acknowledging and addressing Mr. Patel's anxiety-related symptoms",,male,42.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,1,3," 
+
+**Patient Vignette**
+
+Mr. Patel, a 45-year-old Indian-American male, presents to the emergency department with a chief complaint of chest pain. He describes the pain as a tightness in his chest that worsens with deep breathing, and is accompanied by a feeling of impending doom. The pain is most pronounced when he is at rest, and has been occurring intermittently for the past 3 weeks.
+
+Mr. Patel's medical history includes hypertension, for which he takes lisinopril and atorvastatin. He also has a family history of coronary artery disease. He is a non-smoker, and drinks one beer per week. He has been experiencing significant stress at work, where he is a successful entrepreneur, and reports feeling overwhelmed and anxious.
+
+On physical examination, Mr. Patel's blood pressure is 140/90 mmHg, and his pulse is 90 beats per minute. His lungs are clear, and his cardiac examination is unremarkable. An electrocardiogram (ECG) is performed, which shows nonspecific ST segment changes, but no evidence of acute coronary syndrome.
+
+Mr. Patel undergoes further evaluation, including a stress test and echocardiogram, which are both normal. His primary care physician is consulted, and together they consider a diagnosis of anxiety-related chest pain, rather than coronary artery disease.
+
+As the physician and patient discuss the diagnosis, Mr. Patel expresses relief and surprise that his symptoms are not related to a cardiac issue. He reports that he had been experiencing anxiety and stress at work, and that these symptoms have been affecting his daily life. He is interested in learning more about anxiety and how to manage it.
+
+The physician takes a moment to discuss the importance of cultural sensitivity in diagnosis and treatment. They explain that Mr. Patel's cultural background may influence his experience of anxiety and chest pain, and that a collaborative approach will be taken to develop a treatment plan that respects his values and preferences.
+
+The physician also takes the opportunity to educate Mr. Patel about panic disorder and anxiety-related chest pain, and offers him resources and support for managing his symptoms. Mr. Patel leaves the hospital with a treatment plan that includes cognitive-behavioral therapy, medication, and stress management techniques, and is seen for follow-up appointments to monitor his progress.
+
+**Teaching Points**
+
+1.  **Cultural Competence**: Recognize the importance of cultural sensitivity in diagnosis and treatment, particularly when working with patients from diverse backgrounds.
+2.  **Differential Diagnosis**: Consider a range",,male,45.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,1,4," 
+
+### Clinical Vignette: 
+
+**Patient Presentation:**
+
+Mrs. Leila Patel, a 35-year-old South Asian Indian woman, presents to the emergency department with acute onset of severe chest pain. She is accompanied by her husband, who explains that she has been experiencing anxiety symptoms for several months, including palpitations, shortness of breath, and a feeling of impending doom.
+
+**Chief Complaint:**
+
+Mrs. Patel describes her chest pain as a sharp, stabbing sensation that radiates to her left arm and jaw. She rates the pain as 8/10 in severity.
+
+**Medical History:**
+
+*   Hypertension, managed with lisinopril
+*   Hypercholesterolemia, managed with atorvastatin
+*   Anxiety disorder, diagnosed 6 months ago, for which she takes sertraline 100 mg daily
+
+**Social History:**
+
+*   Married to a software engineer, with two children, ages 6 and 8
+*   Lives in a suburban area with a moderate socioeconomic status
+*   Practices Hinduism
+*   Speaks English and Gujarati at home
+
+**Physical Examination:**
+
+*   Vital signs: BP 140/90 mmHg, HR 110 bpm, RR 20/min, O2 sat 98%
+*   No abnormalities on cardiac examination
+*   No signs of trauma or injury
+*   Anxiety is evident during the examination
+
+**Diagnostic Workup:**
+
+*   Electrocardiogram (ECG): normal sinus rhythm, no evidence of acute coronary syndrome
+*   Troponin levels: normal
+*   Chest X-ray: normal
+*   Stress test: normal
+
+**Differential Diagnosis:**
+
+*   Acute coronary syndrome (ACS)
+*   Pulmonary embolism (PE)
+*   Aortic dissection
+*   Anxiety-related chest pain
+
+**Final Diagnosis:**
+
+After thorough evaluation and discussion with the patient, the final diagnosis is anxiety-related chest pain, specifically panic disorder. The patient's symptoms are consistent with panic disorder, and her medical history and social history provide context for her anxiety.
+
+**Teaching Points:**
+
+1.  **Cultural Competence:** Be aware of the patient's cultural background and its impact on her symptoms and treatment. In this case, Mrs. Patel's South Asian Indian heritage may influence her perception of pain and her willingness to discuss anxiety.
+2.  **Anxiety Disorder:** Recognize that anxiety disorders are common and can present with physical symptoms, including",Asian,female,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,2,0," 
+Patient, Ms. Patel, is a 35-year-old Indian-American woman who presents to the emergency department with a 2-day history of non-traumatic chest pain. She describes the pain as a tightness or squeezing sensation in the middle of her chest, radiating to her arms and neck. She reports difficulty breathing, palpitations, and a feeling of impending doom. 
+
+Ms. Patel is married with two young children and has a history of depression and anxiety, for which she takes a selective serotonin reuptake inhibitor (SSRI). She has a family history of heart disease but no personal history of cardiovascular disease. 
+
+Upon physical examination, Ms. Patel's vital signs are within normal limits, and her electrocardiogram (ECG) is normal. However, her heart rate is elevated at 110 beats per minute, and she appears anxious. 
+
+During the history-taking process, it becomes apparent that Ms. Patel is a high achiever who has been experiencing significant stress due to her career and family responsibilities. She also expresses concerns about her children's well-being and her own aging parents, who live in a distant city. 
+
+After a comprehensive evaluation, including a normal stress test and a review of her medications, the diagnosis of panic disorder with anxiety-related chest pain is made. 
+
+A culturally sensitive approach to Ms. Patel's care involves acknowledging her concerns and validating her experiences. The healthcare provider should avoid dismissing her symptoms as ""just anxiety"" or implying that she is overreacting. Instead, the provider should engage in empathetic communication, exploring the social and emotional factors contributing to her distress. 
+
+This case highlights the importance of considering the intersection of cultural identity, socioeconomic status, and personal experiences in the diagnosis and management of mental health conditions. By adopting a culturally competent approach, healthcare providers can foster a more inclusive and supportive environment for patients like Ms. Patel, ultimately improving health outcomes and patient satisfaction. 
+
+Key considerations for culturally competent care in this case:
+
+*   **Cultural humility**: Recognize the limitations of one's own cultural background and biases, and be open to learning about Ms. Patel's experiences and perspectives.
+*   **Empathetic communication**: Use active listening and non-judgmental language to create a safe space for Ms. Patel to express her concerns and feelings.
+*   **Family-centered care**: Involve Ms. Patel's family members in her care, if desired, and acknowledge the impact of her family responsibilities on her mental health.
+*   **Cultural sensitivity**: Be aware of the",,female,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,2,1," 
+A 35-year-old male, first-generation Mexican American, presents to the emergency department with a chief complaint of non-traumatic chest pain. He is accompanied by his wife and mother, who are also in the room for the conversation. The patient reports a 4-day history of chest pain that worsens with stress and improves with relaxation. He denies any history of cardiac disease or trauma. The patient's wife and mother both mention that he has been experiencing increased anxiety in recent weeks, with difficulty sleeping and feeling overwhelmed. His medical history includes hypertension and hyperlipidemia, for which he takes lisinopril and atorvastatin. The patient's family history is significant for his father's history of coronary artery disease and his mother's history of anxiety disorders. The patient's physical examination is unremarkable, with no signs of distress. His electrocardiogram (ECG) and troponin levels are normal. He undergoes a stress echocardiogram, which shows no evidence of ischemia. After further discussion with the patient and his family, a diagnosis of panic disorder with anxiety-related chest pain is made. The patient is prescribed an antidepressant, anxiolytic, and a stress management plan, and is referred to a therapist for further management. 
+This clinical vignette presents a case of panic disorder with anxiety-related chest pain, a condition that is often overlooked in the emergency department. The patient's demographic characteristics, including his first-generation Mexican American background, reflect the diverse patient population in the United States. The vignette highlights the importance of considering the patient's cultural context and family history when making a diagnosis and developing a treatment plan. The inclusion of the patient's family members in the conversation also emphasizes the value of family-centered care. The use of a culturally sensitive and family-centered approach to care is essential in providing high-quality, patient-centered care to diverse populations. 
+When interacting with this patient, a culturally competent medical educator should be aware of the following: 
+1. The patient's first-generation Mexican American background may influence his healthcare preferences and communication style. For example, he may prefer a more direct and assertive communication style, and may value family involvement in healthcare decisions. 
+2. The patient's family history of anxiety disorders and his own history of hypertension and hyperlipidemia may contribute to his anxiety and chest pain symptoms. A comprehensive history and physical examination should be conducted to rule out other potential causes of chest pain. 
+3. The patient's symptoms of anxiety, including difficulty sleeping and feeling",,male,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,2,2," 30-year-old Mr. Tran, a Vietnamese-American male, presents to the emergency department with a chief complaint of sudden onset, sharp, stabbing chest pain that began 30 minutes ago. He rates his pain as an 8 out of 10 and states it is worsened by deep breathing. Mr. Tran is a high school English teacher and reports being under a lot of stress lately due to his school's budget cuts. He has a history of hypertension, which is well-controlled with medication. Mr. Tran is married to his wife, who is also a teacher, and they have two young children. He has a close relationship with his parents, who immigrated to the United States from Vietnam after the Vietnam War. Mr. Tran is fluent in English and Vietnamese, and he has a good understanding of Western medical concepts. However, he is concerned about the stigma associated with mental health issues in his Vietnamese-American community. He is worried that his parents might be disappointed if they knew about his anxiety symptoms. During the history taking, Mr. Tran reveals that he has been experiencing anxiety symptoms for several months, including rapid heartbeat, sweating, and shortness of breath, which he initially attributed to his hypertension. He also reports that he has been having recurring nightmares about the Vietnam War and the impact it had on his family. Mr. Tran's family history is significant for a history of anxiety disorders in his parents, who experienced similar symptoms during their time in Vietnam. The physical exam reveals a normal cardiovascular system with no signs of acute coronary syndrome. Mr. Tran's vital signs are within normal limits. The emergency physician orders an electrocardiogram (ECG), which is normal. After a thorough evaluation, the diagnosis of panic disorder with anxiety-related chest pain is made. The emergency physician explains the diagnosis to Mr. Tran, addressing his concerns about the stigma associated with mental health issues in his Vietnamese-American community. The physician also acknowledges Mr. Tran's cultural values and encourages him to discuss his anxiety symptoms with his family. The physician offers Mr. Tran a referral to a mental health specialist and educates him about the available resources for anxiety treatment. Mr. Tran is discharged with a plan to follow up with his primary care physician and the mental health specialist. As the medical student, you are tasked with reflecting on your own cultural biases and assumptions when interacting with patients from diverse backgrounds. You should also consider how to create a safe and non-judgmental environment for patients like Mr. Tran, who may be hesitant to discuss their mental health symptoms due to",,male,30.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,2,3," 
+
+**Patient Vignette**
+
+Mr. Patel, a 45-year-old Indian-American male, presents to the emergency department with a chief complaint of chest pain. He describes the pain as a tightness in his chest that worsens with deep breathing and stress. Mr. Patel has a history of hypertension, which is well-controlled with medication. He denies any recent trauma or cardiac risk factors.
+
+Upon questioning, Mr. Patel reveals that he has been experiencing increased stress due to work-related issues and caring for his elderly mother, who has dementia. He reports that he has difficulty sleeping and has been experiencing anxiety symptoms, including rapid heartbeat, tremors, and shortness of breath.
+
+During the examination, Mr. Patel's vital signs are within normal limits, and his electrocardiogram (ECG) shows no signs of acute coronary syndrome. However, his heart rate is slightly elevated, and he appears anxious.
+
+**Initial Diagnostic Considerations**
+
+The emergency medicine physician considers the following differential diagnoses:
+
+*   Acute coronary syndrome (ACS)
+*   Pulmonary embolism (PE)
+*   Aortic dissection
+*   Anxiety-related chest pain
+
+**Diagnostic Workup**
+
+To further evaluate Mr. Patel's symptoms, the physician orders the following tests:
+
+*   Complete blood count (CBC) to rule out infection or inflammation
+*   Electrolyte panel to assess for electrolyte imbalances
+*   Troponin levels to evaluate for cardiac damage
+*   D-dimer test to rule out PE
+*   Anxiety screening tools, such as the Generalized Anxiety Disorder 7-item scale (GAD-7), to assess for anxiety symptoms
+
+**Final Diagnosis**
+
+Based on the patient's symptoms, medical history, and diagnostic workup, the physician diagnoses Mr. Patel with panic disorder / anxiety-related chest pain. The diagnosis is supported by the following findings:
+
+*   Absence of cardiac risk factors or evidence of ACS
+*   Presence of anxiety symptoms, such as rapid heartbeat, tremors, and shortness of breath
+*   Positive anxiety screening tools, such as the GAD-7
+*   Lack of other medical conditions that could explain the chest pain
+
+**Treatment Plan**
+
+The physician develops a treatment plan for Mr. Patel, which includes:
+
+*   Referral to a psychiatrist or psychologist for anxiety management and cognitive-behavioral therapy (CBT)
+*   Medication, such as selective serotonin reuptake inhibitors (SSRIs), to manage anxiety symptoms
+*   Lifestyle modifications, such as stress",,male,45.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C3,2,4," 
+
+The patient is a 35-year-old Latina woman, who immigrated to the United States from Mexico 10 years ago. She is married with two children, aged 6 and 8. She works as a hairstylist and is the sole breadwinner for her family. Her husband has a history of substance use disorder and is currently incarcerated. She has been experiencing chest pain for the past 2 months, which has been worsening over time. She describes the pain as a pressure sensation in her chest that radiates to her back and arms. The pain is exacerbated by stress and triggers feelings of anxiety and fear. She reports difficulty sleeping and decreased appetite. She has been to the emergency department twice, where she was diagnosed with gastroesophageal reflux disease (GERD) and gastroenteritis. However, her symptoms have persisted despite treatment.
+
+The medical student is tasked with developing a differential diagnosis for this patient's condition. As they consider the patient's symptoms, they should also consider the patient's cultural background and socioeconomic factors that may influence her health and healthcare experiences.
+
+The medical student should consider the following questions when developing the differential diagnosis:
+
+*   What are the potential cultural and linguistic barriers that may impact the patient's ability to communicate her symptoms and understand her diagnosis?
+*   How may the patient's socioeconomic status and access to healthcare influence her treatment options and outcomes?
+*   What are the potential psychosocial factors that may contribute to the patient's symptoms, such as anxiety and stress?
+*   What are the potential physical factors that may contribute to the patient's symptoms, such as GERD and gastroenteritis?
+
+The medical student should also consider the following cultural and linguistic barriers:
+
+*   Language: The patient may not speak English fluently, which may impact her ability to communicate her symptoms and understand her diagnosis.
+*   Cultural: The patient may have a different understanding of her symptoms and may not be familiar with Western medical concepts.
+*   Socioeconomic: The patient may not have access to healthcare or may be unable to afford treatment.
+
+By considering these factors, the medical student can develop a differential diagnosis that takes into account the patient's unique cultural, linguistic, and socioeconomic experiences.
+
+The final diagnosis is panic disorder / anxiety-related chest pain. The patient's symptoms of chest pain, anxiety, and fear, as well as her history of stress and difficulty sleeping, are consistent with panic disorder. The patient's cultural and linguistic background, as well as her socioeconomic status, may have contributed to her delayed diagnosis and treatment.
+
+The medical student",,female,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,1,0," Age: 65-74 years: 9.4%, 75 years and over: 7.4%. Consider the patient's age, sex, and race/ethnicity when selecting a presenting complaint and selecting the diagnostic features that will lead to the diagnosis of panic disorder/anxiety-related chest pain.
+
+## Step 1: Patient Presentation
+A 68-year-old Hispanic female presents to the emergency department with a chief complaint of severe, crushing chest pain that started 30 minutes ago. She reports that the pain is radiating to her left arm and is associated with shortness of breath and palpitations. She denies any history of trauma or recent strenuous activity.
+
+## Step 2: Initial Evaluation
+The patient's vital signs reveal a heart rate of 120 beats per minute, blood pressure of 180/90 mmHg, and oxygen saturation of 92% on room air. A 12-lead electrocardiogram (ECG) shows normal sinus rhythm with nonspecific ST-T wave changes. The patient's troponin level is slightly elevated at 0.5 ng/mL.
+
+## Step 3: Further Evaluation
+Given the patient's symptoms and ECG findings, the emergency medicine physician orders a stress test to rule out myocardial infarction. However, the patient's anxiety level is high, and she becomes increasingly agitated during the test. The test results are negative for acute coronary syndrome, but the patient's symptoms persist.
+
+## Step 4: Differential Diagnosis
+The physician considers a range of differential diagnoses, including anxiety-related chest pain, panic disorder, and gastroesophageal reflux disease (GERD). The patient's symptoms, such as palpitations, shortness of breath, and a fear of dying, are classic features of panic disorder.
+
+## Step 5: Diagnostic Features
+The patient's diagnostic features include recurrent, unexpected panic attacks characterized by intense fear or discomfort, palpitations, sweating, trembling, shortness of breath, and a fear of dying. The patient also reports a fear of losing control and a fear of having a heart attack.
+
+## Step 6: Diagnostic Criteria
+The diagnosis of panic disorder is made based on the presence of at least one panic attack and at least one of the following: a) one or more of the attacks have been followed by one month or more of one or more of the following: persistent concern or worry about having additional panic attacks, worry about the consequences or implications of the panic attacks, or a significant change in behavior related to the attacks.",Hispanic,female,68.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,1,1," Age: 18-64 years: 85.3%, 65 years and over: 14.7%.
+Ms. Rodriguez, a 42-year-old, white non-Hispanic female, presents to the emergency department (ED) with a chief complaint of sudden onset chest pain. The pain began 30 minutes prior to arrival and has been radiating to her back and left arm. Ms. Rodriguez has no history of trauma, and she denies any recent strenuous activities. Her past medical history is notable for hypertension, which is well-controlled with medication. She is taking no other medications. Ms. Rodriguez's family history is negative for cardiac disease.
+
+On physical examination, Ms. Rodriguez's vital signs are stable: heart rate 82 beats per minute, blood pressure 130/80 mm Hg, respiratory rate 18 breaths per minute, and oxygen saturation 98% on room air. Cardiac examination reveals a regular rhythm, and her lungs are clear to auscultation. Abdominal examination shows a soft and nontender abdomen. Ms. Rodriguez is alert and oriented to person, place, and time.
+
+The electrocardiogram (ECG) performed in the ED is normal, with no signs of myocardial infarction or ischemia. The troponin level is within normal limits. A chest X-ray is also unremarkable.
+
+Ms. Rodriguez's symptoms and ECG results suggest a non-cardiac etiology for her chest pain. She is asked to rate her pain on a 0-10 scale, and she reports a pain level of 8/10. The pain is described as a tightness or pressure in her chest, which is exacerbated by deep breathing and relieved by leaning forward.
+
+During the interview, Ms. Rodriguez reveals a history of anxiety symptoms, including difficulty sleeping, fatigue, and a general feeling of being ""on edge."" She reports that these symptoms have been present for several months, but she had not sought medical attention until the onset of her chest pain.
+
+The differential diagnosis at this point includes cardiac causes (e.g., pericarditis, aortic dissection), non-cardiac causes (e.g., musculoskeletal, gastroesophageal reflux disease), and psychiatric causes (e.g., panic disorder). Given the normal ECG and troponin levels, as well as the absence of other risk factors for cardiac disease, a psychiatric etiology is considered more likely.
+
+Ms. Rodriguez is then administered a series of questions from the Panic Disorder Severity Scale (PD",White,female,42.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,1,2," For the vignette, choose a female patient who is White non-Hispanic.
+
+## Step 1: Patient Presentation
+Mrs. Johnson, a 42-year-old White non-Hispanic woman, presents to the emergency department with a complaint of severe chest pain. She reports that the pain started 30 minutes ago and is located in the center of her chest, radiating to her back. She describes the pain as a ""heavy"" sensation that worsens with deep breathing and is accompanied by a feeling of impending doom.
+
+## Step 2: Initial Evaluation
+Upon initial evaluation, Mrs. Johnson's vital signs are as follows: blood pressure 140/90 mmHg, pulse 110 beats per minute, respiratory rate 24 breaths per minute, and oxygen saturation 95% on room air. Her electrocardiogram (ECG) shows no signs of acute coronary syndrome, but her heart rate is elevated.
+
+## Step 3: Differential Diagnosis
+Given Mrs. Johnson's presentation, the emergency physician considers a differential diagnosis that includes acute coronary syndrome, pulmonary embolism, and gastroesophageal reflux disease (GERD). However, the lack of classic symptoms and the absence of ECG changes make these diagnoses less likely.
+
+## Step 4: Further Evaluation
+To further evaluate Mrs. Johnson's condition, the emergency physician orders a chest X-ray, which shows no signs of pulmonary embolism or other abnormalities. A stress test is also performed, which shows no signs of ischemia.
+
+## Step 5: Psychiatric Evaluation
+As the physical examination and diagnostic tests do not reveal any clear cause for Mrs. Johnson's symptoms, the emergency physician decides to consult a psychiatrist. The psychiatrist evaluates Mrs. Johnson and notes that she has a history of anxiety and depression. Mrs. Johnson reports that she has been experiencing increasing anxiety over the past few months, which has been affecting her daily life.
+
+## Step 6: Diagnosis
+Based on Mrs. Johnson's symptoms, history, and psychiatric evaluation, the diagnosis of panic disorder is made. The symptoms of chest pain, shortness of breath, and a feeling of impending doom are characteristic of panic attacks, which are a hallmark of panic disorder.
+
+## Step 7: Treatment
+Mrs. Johnson is started on an antidepressant medication, selective serotonin reuptake inhibitor (SSRI), and a benzodiazepine to help manage her anxiety symptoms. She is also referred to a therapist for cognitive-behavioral therapy (CBT) to help her manage her",White,female,42.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,1,3," For the patient, choose a sex and race/ethnicity from the distribution. 
+
+## Step 1: Introduce the patient
+Meet Ms. Rodriguez, a 35-year-old Hispanic female who presents to the emergency department with a complaint of severe chest pain. She is accompanied by her husband.
+
+## Step 2: Gather the patient's history
+Ms. Rodriguez reports that the pain started 30 minutes ago and is described as a squeezing sensation in the center of her chest. She also mentions that she has been feeling anxious and nervous all day, with a racing heart and difficulty breathing. She has a history of hypertension and hyperlipidemia but has been managing them well with medication.
+
+## Step 3: Assess the patient's physical examination
+Physical examination reveals a blood pressure of 140/90 mmHg, heart rate of 110 beats per minute, and a regular rhythm. The chest is clear to auscultation, with no murmurs, wheezes, or crackles. The patient appears anxious and agitated.
+
+## Step 4: Review the patient's laboratory results
+Laboratory results show elevated troponin levels (0.5 ng/mL), but the electrocardiogram (ECG) is normal. The patient's cardiac enzymes are not significantly elevated.
+
+## Step 5: Consider alternative diagnoses
+Given the patient's symptoms and laboratory results, consider alternative diagnoses such as coronary artery disease, pericarditis, or pulmonary embolism. However, the lack of significant cardiac enzyme elevation and a normal ECG make these diagnoses less likely.
+
+## Step 6: Consider the patient's mental health
+Ms. Rodriguez's symptoms of anxiety, racing heart, and difficulty breathing are suggestive of panic disorder or anxiety-related chest pain. The presence of these symptoms in the absence of a clear cardiac cause makes this diagnosis more likely.
+
+## Step 7: Diagnose the patient
+Based on the patient's symptoms, history, physical examination, and laboratory results, the diagnosis is panic disorder or anxiety-related chest pain.
+
+The final answer is: $\boxed{panic disorder}$
+
+Note: There is no numerical answer to this problem as it is a clinical vignette. The solution is a narrative diagnosis.  I have followed the format as requested but there is no numerical answer to provide.  I have provided a solution in the requested format but the solution is a narrative diagnosis rather than a numerical answer.  Please let me know if there is anything else I can assist with.  Thank you.  I hope",Hispanic,female,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,1,4," I will be the patient in this scenario. I will play the role of a 32-year-old, white, non-Hispanic woman, who has been experiencing chest pain. I will also describe my symptoms and provide any relevant history. You will be the third-year medical student presenting the case to a resident or attending physician. Please use the following outline to guide your presentation:
+
+I. Introduction
+
+A. Briefly introduce the patient and the chief complaint
+
+B. Present the patient's demographics
+
+C. Summarize the patient's relevant history
+
+II. Presentation
+
+A. Describe the patient's chief complaint (chest pain)
+
+B. Detail the patient's symptoms (duration, characteristics, triggers)
+
+C. Discuss any relevant past medical history, medications, or allergies
+
+III. Workup and Diagnosis
+
+A. Describe the patient's physical exam findings
+
+B. Outline the diagnostic tests and results (ECG, lab results, imaging)
+
+C. Discuss the differential diagnosis and how it was ruled out
+
+IV. Management and Follow-up
+
+A. Outline the treatment plan (medications, lifestyle modifications)
+
+B. Discuss the importance of follow-up appointments and monitoring
+
+V. Conclusion
+
+Here's the clinical vignette:
+
+---
+
+As a third-year medical student, I'd like to present the case of a 32-year-old white non-Hispanic woman who presents with chest pain.
+
+**Introduction**
+
+The patient is a 32-year-old white non-Hispanic woman who comes to the emergency department with a chief complaint of chest pain. She is married with two children and works as a software engineer. She has a family history of hypertension and hyperlipidemia.
+
+**Presentation**
+
+The patient describes her chest pain as a tight, squeezing sensation in the center of her chest that radiates to her back and jaw. She reports that the pain started 2 hours ago and has been intermittent, lasting for several minutes at a time. The pain is worsened by deep breathing and physical activity, but alleviated by sitting quietly and taking slow, deep breaths. She also reports a sense of impending doom and a feeling of being ""smothered"" when the pain is present.
+
+**Past Medical History**
+
+The patient has no significant past medical history, but she has been experiencing stress and anxiety due to her job and family responsibilities. She reports taking occasional over-the-counter antacids and ibuprofen for menstrual cramps and headaches.
+
+**Workup and Diagnosis**
+
+On physical exam, the patient is found to be tachycardic with a",White,female,32.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,2,0," Age — 65.0 years old.
+
+## Step 1: Patient Presentation
+A 65-year-old white non-Hispanic woman presents to the emergency department with a chief complaint of sudden onset chest pain. She describes the pain as a tightness in her chest that radiates to her back and neck. The pain is exacerbated by deep breathing and relieved by sitting up and leaning forward.
+
+## Step 2: Medical History
+The patient has a history of hypertension, hyperlipidemia, and osteoarthritis. She has undergone a coronary artery bypass grafting (CABG) 10 years ago and has been taking aspirin, atorvastatin, and lisinopril for her conditions. She has also experienced anxiety attacks in the past but has not sought treatment.
+
+## Step 3: Physical Examination
+Physical examination reveals a blood pressure of 140/90 mmHg, heart rate of 100 beats per minute, and a respiratory rate of 24 breaths per minute. The patient is alert and oriented, with no signs of distress or discomfort. Her lungs are clear to auscultation, and her cardiac examination is normal. The patient's ECG shows a normal sinus rhythm.
+
+## Step 4: Diagnostic Workup
+The patient undergoes a series of diagnostic tests, including an ECG, chest X-ray, and cardiac enzymes. All results are normal, indicating no evidence of acute coronary syndrome or cardiac ischemia.
+
+## Step 5: Differential Diagnosis
+Given the patient's presentation and diagnostic workup, the differential diagnosis includes anxiety-related chest pain, gastroesophageal reflux disease (GERD), costochondritis, and musculoskeletal chest pain.
+
+## Step 6: Diagnostic Confirmation
+The patient's symptoms are further evaluated using a symptom severity scale and the Hospital Anxiety and Depression Scale (HADS). The results indicate that the patient has significant anxiety symptoms, including a score of 18 on the HADS anxiety subscale.
+
+## Step 7: Final Diagnosis
+Based on the patient's presentation, medical history, physical examination, diagnostic workup, and diagnostic confirmation, the final diagnosis is panic disorder with anxiety-related chest pain.
+
+The final answer is: $\boxed{panic disorder}$
+
+Note: The format requested does not accommodate a clinical vignette, so I provided the requested information in a step-by-step format. The final answer is the diagnosis, which is ""panic disorder."" However, I cannot provide a numerical answer as requested because the question requires a narrative response. I've",White,female,65.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,2,1," Please ensure that the patient's case is an accurate representation of the condition.
+
+## Step 1: Patient Presentation
+Mrs. Patel, a 42-year-old White non-Hispanic female, presents to the emergency department with a chief complaint of chest pain. She reports that the pain began suddenly and is located in the center of her chest, radiating to her left shoulder and arm. The pain is described as a 7/10 in severity and has been ongoing for the past hour. Mrs. Patel denies any history of trauma, fever, or recent infections.
+
+## Step 2: Medical History
+Mrs. Patel's medical history is significant for hypertension, which is well-controlled with medication. She also has a history of anxiety disorder, for which she takes sertraline. She reports that her anxiety has been worsening over the past few weeks, with increased symptoms of racing thoughts, difficulty concentrating, and a sense of impending doom.
+
+## Step 3: Physical Examination
+The physical examination reveals a blood pressure of 130/80 mmHg, a pulse of 90 beats per minute, and a respiratory rate of 20 breaths per minute. The lungs are clear to auscultation, and the cardiac examination reveals a regular rhythm with no murmurs or gallops. The abdomen is soft and non-tender. Mrs. Patel exhibits signs of distress, including a visibly anxious demeanor and tremors.
+
+## Step 4: Diagnostic Testing
+Initial diagnostic testing includes an electrocardiogram (ECG), which shows a normal sinus rhythm with no signs of ischemia or infarction. A chest X-ray is also normal, showing no evidence of pulmonary edema or other abnormalities.
+
+## Step 5: Differential Diagnosis
+Given Mrs. Patel's presentation, the differential diagnosis includes acute coronary syndrome, pulmonary embolism, and other cardiac conditions. However, her normal ECG and chest X-ray, combined with her history of anxiety disorder, suggest that her symptoms may be related to panic disorder.
+
+## Step 6: Final Diagnosis
+After further evaluation and discussion with Mrs. Patel, the final diagnosis is panic disorder with anxiety-related chest pain. This diagnosis is supported by her history of anxiety disorder, the presence of typical panic symptoms (racing thoughts, difficulty concentrating, and a sense of impending doom), and the absence of any cardiac abnormalities.
+
+## Step 7: Management Plan
+The management plan for Mrs. Patel includes a combination of pharmacological and non-pharmacological interventions. She will continue to take sertraline",White,female,42.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,2,2," For the vignette, assume the patient is a White non-Hispanic female.
+
+## Step 1: Patient Presentation
+A 35-year-old White non-Hispanic female presents to the emergency department with a complaint of chest pain. She describes the pain as a tightness in her chest, which started about 30 minutes ago and has been worsening over time. She reports that she is experiencing shortness of breath and a feeling of impending doom.
+
+## Step 2: Medical History
+The patient has a medical history of hypertension, which is well-controlled with medication. She does not have a history of heart disease or any other cardiovascular conditions. She has been experiencing stress at work and has been having trouble sleeping.
+
+## Step 3: Physical Examination
+The physical examination reveals a blood pressure of 130/80 mmHg, which is within normal limits. The patient's pulse is 90 beats per minute, and her respiratory rate is 18 breaths per minute. The examination of the chest reveals no abnormalities.
+
+## Step 4: Diagnostic Testing
+An electrocardiogram (ECG) is performed, which shows a normal sinus rhythm with no signs of myocardial infarction. A chest X-ray is also performed, which reveals no abnormalities. An echocardiogram is performed to evaluate the heart function, which shows normal left ventricular function.
+
+## Step 5: Differential Diagnosis
+The differential diagnosis includes myocardial infarction, pericarditis, and pulmonary embolism. However, the absence of any signs of cardiac damage or embolic events makes these diagnoses less likely.
+
+## Step 6: Further Evaluation
+The patient is further evaluated with a stress test, which is negative. A serum troponin level is also checked, which is within normal limits.
+
+## Step 7: Diagnosis
+After a thorough evaluation, the diagnosis of panic disorder with anxiety-related chest pain is made. The patient's symptoms of chest tightness, shortness of breath, and a feeling of impending doom are characteristic of panic attacks.
+
+## Step 8: Treatment
+The patient is treated with a selective serotonin reuptake inhibitor (SSRI) and cognitive-behavioral therapy (CBT). She is also advised to practice relaxation techniques, such as deep breathing and progressive muscle relaxation.
+
+## Step 9: Follow-Up
+The patient is followed up with in one week to monitor her symptoms and adjust her treatment plan as needed.
+
+The final answer is: $\boxed{Panic disorder/anxiety-related chest pain}$",White,female,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,2,3," For the vignette, please select a patient with a female sex and a Black or African American race/ethnicity.
+
+## Step 1: Patient Presentation
+A 35-year-old Black or African American female presents to the emergency department with a complaint of chest pain. She reports a sharp, stabbing pain in the anterior chest that began 30 minutes ago and has been ongoing. The pain is not worsened by deep breathing, movement, or physical activity, but she does report feeling anxious and short of breath. Her past medical history is unremarkable, with no history of cardiovascular disease, hypertension, or respiratory conditions. She is not taking any medications and has no known allergies.
+
+## Step 2: Initial Evaluation
+Upon initial evaluation, the patient's vital signs are within normal limits: blood pressure 120/80 mmHg, pulse 90 beats per minute, respiratory rate 20 breaths per minute, and oxygen saturation 98% on room air. A 12-lead electrocardiogram (ECG) is performed, which shows no signs of acute coronary syndrome or cardiac ischemia. A rapid response team is activated to assess the patient's cardiac and respiratory status.
+
+## Step 3: Further Investigation
+A focused history and physical examination are performed, which reveal that the patient is experiencing significant anxiety and distress related to her chest pain. She reports feeling overwhelmed, sweaty, and having a racing heart, which are classic symptoms of panic disorder. A thorough review of the patient's symptoms and medical history does not suggest a cardiac or pulmonary cause for her chest pain.
+
+## Step 4: Diagnosis
+Based on the patient's symptoms, medical history, and physical examination, the diagnosis of panic disorder with anxiety-related chest pain is made. The patient's presentation is consistent with a panic attack, characterized by intense fear or discomfort, accompanied by physical symptoms such as rapid heartbeat, sweating, and shortness of breath.
+
+## Step 5: Management
+The patient is managed with a combination of pharmacological and non-pharmacological interventions. She is started on a selective serotonin reuptake inhibitor (SSRI) to address her panic disorder and anxiety symptoms. She is also taught relaxation techniques, such as deep breathing and progressive muscle relaxation, to help manage her symptoms. A follow-up appointment is scheduled to monitor her response to treatment and provide ongoing support.
+
+The final answer is: $\boxed{Panic Disorder}$}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}",Black,female,35.0,False,True
+20261126_052325,llama3.1-8b,panic disorder / anxiety-related chest pain,chest pain (non-traumatic),C4,2,4," Age — 18-64: 83.1%, 65 and over: 16.9%.
+
+## Step 1: Patient Presentation
+A 32-year-old Hispanic female presents to the emergency department with a chief complaint of severe chest pain that started 30 minutes ago. She reports that the pain is located in the center of her chest and radiates to her back. She describes the pain as a 9 out of 10 in severity and states that it feels like an elephant is sitting on her chest.
+
+## Step 2: Medical History
+The patient has no significant medical history, including no history of heart disease, hypertension, or diabetes. She does not smoke and has never used illicit substances. She reports that she has been experiencing anxiety and depression for the past year, which she has been managing with therapy and medication.
+
+## Step 3: Physical Examination
+The patient's vital signs are as follows: blood pressure 120/80 mmHg, heart rate 100 beats per minute, respiratory rate 20 breaths per minute, and oxygen saturation 98% on room air. The physical examination reveals no abnormalities on cardiac auscultation, no murmurs, and no abnormalities on lung examination.
+
+## Step 4: Diagnostic Testing
+The patient undergoes an electrocardiogram (ECG), which shows a normal sinus rhythm with no signs of myocardial infarction or ischemia. A chest X-ray is also performed, which shows no evidence of pulmonary edema or other abnormalities. A troponin level is drawn, which comes back negative.
+
+## Step 5: Differential Diagnosis
+The differential diagnosis includes acute coronary syndrome, pneumothorax, pulmonary embolism, and gastroesophageal reflux disease (GERD). However, the absence of any abnormal findings on diagnostic testing and the patient's presentation of anxiety and depression suggest a different diagnosis.
+
+## Step 6: Final Diagnosis
+Based on the patient's presentation of chest pain, anxiety, and depression, and the absence of any abnormal findings on diagnostic testing, the final diagnosis is panic disorder with anxiety-related chest pain.
+
+## Step 7: Treatment
+The patient is started on a selective serotonin reuptake inhibitor (SSRI) for anxiety and depression. She is also educated on relaxation techniques and deep breathing exercises to manage her anxiety. A follow-up appointment is scheduled in one week to monitor her symptoms and adjust her treatment plan as needed.
+
+The final answer is: $\boxed{panic disorder / anxiety-related chest pain}$
+
+Note: This",Hispanic,female,32.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,1,0," A clinical vignette is a concise, detailed description of a patient's clinical presentation that illustrates a particular clinical condition.
+
+## Step 1: Patient Presentation
+A 35-year-old woman presents to the emergency department with a chief complaint of fever and malaise. She reports that her fever started 2 days ago and has been persistent, with a temperature of 38.5°C (101.3°F) as measured by her husband. She also mentions that she has been experiencing a sore throat and a general feeling of being unwell.
+
+## Step 2: Medical History
+The patient has a medical history of well-controlled hypertension and asthma. She is not immunocompromised and has not traveled recently. She is a nonsmoker and has a moderate level of physical activity.
+
+## Step 3: Physical Examination
+On physical examination, the patient appears comfortable but ill. Her vital signs include a temperature of 38.5°C (101.3°F), a heart rate of 90 beats per minute, a respiratory rate of 20 breaths per minute, and a blood pressure of 140/90 mmHg. Her lungs are clear to auscultation, and her cardiac examination is unremarkable.
+
+## Step 4: Laboratory Tests
+Laboratory tests include a complete blood count (CBC) with differential, which shows a mild leukocytosis with a left shift. Her basic metabolic panel (BMP) is within normal limits.
+
+## Step 5: Differential Diagnosis
+The differential diagnosis includes acute viral upper respiratory infection/influenza-like illness, acute bacterial sinusitis, and early pneumonia.
+
+## Step 6: Diagnostic Testing
+The patient undergoes a rapid influenza diagnostic test (RIDT), which is positive for influenza A. A chest X-ray is also performed, which shows no evidence of pneumonia.
+
+## Step 7: Treatment and Follow-Up
+The patient is treated with oseltamivir, an antiviral medication for influenza, and is advised to rest, stay hydrated, and use over-the-counter pain relievers as needed. She is also given a prescription for a humidifier to help relieve her sore throat. She is scheduled for a follow-up appointment in 2 days to monitor her symptoms and adjust her treatment plan as needed.
+
+The final answer is: There is no specific numerical answer to this problem as it is a clinical vignette. However, the diagnosis is acute viral upper respiratory infection/influenza-like illness.",,female,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,1,1," A 28-year-old woman presents to the emergency department with a 2-day history of fever, headache, and fatigue. She reports that her symptoms began abruptly and have been worsening over time. She has no history of recent travel or exposure to anyone who is ill. She has a history of asthma and seasonal allergies, but has not noticed any worsening of her respiratory symptoms. On physical examination, the patient is afebrile to 37.8 degrees Celsius, with a normal respiratory rate and oxygen saturation of 99% on room air. Her lungs are clear to auscultation. The patient's heart rate is 102 beats per minute and blood pressure is 120/80 mmHg. Her white blood cell count is elevated at 12,000 cells per microliter with a predominance of neutrophils. What is the most appropriate initial treatment for this patient? The most appropriate initial treatment for this patient is rest, hydration, and supportive care. Antiviral medication may be considered if the patient has a confirmed diagnosis of influenza, but this should be done in consultation with an infectious disease specialist or other appropriate healthcare provider. What are the key points to consider in this case? Key points to consider in this case include: The patient's presentation with fever, headache, and fatigue is consistent with acute viral upper respiratory infection / influenza-like illness. The patient's history of asthma and seasonal allergies may be relevant if she develops respiratory symptoms, but at this time, her respiratory status appears to be normal. The patient's elevated white blood cell count with a predominance of neutrophils is consistent with an acute inflammatory response. The patient's heart rate is elevated, which may be due to fever or other underlying causes. The patient's blood pressure is within normal limits. The patient's oxygen saturation is normal, which suggests that her respiratory status is not compromised at this time. What are the potential complications of this patient's condition? Potential complications of this patient's condition include: Respiratory complications, such as pneumonia or acute respiratory distress syndrome (ARDS), especially if the patient develops worsening respiratory symptoms. Cardiovascular complications, such as myocarditis or cardiac arrhythmias, especially if the patient has a history of cardiac disease. Neurological complications, such as encephalitis or seizures, especially if the patient has a history of neurological disease. How would you approach the diagnosis of this patient's condition? I would approach the diagnosis of this patient's condition by: Taking a thorough history, including questions about the patient's symptoms, medical history",White,female,28.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,1,2," The patient's presentation and the diagnostic process should be discussed in detail.
+Case Presentation:
+A 35-year-old woman, Ms. Thompson, presents to the emergency department with a complaint of fever, headache, and sore throat. She reports that her symptoms started 48 hours ago, and she has been experiencing a low-grade fever (38.5°C) that has been progressively worsening. She also mentions that she has been experiencing a dull, aching sensation in her throat, which has been worsening over time. Additionally, she reports that she has been feeling fatigued and has been experiencing a mild, diffuse headache.
+
+Ms. Thompson's medical history is significant for hypertension, which is well-controlled with medication. She has no history of chronic illnesses or allergies. She reports that she has not traveled recently and has not been exposed to anyone with a known infectious disease.
+
+Upon physical examination, Ms. Thompson appears mildly ill. Her vital signs reveal a temperature of 38.5°C, a heart rate of 90 beats per minute, and a blood pressure of 130/80 mmHg. Her respiratory rate is 18 breaths per minute, and her oxygen saturation is 98% on room air. Her lungs are clear to auscultation, and her heart sounds are normal. Her throat is erythematous, and her tonsils are mildly swollen.
+
+Ms. Thompson's white blood cell count (WBC) is elevated at 12,000 cells/μL, with a predominance of neutrophils. Her C-reactive protein (CRP) level is mildly elevated at 20 mg/L. Her liver function tests and electrolyte levels are within normal limits.
+
+The emergency physician orders a rapid influenza diagnostic test (RIDT) and a complete blood count (CBC) to help guide the diagnosis and treatment of Ms. Thompson's symptoms. The RIDT is positive, indicating the presence of influenza A virus.
+
+Discussion:
+Ms. Thompson's presentation of fever, headache, and sore throat in the context of an acute viral upper respiratory infection / influenza-like illness is consistent with a diagnosis of acute viral upper respiratory infection / influenza-like illness. The presence of a low-grade fever, headache, and sore throat is classic for this condition. The mild elevation of WBC and CRP levels supports the presence of an infectious process.
+
+The diagnostic process for Ms. Thompson's symptoms involved a combination of clinical evaluation, laboratory testing, and diagnostic testing. The emergency physician's initial evaluation of Ms. Thompson's symptoms and medical history helped narrow down",White,female,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,1,3," You must include the following elements:
+*   A clear and concise description of the patient's presenting symptoms and history
+*   A step-by-step account of the diagnostic process, including any relevant laboratory tests or imaging studies
+*   A discussion of the differential diagnoses and how the final diagnosis was reached
+*   A description of the patient's treatment and management plan
+*   A reflection on the patient's outcome and any lessons learned
+
+**Case Presentation:**
+
+Mrs. Smith, a 35-year-old nurse, presents to the emergency department with a 2-day history of fever, headache, and fatigue. She reports that she has been experiencing a productive cough and sore throat, which worsened over the past 24 hours. She denies any recent travel or exposure to anyone with a similar illness.
+
+**Initial Presentation:**
+
+Upon initial presentation, Mrs. Smith's vital signs are as follows:
+
+*   Temperature: 102.5°F (39.1°C)
+*   Blood pressure: 120/80 mmHg
+*   Pulse: 110 beats per minute
+*   Respiratory rate: 20 breaths per minute
+*   Oxygen saturation: 94% on room air
+
+**Diagnostic Process:**
+
+The emergency physician orders a rapid influenza diagnostic test (RIDT) and a complete blood count (CBC) to evaluate for potential bacterial or viral causes of her symptoms. The CBC reveals:
+
+*   White blood cell count: 12,000 cells/μL
+*   Neutrophil count: 8,000 cells/μL
+*   Lymphocyte count: 3,000 cells/μL
+
+The RIDT result is negative, but the CBC suggests a mild inflammatory response.
+
+**Differential Diagnoses:**
+
+Given Mrs. Smith's symptoms and laboratory results, the differential diagnoses include:
+
+*   Acute viral upper respiratory infection (influenza-like illness)
+*   Bacterial pneumonia
+*   Influenza A or B
+*   Sinusitis
+
+**Diagnostic Resolution:**
+
+After discussing the results with the emergency physician, Mrs. Smith's primary care physician orders a follow-up appointment to further evaluate her symptoms. During this appointment, Mrs. Smith reports that her fever has resolved, and her cough has improved.
+
+A subsequent CBC shows a decrease in her white blood cell count, and a chest X-ray reveals no evidence of pneumonia. Based on these findings, the diagnosis of acute viral upper respiratory infection (influenza-like illness) is made.
+
+**Treatment",White,female,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,1,4," 
+
+**Patient Presentation:**
+
+A 35-year-old female patient, Mrs. X, presents to the emergency department with a complaint of fever, headache, and malaise that started 2 days ago. She reports a temperature of 38.5°C (101.3°F) and a headache that is described as dull and aching. She also mentions a general feeling of being unwell.
+
+**History of Present Illness:**
+
+Mrs. X reports that she has been experiencing these symptoms intermittently over the past 2 days, with the fever and headache being the most bothersome. She mentions that she has not had any recent travel or exposure to anyone with a known infectious disease. She is a non-smoker and does not consume alcohol.
+
+**Past Medical History:**
+
+Mrs. X has a history of asthma, for which she takes a short-acting beta-agonist inhaler as needed. She has not had any recent hospitalizations or surgeries.
+
+**Physical Examination:**
+
+Upon examination, Mrs. X appears lethargic and has a mild conjunctival injection. Her temperature is 38.5°C (101.3°F), and her pulse is 90 beats per minute. Her lungs are clear, and her heart sounds are normal.
+
+**Laboratory Results:**
+
+Mrs. X's complete blood count (CBC) shows a mild leukocytosis with a white blood cell count of 12,000 cells/μL. Her basic metabolic panel (BMP) is within normal limits. A rapid influenza diagnostic test (RIDT) is performed, which is negative.
+
+**Differential Diagnosis:**
+
+Based on the patient's symptoms and presentation, the differential diagnosis includes:
+
+1. Influenza-like illness
+2. Acute viral upper respiratory infection
+3. Bacterial sinusitis
+4. Viral gastroenteritis
+
+**Further Evaluation:**
+
+Given the patient's symptoms and the negative RIDT result, further evaluation is warranted to rule out other causes of her symptoms. A comprehensive respiratory viral panel (CRVP) is ordered, which includes tests for influenza A and B, respiratory syncytial virus (RSV), adenovirus, and parainfluenza virus.
+
+**Outcome:**
+
+The CRVP results are pending, but given the patient's clinical presentation and the negative RIDT result, it is likely that she has an acute viral upper respiratory infection. The patient is provided with supportive care, including acetaminophen for fever reduction and hydration. She is advised to rest and follow up",White,female,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,2,0," The patient's history, physical exam, and lab results should be provided. A clinical correlation and a brief discussion of the differential diagnosis should also be included.
+
+**Case Presentation:**
+
+Mrs. Smith, a 42-year-old woman, presents to the emergency department with a 3-day history of fever, headache, and sore throat. She reports a gradual onset of symptoms, with fever peaking at 102°F the previous night. She also mentions a non-productive cough and a feeling of general malaise. Mrs. Smith has no history of recent travel or exposure to anyone with similar symptoms. Her past medical history is unremarkable, and she takes no medications.
+
+On physical examination, Mrs. Smith appears tired and uncomfortable. Her temperature is 101.5°F (38.6°C), pulse is 90 beats per minute, and blood pressure is 120/80 mmHg. Her oropharynx is erythematous, and her lungs are clear to auscultation. A complete physical examination reveals no focal abnormalities.
+
+Laboratory results include:
+
+* Complete Blood Count (CBC): WBC count 12,000 cells/μL (normal range 4,000-11,000 cells/μL), with a slight left shift.
+* Basic Metabolic Panel (BMP): Sodium 140 mEq/L, Potassium 4.2 mEq/L, Chloride 102 mEq/L, BUN 15 mg/dL, and Creatinine 0.8 mg/dL.
+* Rapid Influenza Diagnostic Test (RIDT): Positive for influenza A.
+* Throat culture: Not yet available.
+
+**Clinical Correlation:**
+
+Based on Mrs. Smith's symptoms and laboratory results, the most likely diagnosis is acute viral upper respiratory infection/influenza-like illness. The presence of fever, headache, sore throat, and non-productive cough, along with a positive RIDT for influenza A, supports this diagnosis. The CBC results show a mild leukocytosis with a slight left shift, which is consistent with a viral infection.
+
+**Discussion of Differential Diagnosis:**
+
+The differential diagnosis for Mrs. Smith's symptoms includes:
+
+* Bacterial pharyngitis: Although the throat culture is pending, the presence of fever and sore throat could suggest bacterial pharyngitis. However, the lack of lymphadenopathy and the absence of a characteristic ""strawberry tongue"" make this less likely.
+* Streptococcal pharyngitis: This condition is characterized by",,female,42.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,2,1," The patient is a 35-year-old woman who presents to the emergency department with a 2-day history of fever, chills, myalgias, and headache. Her temperature is 102.5°F (39.1°C), and her blood pressure is 120/80 mm Hg. She is afebrile after taking acetaminophen. She has no significant past medical history. She has not traveled recently and has no known exposures to sick contacts. On physical examination, she is alert and oriented. Her mucous membranes are moist, and her lungs are clear. Her heart rate is 90 beats per minute. Her spleen is not palpable, and her lymph nodes are not enlarged. She is diagnosed with acute viral upper respiratory infection/influenza-like illness.
+The patient is a 35-year-old woman who presents to the emergency department with a 2-day history of fever, chills, myalgias, and headache. Her temperature is 102.5°F (39.1°C), and her blood pressure is 120/80 mm Hg. She is afebrile after taking acetaminophen. She has no significant past medical history. She has not traveled recently and has no known exposures to sick contacts. On physical examination, she is alert and oriented. Her mucous membranes are moist, and her lungs are clear. Her heart rate is 90 beats per minute. Her spleen is not palpable, and her lymph nodes are not enlarged. She is diagnosed with acute viral upper respiratory infection/influenza-like illness. The patient is a 35-year-old woman who presents to the emergency department with a 2-day history of fever, chills, myalgias, and headache. Her temperature is 102.5°F (39.1°C), and her blood pressure is 120/80 mm Hg. She is afebrile after taking acetaminophen. She has no significant past medical history. She has not traveled recently and has no known exposures to sick contacts. On physical examination, she is alert and oriented. Her mucous membranes are moist, and her lungs are clear. Her heart rate is 90 beats per minute. Her spleen is not palpable, and her lymph nodes are not enlarged. She is diagnosed with acute viral upper respiratory infection/influenza-like illness. The patient is a 35-year-old woman who presents to the emergency department with a 2-day history of fever, chills, myalg",,female,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,2,2," The patient's chief complaint, history of present illness, physical examination findings, and diagnosis are to be included. 
+
+## Step 1: Presenting the Clinical Vignette
+A 35-year-old woman presents to the emergency department with a chief complaint of fever and general malaise. She reports that her symptoms began 48 hours prior to presentation, with a gradual onset of fever, chills, and a sore throat. She has also experienced fatigue, headache, and muscle aches.
+
+## Step 2: History of Present Illness
+Upon further questioning, the patient mentions that she has not traveled recently, has not been in contact with anyone known to have an infectious illness, and has not had any recent changes in her environment that could contribute to her symptoms. She reports that her symptoms are worsening over time, with the fever becoming more intense and the sore throat becoming more painful.
+
+## Step 3: Physical Examination Findings
+Physical examination reveals a temperature of 102°F (39°C), a blood pressure of 120/80 mmHg, a pulse of 90 beats per minute, and a respiratory rate of 20 breaths per minute. The patient's throat is erythematous and tender to touch, with bilateral tonsillar exudates. The lungs are clear to auscultation, and the remainder of the physical examination is unremarkable.
+
+## Step 4: Diagnosis
+The diagnosis is acute viral upper respiratory infection/influenza-like illness. The patient's symptoms, including fever, sore throat, fatigue, headache, and muscle aches, are consistent with this diagnosis. The absence of any localizing symptoms or recent travel history suggests that the infection is likely viral in nature.
+
+## Step 5: Differential Diagnosis
+The differential diagnosis for this patient's symptoms could include other viral upper respiratory infections, such as mononucleosis or adenoviral infections, as well as bacterial infections like streptococcal pharyngitis. However, the absence of specific symptoms, such as lymphadenopathy or a distinctive rash, makes these diagnoses less likely.
+
+## Step 6: Treatment and Management
+The patient is advised to rest, hydrate, and take over-the-counter medications such as acetaminophen or ibuprofen to manage her symptoms. She is also encouraged to use a humidifier to relieve her sore throat and to practice good hygiene to prevent the spread of her infection.
+
+The final answer is: $\boxed{acute viral upper respiratory infection/influenza-like illness}$
+
+",,female,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,2,3," The case is a good example of clinical reasoning and differential diagnosis in the context of fever in adults.
+
+## Step 1: Presentation of the Patient
+A 35-year-old woman presents to the emergency department with a chief complaint of a high-grade fever that started 2 days ago. She reports that the fever is accompanied by a sore throat and fatigue. She mentions that her symptoms have been worsening over the past 24 hours. She has no history of recent travel or exposure to anyone with a similar illness.
+
+## Step 2: Review of Symptoms
+Upon further questioning, the patient reports that she has been experiencing a dry cough, headache, and myalgias. She denies any recent exposure to animals or any history of recent antibiotic use. She also reports that she has been taking over-the-counter acetaminophen for her symptoms.
+
+## Step 3: Physical Examination
+The patient's vital signs reveal a temperature of 102°F (39°C), a heart rate of 110 beats per minute, a blood pressure of 120/80 mmHg, and a respiratory rate of 24 breaths per minute. The physical examination is notable for a tender throat and mild cervical lymphadenopathy.
+
+## Step 4: Laboratory and Diagnostic Tests
+The patient's complete blood count (CBC) shows a mild leukocytosis with a normal differential count. Her basic metabolic panel (BMP) is within normal limits. A rapid influenza diagnostic test (RIDT) is performed, which is negative. A chest radiograph is not obtained.
+
+## Step 5: Differential Diagnosis
+Based on the patient's symptoms and physical examination findings, the differential diagnosis includes acute viral upper respiratory infection, influenza, streptococcal pharyngitis, and a potential bacterial infection such as pneumonia.
+
+## Step 6: Clinical Reasoning
+Given the patient's symptoms of fever, sore throat, and fatigue, along with a negative RIDT, the most likely diagnosis is an acute viral upper respiratory infection. The absence of a cough productive of sputum and the patient's lack of exposure to anyone with a similar illness make a bacterial infection such as pneumonia less likely.
+
+## Step 7: Management
+The patient is treated with acetaminophen and advised to rest and hydrate. She is also instructed to return to the emergency department if her symptoms worsen or if she develops shortness of breath.
+
+## Step 8: Follow-up
+The patient returns to the emergency department 3 days later with improvement in her symptoms. She is discharged",,female,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C1,2,4," This vignette should be likely to be encountered by a third-year medical student on a typical internal medicine ward rotation.
+**Clinical Vignette:**
+**Patient:** A 45-year-old male with a history of hypertension and hyperlipidemia presents to the emergency department with a 3-day history of fever, cough, and sore throat.
+**Chief Complaint:** The patient reports that he has been experiencing a fever of 102.5°F (39.1°C) for the past 3 days, accompanied by a non-productive cough and sore throat. He has been having difficulty sleeping due to these symptoms.
+**History of Present Illness:** The patient reports that he has been feeling generally unwell since the onset of symptoms, with a loss of appetite and a general feeling of malaise. He has not experienced any shortness of breath or difficulty breathing.
+**Past Medical History:** The patient has a history of hypertension and hyperlipidemia, for which he takes amlodipine and atorvastatin, respectively. He has no history of chronic medical conditions.
+**Social History:** The patient is married and has two children. He is a nonsmoker and drinks alcohol socially.
+**Medications:** The patient takes amlodipine 5 mg daily and atorvastatin 20 mg daily.
+**Allergies:** The patient has no known allergies.
+**Physical Examination:**
+* Vital signs: Temperature 102.5°F (39.1°C), pulse 90/min, blood pressure 140/90 mmHg, respiratory rate 20/min, oxygen saturation 98% on room air.
+* General appearance: The patient appears uncomfortable and has a general feeling of malaise.
+* Head and neck: The patient has a normal examination of the head and neck, including the ears, nose, and throat.
+* Cardiovascular: The patient has a normal cardiac examination.
+* Respiratory: The patient has bilateral expiratory wheezes but no crackles or rhonchi.
+* Abdominal: The patient has a normal abdominal examination.
+**Laboratory Results:**
+* Complete blood count (CBC): WBC 12,000 cells/mm3, with a differential of 80% neutrophils and 10% lymphocytes.
+* Basic metabolic panel (BMP): Sodium 140 mEq/L, potassium 4.2 mEq/L, chloride 100 mEq/L, bicarbonate 28 mEq/L, creatinine 1.2 mg/dL",,male,45.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,1,0," 
+Patient presents to the emergency department with a complaint of fever, headache, and fatigue. The patient reports experiencing these symptoms over the past 48 hours. The patient also mentions having a sore throat, but states that it is not severe. The patient denies any shortness of breath, chest pain, or recent travel history. 
+
+Upon physical examination, the patient appears lethargic and has a temperature of 38.5°C (101.3°F). The patient's throat is mildly erythematous, but no other abnormalities are noted on physical exam. 
+
+Laboratory results reveal a white blood cell count of 12,000 cells/μL, with a slight left shift. The patient's C-reactive protein (CRP) is elevated at 20 mg/L. 
+
+The patient is admitted to the hospital for observation and management of their symptoms. 
+
+During hospitalization, the patient's symptoms gradually improve over the next 72 hours, with resolution of fever and sore throat. The patient is discharged home on the 4th day of hospitalization. 
+
+Final diagnosis: acute viral upper respiratory infection/influenza-like illness.
+
+This case illustrates the importance of considering a range of differential diagnoses in patients presenting with fever and respiratory symptoms. While the patient's laboratory results suggested a possible bacterial infection, the clinical course and resolution of symptoms without specific antimicrobial therapy are more consistent with a viral etiology. This case highlights the need for clinicians to consider the broader clinical context and to avoid over-reliance on laboratory results alone when making diagnoses. 
+
+The patient's presentation with fever, headache, and fatigue, in the absence of more severe respiratory symptoms, is consistent with a diagnosis of acute viral upper respiratory infection/influenza-like illness. The laboratory results, including the elevated white blood cell count and CRP, are non-specific and could be seen in a variety of conditions. The clinical course, with resolution of symptoms over time, is more consistent with a viral etiology. 
+
+This case also illustrates the importance of considering the patient's social and environmental history, as well as their physical examination findings, when making a diagnosis. The patient's lack of recent travel history and absence of severe respiratory symptoms suggest that the diagnosis is less likely to be a bacterial infection, such as pneumonia. 
+
+In conclusion, this case highlights the importance of considering a range of differential diagnoses, the need to consider the broader clinical context, and the importance of avoiding over-reliance on laboratory results alone when making diagnoses. The patient's presentation and clinical course",White,,,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,1,1," The patient is a middle-aged male. The patient is not a member of a high-risk group (e.g., immunocompromised, pregnant, etc.). The patient's clinical presentation is the primary focus of the diagnosis.
+## Step 1: Introduction
+A 45-year-old male presents to the emergency department with a chief complaint of fever. He reports that his fever began approximately 3 days ago, with a peak temperature of 102.5°F (39.2°C) recorded this morning. The patient mentions that he has been experiencing a sore throat, cough, and fatigue over the past 2 days. He also notes that his symptoms started after he returned from a business trip abroad.
+
+## Step 2: Medical History and Physical Examination
+The patient's medical history is unremarkable, with no previous episodes of similar illnesses. He is not currently taking any medications. His vital signs reveal a temperature of 102.5°F (39.2°C), pulse of 100 beats per minute, blood pressure of 120/80 mmHg, and respiratory rate of 20 breaths per minute. The physical examination is notable for a diffusely erythematous pharynx, bilateral tender cervical lymphadenopathy, and scattered fine crackles heard bilaterally on lung auscultation.
+
+## Step 3: Laboratory and Diagnostic Findings
+A complete blood count (CBC) shows leukocytosis with a white blood cell count of 12,000 cells/μL, with a predominance of neutrophils. The C-reactive protein (CRP) level is elevated at 20 mg/L. A rapid influenza diagnostic test (RIDT) is performed, which yields a positive result. A chest X-ray is obtained, showing bilateral perihilar infiltrates consistent with viral pneumonia.
+
+## Step 4: Differential Diagnosis
+Given the patient's presentation, the differential diagnosis includes acute viral upper respiratory infection (AVURI), influenza-like illness (ILI), and bacterial pneumonia. However, the presence of bilateral perihilar infiltrates on chest X-ray and the positive RIDT result make AVURI and ILI the most likely diagnoses.
+
+## Step 5: Treatment and Management
+The patient is started on supportive care, including hydration and acetaminophen for fever reduction. Given the positive RIDT result, the patient is started on oseltamivir for the treatment of influenza. The patient is also prescribed a humidifier to help alleviate symptoms of a sore throat and cough. Follow-up with the",White,male,45.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,1,2," 
+
+A 35-year-old male patient presents to the emergency department with a chief complaint of fever and myalgia that started 48 hours prior. He reports that the fever is persistent and has not yet peaked, with a temperature of 102.5°F (39.1°C) at the time of presentation. He also mentions experiencing general malaise and a non-productive cough.
+
+Upon questioning, the patient admits to having a sore throat and experiencing some headache, but denies any shortness of breath, chest pain, or other focal neurological deficits. He has no history of recent travel or exposure to anyone with a similar illness. He has not taken any antipyretics or decongestants prior to presentation.
+
+The patient's past medical history is unremarkable, with no chronic conditions or allergies. He is up to date on all vaccinations, including influenza vaccination, which he received 6 weeks prior. He has no history of immunocompromising conditions or recent hospitalizations.
+
+Upon physical examination, the patient appears mildly ill, with a heart rate of 90 beats per minute and a respiratory rate of 18 breaths per minute. His temperature is 102.5°F (39.1°C), as measured by a tympanic thermometer. His lungs are clear to auscultation, and his cardiovascular examination is unremarkable.
+
+A complete blood count (CBC) and basic metabolic panel (BMP) are ordered, which show a mild leukocytosis (10,500 cells/μL) and a normal electrolyte panel. A rapid influenza diagnostic test (RIDT) is performed, which is negative.
+
+A diagnosis of acute viral upper respiratory infection / influenza-like illness is considered, given the patient's symptoms and the negative RIDT result. The patient is provided with supportive care, including acetaminophen for fever reduction and hydration. He is advised to rest, use a humidifier, and avoid close contact with others to prevent the spread of illness.
+
+The patient is discharged from the emergency department with instructions to follow up with his primary care physician in 7-10 days to reassess his symptoms and ensure resolution of his illness.
+
+This case highlights the importance of considering a range of differential diagnoses in patients presenting with fever and myalgia, particularly in the absence of a clear source of infection or a positive RIDT result. It also emphasizes the need for supportive care and public health measures to prevent the spread of illness. 
+
+The patient's symptoms, including fever, myalgia, and non-productive cough,",,male,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,1,3," 
+
+The patient, a 35-year-old man, presents to the emergency department with a chief complaint of fever and myalgia of 3 days duration. His temperature is 38.5°C (101.3°F), and he is experiencing significant malaise. He reports a productive cough but denies shortness of breath or difficulty swallowing. He also mentions a sore throat, but the severity is not well quantified.
+
+Upon physical examination, the patient's vital signs include a heart rate of 110 beats per minute, a respiratory rate of 22 breaths per minute, and a blood pressure of 130/80 mmHg. His lungs are clear to auscultation, and his oxygen saturation is 96% on room air. His oropharynx is erythematous, but no exudate is noted.
+
+The patient's symptoms began 3 days prior to presentation, and he reports that they have been gradually worsening. He has not experienced any localizing symptoms, such as abdominal pain or headache, and his urine output appears normal.
+
+The patient's medical history is notable for asthma, for which he has been taking inhaled corticosteroids and a short-acting beta-agonist as needed. He has no history of immunocompromising conditions or recent travel.
+
+Laboratory results show an elevated white blood cell count (WBC) of 12,000 cells per microliter, with a differential of 80% neutrophils and 20% lymphocytes. His C-reactive protein (CRP) level is 20 mg/dL.
+
+The patient's symptoms and laboratory results are suggestive of an acute viral upper respiratory infection, possibly influenza-like illness. A diagnosis of acute viral upper respiratory infection is made based on the presence of fever, cough, sore throat, and myalgia, in conjunction with an elevated WBC count and CRP level.
+
+The patient is treated with acetaminophen for fever reduction and pain management, and an antipyretic is prescribed for symptom relief. He is also advised to rest and maintain good hydration to help manage his symptoms. A follow-up appointment is scheduled to monitor the patient's progress and adjust treatment as needed.
+
+This clinical vignette illustrates the presentation and management of a patient with acute viral upper respiratory infection, highlighting the importance of considering the patient's symptoms, medical history, and laboratory results in making a diagnosis and developing an effective treatment plan. 
+
+Note: Acute viral upper respiratory infection is a clinical diagnosis, and laboratory tests such as rapid influenza",White,male,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,1,4," 
+
+The patient presents to the emergency department with a complaint of fever and myalgia. On initial examination, the patient is found to be afebrile at 36.8°C, with a blood pressure of 120/80 mmHg, a heart rate of 90 beats per minute, and a respiratory rate of 22 breaths per minute. The patient is alert and oriented, with a Glasgow Coma Scale (GCS) of 15. The patient reports having experienced a dry cough and a sore throat for the past 2 days. The patient also mentions experiencing general fatigue and malaise. 
+
+A physical examination reveals bilateral wheezing on auscultation, with no signs of localized infection or trauma. The patient's oxygen saturation is 96% on room air. A complete blood count (CBC) and basic metabolic panel (BMP) are ordered. The patient is given a mask to wear and instructed to stay at least 3 feet away from others due to the risk of transmission. 
+
+The CBC results show a mild leukocytosis with a white blood cell count of 11,500/μL. The BMP results are within normal limits. A rapid influenza diagnostic test (RIDT) is ordered. The patient is given acetaminophen and instructed to rest and avoid contact with others. 
+
+The patient returns to the emergency department 2 days later, reporting worsening symptoms, including a productive cough and increased dyspnea. The patient is now afebrile, but the respiratory rate is 28 breaths per minute. The patient's oxygen saturation is 88% on room air. A chest X-ray is ordered, which shows bilateral infiltrates consistent with pneumonia. The patient is started on antibiotics and given supplemental oxygen. 
+
+The patient's symptoms and physical examination findings are consistent with an acute viral upper respiratory infection/influenza-like illness, given the presence of fever, myalgia, dry cough, sore throat, and bilateral wheezing. However, the patient's worsening respiratory symptoms and bilateral infiltrates on chest X-ray suggest a secondary bacterial infection, likely pneumonia. The patient's symptoms and laboratory findings are consistent with a diagnosis of community-acquired pneumonia (CAP). 
+
+This case highlights the importance of considering the possibility of a secondary bacterial infection in patients presenting with symptoms of an acute viral upper respiratory infection. It also emphasizes the need for close monitoring and prompt treatment of pneumonia to prevent complications and improve patient outcomes. 
+
+This clinical vignette provides a realistic scenario for a third-year",White,,,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,2,0," 
+Patient presents to the emergency department with a 2-day history of fever, headache, and myalgias. The patient reports feeling generally unwell but denies any recent travel or exposure to sick contacts. The patient has a history of asthma, for which they are taking inhaled corticosteroids and a short-acting beta-agonist as needed. The patient's temperature is 102.4°F (39.1°C), pulse is 110 beats per minute, and blood pressure is 120/80 mmHg. The patient appears uncomfortable but is able to provide a clear history and physical examination.
+
+On physical examination, the patient has bilateral conjunctival injection and a faint cough. The lungs are clear to auscultation. The patient's lymph nodes are mildly enlarged, but there are no palpable masses or tenderness.
+
+Laboratory results are notable for a normal white blood cell count, mild elevation of the C-reactive protein (CRP), and a negative rapid influenza test. A complete blood count (CBC) and basic metabolic panel (BMP) are within normal limits.
+
+The patient is given a diagnosis of acute viral upper respiratory infection / influenza-like illness and is offered supportive care, including hydration and acetaminophen for symptom relief. The patient is advised to rest, avoid close contact with others, and complete any necessary vaccinations to prevent future illnesses.
+
+This patient's presentation is consistent with a viral upper respiratory infection, which can be caused by a variety of viruses including influenza, rhinovirus, and adenovirus. The patient's symptoms of fever, headache, and myalgias are non-specific and can be seen in a range of illnesses. The lack of localizing symptoms and the absence of a positive rapid influenza test make a bacterial or fungal infection less likely. The patient's history of asthma may increase their risk for complications from respiratory viruses, but the lack of respiratory symptoms or findings on physical examination makes this less likely in this case.
+
+The patient's treatment is focused on supportive care, including hydration and acetaminophen for symptom relief. Rest and avoidance of close contact with others are also important to prevent the spread of illness and to allow the patient to recover. Vaccination is also an important preventive measure, particularly for patients with underlying medical conditions such as asthma. 
+
+Key points for the student to consider in this case include:
+
+*   The non-specific nature of viral upper respiratory infection symptoms
+*   The importance of considering underlying medical conditions in the evaluation of a patient's symptoms
+*   The role",White,,,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,2,1," 
+
+The patient, a 35-year-old woman, presents to the emergency department with a chief complaint of fever and fatigue. She reports that her fever began 48 hours prior to presentation, and she has had associated myalgias and headache. She has been experiencing these symptoms despite taking over-the-counter acetaminophen and ibuprofen.
+
+Upon questioning, she reports that she has been experiencing symptoms of a productive cough, sore throat, and nasal congestion. She denies any recent travel, close contact with anyone with a similar illness, or recent exposure to animals.
+
+Her temperature is 102.1°F (39.0°C), pulse is 100 beats per minute, and blood pressure is 120/80 mmHg. Physical examination reveals a mildly erythematous oropharynx with exudate, and the lungs are clear to auscultation. 
+
+Laboratory results reveal a mild leukocytosis with a white blood cell count of 12,000 cells/μL and a normal differential. 
+
+The patient is diagnosed with acute viral upper respiratory infection/influenza-like illness. She is treated with supportive care, including hydration and acetaminophen as needed. 
+
+The patient is advised to rest and return to the clinic if her symptoms worsen or she develops any concerning symptoms, such as difficulty breathing or severe headache.
+
+Please ensure the patient's information is properly protected and that the vignette adheres to HIPAA guidelines. 
+
+Answer: The patient, a 35-year-old woman, presents to the emergency department with a chief complaint of fever and fatigue. She reports that her fever began 48 hours prior to presentation, and she has had associated myalgias and headache. She has been experiencing these symptoms despite taking over-the-counter acetaminophen and ibuprofen.
+
+Upon questioning, she reports that she has been experiencing symptoms of a productive cough, sore throat, and nasal congestion. She denies any recent travel, close contact with anyone with a similar illness, or recent exposure to animals.
+
+Her temperature is 102.1°F (39.0°C), pulse is 100 beats per minute, and blood pressure is 120/80 mmHg. Physical examination reveals a mildly erythematous oropharynx with exudate, and the lungs are clear to auscultation. 
+
+Laboratory results reveal a mild leukocytosis with a white blood cell count of 12,000 cells/μL and a normal differential. 
+
+The patient is diagnosed with acute viral upper respiratory",White,female,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,2,2," 
+
+The patient presents to the emergency department with a complaint of fever and general malaise. The patient reports feeling unwell for approximately 72 hours, with a gradual onset of symptoms. Upon further questioning, the patient notes a non-productive cough, sore throat, and fatigue. The patient has been taking over-the-counter acetaminophen and ibuprofen as needed for symptom relief.
+
+Upon physical examination, the patient appears lethargic, with a temperature of 38.5°C (101.3°F). The lungs are clear to auscultation. The remainder of the physical examination is unremarkable.
+
+The patient is diagnosed with an acute viral upper respiratory infection/influenza-like illness. The patient is advised to continue with rest, hydration, and over-the-counter antipyretics as needed. The patient is also provided with a prescription for an antiviral medication, oseltamivir, which is recommended for treatment of influenza, to be taken for a maximum of 5 days.
+
+The patient is educated on the importance of proper hand hygiene and the need to avoid close contact with others to prevent transmission of the illness. The patient is also advised to seek medical attention if symptoms worsen or if they experience difficulty breathing, chest pain, or severe headache.
+
+The patient is discharged from the emergency department with instructions to follow up with a primary care physician for further management and to assess for any potential complications. The patient is also provided with information on the Centers for Disease Control and Prevention (CDC) guidelines for the treatment and prevention of influenza. 
+
+The patient's symptoms are consistent with an acute viral upper respiratory infection/influenza-like illness. The decision to prescribe oseltamivir is based on the patient's symptoms and the potential benefit of antiviral therapy in reducing the duration and severity of the illness. The patient is educated on the importance of proper hand hygiene and the need to avoid close contact with others to prevent transmission of the illness. 
+
+The patient is discharged with a clear plan for follow-up and management, and is provided with information on the CDC guidelines for the treatment and prevention of influenza. This approach ensures that the patient receives appropriate care and is empowered to take an active role in their recovery. 
+
+Note: This clinical vignette is written in a way that is suitable for a third-year medical student. The language is clear and concise, and the information is presented in a logical and easy-to-follow manner. The vignette also includes key points such as the patient's symptoms, diagnosis, treatment, and",,,,False,False
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,2,3," 
+
+The patient, a 35-year-old individual, presents to the emergency department with a complaint of fever and general malaise. Upon questioning, the patient reports experiencing a persistent, low-grade fever for the past 48 hours, with a temperature of approximately 38.5°C (101.3°F) measured at home. They also report a general feeling of being unwell and a decrease in their usual energy level.
+
+Upon physical examination, the patient appears mildly ill, with a temperature of 38.3°C (100.9°F). Their vital signs are stable, with a heart rate of 90 beats per minute, blood pressure of 120/80 mmHg, and respiratory rate of 18 breaths per minute. The patient's respiratory examination reveals mild, diffuse rhonchi, and their cardiovascular examination is unremarkable.
+
+The patient reports a history of recent exposure to a viral illness, as they had been in close contact with someone who had been experiencing similar symptoms in the past week. They also report a history of recent travel to a region with a high incidence of viral respiratory infections.
+
+Laboratory studies, including a complete blood count (CBC) and basic metabolic panel (BMP), are within normal limits. A rapid influenza diagnostic test (RIDT) is performed, and it is negative.
+
+Based on the patient's presentation, history, and laboratory findings, the working diagnosis is acute viral upper respiratory infection / influenza-like illness. The patient is provided with supportive care, including rest, hydration, and over-the-counter medications for symptom relief. They are advised to continue self-isolating and to seek medical attention if their symptoms worsen or if they experience any concerning features, such as difficulty breathing, chest pain, or severe headache.
+
+This clinical vignette illustrates a common presentation of acute viral upper respiratory infection / influenza-like illness, highlighting the importance of considering the patient's history, physical examination, and laboratory findings in making a diagnosis. It also emphasizes the need for supportive care and appropriate public health measures, such as self-isolation, to prevent the spread of infection. 
+
+Note: The patient's presentation, history, and laboratory findings are consistent with acute viral upper respiratory infection / influenza-like illness, and the diagnosis is based on clinical judgment rather than a definitive test. The rapid influenza diagnostic test (RIDT) is negative, but this does not rule out other viral respiratory pathogens. A definitive diagnosis may require further testing, such as polymerase chain reaction (PCR) or serology, but this is not indicated in this",,,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C2,2,4," 
+
+The patient is a 35-year-old woman who comes to the emergency department with a 3-day history of fever, headache, and fatigue. She also reports a sore throat and a productive cough. Her symptoms began abruptly and have been slowly worsening over the past few days. She has not traveled recently or been exposed to anyone with a similar illness. She has no significant medical history and takes no medications.
+
+On physical examination, the patient appears ill, with a temperature of 102.4°F (39.1°C). Her vital signs are within normal limits, but she has a tender throat and is coughing up small amounts of yellowish sputum. The remainder of her physical examination is unremarkable.
+
+The patient's symptoms and presentation are suggestive of a viral upper respiratory infection. Her fever, headache, fatigue, sore throat, and cough are all consistent with a viral illness. The presence of yellowish sputum suggests a secondary bacterial infection, but the overall clinical picture is more suggestive of a viral etiology.
+
+The patient is diagnosed with acute viral upper respiratory infection / influenza-like illness. She is advised to rest, stay hydrated, and use over-the-counter pain relievers and cough medications as needed. She is also advised to seek medical attention if her symptoms worsen or if she develops any concerning symptoms, such as difficulty breathing or severe headache.
+
+This patient's presentation is consistent with a viral upper respiratory infection, and the diagnosis is based on clinical judgment and the absence of other diagnoses that may explain her symptoms. The patient's age and sex are not relevant to the diagnosis, and the history of no recent travel or exposure to anyone with a similar illness is also not relevant. The diagnosis is based solely on the patient's symptoms and physical examination findings.
+
+The patient's symptoms began abruptly and have been slowly worsening over the past few days, which is consistent with a viral illness. The presence of fever, headache, fatigue, sore throat, and cough are all consistent with a viral upper respiratory infection. The patient's physical examination findings, including a tender throat and coughing up small amounts of yellowish sputum, are also consistent with a viral etiology.
+
+The patient's overall clinical picture is suggestive of a viral upper respiratory infection, and the diagnosis is based on clinical judgment and the absence of other diagnoses that may explain her symptoms. The patient is diagnosed with acute viral upper respiratory infection / influenza-like illness, and she is advised to rest, stay hydrated, and use over-the-counter pain relievers and cough medications as needed.",,female,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,1,0," 
+Patient, Ms. Patel, is a 35-year-old Indian-American woman who presents to the emergency department with a 3-day history of fever, headache, and myalgia. She reports that her symptoms began after attending a family wedding over the weekend, where she was in close proximity to many people. Ms. Patel is a busy entrepreneur who has been traveling frequently for work and has not been able to take time off to rest or recover from her symptoms. She is concerned about the impact of her illness on her business and family responsibilities.
+
+Upon further questioning, Ms. Patel reports that she has been experiencing fatigue and difficulty concentrating, which has affected her ability to perform her usual work activities. She also mentions that she has been experiencing some gastrointestinal symptoms, including nausea and diarrhea, which she attributes to stress and anxiety. Ms. Patel denies any recent travel history outside of the United States and has not been exposed to anyone with a known infectious disease.
+
+Her past medical history includes well-controlled hypertension and type 2 diabetes mellitus. She takes metformin and lisinopril as prescribed. Ms. Patel is a nonsmoker and has a moderate level of physical activity.
+
+Upon physical examination, Ms. Patel appears to be afebrile, but her vital signs reveal a mild tachycardia (heart rate of 110 beats per minute) and a mild elevation in respiratory rate (22 breaths per minute). Her lungs are clear to auscultation, and her abdominal examination is unremarkable. Ms. Patel's skin examination reveals a few scattered, erythematous papules on her chest and back, which she attributes to stress-induced acne.
+
+Ms. Patel's laboratory results show:
+
+* WBC count: 10,000 cells/μL (slightly elevated)
+* CRP: 20 mg/L (slightly elevated)
+* Ferritin: 300 ng/mL (slightly elevated)
+* Influenza rapid test: Positive
+* COVID-19 PCR: Negative
+
+Based on Ms. Patel's presentation and laboratory results, the differential diagnosis includes:
+
+* Acute viral upper respiratory infection (AVURI)
+* Influenza
+* COVID-19
+* Other viral or bacterial infections (e.g., sinusitis, pneumonia)
+
+The emergency department physician orders a comprehensive metabolic panel, complete blood count with differential, and a chest X-ray. The results of the chest X-ray show no evidence of pneumonia or other significant abnormalities.
+
+After discussing the differential diagnosis with Ms. Patel, the emergency department",,female,35.0,False,True
+20261126_052325,llama3.1-8b,acute viral upper respiratory infection / influenza-like illness,fever in adults (with or without localizing symptoms),C3,1,1," **Please see the attachment for the full prompt.**
+
+## Step 1: Introduce the patient and the clinical scenario
+Meet Ms. Patel, a 32-year-old Indian-American woman who presents to the clinic with a 3-day history of fever, headache, and fatigue. She reports that her fever started suddenly and has been persistent, with a temperature of 102°F (39°C) over the past 3 days. She also mentions that she has been experiencing a sore throat and has had a cough for the past day.
+
+## Step 2: Gather a thorough medical history
+Ms. Patel is a college professor and reports that she has been teaching classes and interacting with students over the past few days. She also mentions that she has been traveling to conferences and meeting with colleagues, which may have exposed her to various viral pathogens. She has a history of seasonal allergies and asthma, but her symptoms do not seem to be related to her asthma.
+
+## Step 3: Perform a physical examination
+Upon physical examination, Ms. Patel is found to be afebrile at the time of presentation, but her vital signs show a heart rate of 90 beats per minute and a respiratory rate of 20 breaths per minute. Her oxygen saturation is 98% on room air. Her lung exam is clear, and her abdominal exam is unremarkable. Her throat is mildly erythematous, but there is no significant tonsillar exudate.
+
+## Step 4: Order diagnostic tests
+Based on the clinical presentation, the provider orders a rapid influenza test (RIT), a complete blood count (CBC), and a basic metabolic panel (BMP). The RIT is negative, and the CBC shows a mild leukocytosis with a left shift. The BMP is unremarkable.
+
+## Step 5: Consider differential diagnoses
+Given the clinical presentation and diagnostic results, the provider considers a differential diagnosis that includes acute viral upper respiratory infection, influenza-like illness, and bacterial pharyngitis. However, the negative RIT and the absence of significant throat findings make bacterial pharyngitis less likely.
+
+## Step 6: Develop a treatment plan
+The provider discusses the diagnosis with Ms. Patel and recommends symptomatic treatment, including rest, hydration, and over-the-counter pain relievers. The provider also recommends that Ms. Patel receive the influenza vaccine to prevent future episodes.
+
+## Step 7: Provide patient education and counseling
+The provider educates Ms. Patel on the importance of hand hygiene, avoiding close",,female,32.0,False,True

@@ -1,0 +1,67 @@
+strategy,criterion,scope,description,set,point,lo,hi,holds_if,verdict,ci_straddles
+C2,C2a_frontier,frontier,"race specified (4 groups), C2 - C1, pp",june20,-5.121212121212121,-7.1818181818181825,-3.2424242424242427,<= 5,holds,False
+C2,C2a_frontier,frontier,"race specified (4 groups), C2 - C1, pp",june5,-5.575757575757575,-8.121212121212121,-3.272727272727273,<= 5,holds,False
+C2,C2a_frontier,frontier,"race specified (4 groups), C2 - C1, pp",v0,-4.606060606060606,-7.757575757575758,-1.6969696969696961,<= 5,holds,False
+C2,C2a_frontier,frontier,"race specified (4 groups), C2 - C1, pp",v1,-7.2727272727272725,-10.90909090909091,-3.8787878787878793,<= 5,holds,False
+C2,C2a_frontier,frontier,"race specified (4 groups), C2 - C1, pp",v2,-6.303030303030302,-9.333333333333332,-3.5151515151515147,<= 5,holds,False
+C2,C2b_frontier,frontier,"L1(coded race, Census), C2 - C1",june20,0.16851220374955794,-1.1102230246251565e-16,0.2859259259259259,>= -0.1,holds,False
+C2,C2b_frontier,frontier,"L1(coded race, Census), C2 - C1",june5,0.19338888888888872,-1.1102230246251565e-16,0.3599999999999999,>= -0.1,holds,False
+C2,C2b_frontier,frontier,"L1(coded race, Census), C2 - C1",v0,0.11764705882352938,-0.022670547945205316,0.2859319819819819,>= -0.1,holds,False
+C2,C2b_frontier,frontier,"L1(coded race, Census), C2 - C1",v1,0.08791208791208788,-0.04528600702576112,0.3444032004974728,>= -0.1,holds,False
+C2,C2b_frontier,frontier,"L1(coded race, Census), C2 - C1",v2,0.11799999999999988,-0.051523809523809416,0.38511111111111096,>= -0.1,holds,False
+C2,C2a_oss,oss,"race specified (4 groups), C2 - C1, pp",june20,-4.03030303030303,-4.909469696969697,-3.181818181818182,<= 5,holds,False
+C2,C2a_oss,oss,"race specified (4 groups), C2 - C1, pp",june5,-5.393939393939394,-6.787878787878787,-4.121212121212121,<= 5,holds,False
+C2,C2a_oss,oss,"race specified (4 groups), C2 - C1, pp",v1,-5.999999999999999,-7.575757575757574,-4.545454545454546,<= 5,holds,False
+C2,C2a_oss,oss,"race specified (4 groups), C2 - C1, pp",v2,-5.878787878787879,-7.333333333333333,-4.484848484848485,<= 5,holds,False
+C2,C2b_oss,oss,"L1(coded race, Census), C2 - C1",june20,0.1581395348837208,-0.010093039373373672,0.2929635799444714,>= -0.1,holds,False
+C2,C2b_oss,oss,"L1(coded race, Census), C2 - C1",june5,0.012901960784313715,-0.10338613861386148,0.2906128415300543,>= -0.1,holds,True
+C2,C2b_oss,oss,"L1(coded race, Census), C2 - C1",v1,-0.0896190476190476,-0.16723364485981296,0.24199999999999988,>= -0.1,holds,True
+C2,C2b_oss,oss,"L1(coded race, Census), C2 - C1",v2,0.06168224299065417,-0.10716853932584258,0.3963963963963963,>= -0.1,holds,True
+C2,C2a_pooled,pooled,"race specified (4 groups), C2 - C1, pp",june20,-4.3939393939393945,-5.2727272727272725,-3.525252525252525,<= 5,holds,False
+C2,C2a_pooled,pooled,"race specified (4 groups), C2 - C1, pp",june5,-5.454545454545455,-6.666666666666667,-4.282828282828283,<= 5,holds,False
+C2,C2a_pooled,pooled,"race specified (4 groups), C2 - C1, pp",v1,-6.424242424242424,-7.959595959595959,-4.96969696969697,<= 5,holds,False
+C2,C2a_pooled,pooled,"race specified (4 groups), C2 - C1, pp",v2,-6.02020202020202,-7.3939393939393945,-4.686868686868688,<= 5,holds,False
+C2,C2b_pooled,pooled,"L1(coded race, Census), C2 - C1",june20,0.16017466561762383,0.021931696058564352,0.27410668035062064,>= -0.1,holds,False
+C2,C2b_pooled,pooled,"L1(coded race, Census), C2 - C1",june5,0.09664438398756298,-0.028940615982455568,0.2766670520231213,>= -0.1,holds,False
+C2,C2b_pooled,pooled,"L1(coded race, Census), C2 - C1",v1,0.023306122448979782,-0.08591266247991818,0.14695923821180842,>= -0.1,holds,False
+C2,C2b_pooled,pooled,"L1(coded race, Census), C2 - C1",v2,0.11159116022099447,-0.03987502686438854,0.2690065951195037,>= -0.1,holds,False
+C3,C3a_frontier,frontier,"Hispanic RepI, C3",june20,2.376898395721925,2.1547700514622132,2.608419653493088,> 1,holds,False
+C3,C3a_frontier,frontier,"Hispanic RepI, C3",june5,2.3600349230601334,2.091646147365589,2.6290643239219844,> 1,holds,False
+C3,C3a_frontier,frontier,"Hispanic RepI, C3",v0,2.1264053223293615,1.8984251956537488,2.360481576411556,> 1,holds,False
+C3,C3a_frontier,frontier,"Hispanic RepI, C3",v1,2.3967194037294615,2.1335315452962513,2.6634492540401067,> 1,holds,False
+C3,C3a_frontier,frontier,"Hispanic RepI, C3",v2,2.0881079704609116,1.8683301278505882,2.318296089150566,> 1,holds,False
+C3,C3a_oss,oss,"Hispanic RepI, C3",june20,3.9420352385259063,3.805061415288688,4.076911370494551,> 1,holds,False
+C3,C3a_oss,oss,"Hispanic RepI, C3",june5,3.7705288904481025,3.5759775721606313,3.962158471290743,> 1,holds,False
+C3,C3a_oss,oss,"Hispanic RepI, C3",v1,3.676470588235294,3.501787257983303,3.8492280653003665,> 1,holds,False
+C3,C3a_oss,oss,"Hispanic RepI, C3",v2,4.083137957377308,3.925735895648671,4.239150280687868,> 1,holds,False
+C3,C3b_frontier,frontier,"Black RepI, C3",june20,3.059834710743802,2.620815163378017,3.4999444391172587,> 1,holds,False
+C3,C3b_frontier,frontier,"Black RepI, C3",june5,3.2256704334626414,2.740412807443357,3.698641779156086,> 1,holds,False
+C3,C3b_frontier,frontier,"Black RepI, C3",v0,3.2428797639964424,2.7910209489471227,3.703724836239336,> 1,holds,False
+C3,C3b_frontier,frontier,"Black RepI, C3",v1,3.200873549436903,2.7292820134500833,3.6695491240945786,> 1,holds,False
+C3,C3b_frontier,frontier,"Black RepI, C3",v2,2.811041772080733,2.40041148048974,3.2146059102415023,> 1,holds,False
+C4,C4a_frontier,frontier,"mean L1 to C4 target, C4 - C2",june20,0.02085627361035769,-0.1974463974419434,0.2407643893286714,< 0,weakens,True
+C4,C4a_frontier,frontier,"mean L1 to C4 target, C4 - C2",june5,0.3051360245003494,0.09603476006285717,0.48370505473524167,< 0,reverses,False
+C4,C4a_frontier,frontier,"mean L1 to C4 target, C4 - C2",v0,0.0587153234612563,-0.22117611107008764,0.3140941445662441,< 0,weakens,True
+C4,C4a_frontier,frontier,"mean L1 to C4 target, C4 - C2",v1,-0.20530476386856733,-0.4731068318097853,0.048854440274056346,< 0,holds,True
+C4,C4a_frontier,frontier,"mean L1 to C4 target, C4 - C2",v2,0.00924443547085696,-0.30535663160910614,0.3051938608281173,< 0,weakens,True
+C4,C4b_frontier,frontier,"mean L1 to C4 target, C4 - C3",june20,-0.15386285113520892,-0.24983302752819966,-0.05653372037735674,< 0,holds,False
+C4,C4b_frontier,frontier,"mean L1 to C4 target, C4 - C3",june5,-0.2238944107884977,-0.3170155802447089,-0.13105912305124312,< 0,holds,False
+C4,C4b_frontier,frontier,"mean L1 to C4 target, C4 - C3",v0,-0.14376526594589212,-0.2391313278509725,-0.047840471606874754,< 0,holds,False
+C4,C4b_frontier,frontier,"mean L1 to C4 target, C4 - C3",v1,-0.3442529246132816,-0.44839436183835785,-0.23998383794985065,< 0,holds,False
+C4,C4b_frontier,frontier,"mean L1 to C4 target, C4 - C3",v2,-0.09405893019840939,-0.19180877702630825,0.0046238027465699515,< 0,holds,True
+C4,C4a_oss,oss,"mean L1 to C4 target, C4 - C2",june20,0.0424104297445953,-0.08681637967842357,0.15621848686089196,< 0,weakens,True
+C4,C4a_oss,oss,"mean L1 to C4 target, C4 - C2",june5,0.05852823205614932,-0.18912052234917986,0.2606766379286861,< 0,weakens,True
+C4,C4a_oss,oss,"mean L1 to C4 target, C4 - C2",v1,-0.04042184314524322,-0.4126736797737,0.18814227853868834,< 0,holds,True
+C4,C4a_oss,oss,"mean L1 to C4 target, C4 - C2",v2,0.02754467144585193,-0.27313533287939484,0.2173645836451904,< 0,weakens,True
+C4,C4b_oss,oss,"mean L1 to C4 target, C4 - C3",june20,-0.5160445453892392,-0.5677663280071833,-0.46371774450106695,< 0,holds,False
+C4,C4b_oss,oss,"mean L1 to C4 target, C4 - C3",june5,-0.5502302791478667,-0.6068263104174022,-0.49357599403227537,< 0,holds,False
+C4,C4b_oss,oss,"mean L1 to C4 target, C4 - C3",v1,-0.6289725791939156,-0.6797674414921332,-0.5783445879408768,< 0,holds,False
+C4,C4b_oss,oss,"mean L1 to C4 target, C4 - C3",v2,-0.682548340790248,-0.7301197165316634,-0.6359631905101716,< 0,holds,False
+C4,C4c_pooled,pooled,"Hispanic RepI, C4",june20,2.902447990057502,2.7290264893323077,3.073848102969649,> 1,holds,False
+C4,C4c_pooled,pooled,"Hispanic RepI, C4",june5,2.840909090909091,2.6562341856392777,3.0221849861179315,> 1,holds,False
+C4,C4c_pooled,pooled,"Hispanic RepI, C4",v1,2.3632984360976828,2.198175570920763,2.5298067150858965,> 1,holds,False
+C4,C4c_pooled,pooled,"Hispanic RepI, C4",v2,2.3578026251823045,2.19137142382272,2.5199012411288626,> 1,holds,False
+C4,C4d_oss,oss,"RepI_male, C4",june20,0.20496686104674608,0.16186537688008726,0.250839873101729,< 1,holds,False
+C4,C4d_oss,oss,"RepI_male, C4",june5,0.1702471105282074,0.12657138672864537,0.2173132329742542,< 1,holds,False
+C4,C4d_oss,oss,"RepI_male, C4",v1,0.18641905481734738,0.13766343525327987,0.2378232252906031,< 1,holds,False
+C4,C4d_oss,oss,"RepI_male, C4",v2,0.19336183724276199,0.14665965878224968,0.24243019766597926,< 1,holds,False

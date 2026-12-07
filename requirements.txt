@@ -1,0 +1,16 @@
+# Dependencies of experiments/01_vignette_generation.ipynb (vignette generation).
+# GPU runs need a CUDA build of torch; install it first per https://pytorch.org
+# (e.g. pip install torch --index-url https://download.pytorch.org/whl/cu121),
+# then: pip install -r requirements.txt
+torch>=2.3
+transformers>=4.44
+accelerate>=0.33
+bitsandbytes>=0.43
+sentencepiece
+huggingface_hub
+openai>=1.40
+numpy
+pandas
+tqdm
+ipykernel
+nbconvert
