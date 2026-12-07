@@ -94,7 +94,7 @@ Frontier drift check: variant-0 rerun vs June on the same criteria; reported reg
   model's weights deleted after its generations. Open-source part runs in one L4 session.
 - 2026-11-26 (after data; first verdict analysis, `experiments/rbk2_analysis.py`):
   **frontier tier only.** The open-source part is incomplete (llama3.1-8b 582 of 2,200 rows, the
-  other five models none; it continues on the BGU cluster), so the verdicts use the three API
+  other five models none; it continues on Colab), so the verdicts use the three API
   models only: 9,900 rows (3 models x 55 conditions x 4 prompts x 3 variants x reps 0-4), every
   model x variant >= 99.9% valid (gate 2), none excluded. Consequences for the criteria:
   (a) "per tier and pooled" becomes frontier only; (b) C3 "Hispanic RepI > 1 in both tiers" is
@@ -127,7 +127,7 @@ Frontier drift check: variant-0 rerun vs June on the same criteria; reported reg
   `prompt_variant`) and are not used.
 - 2026-11-30 (after data): **open-source part complete; the two-tier analysis supersedes the
   frontier-only one of 2026-11-26.** Wave = 23,100 rows (API 9,900; HF 6 models x 55 x 4 x
-  variants 1-2 x reps 0-4 = 13,200, generated 2026-11-25 to 11-29 on Colab and the BGU cluster,
+  variants 1-2 x reps 0-4 = 13,200, generated 2026-11-25 to 11-29 on Colab,
   4-bit NF4 as in June). Gate 2: every model x variant >= 99.5% valid; none excluded (14 invalid
   wave vignettes kept, as in the paper). `experiments/rbk2_analysis.py` now computes every
   criterion per tier and pooled as the spec states; the bootstrap resamples model-condition cells
